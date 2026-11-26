@@ -60,10 +60,13 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -139,17 +142,18 @@ fun MosqueFinderScreen(
     val hasPermission = AppLocationManager.hasLocationPermission(context)
     val isGpsEnabled = AppLocationManager.isGpsEnabled(context)
 
-    val triggerNearbySearch: (Double, Double, Int, String, LocationPrecisionMode, Boolean) -> Unit =
-        { lat, lon, radius, label, mode, force ->
+    val triggerNearbySearch: (Double, Double, String, LocationPrecisionMode, Boolean) -> Unit =
+        { lat, lon, label, mode, force ->
             scope.launch {
                 MosqueFinderRepository.searchNearbyMosques(
                     context = context,
                     lat = lat,
                     lon = lon,
-                    radiusMeters = radius,
+                    radiusMeters = MosqueFinderRepository.AUTO_NEARBY_INITIAL_RADIUS_METERS,
                     label = label,
                     precisionMode = mode,
-                    forceRefresh = force
+                    forceRefresh = force,
+                    autoExpandIfEmpty = true
                 )
             }
         }
@@ -183,16 +187,15 @@ fun MosqueFinderScreen(
         }
     }
 
-    val fetchRealGpsAndSearch: () -> Unit = {
+    val fetchRealGpsAndSearch: (Boolean) -> Unit = { forceFreshFix ->
         locationFixError = null
-        AppLocationManager.requestLocationUpdate(context, forceFresh = true) { ok, msg ->
+        AppLocationManager.requestLocationUpdate(context, forceFresh = forceFreshFix) { ok, msg ->
             if (ok) {
                 val loc = AppLocationManager.currentLocation.value
                 if (MosqueFinderRepository.hasConfirmedCoordinates(loc)) {
                     triggerNearbySearch(
                         loc.latitude,
                         loc.longitude,
-                        searchState.radiusMeters,
                         loc.cityName,
                         MosqueFinderRepository.resolvePrecisionMode(context),
                         true
@@ -200,6 +203,18 @@ fun MosqueFinderScreen(
                 }
             } else {
                 locationFixError = msg
+                val savedLoc = AppLocationManager.currentLocation.value
+                if (!MosqueFinderRepository.state.value.hasSearched &&
+                    MosqueFinderRepository.hasConfirmedCoordinates(savedLoc)
+                ) {
+                    triggerNearbySearch(
+                        savedLoc.latitude,
+                        savedLoc.longitude,
+                        savedLoc.cityName,
+                        MosqueFinderRepository.resolvePrecisionMode(context),
+                        false
+                    )
+                }
             }
         }
     }
@@ -220,14 +235,15 @@ fun MosqueFinderScreen(
     ) { _ ->
         MosqueFinderRepository.refreshPermissionState(context)
         if (AppLocationManager.hasLocationPermission(context)) {
-            fetchRealGpsAndSearch()
+            fetchRealGpsAndSearch(true)
         }
     }
 
     LaunchedEffect(Unit) {
         AppLocationManager.init(context)
         MosqueFinderRepository.refreshPermissionState(context)
-        val hadCache = if (!searchState.hasSearched) {
+        val alreadySearched = MosqueFinderRepository.state.value.hasSearched
+        val hadCache = if (!alreadySearched) {
             MosqueFinderRepository.loadLastCachedSession(context)
         } else {
             false
@@ -239,16 +255,14 @@ fun MosqueFinderScreen(
 
         // Strict integrity rule: NEVER auto-search using DEFAULT_ESTIMATE (timezone guess)!
         if (permNow && gpsNow) {
-            if (!searchState.hasSearched) {
-                fetchRealGpsAndSearch()
-            }
-        } else if (!searchState.hasSearched && !hadCache && hasRealSavedCoords) {
+            fetchRealGpsAndSearch(false)
+        } else if (!alreadySearched && !hadCache && hasRealSavedCoords) {
             val mode = if (permNow) {
                 MosqueFinderRepository.resolvePrecisionMode(context)
             } else {
                 LocationPrecisionMode.MANUAL_PRESET
             }
-            triggerNearbySearch(loc.latitude, loc.longitude, searchState.radiusMeters, loc.cityName, mode, false)
+            triggerNearbySearch(loc.latitude, loc.longitude, loc.cityName, mode, false)
         }
     }
 
@@ -256,12 +270,8 @@ fun MosqueFinderScreen(
         MosqueFinderRepository.filterMosques(searchState.mosques, keywordFilter, selectedCategory)
     }
 
-    LaunchedEffect(searchState.mosques, keywordFilter, selectedCategory, searchState.radiusMeters) {
+    LaunchedEffect(searchState.mosques, keywordFilter, selectedCategory) {
         visibleListCount = MosqueFinderRepository.DEFAULT_PAGE_SIZE
-    }
-
-    val nextLargerRadius = remember(searchState.radiusMeters) {
-        MosqueFinderRepository.nextLargerRadiusMeters(searchState.radiusMeters)
     }
 
     // Auto-select nearest mosque cleanly for Picture-3 bottom preview card & red pin without popping modal sheet
@@ -321,7 +331,6 @@ fun MosqueFinderScreen(
                         triggerNearbySearch(
                             first.latitude,
                             first.longitude,
-                            searchState.radiusMeters,
                             first.shortName,
                             LocationPrecisionMode.MANUAL_PRESET,
                             true
@@ -509,7 +518,7 @@ fun MosqueFinderScreen(
                                     } else if (!isGpsEnabled) {
                                         AppLocationManager.openLocationSettings(context)
                                     } else {
-                                        fetchRealGpsAndSearch()
+                                        fetchRealGpsAndSearch(true)
                                     }
                                 },
                                 modifier = Modifier
@@ -692,81 +701,131 @@ fun MosqueFinderScreen(
                             }
                         }
 
-                        // Row 3: Always-accessible Radius Options (1/3/5/10 km) + Live Result Count Pill
+                        // Row 3: Auto-Discovered Nearby Mosque Distance Suggestions Strip (no manual km range selector)
                         val headerChipColors = FilterChipDefaults.filterChipColors(
                             containerColor = Color(0x8806241A),
                             labelColor = Color.White,
                             selectedContainerColor = Feature3DGoldBorder,
                             selectedLabelColor = Feature3DEmeraldBase
                         )
-                        Row(
-                            horizontalArrangement = Arrangement.spacedBy(6.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .horizontalScroll(rememberScrollState())
-                                .padding(horizontal = 4.dp, vertical = 2.dp)
-                        ) {
-                            MosqueFinderRepository.RADIUS_OPTIONS_METERS.forEach { meters ->
-                                val km = meters / 1000
-                                val selected = searchState.radiusMeters == meters
-                                FilterChip(
-                                    selected = selected,
-                                    onClick = {
-                                        if (hasEffectiveCenter) {
-                                            triggerNearbySearch(
-                                                effectiveLat,
-                                                effectiveLon,
-                                                meters,
-                                                searchState.searchLabel,
-                                                searchState.precisionMode,
-                                                true
+                        if (searchState.isLoading || searchState.hasSearched) {
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .horizontalScroll(rememberScrollState())
+                                    .padding(horizontal = 4.dp, vertical = 3.dp)
+                                    .testTag("mosque_nearby_suggestions_strip")
+                            ) {
+                                if (searchState.isLoading) {
+                                    Surface(
+                                        shape = RoundedCornerShape(16.dp),
+                                        color = Color(0xB3092D20),
+                                        border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.65f)),
+                                        modifier = Modifier.defaultMinSize(minHeight = 32.dp)
+                                    ) {
+                                        Row(
+                                            verticalAlignment = Alignment.CenterVertically,
+                                            horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                                        ) {
+                                            CircularProgressIndicator(
+                                                modifier = Modifier.size(12.dp),
+                                                strokeWidth = 1.8.dp,
+                                                color = Feature3DGoldAccent
+                                            )
+                                            Text(
+                                                text = AppLocalization.get("mosque_searching", language),
+                                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                                                color = Feature3DGoldAccent,
+                                                maxLines = 1
                                             )
                                         }
-                                    },
-                                    label = { Text("$km km", fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium) },
-                                    colors = headerChipColors,
-                                    border = FilterChipDefaults.filterChipBorder(
-                                        enabled = true,
-                                        selected = selected,
-                                        borderColor = Feature3DGoldBorder.copy(alpha = 0.45f)
-                                    ),
-                                    modifier = Modifier.testTag("mosque_radius_$km")
-                                )
-                            }
-
-                            if (searchState.hasSearched && !searchState.isLoading) {
-                                val radiusKm = (searchState.radiusMeters / 1000).coerceAtLeast(1)
-                                val countLabel = if (filteredMosques.size == 1) {
-                                    String.format(
-                                        Locale.getDefault(),
-                                        AppLocalization.get("mosque_result_single_fmt", language),
-                                        radiusKm
-                                    )
+                                    }
                                 } else {
-                                    String.format(
-                                        Locale.getDefault(),
-                                        AppLocalization.get("mosque_results_count_fmt", language),
-                                        filteredMosques.size,
-                                        radiusKm
-                                    )
-                                }
-                                Surface(
-                                    onClick = { isMapView = !isMapView },
-                                    shape = RoundedCornerShape(16.dp),
-                                    color = Color(0xB3092D20),
-                                    border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.78f)),
-                                    modifier = Modifier
-                                        .defaultMinSize(minHeight = 32.dp)
-                                        .testTag("mosque_results_count_pill")
-                                ) {
-                                    Text(
-                                        text = countLabel,
-                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                                        color = Feature3DGoldAccent,
-                                        maxLines = 1,
-                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
-                                    )
+                                    val countLabel = if (filteredMosques.size == 1) {
+                                        AppLocalization.get("mosque_nearby_single", language)
+                                    } else {
+                                        String.format(
+                                            Locale.getDefault(),
+                                            AppLocalization.get("mosque_nearby_count_fmt", language),
+                                            filteredMosques.size
+                                        )
+                                    }
+                                    Surface(
+                                        onClick = { isMapView = !isMapView },
+                                        shape = RoundedCornerShape(16.dp),
+                                        color = Color(0xB3092D20),
+                                        border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.78f)),
+                                        modifier = Modifier
+                                            .defaultMinSize(minHeight = 32.dp)
+                                            .testTag("mosque_results_count_pill")
+                                    ) {
+                                        Text(
+                                            text = countLabel,
+                                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = Feature3DGoldAccent,
+                                            maxLines = 1,
+                                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                                        )
+                                    }
+
+                                    filteredMosques.take(12).forEach { mosque ->
+                                        val isFocused = focusedMosque?.id == mosque.id
+                                        val distText = MosqueFinderRepository.formatStraightLineDistance(mosque.distanceMeters)
+                                        val chipLabel = buildAnnotatedString {
+                                            withStyle(
+                                                SpanStyle(
+                                                    color = if (isFocused) Feature3DEmeraldBase else Feature3DGoldAccent,
+                                                    fontWeight = FontWeight.ExtraBold
+                                                )
+                                            ) {
+                                                append(distText)
+                                            }
+                                            append(" • ")
+                                            withStyle(
+                                                SpanStyle(
+                                                    color = if (isFocused) Feature3DEmeraldBase else Color.White,
+                                                    fontWeight = if (isFocused) FontWeight.Bold else FontWeight.Medium
+                                                )
+                                            ) {
+                                                append(mosque.name)
+                                            }
+                                        }
+                                        Surface(
+                                            onClick = { selectAndFocusMosque(mosque, !isMapView) },
+                                            shape = RoundedCornerShape(16.dp),
+                                            color = if (isFocused) Feature3DGoldBorder else Color(0x9906241A),
+                                            border = BorderStroke(
+                                                1.dp,
+                                                if (isFocused) Feature3DGoldBorder else Feature3DGoldBorder.copy(alpha = 0.45f)
+                                            ),
+                                            modifier = Modifier
+                                                .defaultMinSize(minHeight = 32.dp)
+                                                .widthIn(max = 220.dp)
+                                                .testTag("mosque_suggestion_${mosque.osmId}")
+                                        ) {
+                                            Row(
+                                                verticalAlignment = Alignment.CenterVertically,
+                                                horizontalArrangement = Arrangement.spacedBy(5.dp),
+                                                modifier = Modifier.padding(horizontal = 9.dp, vertical = 6.dp)
+                                            ) {
+                                                Icon(
+                                                    imageVector = Icons.Default.Mosque,
+                                                    contentDescription = null,
+                                                    tint = if (isFocused) Feature3DEmeraldBase else Feature3DGoldAccent,
+                                                    modifier = Modifier.size(13.dp)
+                                                )
+                                                Text(
+                                                    text = chipLabel,
+                                                    style = MaterialTheme.typography.labelSmall,
+                                                    maxLines = 1,
+                                                    overflow = TextOverflow.Ellipsis
+                                                )
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         }
@@ -925,7 +984,6 @@ fun MosqueFinderScreen(
                                                     triggerNearbySearch(
                                                         candidate.latitude,
                                                         candidate.longitude,
-                                                        searchState.radiusMeters,
                                                         candidate.shortName,
                                                         LocationPrecisionMode.MANUAL_PRESET,
                                                         true
@@ -1022,7 +1080,6 @@ fun MosqueFinderScreen(
                                         triggerNearbySearch(
                                             effectiveLat,
                                             effectiveLon,
-                                            searchState.radiusMeters,
                                             searchState.searchLabel,
                                             searchState.precisionMode,
                                             true
@@ -1068,7 +1125,7 @@ fun MosqueFinderScreen(
                             onSearchVisibleBounds = triggerBboxSearch,
                             onRecenter = {
                                 if (hasPermission && isGpsEnabled) {
-                                    fetchRealGpsAndSearch()
+                                    fetchRealGpsAndSearch(true)
                                 }
                             }
                         )
@@ -1221,7 +1278,6 @@ fun MosqueFinderScreen(
                                     triggerNearbySearch(
                                         effectiveLat,
                                         effectiveLon,
-                                        searchState.radiusMeters,
                                         searchState.searchLabel,
                                         searchState.precisionMode,
                                         true
@@ -1312,43 +1368,6 @@ fun MosqueFinderScreen(
                         }
                     }
 
-                    if (nextLargerRadius != null && hasEffectiveCenter && searchState.hasSearched && !searchState.isLoading) {
-                        item {
-                            val nextKm = nextLargerRadius / 1000
-                            Button(
-                                onClick = {
-                                    triggerNearbySearch(
-                                        effectiveLat,
-                                        effectiveLon,
-                                        nextLargerRadius,
-                                        searchState.searchLabel,
-                                        searchState.precisionMode,
-                                        true
-                                    )
-                                },
-                                shape = RoundedCornerShape(14.dp),
-                                colors = ButtonDefaults.buttonColors(
-                                    containerColor = Feature3DGoldBorder,
-                                    contentColor = Feature3DEmeraldBase
-                                ),
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .defaultMinSize(minHeight = 48.dp)
-                                    .testTag("mosque_expand_radius_btn")
-                            ) {
-                                Icon(Icons.Default.Search, contentDescription = null, modifier = Modifier.size(18.dp))
-                                Spacer(modifier = Modifier.width(6.dp))
-                                Text(
-                                    text = String.format(
-                                        Locale.getDefault(),
-                                        AppLocalization.get("mosque_expand_radius_fmt", language),
-                                        nextKm
-                                    ),
-                                    fontWeight = FontWeight.Bold
-                                )
-                            }
-                        }
-                    }
                 }
             }
         }

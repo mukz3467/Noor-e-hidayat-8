@@ -4928,10 +4928,28 @@ object AppLocalization {
             AppLanguage.HINDI to "इस दायरे में कोई सूचीबद्ध मस्जिद नहीं मिली"
         ),
         "mosque_empty_desc" to mapOf(
-            AppLanguage.ENGLISH to "Try expanding the search radius, clearing filters, or searching another neighborhood.",
-            AppLanguage.URDU to "دائرہ (کلومیٹر) بڑھائیں، فلٹر صاف کریں یا کوئی دوسرا علاقہ تلاش کریں۔",
-            AppLanguage.ARABIC to "جرب توسيع نطاق البحث أو إزالة الفلاتر أو البحث عن حي آخر.",
-            AppLanguage.HINDI to "खोज का दायरा बढ़ाएँ, फ़िल्टर हटाएँ या दूसरा क्षेत्र खोजें।"
+            AppLanguage.ENGLISH to "Try clearing filters or searching another neighborhood.",
+            AppLanguage.URDU to "فلٹر صاف کریں یا کوئی دوسرا علاقہ تلاش کریں۔",
+            AppLanguage.ARABIC to "جرب إزالة الفلاتر أو البحث عن حي آخر.",
+            AppLanguage.HINDI to "फ़िल्टर हटाएँ या दूसरा क्षेत्र खोजें।"
+        ),
+        "mosque_nearby_count_fmt" to mapOf(
+            AppLanguage.ENGLISH to "%d nearby",
+            AppLanguage.URDU to "%d قریبی مساجد",
+            AppLanguage.ARABIC to "%d قريبة",
+            AppLanguage.HINDI to "%d पास की मस्जिदें"
+        ),
+        "mosque_nearby_single" to mapOf(
+            AppLanguage.ENGLISH to "1 nearby mosque",
+            AppLanguage.URDU to "1 قریبی مسجد",
+            AppLanguage.ARABIC to "مسجد واحد قريب",
+            AppLanguage.HINDI to "1 पास की मस्जिद"
+        ),
+        "mosque_nearby_suggestions_label" to mapOf(
+            AppLanguage.ENGLISH to "Nearby",
+            AppLanguage.URDU to "قریبی",
+            AppLanguage.ARABIC to "قريب",
+            AppLanguage.HINDI to "पास में"
         ),
         "mosque_coverage_title" to mapOf(
             AppLanguage.ENGLISH to "OpenStreetMap Community Data Notice",

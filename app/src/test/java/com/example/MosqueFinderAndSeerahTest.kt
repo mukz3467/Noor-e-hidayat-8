@@ -48,7 +48,7 @@ import java.io.File
 import java.io.IOException
 
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [36])
+@Config(sdk = [34])
 class MosqueFinderAndSeerahTest {
 
     @get:Rule
@@ -1267,5 +1267,105 @@ class MosqueFinderAndSeerahTest {
             assertEquals(0, NominatimGeocoderService.networkRequestCountForTest)
         }
     }
+
+    @Test
+    fun mosqueFinderScreen_removesKmRangeChips_showsDistanceSuggestions_andAutoExpandsNearby() {
+        runBlocking {
+            val capturedRadii = mutableListOf<Int>()
+            val wideJson = """
+                {
+                  "elements": [
+                    {
+                      "type": "node",
+                      "id": 9501,
+                      "lat": 31.4520,
+                      "lon": 73.1365,
+                      "tags": { "name": "Masjid Al-Noor", "amenity": "place_of_worship", "religion": "muslim" }
+                    },
+                    {
+                      "type": "node",
+                      "id": 9502,
+                      "lat": 31.4620,
+                      "lon": 73.1490,
+                      "tags": { "name": "Jamia Masjid Bilal", "amenity": "place_of_worship", "religion": "muslim" }
+                    }
+                  ]
+                }
+            """.trimIndent()
+            OverpassMosqueService.endpointsForTest = listOf("https://overpass.mock/api/interpreter")
+            OverpassMosqueService.httpClientForTest = OkHttpClient.Builder()
+                .addInterceptor { chain ->
+                    val req = chain.request()
+                    val buf = okio.Buffer()
+                    req.body?.writeTo(buf)
+                    val decoded = java.net.URLDecoder.decode(buf.readUtf8(), "UTF-8")
+                    val match = Regex("""around:(\d+),""").find(decoded)
+                    val r = match?.groupValues?.get(1)?.toIntOrNull() ?: 0
+                    capturedRadii.add(r)
+                    val body = if (r <= 5000) """{"elements":[]}""" else wideJson
+                    Response.Builder()
+                        .request(req)
+                        .protocol(Protocol.HTTP_1_1)
+                        .code(200)
+                        .message("OK")
+                        .body(body.toResponseBody("application/json".toMediaType()))
+                        .build()
+                }
+                .build()
+
+            AppLocationManager.setManualCoordinates(appContext, 31.4504, 73.1350, "Faisalabad", "Pakistan", "Asia/Karachi")
+            MosqueFinderRepository.searchNearbyMosques(
+                context = appContext,
+                lat = 31.4504,
+                lon = 73.1350,
+                label = "Faisalabad",
+                precisionMode = LocationPrecisionMode.MANUAL_PRESET,
+                autoExpandIfEmpty = true
+            )
+
+            // Automatically widened from 5000m to 15000m when 5000m returned empty
+            assertEquals(listOf(5000, 15000), capturedRadii)
+            assertEquals(2, MosqueFinderRepository.state.value.mosques.size)
+
+            composeRule.setContent {
+                NooreHidayatTheme(selectedTheme = AppTheme.EMERALD_GOLD) {
+                    Box(modifier = Modifier.size(412.dp, 860.dp)) {
+                        MosqueFinderScreen(language = AppLanguage.ENGLISH, onBack = {})
+                    }
+                }
+            }
+            composeRule.waitForIdle()
+
+            // Kilometer range chips must be completely removed
+            listOf(1, 3, 5, 10).forEach { km ->
+                composeRule.onAllNodesWithTag("mosque_radius_$km").assertCountEquals(0)
+            }
+            composeRule.onAllNodesWithTag("mosque_expand_radius_btn").assertCountEquals(0)
+
+            // Nearby distance suggestion strip and distance-labeled chips are rendered
+            composeRule.onNodeWithTag("mosque_nearby_suggestions_strip").assertIsDisplayed()
+            composeRule.onNodeWithTag("mosque_results_count_pill").assertTextEquals("2 nearby")
+            composeRule.onNodeWithTag("mosque_suggestion_9501")
+                .assertIsDisplayed()
+                .assert(hasText("m • Masjid Al-Noor", substring = true))
+            composeRule.onNodeWithTag("mosque_suggestion_9502")
+                .assertExists()
+                .assert(hasText("km • Jamia Masjid Bilal", substring = true))
+
+            // Tapping a suggestion in map view focuses without popping detail sheet;
+            // tapping it in list view opens the detail sheet for that exact mosque
+            composeRule.onNodeWithTag("mosque_suggestion_9502").performScrollTo().performClick()
+            composeRule.waitForIdle()
+            composeRule.onAllNodesWithTag("mosque_detail_sheet").assertCountEquals(0)
+
+            composeRule.onNodeWithTag("mosque_view_toggle_list").performClick()
+            composeRule.waitForIdle()
+            composeRule.onNodeWithTag("mosque_suggestion_9502").performScrollTo().performClick()
+            composeRule.waitForIdle()
+            composeRule.onNodeWithTag("mosque_detail_sheet").assertIsDisplayed()
+            composeRule.onAllNodesWithText("Jamia Masjid Bilal").assertCountEquals(2)
+        }
+    }
 }
+
 

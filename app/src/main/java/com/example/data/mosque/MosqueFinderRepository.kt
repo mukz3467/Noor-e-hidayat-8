@@ -17,6 +17,8 @@ object MosqueFinderRepository {
     const val CACHE_STALE_AGE_MS = 24 * 60 * 60 * 1000L // 24 hours
     const val DEDUP_WINDOW_MS = 1800L
     const val DEFAULT_PAGE_SIZE = 20
+    const val AUTO_NEARBY_INITIAL_RADIUS_METERS = 5_000
+    const val AUTO_NEARBY_EXPANDED_RADIUS_METERS = 15_000
     val RADIUS_OPTIONS_METERS = listOf(1000, 3000, 5000, 10_000)
 
     fun nextLargerRadiusMeters(currentRadiusMeters: Int): Int? =
@@ -152,10 +154,11 @@ object MosqueFinderRepository {
         context: Context,
         lat: Double,
         lon: Double,
-        radiusMeters: Int,
+        radiusMeters: Int = AUTO_NEARBY_INITIAL_RADIUS_METERS,
         label: String,
         precisionMode: LocationPrecisionMode = resolvePrecisionMode(context),
-        forceRefresh: Boolean = false
+        forceRefresh: Boolean = false,
+        autoExpandIfEmpty: Boolean = false
     ) {
         val queryKey = String.format(Locale.US, "around:%.4f:%.4f:%d", lat, lon, radiusMeters)
         val nowCheck = System.currentTimeMillis()
@@ -182,12 +185,29 @@ object MosqueFinderRepository {
 
         var completed = false
         try {
-            val liveResult = OverpassMosqueService.fetchNearbyMosquesDetailed(
+            var effectiveRadius = radiusMeters
+            var liveResult = OverpassMosqueService.fetchNearbyMosquesDetailed(
                 lat = lat,
                 lon = lon,
-                radiusMeters = radiusMeters,
+                radiusMeters = effectiveRadius,
                 preferredEndpoint = preferredEndpoint
             )
+            if (autoExpandIfEmpty &&
+                liveResult.isSuccess &&
+                liveResult.getOrNull()?.items.isNullOrEmpty() &&
+                effectiveRadius < AUTO_NEARBY_EXPANDED_RADIUS_METERS
+            ) {
+                val widenedResult = OverpassMosqueService.fetchNearbyMosquesDetailed(
+                    lat = lat,
+                    lon = lon,
+                    radiusMeters = AUTO_NEARBY_EXPANDED_RADIUS_METERS,
+                    preferredEndpoint = preferredEndpoint
+                )
+                if (widenedResult.isSuccess) {
+                    liveResult = widenedResult
+                    effectiveRadius = AUTO_NEARBY_EXPANDED_RADIUS_METERS
+                }
+            }
             completed = true
             handleOverpassOutcome(
                 context = context,
@@ -195,7 +215,7 @@ object MosqueFinderRepository {
                 queryKey = queryKey,
                 centerLat = lat,
                 centerLon = lon,
-                radiusMeters = radiusMeters,
+                radiusMeters = effectiveRadius,
                 label = label,
                 precisionMode = precisionMode
             )

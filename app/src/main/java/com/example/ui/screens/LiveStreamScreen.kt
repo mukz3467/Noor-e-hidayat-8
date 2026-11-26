@@ -31,14 +31,11 @@ import androidx.compose.material.icons.filled.CloudOff
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.filled.Verified
 import androidx.compose.material.icons.filled.WarningAmber
-import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -63,6 +60,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -80,7 +78,6 @@ import com.example.ui.components.Feature3DEmeraldBase
 import com.example.ui.components.Feature3DGoldAccent
 import com.example.ui.components.Feature3DGoldBorder
 import com.example.ui.components.Feature3DScrimCard
-import com.example.ui.components.Feature3DThumbnail
 import com.example.ui.components.InAppHlsLivePlayer
 import com.example.ui.components.InAppYouTubeLivePlayer
 import com.example.ui.components.InAppYouTubePlayer
@@ -89,7 +86,6 @@ import com.example.ui.viewmodel.LiveStreamViewModel
 
 private val LiveDeepEmeraldBg = Color(0xFF041510)
 private val LiveGlassEmerald = Color(0xCC0A2A1F)
-private val LiveGoldActionFill = Color(0xFFD9B043)
 
 @Composable
 fun LiveStreamScreen(
@@ -107,23 +103,11 @@ fun LiveStreamScreen(
 
     val selectedLocation = uiState.selectedLocation
     val selectedChannelIndex = if (selectedLocation == HarameynLocation.MAKKAH) 0 else 1
-    val channelMeta = uiState.channel
-
-    val channelTitle = if (selectedLocation == HarameynLocation.MAKKAH) {
-        AppLocalization.get("live_makkah_title", language)
-    } else {
-        AppLocalization.get("live_madinah_title", language)
-    }
 
     val activeNightArt = if (selectedLocation == HarameynLocation.MAKKAH) {
         R.drawable.img_hdr_makkah_haram_night
     } else {
         R.drawable.img_hdr_madinah_night_panorama
-    }
-    val activeDayThumbArt = if (selectedLocation == HarameynLocation.MAKKAH) {
-        R.drawable.img_hdr_makkah_kaaba_golden
-    } else {
-        R.drawable.img_hdr_madinah_green_dome_dawn
     }
 
     Scaffold(
@@ -315,357 +299,170 @@ fun LiveStreamScreen(
                         }
                     }
                     Spacer(modifier = Modifier.height(14.dp))
-                }
-
-                // 3D Honest Live Status & Automatic Fallback Card
-                Feature3DScrimCard(
-                    artworkRes = activeNightArt,
-                    contentDescription = channelTitle,
-                    shape = RoundedCornerShape(20.dp),
-                    borderAlpha = 0.6f,
-                    elevation = 6.dp,
-                    scrimStartAlpha = 0.92f,
-                    scrimMidAlpha = 0.84f,
-                    scrimEndAlpha = 0.48f,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("live_status_card")
-                ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(12.dp),
-                            modifier = Modifier.fillMaxWidth()
+                } else {
+                    // Clean 16:9 video frame placeholder while probing or when offline/unavailable
+                    Harameyn3DPlayerFrame(
+                        backdropRes = activeNightArt,
+                        testTagName = "live_status_card"
+                    ) {
+                        Box(
+                            contentAlignment = Alignment.Center,
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .background(Color.Black.copy(alpha = 0.72f))
+                                .padding(horizontal = 16.dp, vertical = 12.dp)
                         ) {
-                            Feature3DThumbnail(
-                                artworkRes = activeDayThumbArt,
-                                contentDescription = channelTitle,
-                                size = 48.dp,
-                                cornerRadius = 12.dp
-                            )
-                            Column(modifier = Modifier.weight(1f)) {
-                                Text(
-                                    text = channelTitle,
-                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                                    color = Color.White
-                                )
-                                Spacer(modifier = Modifier.height(2.dp))
-                                Row(verticalAlignment = Alignment.CenterVertically) {
-                                    Icon(
-                                        imageVector = Icons.Default.Verified,
-                                        contentDescription = null,
-                                        tint = Feature3DGoldAccent,
-                                        modifier = Modifier.size(14.dp)
-                                    )
-                                    Spacer(modifier = Modifier.width(5.dp))
-                                    Text(
-                                        text = "${channelMeta.localizedName(language)} (${channelMeta.handle})",
-                                        style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Medium),
-                                        color = Feature3DGoldAccent
-                                    )
-                                }
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.height(12.dp))
-
-                        // Honest Connection Phase Banner
-                        val activeSourceLabel = uiState.activeSource?.config?.localizedLabel(language)
-                            ?: uiState.sourceAttempts.getOrNull(uiState.activeSourceIndex)?.source?.localizedLabel(language)
-                            ?: channelMeta.localizedName(language)
-
-                        when (uiState.phase) {
-                            LiveConnectionPhase.CONNECTING -> {
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = Color(0xAA08261B),
-                                    border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.4f)),
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("live_phase_connecting_banner")
-                                ) {
-                                    Row(
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        modifier = Modifier.padding(12.dp)
+                            when (uiState.phase) {
+                                LiveConnectionPhase.CONNECTING,
+                                LiveConnectionPhase.RECONNECTING -> {
+                                    val phaseText = if (uiState.phase == LiveConnectionPhase.RECONNECTING) {
+                                        AppLocalization.get("live_phase_reconnecting", language)
+                                    } else {
+                                        AppLocalization.get("live_phase_connecting", language)
+                                    }
+                                    Column(
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                        verticalArrangement = Arrangement.Center,
+                                        modifier = Modifier.testTag(
+                                            if (uiState.phase == LiveConnectionPhase.RECONNECTING) {
+                                                "live_phase_reconnecting_banner"
+                                            } else {
+                                                "live_phase_connecting_banner"
+                                            }
+                                        )
                                     ) {
                                         CircularProgressIndicator(
                                             color = Feature3DGoldAccent,
-                                            modifier = Modifier.size(20.dp),
-                                            strokeWidth = 2.5.dp
+                                            strokeWidth = 2.5.dp,
+                                            modifier = Modifier.size(32.dp)
                                         )
-                                        Spacer(modifier = Modifier.width(12.dp))
-                                        Column(modifier = Modifier.weight(1f)) {
-                                            Text(
-                                                text = AppLocalization.get("live_phase_connecting", language),
-                                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                                color = Feature3DGoldAccent
-                                            )
-                                            Text(
-                                                text = activeSourceLabel,
-                                                style = MaterialTheme.typography.bodySmall,
-                                                color = Color.White.copy(alpha = 0.85f),
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
-                                            )
-                                        }
-                                    }
-                                }
-                            }
-                            LiveConnectionPhase.RECONNECTING -> {
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = Color(0xBB2C240B),
-                                    border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.65f)),
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("live_phase_reconnecting_banner")
-                                ) {
-                                    Row(
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        modifier = Modifier.padding(12.dp)
-                                    ) {
-                                        CircularProgressIndicator(
-                                            color = Feature3DGoldAccent,
-                                            modifier = Modifier.size(20.dp),
-                                            strokeWidth = 2.5.dp
+                                        Spacer(modifier = Modifier.height(10.dp))
+                                        Text(
+                                            text = phaseText,
+                                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                                            color = Color.White.copy(alpha = 0.92f),
+                                            textAlign = TextAlign.Center,
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis
                                         )
-                                        Spacer(modifier = Modifier.width(12.dp))
-                                        Column(modifier = Modifier.weight(1f)) {
-                                            Text(
-                                                text = AppLocalization.get("live_phase_reconnecting", language),
-                                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                                color = Feature3DGoldAccent
-                                            )
-                                            Text(
-                                                text = activeSourceLabel,
-                                                style = MaterialTheme.typography.bodySmall,
-                                                color = Color.White.copy(alpha = 0.88f),
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
-                                            )
-                                        }
                                     }
                                 }
-                            }
-                            LiveConnectionPhase.LIVE -> {
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = Color(0xCC0D3F2C),
-                                    border = BorderStroke(1.2.dp, Feature3DGoldBorder.copy(alpha = 0.78f)),
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("live_phase_confirmed_banner")
-                                ) {
-                                    Column(modifier = Modifier.padding(12.dp)) {
-                                        Row(verticalAlignment = Alignment.CenterVertically) {
-                                            Box(
-                                                modifier = Modifier
-                                                    .size(10.dp)
-                                                    .clip(CircleShape)
-                                                    .background(Color(0xFFEF4444))
-                                                    .border(1.dp, Color.White.copy(alpha = 0.8f), CircleShape)
-                                            )
-                                            Spacer(modifier = Modifier.width(8.dp))
-                                            Text(
-                                                text = "${AppLocalization.get("live_badge_confirmed", language)} • $activeSourceLabel",
-                                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                                color = Color.White,
-                                                maxLines = 2,
-                                                overflow = TextOverflow.Ellipsis
-                                            )
-                                        }
-                                        if (uiState.isFallbackActive) {
-                                            Spacer(modifier = Modifier.height(4.dp))
-                                            Text(
-                                                text = AppLocalization.get("live_fallback_relay_note", language),
-                                                style = MaterialTheme.typography.bodySmall,
-                                                color = Feature3DGoldAccent.copy(alpha = 0.92f)
-                                            )
-                                        }
-                                    }
-                                }
-                            }
-                            LiveConnectionPhase.OFFLINE -> {
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = Color(0xCC4A1616),
-                                    border = BorderStroke(1.dp, Color(0xFFFCA5A5).copy(alpha = 0.5f)),
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("live_phase_offline_banner")
-                                ) {
-                                    Row(
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        modifier = Modifier.padding(12.dp)
+                                LiveConnectionPhase.OFFLINE -> {
+                                    Column(
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                        verticalArrangement = Arrangement.Center,
+                                        modifier = Modifier.testTag("live_phase_offline_banner")
                                     ) {
                                         Icon(
                                             imageVector = Icons.Default.CloudOff,
                                             contentDescription = null,
-                                            tint = Color(0xFFFECACA)
+                                            tint = Color(0xFFFECACA),
+                                            modifier = Modifier.size(28.dp)
                                         )
-                                        Spacer(modifier = Modifier.width(10.dp))
+                                        Spacer(modifier = Modifier.height(8.dp))
                                         Text(
                                             text = AppLocalization.get("live_status_offline", language),
                                             style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                                            color = Color.White
+                                            color = Color.White,
+                                            textAlign = TextAlign.Center
                                         )
-                                    }
-                                }
-                            }
-                            LiveConnectionPhase.SOURCE_UNAVAILABLE -> {
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = Color(0xCC4A1616),
-                                    border = BorderStroke(1.dp, Color(0xFFFCA5A5).copy(alpha = 0.55f)),
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("live_phase_unavailable_banner")
-                                ) {
-                                    Column(modifier = Modifier.padding(12.dp)) {
-                                        Row(verticalAlignment = Alignment.CenterVertically) {
-                                            Icon(
-                                                imageVector = Icons.Default.WarningAmber,
-                                                contentDescription = null,
-                                                tint = Feature3DGoldAccent
-                                            )
-                                            Spacer(modifier = Modifier.width(8.dp))
+                                        Spacer(modifier = Modifier.height(10.dp))
+                                        OutlinedButton(
+                                            onClick = { viewModel.retryAllSources() },
+                                            shape = RoundedCornerShape(10.dp),
+                                            colors = ButtonDefaults.outlinedButtonColors(
+                                                containerColor = Color(0x88062218),
+                                                contentColor = Feature3DGoldAccent
+                                            ),
+                                            border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.7f)),
+                                            modifier = Modifier
+                                                .sizeIn(minHeight = 48.dp)
+                                                .testTag("live_retry_btn")
+                                        ) {
+                                            Icon(Icons.Default.Refresh, contentDescription = null, modifier = Modifier.size(16.dp))
+                                            Spacer(modifier = Modifier.width(6.dp))
                                             Text(
-                                                text = AppLocalization.get("live_phase_source_unavailable", language),
-                                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                                                color = Color.White
+                                                text = AppLocalization.get("retry", language),
+                                                maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis
                                             )
                                         }
-                                        Spacer(modifier = Modifier.height(6.dp))
-                                        Text(
-                                            text = AppLocalization.get("live_source_unavailable_desc", language),
-                                            style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
-                                            color = Color.White.copy(alpha = 0.88f)
-                                        )
                                     }
                                 }
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.height(14.dp))
-
-                        // Primary Metallic Gold Retry + Official YouTube Channel Actions
-                        Row(
-                            horizontalArrangement = Arrangement.spacedBy(10.dp),
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Button(
-                                onClick = { viewModel.retryAllSources() },
-                                shape = RoundedCornerShape(12.dp),
-                                colors = ButtonDefaults.buttonColors(
-                                    containerColor = LiveGoldActionFill,
-                                    contentColor = Feature3DEmeraldBase
-                                ),
-                                elevation = ButtonDefaults.buttonElevation(defaultElevation = 4.dp),
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .sizeIn(minHeight = 48.dp)
-                                    .testTag("live_retry_btn")
-                            ) {
-                                Icon(Icons.Default.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
-                                Spacer(modifier = Modifier.width(6.dp))
-                                Text(
-                                    text = AppLocalization.get("retry", language),
-                                    fontWeight = FontWeight.Bold
-                                )
-                            }
-
-                            OutlinedButton(
-                                onClick = {
-                                    openExternalUrl(context, channelMeta.officialChannelUrl)
-                                },
-                                shape = RoundedCornerShape(12.dp),
-                                colors = ButtonDefaults.outlinedButtonColors(
-                                    containerColor = Color(0x88062218),
-                                    contentColor = Feature3DGoldAccent
-                                ),
-                                border = BorderStroke(1.2.dp, Feature3DGoldBorder.copy(alpha = 0.7f)),
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .sizeIn(minHeight = 48.dp)
-                                    .testTag("live_open_official_channel_btn")
-                            ) {
-                                Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null, modifier = Modifier.size(18.dp))
-                                Spacer(modifier = Modifier.width(6.dp))
-                                Text(
-                                    text = AppLocalization.get("live_open_official_channel", language),
-                                    fontWeight = FontWeight.SemiBold,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
-                                )
-                            }
-                        }
-
-                        // External Browser Fallback links when all embedded sources fail
-                        if (uiState.phase == LiveConnectionPhase.SOURCE_UNAVAILABLE) {
-                            Spacer(modifier = Modifier.height(8.dp))
-                            Row(
-                                horizontalArrangement = Arrangement.spacedBy(10.dp),
-                                modifier = Modifier.fillMaxWidth()
-                            ) {
-                                OutlinedButton(
-                                    onClick = {
-                                        openExternalUrl(context, HarameynLiveSources.QURAN_HAYAT_PAGE_URL)
-                                    },
-                                    shape = RoundedCornerShape(12.dp),
-                                    colors = ButtonDefaults.outlinedButtonColors(
-                                        containerColor = Color(0x88062218),
-                                        contentColor = Color.White
-                                    ),
-                                    border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.6f)),
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .sizeIn(minHeight = 48.dp)
-                                        .testTag("live_open_quranhayat_btn")
-                                ) {
-                                    Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null, modifier = Modifier.size(16.dp))
-                                    Spacer(modifier = Modifier.width(4.dp))
-                                    Text(
-                                        text = AppLocalization.get("live_open_quranhayat", language),
-                                        maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis
-                                    )
+                                LiveConnectionPhase.SOURCE_UNAVAILABLE -> {
+                                    Column(
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                        verticalArrangement = Arrangement.Center,
+                                        modifier = Modifier.testTag("live_phase_unavailable_banner")
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Default.WarningAmber,
+                                            contentDescription = null,
+                                            tint = Feature3DGoldAccent,
+                                            modifier = Modifier.size(26.dp)
+                                        )
+                                        Spacer(modifier = Modifier.height(6.dp))
+                                        Text(
+                                            text = AppLocalization.get("live_phase_source_unavailable", language),
+                                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = Color.White,
+                                            textAlign = TextAlign.Center,
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis
+                                        )
+                                        Spacer(modifier = Modifier.height(10.dp))
+                                        Row(
+                                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                            verticalAlignment = Alignment.CenterVertically
+                                        ) {
+                                            OutlinedButton(
+                                                onClick = { openExternalUrl(context, HarameynLiveSources.QURAN_HAYAT_PAGE_URL) },
+                                                shape = RoundedCornerShape(10.dp),
+                                                colors = ButtonDefaults.outlinedButtonColors(
+                                                    containerColor = Color(0x88062218),
+                                                    contentColor = Color.White
+                                                ),
+                                                border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.6f)),
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .sizeIn(minHeight = 48.dp)
+                                                    .testTag("live_open_quranhayat_btn")
+                                            ) {
+                                                Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null, modifier = Modifier.size(14.dp))
+                                                Spacer(modifier = Modifier.width(4.dp))
+                                                Text(
+                                                    text = AppLocalization.get("live_open_quranhayat", language),
+                                                    maxLines = 1,
+                                                    overflow = TextOverflow.Ellipsis
+                                                )
+                                            }
+                                            OutlinedButton(
+                                                onClick = { openExternalUrl(context, HarameynLiveSources.HARAMAIN_VOICE_PAGE_URL) },
+                                                shape = RoundedCornerShape(10.dp),
+                                                colors = ButtonDefaults.outlinedButtonColors(
+                                                    containerColor = Color(0x88062218),
+                                                    contentColor = Color.White
+                                                ),
+                                                border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.6f)),
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .sizeIn(minHeight = 48.dp)
+                                                    .testTag("live_open_haramainvoice_btn")
+                                            ) {
+                                                Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null, modifier = Modifier.size(14.dp))
+                                                Spacer(modifier = Modifier.width(4.dp))
+                                                Text(
+                                                    text = AppLocalization.get("live_open_haramainvoice", language),
+                                                    maxLines = 1,
+                                                    overflow = TextOverflow.Ellipsis
+                                                )
+                                            }
+                                        }
+                                    }
                                 }
-                                OutlinedButton(
-                                    onClick = {
-                                        openExternalUrl(context, HarameynLiveSources.HARAMAIN_VOICE_PAGE_URL)
-                                    },
-                                    shape = RoundedCornerShape(12.dp),
-                                    colors = ButtonDefaults.outlinedButtonColors(
-                                        containerColor = Color(0x88062218),
-                                        contentColor = Color.White
-                                    ),
-                                    border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.6f)),
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .sizeIn(minHeight = 48.dp)
-                                        .testTag("live_open_haramainvoice_btn")
-                                ) {
-                                    Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null, modifier = Modifier.size(16.dp))
-                                    Spacer(modifier = Modifier.width(4.dp))
-                                    Text(
-                                        text = AppLocalization.get("live_open_haramainvoice", language),
-                                        maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis
-                                    )
-                                }
+                                LiveConnectionPhase.LIVE -> Unit
                             }
                         }
-
-                        HorizontalDivider(
-                            color = Feature3DGoldBorder.copy(alpha = 0.28f),
-                            modifier = Modifier.padding(vertical = 12.dp)
-                        )
-
-                        Text(
-                            text = AppLocalization.get("live_policy_footer", language),
-                            style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
-                            color = Color.White.copy(alpha = 0.78f)
-                        )
                     }
                 }
 
