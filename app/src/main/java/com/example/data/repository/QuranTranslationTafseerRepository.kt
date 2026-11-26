@@ -1,5 +1,6 @@
 package com.example.data.repository
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.content.SharedPreferences
 import com.example.data.db.AsbabAlNuzulEntity
@@ -846,6 +847,7 @@ class QuranTranslationTafseerRepository private constructor(
     // Historical & Hadith verification helpers live in QuranTafseerRepository for single-source consistency.
 
     companion object {
+        @SuppressLint("StaticFieldLeak")
         @Volatile
         private var INSTANCE: QuranTranslationTafseerRepository? = null
 

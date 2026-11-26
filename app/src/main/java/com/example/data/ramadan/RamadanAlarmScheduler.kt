@@ -544,11 +544,7 @@ object RamadanAlarmScheduler {
     ): Boolean {
         if (allowExact) {
             try {
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                    am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAtMillis, pi)
-                } else {
-                    am.setExact(AlarmManager.RTC_WAKEUP, triggerAtMillis, pi)
-                }
+                am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAtMillis, pi)
                 return true
             } catch (_: SecurityException) {
                 // Fall back gracefully

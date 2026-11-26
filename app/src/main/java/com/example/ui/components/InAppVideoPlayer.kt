@@ -743,7 +743,7 @@ fun InAppYouTubePlayer(
                                     useWideViewPort = true
                                     mediaPlaybackRequiresUserGesture = !effectiveAutoplay
                                     cacheMode = WebSettings.LOAD_DEFAULT
-                                    allowContentAccess = true
+                                    allowContentAccess = false
                                     allowFileAccess = false
                                     setSupportMultipleWindows(false)
                                     javaScriptCanOpenWindowsAutomatically = false
@@ -751,9 +751,7 @@ fun InAppYouTubePlayer(
                                     builtInZoomControls = false
                                     displayZoomControls = false
                                     mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
-                                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                                        offscreenPreRaster = false
-                                    }
+                                    offscreenPreRaster = false
                                 }
 
                                 addJavascriptInterface(
@@ -954,9 +952,12 @@ fun InAppYouTubePlayer(
                                         view: WebView?,
                                         request: WebResourceRequest?
                                     ): Boolean {
-                                        val targetUri = request?.url ?: return false
+                                        val targetUri = request?.url ?: return true
+                                        val scheme = targetUri.scheme?.lowercase()
+                                        if (scheme != "https") return true
+                                        val host = targetUri.host?.lowercase().orEmpty()
                                         val urlStr = targetUri.toString()
-                                        if (urlStr.contains("accounts.google.com") || urlStr.contains("ServiceLogin")) {
+                                        if (host == "accounts.google.com" || urlStr.contains("ServiceLogin")) {
                                             try {
                                                 ctx.startActivity(
                                                     Intent(
@@ -968,9 +969,22 @@ fun InAppYouTubePlayer(
                                             }
                                             return true
                                         }
-                                        if (urlStr.contains("/watch") ||
-                                            urlStr.contains("youtu.be/") ||
-                                            urlStr.contains("support.google.com")
+                                        val isTrustedHost = host == "youtube.com" ||
+                                            host.endsWith(".youtube.com") ||
+                                            host == "youtube-nocookie.com" ||
+                                            host.endsWith(".youtube-nocookie.com") ||
+                                            host == "youtu.be" ||
+                                            host == "googlevideo.com" ||
+                                            host.endsWith(".googlevideo.com") ||
+                                            host == "ytimg.com" ||
+                                            host.endsWith(".ytimg.com") ||
+                                            host == "google.com" ||
+                                            host.endsWith(".google.com") ||
+                                            host == "gstatic.com" ||
+                                            host.endsWith(".gstatic.com")
+                                        if (isTrustedHost && (urlStr.contains("/watch") ||
+                                            host == "youtu.be" ||
+                                            host == "support.google.com")
                                         ) {
                                             try {
                                                 ctx.startActivity(Intent(Intent.ACTION_VIEW, targetUri))
@@ -978,7 +992,7 @@ fun InAppYouTubePlayer(
                                             }
                                             return true
                                         }
-                                        return false
+                                        return !isTrustedHost
                                     }
 
                                     override fun onReceivedError(

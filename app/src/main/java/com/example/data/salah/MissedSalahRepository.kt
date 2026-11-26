@@ -232,7 +232,7 @@ object MissedSalahRepository {
         collectorJob = null
         val appCtx = context.applicationContext
         MissedSalahDatabase.getInstance(appCtx).missedSalahDao().deleteAllEntries()
-        appCtx.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE).edit().clear().commit()
+        appCtx.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE).edit().clear().apply()
         File(appCtx.filesDir, BACKUP_DIR_NAME).deleteRecursively()
         _state.value = MissedSalahTrackerState(todayDateKey = todayIsoDateKey())
     }

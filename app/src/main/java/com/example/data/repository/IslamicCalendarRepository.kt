@@ -366,7 +366,7 @@ object IslamicCalendarRepository {
         manualOffsetDays: Int = _manualAdjustmentDays.value,
         convention: HijriCalendarConvention = _calendarConvention.value
     ): HijriDate {
-        if (convention == HijriCalendarConvention.UMM_AL_QURA && Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+        if (convention == HijriCalendarConvention.UMM_AL_QURA) {
             try {
                 val icuTz = android.icu.util.TimeZone.getTimeZone(calendar.timeZone.id)
                 val icuCal = android.icu.util.IslamicCalendar(icuTz)

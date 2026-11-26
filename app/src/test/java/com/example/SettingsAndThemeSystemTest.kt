@@ -1,7 +1,9 @@
 package com.example
 
 import android.app.Application
+import android.content.ClipboardManager
 import android.content.Context
+import android.content.Intent
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.test.*
@@ -30,11 +32,12 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows
 import org.robolectric.annotation.Config
 import java.io.File
 
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [36])
+@Config(sdk = [34])
 class SettingsAndThemeSystemTest {
 
     @get:Rule
@@ -357,7 +360,7 @@ class SettingsAndThemeSystemTest {
     }
 
     @Test
-    @Config(sdk = [36], qualifiers = "w320dp-h560dp")
+    @Config(sdk = [34], qualifiers = "w320dp-h560dp")
     fun settingsAndHomeScreen_renderCleanlyOnSmallDisplayWithoutClipping() {
         composeRule.setContent {
             NooreHidayatTheme(settings = AppSettingsState(language = AppLanguage.URDU, theme = AppTheme.ROYAL_TEAL)) {
@@ -372,7 +375,48 @@ class SettingsAndThemeSystemTest {
         }
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("settings_search_input").assertIsDisplayed()
+        composeRule.onNodeWithTag("settings_share_app_card").assertExists()
         composeRule.onNodeWithTag("lang_option_ur").assertExists()
         composeRule.onNodeWithTag("settings_section_appearance").assertDoesNotExist()
+    }
+
+    @Test
+    fun settingsScreen_shareAppCard_copiesLinkAndLaunchesShareIntent() {
+        composeRule.setContent {
+            NooreHidayatTheme(settings = AppSettingsState(language = AppLanguage.ENGLISH, theme = AppTheme.EMERALD_GOLD)) {
+                SettingsScreen(
+                    currentLanguage = AppLanguage.ENGLISH,
+                    currentTheme = AppTheme.EMERALD_GOLD,
+                    onLanguageSelected = {},
+                    onThemeSelected = {},
+                    onBack = {}
+                )
+            }
+        }
+        composeRule.waitForIdle()
+
+        val expectedUrl = "https://play.google.com/store/apps/details?id=${appContext.packageName}"
+
+        composeRule.onNodeWithTag("settings_share_app_card").assertIsDisplayed()
+        composeRule.onNodeWithTag("settings_copy_link_btn").performScrollTo().performClick()
+        composeRule.waitForIdle()
+
+        val cm = appContext.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+        val copied = cm.primaryClip?.getItemAt(0)?.text?.toString()
+        assertEquals(expectedUrl, copied)
+
+        composeRule.onNodeWithTag("settings_share_app_btn").performScrollTo().performClick()
+        composeRule.waitForIdle()
+
+        val startedIntent = Shadows.shadowOf(appContext).nextStartedActivity
+        assertNotNull("Expected share chooser intent to be launched", startedIntent)
+        assertEquals(Intent.ACTION_CHOOSER, startedIntent.action)
+        @Suppress("DEPRECATION")
+        val targetIntent = startedIntent.getParcelableExtra<Intent>(Intent.EXTRA_INTENT)
+        assertNotNull(targetIntent)
+        assertEquals(Intent.ACTION_SEND, targetIntent?.action)
+        assertEquals("text/plain", targetIntent?.type)
+        val sharedText = targetIntent?.getStringExtra(Intent.EXTRA_TEXT).orEmpty()
+        assertTrue("Shared text must include app link", sharedText.contains(expectedUrl))
     }
 }

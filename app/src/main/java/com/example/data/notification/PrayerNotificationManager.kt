@@ -177,7 +177,6 @@ object PrayerNotificationManager {
     fun canUseExactAlarms(context: Context): Boolean = canScheduleExactAlarms(context)
 
     fun isIgnoringBatteryOptimizations(context: Context): Boolean {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return true
         val pm = context.getSystemService(Context.POWER_SERVICE) as? PowerManager ?: return true
         return pm.isIgnoringBatteryOptimizations(context.packageName)
     }
@@ -207,16 +206,14 @@ object PrayerNotificationManager {
     fun requestExactAlarmPermission(context: Context) = openExactAlarmSettings(context)
 
     fun openBatteryOptimizationSettings(context: Context) {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            try {
-                context.startActivity(
-                    Intent(
-                        Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS
-                    ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                )
-                return
-            } catch (_: Exception) { }
-        }
+        try {
+            context.startActivity(
+                Intent(
+                    Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS
+                ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            )
+            return
+        } catch (_: Exception) { }
         openExactAlarmSettings(context)
     }
 
@@ -427,12 +424,7 @@ object PrayerNotificationManager {
     ): Boolean {
         if (allowExact) {
             try {
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                    am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAt, pi)
-                } else {
-                    @Suppress("DEPRECATION")
-                    am.setExact(AlarmManager.RTC_WAKEUP, triggerAt, pi)
-                }
+                am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAt, pi)
                 return true
             } catch (_: SecurityException) {
                 // Fall back to inexact alarm cleanly
@@ -489,8 +481,8 @@ object PrayerNotificationManager {
     }
 
     private fun saveScheduledCodes(context: Context, codes: List<Int>) {
-        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-        prefs.edit().putString(KEY_SCHEDULED_CODES, codes.joinToString(",")).commit()
+        val prefs = context.applicationContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        prefs.edit().putString(KEY_SCHEDULED_CODES, codes.joinToString(",")).apply()
     }
 
     private fun isPrayerEnabled(key: String, s: PrayerNotificationSettings): Boolean = when (key.lowercase()) {

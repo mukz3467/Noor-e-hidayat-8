@@ -174,12 +174,7 @@ class AzanPlaybackService : Service() {
             reason = if (resetActiveEvent) "stopped" else "completed"
         )
         QuranAudioManager.stopMedia()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-            runCatching { stopForeground(STOP_FOREGROUND_REMOVE) }
-        } else {
-            @Suppress("DEPRECATION")
-            runCatching { stopForeground(true) }
-        }
+        runCatching { stopForeground(STOP_FOREGROUND_REMOVE) }
         stopSelf()
     }
 

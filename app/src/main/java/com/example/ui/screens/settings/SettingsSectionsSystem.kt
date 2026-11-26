@@ -437,7 +437,7 @@ internal fun NotificationsRemindersSectionContent(
                 FilterChip(
                     selected = selected,
                     onClick = { prefsRepo.setDailyQuranReminder(true, hr, 0) },
-                    label = { Text(String.format("%02d:00", hr)) },
+                    label = { Text(String.format(java.util.Locale.US, "%02d:00", hr)) },
                     colors = settings3DChipColors(),
                     border = settings3DChipBorder(selected)
                 )

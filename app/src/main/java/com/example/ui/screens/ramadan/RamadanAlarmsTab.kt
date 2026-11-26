@@ -37,6 +37,7 @@ import com.example.data.ramadan.RamadanRepository
 import com.example.localization.AppLocalization
 import com.example.ui.components.Feature3DBannerStrip
 import com.example.ui.components.noorSelectableChipColors
+import java.util.Locale
 
 @Composable
 fun RamadanAlarmsTab(
@@ -375,7 +376,7 @@ fun RamadanAlarmsTab(
                         horizontalArrangement = Arrangement.SpaceBetween,
                         modifier = Modifier.fillMaxWidth()
                     ) {
-                        Text("${AppLocalization.get("ram_taraweeh_reminder", language)} (${String.format("%02d:%02d", night.taraweehHour, night.taraweehMinute)})")
+                        Text("${AppLocalization.get("ram_taraweeh_reminder", language)} (${String.format(Locale.US, "%02d:%02d", night.taraweehHour, night.taraweehMinute)})")
                         Switch(
                             checked = night.taraweehReminderEnabled,
                             onCheckedChange = { updateNight(night.copy(taraweehReminderEnabled = it)) },

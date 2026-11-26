@@ -1,9 +1,14 @@
 package com.example.ui.screens
 
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.Intent
 import android.widget.Toast
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -23,8 +28,10 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.delay
 import com.example.R
 import com.example.data.location.AppLocationManager
 import com.example.data.model.AppLanguage
@@ -318,6 +325,20 @@ fun SettingsScreen(
                         .fillMaxWidth()
                         .testTag("settings_search_input")
                 )
+
+                val showShareCard = remember(trimmedQuery) {
+                    trimmedQuery.isBlank() || listOf(
+                        "share", "link", "copy", "invite", "friend", "app",
+                        "شیئر", "لنک", "کاپی", "مشاركة", "رابط", "نسخ", "शेयर", "लिंक", "कॉपी"
+                    ).any { it.contains(trimmedQuery, ignoreCase = true) || trimmedQuery.contains(it, ignoreCase = true) }
+                }
+
+                if (showShareCard) {
+                    ShareApp3DSettingsCard(
+                        language = currentLanguage,
+                        context = context
+                    )
+                }
 
                 filteredSections.forEach { meta ->
                     key(meta.id) {
@@ -739,3 +760,219 @@ fun SettingsScreen(
         )
     }
 }
+
+@Composable
+private fun ShareApp3DSettingsCard(
+    language: AppLanguage,
+    context: Context
+) {
+    val appShareUrl = remember(context) {
+        "https://play.google.com/store/apps/details?id=${context.packageName}"
+    }
+    var linkCopied by remember { mutableStateOf(false) }
+
+    LaunchedEffect(linkCopied) {
+        if (linkCopied) {
+            delay(2500L)
+            linkCopied = false
+        }
+    }
+
+    val copyAppLink: () -> Unit = {
+        val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+        cm?.setPrimaryClip(ClipData.newPlainText("Noor-e-Hidayat", appShareUrl))
+        linkCopied = true
+        Toast.makeText(
+            context,
+            loc(
+                language,
+                "App link copied to clipboard",
+                "ایپ کا لنک کاپی ہو گیا",
+                "تم نسخ رابط التطبيق",
+                "ऐप का लिंक कॉपी हो गया"
+            ),
+            Toast.LENGTH_SHORT
+        ).show()
+    }
+
+    val shareAppLink: () -> Unit = {
+        val shareText = loc(
+            language,
+            "Download Noor-e-Hidayat — Quran, Prayer Times, Qibla, Live Makkah & Madinah, Mosque Finder and more:\n$appShareUrl",
+            "نورِ ہدایت ایپ ڈاؤن لوڈ کریں — قرآن، اوقاتِ نماز، قبلہ، لائیو مکہ و مدینہ، مسجد فائنڈر اور مزید:\n$appShareUrl",
+            "حمّل تطبيق نور الهداية — القرآن الكريم، مواقيت الصلاة، القبلة، البث المباشر لمكة والمدينة والمزيد:\n$appShareUrl",
+            "नूर-ए-हिदायत ऐप डाउनलोड करें — क़ुरआन, नमाज़ के समय, क़िबला, लाइव मक्का व मदीना और बहुत कुछ:\n$appShareUrl"
+        )
+        val sendIntent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(
+                Intent.EXTRA_SUBJECT,
+                loc(language, "Noor-e-Hidayat App", "نورِ ہدایت ایپ", "تطبيق نور الهداية", "नूर-ए-हिदायत ऐप")
+            )
+            putExtra(Intent.EXTRA_TEXT, shareText)
+        }
+        val chooser = Intent.createChooser(
+            sendIntent,
+            loc(language, "Share Noor-e-Hidayat", "نورِ ہدایت شیئر کریں", "مشاركة نور الهداية", "नूर-ए-हिदायत शेयर करें")
+        ).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        runCatching { context.startActivity(chooser) }
+    }
+
+    Feature3DScrimCard(
+        artworkRes = R.drawable.img_settings_share_3d,
+        contentDescription = loc(language, "Share App", "ایپ شیئر کریں", "مشاركة التطبيق", "ऐप शेयर करें"),
+        shape = RoundedCornerShape(18.dp),
+        borderAlpha = 0.65f,
+        elevation = 5.dp,
+        scrimStartAlpha = 0.92f,
+        scrimMidAlpha = 0.72f,
+        scrimEndAlpha = 0.16f,
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("settings_share_app_card")
+    ) {
+        Column(
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 14.dp, vertical = 14.dp)
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Feature3DThumbnail(
+                    artworkRes = R.drawable.img_settings_share_3d,
+                    contentDescription = null,
+                    size = 54.dp,
+                    cornerRadius = 14.dp
+                )
+                Spacer(modifier = Modifier.width(12.dp))
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = loc(
+                            language,
+                            "Share Noor-e-Hidayat",
+                            "نورِ ہدایت ایپ شیئر کریں",
+                            "مشاركة تطبيق نور الهداية",
+                            "नूर-ए-हिदायत ऐप शेयर करें"
+                        ),
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        color = Color.White,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = loc(
+                            language,
+                            "Share with family & friends as Sadaqah Jariyah",
+                            "اپنے پیاروں کے ساتھ لنک شیئر کریں اور صدقہ جاریہ کمائیں",
+                            "شارك الرابط مع أهلك وأصدقائك واكسب صدقة جارية",
+                            "परिवार व दोस्तों के साथ लिंक शेयर करें और सदक़ा-ए-जारिया कमाएँ"
+                        ),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Feature3DGoldAccent.copy(alpha = 0.92f),
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+
+            Surface(
+                shape = RoundedCornerShape(12.dp),
+                color = Settings3DSurfaceDeep.copy(alpha = 0.75f),
+                border = BorderStroke(0.9.dp, Feature3DGoldBorder.copy(alpha = 0.42f)),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable(onClick = copyAppLink)
+                    .testTag("settings_share_link_preview")
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Link,
+                        contentDescription = null,
+                        tint = Feature3DGoldAccent,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Text(
+                        text = appShareUrl,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = Settings3DTextSecondary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+            }
+
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                OutlinedButton(
+                    onClick = copyAppLink,
+                    colors = settings3DOutlinedButtonColors(),
+                    border = BorderStroke(1.dp, Feature3DGoldBorder.copy(alpha = 0.72f)),
+                    shape = RoundedCornerShape(13.dp),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 48.dp)
+                        .testTag("settings_copy_link_btn")
+                ) {
+                    Icon(
+                        imageVector = if (linkCopied) Icons.Default.Check else Icons.Default.ContentCopy,
+                        contentDescription = null,
+                        modifier = Modifier.size(17.dp)
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        text = if (linkCopied) {
+                            loc(language, "Copied!", "کاپی ہو گیا!", "تم النسخ!", "कॉपी हो गया!")
+                        } else {
+                            loc(language, "Copy Link", "لنک کاپی کریں", "نسخ الرابط", "लिंक कॉपी करें")
+                        },
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+
+                Button(
+                    onClick = shareAppLink,
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Feature3DGoldBorder,
+                        contentColor = Feature3DEmeraldBase
+                    ),
+                    shape = RoundedCornerShape(13.dp),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 48.dp)
+                        .testTag("settings_share_app_btn")
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Share,
+                        contentDescription = null,
+                        modifier = Modifier.size(17.dp)
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        text = loc(language, "Share App", "ایپ شیئر کریں", "مشاركة التطبيق", "ऐप शेयर करें"),
+                        fontWeight = FontWeight.Bold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+        }
+    }
+}
+

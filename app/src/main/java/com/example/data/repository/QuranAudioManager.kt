@@ -65,14 +65,17 @@ object QuranAudioManager {
     private var isPausedState: Boolean = false
 
     // Shared HTTP data source factory so connection config is reused instead of rebuilt per track
-    @OptIn(UnstableApi::class)
     private val sharedHttpFactory: DefaultHttpDataSource.Factory by lazy {
+        createSharedHttpFactory()
+    }
+
+    @OptIn(UnstableApi::class)
+    private fun createSharedHttpFactory(): DefaultHttpDataSource.Factory =
         DefaultHttpDataSource.Factory()
             .setConnectTimeoutMs(12_000)
             .setReadTimeoutMs(25_000)
             .setAllowCrossProtocolRedirects(true)
             .setUserAgent("NoorEHidayatAndroid/1.0 (ExoPlayer)")
-    }
 
     // Reactive Compose state for UI observers
     val isAudioPlaying = mutableStateOf(false)
@@ -182,14 +185,9 @@ object QuranAudioManager {
     private fun speakDirectly(context: Context, text: String, transliteration: String) {
         val appCtx = context.applicationContext
         try {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-                val params = Bundle()
-                params.putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, 1.0f)
-                tts?.speak(text, TextToSpeech.QUEUE_FLUSH, params, "quran_word_$text")
-            } else {
-                @Suppress("DEPRECATION")
-                tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null)
-            }
+            val params = Bundle()
+            params.putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, 1.0f)
+            tts?.speak(text, TextToSpeech.QUEUE_FLUSH, params, "quran_word_$text")
             playTone()
             showToastSafely(appCtx, "🔊 $text ($transliteration)")
         } catch (_: Exception) {

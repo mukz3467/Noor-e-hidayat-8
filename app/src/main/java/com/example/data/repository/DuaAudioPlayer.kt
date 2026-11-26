@@ -1,5 +1,6 @@
 package com.example.data.repository
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.net.Uri
 import android.os.Build
@@ -90,6 +91,7 @@ object DuaAudioPlayer {
     private val _cachedTrackCount = MutableStateFlow(0)
     val cachedTrackCount: StateFlow<Int> = _cachedTrackCount.asStateFlow()
 
+    @SuppressLint("StaticFieldLeak")
     private var activeContext: Context? = null
     private var activeSources: List<String> = emptyList()
     private var isPaused: Boolean = false

@@ -1341,7 +1341,7 @@ object PodcastLibraryRepository {
         context?.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             ?.edit()
             ?.clear()
-            ?.commit()
+            ?.apply()
         if (context != null) {
             runCatching { File(context.filesDir, ARCHIVE_DIR_NAME).deleteRecursively() }
         }

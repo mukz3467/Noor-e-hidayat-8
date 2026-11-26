@@ -8,6 +8,7 @@ import com.example.data.repository.PodcastLanguageSection
 import com.example.data.repository.PodcastTopicFilter
 import com.example.data.repository.VerifiedIslamicChannel
 import org.json.JSONObject
+import java.util.Locale
 
 enum class ChannelVerificationStatus(val wireValue: String) {
     VERIFIED("VERIFIED"),
@@ -157,9 +158,9 @@ object LectureDurationConfig {
         val minutes = (durationSeconds % 3600) / 60
         val seconds = durationSeconds % 60
         return if (hours > 0) {
-            String.format("%d:%02d:%02d", hours, minutes, seconds)
+            String.format(Locale.US, "%d:%02d:%02d", hours, minutes, seconds)
         } else {
-            String.format("%d:%02d", minutes, seconds)
+            String.format(Locale.US, "%d:%02d", minutes, seconds)
         }
     }
 }

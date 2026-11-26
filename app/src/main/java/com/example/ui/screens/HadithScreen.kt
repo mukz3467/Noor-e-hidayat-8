@@ -658,7 +658,7 @@ private fun CollectionProgressCard(
     onOpenManifest: () -> Unit
 ) {
     val sizeText = if (progress.totalDownloadedBytes > 0L) {
-        String.format("%.2f MB", progress.totalDownloadedBytes / (1024.0 * 1024.0))
+        String.format(java.util.Locale.US, "%.2f MB", progress.totalDownloadedBytes / (1024.0 * 1024.0))
     } else AppLocalization.get("hadith_bundled_core", language)
 
     val artworkRes = if (progress.collection == HadithCatalog.COLLECTION_MUSLIM) {

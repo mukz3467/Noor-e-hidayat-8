@@ -1,9 +1,11 @@
 package com.example.data.asma
 
 import android.content.Context
+import android.os.Build
 import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import androidx.annotation.RequiresApi
 import com.example.data.model.AppLanguage
 import com.example.data.repository.UserPreferencesRepository
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -11,6 +13,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import org.json.JSONArray
 import java.time.LocalDate
+import java.util.Calendar
 import java.util.Locale
 
 object AsmaRepository {
@@ -69,9 +72,17 @@ object AsmaRepository {
         persistIntSet(context, KEY_EXPLORED, updated)
     }
 
-    fun dailyName(date: LocalDate = LocalDate.now()): AsmaName {
+    fun dailyName(): AsmaName {
+        val dayOfYear = Calendar.getInstance().get(Calendar.DAY_OF_YEAR)
+        return dailyNameForDayOfYear(dayOfYear)
+    }
+
+    @RequiresApi(Build.VERSION_CODES.O)
+    fun dailyName(date: LocalDate): AsmaName = dailyNameForDayOfYear(date.dayOfYear)
+
+    private fun dailyNameForDayOfYear(dayOfYear: Int): AsmaName {
         val names = AsmaData.allNames
-        val index = ((date.dayOfYear - 1).coerceAtLeast(0)) % names.size
+        val index = ((dayOfYear - 1).coerceAtLeast(0)) % names.size
         return names[index]
     }
 
