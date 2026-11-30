@@ -12,8 +12,8 @@ import kotlin.math.*
 
 object PrayerCalculator {
 
-    const val KAABA_LAT = 21.4224779
-    const val KAABA_LON = 39.8251832
+    const val KAABA_LAT = 21.422487
+    const val KAABA_LON = 39.826206
     private const val PREFS_NAME = "prayer_calc_prefs"
 
     data class PrayerAdjustments(

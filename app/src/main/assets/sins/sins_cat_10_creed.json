@@ -1,0 +1,1954 @@
+{
+  "version": 1,
+  "categoryId": "creed_religion_sins",
+  "entries": [
+    {
+      "id": "major_hypocrisy_nifaq",
+      "arabicName": "النفاق الأكبر والأصغر",
+      "urduName": "نفاق (اعتقادی و عملی منافقت)",
+      "englishName": "Hypocrisy (Doctrinal & Practical Nifaq)",
+      "hindiName": "निफ़ाक़ (अक़ीदे और अमल का पाखंड)",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "creed_core",
+      "subcategoryLabel": {
+        "ur": "عقیدہ اور ایمان کے بنیادی گناہ",
+        "en": "Core Creed & Faith Violations",
+        "ar": "ذنوب العقيدة وأصل الإيمان",
+        "hi": "अक़ीदा और ईमान के मूल गुनाह"
+      },
+      "definition": {
+        "ur": "ظاہری طور پر اسلام یا نیکی کا اظہار کرنا اور دل میں کفر چھپانا (نفاقِ اکبر)، یا جھوٹ، وعدہ خلافی، خیانت اور جھگڑے میں بدکلامی جیسی منافقانہ صفات اختیار کرنا (نفاقِ اصغر)۔",
+        "en": "Outwardly professing Islam while concealing disbelief in the heart (major hypocrisy), or exhibiting practical traits of hypocrisy such as lying, breaking promises, betraying trusts, and foul conduct in disputes (minor/practical hypocrisy).",
+        "ar": "إظهار الإسلام وإبطان الكفر (النفاق الأكبر)، أو الاتصاف بخصال المنافقين العملية كالكذب وإخلاف الوعد والخيانة والفجور في الخصومة (النفاق الأصغر).",
+        "hi": "बाहर से इस्लाम दिखाना और दिल में कुफ़्र छिपाना (निफ़ाक़-ए-अकबर), या झूठ, वादाख़िलाफ़ी और अमानत में ख़यानत जैसी आदतें अपनाना (निफ़ाक़-ए-असग़र)।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید میں نفاقِ اعتقادی کی شدید مذمت آئی ہے اور منافقین کا ٹھکانہ جہنم کا سب سے نچلا طبقہ بتایا گیا ہے (النساء 4:145)۔ علمائے کرام نے واضح فرق بیان کیا ہے کہ اعتقادی نفاق ایمان کو ختم کر دیتا ہے، جبکہ عملی نفاق (جس کی علامتیں صحیح بخاری 33 میں بیان ہوئی ہیں) کبیرہ گناہ ہے جو انسان کو ایمان سے خارج نہیں کرتا مگر سچی توبہ نہ ہو تو دل کو سخت کر دیتا ہے۔",
+        "en": "The Quran severely condemns doctrinal hypocrisy, placing hypocrites in the lowest depth of the Fire (Surah An-Nisa 4:145). Scholars distinguish carefully between doctrinal hypocrisy (which negates faith) and practical hypocrisy—described in Sahih al-Bukhari (33) as lying, breaking promises, and betraying trusts—which is a grave sin that does not expel a believer from Islam unless accompanied by disbelief.",
+        "ar": "ذم القرآن النفاق الاعتقادي وتوعد أهله بالدرك الأسفل من النار (النساء 4:145). ويفرق العلماء بين النفاق الأكبر المخرج من الملة، والنفاق العملي المذكور في صحيح البخاري (33) وهو من كبائر الذنوب دون تكفير صاحبه.",
+        "hi": "क़ुरआन (4:145) में अक़ीदे के निफ़ाक़ की कड़ी निंदा की गई है। विद्वान अक़ीदे के निफ़ाक़ (जो ईमान को समाप्त कर देता है) और व्यावहारिक निफ़ाक़ (सहीह बुख़ारी 33: झूठ, वादाख़िलाफ़ी, ख़यानत) में स्पष्ट अंतर करते हैं।"
+      },
+      "examples": {
+        "ur": [
+          "زبان سے ایمان کا دعویٰ اور دل میں دین سے بغض و انکار (نفاقِ اکبر)",
+          "بات بات پر جھوٹ بولنا اور وعدہ کر کے پورا نہ کرنا (نفاقِ اصغر)",
+          "امانت میں خیانت کرنا اور دوغلا رویہ رکھنا"
+        ],
+        "en": [
+          "Feigning faith outwardly while harboring hidden disbelief and hostility toward Islam (major)",
+          "Habitual lying and deliberately breaking promises (practical)",
+          "Betraying trusts and acting two-faced for personal advantage (practical)"
+        ],
+        "ar": [
+          "التظاهر بالإيمان مع إبطان الكفر وبغض الدين (نفاق أكبر)",
+          "الاعتياد على الكذب وإخلاف الوعود (نفاق أصغر)",
+          "خيانة الأمانة والازدواجية في التعامل"
+        ],
+        "hi": [
+          "बाहर से ईमान दिखाना और भीतर से धर्म का इनकार करना (बड़ा निफ़ाक़)",
+          "लगातार झूठ बोलना और वादे तोड़ना (व्यावहारिक निफ़ाक़)",
+          "अमानत में ख़यानत और दोहरा चरित्र अपनाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "نفاق دھوکہ، باطنی فساد اور اللہ کے علم کو نظرانداز کرنے کا نام ہے جو روحانی اخلاص اور معاشرتی اعتماد دونوں کو تباہ کر دیتا ہے۔",
+        "en": "Hypocrisy is inner deceit that corrupts sincerity before Allah and destroys trust within the community.",
+        "ar": "النفاق خداع وفساد باطني يهدم الإخلاص لله ويدمر الثقة بين الناس.",
+        "hi": "निफ़ाक़ आंतरिक धोखा है जो अल्लाह के प्रति इख़्लास और समाज में विश्वास दोनों को नष्ट कर देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "اعتقادی نفاق کفرِ اکبر سے بھی بدتر ہے (النساء 4:145)، اور عملی نفاق کی خصلتیں (بخاری 33) کبیرہ گناہوں میں شمار ہوتی ہیں۔",
+        "en": "Doctrinal hypocrisy is the gravest form of disbelief (4:145), while practical hypocrisy traits in Sahih al-Bukhari (33) are major sins.",
+        "ar": "النفاق الأكبر أعظم من الكفر الظاهر (النساء 4:145)، وخصال النفاق العملي في البخاري (33) من الكبائر.",
+        "hi": "अक़ीदे का निफ़ाक़ सबसे गंभीर है (4:145), और सहीह बुख़ारी (33) की व्यावहारिक निफ़ाक़ की आदतें कबीरा गुनाह हैं।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 4,
+          "startAyah": 145,
+          "endAyah": 145,
+          "contextNote": {
+            "ur": "منافقین جہنم کے سب سے نچلے درجے میں ہوں گے جب تک وہ سچی توبہ نہ کر لیں۔",
+            "en": "States the grave fate of doctrinal hypocrites in the lowest depth of the Fire unless they sincerely repent (4:146).",
+            "ar": "بيان أن المنافقين في الدرك الأسفل من النار إلا من تاب وأصلح.",
+            "hi": "मुनाफ़िक़ों की गंभीर चेतावनी का बयान, सिवाय उनके जो सच्ची तौबा कर लें।"
+          }
+        },
+        {
+          "surahNumber": 2,
+          "startAyah": 8,
+          "endAyah": 10,
+          "contextNote": {
+            "ur": "زبان سے ایمان کا دعویٰ کرنے اور دل میں بیماری رکھنے والوں کا قرآنی بیان۔",
+            "en": "Describes those who claim faith with their tongues while harboring spiritual disease in their hearts.",
+            "ar": "وصف من يدعي الإيمان بلسانه وفي قلبه مرض النفاق.",
+            "hi": "उन लोगों का वर्णन जो ज़बान से ईमान का दावा करते हैं जबकि दिल में रोग है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_33"],
+      "worldlyConsequences": {
+        "ur": "قلبی بے سکونی، دوغلے پن کا ذہنی دباؤ، اور لوگوں کا اعتماد کھو دینا۔",
+        "en": "Inner restlessness, psychological strain of living a double life, and loss of social credibility.",
+        "ar": "قلق القلب واضطراب النفس وفقدان ثقة الناس.",
+        "hi": "मानसिक अशांति, दोहरे जीवन का तनाव और समाज में विश्वसनीयता की हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اعتقادی نفاق پر جہنم کے سب سے نچلے درجے کی وعید ہے (4:145)، جبکہ عملی نفاق پر سخت حساب و عذاب کا اندیشہ ہے۔",
+        "en": "Doctrinal hypocrisy carries the warning of the lowest depth of Hell (4:145), and practical hypocrisy brings severe accountability unless repented of.",
+        "ar": "الدرك الأسفل من النار للنفاق الأكبر، والمساءلة الشديدة لخصال النفاق العملي.",
+        "hi": "अक़ीदे के निफ़ाक़ पर जहन्नम के सबसे निचले स्तर की चेतावनी है (4:145) और व्यावहारिक निफ़ाक़ पर कड़ी जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندان اور معاشرے سے سچائی، امانت اور وفاداری کا خاتمہ ہو جاتا ہے۔",
+        "en": "Undermines honesty, loyalty, and reliability within families and society.",
+        "ar": "يقوض الصدق والأمانة والوفاء داخل الأسرة والمجتمع.",
+        "hi": "परिवार और समाज से सच्चाई, अमानत और विश्वसनीयता समाप्त हो जाती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ظاہر اور باطن کو ایک جیسا رکھنے کی روزانہ مشق کریں",
+          "سچائی، وعدہ پورا کرنے اور امانت داری کو اپنی پختہ عادت بنائیں",
+          "تنہائی میں اللہ کی نگرانی کا احساس تازہ رکھیں اور نفاق سے پناہ مانگیں"
+        ],
+        "en": [
+          "Align your private conduct with your public religious character",
+          "Practice strict truthfulness, promise-keeping, and trustworthiness",
+          "Supplicate regularly to Allah for sincerity and protection from hypocrisy"
+        ],
+        "ar": [
+          "توافق السر والعلانية ومراقبة الله في الخلوات",
+          "الالتزام بالصدق والوفاء بالوعد وأداء الأمانة",
+          "الدعاء الدائم بالسلامة من النفاق والرياء"
+        ],
+        "hi": [
+          "अपने एकांत और सार्वजनिक आचरण को एक जैसा रखें",
+          "सच्चाई, वादा निभाने और अमानतदारी की आदत डालें",
+          "अल्लाह से निफ़ाक़ और दिखावे से सुरक्षा की दुआ मांगें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "سورۃ النساء (4:146) کے مطابق توبہ کریں، اصلاحِ عمل کریں، اللہ کو مضبوطی سے تھام لیں اور دین کو خالص اللہ کے لیے کر لیں",
+          "اگر عملی نفاق کی وجہ سے کسی کی امانت یا حق مارا ہو تو اسے واپس کر کے معافی مانگیں"
+        ],
+        "en": [
+          "Follow Surah An-Nisa (4:146): repent sincerely, mend your ways, hold fast to Allah, and make devotion sincere for Him alone",
+          "Restore any betrayed trusts or harmed rights caused by practical hypocrisy"
+        ],
+        "ar": [
+          "تحقيق شروط الآية (النساء 4:146): التوبة والإصلاح والاعتصام بالله وإخلاص الدين له",
+          "رد الأمانات والحقوق لأهلها في النفاق العملي"
+        ],
+        "hi": [
+          "सूरह अन-निसा (4:146) के अनुसार तौबा करें, अमल सुधारें और अल्लाह के लिए इख़्लास अपनाएं",
+          "यदि किसी की अमानत या हक़ को नुकसान पहुँचा हो तो उसे लौटाएं और क्षमा मांगें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اعتقادی نفاق کی اصلاح خالص ایمان اور سچی توبہ ہے؛ عملی نفاق میں لوگوں کے ضائع کردہ حقوق اور امانتوں کی واپسی لازم ہے۔",
+        "en": "Doctrinal hypocrisy is cured by sincere faith and repentance; practical hypocrisy also requires restoring any betrayed trusts or broken financial commitments.",
+        "ar": "علاج النفاق الأكبر تجديد الإيمان والتوبة، وفي النفاق العملي يلزم رد الحقوق والأمانات.",
+        "hi": "अक़ीदे के निफ़ाक़ का उपचार सच्चा ईमान और तौबा है; व्यावहारिक निफ़ाक़ में लोगों के हक़ और अमानतें लौटाना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم شرعی اصول: کسی معین مسلمان کے دل کا حال صرف اللہ جانتا ہے؛ لہٰذا کسی فرد پر نفاقِ اکبر یا کفر کا فتویٰ لگانا سخت ممنوع ہے۔ اس تعلیم کا مقصد خود احتسابی ہے، دوسروں پر الزام تراشی نہیں۔",
+        "en": "Crucial scholarly safeguard: Only Allah knows what is concealed in hearts; declaring any specific Muslim to be a doctrinal hypocrite or disbeliever is strictly forbidden. This teaching is for self-accountability, never reckless takfir.",
+        "ar": "ضابط شرعي مهم: القلوب لا يعلمها إلا الله، فلا يجوز رمي مسلم معين بالنفاق الأكبر أو التكفير، وإنما المقصود محاسبة النفس لا اتهام الناس.",
+        "hi": "महत्वपूर्ण शरई नियम: दिलों का हाल केवल अल्लाह जानता है; किसी विशेष मुसलमान पर बड़े निफ़ाक़ या कुफ़्र का आरोप लगाना सख़्त मना है। यह शिक्षा आत्म-निरीक्षण के लिए है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 4:145", "url": "https://quran.com/4/145"},
+        {"title": "Quran 2:8-10", "url": "https://quran.com/2/8-10"},
+        {"title": "Sahih al-Bukhari 33", "url": "https://sunnah.com/bukhari:33"}
+      ],
+      "relatedSinIds": ["showing_off_riya", "lying_kadhib", "breaking_promises", "unjust_takfir_calling_kafir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "fabricating_lies_on_prophet",
+      "arabicName": "الكذب على النبي صلى الله عليه وسلم",
+      "urduName": "رسول اللہ ﷺ کی طرف جھوٹی بات منسوب کرنا",
+      "englishName": "Fabricating Lies About the Prophet ﷺ",
+      "hindiName": "रसूल अल्लाह ﷺ के नाम पर झूठी बात गढ़ना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "revelation_integrity",
+      "subcategoryLabel": {
+        "ur": "وحی اور حدیث کا تحفظ",
+        "en": "Preserving Prophetic Sunnah",
+        "ar": "حفظ السنة النبوية",
+        "hi": "हदीस और सुन्नत की सुरक्षा"
+      },
+      "definition": {
+        "ur": "جان بوجھ کر کوئی جھوٹی حدیث گھڑنا یا ایسی بات کو بغیر تحقیق رسول اللہ ﷺ کی طرف منسوب کر کے پھیلانا جو آپ ﷺ سے ثابت نہ ہو۔",
+        "en": "Intentionally inventing a false narration or knowingly spreading an unverified statement attributed to Prophet Muhammad ﷺ.",
+        "ar": "اختلاق حديث مكذوب أو نسبة قول أو فعل إلى النبي ﷺ عمداً أو نقله مع العلم بوضعه دون بيان.",
+        "hi": "जानबूझकर झूठी हदीस गढ़ना या बिना पुष्टि के किसी बात को रसूल अल्लाह ﷺ के नाम से फैलाना।"
+      },
+      "explanation": {
+        "ur": "نبی ﷺ کی طرف جھوٹ منسوب کرنا عام جھوٹ کی طرح نہیں بلکہ یہ دینِ اسلام میں تحریف کے مترادف ہے۔ متواتر صحیح حدیث (بخاری 110، مسلم 3) میں نبی ﷺ نے فرمایا: 'جس نے مجھ پر جان بوجھ کر جھوٹ بولا وہ اپنا ٹھکانہ جہنم میں بنا لے۔' سوشل میڈیا پر بغیر تصدیق من گھڑت فضائل یا جعلی احادیث فارورڈ کرنا بھی اسی سنگین خطرے کے دائرے میں آتا ہے۔",
+        "en": "Fabricating a statement about the Prophet ﷺ is far graver than ordinary lying because it tampers with divine legislation. In the mass-transmitted (mutawatir) hadith in Sahih al-Bukhari (110) and Sahih Muslim (3), the Prophet ﷺ warned: 'Whoever tells a lie against me intentionally, let him take his seat in the Hellfire.' Sharing unverified viral 'hadith' messages on social media without checking risks falling into this grave sin.",
+        "ar": "الكذب على النبي ﷺ ليس كالكذب على غيره لأنه تشريع بغير حق. وقد تواتر الحديث في الصحيحين (البخاري 110، مسلم 3): من كذب علي متعمداً فليتبوأ مقعده من النار. ويدخل في التحذير نشر الأحاديث الموضوعة عبر وسائل التواصل دون تثبت.",
+        "hi": "नबी ﷺ के नाम पर झूठ बोलना सामान्य झूठ नहीं बल्कि दीन में बदलाव करने जैसा है। सहीह बुख़ारी (110) और सहीह मुस्लिम (3) की मुतवातिर हदीस में चेतावनी है कि जो जानबूझकर मुझ पर झूठ बोले वह अपना ठिकाना जहन्नम में बना ले।"
+      },
+      "examples": {
+        "ur": [
+          "سوشل میڈیا پر بغیر حوالہ و سند کے من گھڑت پیغامات کو 'حدیث' کہہ کر فارورڈ کرنا",
+          "لوگوں کو نیکی کی ترغیب یا ڈرانے کے لیے خود ساختہ قصے نبی ﷺ سے منسوب کرنا",
+          "موضوع (من گھڑت) روایت کو اس کا جھوٹا ہونا جانتے ہوئے بھی بیان کرنا"
+        ],
+        "en": [
+          "Forwarding viral unverified quotes labeled as 'Hadith' on messaging apps without checking",
+          "Inventing pious stories or rewards and attributing them to the Prophet ﷺ",
+          "Narrating a known fabricated (mawdu') report without explicitly warning that it is fabricated"
+        ],
+        "ar": [
+          "إعادة إرسال رسائل منسوبة للنبي ﷺ دون التحقق من صحتها ومصدرها",
+          "اختلاق فضائل أو قصص للترغيب ونسبتها زوراً للرسول ﷺ",
+          "تحديث الناس بحديث يُعلم أنه موضوع دون بيان وضعه"
+        ],
+        "hi": [
+          "सोशल मीडिया पर बिना प्रामाणिक संदर्भ के मनगढ़ंत संदेशों को हदीस बताकर फ़ॉरवर्ड करना",
+          "नेकी के प्रोत्साहन के नाम पर झूठी कहानियाँ नबी ﷺ से जोड़ना",
+          "ज्ञात मनगढ़ंत (मौज़ू) रिवायत को बिना चेतावनी के सुनाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "رسول اللہ ﷺ کا فرمان وحی اور شریعت کا ماخذ ہے؛ آپ ﷺ پر جھوٹ باندھنا اللہ کے دین میں جھوٹی آمیزش ہے۔",
+        "en": "The Prophet's teachings are a primary source of Islamic guidance; fabricating words in his name corrupts the religion itself.",
+        "ar": "السنة مصدر التشريع الإسلامي، فالكذب على النبي ﷺ افتراء في دين الله.",
+        "hi": "नबी ﷺ की सुन्नत इस्लामी शरीअत का स्रोत है; उनके नाम पर झूठ बोलना दीन में मिलावट है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "متواتر صحیح احادیث (بخاری 110، مسلم 3) میں جہنم کی صریح اور متفقہ وعید کی بنا پر یہ بدترین کبائر میں شامل ہے۔",
+        "en": "Ranked among the gravest major sins by unanimous consensus based on the mutawatir warning in Sahih al-Bukhari (110) and Sahih Muslim (3).",
+        "ar": "من أعظم الكبائر بالإجماع للحديث المتواتر في الصحيحين (البخاري 110، مسلم 3).",
+        "hi": "सहीह बुख़ारी (110) और सहीह मुस्लिम (3) की मुतवातिर चेतावनी के आधार पर यह सबसे बड़े कबीरा गुनाहों में है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_110", "muslim_3"],
+      "worldlyConsequences": {
+        "ur": "معاشرے میں بدعات، توہمات اور غلط دینی تصورات کا پھیلاؤ اور دینی علم پر اعتماد کی کمزوری۔",
+        "en": "Spreads religious myths, innovations, and confusion while eroding trust in genuine Islamic scholarship.",
+        "ar": "انتشار البدع والخرافات وتشويه صفاء العلم الشرعي.",
+        "hi": "समाज में अंधविश्वास और गलत धार्मिक धारणाएँ फैलती हैं और प्रामाणिक इल्म पर भरोसा घटता है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "متواتر حدیث کے مطابق جان بوجھ کر رسول اللہ ﷺ پر جھوٹ باندھنے والے کے لیے جہنم کی آگ کی سخت وعید ہے۔",
+        "en": "Explicit prophetic warning of taking one's seat in the Hellfire (Sahih al-Bukhari 110, Sahih Muslim 3).",
+        "ar": "الوعيد المتواتر بتبوء مقعد في النار لمن تعمد الكذب على رسول الله ﷺ.",
+        "hi": "जानबूझकर रसूल अल्लाह ﷺ पर झूठ बोलने वाले के लिए जहन्नम की सख़्त चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دینی تعلیمات مسخ ہوتی ہیں اور نسلیں اصل سنت کے بجائے من گھڑت باتوں پر عمل کرنے لگتی ہیں۔",
+        "en": "Distorts religious understanding across generations, replacing authentic Sunnah with fabrications.",
+        "ar": "تحريف الفهم الديني وصرف الأجيال عن السنة الصحيحة إلى الموضوعات.",
+        "hi": "धार्मिक शिक्षाएँ विकृत होती हैं और पीढ़ियाँ असली सुन्नत के बजाय मनगढ़ंत बातों पर चलने लगती हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "کوئی بھی حدیث بیان یا شیئر کرنے سے پہلے مستند کتب (بخاری، مسلم، Sunnah.com) یا اہلِ علم سے تصدیق کریں",
+          "اگر کسی قول کا حدیث ہونا یقینی نہ ہو تو اسے رسول اللہ ﷺ کی طرف منسوب نہ کریں",
+          "واٹس ایپ اور سوشل میڈیا کے 'اتنے لوگوں کو فارورڈ کرو' والے جعلی پیغامات فوراً روک دیں"
+        ],
+        "en": [
+          "Always verify every narration against authentic collections (Bukhari, Muslim, Sunnah.com) before sharing",
+          "Never attribute a quote to the Prophet ﷺ unless its authenticity is confirmed",
+          "Stop chain-message 'forward to 10 people' religious posts immediately"
+        ],
+        "ar": [
+          "التحقق من صحة كل حديث من مصادره المعتمدة قبل نقله أو نشره",
+          "الامتناع عن نسبة أي كلام للنبي ﷺ دون تثبت",
+          "عدم تداول الرسائل المجهولة المصدر عبر وسائل التواصل"
+        ],
+        "hi": [
+          "कोई भी हदीस शेयर करने से पहले प्रामाणिक किताबों या विद्वानों से सत्यापित करें",
+          "बिना पुष्टि किसी भी कथन को नबी ﷺ के नाम से न जोड़ें",
+          "अज्ञात फ़ॉरवर्ड संदेशों को आगे भेजना तुरंत बंद करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے سچی توبہ اور ندامت کے ساتھ استغفار کریں",
+          "جن لوگوں یا گروپس میں جعلی حدیث پھیلائی ہو وہاں کھل کر تصحیح کریں اور معذرت کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah with deep remorse",
+          "Publicly correct any fabricated narration in the same groups or channels where it was shared"
+        ],
+        "ar": [
+          "التوبة النصوح والاستغفار الصادق إلى الله",
+          "تصحيح الخطأ علناً في المجالس أو المجموعات التي نُشر فيها الحديث المكذوب"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा और क्षमा प्रार्थना करें",
+          "जिन समूहों या लोगों में गलत हदीस फैलाई थी, वहाँ स्पष्ट सुधार पोस्ट करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "جھوٹی روایت پھیلانے کی تلافی صرف خاموش توبہ سے کافی نہیں بلکہ جہاں وہ غلط بات پھیلائی گئی ہو وہاں سچائی واضح کر کے اصلاح کرنا لازم ہے۔",
+        "en": "Quiet repentance alone is insufficient if falsehood was spread publicly; correcting the misinformation in the same audience is required to undo the harm.",
+        "ar": "لا تكفي التوبة السرية إذا نُشر الكذب علناً، بل يجب بيان الحق وتصحيح المعلومة لمن بلغهم الخطأ.",
+        "hi": "यदि झूठी बात सार्वजनिक रूप से फैलाई गई हो, तो चुपचाप तौबा के साथ-साथ उसी मंच पर सही जानकारी देकर सुधार करना भी आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "جمہور محدثین کے نزدیک جان بوجھ کر جھوٹی حدیث گھڑنا بدترین کبیرہ گناہ ہے (اور اگر حلال و حرام کو بدلنے کا عقیدہ ہو تو کفر تک پہنچ سکتا ہے)۔ البتہ کسی معین فرد پر تکفیر صرف اہلِ علم و قضاء کے سخت ضوابط کے تابع ہے، عام افراد پر نہیں۔",
+        "en": "The majority of Hadith scholars classify deliberate fabrication as one of the gravest major sins, while noting that unintentionally quoting an error while believing it authentic is excused once corrected. Reckless takfir of individuals is prohibited.",
+        "ar": "اتفق المحدثون على أن تعمد الوضع من أعظم الكبائر، أما من أخطأ ظناً منه بالصحة فليس كالمتعمد لكنه يؤمر بالتثبت والتصحيح.",
+        "hi": "मुहद्दिसीन के अनुसार जानबूझकर हदीस गढ़ना सबसे बड़े कबीरा गुनाहों में है; अनजाने में हुई भूल पर तुरंत सुधार और सावधानी आवश्यक है।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 110", "url": "https://sunnah.com/bukhari:110"},
+        {"title": "Sahih Muslim 3", "url": "https://sunnah.com/muslim:3"}
+      ],
+      "relatedSinIds": ["speaking_without_knowledge_religion", "lying_kadhib", "distorting_revelation_tafsir_opinion"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "visiting_fortune_tellers",
+      "arabicName": "إتيان الكهان والعرافين وتصديقهم",
+      "urduName": "نجومیوں، کاہنوں اور غیب بتانے والوں کے پاس جانا",
+      "englishName": "Visiting Fortune-Tellers & Astrologers",
+      "hindiName": "ज्योतिषियों, काहिनों और भविष्य बताने वालों के पास जाना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "tawheed_protection",
+      "subcategoryLabel": {
+        "ur": "توحید اور علمِ غیب کا تحفظ",
+        "en": "Protecting Tawheed & Divine Unseen",
+        "ar": "حماية التوحيد واختصاص الله بالغيب",
+        "hi": "तौहीद और ग़ैब के इल्म की सुरक्षा"
+      },
+      "definition": {
+        "ur": "مستقبل کا حال، گمشدہ چیزوں کی خبر یا قسمت کا حال جاننے کے لیے نجومیوں، ہاتھ دیکھنے والوں، ستاروں کے زائچے (Horoscope) یا کاہنوں سے رجوع کرنا۔",
+        "en": "Consulting fortune-tellers, palm readers, psychics, astrologers, or horoscopes to know the unseen future or hidden matters.",
+        "ar": "الذهاب إلى العرافين والكهنة والمنجمين وقارئي الكف أو متابعة الأبراج لمعرفة الغيب والمستقبل.",
+        "hi": "भविष्य, खोई हुई चीज़ या क़िस्मत का हाल जानने के लिए ज्योतिषियों, हस्तरेखा विशेषज्ञों, राशिफल या काहिनों से संपर्क करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النمل 27:65، الانعام 6:59) میں صریح اعلان ہے کہ آسمانوں اور زمین میں اللہ کے سوا کوئی غیب نہیں جانتا۔ صحیح مسلم (2230) میں نبی ﷺ نے فرمایا: 'جو شخص کسی کاہن (غیب کی خبر دینے والے) کے پاس آیا اور اس سے کسی بات کے بارے میں پوچھا تو چالیس راتوں تک اس کی نماز قبول نہیں ہوتی۔' اور اگر کوئی ان کے غیب کے دعوے کو سچ مان لے تو یہ عقیدے کے لیے انتہائی خطرناک جرم ہے۔",
+        "en": "Surah An-Naml (27:65) and Surah Al-An'am (6:59) affirm that none in the heavens or earth knows the unseen except Allah. In Sahih Muslim (2230), the Prophet ﷺ warned: 'Whoever goes to a fortune-teller and asks him about anything, his prayer will not be accepted for forty nights.' Believing their claim to know the unseen poses an even graver threat to faith.",
+        "ar": "قرر القرآن (النمل 27:65، الأنعام 6:59) أن الغيب لا يعلمه إلا الله. وفي صحيح مسلم (2230): من أتى عرافاً فسأله عن شيء لم تقبل له صلاة أربعين ليلة. وتصديقهم في دعوى علم الغيب أشد خطراً على العقيدة.",
+        "hi": "क़ुरआन (27:65, 6:59) में स्पष्ट है कि अल्लाह के सिवा कोई ग़ैब नहीं जानता। सहीह मुस्लिम (2230) के अनुसार जो किसी काहिन के पास जाकर कुछ पूछे, उसकी चालीस रातों की नमाज़ क़बूल नहीं होती।"
+      },
+      "examples": {
+        "ur": [
+          "اخبارات یا ایپس میں روزانہ کے ستاروں کا حال (Horoscope) قسمت جاننے کے لیے پڑھنا",
+          "ہاتھ کی لکیریں دکھانا یا جعلی عاملوں سے مستقبل کی پیش گوئی کروانا",
+          "شادی یا کاروبار کے لیے ستاروں کی مطابقت پوچھنا"
+        ],
+        "en": [
+          "Reading daily zodiac horoscopes to predict fortune or relationships",
+          "Consulting palm readers, tarot cards, or psychics",
+          "Checking astrological compatibility before marriage or business ventures"
+        ],
+        "ar": [
+          "قراءة الأبراج اليومية لتوقع الحظ والمستقبل",
+          "استشارة قارئي الكف والفنجان والمنجمين",
+          "الاعتماد على توافق الأبراج في الزواج والتجارة"
+        ],
+        "hi": [
+          "भविष्य या भाग्य जानने के लिए दैनिक राशिफल पढ़ना",
+          "हाथ की लकीरें दिखाना या टैरो कार्ड/ज्योतिषी से पूछना",
+          "विवाह या व्यापार से पहले ग्रह-नक्षत्रों का मिलान कराना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ کی مخصوص صفت 'عالم الغیب' میں مخلوق کو شریک ٹھہرانا، توکل کو کمزور کرنا اور دھوکہ بازوں کے جال میں پھنسنا ہے۔",
+        "en": "It infringes upon Allah's exclusive attribute as Knower of the Unseen, undermines reliance on Him, and opens the door to exploitation.",
+        "ar": "لأنه ينازع الله في اختصاصه بعلم الغيب، ويضعف التوكل، ويوقع في الدجل والخداع.",
+        "hi": "यह अल्लाह की विशिष्ट सिफ़त (ग़ैब का ज्ञान) में दूसरों को शरीक करना, तवक्कुल को कमजोर करना और ठगी का शिकार होना है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (27:65) کی صریح توحیدی بنیاد اور صحیح مسلم (2230) میں چالیس دن نماز کی عدم قبولیت کی سخت وعید کی بنا پر یہ کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin due to violating Allah's exclusive knowledge of the unseen (27:65) and the severe 40-day prayer warning in Sahih Muslim (2230).",
+        "ar": "من الكبائر لمصادمته أصل اختصاص الله بالغيب (27:65) وورود وعيد عدم قبول الصلاة أربعين ليلة في صحيح مسلم (2230).",
+        "hi": "क़ुरआन (27:65) और सहीह मुस्लिम (2230) की 40 दिन नमाज़ अस्वीकार होने की कड़ी चेतावनी के कारण यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 27,
+          "startAyah": 65,
+          "endAyah": 65,
+          "contextNote": {
+            "ur": "آسمانوں اور زمین میں اللہ کے سوا کوئی غیب کا علم نہیں رکھتا۔",
+            "en": "Declares unequivocally that none in the heavens and earth knows the unseen except Allah.",
+            "ar": "نص قاطع على انفراد الله تعالى بعلم الغيب.",
+            "hi": "स्पष्ट घोषणा कि आकाशों और धरती में अल्लाह के सिवा कोई ग़ैब नहीं जानता।"
+          }
+        },
+        {
+          "surahNumber": 6,
+          "startAyah": 59,
+          "endAyah": 59,
+          "contextNote": {
+            "ur": "غیب کی کنجیاں صرف اللہ ہی کے پاس ہیں جنہیں اس کے سوا کوئی نہیں جانتا۔",
+            "en": "Affirms that the keys of the unseen belong exclusively to Allah.",
+            "ar": "بيان أن مفاتح الغيب عند الله لا يعلمها إلا هو.",
+            "hi": "ग़ैब की कुंजियाँ केवल अल्लाह के पास हैं।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_2230"],
+      "worldlyConsequences": {
+        "ur": "مالی استحصال، وہم اور ذہنی خوف، اور جعلی عاملوں کے ہاتھوں خاندانی بربادی۔",
+        "en": "Financial exploitation, anxiety, superstition, and family distress caused by charlatans.",
+        "ar": "استنزاف الأموال والوساوس النفسية وخراب البيوت على أيدي الدجالين.",
+        "hi": "आर्थिक शोषण, मानसिक भ्रम और पाखंडी तांत्रिकों के कारण पारिवारिक तनाव।"
+      },
+      "afterlifeWarnings": {
+        "ur": "محض سوال کرنے پر چالیس راتوں کی نماز کا ثواب ضائع ہونے کی وعید (مسلم 2230)، اور تصدیق کرنے پر ایمان کو شدید خطرہ۔",
+        "en": "Loss of reward for forty nights of prayer merely for asking (Muslim 2230), with even graver peril to faith if one believes their claim.",
+        "ar": "حرمان أجر الصلاة أربعين ليلة لمجرد السؤال (مسلم 2230)، والخطر العظيم على الإيمان عند التصديق.",
+        "hi": "केवल पूछने पर चालीस रातों की नमाज़ का सवाब जाने की चेतावनी (मुस्लिम 2230) और विश्वास करने पर ईमान को गंभीर ख़तरा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "توہم پرستی، غلط الزامات اور دھوکہ دہی کا کاروبار معاشرے میں جڑ پکڑتا ہے۔",
+        "en": "Spreads superstition, baseless suspicions between relatives, and fraudulent industries.",
+        "ar": "نشر الخرافة وإيقاع العداوة بين الأقارب وترويج الدجل.",
+        "hi": "समाज में अंधविश्वास, रिश्तेदारों पर झूठे शक और ठगी का धंधा फैलता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہر اہم فیصلے میں ستاروں کے بجائے سنتِ نبوی ﷺ کے مطابق استخارہ اور مشورہ کریں",
+          "موبائل سے زائچے اور قسمت بتانے والی تمام ایپس اور صفحات ہٹا دیں",
+          "قرآن و سنت کے مسنون اذکار اور اللہ پر توکل مضبوط کریں"
+        ],
+        "en": [
+          "Seek guidance through Istikharah prayer and wise consultation rather than astrology",
+          "Remove horoscope apps and avoid psychic or palm-reading content",
+          "Strengthen trust in Allah through authentic Quranic and prophetic supplications"
+        ],
+        "ar": [
+          "الاستخارة الشرعية والمشورة عند اتخاذ القرارات بدلاً من التنجيم",
+          "حذف تطبيقات الأبراج والابتعاد التام عن مواقع العرافة",
+          "تقوية التوكل على الله والمحافظة على الأذكار المسنونة"
+        ],
+        "hi": [
+          "निर्णयों के लिए ज्योतिष के बजाय सुन्नत के अनुसार इस्तिख़ारा और परामर्श करें",
+          "राशिफल और भविष्य बताने वाले सभी ऐप और पेज हटा दें",
+          "अल्लाह पर भरोसा और मसनून अज़कार को मजबूत करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ کے حضور سچی توبہ کریں اور آئندہ کبھی کسی نجومی یا عامل کے پاس نہ جانے کا عزم کریں",
+          "چالیس دن کے دوران بھی فرض نمازیں باقاعدگی سے پڑھتے رہیں؛ علمائے کرام کے مطابق عدمِ قبولیت کا مطلب ثواب سے محرومی ہے، نماز چھوڑنے کی اجازت نہیں",
+          "توحید اور کلمۂ شہادت کی تجدید کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and sever all contact with fortune-tellers",
+          "Continue performing all obligatory prayers faithfully (scholars explain 'not accepted' means loss of reward, not permission to abandon prayer)",
+          "Renew your conviction in Tawheed and reliance upon Allah alone"
+        ],
+        "ar": [
+          "التوبة النصوح والانقطاع التام عن العرافين والمنجمين",
+          "الاستمرار في أداء الصلوات الخمس؛ فمعنى عدم القبول ذهاب الثواب لا سقوط الوجوب",
+          "تجديد التوحيد والتوكل الخالص على الله"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा करें और भविष्यवक्ताओं से पूरी तरह दूरी बनाएं",
+          "चालीस दिनों में भी फ़र्ज़ नमाज़ें नियमित पढ़ते रहें (अस्वीकृति का अर्थ सवाब की कमी है, नमाज़ छोड़ने की अनुमति नहीं)",
+          "तौहीद और अल्लाह पर भरोसे को मजबूत करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ حقِ الٰہی اور عقیدے سے متعلق گناہ ہے؛ اس کی اصلاح خالص توبہ، توحید کی تجدید اور اگر کسی کے بارے میں نجومی کے کہنے پر بدگمانی کی ہو تو اس سے معذرت کرنے سے ہوتی ہے۔",
+        "en": "Primarily a sin against Tawheed requiring repentance and renewal of faith; if a fortune-teller caused you to falsely accuse someone, apologize and clear their name.",
+        "ar": "يتعلق بحق الله والتوحيد، وتداركه بالتوبة الصادقة وتصحيح أي اتهام ظالم نشأ عن كلام العراف.",
+        "hi": "यह तौहीद से जुड़ा गुनाह है जिसकी भरपाई सच्ची तौबा से होती है; यदि किसी काहिन की बात पर किसी पर झूठा आरोप लगाया हो तो उससे क्षमा मांगें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فرق: سائنسی موسمیات (Weather Forecast) یا طبی تشخیص مشاہدہ اور اسبابِ طبعی پر مبنی ہے، یہ علمِ غیب کا دعویٰ نہیں؛ ممانعت صرف کہانت، نجوم اور غیب گوئی پر ہے۔ نیز کسی گناہگار پر ذاتی تکفیر کے بجائے اسے نرمی سے توبہ کی دعوت دینی چاہیے۔",
+        "en": "Important distinction: Scientific meteorology and medical diagnostics rely on observable physical causes and are NOT fortune-telling; prohibition targets astrology, palmistry, and claims of unseen knowledge. Always guide people gently toward repentance rather than issuing individual takfir.",
+        "ar": "فرق مهم: الأرصاد الجوية والطب الحديث يعتمدان على الأسباب الكونية المحسوسة ولا يدخلان في ادعاء الغيب المحرم. وتُقدم النصيحة برفق دون التسرع في تكفير المعينين.",
+        "hi": "महत्वपूर्ण अंतर: मौसम विज्ञान और चिकित्सा निदान प्राकृतिक कारणों व अवलोकन पर आधारित हैं, वे ग़ैब का दावा नहीं हैं; मनाही केवल ज्योतिष और काहिनगिरी पर है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 27:65", "url": "https://quran.com/27/65"},
+        {"title": "Quran 6:59", "url": "https://quran.com/6/59"},
+        {"title": "Sahih Muslim 2230", "url": "https://sunnah.com/muslim:2230"}
+      ],
+      "relatedSinIds": ["magic_sorcery", "bad_omens_superstition_tiyarah", "wearing_amulets_shirk_charms"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "mocking_religion_verses",
+      "arabicName": "الاستهزاء بالدين وشعائر الله",
+      "urduName": "دین، آیاتِ الٰہی اور شعائرِ اسلام کا مذاق اڑانا",
+      "englishName": "Mocking Religion, Verses & Sacred Symbols",
+      "hindiName": "दीन, अल्लाह की आयतों और धार्मिक प्रतीकों का मज़ाक़ उड़ाना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "sacred_sanctity",
+      "subcategoryLabel": {
+        "ur": "شعائرِ الٰہی کی تعظیم",
+        "en": "Reverence for Sacred Symbols",
+        "ar": "تعظيم شعائر الله",
+        "hi": "धार्मिक प्रतीकों का सम्मान"
+      },
+      "definition": {
+        "ur": "اللہ، قرآنِ مجید، انبیاءؑ، نماز، پردہ، اذان یا اسلام کے کسی ثابت شدہ حکم یا شعار کا تمسخر اڑانا یا اسے ہنسی مذاق کا موضوع بنانا۔",
+        "en": "Ridiculing, mocking, or making jokes about Allah, the Quran, the Prophets, obligatory worship, or established symbols of Islam.",
+        "ar": "السخرية من الله أو القرآن أو الأنبياء أو الصلاة أو أي حكم أو شعيرة ثابتة من شعائر الإسلام، ولو على سبيل المزاح.",
+        "hi": "अल्लाह, क़ुरआन, पैग़ंबरों, नमाज़ या इस्लाम के किसी स्थापित आदेश या प्रतीक का मज़ाक़ उड़ाना।"
+      },
+      "explanation": {
+        "ur": "سورۃ التوبہ (9:65-66) میں قرآن نے صاف واضح کر دیا کہ اللہ، اس کی آیات اور اس کے رسول ﷺ کا مذاق اڑانا محض 'ہنسی دل لگی' کا عذر قبول نہیں کرتا بلکہ یہ ایمان کو شدید خطرے میں ڈال دیتا ہے۔ اور سورۃ الحج (22:32) میں فرمایا گیا کہ شعائرِ الٰہی کی تعظیم دلوں کے تقویٰ کی علامت ہے۔",
+        "en": "Surah At-Tawbah (9:65–66) makes clear that mocking Allah, His verses, or His Messenger cannot be excused as 'just joking,' as it strikes at the core of faith. Conversely, Surah Al-Hajj (22:32) teaches that honoring the sacred symbols of Allah reflects true piety of the heart.",
+        "ar": "حذر الله في سورة التوبة (9:65-66) من الاستهزاء بالله وآياته ورسوله، وبيّن أن عذر اللعب والمزاح غير مقبول. وفي سورة الحج (22:32) أن تعظيم شعائر الله من تقوى القلوب.",
+        "hi": "सूरह अत-तौबा (9:65-66) में स्पष्ट है कि अल्लाह, उसकी आयतों या रसूल का मज़ाक़ उड़ाना 'केवल हंसी-मज़ाक़' के बहाने से माफ़ नहीं होता, जबकि सूरह अल-हज (22:32) में अल्लाह के प्रतीकों का सम्मान दिल के तक़वे की निशानी बताया गया है।"
+      },
+      "examples": {
+        "ur": [
+          "قرآنی آیات یا دینی احکام پر لطیفے اور میمز (Memes) بنانا یا شیئر کرنا",
+          "نماز، داڑھی، حجاب یا اذان جیسے ثابت شدہ دینی شعائر کا مذاق اڑانا",
+          "ایسی مجلس میں ہنس کر شریک رہنا جہاں دین کا استہزاء کیا جا رہا ہو"
+        ],
+        "en": [
+          "Creating or sharing jokes and memes that ridicule Quranic verses or Islamic obligations",
+          "Mocking established religious practices such as prayer, modesty, or the call to prayer",
+          "Sitting approvingly and laughing in gatherings where religion is being ridiculed"
+        ],
+        "ar": [
+          "تداول النكات والمنشورات الساخرة من الآيات القرآنية أو الأحكام الشرعية",
+          "السخرية من الصلاة أو الحجاب أو الأذان وشعائر الدين",
+          "الجلوس والضحك في مجالس يُستهزأ فيها بآيات الله"
+        ],
+        "hi": [
+          "क़ुरआनी आयतों या धार्मिक आदेशों पर चुटकुले या मीम्स बनाना और साझा करना",
+          "नमाज़, पर्दा या अज़ान जैसे स्थापित धार्मिक प्रतीकों की खिल्ली उड़ाना",
+          "ऐसी सभा में हंसते हुए बैठे रहना जहाँ धर्म का मज़ाक़ उड़ाया जा रहा हो"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "ایمان کی بنیاد اللہ اور اس کے دین کی تعظیم و محبت پر ہے؛ استہزاء اس تعظیم کو جڑ سے ختم کر دیتا ہے۔",
+        "en": "Faith rests on reverence and love for Allah and His revelation; mockery destroys that reverence at its root.",
+        "ar": "أصل الإيمان تعظيم الله ودينه، والاستهزاء يناقض هذا التعظيم من جذوره.",
+        "hi": "ईमान की नींव अल्लाह और उसके दीन के सम्मान पर है; मज़ाक़ उड़ाना इस सम्मान को जड़ से नष्ट कर देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ التوبہ (9:65-66) کی صریح نص کی بنا پر جان بوجھ کر دین کی توہین و استہزاء عظیم ترین جرم ہے جو عقیدے کے لیے مہلک ہے۔",
+        "en": "Explicitly condemned in the strongest terms in Surah At-Tawbah (9:65–66) as a grave violation threatening the very foundation of faith.",
+        "ar": "من أعظم الذنوب وأخطرها على الإيمان بنص سورة التوبة (9:65-66).",
+        "hi": "सूरह अत-तौबा (9:65-66) की स्पष्ट आयतों के अनुसार जानबूझकर दीन का मज़ाक़ उड़ाना ईमान के लिए अत्यंत गंभीर अपराध है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 9,
+          "startAyah": 65,
+          "endAyah": 66,
+          "contextNote": {
+            "ur": "اللہ، اس کی آیات اور اس کے رسول کا مذاق اڑانے پر سخت قرآنی تنبیہ اور 'محض دل لگی' کے عذر کا رد۔",
+            "en": "Stern Quranic warning against mocking Allah, His verses, and His Messenger, rejecting the excuse of merely joking.",
+            "ar": "تحذير شديد من الاستهزاء بالله وآياته ورسوله ورد عذر الخوض واللعب.",
+            "hi": "अल्लाह, उसकी आयतों और रसूल का मज़ाक़ उड़ाने पर कड़ी चेतावनी और 'हंसी-मज़ाक़' के बहाने का खंडन।"
+          }
+        },
+        {
+          "surahNumber": 22,
+          "startAyah": 32,
+          "endAyah": 32,
+          "contextNote": {
+            "ur": "اللہ کے شعائر کی تعظیم دلوں کے تقویٰ کی علامت ہے۔",
+            "en": "Honoring the sacred symbols of Allah arises from piety of the heart.",
+            "ar": "تعظيم شعائر الله دليل تقوى القلوب.",
+            "hi": "अल्लाह के प्रतीकों का सम्मान दिल के तक़वे की निशानी है।"
+          }
+        }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "دل سے دینی وقار اور تقویٰ کا زوال، اور معاشرے میں بے ادبی و فکری انتشار۔",
+        "en": "Loss of inner reverence and spread of disrespect and spiritual cynicism in society.",
+        "ar": "ذهاب هيبة الدين من القلب وانتشار الاستخفاف في المجتمع.",
+        "hi": "दिल से धर्म के प्रति सम्मान समाप्त होता है और समाज में अनादर फैलता है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ التوبہ (9:65-66) میں ایمان ضائع ہونے اور سخت عذاب کی شدید وعید وارد ہوئی ہے۔",
+        "en": "Surah At-Tawbah (9:65–66) warns of losing faith and severe punishment unless one sincerely repents.",
+        "ar": "الوعيد الشديد في سورة التوبة (9:65-66) على الاستهزاء بالدين.",
+        "hi": "सूरह अत-तौबा (9:65-66) में ईमान के नुकसान और कड़ी सज़ा की चेतावनी दी गई है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "نوجوان نسل میں دینی اقدار کی اہمیت کم ہوتی ہے اور مقدس معاملات غیر سنجیدہ بن جاتے ہیں۔",
+        "en": "Trivializes sacred values among younger generations and erodes moral seriousness.",
+        "ar": "إضعاف هيبة القيم الدينية في نفوس الأجيال.",
+        "hi": "युवा पीढ़ी में धार्मिक मूल्यों की गंभीरता कम होती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہنسی مذاق میں کبھی دینی اصطلاحات، آیات یا عبادات کو نشانہ نہ بنائیں",
+          "اگر کسی مجلس میں دین کا مذاق اڑایا جائے تو حکمت سے منع کریں یا وہاں سے اٹھ جائیں (النساء 4:140)",
+          "ایسے سوشل میڈیا صفحات اور گروپس فوراً چھوڑ دیں جہاں مقدس شعائر پر لطیفے چلتے ہوں"
+        ],
+        "en": [
+          "Keep humor strictly away from sacred verses, prophetic teachings, and acts of worship",
+          "Politely object or leave any gathering where Allah's signs are mocked (Quran 4:140)",
+          "Unfollow social media channels that trivialize religious symbols"
+        ],
+        "ar": [
+          "تنزيه المزاح تماماً عن الآيات والأحكام والشعائر الدينية",
+          "الإنكار بحكمة أو مغادرة المجالس التي يُستهزأ فيها بالدين (النساء 4:140)",
+          "ترك الحسابات والمجموعات التي تروج للسخرية من المقدسات"
+        ],
+        "hi": [
+          "हंसी-मज़ाक़ में कभी भी आयतों, इबादतों या धार्मिक प्रतीकों को शामिल न करें",
+          "जहाँ धर्म का मज़ाक़ उड़ाया जा रहा हो वहाँ से शालीनता से उठ जाएं (क़ुरआन 4:140)",
+          "ऐसे सोशल मीडिया पेज और ग्रुप तुरंत छोड़ दें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ کے حضور شدید ندامت کے ساتھ فوری توبہ کریں اور ایمان و شہادت کی تجدید کریں",
+          "اگر سوشل میڈیا یا مجلس میں ایسی کوئی پوسٹ یا بات کی ہو تو اسے فوراً حذف کر کے رجوع کا اظہار کریں"
+        ],
+        "en": [
+          "Repent immediately with deep remorse and renew your commitment to faith",
+          "Delete any mocking posts and retract statements made publicly"
+        ],
+        "ar": [
+          "المبادرة إلى التوبة الصادقة وتجديد الإيمان بالله وتعظيم دينه",
+          "حذف أي منشورات مسيئة وإعلان الرجوع عنها"
+        ],
+        "hi": [
+          "अत्यंत पश्चाताप के साथ तुरंत अल्लाह से तौबा करें और अपने ईमान को सुदृढ़ करें",
+          "कोई भी अनुचित पोस्ट तुरंत हटाएं और सार्वजनिक रूप से खेद व्यक्त करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ اور اس کے دین کے حق کی سنگین خلاف ورزی ہے؛ اس کی اصلاح خالص توبہ، توہین آمیز مواد کے خاتمے اور آئندہ کامل تعظیمِ شعائر سے ہوتی ہے۔",
+        "en": "A grave offense against the right of Allah; remedied through sincere repentance, removing offending content, and restoring deep reverence.",
+        "ar": "تداركه بالتوبة الخالصة وإزالة كل محتوى مسيء والتزام تعظيم شعائر الله.",
+        "hi": "यह अल्लाह के हक़ का गंभीर उल्लंघन है; इसकी भरपाई सच्ची तौबा, अनुचित सामग्री हटाने और सम्मान बहाल करने से होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم شرعی و قانونی تنبیہ: علماء واضح فرق کرتے ہیں کہ دین کا استہزاء بذاتِ خود عظیم جرم ہے، مگر کسی معین فرد پر تکفیر یا قانونی کارروائی عام شہری کا کام نہیں؛ شریعت کسی فرد کو خود قانون ہاتھ میں لینے یا تشدد کی ہرگز اجازت نہیں دیتی۔ نیز کسی شخص کی ذاتی غلطی پر تنقید اور اصل دین کا مذاق اڑانے میں فرق ہے۔",
+        "en": "Critical scholarly & legal safeguard: While mocking Islam itself is grave, issuing individual takfir or taking the law into one's own hands is strictly forbidden. Vigilantism and private violence are unlawful in Islam; all legal matters belong solely to legitimate judicial authorities, and critiquing a person's personal behavior differs from mocking revelation itself.",
+        "ar": "ضابط شرعي مهم: الاستهزاء بأصل الدين جرم عظيم، غير أن الحكم على المعينين وتنفيذ العقوبات ليس للأفراد، ويحرم أخذ القانون باليد أو الاعتداء الشخصي. كما يُفرق بين نقد تصرف شخصي وبين الاستهزاء بالشريعة نفسها.",
+        "hi": "महत्वपूर्ण शरई व कानूनी नोट: किसी व्यक्ति पर व्यक्तिगत तकफ़ीर करना या कानून अपने हाथ में लेना इस्लाम में सख़्त मना है। हिंसा या निजी दंड की कोई अनुमति नहीं है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 9:65-66", "url": "https://quran.com/9/65-66"},
+        {"title": "Quran 22:32", "url": "https://quran.com/22/32"}
+      ],
+      "relatedSinIds": ["shirk_akbar", "major_hypocrisy_nifaq", "unjust_takfir_calling_kafir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": false,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "bad_omens_superstition_tiyarah",
+      "arabicName": "التطير والتشاؤم الخرافي",
+      "urduName": "بدشگونی لینا اور توہم پرستی (طیرہ)",
+      "englishName": "Superstition & Believing in Bad Omens (Tiyarah)",
+      "hindiName": "अपशकुन मानना और अंधविश्वास (तियरह)",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "tawheed_protection",
+      "subcategoryLabel": {
+        "ur": "توحید اور توکل کی حفاظت",
+        "en": "Tawheed & Reliance on Allah",
+        "ar": "حماية التوحيد والتوكل",
+        "hi": "तौहीद और तवक्कुल की रक्षा"
+      },
+      "definition": {
+        "ur": "کسی پرندے، جانور (جیسے کالی بلی)، مہینے (جیسے صفر)، عدد، تاریخ یا شخص کو منحوس سمجھ کر اپنے جائز کام روک دینا یا نقصان کا عقیدہ رکھنا۔",
+        "en": "Believing that certain animals (like a black cat), birds, months (like Safar), numbers, dates, or people bring bad luck and letting such superstitions dictate decisions.",
+        "ar": "التشاؤم بمرئي أو مسموع أو زمان أو مكان أو شخص، كالتشاؤم بشهر صفر أو بالطيور أو الأرقام، وترك العمل المباح بسبب ذلك.",
+        "hi": "किसी जानवर (जैसे काली बिल्ली), पक्षी, महीने (जैसे सफ़र), संख्या या व्यक्ति को अशुभ मानकर अपने काम रोक देना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (5757) اور صحیح مسلم (2224) میں رسول اللہ ﷺ نے زمانۂ جاہلیت کی توہم پرستی کی جڑ کاٹتے ہوئے فرمایا: 'کوئی چھوت (خود سے مؤثر) نہیں، کوئی بدشگونی نہیں، کوئی الو کی نحوست نہیں، اور صفر کے مہینے میں کوئی نحوست نہیں۔' قرآن (الاعراف 7:131) بتاتا ہے کہ نفع و نقصان اور تقدیر صرف اللہ کے اختیار میں ہے؛ چنانچہ کسی مخلوق یا وقت کو منحوس ماننا توکل اور توحید کے منافی ہے۔",
+        "en": "In Sahih al-Bukhari (5757) and Sahih Muslim (2224), the Prophet ﷺ dismantled pre-Islamic superstitions: 'There is no (self-acting) contagion, no bad omen (tiyarah), no ominous owl, and no ill luck in the month of Safar.' Surah Al-A'raf (7:131) affirms that all decree belongs to Allah alone, making superstition a direct contradiction of pure reliance upon Him.",
+        "ar": "أبطل النبي ﷺ خرافات الجاهلية في الصحيحين (البخاري 5757، مسلم 2224) بقوله: لا عدوى ولا طيرة ولا هامة ولا صفر. وأكد القرآن (الأعراف 7:131) أن الأمر كله بيد الله وحده.",
+        "hi": "सहीह बुख़ारी (5757) और सहीह मुस्लिम (2224) में नबी ﷺ ने अज्ञानता के अंधविश्वासों को समाप्त करते हुए फ़रमाया कि कोई अपशकुन नहीं और सफ़र के महीने में कोई मनहूसियत नहीं। क़ुरआन (7:131) बताता है कि सारा फ़ैसला केवल अल्लाह के हाथ में है।"
+      },
+      "examples": {
+        "ur": [
+          "ماہِ صفر یا کسی مخصوص دن کو منحوس سمجھ کر شادی یا سفر مؤخر کرنا",
+          "راستہ کاٹنے والی بلی یا چھینک آنے پر سفر یا کاروبار روک دینا",
+          "نئی دلہن یا بیٹی کی پیدائش کو کسی نقصان کے ساتھ جوڑ کر منحوس کہنا (یہ ظلم اور توہم پرستی دونوں ہے)"
+        ],
+        "en": [
+          "Postponing marriage or travel believing the month of Safar or a weekday is unlucky",
+          "Canceling errands because a black cat crossed the road or someone sneezed",
+          "Blaming a bride or newborn daughter for household misfortune (both superstition and cruel injustice)"
+        ],
+        "ar": [
+          "تأجيل الزواج أو السفر لاعتقاد شؤم شهر صفر أو يوم معين",
+          "التوقف عن العمل لمرور قطة سوداء أو سماع صوت معين",
+          "نسبة الشؤم إلى عروس أو مولودة، وهو يجمع بين الخرافة والظلم"
+        ],
+        "hi": [
+          "सफ़र महीने या किसी दिन को अशुभ मानकर विवाह या यात्रा टाल देना",
+          "काली बिल्ली के रास्ता काटने या छींक आने पर काम रोक देना",
+          "नई बहू या बेटी के जन्म को दुर्भाग्य से जोड़ना (अंधविश्वास और अन्याय दोनों)"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "بدشگونی اللہ کی تقدیر پر شک، توکل کی کمی اور مخلوق میں غیر مرئی نقصان کی طاقت ماننے (شرکِ اصغر) کا دروازہ کھولتی ہے۔",
+        "en": "Superstition undermines reliance on Allah's decree and opens the door to minor shirk by attributing hidden harm to created things.",
+        "ar": "تضعف التوكل على الله وتفتح باب الشرك الأصغر بنسبة النفع والضر لغير الله.",
+        "hi": "अपशकुन अल्लाह की तक़दीर पर संदेह और तवक्कुल की कमी को जन्म देता है तथा शिर्क-ए-असग़र का द्वार खोलता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (5757)، صحیح مسلم (2224) اور مسند و سنن کی صحیح احادیث میں بدشگونی کی نفی اور اسے شرکِ اصغر کی قسم قرار دیا گیا ہے، لہٰذا عقیدے کے گناہوں میں یہ سنگین جرم ہے۔",
+        "en": "Explicitly rejected in Sahih al-Bukhari (5757) and Sahih Muslim (2224) and classified by scholars under minor shirk—a serious sin against Tawheed.",
+        "ar": "من ذنوب العقيدة الخطيرة لورود النهي الصريح في الصحيحين (البخاري 5757، مسلم 2224) وعدّه العلماء من الشرك الأصغر.",
+        "hi": "सहीह बुख़ारी (5757) और सहीह मुस्लिम (2224) की स्पष्ट मनाही और विद्वानों द्वारा इसे शिर्क-ए-असग़र मानने के कारण यह अक़ीदे का गंभीर गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 7,
+          "startAyah": 131,
+          "endAyah": 131,
+          "contextNote": {
+            "ur": "قرآن نے واضح فرمایا کہ ان کی بدشگونی اور تقدیر کا فیصلہ اللہ ہی کے پاس ہے۔",
+            "en": "Refutes attributing misfortune as a bad omen to people, affirming that all decree rests with Allah alone.",
+            "ar": "رد نسبة الشؤم للناس وتقرير أن الأمر كله عند الله.",
+            "hi": "स्पष्ट किया गया कि लोगों को अपशकुन ठहराना गलत है, सारा फ़ैसला अल्लाह के पास है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_5757", "muslim_2224"],
+      "worldlyConsequences": {
+        "ur": "مسلسل ذہنی خوف، وسوسے، جائز مواقع کا ضیاع اور بے گناہ لوگوں پر ظلم۔",
+        "en": "Chronic anxiety, missed opportunities, irrational fears, and unfair blame placed on innocent people.",
+        "ar": "القلق والوسواس وتفويت المصالح وظلم الأبرياء.",
+        "hi": "मानसिक भय, अनावश्यक भ्रम, अवसरों की हानि और निर्दोष लोगों पर अन्याय।"
+      },
+      "afterlifeWarnings": {
+        "ur": "عقیدۂ توحید اور توکل میں نقص کا گناہ جس پر آخرت میں بازپرس ہوگی۔",
+        "en": "Incurs accountability for compromising pure Tawheed and reliance upon Allah.",
+        "ar": "الإثم العظيم للنقص في التوكل وصفاء التوحيد.",
+        "hi": "तौहीद और तवक्कुल में कमी के लिए आख़िरत में जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندانوں میں توہمات کی وجہ سے خواتین اور کمزور افراد کو 'منحوس' کہہ کر ذہنی اذیت دی جاتی ہے۔",
+        "en": "Feeds harmful cultural stigmas, especially unfairly blaming women or innocent relatives for hardship.",
+        "ar": "يغذي العادات الجاهلية وظلم النساء والأقارب بنسبة الشؤم إليهم.",
+        "hi": "परिवारों में अंधविश्वास के कारण महिलाओं और निर्दोष लोगों को मानसिक पीड़ा दी जाती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "جب بھی دل میں بدشگونی کا خیال آئے تو اللہ پر بھروسہ کرتے ہوئے اپنا جائز کام جاری رکھیں",
+          "اچھا گمان (فالِ حسن) رکھیں اور دعا پڑھیں: 'اے اللہ! تیری بھلائی کے سوا کوئی بھلائی نہیں اور تیرے فیصلے کے سوا کوئی فیصلہ نہیں'",
+          "گھر میں توہمات اور 'منحوس' جیسے الفاظ کے استعمال کو مکمل طور پر بند کریں"
+        ],
+        "en": [
+          "Whenever a superstitious thought crosses your mind, ignore it and proceed with your lawful task trusting in Allah",
+          "Cultivate optimism (fa'l hasan) and supplicate recognizing that all good comes solely from Allah",
+          "Eliminate calling any person, day, or month 'unlucky' inside the home"
+        ],
+        "ar": [
+          "المضي في العمل المباح توكلاً على الله عند خطور وساوس التشاؤم",
+          "إحسان الظن بالله والدعاء بأن الخير كله بيده وحده",
+          "منع تداول ألفاظ الشؤم والخرافات في الأسرة"
+        ],
+        "hi": [
+          "मन में अपशकुन का विचार आने पर उसे अनदेखा कर अल्लाह पर भरोसा रखते हुए अपना काम करें",
+          "सकारात्मक सोच रखें और दुआ करें कि सारी भलाई केवल अल्लाह के हाथ में है",
+          "घर में किसी व्यक्ति या समय को 'मनहूस' कहना पूरी तरह बंद करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "توہم پرستی پر اللہ سے سچی توبہ کریں اور توکل مضبوط کریں",
+          "اگر کسی شخص کو منحوس کہہ کر دل آزاری کی ہو تو اس سے معافی مانگیں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and renew pure reliance on His decree",
+          "Apologize to anyone whom you ever labeled unlucky or blamed for misfortune"
+        ],
+        "ar": [
+          "التوبة إلى الله وتجديد التوكل الصادق عليه",
+          "الاعتذار ممن وقع عليه أذى بنسبته إلى الشؤم"
+        ],
+        "hi": [
+          "अंधविश्वास पर अल्लाह से सच्ची तौबा करें और तवक्कुल मजबूत करें",
+          "यदि किसी व्यक्ति को अशुभ कहकर उसका दिल दुखाया हो तो उससे क्षमा मांगें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "توحید کی اصلاح توبہ سے ہوتی ہے؛ اور اگر بدشگونی کے تحت کسی انسان کی عزت یا حق کو نقصان پہنچایا ہو تو اس سے معافی اور حق کی بحالی لازم ہے۔",
+        "en": "Restored through sincere repentance and pure Tawheed, plus apologizing to any individual harmed by superstitious blame.",
+        "ar": "تداركه بالتوبة وتصحيح التوكل، مع طلب المسامحة ممن تضرر بالاتهام الباطل بالشؤم.",
+        "hi": "तौबा और सही तवक्कुल के साथ-साथ यदि किसी व्यक्ति को अपशकुन कहकर आहत किया हो तो उससे माफ़ी मांगना ज़रूरी है।"
+      },
+      "scholarlyNotes": {
+        "ur": "دل میں بے اختیار وہم گزر جانا گناہ نہیں بشرطیکہ انسان اس پر عمل نہ کرے اور اللہ پر بھروسہ کرتے ہوئے اسے جھٹک دے؛ گناہ اس وقت ہے جب بدشگونی کو مؤثر مان کر کام روک دیا جائے یا اس پر عقیدہ جمایا جائے۔ نیز متعدی بیماریوں سے طبی احتیاط (قرنطینہ) سنت سے ثابت ہے اور بدشگونی نہیں۔",
+        "en": "An involuntary passing superstitious thought is not sinful if one dismisses it and relies on Allah; sin occurs when one believes it or lets it stop lawful action. Also note that medical precautions against infectious illness are commanded by the Sunnah and are distinct from superstition.",
+        "ar": "لا يؤاخذ المسلم بما يخطر بقلبه بغير اختيار إذا دفعه وتوكل على الله، وإنما الإثم في العمل بالتطير. والأخذ بالأسباب الطبية للوقاية من الأمراض مشروع وليس من التطير.",
+        "hi": "मन में अनैच्छिक विचार आने पर गुनाह नहीं होता यदि उसे अल्लाह पर भरोसे से दूर कर दिया जाए। साथ ही संक्रामक रोगों से चिकित्सा सावधानी सुन्नत के अनुरूप है, अंधविश्वास नहीं।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 7:131", "url": "https://quran.com/7/131"},
+        {"title": "Sahih al-Bukhari 5757", "url": "https://sunnah.com/bukhari:5757"},
+        {"title": "Sahih Muslim 2224", "url": "https://sunnah.com/muslim:2224"}
+      ],
+      "relatedSinIds": ["visiting_fortune_tellers", "wearing_amulets_shirk_charms", "shirk_akbar"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "swearing_by_other_than_allah",
+      "arabicName": "الحلف بغير الله تعالى",
+      "urduName": "غیر اللہ کی قسم کھانا",
+      "englishName": "Swearing Oaths by Other Than Allah",
+      "hindiName": "अल्लाह के अलावा किसी और की क़सम खाना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "tawheed_protection",
+      "subcategoryLabel": {
+        "ur": "الفاظ میں توحید کی حفاظت",
+        "en": "Guarding Tawheed in Speech",
+        "ar": "حفظ ألفاظ التوحيد",
+        "hi": "वाणी में तौहीद की सुरक्षा"
+      },
+      "definition": {
+        "ur": "اللہ تعالیٰ کے اسماء و صفات کے علاوہ کسی مخلوق — مثلاً والدین، اولاد، جان، سر، نبی، کعبہ یا امانت — کی قسم کھانا۔",
+        "en": "Swearing an oath by any creation other than Allah and His attributes—such as one's parents, children, life, honor, or even prophets or the Ka'bah.",
+        "ar": "القسم بمخلوق غير الله وصفاته كالحلف بالآباء أو الأبناء أو الحياة أو الشرف أو الأنبياء أو الكعبة.",
+        "hi": "अल्लाह के नामों और सिफ़ात के अलावा किसी मख़लूक़—जैसे माता-पिता, बच्चों, जान या कसम-ए-इज़्ज़त—की क़सम खाना।"
+      },
+      "explanation": {
+        "ur": "قسم کسی ہستی کی عظمت کا اظہار ہوتی ہے، اور کامل عظمت صرف اللہ کی ہے۔ صحیح بخاری (6646) اور صحیح مسلم (1646) میں رسول اللہ ﷺ نے صریح حکم فرمایا: 'جو قسم کھانا چاہے وہ صرف اللہ کی قسم کھائے یا خاموش رہے۔' دیگر صحیح احادیث میں اسے شرکِ اصغر کی قسم قرار دیا گیا ہے، اس لیے روزمرہ گفتگو میں 'ماں کی قسم' یا 'تمہاری جان کی قسم' کہنے کی عادت چھوڑنا لازم ہے۔",
+        "en": "An oath invokes supreme veneration, which belongs to Allah alone. In Sahih al-Bukhari (6646) and Sahih Muslim (1646), the Prophet ﷺ commanded: 'Whoever wishes to swear an oath, let him swear by Allah or remain silent.' Swearing casually by one's mother, children, or life is therefore forbidden and classified under minor shirk unless accompanied by attributing divine reverence to creation.",
+        "ar": "الحلف تعظيم للمحلوف به، والكمال في التعظيم لله وحده. وفي الصحيحين (البخاري 6646، مسلم 1646): من كان حالفاً فليحلف بالله أو ليصمت. وقد عدّه العلماء من الشرك الأصغر.",
+        "hi": "क़सम किसी की महानता का प्रतीक है, जो केवल अल्लाह के लिए है। सहीह बुख़ारी (6646) और सहीह मुस्लिम (1646) में नबी ﷺ ने फ़रमाया कि जो क़सम खाना चाहे वह केवल अल्लाह की क़सम खाए या चुप रहे।"
+      },
+      "examples": {
+        "ur": [
+          "روزمرہ باتوں میں 'تمہاری قسم'، 'ماں باپ کی قسم' یا 'بچوں کی قسم' کہنا",
+          "'اپنی جان کی قسم' یا 'میرے سر کی قسم' کھانا",
+          "کسی بزرگ، مزار یا کسی مقدس مخلوق کی قسم اٹھانا"
+        ],
+        "en": [
+          "Casually saying 'I swear by my mother/father/children' in conversation",
+          "Saying 'I swear on my life' or 'by my honor'",
+          "Taking oaths by saints, shrines, or created sacred objects"
+        ],
+        "ar": [
+          "قول: وحياة أمي أو أبي أو أولادي في الحديث اليومي",
+          "الحلف بالشرف أو الحياة أو الأمانة",
+          "الحلف بالأولياء أو الكعبة أو المخلوقات"
+        ],
+        "hi": [
+          "बातचीत में 'माँ-बाप की क़सम' या 'बच्चों की क़सम' कहना",
+          "'अपनी जान की क़सम' या 'इज़्ज़त की क़सम' खाना",
+          "किसी बुज़ुर्ग या मख़लूक़ की क़सम उठाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ مخلوق کو وہ تعظیم دینے کا لفظی راستہ ہے جو صرف خالق کا حق ہے اور سنتِ صحیحہ میں اس سے صریح ممانعت ہے۔",
+        "en": "It directs verbal veneration reserved exclusively for the Creator toward creation and violates an explicit prophetic prohibition.",
+        "ar": "فيه تعظيم للمخلوق بما لا يليق إلا بالخالق ومخالفة للنهي النبوي الصريح.",
+        "hi": "यह मख़लूक़ को वह सम्मान देना है जो केवल ख़ालिक़ का हक़ है और सहीह सुन्नत की स्पष्ट मनाही का उल्लंघन है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "جمہور اہلِ علم (حنابلہ، مالکیہ، محققین) کے نزدیک غیر اللہ کی قسم حرام اور شرکِ اصغر (الفاظ کا کبیرہ گناہ) ہے، جبکہ شافعیہ اور بعض دیگر فقہاء نے بغیر تعظیمِ عبادت کے اسے مکروہ تحریمی/تنزیہی کے درجے میں بھی بیان کیا ہے۔",
+        "en": "The majority of scholars classify it as forbidden (haram) and a form of minor shirk (a major verbal sin), while some Shafi'i jurists view it as severely disliked unless done with divine veneration. Avoiding it strictly is required.",
+        "ar": "يرى جمهور العلماء تحريمه وكونه من الشرك الأصغر، وذهب بعض الشافعية إلى الكراهة إن لم يقصد تعظيمه كتعظيم الله، والواجب اجتنابه مطلقاً.",
+        "hi": "जमहूर विद्वान इसे हराम और शिर्क-ए-असग़र मानते हैं, जबकि कुछ शाफ़ई फ़ुक़हा ने बिना इबादत के भाव के इसे मकरूह भी कहा है; इससे पूर्णतः बचना आवश्यक है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_6646", "muslim_1646"],
+      "worldlyConsequences": {
+        "ur": "گفتگو میں دینی احتیاط کی کمی اور توحید کی حساسیت کمزور پڑنا۔",
+        "en": "Breeds carelessness in speech and weakens mindfulness of Tawheed.",
+        "ar": "التساهل في ألفاظ التوحيد وضعف المراقبة اللسانية.",
+        "hi": "बोलचाल में धार्मिक सावधानी की कमी और तौहीद के प्रति संवेदनशीलता घटती है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "نبی ﷺ کے صریح حکم کی مخالفت اور شرکِ اصغر کے گناہ کا اندیشہ۔",
+        "en": "Accountability for violating an explicit prophetic command and falling into minor shirk.",
+        "ar": "المساءلة على مخالفة النهي النبوي والوقوع في الشرك الأصغر.",
+        "hi": "स्पष्ट नबवी आदेश के उल्लंघन और शिर्क-ए-असग़र के गुनाह की जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھروں میں بچے بھی والدین کی دیکھا دیکھی غیر اللہ کی قسمیں کھانے کے عادی بن جاتے ہیں۔",
+        "en": "Children pick up the careless habit of swearing by parents or objects from adults.",
+        "ar": "ينشأ الأبناء على تقليد الكبار في الحلف بغير الله.",
+        "hi": "बच्चे भी बड़ों को देखकर माता-पिता या चीज़ों की क़समें खाने की आदत डाल लेते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "بلا ضرورت قسم کھانے کی عادت ہی ترک کر دیں؛ سچ بولنے کے لیے قسم ضروری نہیں",
+          "اگر واقعی شرعی ضرورت ہو تو صرف 'واللہ' (اللہ کی قسم) کہیں",
+          "اگر بے دھیانی میں زبان سے نکل جائے تو فوراً 'لَا إِلٰهَ إِلَّا اللَّهُ' اور استغفار پڑھیں"
+        ],
+        "en": [
+          "Break the habit of swearing casually; truthful speech rarely needs an oath",
+          "When an oath is genuinely needed, swear only by Allah ('Wallahi')",
+          "If it slips out by habit, immediately say 'La ilaha illallah' and seek forgiveness"
+        ],
+        "ar": [
+          "ترك الإكثار من الحلف عموماً والاكتفاء بالصدق",
+          "الاقتصار على الحلف بالله وحده عند الحاجة",
+          "قول 'لا إله إلا الله' والاستغفار فوراً إذا سبق به اللسان"
+        ],
+        "hi": [
+          "अनावश्यक क़सम खाने की आदत ही छोड़ दें; सच बोलने के लिए क़सम ज़रूरी नहीं",
+          "जब वास्तव में ज़रूरी हो तो केवल अल्लाह की क़सम खाएं",
+          "यदि आदतवश मुंह से निकल जाए तो तुरंत 'ला इलाहा इल्लल्लाह' और इस्तिग़फ़ार पढ़ें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے توبہ و استغفار کریں اور 'لَا إِلٰهَ إِلَّا اللَّهُ' کہیں",
+          "آئندہ زبان کی حفاظت کا پختہ عزم کریں"
+        ],
+        "en": [
+          "Repent to Allah, recite 'La ilaha illallah', and seek forgiveness",
+          "Resolve firmly to guard your tongue from swearing by anything other than Allah"
+        ],
+        "ar": [
+          "التوبة والاستغفار وقول لا إله إلا الله",
+          "العزم على حفظ اللسان من الحلف بغير الله"
+        ],
+        "hi": [
+          "अल्लाह से तौबा और इस्तिग़फ़ार करें और 'ला इलाहा इल्लल्लाह' कहें",
+          "भविष्य में ज़बान की हिफ़ाज़त का पक्का संकल्प लें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "غیر اللہ کی قسم شرعاً منعقد نہیں ہوتی، اس لیے اس کے توڑنے پر مالی کفارہ نہیں بلکہ کھانے پر توبہ و استغفار اور کلمۂ توحید پڑھنا ہے۔",
+        "en": "An oath sworn by other than Allah is not legally binding and carries no kaffarah if broken; its remedy is sincere repentance and saying 'La ilaha illallah'.",
+        "ar": "لا ينعقد الحلف بغير الله ولا كفارة فيه، وإنما الواجب التوبة والاستغفار وتجديد التوحيد.",
+        "hi": "अल्लाह के अलावा किसी और की क़सम शरई रूप से मान्य नहीं होती, इसलिए उस पर कफ़्फ़ारा नहीं बल्कि तौबा और कलिमा-ए-तौहीद पढ़ना है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علمائے کرام وضاحت کرتے ہیں کہ اگر کوئی شخص اللہ کی قسم کے بجائے محض زبان کی عادت سے ماں باپ کی قسم کھائے تو یہ شرکِ اصغر ہے جو ایمان سے خارج نہیں کرتا، تاہم اسے چھوڑنا اور توبہ کرنا لازم ہے۔",
+        "en": "Scholars clarify that habitual swearing by parents or life without attributing divinity to them is minor shirk—it does not take a Muslim out of Islam, yet must be abandoned and repented of.",
+        "ar": "يوضح العلماء أن الحلف بغير الله على سبيل العادة دون اعتقاد مساواته بالله شرك أصغر لا يخرج من الإسلام، ويجب التوبة منه.",
+        "hi": "विद्वान स्पष्ट करते हैं कि केवल आदतवश माता-पिता की क़सम खाना शिर्क-ए-असग़र है जो किसी को इस्लाम से बाहर नहीं करता, फिर भी इसे छोड़ना और तौबा करना अनिवार्य है।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 6646", "url": "https://sunnah.com/bukhari:6646"},
+        {"title": "Sahih Muslim 1646", "url": "https://sunnah.com/muslim:1646"}
+      ],
+      "relatedSinIds": ["false_oath_yameen_ghamoos", "shirk_akbar", "wearing_amulets_shirk_charms"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    },
+    {
+      "id": "innovating_in_religion_bidah",
+      "arabicName": "الابتداع في الدين (البدعة)",
+      "urduName": "دین میں نئی ایجاد (بدعت)",
+      "englishName": "Religious Innovation (Bid'ah)",
+      "hindiName": "दीन में नई ईजाद (बिदअत)",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "sunnah_adherence",
+      "subcategoryLabel": {
+        "ur": "اتباعِ سنت اور کمالِ دین",
+        "en": "Adherence to Authentic Sunnah",
+        "ar": "اتباع السنة وكمال الدين",
+        "hi": "सुन्नत का अनुसरण और दीन की पूर्णता"
+      },
+      "definition": {
+        "ur": "قرآن و سنت کے کسی معتبر شرعی ثبوت کے بغیر اللہ کے تقرب اور عبادت کے نام پر کوئی نیا دینی طریقہ، رسم یا عقیدہ ایجاد کرنا۔",
+        "en": "Inventing a new act of worship, religious ritual, or creed presented as a means of drawing nearer to Allah without valid basis in the Quran and authentic Sunnah.",
+        "ar": "إحداث طريقة في الدين على سبيل العبادة والتقرب إلى الله بغير دليل شرعي معتبر من الكتاب والسنة.",
+        "hi": "क़ुरआन और सुन्नत के किसी प्रामाणिक आधार के बिना इबादत या धार्मिक रीति के रूप में कोई नया तरीक़ा या अक़ीदा गढ़ना।"
+      },
+      "explanation": {
+        "ur": "سورۃ المائدہ (5:3) میں اللہ تعالیٰ نے دین کی تکمیل کا اعلان فرما دیا: 'آج میں نے تمہارے لیے تمہارا دین مکمل کر دیا۔' اور صحیح بخاری (2697) و صحیح مسلم (1718) میں رسول اللہ ﷺ نے فرمایا: 'جس نے ہمارے اس دین میں کوئی ایسی نئی بات نکالی جو اس میں سے نہیں ہے تو وہ مردود ہے۔' عبادات توقیفی ہیں یعنی وہی طریقہ مقبول ہے جو وحی اور سنت سے ثابت ہو۔",
+        "en": "In Surah Al-Ma'idah (5:3), Allah declared the perfection and completion of Islam. In Sahih al-Bukhari (2697) and Sahih Muslim (1718), the Prophet ﷺ stated: 'Whoever introduces into this matter of ours something that is not part of it will have it rejected.' Acts of worship require authentic scriptural basis.",
+        "ar": "أعلن الله كمال الدين في سورة المائدة (5:3)، وقال النبي ﷺ في الصحيحين (البخاري 2697، مسلم 1718): من أحدث في أمرنا هذا ما ليس منه فهو رد. فالأصل في العبادات التوقيف والاتباع.",
+        "hi": "सूरह अल-माइदा (5:3) में अल्लाह ने दीन की पूर्णता की घोषणा की। सहीह बुख़ारी (2697) और सहीह मुस्लिम (1718) में नबी ﷺ ने फ़रमाया कि जो हमारे इस दीन में कोई नई बात निकाले जो इसमें नहीं है, वह अस्वीकार्य है।"
+      },
+      "examples": {
+        "ur": [
+          "اپنی طرف سے مخصوص اوقات یا تعداد کی ایسی عبادات کو لازم قرار دینا جن کا ثبوت سنت سے نہ ہو",
+          "من گھڑت رسومات کو دین کا ضروری حصہ سمجھنا اور ان کے تارک کو ملامت کرنا",
+          "قرآن و سنت کے خلاف نئے اعتقادی نظریات ایجاد کرنا"
+        ],
+        "en": [
+          "Prescribing newly invented rituals or fixed worship routines as religiously required without scriptural evidence",
+          "Treating cultural customs as obligatory religious rites and condemning those who omit them",
+          "Inventing doctrinal beliefs contradicting the Quran and Sunnah"
+        ],
+        "ar": [
+          "اختراع عبادات مقيدة بأوقات أو أعداد لم تثبت في الشرع واعتقاد لزومها",
+          "جعل العادات والأعراف كالشعائر الواجبة وتأثيم تاركها",
+          "إحداث عقائد مخالفة للكتاب والسنة"
+        ],
+        "hi": [
+          "बिना शरई प्रमाण के नए धार्मिक अनुष्ठान या नियम बनाकर उन्हें ज़रूरी ठहराना",
+          "सांस्कृतिक रस्मों को अनिवार्य धार्मिक कर्तव्य मान लेना",
+          "क़ुरआन और सुन्नत के विपरीत नए अक़ीदे गढ़ना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "بدعت دین کے کامل ہونے پر گویا اعتراض ہے، سنت کو مردہ کرتی ہے، اور امت میں افتراق پیدا کرتی ہے۔",
+        "en": "Religious innovation implies the revealed faith was incomplete, sidelines authentic Sunnah, and divides the community.",
+        "ar": "الابتداع استدراك على كمال الشريعة، وإماتة للسنن، وسبب لتفرق الأمة.",
+        "hi": "बिदअत दीन की पूर्णता पर प्रश्नचिह्न लगाती है, असली सुन्नत को पीछे धकेलती है और समाज में विभाजन पैदा करती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (5:3) اور صحیحین (بخاری 2697، مسلم 1718) میں عمل کے مردود ہونے کی صریح نص کے باعث دینی بدعت کبیرہ گناہ ہے، جبکہ بعض بدعات (اعتقادی بمقابلہ عملی) کے درجات مختلف ہوتے ہیں۔",
+        "en": "Supported by Surah Al-Ma'idah (5:3) and the explicit rejection in Sahih al-Bukhari (2697) and Sahih Muslim (1718); scholars distinguish degrees of severity between doctrinal and ritual innovations.",
+        "ar": "من الكبائر بنص المائدة (5:3) والصحيحين (البخاري 2697، مسلم 1718)، وتتفاوت مراتبها بين البدع الاعتقادية والعملية.",
+        "hi": "सूरह अल-माइदा (5:3) और सहीह बुख़ारी (2697) व मुस्लिम (1718) की स्पष्ट चेतावनी के अनुसार यह कबीरा गुनाह है, जिसकी गंभीरता अक़ीदे और अमल के अनुसार भिन्न होती है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 3,
+          "endAyah": 3,
+          "contextNote": {
+            "ur": "اللہ تعالیٰ نے دینِ اسلام کو مکمل فرما دیا ہے، لہٰذا اس میں نئے اضافے کی گنجائش نہیں۔",
+            "en": "Declares the perfection and completion of Islam, leaving no need for invented religious additions.",
+            "ar": "تقرير إكمال الدين وإتمام النعمة.",
+            "hi": "दीन-ए-इस्लाम की पूर्णता की घोषणा।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_2697", "muslim_1718"],
+      "worldlyConsequences": {
+        "ur": "دین میں غیر ضروری بوجھ، سماجی رسومات کا خرچ، اور امت میں فرقہ وارانہ تنازعات۔",
+        "en": "Creates unnecessary religious burdens, costly cultural rituals, and sectarian tension.",
+        "ar": "إثقال الناس بتكاليف لم يشرعها الله وزيادة النزاع والفرقة.",
+        "hi": "अनावश्यक धार्मिक बोझ, खर्चीली रस्में और सामाजिक मतभेद बढ़ते हैं।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین کے مطابق بدعت والا عمل اللہ کے ہاں مردود ہے اور مشقت کے باوجود ثواب سے محروم رہتا ہے۔",
+        "en": "Innovated acts of worship are rejected by Allah despite the effort invested (Bukhari 2697, Muslim 1718).",
+        "ar": "رد العمل المبتدع وعدم قبوله عند الله رغم المشقة فيه.",
+        "hi": "सहीह बुख़ारी और मुस्लिम के अनुसार बिदअत वाला अमल मेहनत के बावजूद अल्लाह के यहाँ अस्वीकार कर दिया जाता है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "اصل ثابت شدہ سنتیں پسِ پشت چلی جاتی ہیں اور لوگ رواج کو دین سمجھنے لگتے ہیں۔",
+        "en": "Authentic prophetic practices fade as local customs overshadow established Sunnah.",
+        "ar": "تتراجع السنن الصحيحة وتحل محلها الرسوم والعادات.",
+        "hi": "असली सुन्नतें पीछे छूट जाती हैं और लोग परंपराओं को ही धर्म समझने लगते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "مستند علماء اور صحیح احادیث سے ثابت شدہ سنتوں کو سیکھیں اور ان پر عمل کریں",
+          "ثابت شدہ سنتیں اتنی کثیر ہیں کہ وہی انسان کی زندگی بھر کی عبادت کے لیے کافی ہیں",
+          "دنیاوی سہولیات (مثلاً موبائل، مائیکروفون، طباعت) اور دینی عبادت کی بدعت کا فرق سمجھیں"
+        ],
+        "en": [
+          "Learn and practice the vast wealth of authentic Sunnah from reliable scholarship",
+          "Verify whether a ritual has authentic evidence before treating it as religious duty",
+          "Understand the clear distinction between modern worldly tools (phones, microphones, printing) and religious innovation in worship"
+        ],
+        "ar": [
+          "تعلم السنن الصحيحة الثابتة والعمل بها",
+          "التثبت من الدليل الشرعي قبل التزام أي عبادة جديدة",
+          "التمييز بين الوسائل الدنيوية المباحة وبين البدعة في أصل العبادة"
+        ],
+        "hi": [
+          "प्रामाणिक विद्वानों और सहीह हदीसों से साबित सुन्नतों को सीखें और उन पर अमल करें",
+          "किसी नए अनुष्ठान को धर्म का हिस्सा मानने से पहले उसका शरई प्रमाण जांचें",
+          "आधुनिक सांसारिक साधनों (फ़ोन, माइक, प्रिंटिंग) और इबादत की बिदअत में अंतर समझें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "غیر ثابت شدہ دینی رسومات ترک کر کے اللہ سے توبہ کریں",
+          "اپنی عبادت کو قرآن اور صحیح سنت کے مطابق ڈھال لیں",
+          "دوسروں کو بھی حکمت، نرمی اور ادب کے ساتھ سنت کی تعلیم دیں"
+        ],
+        "en": [
+          "Abandon unverified religious innovations and repent sincerely to Allah",
+          "Align your worship with the Quran and authentic Sunnah",
+          "Invite others toward authentic Sunnah with wisdom, gentleness, and respect"
+        ],
+        "ar": [
+          "ترك المحدثات والتوبة الصادقة إلى الله",
+          "توجيه العبادة وفق هدي الكتاب والسنة الصحيحة",
+          "الدعوة إلى السنة بالحكمة والموعظة الحسنة"
+        ],
+        "hi": [
+          "अप्रमाणित धार्मिक रस्मों को छोड़कर अल्लाह से सच्ची तौबा करें",
+          "अपनी इबादत को क़ुरआन और सहीह सुन्नत के अनुरूप बनाएं",
+          "दूसरों को भी विनम्रता और समझदारी से सुन्नत की ओर बुलाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ حقِ الٰہی سے متعلق گناہ ہے؛ اس کی تلافی بدعت ترک کرنے، سنت پر عمل کرنے اور اگر کسی کو غلط رسم کی ترغیب دی ہو تو نرمی سے صحیح بات واضح کرنے سے ہوتی ہے۔",
+        "en": "Rectified by abandoning the innovation, adhering to authentic Sunnah, and gently clarifying the truth to anyone previously taught the unverified practice.",
+        "ar": "تداركه بترك البدعة وإحياء السنة وبيان الحق برفق لمن تلقاها عنه.",
+        "hi": "इसकी भरपाई बिदअत छोड़ने, सुन्नत अपनाने और जिन लोगों को गलत तरीक़ा बताया था उन्हें विनम्रता से सही बात समझाने से होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم علمی توازن: فقہاء میں بعض فروعی و اجتہادی مسائل (جہاں شریعت کے عمومی اصول سے استدلال کا اختلاف ہو) میں دائرۂ بدعت کے تعین پر علمی اختلاف رہا ہے، اور دنیاوی ٹیکنالوجی یا انتظامی سہولیات بدعتِ مذمومہ نہیں۔ نیز اہلِ علم کی رائے کے اختلاف کو بنیاد بنا کر عام مسلمانوں پر تکفیر یا فتنہ پھیلانا سخت منع ہے۔",
+        "en": "Important scholarly balance: Mundane inventions and administrative tools (apps, microphones, schools) are NOT religious Bid'ah. Additionally, recognized juristic schools have nuanced debates over certain derivative practices grounded in general principles; such scholarly disagreements must never be used to declare fellow Muslims disbelievers or sow hatred.",
+        "ar": "توازن علمي مهم: الوسائل الدنيوية والتقنية الحديثة ليست من البدعة المذمومة، كما أن المسائل الاجتهادية التي يختلف فيها العلماء بناءً على عموم الأدلة لا يجوز أن تكون سبباً للتكفير أو التباغض بين المسلمين.",
+        "hi": "महत्वपूर्ण संतुलन: आधुनिक तकनीक और शैक्षणिक साधन निंदनीय बिदअत नहीं हैं। साथ ही फ़िक़ही मतभेद वाले मसलों को लेकर मुसलमानों के बीच नफ़रत या तकफ़ीर करना सख़्त मना है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:3", "url": "https://quran.com/5/3"},
+        {"title": "Sahih al-Bukhari 2697", "url": "https://sunnah.com/bukhari:2697"},
+        {"title": "Sahih Muslim 1718", "url": "https://sunnah.com/muslim:1718"}
+      ],
+      "relatedSinIds": ["fabricating_lies_on_prophet", "speaking_without_knowledge_religion", "distorting_revelation_tafsir_opinion"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "concealing_religious_knowledge",
+      "arabicName": "كتمان العلم الشرعي الواجب بيانه",
+      "urduName": "ضرورت کے وقت حق اور دینی علم چھپانا",
+      "englishName": "Concealing Beneficial Religious Knowledge",
+      "hindiName": "ज़रूरत के समय सच्चाई और दीनी इल्म छिपाना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "knowledge_trust",
+      "subcategoryLabel": {
+        "ur": "علم کی امانت",
+        "en": "Trust of Sacred Knowledge",
+        "ar": "أمانة العلم الشرعي",
+        "hi": "इल्म की अमानत"
+      },
+      "definition": {
+        "ur": "کسی واضح شرعی حکم یا ہدایت کا علم رکھنے کے باوجود جب لوگوں کو اس کی ضرورت ہو یا پوچھا جائے تو دنیاوی مفاد، خوف یا حسد کی وجہ سے اسے چھپا لینا۔",
+        "en": "Deliberately withholding clear, needed religious guidance or truth when asked or when people need it, out of worldly self-interest, envy, or cowardice.",
+        "ar": "إخفاء ما أنزل الله من البينات والهدى عند الحاجة إلى بيانه أو عند السؤال عنه بدافع الهوى أو المصلحة الدنيوية أو الحسد.",
+        "hi": "स्पष्ट धार्मिक मार्गदर्शन या सत्य का ज्ञान होने के बावजूद ज़रूरत या पूछे जाने पर स्वार्थ, भय या ईर्ष्या से उसे छिपा लेना।"
+      },
+      "explanation": {
+        "ur": "سورۃ البقرہ (2:159 اور 2:174) میں ان اہلِ علم کے لیے انتہائی سخت وعید آئی ہے جو اللہ کی نازل کردہ واضح تعلیمات کو تھوڑے سے دنیاوی مفاد کے بدلے چھپاتے ہیں۔ علمِ دین اللہ کی امانت ہے جسے دیانتداری اور حکمت کے ساتھ آگے پہنچانا اہلِ علم کی ذمہ داری ہے۔",
+        "en": "Surah Al-Baqarah (2:159 and 2:174) delivers a severe warning against those who conceal the clear proofs and guidance Allah revealed in exchange for paltry worldly gain. Authentic knowledge is a trust that must be conveyed honestly when needed.",
+        "ar": "جاء الوعيد الشديد في سورة البقرة (2:159 و2:174) لمن يكتم ما أنزل الله من البينات والهدى ويشترون به ثمناً قليلاً، لأن العلم الشرعي أمانة يجب أداؤها.",
+        "hi": "सूरह अल-बक़रा (2:159 और 2:174) में उन लोगों को कड़ी चेतावनी दी गई है जो थोड़े सांसारिक लाभ के लिए अल्लाह के स्पष्ट मार्गदर्शन को छिपाते हैं।"
+      },
+      "examples": {
+        "ur": [
+          "کسی کاروباری یا سیاسی فائدے کے لیے صریح حرام کو حرام کہنے سے گریز کرنا اور حکم چھپانا",
+          "کسی سائل کے جائز دینی سوال کا علم ہوتے ہوئے حسد یا بخل کی وجہ سے جواب نہ دینا",
+          "طلبہ کو درست علم سکھانے میں جان بوجھ کر بخل کرنا"
+        ],
+        "en": [
+          "Hiding a clear religious ruling to protect financial or political patrons",
+          "Refusing to answer a sincere seeker's essential question out of envy or selfishness",
+          "Withholding vital correction when someone is unknowingly committing a clear violation"
+        ],
+        "ar": [
+          "إخفاء الحكم الشرعي الواضح مجاملة لأصحاب النفوذ أو لمصلحة مالية",
+          "الامتناع عن إجابة السائل المحتاج حسداً أو بخلاً بالعلم",
+          "السكوت المتعمد عن بيان الحق عند تعين الحاجة"
+        ],
+        "hi": [
+          "आर्थिक या राजनीतिक लाभ के लिए स्पष्ट धार्मिक नियम को छिपाना",
+          "ईर्ष्या या स्वार्थ के कारण किसी जिज्ञासु के ज़रूरी प्रश्न का उत्तर न देना",
+          "आवश्यकता के समय जानबूझकर सत्य को दबाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "علم چھپانا وحی کی امانت میں خیانت اور لوگوں کو جہالت و گمراہی میں چھوڑ دینے کے مترادف ہے۔",
+        "en": "Withholding needed guidance betrays the trust of sacred knowledge and leaves people in avoidable ignorance.",
+        "ar": "كتمان العلم خيانة لأمانة البلاغ وترك للناس في الجهالة.",
+        "hi": "इल्म छिपाना अमानत में ख़यानत है और लोगों को अज्ञानता में छोड़ना है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ البقرہ (2:159 اور 2:174) میں اللہ کی لعنت اور پیٹ میں آگ بھرنے کی سخت وعید کے باعث اسے کبیرہ گناہ شمار کیا جاتا ہے۔",
+        "en": "Classified as a major sin based on the severe warnings of curse and fire in Surah Al-Baqarah (2:159, 2:174).",
+        "ar": "من الكبائر لورود وعيد اللعن وأكل النار في سورة البقرة (2:159 و2:174).",
+        "hi": "सूरह अल-बक़रा (2:159, 2:174) की कड़ी चेतावनियों के कारण यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 159,
+          "endAyah": 159,
+          "contextNote": {
+            "ur": "اللہ کی نازل کردہ واضح ہدایت چھپانے والوں پر سخت وعید۔",
+            "en": "Stern warning against concealing the clear proofs and guidance Allah has revealed.",
+            "ar": "الوعيد الشديد لمن يكتم ما أنزل الله من البينات والهدى.",
+            "hi": "अल्लाह के स्पष्ट मार्गदर्शन को छिपाने वालों पर कड़ी चेतावनी।"
+          }
+        },
+        {
+          "surahNumber": 2,
+          "startAyah": 174,
+          "endAyah": 174,
+          "contextNote": {
+            "ur": "دنیاوی مفاد کے لیے کتابِ الٰہی کے احکام چھپانے کا انجام۔",
+            "en": "Warns against concealing scripture to sell it for a small worldly price.",
+            "ar": "بيان عاقبة من يكتم ما أنزل الله من الكتاب ويشترون به ثمناً قليلاً.",
+            "hi": "सांसारिक लाभ के लिए अल्लाह की किताब की बातें छिपाने का अंजाम।"
+          }
+        }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "علم کی برکت کا خاتمہ، باطنی بے چینی اور معاشرے میں جہالت کا فروغ۔",
+        "en": "Loss of blessing in knowledge, guilty conscience, and spread of ignorance.",
+        "ar": "ذهاب بركة العلم وانتشار الجهل في المجتمع.",
+        "hi": "इल्म की बरकत समाप्त होती है और समाज में अज्ञानता बढ़ती है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآنِ مجید (2:159، 2:174) میں لعنت اور سخت عذاب کی وعید بیان ہوئی ہے جب تک توبہ اور بیانِ حق نہ کر لیا جائے (2:160)۔",
+        "en": "Severe warning in Surah Al-Baqarah (2:159, 2:174) unless one repents, mends, and makes the truth clear (2:160).",
+        "ar": "الوعيد في البقرة (2:159 و174) إلا لمن تاب وأصلح وبيّن (2:160).",
+        "hi": "क़ुरआन (2:159, 2:174) में कड़ी चेतावनी है, सिवाय उनके जो तौबा करें, सुधार करें और सत्य स्पष्ट करें (2:160)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "لوگ غلطیوں میں مبتلا رہتے ہیں اور اہلِ علم پر سماجی اعتماد مجروح ہوتا ہے۔",
+        "en": "People remain trapped in error and public trust in scholarship is damaged.",
+        "ar": "بقاء الناس في الخطأ وتضرر الثقة بأهل العلم.",
+        "hi": "लोग गलतियों में पड़े रहते हैं और विद्वानों पर समाज का विश्वास घटता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "جو صحیح علم معلوم ہو اسے اخلاص اور حکمت کے ساتھ ضرورت مندوں تک پہنچائیں",
+          "دنیاوی مفاد یا لوگوں کی ناراضی کو حق بات بیان کرنے کی راہ میں رکاوٹ نہ بنائیں",
+          "جو مسئلہ معلوم نہ ہو وہاں صاف 'مجھے علم نہیں' کہہ کر مستند عالم کی طرف رہنمائی کریں"
+        ],
+        "en": [
+          "Share verified beneficial knowledge sincerely and wisely when needed",
+          "Never allow financial or social pressure to silence clear truth",
+          "If unsure about a ruling, honestly say 'I do not know' and refer to a qualified scholar"
+        ],
+        "ar": [
+          "نشر العلم الصحيح بإخلاص وحكمة عند الحاجة",
+          "عدم السماح للمصالح الدنيوية بمنع بيان الحق",
+          "قول 'لا أعلم' عند الجهل بالمسألة والإحالة إلى أهل الاختصاص"
+        ],
+        "hi": [
+          "सही और उपयोगी इल्म को ईमानदारी व समझदारी से ज़रूरतमंदों तक पहुँचाएं",
+          "सांसारिक स्वार्थ को सत्य कहने में बाधा न बनने दें",
+          "जिस मसले का ज्ञान न हो, वहाँ ईमानदारी से 'मुझे नहीं मालूम' कहकर योग्य विद्वान से पूछने को कहें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "سورۃ البقرہ (2:160) کے تین مراحل اختیار کریں: توبہ کریں، اصلاح کریں، اور جو حق چھپایا تھا اسے واضح طور پر بیان کریں"
+        ],
+        "en": [
+          "Follow the three steps of Surah Al-Baqarah (2:160): repent sincerely, rectify your conduct, and clearly declare the truth that was withheld"
+        ],
+        "ar": [
+          "تحقيق شروط الآية (البقرة 2:160): التوبة والإصلاح وبيان الحق الذي كُتم"
+        ],
+        "hi": [
+          "सूरह अल-बक़रा (2:160) के तीन कदम अपनाएं: तौबा करें, सुधार करें और जो सत्य छिपाया था उसे स्पष्ट रूप से बताएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "علم چھپانے کی تلافی کے لیے قرآن نے صریحاً 'توبہ اور اصلاح کے ساتھ بیانِ حق' (2:160) کو لازم قرار دیا ہے۔",
+        "en": "The Quran itself (2:160) stipulates that restitution for concealing knowledge requires repentance, reform, and openly clarifying the concealed truth.",
+        "ar": "اشترط القرآن (البقرة 2:160) لقبول التوبة هنا الإصلاح والبيان الصريح لما كُتم.",
+        "hi": "क़ुरआन (2:160) के अनुसार इल्म छिपाने की भरपाई तौबा, सुधार और छिपाए गए सत्य को स्पष्ट रूप से बताने से होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فرق: علمی تدریج اور حکمت کے تحت کسی پیچیدہ مسئلے کو ایسے موقع پر بیان نہ کرنا جہاں مخاطب کی سمجھ سے بالاتر ہو یا شدید فتنے کا اندیشہ ہو، اور جب دوسرے اہلِ علم بیان کر رہے ہوں، تو وہ مذموم کتمان نہیں؛ نیز غیر عالم کا فتویٰ نہ دینا احتیاط ہے، کتمانِ علم نہیں۔",
+        "en": "Nuance: Practicing pedagogical wisdom (teaching gradually according to the listener's level) or refraining from issuing fatwas when unqualified is NOT sinful concealment; the sin applies to one who knows clear truth and withholds it when specifically needed.",
+        "ar": "فائدة مهمة: مراعاة الحكمة والتدرج في التعليم، أو إحجام غير المتخصص عن الإفتاء، ليس من كتمان العلم المذموم.",
+        "hi": "महत्वपूर्ण अंतर: श्रोता की समझ के अनुसार क्रमशः सिखाना या अयोग्य होने पर फ़तवा न देना इल्म छिपाना नहीं है; गुनाह तब है जब स्पष्ट ज्ञान होते हुए ज़रूरत पर स्वार्थ से रोका जाए।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 2:159", "url": "https://quran.com/2/159"},
+        {"title": "Quran 2:174", "url": "https://quran.com/2/174"}
+      ],
+      "relatedSinIds": ["speaking_without_knowledge_religion", "distorting_revelation_tafsir_opinion", "withholding_true_testimony"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": false,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "wearing_amulets_shirk_charms",
+      "arabicName": "تعليق التمائم الشركية والخيوط للبركة",
+      "urduName": "شرکیہ تعویذ، دھاگے اور کڑے بطورِ محافظ پہننا",
+      "englishName": "Wearing Shirk Amulets & Protective Charms",
+      "hindiName": "शिर्किया तावीज़, धागे और टोटके सुरक्षा के लिए पहनना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "tawheed_protection",
+      "subcategoryLabel": {
+        "ur": "توحید اور مسنون رقیہ",
+        "en": "Tawheed vs. Superstitious Charms",
+        "ar": "التوحيد والرقية المشروعة",
+        "hi": "तौहीद और मसनून रुक़या"
+      },
+      "definition": {
+        "ur": "نظرِ بد، بیماری یا آفت سے حفاظت کے عقیدے سے شرکیہ الفاظ، غیر معلوم طلسمات، کالے دھاگے، کڑے، گھوڑے کی نال یا نیلی آنکھ (Evil Eye Charm) لٹکانا یا پہننا۔",
+        "en": "Wearing or hanging talismans, unknown symbols, black threads, rings, horseshoes, or 'evil eye' charms believing they ward off harm or bring protection.",
+        "ar": "تعليق التمائم والطلاسم المجهولة أو الخيوط والخرز والحلق اعتقاداً أنها تدفع الضر أو تجلب النفع أو تقي من العين.",
+        "hi": "बुरी नज़र, बीमारी या संकट से बचने के विश्वास से अज्ञात मंत्र, काला धागा, छल्ला, घोड़े की नाल या नीली आंख (टोटका) पहनना या लटकाना।"
+      },
+      "explanation": {
+        "ur": "سورۃ یونس (10:107) میں اللہ فرماتا ہے کہ اگر اللہ تمہیں کوئی تکلیف پہنچائے تو اس کے سوا کوئی دور کرنے والا نہیں۔ صحیح بخاری (3005) میں رسول اللہ ﷺ نے اونٹوں کے گلے سے تانت کے پٹے (جو جاہلیت میں نظرِ بد سے بچاؤ کے لیے باندھے جاتے تھے) کاٹ دینے کا حکم فرمایا۔ حفاظت کا مسنون طریقہ قرآنِ مجید (معوذتین، آیۃ الکرسی) اور صحیح اذکار پڑھنا ہے۔",
+        "en": "Surah Yunus (10:107) affirms that none can remove harm or grant good except Allah. In Sahih al-Bukhari (3005), the Prophet ﷺ ordered that protective bowstring collars hung on camels to ward off the evil eye be cut off. Authentic Islamic protection is through Quranic recitation (Ayat al-Kursi, Al-Falaq, An-Nas) and authentic prophetic supplications.",
+        "ar": "قرر الله في سورة يونس (10:107) أنه لا كاشف للضر إلا هو، وأمر النبي ﷺ في صحيح البخاري (3005) بقطع قلائد الوتر المعلقة لدفع العين. والوقاية المشروعة هي الرقية بالقرآن والأذكار الصحيحة.",
+        "hi": "सूरह यूनुस (10:107) में स्पष्ट है कि अल्लाह के सिवा कोई संकट दूर नहीं कर सकता। सहीह बुख़ारी (3005) में नबी ﷺ ने बुरी नज़र से बचाव के लिए बांधे गए पट्टे कटवा दिए। सुरक्षा का सही तरीक़ा क़ुरआन और मसनून दुआएँ पढ़ना है।"
+      },
+      "examples": {
+        "ur": [
+          "بچوں یا بڑوں کے گلے یا بازو پر کالا دھاگہ، تعویذی طلسم یا نیلی آنکھ کا لاکٹ باندھنا",
+          "گھر، دکان یا گاڑی پر نظرِ بد سے بچاؤ کے لیے جوتا، مرچیں یا گھوڑے کی نال لٹکانا",
+          "غیر معلوم اعداد، نقش اور جنات کے ناموں والے تعویذ استعمال کرنا"
+        ],
+        "en": [
+          "Tying black threads, unknown talismans, or blue 'evil eye' beads on children or adults",
+          "Hanging old shoes, chilies, or horseshoes on homes, shops, or vehicles for luck",
+          "Carrying charts with obscure numbers, symbols, or names of jinn"
+        ],
+        "ar": [
+          "ربط الخيوط والخرز الأزرق والطلاسم على الأطفال أو الكبار",
+          "تعليق الأحذية أو الحدوات على البيوت والمتاجر والسيارات",
+          "حمل أوراق فيها أرقام ورموز مجهولة أو أسماء غير مفهومة"
+        ],
+        "hi": [
+          "बच्चों या बड़ों को काला धागा, नीली आंख का लॉकेट या अज्ञात तावीज़ बांधना",
+          "घर, दुकान या वाहन पर नींबू-मिर्च, जूता या घोड़े की नाल लटकाना",
+          "अज्ञात अंकों और प्रतीकों वाले तावीज़ रखना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ دل کا تعلق اللہ سے ہٹا کر بے جان اشیاء سے جوڑتا ہے اور شرکِ اصغر یا (اگر بذاتِ خود مؤثر مانے تو) شرکِ اکبر کا سبب بنتا ہے۔",
+        "en": "It diverts reliance away from Allah to inanimate objects, constituting minor shirk—or major shirk if believed to possess independent power.",
+        "ar": "يصرف تعلق القلب عن الله إلى الجمادات، وهو من الشرك الأصغر وقد يبلغ الأكبر إن اعتقد تأثيرها بذاتها.",
+        "hi": "यह दिल का भरोसा अल्लाह से हटाकर निर्जीव वस्तुओं से जोड़ता है और शिर्क का कारण बनता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "شرکیہ تعویذات و طلسمات بالاتفاق حرام اور شرک کی قسم ہیں، اور توحید کے خلاف ہر عمل کبیرہ گناہ ہے۔",
+        "en": "Unanimously forbidden when involving non-Quranic charms, threads, or unknown symbols, constituting a grave violation of Tawheed.",
+        "ar": "محرم بالإجماع في التمائم الشركية والطلاسم والخيوط، وهو من كبائر ذنوب العقيدة.",
+        "hi": "शिर्किया तावीज़, धागे और अज्ञात टोटके सर्वसम्मति से हराम और अक़ीदे के गंभीर गुनाह हैं।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 10,
+          "startAyah": 107,
+          "endAyah": 107,
+          "contextNote": {
+            "ur": "نفع و نقصان اور مصیبت دور کرنے کا اختیار صرف اللہ وحدہ لا شریک کے پاس ہے۔",
+            "en": "Affirms that Allah alone has power to remove affliction or bestow favor.",
+            "ar": "بيان انفراد الله تعالى بدفع الضر وجلب النفع.",
+            "hi": "संकट दूर करने और भलाई देने का अधिकार केवल अल्लाह के पास है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_3005"],
+      "worldlyConsequences": {
+        "ur": "جعلی عاملوں کے ہاتھوں مالی لوٹ کھسوٹ، خوف اور ذہنی کمزوری۔",
+        "en": "Financial exploitation by charlatans, superstition, and psychological dependence on charms.",
+        "ar": "استغلال المشعوذين للمال وتعلق النفس بالأوهام.",
+        "hi": "पाखंडियों द्वारा आर्थिक ठगी और अंधविश्वास पर निर्भरता।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کے سوا کسی شے پر بھروسہ کرنے کا گناہ اور توکل سے محرومی۔",
+        "en": "Severe spiritual danger of compromising Tawheed and forfeiting Allah's protection by relying on charms.",
+        "ar": "خطر الشرك وحرمان كفاية الله لمن تعلق بغيره.",
+        "hi": "तौहीद में कमी और अल्लाह के बजाय वस्तुओं पर भरोसा करने का गंभीर गुनाह।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندان میں جادو ٹونے اور جعلی پیروں کا کاروبار فروغ پاتا ہے اور مسنون دعاؤں کی عادت ختم ہو جاتی ہے۔",
+        "en": "Promotes charlatanism in communities while displacing authentic Quranic supplications.",
+        "ar": "يروّج للدجالين ويصرف الأسر عن الرقية الشرعية والأذكار النبوية.",
+        "hi": "समाज में ढोंग और अंधविश्वास बढ़ता है तथा मसनून दुआओं की आदत छूटती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "صبح و شام کے مسنون اذکار (آیۃ الکرسی، سورۂ اخلاص، فلق، ناس) خود پڑھیں اور بچوں پر دم کریں",
+          "بیماری میں مستند طبی علاج کے ساتھ مسنون رقیہ اور دعا اختیار کریں",
+          "گھر، گاڑی یا جسم سے تمام غیر شرعی دھاگے اور طلسمات ہٹا دیں"
+        ],
+        "en": [
+          "Recite authentic morning/evening adhkar (Ayat al-Kursi, Al-Ikhlas, Al-Falaq, An-Nas) over yourself and your children",
+          "Combine sound medical treatment with authentic Quranic ruqyah and dua",
+          "Remove all superstitious threads, charms, and unknown talismans from home and vehicles"
+        ],
+        "ar": [
+          "المحافظة على أذكار الصباح والمساء والمعوذتين وآية الكرسي",
+          "الجمع بين العلاج الطبي الموثوق والرقية الشرعية الصحيحة",
+          "إزالة كل الخيوط والطلاسم والتمائم الممنوعة"
+        ],
+        "hi": [
+          "सुबह-शाम के मसनून अज़कार (आयतुल कुर्सी, सूरह इख़्लास, फ़लक़, नास) पढ़ें और बच्चों पर दम करें",
+          "बीमारी में सही चिकित्सा के साथ मसनून रुक़या और दुआ अपनाएं",
+          "घर, वाहन या शरीर से सभी अंधविश्वासी धागे और टोटके हटा दें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "شرکیہ یا غیر معلوم تعویذات و دھاگے فوراً اتار دیں اور اللہ سے سچی توبہ کریں",
+          "عقیدۂ توحید اور صرف اللہ پر کامل بھروسے کی تجدید کریں"
+        ],
+        "en": [
+          "Remove all shirk charms, threads, and unknown talismans immediately and repent sincerely",
+          "Renew your exclusive reliance on Allah for protection"
+        ],
+        "ar": [
+          "نزع التمائم والخيوط الممنوعة فوراً والتوبة الصادقة إلى الله",
+          "تجديد التوكل الكامل على الله وحده"
+        ],
+        "hi": [
+          "सभी अंधविश्वासी धागे और अज्ञात तावीज़ तुरंत उतारें और अल्लाह से सच्ची तौबा करें",
+          "सुरक्षा के लिए केवल अल्लाह पर पूर्ण विश्वास रखें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ حقِ الٰہی سے متعلق گناہ ہے؛ اس کی اصلاح ایسے تعویذات ختم کرنے، خالص توبہ کرنے اور مسنون دعاؤں کا معمول بنانے سے ہوتی ہے۔",
+        "en": "Rectified by discarding all prohibited charms, repenting sincerely, and relying solely on Allah through authentic supplications.",
+        "ar": "تداركه بالتخلص من التمائم الممنوعة والتوبة النصوح والالتزام بالأذكار الشرعية.",
+        "hi": "इसकी भरपाई निषिद्ध टोटकों को त्यागने, सच्ची तौबा और मसनून दुआओं को अपनाने से होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فقہی وضاحت: شرکیہ الفاظ، غیر معلوم نقوش، دھاگوں، کڑوں اور نیلی آنکھ کی حرمت پر تمام مکاتبِ فکر کا اجماع ہے۔ صرف خالص قرآنی آیات پر مشتمل لکھے ہوئے تعویذ کے بارے میں سلف و فقہاء میں اختلاف رہا ہے (جمہور محققین نے سدِ ذرائع اور عمومی حدیث کی بنا پر منع کیا، جبکہ بعض فقہاء نے سخت شرائط کے ساتھ رخصت دی)۔ سب کے نزدیک سب سے محفوظ اور مسنون طریقہ زبان سے آیات و دعا پڑھ کر دم کرنا ہے۔",
+        "en": "Scholarly nuance: There is unanimous consensus forbidding threads, evil-eye beads, horseshoes, and charms with unknown symbols or non-Islamic invocations. Regarding written necklaces containing strictly pure Quranic verses, classical jurists differed (many forbid them as a precaution against misuse while some permitted them under strict conditions). All agree that reciting Quranic ruqyah directly is the best and undisputed Sunnah.",
+        "ar": "توضيح فقهي مهم: يحرم بالإجماع تعليق الخيوط والخرز والطلاسم وكل ما فيه شرك أو كلام مجهول. أما المعلق من القرآن الخالص فاختلف فيه السلف والفقهاء بين المنع سداً للذريعة والإباحة بشروط، والأفضل والأحوط بالإجماع هو الرقية بالقراءة المباشرة.",
+        "hi": "महत्वपूर्ण फ़िक़ही स्पष्टीकरण: धागे, नीली आंख, टोटके और अज्ञात प्रतीकों की मनाही पर सर्वसम्मति है। केवल शुद्ध क़ुरआनी आयतों के लिखे तावीज़ पर विद्वानों में मतभेद रहा है; सभी के अनुसार सबसे उत्तम और सुरक्षित सुन्नत स्वयं आयतें पढ़कर दम करना है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 10:107", "url": "https://quran.com/10/107"},
+        {"title": "Sahih al-Bukhari 3005", "url": "https://sunnah.com/bukhari:3005"}
+      ],
+      "relatedSinIds": ["magic_sorcery", "visiting_fortune_tellers", "bad_omens_superstition_tiyarah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "ruling_against_allahs_revelation",
+      "arabicName": "الحكم بغير ما أنزل الله عن هوى وظلم",
+      "urduName": "اللہ کے نازل کردہ حق و عدل کے خلاف فیصلہ کرنا",
+      "englishName": "Judging Contrary to Allah's Revelation & Justice",
+      "hindiName": "अल्लाह के नाज़िल किए गए न्याय और आदेश के विपरीत फ़ैसला करना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "revelation_authority",
+      "subcategoryLabel": {
+        "ur": "عدل اور وحی کی بالادستی",
+        "en": "Justice & Authority of Revelation",
+        "ar": "العدل وحكم الشرع",
+        "hi": "न्याय और वही की सर्वोच्चता"
+      },
+      "definition": {
+        "ur": "اللہ کے واضح حکم اور عدل کو جانتے ہوئے خواہشِ نفس، تعصب یا دنیاوی مفاد کے تحت ناانصافی اور شریعت کے خلاف فیصلہ کرنا۔",
+        "en": "Knowingly deciding disputes or governing contrary to Allah's revealed justice out of personal whim, bias, or worldly interest.",
+        "ar": "العدول عمداً عن حكم الله وعدله في القضاء أو الفصل بين الناس اتباعاً للهوى أو الرشوة أو المحاباة.",
+        "hi": "अल्लाह के स्पष्ट आदेश और न्याय को जानते हुए स्वार्थ, पक्षपात या इच्छा के कारण अन्यायपूर्ण फ़ैसला करना।"
+      },
+      "explanation": {
+        "ur": "سورۃ المائدہ (5:44-47) میں اللہ تعالیٰ کے نازل کردہ احکام کے مطابق فیصلہ نہ کرنے کی شدید مذمت کرتے ہوئے اسے کفر، ظلم اور فسق کے الفاظ سے تعبیر کیا گیا ہے۔ مفسرینِ کرام (جن میں سیدنا ابن عباسؓ سے منقول مشہور تفسیر شامل ہے) نے واضح فرمایا کہ اس کے درجات ہیں: اگر کوئی شخص اللہ کے حکم کا انکار کرے یا غیر اللہ کے قانون کو اللہ کے حکم سے بہتر سمجھے تو یہ اعتقادی کفر ہے، اور اگر اللہ کے حکم کی حقانیت کو مانتے ہوئے رشوت، مفاد یا کمزوری کی وجہ سے خلافِ عدل فیصلہ کرے تو یہ سخت کبیرہ گناہ، ظلم اور فسق ہے۔",
+        "en": "Surah Al-Ma'idah (5:44–47) severely condemns failing to judge by what Allah revealed, using the terms disbelief, wrongdoing, and defiance. Classical commentators—including the well-known distinction transmitted from Ibn Abbas—explain its distinct levels: rejecting Allah's legislation or deeming another law superior is doctrinal disbelief, whereas acknowledging Allah's law as true yet judging unjustly due to bribery, bias, or weakness is a grave major sin (kufr duna kufr), oppression, and transgression.",
+        "ar": "شددت سورة المائدة (5:44-47) على الحكم بغير ما أنزل الله ووصفَته بالكفر والظلم والفسق. وفصّل المفسرون كابن عباس رضي الله عنهما بين من جحد حكم الله أو استحل غيره (كفر أكبر)، وبين من حكم بالهوى والرشوة مع اعتقاد وجوب حكم الله (كفر دون كفر وكبيرة عظيمة).",
+        "hi": "सूरह अल-माइदा (5:44-47) में अल्लाह के आदेश के विरुद्ध फ़ैसला करने की कड़ी निंदा की गई है। मुफ़स्सिरों (जैसे इब्न अब्बासؓ) ने इसके स्तर स्पष्ट किए हैं: अल्लाह के नियम का इनकार करना अक़ीदे का विषय है, जबकि उसे सत्य मानते हुए पक्षपात या रिश्वत से गलत फ़ैसला करना गंभीर कबीरा गुनाह और अन्याय है।"
+      },
+      "examples": {
+        "ur": [
+          "خاندانی پنچایت یا ثالثی میں قرآنِ مجید کے مقرر کردہ وراثت کے حق کے خلاف فیصلہ دینا",
+          "عدالتی یا انتظامی منصب پر رہتے ہوئے سفارش یا رشوت سے ناانصافی کا فیصلہ کرنا",
+          "ذاتی مفاد کے لیے حق کو دبا کر باطل کے حق میں رائے دینا"
+        ],
+        "en": [
+          "Ruling in a family council to deny daughters their Quranic inheritance share",
+          "Issuing biased judicial or administrative rulings due to favoritism or bribery",
+          "Suppressing clear justice in arbitration to favor one's relatives or interests"
+        ],
+        "ar": [
+          "الحكم في المجالس العرفية بحرمان النساء من الميراث خلافاً للقرآن",
+          "الجور في القضاء أو التحكيم بسبب الرشوة أو المحاباة",
+          "تغليب المصلحة الشخصية على الحق والعدل في الفصل بين الخصوم"
+        ],
+        "hi": [
+          "पारिवारिक पंचायत में बेटियों को क़ुरआनी विरासत से वंचित करने का फ़ैसला देना",
+          "रिश्वत या पक्षपात के कारण अन्यायपूर्ण न्यायिक या प्रशासनिक निर्णय देना",
+          "निजी स्वार्थ के लिए स्पष्ट सत्य के विपरीत फ़ैसला सुनाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "عدل اللہ کا حکم اور زمین پر امن کی بنیاد ہے؛ وحی کے خلاف فیصلہ کرنا اللہ کی حاکمیت کی نافرمانی اور بندوں پر ظلم ہے۔",
+        "en": "Justice is Allah's command and the pillar of social peace; ruling against revealed justice disobeys Allah and wrongs people.",
+        "ar": "العدل أمر الله وأساس استقرار المجتمع، والحكم بغيره مخالفة لأمر الله وظلم للعباد.",
+        "hi": "न्याय अल्लाह का आदेश और शांति की नींव है; इसके विपरीत निर्णय अल्लाह की नाफ़रमानी और लोगों पर अन्याय है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ المائدہ (5:44-47) میں کفر، ظلم اور فسق کی صریح وعیدوں کی بنا پر یہ سنگین ترین کبیرہ گناہوں میں شامل ہے۔",
+        "en": "Established as one of the gravest major sins by the emphatic verses of Surah Al-Ma'idah (5:44–47), with careful scholarly gradation.",
+        "ar": "من أعظم الكبائر بنص آيات سورة المائدة (5:44-47) مع التفصيل العلمي المعروف عند المفسرين.",
+        "hi": "सूरह अल-माइदा (5:44-47) की स्पष्ट आयतों के कारण यह सबसे गंभीर कबीरा गुनाहों में है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 44,
+          "endAyah": 47,
+          "contextNote": {
+            "ur": "اللہ کے نازل کردہ حق کے مطابق فیصلہ نہ کرنے پر تین سخت قرآنی تنبیہات۔",
+            "en": "Three emphatic Quranic warnings regarding judging contrary to what Allah revealed.",
+            "ar": "ثلاث آيات محكمات في التحذير من الحكم بغير ما أنزل الله.",
+            "hi": "अल्लाह के नाज़िल किए गए न्याय के विपरीत निर्णय करने पर तीन कड़ी क़ुरआनी चेतावनियाँ।"
+          }
+        }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "انصاف کے نظام کی تباہی، معاشرے میں بے چینی اور مظلوموں کی بددعا۔",
+        "en": "Collapse of justice, social unrest, and the supplication of the oppressed.",
+        "ar": "فساد نظام العدالة واضطراب المجتمع ودعوة المظلومين.",
+        "hi": "न्याय व्यवस्था का पतन, सामाजिक अशांति और पीड़ितों की आह।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ المائدہ (5:44-47) کی سخت وعید اور آخرت میں ہر ناحق فیصلے کا سخت حساب۔",
+        "en": "Faces the stern warnings of Surah Al-Ma'idah (5:44–47) and strict accountability for every unjust judgment.",
+        "ar": "التعرض لوعيد سورة المائدة والمساءلة الشديدة عن كل حكم جائر.",
+        "hi": "सूरह अल-माइदा (5:44-47) की कड़ी चेतावनी और हर अन्यायपूर्ण फ़ैसले का सख़्त हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "کمزور طبقات اپنے حقوق سے محروم ہو جاتے ہیں اور طاقتور کی بالادستی قائم ہو جاتی ہے۔",
+        "en": "Deprives vulnerable people of their rights and entrenches the dominance of the powerful.",
+        "ar": "ضياع حقوق الضعفاء وتسلط الأقوياء بغير حق.",
+        "hi": "कमजोर वर्ग अपने अधिकारों से वंचित रह जाते हैं और शक्तिशाली लोगों की मनमानी बढ़ जाती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "خاندانی، کاروباری اور ذاتی فیصلوں میں اللہ کے عدل اور شریعت کی واضح تعلیم کو مقدم رکھیں",
+          "اگر کسی معاملے میں آپ ذاتی طور پر فریق یا متعصب ہوں تو ثالثی/فیصلے سے معذرت کر لیں",
+          "پیچیدہ شرعی و قانونی مسائل میں مستند علماء اور قانونی ماہرین سے رجوع کریں"
+        ],
+        "en": [
+          "Uphold divine justice and fairness in all family, business, and personal arbitration",
+          "Recuse yourself from judging any dispute where you have bias or conflict of interest",
+          "Consult qualified scholars and legitimate legal experts on complex rulings"
+        ],
+        "ar": [
+          "تحري العدل والشرع في جميع قرارات الأسرة والتجارة والتحكيم",
+          "الاعتذار عن الفصل في أي خصومة يخشى فيها الميل أو الهوى",
+          "الرجوع إلى العلماء والمختصين في القضايا المعقدة"
+        ],
+        "hi": [
+          "पारिवारिक, व्यावसायिक और व्यक्तिगत निर्णयों में अल्लाह के न्याय को सर्वोपरि रखें",
+          "जहाँ पक्षपात की आशंका हो, वहाँ मध्यस्थता या निर्णय करने से स्वयं को अलग रखें",
+          "जटिल मामलों में योग्य विद्वानों और कानूनी विशेषज्ञों से परामर्श करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "ناحق فیصلے پر اللہ سے سچی توبہ کریں",
+          "مظلوم کا ضائع شدہ حق واپس دلانے کی بھرپور کوشش کریں اور غلط فیصلے سے رجوع کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for any unjust judgment",
+          "Rectify the wrong decision and work to restore the wronged party's rights"
+        ],
+        "ar": [
+          "التوبة النصوح من الجور والعدول عن الحق",
+          "الرجوع عن الحكم الجائر والسعي لرد الحق إلى المظلوم"
+        ],
+        "hi": [
+          "अन्यायपूर्ण निर्णय पर अल्लाह से सच्ची तौबा करें",
+          "गलत निर्णय को सुधारें और पीड़ित का अधिकार वापस दिलाने का प्रयास करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "حقِ الٰہی کے لیے سچی توبہ اور حقِ عباد کے لیے ظالمانہ فیصلے کی اصلاح اور مظلوم کو اس کا حق دلانا لازم ہے۔",
+        "en": "Requires sincere repentance toward Allah and active correction of the unjust decision to restore every harmed person's rights.",
+        "ar": "يلزم فيه التوبة لله، والعمل على نقض الظلم وإيصال الحق لأهله.",
+        "hi": "अल्लाह से सच्ची तौबा के साथ-साथ गलत फ़ैसले को सुधारकर पीड़ित को उसका हक़ दिलाना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "انتہائی اہم تنبیہ: ان آیات کو بنیاد بنا کر حکمرانوں، قاضیوں یا عام شہریوں پر بلا تحقیق تکفیر کرنا، بغاوت یا تشدد کو ہوا دینا اہلِ سنت کے معتبر علماء کے نزدیک سخت گمراہی (خارجی منہج) ہے۔ شریعت اصلاح، نصیحت، عدل اور قانونی راستوں کی تعلیم دیتی ہے، تکفیر اور فتنہ انگیزی کی نہیں۔",
+        "en": "Critical scholarly safeguard: Mainstream Sunni scholarship strongly warns against misusing these verses for reckless takfir of rulers, judges, or citizens, or for inciting unrest or violence (the methodology of extremists). Islam teaches justice, sincere counsel, and lawful reform—never reckless takfir or vigilantism.",
+        "ar": "تحذير علمي بالغ الأهمية: يحذر علماء أهل السنة من استغلال هذه الآيات في التكفير العشوائي للحكام أو القضاة أو إثارة الفتن والخروج، فالتفصيل المأثور عن السلف يضبط المسألة، والمنهج الشرعي هو العدل والنصح والإصلاح المشروع.",
+        "hi": "अत्यंत महत्वपूर्ण चेतावनी: इन आयतों का दुरुपयोग कर किसी शासक, न्यायाधीश या नागरिक पर तकफ़ीर करना या अशांति फैलाना मुख्यधारा के विद्वानों के अनुसार गंभीर भटकाव है। इस्लाम न्याय और शांतिपूर्ण सुधार सिखाता है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:44-47", "url": "https://quran.com/5/44-47"}
+      ],
+      "relatedSinIds": ["unjust_judging_bias", "abuse_of_authority_governance", "unjust_takfir_calling_kafir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": false,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "unjust_takfir_calling_kafir",
+      "arabicName": "تكفير المسلم بغير حق",
+      "urduName": "کسی مسلمان کو ناحق کافر قرار دینا (تکفیرِ ناحق)",
+      "englishName": "Unjustly Declaring a Muslim a Disbeliever (Takfir)",
+      "hindiName": "किसी मुसलमान को अन्यायपूर्वक काफ़िर कहना (ग़लत तकफ़ीर)",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "unity_creed",
+      "subcategoryLabel": {
+        "ur": "امت کی حفاظت اور عدلِ زبان",
+        "en": "Protecting Muslim Dignity & Creedal Ethics",
+        "ar": "صيانة أعراض المسلمين وضوابط التكفير",
+        "hi": "मुसलमानों की गरिमा और अक़ीदे के नियम"
+      },
+      "definition": {
+        "ur": "بغیر قطعی شرعی ثبوت، بغیر شرائط و موانع کی تحقیق کے غصے، فرقہ واریت یا جہالت میں کسی کلمہ گو مسلمان کو کافر یا دائرۂ اسلام سے خارج قرار دینا۔",
+        "en": "Declaring a professing Muslim to be a disbeliever (kafir) out of anger, sectarianism, or ignorance without meeting the strict scholarly and judicial standards of Islam.",
+        "ar": "رمي المسلم بالكفر أو إخراجه من الملة بغير برهان قاطع ولا استيفاء للشروط وانتفاء الموانع، بدافع الغضب أو التعصب أو الجهل.",
+        "hi": "क्रोध, संप्रदायवाद या अज्ञानता में बिना ठोस शरई आधार के किसी कलिमा पढ़ने वाले मुसलमान को काफ़िर घोषित कर देना।"
+      },
+      "explanation": {
+        "ur": "سورۃ النساء (4:94) میں حکم دیا گیا کہ جو تمہیں اسلام کا سلام کہے اسے دنیاوی مفاد میں یہ نہ کہو کہ تم مومن نہیں ہو۔ صحیح بخاری (6103) اور صحیح مسلم (60) میں نبی ﷺ کی لرزہ خیز وعید موجود ہے: 'جب کوئی شخص اپنے بھائی سے کہتا ہے: اے کافر! تو یہ کلمہ دونوں میں سے ایک کی طرف ضرور لوٹتا ہے۔' چنانچہ ناحق تکفیر خود کہنے والے کے ایمان کے لیے عظیم خطرہ بن جاتی ہے۔",
+        "en": "Surah An-Nisa (4:94) forbids telling someone who offers the greeting of peace, 'You are not a believer.' In Sahih al-Bukhari (6103) and Sahih Muslim (60), the Prophet ﷺ issued a stern warning: 'When a person calls his brother an unbeliever (kafir), it returns upon one of the two.' Unjust takfir thus poses a grave spiritual peril to the accuser himself.",
+        "ar": "نهى الله في سورة النساء (4:94) عن نفي الإيمان عمن ألقى السلام، وجاء في الصحيحين (البخاري 6103، مسلم 60): أيما رجل قال لأخيه يا كافر فقد باء بها أحدهما. فالتسرع في التكفير خطر عظيم على قائله.",
+        "hi": "सूरह अन-निसा (4:94) में इस्लाम का सलाम करने वाले को ग़ैर-मोमिन कहने से रोका गया है। सहीह बुख़ारी (6103) और सहीह मुस्लिम (60) में कड़ी चेतावनी है कि जो अपने भाई को काफ़िर कहे, वह बात दोनों में से एक पर लौट आती है।"
+      },
+      "examples": {
+        "ur": [
+          "فقہی، سیاسی یا مسلکی اختلاف کی بنیاد پر دوسرے مسلمانوں کو کافر کہنا",
+          "سوشل میڈیا کی بحثوں میں غصے میں آ کر لوگوں کو دائرۂ اسلام سے خارج کر دینا",
+          "کسی کبیرہ گناہ کے مرتکب مسلمان کو بغیر انکارِ حکم کے کافر ٹھہرانا"
+        ],
+        "en": [
+          "Labeling fellow Muslims disbelievers over juristic, political, or sectarian disagreements",
+          "Throwing accusations of kufr in heated online debates",
+          "Declaring a sinning Muslim a disbeliever merely for committing a major sin (the error of the Khawarij)"
+        ],
+        "ar": [
+          "تكفير المسلمين بسبب خلاف فقهي أو سياسي أو مذهبي",
+          "التراشق بالتكفير في نقاشات مواقع التواصل الاجتماعي",
+          "تكفير المسلم بمجرد ارتكاب كبيرة دون استحلال (وهو مذهب الخوارج)"
+        ],
+        "hi": [
+          "फ़िक़ही, राजनीतिक या संप्रदायगत मतभेद के आधार पर दूसरे मुसलमानों को काफ़िर कहना",
+          "सोशल मीडिया की बहसों में गुस्से में लोगों को इस्लाम से बाहर बता देना",
+          "किसी कबीरा गुनाह के कारण किसी मुसलमान को काफ़िर ठहरा देना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ امت میں خونریزی، نفرت اور فرقہ واریت کا سب سے خطرناک دروازہ ہے اور ایک مسلمان کی سب سے بڑی عزت یعنی اس کے ایمان پر ناحق حملہ ہے۔",
+        "en": "It opens the door to sectarian hatred and bloodshed, assaults a believer's most sacred dignity (their faith), and endangers the accuser's own soul.",
+        "ar": "يفتح باب الفتن وسفك الدماء، ويعتدي على أعظم حق للمسلم وهو إسلامه، ويعرض قائله للوعيد الشديد.",
+        "hi": "यह समाज में नफ़रत और विभाजन का सबसे ख़तरनाक द्वार खोलता है और एक मुसलमान के ईमान पर अनुचित हमला है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ النساء (4:94) اور صحیحین (بخاری 6103، مسلم 60) کی شدید وعید کی بنا پر ناحق تکفیر بدترین کبائر میں شامل ہے۔",
+        "en": "Classified among the gravest major sins by Surah An-Nisa (4:94) and the severe warning in Sahih al-Bukhari (6103) and Sahih Muslim (60).",
+        "ar": "من أخطر الكبائر بنص النساء (4:94) والصحيحين (البخاري 6103، مسلم 60).",
+        "hi": "सूरह अन-निसा (4:94) और सहीह बुख़ारी (6103) व मुस्लिम (60) की कड़ी चेतावनी के अनुसार यह अत्यंत गंभीर कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 4,
+          "startAyah": 94,
+          "endAyah": 94,
+          "contextNote": {
+            "ur": "تحقیق کا حکم اور اسلام ظاہر کرنے والے کے ایمان کی نفی کرنے سے صریح ممانعت۔",
+            "en": "Commands careful verification and forbids denying the faith of one who offers the greeting of Islam.",
+            "ar": "الأمر بالتبين والنهي عن نفي الإيمان عمن أظهر الإسلام.",
+            "hi": "सत्यापन का आदेश और इस्लाम प्रकट करने वाले के ईमान को नकारने से स्पष्ट मनाही।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_6103", "muslim_60"],
+      "worldlyConsequences": {
+        "ur": "امت کا انتشار، فرقہ وارانہ عداوت، خاندانی رشتوں کی ٹوٹ پھوٹ اور معاشرتی بدامنی۔",
+        "en": "Communal fragmentation, sectarian animosity, broken families, and social discord.",
+        "ar": "تفرق الأمة، والعداوة الطائفية، وتمزق الأسر والمجتمع.",
+        "hi": "समाज का विभाजन, सांप्रदायिक शत्रुता और पारिवारिक कलह।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حدیث کے مطابق ناحق کافر کہنے کا وبال خود کہنے والے پر لوٹتا ہے اور آخرت میں عظیم پکڑ کا سبب بنتا ہے۔",
+        "en": "Per Sahih al-Bukhari (6103) and Sahih Muslim (60), the false charge of disbelief recoils directly upon the one who uttered it.",
+        "ar": "رجوع وبال التكفير الباطل على قائله كما في الصحيحين.",
+        "hi": "सहीह बुख़ारी और मुस्लिम के अनुसार अन्यायपूर्वक काफ़िर कहने का दुष्परिणाम कहने वाले पर ही लौटता है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دینی مکالمے کا ادب ختم ہو جاتا ہے اور معمولی اختلافات مستقل دشمنی میں بدل جاتے ہیں۔",
+        "en": "Destroys respectful scholarly dialogue and turns minor differences into permanent hostility.",
+        "ar": "تُفسد أدب الحوار وتحول الخلافات البسيطة إلى عداوات دائمة.",
+        "hi": "सभ्य संवाद समाप्त होता है और सामान्य मतभेद स्थायी शत्रुता में बदल जाते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "کبھی کسی کلمہ گو کو کافر، مشرک یا جہنمی قرار دینے کی جرأت نہ کریں",
+          "گناہگار مسلمان کے لیے ہدایت اور مغفرت کی دعا کریں، لعن طعن اور تکفیر نہ کریں",
+          "اختلافی مسائل میں علمی ادب اور حسنِ ظن اختیار کریں"
+        ],
+        "en": [
+          "Never declare any professing Muslim a disbeliever or condemned to Hell",
+          "Pray for the guidance and forgiveness of sinning believers instead of condemning them",
+          "Maintain scholarly etiquette and good assumptions in matters of disagreement"
+        ],
+        "ar": [
+          "كف اللسان تماماً عن تكفير أهل القبلة أو الحكم على أحد بالنار",
+          "الدعاء للمسلم المذنب بالهداية والمغفرة بدلاً من اللعن والتكفير",
+          "التحلي بأدب الخلاف وحسن الظن بالمسلمين"
+        ],
+        "hi": [
+          "किसी भी कलिमा पढ़ने वाले को काफ़िर या जहन्नमी कहने से पूरी तरह बचें",
+          "गुनाहगार मुसलमान की निंदा के बजाय उसकी हिदायत और माफ़ी के लिए दुआ करें",
+          "मतभेद के मामलों में शिष्टाचार और सकारात्मक सोच अपनाएं"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے شدید ندامت کے ساتھ توبہ کریں اور اپنے قول سے رجوع کریں",
+          "جس مسلمان کی تکفیر کی ہو اس سے معافی مانگیں اور جہاں یہ الزام لگایا تھا وہاں اس کی تردید کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and retract the statement immediately",
+          "Apologize to the person accused and clear their name wherever the accusation was made"
+        ],
+        "ar": [
+          "التوبة النصوح إلى الله والرجوع الفوري عن هذا القول",
+          "الاستحلال من المسلم الذي رُمي بالكفر وتبرئته في المجلس الذي اتُّهم فيه"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा करें और अपनी बात तुरंत वापस लें",
+          "जिस मुसलमान पर आरोप लगाया था उससे क्षमा मांगें और उसी स्थान पर उसका सम्मान बहाल करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اس میں حقِ الٰہی (توبہ) کے ساتھ حقِ عبد بھی شامل ہے؛ لہٰذا متاثرہ شخص سے معذرت اور اس کی عزت کی بحالی لازم ہے۔",
+        "en": "Involves both Allah's right (repentance) and the human right of honor; apologizing to the accused and restoring their dignity is obligatory.",
+        "ar": "يجمع بين حق الله وحق المسلم في عرضه، فيلزم التوبة وطلب المسامحة ورد الاعتبار.",
+        "hi": "इसमें अल्लाह के हक़ (तौबा) के साथ इंसान के सम्मान का हक़ भी है; अतः पीड़ित से क्षमा मांगना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہلِ سنت کا متفقہ اصول ہے کہ کسی قول یا فعل کے کفر ہونے کے عمومی بیان اور کسی معین فرد (تکفیرِ معین) پر حکم لگانے میں زمین آسمان کا فرق ہے؛ معین فرد پر حکم صرف راسخ فی العلم قضاۃ کے سخت ضوابط (ثبوت، اقامتِ حجت، انتفائے موانع مثلاً جہالت و تاویل و اکراہ) کے بعد ہی ممکن ہے۔",
+        "en": "Mainstream Islamic jurisprudence distinguishes sharply between noting that a statement is contrary to faith and judging a specific individual (takfir al-mu'ayyan), which is restricted solely to qualified judicial scholarship after verifying proof and ruling out ignorance, misinterpretation, or coercion.",
+        "ar": "من أصول أهل السنة التفريق بين التكفير المطلق وتكفير المعين، إذ لا يجوز تكفير معين إلا بعد استيفاء الشروط وانتفاء الموانع كالجهل والتأويل والإكراه، وذلك من اختصاص القضاء والعلماء الراسخين لا عامة الناس.",
+        "hi": "अहले सुन्नत का सर्वसम्मत सिद्धांत है कि किसी कथन पर सामान्य चर्चा और किसी विशेष व्यक्ति पर फ़ैसला देने में बहुत बड़ा अंतर है; आम लोगों को किसी पर तकफ़ीर का कोई अधिकार नहीं है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 4:94", "url": "https://quran.com/4/94"},
+        {"title": "Sahih al-Bukhari 6103", "url": "https://sunnah.com/bukhari:6103"},
+        {"title": "Sahih Muslim 60", "url": "https://sunnah.com/muslim:60"}
+      ],
+      "relatedSinIds": ["slander_buhtan", "abusive_language_sabb", "speaking_without_knowledge_religion"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "distorting_revelation_tafsir_opinion",
+      "arabicName": "القول في القرآن بالهوى وتحريف معانيه",
+      "urduName": "اپنی خواہش سے قرآن کے معانی بگاڑنا اور بغیر علم تفسیر کرنا",
+      "englishName": "Distorting Quranic Meanings by Personal Whim",
+      "hindiName": "अपनी मर्ज़ी से क़ुरआन के अर्थ बिगाड़ना और बिना इल्म तफ़सीर करना",
+      "categoryId": "creed_religion_sins",
+      "subcategoryId": "revelation_integrity",
+      "subcategoryLabel": {
+        "ur": "قرآن فہمی کے اصول",
+        "en": "Integrity of Quranic Interpretation",
+        "ar": "ضوابط التفسير وصيانة الوحي",
+        "hi": "क़ुरआन की व्याख्या के सिद्धांत"
+      },
+      "definition": {
+        "ur": "عربی زبان، سنت، سلف کی تفسیر اور اصولِ تفسیر کے علم کے بغیر محض اپنی ذاتی رائے یا خواہشِ نفس سے قرآنی آیات کے معانی توڑ مروڑ کر پیش کرنا۔",
+        "en": "Twisting the meanings of Quranic verses to suit personal whims or ideologies without mastery of Arabic, Sunnah, and authentic principles of Tafsir.",
+        "ar": "تفسير آيات القرآن الكريم بمجرد الرأي والهوى بغير علم باللغة والسنة وأصول التفسير، أو ليّ أعناق النصوص لخدمة الأهواء.",
+        "hi": "अरबी भाषा, सुन्नत और तफ़सीर के सिद्धांतों के ज्ञान के बिना केवल अपनी इच्छा से क़ुरआनी आयतों के अर्थ तोड़-मरोड़कर पेश करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:79، آل عمران 3:7) میں ان لوگوں کی سخت مذمت کی گئی ہے جو ذاتی مفاد کے لیے کتابِ الٰہی میں تحریف کرتے ہیں یا متشابہات کے پیچھے پڑ کر فتنہ اور من مانی تاویل تلاش کرتے ہیں۔ صحیح بخاری (100) میں نبی ﷺ نے خبردار فرمایا کہ جب حقیقی علم اٹھ جائے گا تو لوگ جاہلوں کو سردار بنا لیں گے جو بغیر علم فتویٰ دے کر خود بھی گمراہ ہوں گے اور دوسروں کو بھی گمراہ کریں گے۔",
+        "en": "Surah Al-Baqarah (2:79) and Surah Al-Imran (3:7) condemn altering scripture for worldly gain or twisting ambiguous verses to sow discord. Sahih al-Bukhari (100) warns of a time when unqualified voices issue rulings without knowledge, going astray and leading others astray.",
+        "ar": "ذم القرآن (البقرة 2:79، آل عمران 3:7) تحريف الكلم واتباع المتشابه ابتغاء الفتنة والتأويل الباطل. وحذر النبي ﷺ في صحيح البخاري (100) من إفتاء الجهال بغير علم فيضلون ويضلون.",
+        "hi": "क़ुरआन (2:79, 3:7) में निजी स्वार्थ के लिए किताब के अर्थ बदलने और मनमानी व्याख्या करने की कड़ी निंदा की गई है। सहीह बुख़ारी (100) में बिना इल्म के फ़तवा देने और लोगों को गुमराह करने से चेताया गया है।"
+      },
+      "examples": {
+        "ur": [
+          "سیاق و سباق کاٹ کر کسی آیت سے صریح حرام کو حلال یا ظلم کو جائز ثابت کرنے کی کوشش کرنا",
+          "بغیر عربی و اصولِ تفسیر جانے سوشل میڈیا پر ذاتی من گھڑت تفسیریں بیان کرنا",
+          "مستند مفسرین اور سنتِ رسول ﷺ کی واضح تشریح کو رد کر کے من مانی تاویل کرنا"
+        ],
+        "en": [
+          "Quoting verses out of context to justify clear prohibitions or oppression",
+          "Publishing personal ungrounded 'interpretations' online without Arabic or scholarly training",
+          "Rejecting the Prophet's clear explanation of a verse to fit personal bias"
+        ],
+        "ar": [
+          "اجتزاء الآيات عن سياقها لتبرير محرم أو ظلم",
+          "تفسير القرآن على وسائل التواصل دون علم باللغة وأصول التفسير",
+          "رد بيان السنة الصحيحة للقرآن لصالح آراء شخصية"
+        ],
+        "hi": [
+          "संदर्भ से काटकर किसी आयत से स्पष्ट हराम या अन्याय को जायज़ ठहराना",
+          "अरबी और तफ़सीर के इल्म के बिना सोशल मीडिया पर मनगढ़ंत व्याख्या करना",
+          "नबी ﷺ की स्पष्ट व्याख्या को छोड़कर अपनी मर्ज़ी का अर्थ निकालना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ کے کلام پر اپنی بات چڑھانے، وحی کی امانت میں خیانت کرنے اور لوگوں کو گمراہ کرنے کا سبب بنتا ہے۔",
+        "en": "It imposes human whims onto the Word of Allah, betrays the integrity of revelation, and misleads others.",
+        "ar": "تقول على الله بغير علم، وخيانة لأمانة الوحي، وإضلال للناس.",
+        "hi": "यह अल्लाह के कलाम पर अपनी बात थोपने, वही की अमानत में ख़यानत और लोगों को गुमराह करने का कारण बनता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (2:79، 3:7) اور صحیح بخاری (100) کی سخت وعیدوں کی بنا پر جان بوجھ کر کلامِ الٰہی کے معانی بگاڑنا کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin based on Surah Al-Baqarah (2:79), Surah Al-Imran (3:7), and Sahih al-Bukhari (100).",
+        "ar": "من الكبائر بنص القرآن (2:79، 3:7) وتحذير صحيح البخاري (100).",
+        "hi": "क़ुरआन (2:79, 3:7) और सहीह बुख़ारी (100) की कड़ी चेतावनियों के अनुसार यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 79,
+          "endAyah": 79,
+          "contextNote": {
+            "ur": "دنیوی مفاد کے لیے کتابِ الٰہی میں تحریف کر کے اسے اللہ کی طرف منسوب کرنے پر ہلاکت کی وعید۔",
+            "en": "Pronounces woe upon those who distort scripture and falsely attribute it to Allah for small gain.",
+            "ar": "الوعيد بالويل لمن يحرفون الكتاب وينسبونه إلى الله ثمناً قليلاً.",
+            "hi": "सांसारिक लाभ के लिए किताब में हेरफेर कर उसे अल्लाह से जोड़ने पर कड़ी चेतावनी।"
+          }
+        },
+        {
+          "surahNumber": 3,
+          "startAyah": 7,
+          "endAyah": 7,
+          "contextNote": {
+            "ur": "محکم اور متشابہ آیات کا فرق اور فتنہ کے لیے من مانی تاویل کرنے والوں کی مذمت۔",
+            "en": "Distinguishes clear (muhkam) from allegorical (mutashabih) verses and condemns twisting them to cause discord.",
+            "ar": "التفريق بين المحكم والمتشابه وذم من يتبع المتشابه ابتغاء الفتنة.",
+            "hi": "स्पष्ट और रूपक आयतों का अंतर तथा फितना फैलाने के लिए मनमानी व्याख्या की निंदा।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_100"],
+      "worldlyConsequences": {
+        "ur": "فکری گمراہی، امت میں اختلافات اور دینی مسائل پر عوام کا الجھ جانا۔",
+        "en": "Intellectual confusion, religious polarization, and misguidance among listeners.",
+        "ar": "الضلال الفكري وبلبلة عقول الناس وزيادة الفتن.",
+        "hi": "वैचारिक भ्रम, धार्मिक ध्रुवीकरण और सामान्य लोगों में उलझन।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بغیر علم اللہ کی کتاب کے معانی بگاڑنے پر سخت عذاب اور گمراہ ہونے والوں کے گناہ کا بوجھ۔",
+        "en": "Severe accountability for misrepresenting Allah's Book and bearing responsibility for misleading others.",
+        "ar": "العقاب الشديد على التقول على كتاب الله وتحمل وزر إضلال الناس.",
+        "hi": "अल्लाह की किताब के अर्थ बिगाड़ने और दूसरों को गुमराह करने पर कड़ी सज़ा की चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دین کی صاف ستھری تعلیمات مسخ ہو جاتی ہیں اور لوگ اپنے گناہوں کے لیے جھوٹے دلائل گھڑنے لگتے ہیں۔",
+        "en": "Erodes clear moral standards and encourages people to rationalize sins using misquoted verses.",
+        "ar": "تمييع الثوابت الشرعية وتبرير المعاصي بتأويلات باطلة.",
+        "hi": "धार्मिक मूल्य कमजोर होते हैं और लोग आयतों के गलत अर्थ निकालकर बुराइयों को सही ठहराने लगते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہمیشہ معتبر اور معروف تفاسیر (مثلاً تفسیر ابن کثیر، معارف القرآن، تفہیم/بیان القرآن کے علمی موازنے) سے قرآن سمجھیں",
+          "کسی آیت کے مفہوم کو سنتِ نبوی ﷺ اور سورت کے مکمل سیاق و سباق میں دیکھیں",
+          "تدبر و نصیحت حاصل کرنا ہر مسلمان کے لیے مستحسن ہے، مگر شرعی احکام و تفسیر کے دعوے اہلِ علم کے سپرد کریں"
+        ],
+        "en": [
+          "Study the Quran through recognized classical and scholarly tafsirs (e.g., Tafsir Ibn Kathir, Al-Tabari, Al-Sa'di)",
+          "Always read verses within their full Surah context and authentic Sunnah explanation",
+          "Distinguish personal devotional reflection (tadabbur) from issuing binding tafsir rulings without training"
+        ],
+        "ar": [
+          "الرجوع الدائم إلى كتب التفسير المعتمدة كابن كثير والطبري والسعدي",
+          "قراءة الآيات في سياقها الكامل وفي ضوء السنة الصحيحة",
+          "التمييز بين التدبر الإيماني وبين إصدار التفسيرات والأحكام دون أهلية علمية"
+        ],
+        "hi": [
+          "हमेशा प्रामाणिक तफ़सीरों (जैसे तफ़सीर इब्न कसीर) के माध्यम से क़ुरआन समझें",
+          "आयत को हमेशा पूरी सूरत के संदर्भ और सहीह सुन्नत की रोशनी में पढ़ें",
+          "व्यक्तिगत चिंतन (तदब्बुर) और बिना योग्यता के फ़तवा/तफ़सीर देने में अंतर रखें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "بغیر علم کلامِ الٰہی کی غلط تشریح کرنے پر اللہ سے توبہ کریں",
+          "جہاں غلط تفسیر پھیلائی گئی ہو وہاں مستند علماء کے حوالے سے درست مفہوم کی وضاحت کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for misrepresenting His Book",
+          "Correct any misleading interpretation publicly using verified scholarly tafsir"
+        ],
+        "ar": [
+          "التوبة النصوح من التقول على القرآن بغير علم",
+          "تصحيح التأويل الخاطئ علناً بالرجوع إلى أقوال المفسرين المعتمدين"
+        ],
+        "hi": [
+          "बिना इल्म क़ुरआन की गलत व्याख्या करने पर अल्लाह से सच्ची तौबा करें",
+          "जहाँ गलत अर्थ फैलाया गया हो वहाँ प्रामाणिक तफ़सीर के हवाले से सुधार करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "توبہ کے ساتھ ساتھ جن لوگوں تک غلط تفسیر پہنچی ہو ان تک درست علمی مفہوم پہنچانا لازم ہے تاکہ گمراہی کا سلسلہ رک سکے۔",
+        "en": "Alongside sincere repentance, one must correct the distorted explanation before those who heard or read it.",
+        "ar": "يلزم مع التوبة بيان التفسير الصحيح لمن بلغهم الخطأ دفعاً لاستمرار الإضلال.",
+        "hi": "तौबा के साथ-साथ जिन लोगों तक गलत व्याख्या पहुँची हो, उन तक सही अर्थ पहुँचाना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "قرآنِ مجید میں غور و تدبر کرنا اور ہدایت لینا ہر مسلمان کے لیے مطلوب ہے، البتہ عربی زبان اور اصولِ تفسیر کے خلاف من مانی تاویل کرنا حرام ہے۔ معتبر مفسرین کے درمیان لسانی یا فقہی وسعت کی بنا پر جو معتدل تفسیری اقوال ملتے ہیں وہ تحریف نہیں بلکہ علمی تنوع ہیں۔",
+        "en": "Devotional reflection on clear Quranic verses is encouraged for every Muslim, whereas twisting verses against Arabic grammar and Sunnah is forbidden. Legitimate nuanced opinions among qualified classical commentators represent scholarly depth, not distortion.",
+        "ar": "التدبر في الآيات الواضحة مطلوب من كل مسلم، أما ليّ النصوص بالهوى فمحرم. وتعدد الأقوال المعتبرة عند المفسرين المؤهلين تنوع علمي محمود وليس من التحريف.",
+        "hi": "स्पष्ट आयतों पर चिंतन हर मुसलमान के लिए प्रोत्साहित है, जबकि व्याकरण और सुन्नत के विरुद्ध मनमानी व्याख्या हराम है। योग्य मुफ़स्सिरों के बीच के संतुलित दृष्टिकोण विद्वत्तापूर्ण विविधता हैं, विकृति नहीं।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 2:79", "url": "https://quran.com/2/79"},
+        {"title": "Quran 3:7", "url": "https://quran.com/3/7"},
+        {"title": "Sahih al-Bukhari 100", "url": "https://sunnah.com/bukhari:100"}
+      ],
+      "relatedSinIds": ["speaking_without_knowledge_religion", "fabricating_lies_on_prophet", "concealing_religious_knowledge"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    }
+  ]
+}

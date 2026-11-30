@@ -30,8 +30,13 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.core.content.FileProvider
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import java.io.File
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import com.example.R
 import com.example.data.location.AppLocationManager
 import com.example.data.model.AppLanguage
@@ -761,15 +766,39 @@ fun SettingsScreen(
     }
 }
 
+internal const val APP_DOWNLOAD_PAGE_URL =
+    "https://github.com/mukz3467/Noor-e-hidayat-7/releases/latest"
+
+private fun prepareShareableApkFile(context: Context): File? {
+    val sourcePath = context.applicationInfo?.sourceDir ?: return null
+    val sourceFile = File(sourcePath)
+    if (!sourceFile.exists() || !sourceFile.isFile || !sourceFile.canRead() || sourceFile.length() <= 0L) {
+        return null
+    }
+    val sharedDir = File(context.cacheDir, "shared_apk").apply { mkdirs() }
+    val targetFile = File(sharedDir, "Noor-e-Hidayat.apk")
+    val isUpToDate = targetFile.exists() &&
+        targetFile.length() == sourceFile.length() &&
+        targetFile.lastModified() >= sourceFile.lastModified()
+    if (!isUpToDate) {
+        sourceFile.inputStream().use { input ->
+            targetFile.outputStream().use { output ->
+                input.copyTo(output)
+            }
+        }
+    }
+    return targetFile.takeIf { it.exists() && it.length() > 0L }
+}
+
 @Composable
 private fun ShareApp3DSettingsCard(
     language: AppLanguage,
     context: Context
 ) {
-    val appShareUrl = remember(context) {
-        "https://play.google.com/store/apps/details?id=${context.packageName}"
-    }
+    val appShareUrl = APP_DOWNLOAD_PAGE_URL
     var linkCopied by remember { mutableStateOf(false) }
+    var isPreparingApk by remember { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
 
     LaunchedEffect(linkCopied) {
         if (linkCopied) {
@@ -777,6 +806,14 @@ private fun ShareApp3DSettingsCard(
             linkCopied = false
         }
     }
+
+    val shareText = loc(
+        language,
+        "Download Noor-e-Hidayat — Quran, Prayer Times, Qibla, Live Makkah & Madinah, Mosque Finder and more:\n$appShareUrl",
+        "نورِ ہدایت ایپ ڈاؤن لوڈ کریں — قرآن، اوقاتِ نماز، قبلہ، لائیو مکہ و مدینہ، مسجد فائنڈر اور مزید:\n$appShareUrl",
+        "حمّل تطبيق نور الهداية — القرآن الكريم، مواقيت الصلاة، القبلة، البث المباشر لمكة والمدينة والمزيد:\n$appShareUrl",
+        "नूर-ए-हिदायत ऐप डाउनलोड करें — क़ुरआन, नमाज़ के समय, क़िबला, लाइव मक्का व मदीना और बहुत कुछ:\n$appShareUrl"
+    )
 
     val copyAppLink: () -> Unit = {
         val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
@@ -786,23 +823,16 @@ private fun ShareApp3DSettingsCard(
             context,
             loc(
                 language,
-                "App link copied to clipboard",
-                "ایپ کا لنک کاپی ہو گیا",
-                "تم نسخ رابط التطبيق",
-                "ऐप का लिंक कॉपी हो गया"
+                "Download link copied to clipboard",
+                "ڈاؤن لوڈ لنک کاپی ہو گیا",
+                "تم نسخ رابط التحميل",
+                "डाउनलोड लिंक कॉपी हो गया"
             ),
             Toast.LENGTH_SHORT
         ).show()
     }
 
     val shareAppLink: () -> Unit = {
-        val shareText = loc(
-            language,
-            "Download Noor-e-Hidayat — Quran, Prayer Times, Qibla, Live Makkah & Madinah, Mosque Finder and more:\n$appShareUrl",
-            "نورِ ہدایت ایپ ڈاؤن لوڈ کریں — قرآن، اوقاتِ نماز، قبلہ، لائیو مکہ و مدینہ، مسجد فائنڈر اور مزید:\n$appShareUrl",
-            "حمّل تطبيق نور الهداية — القرآن الكريم، مواقيت الصلاة، القبلة، البث المباشر لمكة والمدينة والمزيد:\n$appShareUrl",
-            "नूर-ए-हिदायत ऐप डाउनलोड करें — क़ुरआन, नमाज़ के समय, क़िबला, लाइव मक्का व मदीना और बहुत कुछ:\n$appShareUrl"
-        )
         val sendIntent = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(
@@ -818,6 +848,62 @@ private fun ShareApp3DSettingsCard(
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
         runCatching { context.startActivity(chooser) }
+    }
+
+    val shareApkFileDirectly: () -> Unit = {
+        if (!isPreparingApk) {
+            isPreparingApk = true
+            scope.launch {
+                val apkFile = withContext(Dispatchers.IO) {
+                    runCatching { prepareShareableApkFile(context) }.getOrNull()
+                }
+                isPreparingApk = false
+                if (apkFile != null) {
+                    val launched = runCatching {
+                        val apkUri = FileProvider.getUriForFile(
+                            context,
+                            "${context.packageName}.fileprovider",
+                            apkFile
+                        )
+                        val apkIntent = Intent(Intent.ACTION_SEND).apply {
+                            type = "application/vnd.android.package-archive"
+                            putExtra(Intent.EXTRA_STREAM, apkUri)
+                            putExtra(
+                                Intent.EXTRA_SUBJECT,
+                                loc(
+                                    language,
+                                    "Noor-e-Hidayat APK",
+                                    "نورِ ہدایت APK",
+                                    "ملف نور الهداية APK",
+                                    "नूर-ए-हिदायत APK"
+                                )
+                            )
+                            putExtra(Intent.EXTRA_TEXT, shareText)
+                            clipData = ClipData.newUri(context.contentResolver, "Noor-e-Hidayat.apk", apkUri)
+                            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                        }
+                        val chooser = Intent.createChooser(
+                            apkIntent,
+                            loc(
+                                language,
+                                "Send Noor-e-Hidayat APK",
+                                "نورِ ہدایت APK فائل بھیجیں",
+                                "إرسال ملف نور الهداية APK",
+                                "नूर-ए-हिदायत APK भेजें"
+                            )
+                        ).apply {
+                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                        }
+                        context.startActivity(chooser)
+                    }.isSuccess
+                    if (!launched) {
+                        shareAppLink()
+                    }
+                } else {
+                    shareAppLink()
+                }
+            }
+        }
     }
 
     Feature3DScrimCard(
@@ -868,10 +954,10 @@ private fun ShareApp3DSettingsCard(
                     Text(
                         text = loc(
                             language,
-                            "Share with family & friends as Sadaqah Jariyah",
-                            "اپنے پیاروں کے ساتھ لنک شیئر کریں اور صدقہ جاریہ کمائیں",
-                            "شارك الرابط مع أهلك وأصدقائك واكسب صدقة جارية",
-                            "परिवार व दोस्तों के साथ लिंक शेयर करें और सदक़ा-ए-जारिया कमाएँ"
+                            "Send direct APK file or share free download link",
+                            "براہِ راست APK فائل بھیجیں یا مفت ڈاؤن لوڈ لنک شیئر کریں",
+                            "أرسل ملف APK مباشرةً أو شارك رابط التحميل المجاني",
+                            "सीधे APK फ़ाइल भेजें या मुफ़्त डाउनलोड लिंक शेयर करें"
                         ),
                         style = MaterialTheme.typography.bodySmall,
                         color = Feature3DGoldAccent.copy(alpha = 0.92f),
@@ -965,12 +1051,52 @@ private fun ShareApp3DSettingsCard(
                     )
                     Spacer(modifier = Modifier.width(6.dp))
                     Text(
-                        text = loc(language, "Share App", "ایپ شیئر کریں", "مشاركة التطبيق", "ऐप शेयर करें"),
+                        text = loc(language, "Share Link", "لنک شیئر کریں", "مشاركة الرابط", "लिंक शेयर करें"),
                         fontWeight = FontWeight.Bold,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
                 }
+            }
+
+            OutlinedButton(
+                onClick = shareApkFileDirectly,
+                enabled = !isPreparingApk,
+                colors = settings3DOutlinedButtonColors(),
+                border = BorderStroke(1.dp, Feature3DGoldAccent.copy(alpha = 0.8f)),
+                shape = RoundedCornerShape(13.dp),
+                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .defaultMinSize(minHeight = 48.dp)
+                    .testTag("settings_share_apk_btn")
+            ) {
+                if (isPreparingApk) {
+                    CircularProgressIndicator(
+                        color = Feature3DGoldAccent,
+                        strokeWidth = 2.dp,
+                        modifier = Modifier.size(16.dp)
+                    )
+                } else {
+                    Icon(
+                        imageVector = Icons.Default.InstallMobile,
+                        contentDescription = null,
+                        modifier = Modifier.size(18.dp)
+                    )
+                }
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(
+                    text = loc(
+                        language,
+                        "Send APK Directly (WhatsApp / SHAREit)",
+                        "براہِ راست APK بھیجیں (واٹس ایپ / شیئر اٹ)",
+                        "إرسال ملف APK مباشرةً (واتساب / شير إت)",
+                        "सीधे APK भेजें (व्हाट्सएप / शेयरइट)"
+                    ),
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
             }
         }
     }

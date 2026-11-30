@@ -1,0 +1,700 @@
+{
+  "articleId": "seerah_21_char_honesty",
+  "estimatedPages": 14,
+  "readingTimeMinutes": 24,
+  "methodologyNote": {
+    "en": "This chapter examines the Prophet's ﷺ truthfulness (Sidq) and trustworthiness (Amanah) across his pre-prophetic, Makkan, and Madinan life. Primary evidence is anchored in the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah, supplemented by classical Seerah works (Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum). Historical reports outside the Sahihain are distinguished from Tier-1 prophetic narrations.",
+    "ur": "یہ باب نبی کریم ﷺ کے صدق (سچائی) اور امانت (دیانت داری) کا قبل از نبوت، مکی اور مدنی ادوار میں جامع مطالعہ پیش کرتا ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور امام ترمذی کی الشمائل المحمدیہ سے لیے گئے ہیں، جبکہ تاریخی تفصیلات کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے استفادہ کیا گیا ہے۔ صحیحین کی روایات اور تاریخی بیانات کے درمیان واضح امتیاز رکھا گیا ہے۔",
+    "ar": "يتناول هذا الفصل صدق النبي ﷺ وأمانته عبر المراحل المكية قبل البعثة وبعدها والمرحلة المدنية. وتستند الأدلة الأولية إلى القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية للإمام الترمذي، مع الاستئناس بكتب السيرة المعتمدة كسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، مع التمييز المنهجي بين الصحيح المرفوع والروايات السيرية.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ की सच्चाई (सिद्क़) और अमानतदारी (ईमानदारी) का नबुव्वत से पहले, मक्की और मदनी जीवन के संदर्भ में गहन अध्ययन प्रस्तुत करता है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और इमाम तिर्मिज़ी की अश-शमाइल अल-मुहम्मदिय्याह से लिए गए हैं, जबकि ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Integrity in Pre-Islamic Makkan Society",
+        "ur": "1. تاریخی پس منظر: قبل از اسلام مکی معاشرے میں دیانت کی قدر",
+        "ar": "1. الخلفية التاريخية: مكانة الصدق والأمانة في المجتمع المكي قبل الإسلام",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: इस्लाम-पूर्व मक्की समाज में सत्यनिष्ठा का महत्व"
+      },
+      "paragraphs": {
+        "en": [
+          "Sixth-century Makkah functioned simultaneously as a sacred sanctuary centered on the Ka'bah and as a bustling commercial crossroads linking Yemen, Syria, Abyssinia, and Mesopotamia. Because the Arabian Peninsula lacked a centralized judicial apparatus or banking institutions, long-distance trade depended heavily upon personal reputation, tribal guarantees, and interpersonal trust. Merchants regularly entrusted gold, silver, merchandise, and family savings to individuals whose moral reliability was unquestioned, yet commercial fraud, usurious exploitation, short-measuring, and partisan falsehoods remained widespread across the markets.",
+          "Within this demanding social landscape, Muhammad ibn Abdullah ﷺ grew up as an orphan without inherited wealth or dynastic military leverage, yet earned a civic standing unmatched among Quraysh. Long before receiving revelation at the age of forty, he became universally addressed by the dual honorific As-Sadiq al-Amin—the Truthful and the Trustworthy. This title was not granted by admirers after a religious movement succeeded; it was conferred by pragmatic, skeptical Makkan traders, tribal elders, and future opponents who had observed his daily dealings in caravans, partnerships, and neighborhood life for decades."
+        ],
+        "ur": [
+          "چھٹی صدی عیسوی کا مکہ ایک طرف کعبہ کی برکت سے مقدس حرم تھا اور دوسری طرف یمن، شام، حبشہ اور عراق کو ملانے والا اہم تجارتی مرکز۔ چونکہ جزیرۂ عرب میں کوئی مرکزی عدالتی نظام یا بینکاری ادارے موجود نہ تھے، اس لیے طویل فاصلوں کی تجارت کا دارومدار ذاتی ساکھ، قبائلی ضمانت اور باہمی اعتماد پر تھا۔ تاجر اپنے سونے چاندی، مالِ تجارت اور امانتیں ایسے افراد کے سپرد کرتے تھے جن کی اخلاقی مضبوطی مسلم ہو، حالانکہ بازاروں میں ناپ تول میں کمی، سود، دھوکا دہی اور قبائلی تعصب پر مبنی جھوٹ عام تھے۔",
+          "اسی کٹھن سماجی ماحول میں محمد بن عبداللہ ﷺ نے بغیر موروثی دولت یا فوجی طاقت کے ایک یتیم کی حیثیت سے پرورش پائی، مگر قریش میں ایسا اخلاقی وقار حاصل کیا جس کی مثال نہیں ملتی۔ چالیس برس کی عمر میں وحی نازل ہونے سے بہت پہلے پورا مکہ آپ کو الصادق الامین یعنی نہایت سچے اور امانت دار کے لقب سے پکارتا تھا۔ یہ لقب کسی عقیدت مند حلقے نے تحریکِ اسلام کی کامیابی کے بعد نہیں دیا تھا، بلکہ خود مکہ کے کاروباری لوگوں، سرداروں اور بعد کے سخت مخالفین نے برسوں کے عملی تجربے کے بعد تسلیم کیا تھا۔"
+        ],
+        "ar": [
+          "كانت مكة في القرن السادس الميلادي حرماً آمناً حول الكعبة ومركزاً تجارياً رئيسياً يربط بين اليمن والشام والحبشة والعراق. ونظراً لغياب المؤسسات المصرفية والقضائية المركزية في الجزيرة العربية، اعتمدت التجارة البعيدة على السمعة الشخصية والذمة الأخلاقية. ومع أن الناس كانوا يودعون أموالهم ومدخراتهم لدى من يثقون بأمانته، فإن الأسواق لم تخلُ من الغش والتطفيف والربا والكذب العصبي.",
+          "في هذا الواقع الاجتماعي نشأ محمد بن عبد الله ﷺ يتيماً دون ثروة موروثة أو سلطة عسكرية، لكنه حاز مكانة أخلاقية لم تُعرف لغيره في قريش. وقبل نزول الوحي بسنوات طويلة اشتُهر بين أهل مكة بلقب الصادق الأمين، وهو لقب لم يمنحه أتباع متحمسون بعد قيام الدولة، بل أقرّ به تجار مكة وزعماؤها وخصوم دعوته لاحقاً بعد عقود من المعاشرة والتجربة العملية في الأسفار والشراكات والمعاملات اليومية."
+        ],
+        "hi": [
+          "छठी शताब्दी ईस्वी का मक्का एक ओर काबा के कारण पवित्र केंद्र था और दूसरी ओर यमन, शाम, हब्शा और इराक़ को जोड़ने वाला प्रमुख व्यापारिक चौराहा था। अरब प्रायद्वीप में कोई केंद्रीय न्यायिक प्रणाली या बैंकिंग व्यवस्था न होने के कारण दूर-दराज का व्यापार पूरी तरह व्यक्तिगत साख और आपसी भरोसे पर टिका था। व्यापारी अपनी पूँजी, सोना-चाँदी और अमानतें ऐसे लोगों के पास रखते थे जिनकी नैतिक विश्वसनीयता निर्विवाद हो, जबकि बाज़ारों में मिलावट, कम तौलना और पक्षपातपूर्ण झूठ आम थे।",
+          "इसी चुनौतीपूर्ण समाज में मुहम्मद बिन अब्दुल्लाह ﷺ बिना किसी पैतृक संपत्ति या सैन्य शक्ति के एक अनाथ के रूप में पले-बढ़े, फिर भी उन्होंने क़ुरैश के बीच अद्वितीय नैतिक प्रतिष्ठा अर्जित की। चालीस वर्ष की आयु में वह्य (ईश्वरीय संदेश) आने से बहुत पहले ही पूरे मक्का ने उन्हें 'अस-सादिक़ अल-अमीन' (सच्चा और विश्वसनीय) की उपाधि दे दी थी। यह उपाधि किसी समर्थक वर्ग ने बाद में नहीं गढ़ी थी, बल्कि स्वयं मक्का के व्यापारियों, सरदारों और भावी विरोधियों ने दशकों के प्रत्यक्ष अनुभव के बाद दी थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+          "author": "Abd al-Malik ibn Hisham",
+          "referenceDetail": "Early life in Makkah, commercial reputation, and the title Al-Amin (exact edition page varies)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapters on the Prophet's youth, business ethics, and Makkan social environment",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Early Demonstrations Before Prophethood: Commerce and the Ka'bah Arbitration",
+        "ur": "2. قبل از نبوت عملی مظاہر: تجارت اور حجرِ اسود کی تحکیم",
+        "ar": "2. شواهد مبكرة قبل البعثة: التجارة وتحكيم الحجر الأسود",
+        "hi": "2. नबुव्वत से पहले के प्रमाण: व्यापार और हज्र-ए-अस्वद का निर्णय"
+      },
+      "paragraphs": {
+        "en": [
+          "Before the onset of revelation, the Prophet's ﷺ commercial conduct served as the first public laboratory of his integrity. As a young man managing trading capital for Khadijah bint Khuwaylid (RA) on a caravan to ash-Sham, his servant-companion Maysarah observed scrupulous accounting, complete transparency in pricing, absence of exaggerated oaths, and dignified treatment of buyers and suppliers. Classical Seerah sources also record testimony from pre-prophetic business partners such as as-Sa'ib ibn Abi as-Sa'ib, who praised him as a partner who never quarreled and never deceived.",
+          "The most celebrated pre-prophetic test of public trust occurred when Quraysh rebuilt the Ka'bah around five years before revelation (when the Prophet ﷺ was approximately thirty-five). When the walls reached the level of the Black Stone (al-Hajar al-Aswad), rival clans nearly plunged into civil war over which tribe deserved the honor of lifting the stone into place. Adopting Abu Umayyah ibn al-Mughirah's proposal to accept the verdict of the first person entering the sanctuary gate, the assembled clans burst into relief the moment they saw Muhammad ﷺ enter, exclaiming in unison: 'This is Al-Amin; we are pleased with him—this is Muhammad!' His solution of placing the stone on a cloak lifted collectively by every clan leader transformed a tribal crisis into a model of fair, trustworthy leadership."
+        ],
+        "ur": [
+          "نزولِ وحی سے پہلے نبی کریم ﷺ کے تجارتی معاملات آپ کی سچائی اور امانت داری کی پہلی عوامی آزمائش تھے۔ جوانی میں جب آپ نے حضرت خدیجہ بنت خویلد رضی اللہ عنہا کا تجارتی مال لے کر شام کا سفر کیا تو ان کے غلام میسرہ نے آپ کے حساب کتاب کی شفافیت، جھوٹی قسموں سے اجتناب، سودے میں دیانت اور خریداروں کے ساتھ باوقار سلوک کا براہِ راست مشاہدہ کیا۔ سیرت کی کتب میں آپ کے قبل از نبوت شریکِ کار سائب بن ابی السائب کی گواہی بھی ملتی ہے جنہوں نے آپ کو بہترین شریک قرار دیا جو نہ جھگڑتے تھے اور نہ دھوکا دیتے تھے۔",
+          "عوامی اعتماد کا سب سے نمایاں واقعہ بعثت سے تقریباً پانچ سال قبل (پینتیس برس کی عمر میں) تعمیرِ کعبہ کے وقت پیش آیا۔ جب دیواریں حجرِ اسود کی جگہ تک پہنچیں تو قبائلِ قریش میں یہ اعزاز حاصل کرنے پر شدید نزاع پیدا ہو گیا اور نوبت خونریزی تک جا پہنچی۔ ابو امیہ بن مغیرہ کے مشورے پر طے پایا کہ مسجدِ حرام کے دروازے سے جو شخص سب سے پہلے داخل ہوگا وہی فیصلہ کرے گا۔ جیسے ہی محمد ﷺ داخل ہوئے تمام قبائل نے بیک زبان پکار کر کہا: 'یہ الامین ہیں، ہم ان کے فیصلے پر راضی ہیں، یہ محمد ہیں!' آپ نے ایک چادر بچھا کر حجرِ اسود اس پر رکھا اور ہر قبیلے کے سردار سے کونا پکڑوا کر اسے نصب کیا، یوں آپ کی امانت و حکمت نے ایک بڑے قبائلی فساد کو ٹال دیا۔"
+        ],
+        "ar": [
+          "شكّلت المعاملات التجارية قبل البعثة أول ميدان عملي برزت فيه أمانة النبي ﷺ. فحين خرج بمال خديجة بنت خويلد رضي الله عنها في تجارة إلى الشام، شهد غلامها ميسرة دقة حسابه، ووضوحه في البيع والشراء، وترفّعه عن الحلف الكاذب والمغالطة، وحسن خلقه مع المتعاملين. كما حفظت كتب السيرة شهادة بعض شركائه القدامى مثل السائب بن أبي السائب الذي أثنى عليه بأنه كان خير شريك لا يداري ولا يماري.",
+          "أما أبرز اختبار علني للثقة العامة قبل النبوة فوقع حين أعادت قريش بناء الكعبة قبل البعثة بنحو خمس سنوات وعمره ﷺ نحو خمس وثلاثين سنة. فلما بلغ البنيان موضع الحجر الأسود تنازعت القبائل شرف وضعه حتى كادت تقتتل، فاتفقوا على تحكيم أول داخل من باب المسجد. وما إن ظهر محمد ﷺ حتى هتفوا جميعاً: هذا الأمين، رضينا، هذا محمد. فبسط رداءه ووضع الحجر فيه وأمر كل قبيلة أن تأخذ بطرف، ثم وضعه بيده الشريفة، فجسّد كيف تُطفئ الأمانة الموثوقة نار الفتنة."
+        ],
+        "hi": [
+          "वह्य के आगमन से पहले पैग़म्बर ﷺ का व्यापारिक आचरण उनकी ईमानदारी की पहली सार्वजनिक कसौटी था। युवावस्था में जब वे हज़रत ख़दीजा बिंत ख़ुवैलद (रज़ि.) का व्यापारिक माल लेकर शाम गए, तो सेवक मैसरा ने उनके सटीक हिसाब-किताब, मूल्य की पारदर्शिता, झूठी क़समों से दूरी और ग्राहकों के प्रति सम्मानजनक व्यवहार को प्रत्यक्ष देखा। सीरत ग्रंथों में उनके पूर्व व्यापारिक साझेदार साइब बिन अबी साइब की गवाही भी मिलती है, जिन्होंने उन्हें ऐसा श्रेष्ठ साझेदार बताया जो कभी झगड़ा या छल नहीं करते थे।",
+          "सार्वजनिक विश्वास की सबसे प्रसिद्ध परीक्षा नबुव्वत से लगभग पाँच वर्ष पहले (पैंतीस वर्ष की आयु में) काबा के पुनर्निर्माण के समय हुई। जब दीवारें हज्र-ए-अस्वद के स्थान तक पहुँचीं, तो क़ुरैश के क़बीले पत्थर रखने के सम्मान को लेकर रक्तपात के कगार पर आ गए। अबू उमय्याह बिन मुग़ीरा के सुझाव पर तय हुआ कि हरम के द्वार से सबसे पहले प्रवेश करने वाला व्यक्ति निर्णय करेगा। जैसे ही मुहम्मद ﷺ ने प्रवेश किया, सभी क़बीले एक स्वर में बोल उठे: 'ये अल-अमीन हैं, हम इनसे सहमत हैं, ये मुहम्मद हैं!' उन्होंने एक चादर पर पत्थर रखकर हर क़बीले के प्रमुख से उसका कोना पकड़वाया और स्वयं उसे स्थापित किया, जिससे भयंकर संघर्ष टल गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+          "author": "Abd al-Malik ibn Hisham",
+          "referenceDetail": "Rebuilding of the Ka'bah and arbitration of the Black Stone (Tier-2 classical Seerah account)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Section on the rebuilding of the Ka'bah and pre-prophetic trade with Khadijah (RA)",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Key Incidents Across Makkah and Madinah: Mount Safa, Heraclius, and the Hijrah Deposits",
+        "ur": "3. مکہ اور مدینہ کے کلیدی واقعات: کوہِ صفا، دربارِ ہرقل اور ہجرت کی امانتیں",
+        "ar": "3. المواقف المحورية في مكة والمدينة: جبل الصفا وهرقل وأمانات الهجرة",
+        "hi": "3. मक्का और मदीना के प्रमुख प्रसंग: सफ़ा पहाड़ी, हेराक्लियस दरबार और हिजरत की अमानतें"
+      },
+      "paragraphs": {
+        "en": [
+          "When Allah commanded the Prophet ﷺ to warn his closest kinsfolk (Surah ash-Shu'ara 26:214), he ascended Mount Safa and summoned the clans of Quraysh. Before presenting the message of monotheism, he anchored his claim on his lifelong record of veracity, asking: 'If I informed you that a cavalry force was behind this valley intending to raid you, would you believe me?' In the authentic report of Sahih al-Bukhari (4770), the entire gathering replied without hesitation: 'Yes, we have never experienced anything from you except truthfulness (ma jarrabna alayka illa sidqa).' Even those who fiercely rejected Islam seconds later could not fabricate a single prior lie against him.",
+          "A second remarkable episode took place during the darkest hour of persecution on the night of the Hijrah (1 AH / 622 CE). Although Quraysh chiefs were actively plotting his assassination and had surrounded his house with armed youths from multiple clans, many Makkans—including people hostile to his faith—still kept their valuables deposited in his safekeeping because no other custodian in the city could be trusted equally. Refusing to treat hostility as a license for betrayal, the Prophet ﷺ left Ali ibn Abi Talib (RA) behind in Makkah with explicit instructions to return every single deposit to its rightful owner before migrating to Madinah.",
+          "Years later, following the Treaty of Hudaybiyyah (6 AH), the Byzantine Emperor Heraclius summoned Abu Sufyan ibn Harb—at that moment still a leading opponent of Islam—to interrogate him about the Prophet's ﷺ character. As narrated in Sahih al-Bukhari (7), Heraclius asked directly: 'Did you ever accuse him of lying before he said what he says?' Abu Sufyan admitted 'No,' and later remarked that had he not feared his companions exposing a falsehood, he would have lied about him. When Heraclius asked whether the Prophet ﷺ ever broke a pledge (yaghdir), Abu Sufyan again confirmed 'No,' and confirmed that his core commands included prayer, truthfulness (as-sidq), chastity, and upholding kinship ties. Heraclius deduced from this testimony that a man who never lied against human beings would not invent lies against God."
+        ],
+        "ur": [
+          "جب اللہ تعالیٰ نے نبی کریم ﷺ کو اپنے قریبی رشتہ داروں کو ڈرانے کا حکم دیا (سورۃ الشعراء 26:214) تو آپ کوہِ صفا پر چڑھے اور قریش کے قبائل کو پکارا۔ دعوتِ توحید پیش کرنے سے پہلے آپ نے اپنی ساری زندگی کی صداقت کو بطور دلیل رکھا اور فرمایا: 'اگر میں تمہیں خبر دوں کہ اس وادی کے پیچھے ایک گھڑ سوار لشکر تم پر حملہ کرنے والا ہے تو کیا تم میری بات سچ مانو گے؟' صحیح البخاری (4770) کی مستند روایت کے مطابق پورے مجمع نے بلا تامل جواب دیا: 'ہاں، ہم نے آپ میں سچائی کے سوا کبھی کچھ نہیں دیکھا (ما جربنا علیک إلا صدقا)۔' چند لمحوں بعد دعوت کا انکار کرنے والے بھی آپ پر ماضی کا ایک جھوٹ ثابت نہ کر سکے۔",
+          "دوسرا غیر معمولی واقعہ ہجرت کی کٹھن رات (1 ہجری / 622ء) کو پیش آیا۔ اس وقت قریش کے سردار آپ کے قتل کی سازش کر چکے تھے اور مختلف قبائل کے مسلح نوجوان آپ کے گھر کا محاصرہ کیے ہوئے تھے، مگر حیرت انگیز حقیقت یہ تھی کہ اہلِ مکہ—حتیٰ کہ آپ کے عقیدے کے مخالفین بھی—اپنی قیمتی امانتیں اب بھی آپ ہی کے پاس رکھواتے تھے کیونکہ پورے شہر میں آپ سے بڑھ کر کوئی امین نہ تھا۔ نبی کریم ﷺ نے دشمنی کو خیانت کا جواز نہیں بنایا، بلکہ حضرت علی بن ابی طالب رضی اللہ عنہ کو مکہ میں ٹھہرایا اور واضح ہدایت فرمائی کہ تمام امانتیں ان کے مالکوں کو واپس کر کے مدینہ ہجرت کریں۔",
+          "کچھ برس بعد صلح حدیبیہ (6 ہجری) کے زمانے میں رومی شہنشاہ ہرقل نے ابوسفیان بن حرب کو—جو اس وقت تک اسلام کے سخت مخالف تھے—دربار میں بلا کر نبی کریم ﷺ کے کردار کے بارے میں سوالات کیے۔ صحیح البخاری (7) کے مطابق ہرقل نے پوچھا: 'کیا اس دعوے سے پہلے تم نے کبھی ان پر جھوٹ کا الزام لگایا؟' ابوسفیان نے اقرار کیا: 'نہیں۔' بعد میں ابوسفیان نے خود اعتراف کیا کہ اگر ساتھیوں کے سامنے جھوٹا ثابت ہونے کی شرم نہ ہوتی تو وہ جھوٹ بول دیتے۔ جب ہرقل نے عہد شکنی (غدر) کے بارے میں پوچھا تو ابوسفیان نے پھر 'نہیں' کہا اور تسلیم کیا کہ وہ نماز، سچائی (الصدق)، پاکدامنی اور صلہ رحمی کا حکم دیتے ہیں۔ اس گواہی سے ہرقل نے نتیجہ نکالا کہ جو شخص انسانوں پر جھوٹ نہیں بولتا وہ اللہ پر جھوٹ نہیں باندھ سکتا۔"
+        ],
+        "ar": [
+          "حين أمر الله نبيه ﷺ بإنذار عشيرته الأقربين (سورة الشعراء 26:214)، صعد جبل الصفا ونادى بطون قريش، ثم افتتح دعوته بالاستشهاد بسيرته المعلومة بينهم قائلاً: أرأيتكم لو أخبرتكم أن خيلاً بالوادي تريد أن تغير عليكم أكنتم مصدقيّ؟ فجاء جواب الجميع في الحديث الصحيح عند البخاري (4770) بلا تردد: نعم، ما جربنا عليك إلا صدقاً. فعجز حتى أشد المعاندين الذين رفضوا رسالته بعد لحظات عن نسبة كذبة واحدة إلى تاريخه.",
+          "وتجلت أمانته بأبهى صورها في ليلة الهجرة الحرجة (1 هـ / 622 م). ففي اللحظة التي كان زعماء قريش يتآمرون فيها على قتله ويطوّقون بيته، كان كثير من أهل مكة—ومنهم خصومه—يحتفظون بودائعهم وأموالهم عنده لأنه أوثق أمين في البلد. ولم يتخذ ﷺ عداوتهم ذريعة للاستيلاء على حقوقهم، بل أبقى علي بن أبي طالب رضي الله عنه بمكة ليردّ الودائع كلها إلى أصحابها ثم يلحق به إلى المدينة.",
+          "وبعد صلح الحديبية (6 هـ) استدعى هرقل قيصر الروم أبا سفيان بن حرب—وكان يومئذ على الشرك—ليسأله عن صفات النبي ﷺ. وفي رواية صحيح البخاري (7) سأله هرقل: فهل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟ فأجاب أبو سفيان: لا، واعترف لاحقاً أنه لولا الحياء من أن يأثروا عليه كذباً لكذب عنه. وسأله هرقل: فهل يغدر؟ فأجاب: لا، وأقرّ بأنه يأمر بالصلاة والصدق والعفاف والصلة. فاستنتج هرقل أنه لم يكن ليدع الكذب على الناس ويكذب على الله."
+        ],
+        "hi": [
+          "जब अल्लाह ने पैग़म्बर ﷺ को अपने निकटतम संबंधियों को सचेत करने का आदेश दिया (सूरह अश-शुअरा 26:214), तो वे सफ़ा पहाड़ी पर चढ़े और क़ुरैश के क़बीलों को पुकारा। एकेश्वरवाद का संदेश देने से पहले उन्होंने अपने पूरे जीवन की सत्यता को प्रमाण बनाकर पूछा: 'यदि मैं तुम्हें बताऊँ कि इस घाटी के पीछे एक घुड़सवार सेना तुम पर आक्रमण करने वाली है, तो क्या तुम मेरी बात मानोगे?' सहीह अल-बुख़ारी (4770) के प्रामाणिक विवरण के अनुसार पूरी सभा ने बिना झिझक उत्तर दिया: 'हाँ, हमने आपसे सच्चाई के सिवा कभी कुछ अनुभव नहीं किया।' कुछ ही क्षण बाद संदेश का विरोध करने वाले भी उन पर एक भी पुराना झूठ साबित न कर सके।",
+          "दूसरी असाधारण घटना हिजरत की कठिन रात (1 हिजरी / 622 ई.) को हुई। जिस समय क़ुरैश के प्रमुख उनकी हत्या की साजिश रच रहे थे और सशस्त्र युवकों ने उनका घर घेर रखा था, उस समय भी मक्का के अनेक लोग—यहाँ तक कि उनके विरोधी भी—अपनी क़ीमती अमानतें उन्हीं के पास रखते थे क्योंकि पूरे शहर में उनसे अधिक विश्वसनीय कोई न था। पैग़म्बर ﷺ ने शत्रुता को विश्वासघात का बहाना नहीं बनाया, बल्कि हज़रत अली बिन अबी तालिब (रज़ि.) को मक्का में रुकने और हर अमानत उसके मालिक को लौटाकर मदीना आने का स्पष्ट निर्देश दिया।",
+          "वर्षों बाद हुदैबिय्याह की संधि (6 हिजरी) के पश्चात बीज़ान्टिन सम्राट हेराक्लियस ने अबू सुफ़ियान बिन हर्ब—जो उस समय इस्लाम के प्रमुख विरोधी थे—को दरबार में बुलाकर पैग़म्बर ﷺ के चरित्र पर प्रश्न किए। सहीह अल-बुख़ारी (7) के अनुसार हेराक्लियस ने पूछा: 'क्या इस दावे से पहले तुमने कभी उन पर झूठ का आरोप लगाया था?' अबू सुफ़ियान ने स्वीकार किया: 'नहीं।' जब हेराक्लियस ने पूछा कि क्या वे वादाख़िलाफ़ी करते हैं, तो अबू सुफ़ियान ने फिर 'नहीं' कहा और माना कि वे नमाज़, सच्चाई (अस-सिद्क़), पवित्रता और रिश्तों को जोड़ने का आदेश देते हैं। हेराक्लियस ने निष्कर्ष निकाला कि जो मनुष्य लोगों से झूठ नहीं बोलता, वह ईश्वर के नाम पर झूठ नहीं गढ़ सकता।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4770 (Mount Safa testimony of Quraysh) and Hadith 7 (Heraclius interrogating Abu Sufyan)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:7"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4770 (Book of Prophetic Commentary on the Quran, Surah ash-Shu'ara)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4770"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+          "author": "Abd al-Malik ibn Hisham",
+          "referenceDetail": "Return of Makkan deposits entrusted to Ali ibn Abi Talib (RA) during the Hijrah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Key Figures and Witnesses to Prophetic Veracity",
+        "ur": "4. اہم شخصیات اور نبوی صداقت کے گواہ",
+        "ar": "4. الشخصيات المحورية والشهود على الصدق النبوي",
+        "hi": "4. प्रमुख व्यक्तित्व और पैग़म्बरी सत्यता के साक्षी"
+      },
+      "paragraphs": {
+        "en": [
+          "The witness record to the Prophet's ﷺ honesty spans both devoted companions and fierce adversaries, giving it rare historical weight. Among his earliest supporters was Khadijah bint Khuwaylid (RA), whose marriage proposal followed firsthand commercial proof of his integrity and whose immediate reassurance after the first revelation in Cave Hira—recorded in Sahih al-Bukhari (3)—explicitly cited his moral consistency: he maintained family ties, spoke the truth, bore burdens for the weak, and honored guests. Abu Bakr as-Siddiq (RA) became the embodiment of unwavering confidence in the Prophet's ﷺ word, earning the title As-Siddiq because he affirmed the Prophet's ﷺ truthfulness without hesitation even during the testing incident of al-Isra.",
+          "Ali ibn Abi Talib (RA) played a pivotal operational role in upholding the Prophet's ﷺ Amanah by remaining behind in perilous Makkah for three days to hand back every entrusted item to Makkan owners. Equally decisive are the testimonies of adversaries: Abu Sufyan ibn Harb before Heraclius in Jerusalem, and the wider assembly of Quraysh at Mount Safa. Even al-Akhnas ibn Shurayq and Abu Jahl are noted in classical Tafsir and Seerah literature as privately acknowledging that they did not consider Muhammad ﷺ a personal liar, but resisted the political and religious implications of his message—a reality alluded to in Surah al-An'am (6:33)."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی سچائی اور امانت کی گواہی محض مخلص صحابہ تک محدود نہیں بلکہ سخت ترین مخالفین تک پھیلی ہوئی ہے، جو اسے غیر معمولی تاریخی قوت عطا کرتی ہے۔ اولین گواہوں میں حضرت خدیجہ بنت خویلد رضی اللہ عنہا شامل ہیں جنہوں نے تجارتی دیانت کے براہِ راست تجربے کے بعد نکاح کا پیغام بھیجا اور غارِ حرا میں پہلی وحی کے بعد (صحیح البخاری 3) آپ کو تسلی دیتے ہوئے آپ کے اخلاقی تسلسل—صلہ رحمی، سچائی، کمزوروں کا بوجھ اٹھانے اور مہمان نوازی—کو دلیل بنایا۔ حضرت ابوبکر صدیق رضی اللہ عنہ آپ کی صداقت پر کامل یقین کا مظہر بنے اور واقعۂ اسراء کے کٹھن موقع پر بلا تردد تصدیق کر کے 'الصدیق' کہلائے۔",
+          "حضرت علی بن ابی طالب رضی اللہ عنہ نے ہجرت کے موقع پر شدید خطرے کے باوجود تین دن مکہ میں رک کر ہر امانت مالکوں تک پہنچا کر نبوی امانت کو عملی جامہ پہنایا۔ دوسری طرف مخالفین کی گواہیاں بھی فیصلہ کن ہیں: بیت المقدس میں ہرقل کے سامنے ابوسفیان بن حرب کا اعتراف اور کوہِ صفا پر پورے قریش کا متفقہ اقرار۔ کلاسیکی تفاسیر اور سیرت میں یہ بھی ذکر آتا ہے کہ اخنس بن شریق اور ابوجہل جیسے سردار نجی طور پر تسلیم کرتے تھے کہ وہ محمد ﷺ کو ذاتی طور پر جھوٹا نہیں سمجھتے بلکہ دعوت کے دینی و سیاسی اثرات سے انکار کرتے تھے، جس کی طرف سورۃ الانعام (6:33) اشارہ کرتی ہے۔"
+        ],
+        "ar": [
+          "تكتسب شهادة التاريخ بصدق النبي ﷺ قوة نادرة لأنها صدرت عن المقربين والخصوم على حد سواء. ففي طليعة الشهود السيدة خديجة بنت خويلد رضي الله عنها التي اقترنت به بعد تجربة تجارية مباشرة لأمانته، وطمأنته عند بدء الوحي في صحيح البخاري (3) بشهادة أخلاقية جامعة تذكر صدق حديثه، وصلته للرحم، وحمله الكَلّ، وإكرامه الضيف. كما جسّد أبو بكر الصديق رضي الله عنه اليقين الراسخ بصدق النبي ﷺ حتى نال لقب الصديق لمبادرته بالتصديق في مواقف الابتلاء كحادثة الإسراء.",
+          "ونهض علي بن أبي طالب رضي الله عنه بدور عملي بارز في صون الأمانة النبوية حين مكث بمكة بعد الهجرة ثلاثة أيام وسط المخاطر حتى أدّى كل وديعة إلى صاحبها. ولا تقل شهادات الخصوم دلالة، كإقرار أبي سفيان بن حرب أمام هرقل، وإجماع قريش على جبل الصفا. وتورد كتب التفسير والسيرة أن بعض زعماء الشرك كأبي جهل لم يكونوا يتهمون محمداً ﷺ بالكذب الشخصي في قرارة أنفسهم، وإنما جحدوا آيات الله استكباراً، وهو المعنى الذي تشير إليه سورة الأنعام (6:33)."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की सत्यनिष्ठा के प्रमाण केवल समर्पित साथियों तक सीमित नहीं हैं, बल्कि उनके कट्टर विरोधियों तक फैले हैं, जो इन्हें असाधारण ऐतिहासिक विश्वसनीयता प्रदान करते हैं। आरंभिक साक्षियों में हज़रत ख़दीजा (रज़ि.) प्रमुख हैं, जिन्होंने व्यापारिक ईमानदारी के प्रत्यक्ष अनुभव के बाद विवाह का प्रस्ताव रखा और ग़ार-ए-हिरा में पहली वह्य के बाद (सहीह अल-बुख़ारी 3) उनके सच्चे आचरण, रिश्तेदारी निभाने और असहायों की सहायता को आधार बनाकर उन्हें ढांढस बंधाया। हज़रत अबू बक्र सिद्दीक़ (रज़ि.) उनकी सच्चाई पर अडिग विश्वास के प्रतीक बने और इसरा की घटना पर तुरंत पुष्टि करके 'अस-सिद्दीक़' कहलाए।",
+          "हज़रत अली बिन अबी तालिब (रज़ि.) ने हिजरत के समय भारी जोखिम के बीच मक्का में तीन दिन रुककर हर अमानत उसके मालिक को लौटाकर पैग़म्बरी अमानत को व्यावहारिक रूप दिया। उतने ही निर्णायक विरोधियों के बयान हैं: यरूशलम में हेराक्लियस के सामने अबू सुफ़ियान की गवाही और सफ़ा पहाड़ी पर पूरे क़ुरैश की एकमत स्वीकृति। क्लासिकल तफ़सीर और सीरत ग्रंथों में उल्लेख है कि अबू जहल जैसे सरदार भी निजी तौर पर उन्हें व्यक्तिगत रूप से झूठा नहीं मानते थे, बल्कि उनके संदेश के धार्मिक और सामाजिक परिणामों का विरोध करते थे, जिसकी ओर सूरह अल-अनआम (6:33) संकेत करती है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3 (Khadijah's testimony to the Prophet's truthfulness and character at the start of revelation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-An'am 6:33 (They do not truly deny your personal truthfulness, but reject the verses of Allah)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/6/33"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Social Context: From Makkan Markets to the Madinan Marketplace",
+        "ur": "5. مقامات اور سماجی ماحول: مکہ کے بازاروں سے مدینہ کی منڈی تک",
+        "ar": "5. الأماكن والسياق الاجتماعي: من أسواق مكة إلى سوق المدينة",
+        "hi": "5. स्थान और सामाजिक संदर्भ: मक्का के बाज़ारों से मदीना की मंडी तक"
+      },
+      "paragraphs": {
+        "en": [
+          "The ethic of Sidq and Amanah unfolded across tangible geographic spaces: the courtyard of the Sacred Mosque (al-Masjid al-Haram) where Quraysh deliberated over the Black Stone, the rocky incline of Mount Safa overlooking the valley of Makkah, the caravan routes between Hijaz and Syria (ash-Sham), and the imperial court in Jerusalem (Iliya) where Heraclius questioned Abu Sufyan. Each location tested honesty under a different pressure—tribal rivalry, public ridicule, commercial temptation, and geopolitical scrutiny.",
+          "After the Hijrah, the marketplace of Madinah became a primary institutional arena where the Prophet ﷺ translated personal truthfulness into public market ethics. As narrated in Sahih Muslim (102), he personally inspected a heap of grain in the Madinan market, plunged his hand inside, discovered dampness hidden beneath the dry surface, and publicly established one of the foundational maxims of Islamic commercial law: 'Whoever cheats us is not one of us (Man ghashshana fa-laysa minna).' Truthfulness was never confined to private spirituality; it governed weights, product disclosures, contracts, treaties, and civic trust."
+        ],
+        "ur": [
+          "صدق و امانت کی یہ تعلیمات ٹھوس تاریخی مقامات میں نکھر کر سامنے آئیں: مسجدِ حرام کا صحن جہاں قریش حجرِ اسود کے معاملے میں جھگڑ رہے تھے، مکہ کی وادی پر بلند کوہِ صفا، حجاز اور شام کے تجارتی قافلوں کے راستے، اور بیت المقدس (ایلیا) کا شاہی دربار جہاں ہرقل نے ابوسفیان سے تحقیق کی۔ ہر مقام پر سچائی کو ایک مختلف آزمائش کا سامنا تھا—قبائلی کشمکش، عوامی تمسخر، تجارتی لالچ اور بین الاقوامی سیاسی جانچ۔",
+          "ہجرت کے بعد مدینہ کا بازار ایک اہم سماجی و معاشی میدان بن گیا جہاں نبی کریم ﷺ نے ذاتی سچائی کو عوامی تجارتی قانون میں ڈھال دیا۔ صحیح مسلم (102) کے مطابق آپ مدینہ کے بازار میں اناج کے ایک ڈھیر کے پاس سے گزرے، اس میں ہاتھ ڈالا تو اندر سے نمی محسوس ہوئی جو اوپر کی خشک تہہ کے نیچے چھپائی گئی تھی۔ آپ نے فرمایا: 'اسے اوپر کیوں نہ رکھا تاکہ لوگ دیکھ سکیں؟ جس نے ہمیں دھوکا دیا وہ ہم میں سے نہیں (من غشنا فلیس منا)۔' یوں سچائی محض نجی عبادت نہ رہی بلکہ ناپ تول، عیب ظاہر کرنے، معاہدوں اور شہری اعتماد کی بنیاد بن گئی۔"
+        ],
+        "ar": [
+          "تجلّت قيم الصدق والأمانة في أمكنة تاريخية ملموسة: فناء المسجد الحرام أثناء التحكيم، وجبل الصفا المطل على وادي مكة، ومسالك القوافل بين الحجاز والشام، وبلاط هرقل في إيلياء (القدس). وقد اختبر كل موضع هذه القيمة تحت ضغط مختلف: التنافس القبلي، والاستهزاء العلني، وإغراء الربح التجاري، والتمحيص السياسي.",
+          "وبعد الهجرة غدا سوق المدينة ميداناً مؤسسياً حوّل فيه النبي ﷺ الصدق الشخصي إلى نظام أخلاقي عام للمعاملات. ففي صحيح مسلم (102) أنه مرّ على صُبرة طعام فأدخل يده فيها فنالت أصابعه بللاً، فقال لصاحبها: أفلا جعلته فوق الطعام كي يراه الناس؟ من غشّ فليس مني. وهكذا لم يبقَ الصدق فضيلة فردية فحسب، بل صار قاعدة للمكاييل وكشف العيوب والعقود والثقة المجتمعية."
+        ],
+        "hi": [
+          "सिद्क़ और अमानत के ये मूल्य ठोस ऐतिहासिक स्थानों में प्रकट हुए: मस्जिद अल-हराम का प्रांगण जहाँ क़ुरैश हज्र-ए-अस्वद पर विवाद कर रहे थे, मक्का की घाटी के ऊपर स्थित सफ़ा पहाड़ी, हिजाज़ और शाम के बीच व्यापारिक मार्ग, और यरूशलम में हेराक्लियस का राजदरबार। प्रत्येक स्थान ने सत्यनिष्ठा को अलग दबाव में परखा—क़बीलाई प्रतिस्पर्धा, सार्वजनिक उपहास, व्यापारिक प्रलोभन और राजनीतिक जांच।",
+          "हिजरत के बाद मदीना का बाज़ार एक प्रमुख सामाजिक-आर्थिक क्षेत्र बन गया जहाँ पैग़म्बर ﷺ ने व्यक्तिगत ईमानदारी को सार्वजनिक बाज़ार-नीति में बदल दिया। सहीह मुस्लिम (102) के अनुसार वे अनाज के एक ढेर के पास से गुज़रे, उसमें हाथ डाला तो सूखी ऊपरी परत के नीचे नमी मिली। उन्होंने स्पष्ट नियम घोषित किया: 'इसे ऊपर क्यों नहीं रखा ताकि लोग देख सकें? जो हमारे साथ धोखा करे वह हममें से नहीं है।' इस प्रकार सच्चाई केवल निजी आध्यात्मिकता तक सीमित न रहकर माप-तौल, दोष प्रकट करने, अनुबंधों और नागरिक विश्वास का आधार बन गई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 102 (Book of Faith — inspection of damp grain in the market and prohibition of commercial deceit)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:102"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Prophetic guidance in contracts, market oversight, and fidelity to covenants",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Elevated Character, Straight Speech, and Fulfilling Trusts",
+        "ur": "6. قرآنی دلائل: خلقِ عظیم، قولِ سدید اور امانتوں کی ادائیگی",
+        "ar": "6. الأدلة القرآنية: الخلق العظيم والقول السديد وأداء الأمانات",
+        "hi": "6. क़ुरआनी प्रमाण: उच्च चरित्र, सीधी सच्ची बात और अमानतों की अदायगी"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran anchors the Prophet's ﷺ truthfulness and trustworthiness in divine testimony and binding moral commands. In Surah al-Qalam (68:4), Allah directly affirms the Prophet's ﷺ sublime moral stature—'And indeed, you are of a great moral character'—which classical exegetes explain as encompassing unwavering veracity, fidelity, and lived embodiment of revelation. In Surah al-Ahzab (33:70–71), believers are commanded to be conscious of Allah and speak words that are straight, honest, and sound (qawlan sadida), with the promise that truthful speech mends human affairs and invites divine forgiveness.",
+          "Trustworthiness (Amanah) receives equally categorical Quranic emphasis in Surah an-Nisa (4:58): 'Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice.' Moreover, Surah al-Mu'minun (23:8) identifies fidelity to trusts and covenants among the defining traits of successful believers, while Surah al-Anfal (8:27) explicitly forbids betraying Allah, the Messenger, and one's conscious trusts. Together these verses show that truthfulness in speech and fidelity in responsibilities are inseparable pillars of faith."
+        ],
+        "ur": [
+          "قرآنِ مجید نبی کریم ﷺ کی صداقت اور امانت کو براہِ راست الٰہی شہادت اور قطعی اخلاقی احکام پر استوار کرتا ہے۔ سورۃ القلم (68:4) میں اللہ تعالیٰ خود آپ کے عظیم اخلاق کی گواہی دیتا ہے کہ 'بے شک آپ اخلاق کے عظیم مرتبے پر فائز ہیں'، جس کی تشریح مفسرین نے کامل سچائی، عہد کی پابندی اور وحی کے عملی پیکر سے کی ہے۔ سورۃ الاحزاب (33:70-71) میں اہلِ ایمان کو تقویٰ اور 'قولِ سدید' یعنی سیدھی، سچی اور درست بات کہنے کا حکم دیا گیا ہے، اور اس کے نتیجے میں اعمال کی اصلاح اور مغفرت کا وعدہ فرمایا گیا ہے۔",
+          "امانت داری پر سورۃ النساء (4:58) میں دوٹوک قرآنی حکم موجود ہے: 'بے شک اللہ تمہیں حکم دیتا ہے کہ امانتیں ان کے حق داروں کے سپرد کرو اور جب لوگوں کے درمیان فیصلہ کرو تو انصاف کے ساتھ کرو۔' اسی طرح سورۃ المؤمنون (23:8) میں کامیاب مومنوں کی نمایاں صفت یہ بیان کی گئی ہے کہ وہ اپنی امانتوں اور عہد کی نگہداشت کرتے ہیں، اور سورۃ الانفال (8:27) میں اللہ، رسول اور اپنی امانتوں میں خیانت سے سختی سے منع کیا گیا ہے۔ یہ آیات واضح کرتی ہیں کہ گفتار کی سچائی اور ذمہ داریوں کی دیانت ایمان کے لازم و ملزوم ستون ہیں۔"
+        ],
+        "ar": [
+          "يرسّخ القرآن الكريم صدق النبي ﷺ وأمانته بشهادة إلهية صريحة وأوامر أخلاقية محكمة. ففي سورة القلم (68:4) يثني الله على خُلُق نبيه بقوله: وإنك لعلى خلق عظيم، وفي سورة الأحزاب (33:70-71) يأمر المؤمنين بالتقوى وبالقول السديد—أي الصادق المستقيم—ويرتب عليه صلاح الأعمال ومغفرة الذنوب.",
+          "وتنال الأمانة توكيداً قرآنياً قاطعاً في سورة النساء (4:58): إن الله يأمركم أن تؤدوا الأمانات إلى أهلها وإذا حكمتم بين الناس أن تحكموا بالعدل. كما عدّت سورة المؤمنون (23:8) رعاية الأمانات والعهود من صفات المفلحين، ونهت سورة الأنفال (8:27) عن خيانة الله والرسول وخيانة الأمانات عن علم. وبذلك يقرن القرآن بين صدق اللسان وأداء الأمانة بوصفهما ركيزتين لا تنفصلان في بناء الإيمان."
+        ],
+        "hi": [
+          "क़ुरआन मजीद पैग़म्बर ﷺ की सच्चाई और अमानतदारी को प्रत्यक्ष ईश्वरीय गवाही और स्पष्ट नैतिक आदेशों पर आधारित करता है। सूरह अल-क़लम (68:4) में अल्लाह स्वयं उनके महान चरित्र की पुष्टि करता है—'निःसंदेह आप महान नैतिक चरित्र पर हैं'—और सूरह अल-अहज़ाब (33:70-71) में ईमान वालों को अल्लाह का डर रखने तथा सीधी व सच्ची बात (क़ौलन सदीदा) कहने का आदेश दिया गया है, जिसके फलस्वरूप कर्मों के सुधार और क्षमा का वादा किया गया है।",
+          "अमानतदारी पर सूरह अन-निसा (4:58) में स्पष्ट आदेश है: 'निःसंदेह अल्लाह तुम्हें आदेश देता है कि अमानतें उनके हक़दारों को सौंप दो और जब लोगों के बीच निर्णय करो तो न्याय से करो।' इसके अतिरिक्त सूरह अल-मुमिनून (23:8) में अमानतों और वचनों की रक्षा को सफल विश्वासियों का लक्षण बताया गया है, और सूरह अल-अनफ़ाल (8:27) में विश्वासघात से कठोरतापूर्वक रोका गया है। ये आयतें दर्शाती हैं कि वाणी की सत्यता और कर्तव्यनिष्ठा ईमान के अविभाज्य स्तंभ हैं।"
+        ]
+      },
+      "arabicQuote": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا ﴿٧٠﴾ يُصْلِحْ لَكُمْ أَعْمَالَكُمْ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ",
+      "quoteTranslation": {
+        "en": "O you who believe, be conscious of Allah and speak words of appropriate truth; He will amend for you your deeds and forgive you your sins. (Surah al-Ahzab 33:70–71)",
+        "ur": "اے ایمان والو! اللہ سے ڈرو اور سیدھی سچی بات کہا کرو، وہ تمہارے اعمال درست فرما دے گا اور تمہارے گناہ معاف کر دے گا۔ (سورۃ الاحزاب 33:70-71)",
+        "ar": "سورة الأحزاب (33:70-71): أمرٌ صريح بالتقوى والقول السديد وبيان أثره في صلاح الأعمال والمغفرة.",
+        "hi": "ऐ ईमान वालो! अल्लाह से डरो और सीधी सच्ची बात कहो; वह तुम्हारे कर्म सुधार देगा और तुम्हारे गुनाह क्षमा कर देगा। (सूरह अल-अहज़ाब 33:70-71)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Ahzab 33:70–71 (Command to speak upright truth)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/33/70-71"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa 4:58 (Command to return trusts to their rightful owners)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/58"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Qalam 68:4 (Divine affirmation of the Prophet's exalted character)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/68/4"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Truth Leads to Righteousness and Trust Defines Integrity",
+        "ur": "7. مستند احادیث: سچائی نیکی کی راہ ہے اور امانت ایمانی شناخت ہے",
+        "ar": "7. الأدلة من الحديث الصحيح: الصدق يهدي إلى البر والأمانة معيار الاستقامة",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: सच्चाई नेकी की ओर ले जाती है और अमानत ईमान की कसौटी है"
+      },
+      "paragraphs": {
+        "en": [
+          "The most foundational prophetic teaching on truthfulness is narrated by Abdullah ibn Mas'ud (RA) in both Sahih al-Bukhari (6094) and Sahih Muslim (2607). The Prophet ﷺ explained that truthfulness (as-sidq) guides a person toward righteousness (al-birr), and righteousness guides to Paradise, until one who persists in seeking and speaking the truth is recorded with Allah as a Siddiq (steadfastly truthful). Conversely, falsehood (al-kadhib) leads to moral corruption (al-fujur), and corruption leads to the Fire, until a habitual liar is recorded as a Kadhdhab.",
+          "In equally stark terms, Sahih al-Bukhari (33) and Sahih Muslim (59) preserve the Prophet's ﷺ three behavioral signs of practical hypocrisy (nifaq amali): 'When he speaks, he lies; when he makes a promise, he breaks it; and when he is entrusted, he betrays the trust.' Furthermore, Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah documents that even when the Prophet ﷺ shared light-hearted humor with his companions—such as warmly teasing an elderly woman or addressing Anas ibn Malik (RA) playfully—he never uttered anything except what was factually true. In commercial transactions, Sahih al-Bukhari (2079) quotes his principle: if both buyer and seller speak truthfully and disclose defects honestly, their transaction is blessed; if they conceal and lie, the blessing of their trade is wiped away."
+        ],
+        "ur": [
+          "سچائی کے باب میں سب سے بنیادی حدیث حضرت عبداللہ بن مسعود رضی اللہ عنہ سے صحیح البخاری (6094) اور صحیح مسلم (2607) دونوں میں مروی ہے۔ نبی کریم ﷺ نے فرمایا کہ سچائی (الصدق) نیکی (البر) کی طرف رہنمائی کرتی ہے اور نیکی جنت تک پہنچاتی ہے، یہاں تک کہ جو شخص مسلسل سچ بولتا اور سچ کی جستجو رکھتا ہے وہ اللہ کے ہاں صدیق لکھ دیا جاتا ہے۔ اس کے برعکس جھوٹ (الکذب) فسق و فجور کی طرف لے جاتا ہے اور فجور جہنم تک پہنچاتا ہے، یہاں تک کہ عادی جھوٹا اللہ کے نزدیک کذاب لکھ دیا جاتا ہے۔",
+          "اسی طرح صحیح البخاری (33) اور صحیح مسلم (59) میں نبی کریم ﷺ نے عملی منافقت کی تین واضح علامات بیان فرمائیں: 'جب بات کرے تو جھوٹ بولے، جب وعدہ کرے تو خلاف ورزی کرے، اور جب امانت رکھی جائے تو خیانت کرے۔' مزید برآں امام ترمذی کی الشمائل المحمدیہ میں ثابت ہے کہ نبی کریم ﷺ صحابہ کے ساتھ خوش طبعی اور مزاح فرماتے ہوئے بھی حق اور سچ کے سوا کچھ نہ فرماتے تھے۔ تجارت کے باب میں صحیح البخاری (2079) کا اصول ہے کہ اگر خریدار اور فروخت کنندہ سچ بولیں اور عیب واضح کر دیں تو ان کے سودے میں برکت دی جاتی ہے، اور اگر چھپائیں اور جھوٹ بولیں تو سودے کی برکت مٹا دی جاتی ہے۔"
+        ],
+        "ar": [
+          "من أجمع الأحاديث في باب الصدق ما رواه عبد الله بن مسعود رضي الله عنه في صحيح البخاري (6094) وصحيح مسلم (2607)، إذ بيّن النبي ﷺ أن الصدق يهدي إلى البر وإن البر يهدي إلى الجنة، وما يزال الرجل يصدق ويتحرى الصدق حتى يُكتب عند الله صدّيقاً؛ وأن الكذب يهدي إلى الفجور وإن الفجور يهدي إلى النار، وما يزال الرجل يكذب ويتحرى الكذب حتى يُكتب عند الله كذاباً.",
+          "وفي المقابل، حصر النبي ﷺ في صحيح البخاري (33) وصحيح مسلم (59) آيات النفاق العملي في ثلاث: إذا حدّث كذب، وإذا وعد أخلف، وإذا اؤتمن خان. وتثبت الشمائل المحمدية للإمام الترمذي أنه ﷺ كان يمازح أصحابه بلطف ولا يقول إلا حقاً. أما في البيع والشراء ففي صحيح البخاري (2079) أنه ﷺ قال في المتبايعين: فإن صدقا وبيّنا بورك لهما في بيعهما، وإن كتما وكذبا مُحقت بركة بيعهما."
+        ],
+        "hi": [
+          "सच्चाई पर सबसे आधारभूत पैग़म्बरी शिक्षा हज़रत अब्दुल्लाह बिन मसऊद (रज़ि.) से सहीह अल-बुख़ारी (6094) और सहीह मुस्लिम (2607) दोनों में संकलित है। पैग़म्बर ﷺ ने फ़रमाया कि सच्चाई (अस-सिद्क़) नेकी (अल-बिर्र) की ओर मार्गदर्शन करती है और नेकी जन्नत की ओर ले जाती है, यहाँ तक कि जो व्यक्ति निरंतर सच बोलता और सच का अन्वेषण करता है वह अल्लाह के यहाँ 'सिद्दीक़' लिख दिया जाता है। इसके विपरीत, झूठ बुराई और अनैतिकता की ओर ले जाता है, जो नरक तक पहुँचाती है।",
+          "सहीह अल-बुख़ारी (33) और सहीह मुस्लिम (59) में व्यावहारिक पाखंड (निफ़ाक़) के तीन लक्षण बताए गए हैं: 'जब बात करे तो झूठ बोले, जब वादा करे तो तोड़े, और जब अमानत सौंपी जाए तो ख़यानत करे।' इमाम तिर्मिज़ी की अश-शमाइल अल-मुहम्मदिय्याह यह भी प्रमाणित करती है कि पैग़म्बर ﷺ अपने साथियों से हँसी-मज़ाक़ करते समय भी केवल सच ही बोलते थे। व्यापार के संदर्भ में सहीह अल-बुख़ारी (2079) का सिद्धांत है कि यदि क्रेता और विक्रेता सच बोलें और दोष स्पष्ट कर दें तो उनके सौदे में बरकत होती है, और यदि वे छिपाएँ व झूठ बोलें तो सौदे की बरकत मिट जाती है।"
+        ]
+      },
+      "arabicQuote": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا",
+      "quoteTranslation": {
+        "en": "Indeed, truthfulness leads to righteousness, and righteousness leads to Paradise; and a person continues to tell the truth until he is recorded as a Siddiq (truthful). (Sahih al-Bukhari 6094; Sahih Muslim 2607)",
+        "ur": "بے شک سچائی نیکی کی طرف لے جاتی ہے اور نیکی جنت کی طرف، اور آدمی برابر سچ بولتا رہتا ہے یہاں تک کہ صدیق بن جاتا ہے۔ (صحیح البخاری 6094؛ صحیح مسلم 2607)",
+        "ar": "متفق عليه: صحيح البخاري (6094) وصحيح مسلم (2607) من حديث عبد الله بن مسعود رضي الله عنه.",
+        "hi": "निःसंदेह सच्चाई नेकी की ओर ले जाती है और नेकी जन्नत की ओर; और मनुष्य निरंतर सच बोलता रहता है यहाँ तक कि वह सिद्दीक़ बन जाता है। (सहीह अल-बुख़ारी 6094; सहीह मुस्लिम 2607)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6094 (Truthfulness leads to righteousness), Hadith 33 (Signs of hypocrisy), and Hadith 2079 (Honesty in trade)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6094"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2607 (Excellence of truthfulness and warning against falsehood)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2607"
+        },
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's speech, humor confined to truth, and noble conduct",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: The Layered Dimensions of Sidq and Amanah",
+        "ur": "8. علمی تشریحات: صدق اور امانت کے ہمہ جہت پہلو",
+        "ar": "8. الشروح العلمية: مراتب الصدق وسعة مفهوم الأمانة عند العلماء",
+        "hi": "8. विद्वानों की व्याख्या: सिद्क़ और अमानत के बहुआयामी स्तर"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars such as Imam al-Ghazali, Imam an-Nawawi, and Imam Ibn al-Qayyim explain that prophetic truthfulness (Sidq) is not merely the technical avoidance of verbal lies, though verbal accuracy is its foundation. Rather, Sidq operates across five integrated dimensions: truthfulness of the tongue in reporting facts, truthfulness of intention (ikhlas) in acting sincerely for Allah, truthfulness of resolve (azm) in honoring commitments, truthfulness of deeds so that one's outward demeanor matches one's inward reality, and truthfulness in spiritual states.",
+          "Likewise, scholars note that Amanah in Islamic jurisprudence and Seerah extends far beyond guarding physical cash or jewelry. Public office, judicial authority, confidential conversations, professional competence, parenting, scholarly transmission, and the bodily senses themselves are all classified as trusts (amanat). When the Prophet ﷺ returned the Makkans' valuables at Hijrah and strictly honored diplomatic treaties even when short-term tactical advantage tempted violation, he demonstrated that Amanah is an objective moral obligation owed to Allah first—not a conditional favor granted only to friends or co-religionists."
+        ],
+        "ur": [
+          "امام غزالی، امام نووی اور امام ابن القیم جیسے جلیل القدر علما واضح کرتے ہیں کہ نبوی صدق محض زبانی جھوٹ سے بچنے کا نام نہیں، اگرچہ زبان کی سچائی اس کی بنیادی اینٹ ہے۔ درحقیقت صدق پانچ مربوط درجوں پر مشتمل ہے: زبان کا صدق یعنی واقعات کو جوں کا توں بیان کرنا، نیت کا صدق یعنی اخلاص، عزم و ارادے کا صدق یعنی وعدہ پورا کرنے کا پختہ ارادہ، عمل کا صدق یعنی ظاہر و باطن کی مطابقت، اور احوال کا صدق۔",
+          "اسی طرح فقہا اور شارحینِ سیرت بتاتے ہیں کہ امانت کا دائرہ صرف نقدی یا زیورات کی حفاظت تک محدود نہیں۔ سرکاری منصب، عدالتی اختیار، کسی کی رازدارانہ بات، پیشہ ورانہ ذمہ داری، اولاد کی تربیت، علمی روایت کی نقل اور انسانی اعضا تک امانت کے ذیل میں آتے ہیں۔ جب نبی کریم ﷺ نے ہجرت کے وقت مکہ کے مخالفین کی امانتیں لوٹائیں اور سیاسی معاہدوں کی پاسداری کی تو عملاً ثابت کر دیا کہ امانت اللہ کے حکم پر مبنی ایک مستقل اخلاقی فریضہ ہے، نہ کہ صرف دوستوں یا ہم مذہبوں تک محدود کوئی مصلحت۔"
+        ],
+        "ar": [
+          "يبين العلماء كالإمام النووي وابن القيم أن الصدق النبوي لا يقتصر على مجرد مطابقة الخبر للواقع—على عظم شأنه—بل يشمل مراتب متكاملة: صدق اللسان في الإخبار، وصدق النية والإخلاص، وصدق العزم والوفاء بالعهود، وصدق العمل بحيث يطابق الظاهرُ الباطنَ دون تصنع أو خداع، وصدق المقامات القلبية.",
+          "وبالمثل يوضح شراح الحديث والسيرة أن الأمانة أوسع بكثير من حفظ الودائع المالية؛ فهي تشمل الولايات العامة، والقضاء، وحفظ الأسرار والمجالس، وإتقان العمل المهني، وتربية الأبناء، وأمانة النقل العلمي. وحين ردّ النبي ﷺ ودائع خصومه ليلة الهجرة ووفى بعهوده السياسية، أرسى مبدأً راسخاً مفاده أن الأمانة التزام شرعي وأخلاقي مطلق يُؤدّى للبر والفاجر على السواء."
+        ],
+        "hi": [
+          "इमाम नववी और इमाम इब्न अल-क़य्यिम जैसे प्रतिष्ठित विद्वानों ने स्पष्ट किया है कि पैग़म्बरी सत्यता (सिद्क़) केवल मौखिक झूठ से बचने तक सीमित नहीं है, यद्यपि वाणी की सटीकता इसकी नींव है। वास्तव में सिद्क़ पाँच समन्वित आयामों में कार्य करता है: वाणी की सच्चाई, नीयत की शुद्धता (इख़्लास), संकल्प और वचनबद्धता की सच्चाई, कर्म की सच्चाई जहाँ बाहरी व्यवहार आंतरिक वास्तविकता के अनुरूप हो, और आध्यात्मिक ईमानदारी।",
+          "इसी प्रकार विद्वान बताते हैं कि अमानत का अर्थ केवल धन या आभूषण की सुरक्षा नहीं है। सार्वजनिक पद, न्यायिक अधिकार, गोपनीय बातचीत, व्यावसायिक दक्षता, संतान का पालन-पोषण और ज्ञान का सही संप्रेषण—ये सब अमानत हैं। हिजरत के समय विरोधियों की अमानतें लौटाकर और संधियों का पूर्ण पालन करके पैग़म्बर ﷺ ने स्थापित किया कि अमानत ईश्वर के प्रति एक सार्वभौमिक नैतिक दायित्व है, न कि केवल मित्रों तक सीमित कोई सौदा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Ethical analysis of prophetic veracity, fidelity to agreements, and trustworthiness",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 33 (Book of Belief — truthfulness, keeping promises, and honoring trusts)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:33"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Source-Tier Evaluation",
+        "ur": "9. متعلقہ تاریخی مآخذ اور روایات کے درجات",
+        "ar": "9. المصادر التاريخية المعتمدة وتقييم درجات الروايات",
+        "hi": "9. प्रमुख ऐतिहासिक स्रोत और स्रोतों का स्तरीय मूल्यांकन"
+      },
+      "paragraphs": {
+        "en": [
+          "Historical verification of the Prophet's ﷺ honesty rests upon an unusually strong convergence of Tier-1 and Tier-2 sources. At Tier 1 stand the Quranic verses addressed directly to the Makkan public (such as Surah Yunus 10:16, where the Prophet ﷺ reminds Quraysh: 'I had already lived among you a lifetime before this; will you not then reason?') alongside rigorously authenticated narrations in Sahih al-Bukhari (Hadiths 3, 7, 33, 2079, 4770, 6094) and Sahih Muslim (Hadiths 59, 102, 2607). These reports establish beyond historical doubt that the Prophet's ﷺ reputation for veracity preceded his prophetic mission and was acknowledged even by his opponents.",
+          "At Tier 2 and Tier 3, Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah provides verified character portraits of his daily speech and truthful humor, while Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum supply narrative context for the Ka'bah arbitration, his trade journey for Khadijah (RA), and Ali's (RA) return of Makkan deposits at the Hijrah. Distinguishing between Sahih Hadith chains and classical maghazi/seerah reports ensures rigorous academic honesty."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی صداقت و امانت کا تاریخی ثبوت درجہ اوّل اور درجہ دوم کے مآخذ کے غیر معمولی اتفاق پر مبنی ہے۔ درجہ اوّل میں قرآنِ مجید کی وہ آیات ہیں جو براہِ راست اہلِ مکہ کو مخاطب کرتی ہیں (مثلاً سورۃ یونس 10:16 جہاں فرمایا گیا: 'میں اس سے پہلے تمہارے درمیان ایک عمر گزار چکا ہوں، کیا تم عقل سے کام نہیں لیتے؟') اور صحیح البخاری (احادیث 3، 7، 33، 2079، 4770، 6094) و صحیح مسلم (احادیث 59، 102، 2607) کی مستند روایات شامل ہیں۔ یہ مآخذ بلا شبہ ثابت کرتے ہیں کہ آپ کی سچائی کی شہرت نبوت سے پہلے قائم تھی اور مخالفین بھی اس کے معترف تھے۔",
+          "درجہ دوم اور سوم میں امام ترمذی کی الشمائل المحمدیہ آپ کے روزمرہ کلام اور سچے مزاح کی مستند جھلک پیش کرتی ہے، جبکہ سیرت ابن ہشام، ابن کثیر کی البدایہ والنہایہ، ابن القیم کی زاد المعاد اور صفی الرحمن مبارکپوری کی الرحیق المختوم حجرِ اسود کی تحکیم، حضرت خدیجہ کے ساتھ تجارت اور ہجرت کے موقع پر حضرت علی کے ذریعے امانتوں کی واپسی کا تاریخی سیاق فراہم کرتی ہیں۔"
+        ],
+        "ar": [
+          "يستند التوثيق التاريخي لصدق النبي ﷺ وأمانته إلى تضافر قوي بين مصادر الدرجة الأولى والثانية. ففي الدرجة الأولى تأتي الآيات القرآنية التي احتجّت بسيرته المعروفة بين قريش—مثل سورة يونس (10:16): فقد لبثت فيكم عمراً من قبله أفلا تعقلون—إلى جانب الأحاديث المتفق عليها في صحيح البخاري (3، 7، 33، 2079، 4770، 6094) وصحيح مسلم (59، 102، 2607)، وهي تثبت يقيناً أن شهرة صدقه سبقت البعثة وأقرّ بها خصومه.",
+          "وفي المرتبة الثانية والثالثة توثق الشمائل المحمدية للترمذي تفاصيل حديثه ومزاحه الصادق، بينما تعرض سيرة ابن هشام والبداية والنهاية لابن كثير وزاد المعاد لابن القيم والرحيق المختوم للمباركفوري السياق التاريخي لتحكيم الحجر الأسود والتجارة لمال خديجة وردّ علي بن أبي طالب رضي الله عنه للودائع عقب الهجرة."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की सच्चाई और अमानतदारी का ऐतिहासिक प्रमाण प्रथम और द्वितीय श्रेणी के स्रोतों के सुदृढ़ समन्वय पर आधारित है। प्रथम श्रेणी में वे क़ुरआनी आयतें हैं जो सीधे मक्का के लोगों को संबोधित करती हैं (जैसे सूरह यूनुस 10:16, जहाँ वे याद दिलाते हैं कि वे इससे पहले उनके बीच एक पूरा जीवन बिता चुके हैं) तथा सहीह अल-बुख़ारी (हदीस 3, 7, 33, 2079, 4770, 6094) और सहीह मुस्लिम (हदीस 59, 102, 2607) के प्रामाणिक कथन हैं। ये स्रोत निर्विवाद रूप से सिद्ध करते हैं कि उनकी सत्यनिष्ठा की प्रतिष्ठा नबुव्वत से पहले ही स्थापित थी और विरोधियों द्वारा भी स्वीकृत थी।",
+          "द्वितीय और तृतीय श्रेणी में इमाम तिर्मिज़ी की अश-शमाइल अल-मुहम्मदिय्याह उनकी दैनिक वाणी और सत्यनिष्ठ हास्य का प्रामाणिक चित्र प्रस्तुत करती है, जबकि सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम हज्र-ए-अस्वद के निर्णय, ख़दीजा (रज़ि.) के व्यापार और हिजरत के समय अली (रज़ि.) द्वारा अमानतें लौटाने का ऐतिहासिक संदर्भ प्रदान करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Yunus 10:16 (Appeal to the Prophet's forty-year record of integrity before revelation)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/10/16"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Evaluation of Makkan biographical narrations alongside Sahih Hadith reports",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Nuances and Scholarly Distinctions",
+        "ur": "10. تاریخی باریکیاں اور علمی امتیازات",
+        "ar": "10. الفروق التاريخية والتفصيلات العلمية",
+        "hi": "10. ऐतिहासिक सूक्ष्मताएँ और विद्वानों के भेद"
+      },
+      "paragraphs": {
+        "en": [
+          "While the core reality of the Prophet's ﷺ honesty is unanimously attested, scholars carefully note nuances in specific supporting reports and juristic boundaries. First, regarding the Hijrah deposits returned by Ali (RA), the main event is broadly recorded in classical Seerah compilations (Ibn Hisham, Ibn Sa'd, and Ibn Kathir), though historians note that some individual transmission chains vary in technical strength compared to the Mount Safa and Heraclius reports in Sahih al-Bukhari. Nevertheless, the consistency of the Makkan deposit custom aligns completely with the Sahih evidence of his standing as Al-Amin.",
+          "Second, jurists carefully clarify the narrow exceptions discussed in Sahih Muslim (2605), narrated by Umm Kulthum bint Uqbah (RA), which notes that a person who reconciles between disputing people by conveying good words is not counted among blameworthy liars—and scholars discuss three strictly bounded emergency areas (reconciling estranged parties, legitimate military strategy during active warfare, and affectionate reassurance between spouses). Imam an-Nawawi and classical scholars emphasize that even in these tightly restricted situations, indirect phrasing (tawriyah) is preferred over literal untruth, and under no circumstances is lying ever permitted to defraud anyone, violate a contract, give false testimony, or take another's property or rights."
+        ],
+        "ur": [
+          "اگرچہ نبی کریم ﷺ کی صداقت و امانت کی بنیادی حقیقت پر مکمل اتفاق ہے، تاہم محققین بعض جزئی روایات اور فقہی حدود کی باریکیوں کی وضاحت کرتے ہیں۔ اول، ہجرت کے وقت حضرت علی رضی اللہ عنہ کے ذریعے امانتوں کی واپسی کا واقعہ کتبِ سیرت (ابن ہشام، ابن سعد اور ابن کثیر) میں معروف ہے، اگرچہ محدثین واضح کرتے ہیں کہ اس کی بعض اسانید فنی درجے میں صحیح البخاری کی کوہِ صفا اور ہرقل والی روایات کے ہم پلہ نہیں، تاہم اس کا مضمون مکہ میں آپ کے لقبِ الامین کے ساتھ پوری طرح ہم آہنگ ہے۔",
+          "دوم، فقہا صحیح مسلم (2605) میں حضرت ام کلثوم بنت عقبہ رضی اللہ عنہا کی روایت کی درست حدود بیان کرتے ہیں کہ دو فریقوں میں صلح کرانے کے لیے اچھی بات پہنچانے والا مذموم جھوٹا نہیں، اور بعض روایات میں تین انتہائی محدود صورتیں (اصلاحِ ذات البین، حالتِ جنگ کی جائز تدبیر اور میاں بیوی کے درمیان دل جوئی) مذکور ہیں۔ امام نووی سمیت جمہور علما تصریح کرتے ہیں کہ ان مخصوص حالات میں بھی صریح جھوٹ کے بجائے توریہ (ذو معنی سچی بات) اولیٰ ہے، اور کسی کا حق مارنے، دھوکا دینے، معاہدہ توڑنے یا جھوٹی گواہی دینے کے لیے جھوٹ کسی صورت جائز نہیں۔"
+        ],
+        "ar": [
+          "مع الإجماع القاطع على صدق النبي ﷺ وأمانته، يراعي المحققون بعض الدقائق الإسنادية والفقهية. فأولاً: قصة بقاء علي بن أبي طالب رضي الله عنه بمكة لردّ الودائع مشهورة في كتب السيرة (ابن هشام وابن سعد وابن كثير)، وإن كانت بعض أسانيدها لا تبلغ درجة حديثي الصفا وهرقل في صحيح البخاري، غير أن معناها يتسق تماماً مع ثبوت لقبه بالأمين.",
+          "وثانياً: يوضح الفقهاء الضوابط الدقيقة لما ورد في صحيح مسلم (2605) عن أم كلثوم بنت عقبة رضي الله عنها أن المصلح بين الناس الذي ينمي خيراً ليس بالكذاب، وما ذُكر من الرخصة المحدودة في الإصلاح بين الناس والحرب وتأليف الزوجين. ويؤكد الإمام النووي وغيره أن المعاريض والتورية مقدمة في هذه المواضع، وأنه لا يجوز الكذب مطلقاً في إبطال حق، أو غش في معاملة، أو نقض عهد، أو شهادة زور."
+        ],
+        "hi": [
+          "यद्यपि पैग़म्बर ﷺ की सत्यनिष्ठा का मूल तथ्य सर्वसम्मति से प्रमाणित है, विद्वान कुछ सहायक विवरणों और न्यायशास्त्रीय सीमाओं की सूक्ष्मता स्पष्ट करते हैं। प्रथम, हिजरत के समय अली (रज़ि.) द्वारा अमानतें लौटाने की घटना सीरत ग्रंथों (इब्न हिशाम, इब्न सअद, इब्न कसीर) में व्यापक रूप से दर्ज है, हालांकि हदीस-विशेषज्ञ बताते हैं कि इसकी कुछ श्रृंखलाएँ तकनीकी स्तर पर सहीह अल-बुख़ारी के सफ़ा और हेराक्लियस वर्णनों के बराबर नहीं हैं, फिर भी यह तथ्य उनकी 'अल-अमीन' प्रतिष्ठा से पूरी तरह मेल खाता है।",
+          "द्वितीय, न्यायविद सहीह मुस्लिम (2605) में उम्म कुलसूम बिंत उक़बा (रज़ि.) के कथन की सटीक सीमाएँ स्पष्ट करते हैं, जहाँ झगड़ते लोगों के बीच मेल-मिलाप कराने के लिए भली बात कहने वाले को निंदनीय झूठा नहीं माना गया है, और तीन अत्यंत सीमित परिस्थितियों (सुलह कराने, सक्रिय युद्ध-रणनीति और दांपत्य स्नेह) का उल्लेख मिलता है। इमाम नववी स्पष्ट करते हैं कि इन सीमित अवसरों में भी अप्रत्यक्ष सच्ची अभिव्यक्ति (तौरिया) बेहतर है, और किसी को ठगने, अनुबंध तोड़ने या झूठी गवाही देने के लिए झूठ कभी वैध नहीं होता।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2605 (Nuance regarding reconciling disputing parties without malicious falsehood)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2605"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Narrative of the Hijrah and return of entrusted valuables in Makkah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences and Civilizational Impact",
+        "ur": "11. تاریخی اثرات اور تہذیبی نتائج",
+        "ar": "11. الآثار التاريخية والانعكاسات الحضارية",
+        "hi": "11. ऐतिहासिक परिणाम और सभ्यतागत प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ forty-year record of truthfulness served as the primary rational bridge that persuaded thoughtful Arabs and foreign observers alike to take his message seriously. When Quraysh attempted to discredit him with labels like 'poet,' 'soothsayer,' or 'sorcerer,' they could never sustain the accusation of 'liar' among people who actually knew him. In Madinah, this same moral capital enabled warring tribes—the Aws and Khazraj—and diverse communities to accept him as supreme arbiter and head of state without coercive tyranny.",
+          "Across subsequent centuries, the prophetic ethos of Sidq and Amanah shaped two towering pillars of Islamic civilization. First, it birthed the rigorous science of Hadith criticism (Ilm al-Isnad wa al-Jarh wa al-Ta'dil), where generations of scholars rejected any narrator caught in even a single deliberate lie in ordinary life. Second, Muslim merchants guided by commercial honesty carried Islam peacefully across East Africa, the Indian Ocean coast, and Southeast Asia, where local populations embraced the faith primarily through observing the scrupulous truthfulness and fair dealing of Muslim traders."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی چالیس سالہ سچائی کا ریکارڈ وہ مضبوط عقلی بنیاد بنا جس نے سنجیدہ عربوں اور غیر ملکی مبصرین کو آپ کے پیغام پر غور کرنے پر آمادہ کیا۔ جب قریش نے آپ کو بدنام کرنے کے لیے شاعر، کاہن یا جادوگر جیسے الزامات گھڑے تو وہ جاننے والوں کے سامنے آپ پر جھوٹ کا الزام برقرار نہ رکھ سکے۔ مدینہ میں یہی اخلاقی سرمایہ سبب بنا کہ اوس و خزرج کے باہم متحارب قبائل اور مختلف گروہوں نے بغیر کسی جبر کے آپ کو اپنا منصف اور رہنما تسلیم کر لیا۔",
+          "بعد کی صدیوں میں صدق و امانت کی اسی نبوی روح نے اسلامی تہذیب کے دو عظیم ستون تعمیر کیے۔ اول، علمِ اسناد اور جرح و تعدیل کا بے مثال نظام وجود میں آیا جس میں محدثین نے عام زندگی میں ایک بار بھی جان بوجھ کر جھوٹ بولنے والے راوی کی روایت قبول کرنے سے انکار کر دیا۔ دوم، تجارتی دیانت کے پابند مسلمان تاجروں کے ذریعے اسلام مشرقی افریقہ، بحرِ ہند کے ساحلوں اور جنوب مشرقی ایشیا میں پُرامن طور پر پھیلا، جہاں مقامی آبادیوں نے مسلمانوں کی سچائی اور معاملہ فہمی دیکھ کر دین قبول کیا۔"
+        ],
+        "ar": [
+          "شكّلت سيرة الصدق الممتدة أربعين عاماً الجسر العقلي الأول الذي حمل العقلاء من العرب وغيرهم على الإصغاء للدعوة. وحين حاولت قريش تشويه صورته بألقاب الشاعر والساحر والكاهن، عجزت عن إقناع العارفين به بتهمة الكذب. وفي المدينة كان هذا الرصيد الأخلاقي هو الذي جعل الأوس والخزرج بعد حروب طويلة يرتضون تحكيمه وقيادته عن قناعة لا عن إكراه.",
+          "وعبر القرون أثمرت هذه القيمة النبوية ركيزتين حضاريتين بارزتين: الأولى نشوء علم الإسناد والجرح والتعديل الذي لم يقبل رواية من عُرف بكذبة واحدة في حديث الناس؛ والثانية انتشار الإسلام سلمياً في شرق إفريقيا وسواحل المحيط الهندي وجنوب شرق آسيا عبر التجار المسلمين الذين جسّدوا الصدق والأمانة في الأسواق فكسبوا قلوب الشعوب."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के चालीस वर्षों के सच्चे जीवन का इतिहास वह तर्कसंगत सेतु बना जिसने विचारशील अरबों और विदेशी पर्यवेक्षकों को उनके संदेश पर गंभीरता से विचार करने के लिए प्रेरित किया। जब क़ुरैश ने उन्हें कवि या जादूगर कहकर बदनाम करने का प्रयास किया, तो परिचित लोगों के बीच वे 'झूठे' का आरोप कभी टिका न सके। मदीना में इसी नैतिक पूँजी ने परस्पर युद्धरत औस और ख़ज़रज क़बीलों को बिना किसी ज़बरदस्ती के उन्हें अपना सर्वोच्च मध्यस्थ और नेता स्वीकार करने के लिए प्रेरित किया।",
+          "आगामी शताब्दियों में सिद्क़ और अमानत की इस पैग़म्बरी भावना ने इस्लामी सभ्यता के दो विशाल स्तंभों का निर्माण किया। प्रथम, हदीस-आलोचना (इल्म अल-इस्नाद) की अत्यंत कठोर प्रणाली विकसित हुई, जिसमें सामान्य जीवन में एक बार भी जानबूझकर झूठ बोलने वाले कथावाचक को अस्वीकार कर दिया जाता था। द्वितीय, ईमानदार व्यापारियों के माध्यम से इस्लाम शांतिपूर्वक पूर्वी अफ़्रीका, हिंद महासागर के तटों और दक्षिण-पूर्व एशिया में फैला, जहाँ स्थानीय समाजों ने मुस्लिम व्यापारियों की सत्यनिष्ठा और निष्पक्ष लेन-देन से प्रभावित होकर इस धर्म को अपनाया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2079 (Honest disclosure as the source of blessing and trust in commerce)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2079"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Impact of the Prophet's moral credibility on Makkan and Madinan acceptance",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from the Prophetic Model of Integrity",
+        "ur": "12. نبوی اسوۂ صداقت و امانت سے حاصل ہونے والے اسباق",
+        "ar": "12. الدروس المستفادة من النموذج النبوي في الصدق والأمانة",
+        "hi": "12. सत्यनिष्ठा के पैग़म्बरी आदर्श से मिलने वाली शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, moral credibility must be built long before a crisis arrives. The Prophet ﷺ did not begin cultivating honesty at age forty when he stood on Mount Safa; forty years of quiet, uncelebrated consistency forged a reputation that no smear campaign could shatter. Second, integrity is tested most accurately by how we treat adversaries rather than allies. Returning the deposits of people who had forced him from his homeland proved that Islamic ethics are principled, never tribal or transactional.",
+          "Third, small compromises erode big trust. By insisting on truthfulness even in playful banter and rejecting even hidden dampness inside a single sack of grain, the Prophet ﷺ taught that 'harmless lies' and 'standard market tricks' quietly dismantle conscience and communal trust. Fourth, honesty and competence belong together: the Quranic pairing of 'strong and trustworthy' (al-qawiyy al-amin, 28:26) reminds Muslims that good intentions never substitute for reliable execution, and technical skill without trustworthiness becomes dangerous."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ اخلاقی ساکھ بحران آنے سے بہت پہلے تعمیر کی جاتی ہے۔ نبی کریم ﷺ نے چالیس برس کی عمر میں کوہِ صفا پر کھڑے ہو کر سچائی کا آغاز نہیں کیا تھا، بلکہ چالیس سال کی خاموش استقامت نے وہ اعتماد پیدا کیا جسے کوئی پروپیگنڈا نہ توڑ سکا۔ دوسرا سبق یہ ہے کہ دیانت کا اصل امتحان دوستوں کے بجائے مخالفین کے ساتھ معاملے میں ہوتا ہے۔ اپنے گھر سے نکالنے والوں کی امانتیں لوٹا کر آپ نے ثابت کیا کہ اسلامی اخلاق اصولی ہیں، قبائلی یا مفاد پرستانہ نہیں۔",
+          "تیسرا سبق یہ ہے کہ چھوٹی بے ایمانیاں بڑے اعتماد کو کھوکھلا کر دیتی ہیں۔ مزاح میں بھی سچ کی پابندی اور اناج کے ایک ڈھیر میں چھپی نمی پر گرفت کر کے آپ نے سکھایا کہ 'معمولی جھوٹ' اور 'بازاری چالاکی' آہستہ آہستہ ضمیر اور معاشرتی اعتماد کو تباہ کر دیتی ہیں۔ چوتھا سبق یہ ہے کہ امانت اور اہلیت لازم و ملزوم ہیں: قرآنی وصف 'القوی الامین' (28:26) ہمیں یاد دلاتا ہے کہ نیک نیتی نااہلی کا متبادل نہیں، اور دیانت کے بغیر مہارت معاشرے کے لیے خطرناک بن جاتی ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن الرصيد الأخلاقي يُبنى قبل الأزمات بسنوات طويلة؛ فلم يبدأ النبي ﷺ تأسيس سمعته يوم الصفا، بل أثمرت أربعون سنة من الاستقامة الصامتة مصداقيةً عجزت حملات التشويه عن هزّها. والدرس الثاني أن الأمانة الحقيقية تُختبر في معاملة الخصوم لا الأصدقاء وحدهم، فإرجاع ودائع من أخرجوه من وطنه يرسخ أن الأخلاق الإسلامية مبدئية لا انتقائية.",
+          "والدرس الثالث أن التساهل في الكذبات الصغيرة يفتت الثقة الكبرى، ولذلك حرّم الغش الخفي في صُبرة طعام والتزم الصدق حتى في المزاح. والدرس الرابع اقتران الأمانة بالكفاءة، كما في الوصف القرآني القوي الأمين (28:26)، فالأمانة بلا إتقان قاصرة، والمهارة بلا أمانة مفسدة."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि नैतिक विश्वसनीयता संकट आने से बहुत पहले बनाई जाती है। पैग़म्बर ﷺ ने चालीस वर्ष की आयु में सफ़ा पहाड़ी पर सच्चाई की शुरुआत नहीं की थी, बल्कि चालीस वर्षों की शांत निरंतरता ने वह साख बनाई जिसे कोई दुष्प्रचार न तोड़ सका। दूसरी शिक्षा यह है कि ईमानदारी की असली परीक्षा मित्रों के बजाय विरोधियों के प्रति व्यवहार में होती है; अपने विरोधियों की अमानतें लौटाकर उन्होंने सिद्ध किया कि इस्लामी नैतिकता सिद्धांत-आधारित है, स्वार्थ-आधारित नहीं।",
+          "तीसरी शिक्षा यह है कि छोटे समझौते बड़े विश्वास को नष्ट कर देते हैं। हँसी-मज़ाक़ में भी सच पर अडिग रहकर और अनाज के ढेर में छिपी नमी को पकड़कर उन्होंने सिखाया कि 'छोटा झूठ' और 'व्यापारिक चालाकी' धीरे-धीरे विवेक और सामाजिक विश्वास को ध्वस्त कर देती हैं। चौथी शिक्षा यह है कि अमानत और योग्यता एक-दूसरे की पूरक हैं—क़ुरआनी गुण 'क़वी और अमीन' (28:26) याद दिलाता है कि बिना ईमानदारी के कौशल समाज के लिए घातक बन सकता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Qasas 28:26 (The ideal standard of combining capability and trustworthiness)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/28/26"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Digital Verification, Work, and Family",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: ڈیجیٹل تحقیق، روزگار اور خاندان",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: التحقق الرقمي والعمل والأسرة",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: डिजिटल सत्यापन, कार्यक्षेत्र और परिवार"
+      },
+      "paragraphs": {
+        "en": [
+          "In the twenty-first century, the prophetic ethic of Sidq and Amanah speaks directly to our most urgent everyday failures. In digital life, forwarding unverified rumors, fabricated quotes, edited videos, or sensational clickbait violates the prophetic warning in Sahih Muslim (Introduction, Hadith 5) that it is enough falsehood for a person to narrate everything they hear without verification. Verifying sources before sharing—especially religious attributions and news about others—is a modern practice of As-Sadiq.",
+          "In workplaces and commerce, living Amanah means transparent product descriptions in e-commerce, honoring deadlines and employment hours without time-theft, safeguarding client data and confidential passwords, submitting authentic academic work without plagiarism or fabricated resumes, and keeping promises to children at home. Even small daily habits—never making hollow promises to a child to quiet them, returning borrowed items promptly, and admitting mistakes rather than shifting blame—cultivate the same trustworthiness that once transformed Makkan society."
+        ],
+        "ur": [
+          "اکیسویں صدی میں صدق و امانت کی نبوی تعلیمات ہماری روزمرہ زندگی کی سب سے بڑی کمزوریوں کا علاج کرتی ہیں۔ ڈیجیٹل دنیا میں غیر مصدقہ افواہیں، من گھڑت اقوال، جعلی ویڈیوز یا سنسنی خیز خبریں آگے پھیلانا صحیح مسلم (مقدمہ، حدیث 5) کی اس تنبیہ کے خلاف ہے کہ آدمی کے جھوٹا ہونے کے لیے اتنا ہی کافی ہے کہ ہر سنی سنائی بات بغیر تحقیق آگے بیان کر دے۔ خاص طور پر دینی حوالوں اور لوگوں کی عزت سے متعلق خبروں کی تصدیق کرنا آج کے دور میں صفتِ صدق کا عملی تقاضا ہے۔",
+          "کاروبار اور ملازمت میں امانت کا تقاضا ہے کہ آن لائن تجارت میں مصنوعات کی درست تفصیل دی جائے، دفتری اوقات اور ڈیڈ لائنز کی پابندی کی جائے، صارفین کے ڈیٹا اور رازوں کی حفاظت کی جائے، جعلی سی وی یا علمی چوری سے بچا جائے، اور گھر میں بچوں سے کیے گئے وعدے پورے کیے جائیں۔ معمولی روزمرہ عادتیں—مثلاً بچے کو بہلانے کے لیے جھوٹا وعدہ نہ کرنا، ادھار لی گئی چیز بروقت لوٹانا اور اپنی غلطی تسلیم کر لینا—وہی امانت پیدا کرتی ہیں جس نے کبھی مکہ کے معاشرے کو بدل دیا تھا۔"
+        ],
+        "ar": [
+          "في القرن الحادي والعشرين تعالج قيم الصدق والأمانة أبرز تحدياتنا اليومية. ففي الفضاء الرقمي، يُعدّ نشر الشائعات غير الموثقة أو الأخبار المفبركة أو نسب أقوال غير صحيحة إلى الدين مخالفةً صريحة للتحذير النبوي في مقدمة صحيح مسلم (حديث 5): كفى بالمرء كذباً أن يحدث بكل ما سمع. فالتثبت قبل النشر صار اليوم من أهم صور الصدق العملي.",
+          "وفي بيئة العمل والتجارة، تتجلى الأمانة في الصدق في وصف السلع الإلكترونية، والوفاء بساعات العمل والمواعيد دون تقصير، وحفظ بيانات العملاء وأسرارهم، وتجنب الغش الأكاديمي وتزوير السير الذاتية، والوفاء بالوعود للأطفال داخل الأسرة. فهذه الممارسات اليومية الدقيقة هي التي تُحيي في الأمة خُلُق الصادق الأمين."
+        ],
+        "hi": [
+          "इक्कीसवीं सदी में सिद्क़ और अमानत की पैग़म्बरी शिक्षा हमारे सबसे तात्कालिक दैनिक दोषों को संबोधित करती है। डिजिटल जीवन में असत्यापित अफ़वाहें, मनगढ़ंत उद्धरण या भ्रामक वीडियो आगे बढ़ाना सहीह मुस्लिम (प्रस्तावना, हदीस 5) की उस चेतावनी का उल्लंघन है कि किसी व्यक्ति के झूठा होने के लिए इतना ही पर्याप्त है कि वह हर सुनी-सुनाई बात बिना जांच के आगे कह दे। साझा करने से पहले स्रोतों का सत्यापन आज के युग में सच्चाई का व्यावहारिक अभ्यास है।",
+          "कार्यस्थल और व्यापार में अमानत का अर्थ है: ई-कॉमर्स में उत्पाद का ईमानदार विवरण देना, कार्य के समय और समय-सीमा का सम्मान करना, ग्राहकों के डेटा और गोपनीय जानकारी की सुरक्षा करना, शैक्षणिक नकल या फ़र्ज़ी बायोडाटा से बचना, और घर में बच्चों से किए गए वादे निभाना। बच्चों को बहलाने के लिए झूठा वादा न करना, उधार ली गई वस्तु समय पर लौटाना और गलती स्वीकार करना जैसी छोटी आदतें वही विश्वसनीयता निर्मित करती हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Introduction, Hadith 5 (Warning against repeating everything one hears without verification)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:5"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith references cited in this chapter are directly verifiable online through Quran.com and Sunnah.com (including Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah). Classical biographical narratives—such as the Ka'bah Black Stone arbitration, commercial journeys for Khadijah (RA), and the Hijrah deposits—are documented in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum. Readers wishing to explore deeper Hadith commentaries may consult Fath al-Bari by Ibn Hajar al-Asqalani and Sharh Sahih Muslim by Imam an-Nawawi in verified print editions."
+        ],
+        "ur": [
+          "اس باب میں پیش کی گئی تمام قرآنی آیات اور صحیح احادیث کے حوالے براہِ راست Quran.com اور Sunnah.com (صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ) پر آن لائن دیکھے جا سکتے ہیں۔ کلاسیکی سیرت کے واقعات—مثلاً حجرِ اسود کی تحکیم، حضرت خدیجہ رضی اللہ عنہا کے ساتھ تجارتی اسفار اور ہجرت کی امانتیں—سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں محفوظ ہیں۔ مزید گہرے مطالعے کے لیے ابن حجر عسقلانی کی فتح الباری اور امام نووی کی شرح صحیح مسلم کے مستند مطبوعہ نسخوں سے رجوع کیا جا سکتا ہے۔"
+        ],
+        "ar": [
+          "جميع الآيات القرآنية والأحاديث الصحيحة المستشهد بها في هذا الفصل قابلة للتحقق المباشر عبر موقعي Quran.com وSunnah.com، بما في ذلك صحيح البخاري وصحيح مسلم والشمائل المحمدية للإمام الترمذي. كما أن السياقات التاريخية المذكورة موثقة في سيرة ابن هشام والبداية والنهاية لابن كثير وزاد المعاد لابن القيم والرحيق المختوم، ويمكن للقارئ التوسع بالرجوع إلى فتح الباري لابن حجر وشرح صحيح مسلم للنووي في الطبعات المحققة."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीस संदर्भ Quran.com तथा Sunnah.com (सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह) पर सीधे ऑनलाइन सत्यापित किए जा सकते हैं। हज्र-ए-अस्वद के निर्णय, ख़दीजा (रज़ि.) के साथ व्यापार और हिजरत की अमानतों जैसे ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में संकलित हैं। गहन अध्ययन के लिए इब्न हजर की फ़त्ह अल-बारी और इमाम नववी की शरह सहीह मुस्लिम के प्रामाणिक मुद्रित संस्करण देखे जा सकते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Fath al-Bari bi-Sharh Sahih al-Bukhari",
+          "author": "Hafiz Ibn Hajar al-Asqalani",
+          "referenceDetail": "Commentary on the Chapters of Belief, Revelation, Trade, and Good Manners (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Ahzab 33:70–71, Surah an-Nisa 4:58, Surah al-Qalam 68:4, Surah Yunus 10:16",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/33/70-71"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 3, 7, 33, 2079, 4770, and 6094 on truthfulness and trustworthiness",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:6094"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 5, 59, 102, 2605, and 2607 on veracity and commercial integrity",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2607"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Verified reports on the Prophet's speech, character, and truthful humor",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+      "author": "Abd al-Malik ibn Hisham",
+      "referenceDetail": "Makkan youth, Black Stone arbitration, and Hijrah deposits",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic guidance in truthfulness, commerce, and covenants",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Biographical documentation of the Prophet's Makkan and Madinan integrity",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Comprehensive synthesis of the Prophet's truthfulness and noble character",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

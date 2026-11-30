@@ -1,0 +1,745 @@
+{
+  "articleId": "seerah_11_battle_khandaq",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 28,
+  "methodologyNote": {
+    "en": "This chapter on the Battle of the Confederates (Ghazwat al-Ahzab / al-Khandaq, Shawwal 5 AH) is anchored primarily in Surah al-Ahzab (33:9–25) and Tier-1 narrations in Sahih al-Bukhari (Kitab al-Maghazi, Chapter on Ghazwat al-Khandaq) and Sahih Muslim. Strategic context, coalition figures, and chronological synthesis draw upon Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum. Where classical historians record variant dates (4 AH vs. 5 AH) or differing estimates of the trench dimensions and siege duration, those scholarly differences are transparently documented.",
+    "ur": "غزوہ احزاب (غزوہ خندق، شوال ۵ ہجری) پر یہ تحقیقی باب بنیادی طور پر سورۃ الاحزاب (۳۳: ۹–۲۵) اور صحیح بخاری (کتاب المغازی، باب غزوہ الخندق) و صحیح مسلم کی مستند روایات پر استوار ہے۔ تاریخی پس منظر، قبائل کے اتحاد اور واقعاتی تسلسل کے لیے سیرت ابن ہشام، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم) اور الرحیق المختوم (صفی الرحمن مبارکپوری) سے استفادہ کیا گیا ہے۔ جہاں مؤرخین کے مابین سنہ وقوع (۴ ہجری بمقابلہ ۵ ہجری) یا محاصرے کی مدت میں اختلاف ہے وہاں اسے علمی دیانت داری سے بیان کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول غزوة الأحزاب (غزوة الخندق، شوال سنة ٥ هـ) أساساً إلى سورة الأحزاب (٣٣: ٩-٢٥) والروايات الصحيحة في صحيح البخاري (كتاب المغازي، باب غزوة الخندق) وصحيح مسلم، مع الاستعانة في السياق الاستراتيجي والترتيب الزمني بسيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري. وقد تم توثيق اختلاف المؤرخين في سنة الغزوة (٤ هـ أو ٥ هـ) ومدة الحصار بأمانة علمية.",
+    "hi": "गज़वा-ए-अहज़ाब (गज़वा-ए-खंदक़, शव्वाल 5 हिजरी) पर यह शोध-आधारित अध्याय मुख्य रूप से सूरह अल-अहज़ाब (33:9–25) और सहीह अल-बुखारी (किताब अल-मग़ाज़ी) तथा सहीह मुस्लिम की प्रामाणिक हदीसों पर आधारित है। ऐतिहासिक संदर्भ और घटनाक्रम के लिए सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से सहायता ली गई है। जहाँ इतिहासकारों के बीच वर्ष (4 हिजरी बनाम 5 हिजरी) या घेराबंदी की अवधि में मतभेद है, उसे स्पष्ट रूप से दर्ज किया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: The Grand Coalition Against Madinah",
+        "ur": "تاریخی پس منظر: مدینہ کے خلاف عرب قبائل کا عظیم اتحاد",
+        "ar": "الخلفية التاريخية: التحالف العربي الكبير ضد المدينة",
+        "hi": "ऐतिहासिक पृष्ठभूमि: मदीना के विरुद्ध अरब क़बीलों का महागठबंधन"
+      },
+      "paragraphs": {
+        "en": [
+          "By the fifth year after the Hijrah (627 CE), the young Islamic state in Madinah had weathered the decisive victory of Badr (2 AH) and the severe test of Uhud (3 AH). Yet Quraysh realized that Uhud had not achieved their primary strategic aim: the Muslim community remained united, resilient, and increasingly influential across the trade routes of the Hijaz. Meanwhile, the Jewish tribe of Banu an-Nadir, having been expelled from Madinah in 4 AH after plotting to assassinate the Prophet ﷺ in breach of the Constitution of Madinah, had settled largely in the fortified agricultural oasis of Khaybar north of Madinah.",
+          "From Khaybar, a delegation of Banu an-Nadir leaders—prominently Huyayy ibn Akhtab, Sallam ibn Abi al-Huqayq, and Kinanah ibn ar-Rabi'—embarked on an unprecedented diplomatic campaign to forge a pan-Arab military confederation capable of extinguishing the community of Madinah once and for all. They traveled first to Makkah and assured Quraysh of total alliance, even validating Quraysh's polytheistic religion over Islam in a moment the Quran later explicitly condemned (Surah an-Nisa 4:51–52). Next, they journeyed to the powerful nomadic confederation of Ghatafan in Najd, promising them half of Khaybar's annual date harvest in exchange for fielding thousands of warriors.",
+          "Smaller allied tribes including Banu Sulaym, Banu Asad, Banu Murrah, Banu Ashja', and Banu Fazara joined the coalition, swelling the invading force to approximately ten thousand combatants under the overall command of Abu Sufyan ibn Harb. Compared to Madinah's total defensive manpower of roughly three thousand men, the sheer numerical disparity made this coalition (al-Ahzab) the most existential military crisis the nascent Muslim community had ever faced."
+        ],
+        "ur": [
+          "ہجرت کے پانچویں سال (۶۲۷ء) تک مدینہ کی نوخیز اسلامی ریاست بدر کی فیصلہ کن فتح (۲ ہجری) اور احد کی کٹھن آزمائش (۳ ہجری) سے گزر چکی تھی۔ قریش کو بخوبی اندازہ ہو چکا تھا کہ احد سے ان کا بنیادی مقصد پورا نہیں ہوا کیونکہ مسلمان اب بھی متحد، باہمت اور حجاز کے تجارتی راستوں پر مؤثر اثر و رسوخ رکھتے تھے۔ دوسری جانب یہودی قبیلہ بنو نضیر، جسے ۴ ہجری میں میثاقِ مدینہ کی خلاف ورزی اور نبی اکرم ﷺ کے خلاف قاتلانہ سازش کے باعث مدینہ سے جلاوطن کیا گیا تھا، شمال میں واقع قلعہ بند وادی خیبر میں آباد ہو چکا تھا۔",
+          "خیبر سے بنو نضیر کے سرکردہ رہنماؤں—جن میں حیی بن اخطب، سلام بن ابی الحقیق اور کنانہ بن الربیع نمایاں تھے—نے عرب کی تاریخ میں ایک بے مثال سفارتی مہم کا آغاز کیا تاکہ پورے عرب کے قبائل کو متحد کر کے مدینہ کی اسلامی ریاست کا مکمل خاتمہ کیا جا سکے۔ وہ پہلے مکہ گئے اور قریش کو مکمل تعاون کا یقین دلایا، حتیٰ کہ قریش کی بت پرستی کو مسلمانوں کے دین سے بہتر قرار دیا جس کی مذمت قرآن مجید (سورۃ النساء ۴: ۵۱–۵۲) میں آئی ہے۔ اس کے بعد وہ نجد کے طاقتور قبائلی اتحاد غطفان کے پاس گئے اور خیبر کی سالانہ کھجوروں کی نصف پیداوار کے عوض ہزاروں جنگجو فراہم کرنے پر آمادہ کر لیا۔",
+          "بنو سلیم، بنو اسد، بنو مرہ، بنو اشجع اور بنو فزارہ جیسے دیگر حلیف قبائل بھی اس لشکر میں شامل ہو گئے، جس سے ابو سفیان بن حرب کی مجموعی قیادت میں حملہ آور فوج کی تعداد تقریباً دس ہزار تک جا پہنچی۔ مدینہ کی محض تین ہزار کے قریب دفاعی نفری کے مقابلے میں یہ عظیم اتحادی لشکر (الاحزاب) اسلامی تاریخ کا سب سے بڑا وجودی عسکری بحران بن کر سامنے آیا۔"
+        ],
+        "ar": [
+          "بحلول السنة الخامسة للهجرة (٦٢٧م)، كانت الدولة الإسلامية الفتية في المدينة المنورة قد تجاوزت نصر بدر الحاسم (٢ هـ) واختبار أحد الشاق (٣ هـ). غير أن قريشاً أدركت أن أحداً لم تحقق هدفها الاستراتيجي؛ إذ بقيت الجماعة المسلمة متماسكة وقوية النفوذ على طرق التجارة في الحجاز. وفي الأثناء، كانت قبيلة بني النضير اليهودية—التي أُجليت من المدينة في السنة الرابعة للهجرة بعد نقضها الميثاق وتآمرها على اغتيال النبي ﷺ—قد استقرت في واحة خيبر الحصينة شمال المدينة.",
+          "ومن خيبر انطلق وفد من سادات بني النضير، أبرزهم حيي بن أخطب وسلام بن أبي الحقيق وكنانة بن الربيع، في حملة دبلوماسية غير مسبوقة لتأليف تحالف عسكري واسع يهدف إلى استئصال شأفة المسلمين. فقدموا مكة وحرضوا قريشاً وضمنوا لها النصر، بل فضّلوا دين قريش الوثني على التوحيد في موقف نزل فيه ذم قرآني صريح (سورة النساء ٤: ٥١-٥٢). ثم قصدوا قبائل غطفان القوية في نجد، وبذلوا لها نصف ثمار خيبر سنوياً مقابل الزحف بآلاف المقاتلين.",
+          "وانضمت إلى هذا التحالف قبائل أخرى مثل بني سليم وبني أسد وبني مرة وبني أشجع وبني فزارة، فاجتمع نحو عشرة آلاف مقاتل تحت القيادة العامة لأبي سفيان بن حرب. وبالمقارنة مع القوة الدفاعية للمدينة التي لم تتجاوز ثلاثة آلاف رجل، مثّلت هذه الجيوش المتحالفة (الأحزاب) أخطر أزمة وجودية عسكرية واجهتها الأمة المسلمة الناشئة."
+        ],
+        "hi": [
+          "हिजरत के पाँचवें वर्ष (627 ई.) तक मदीना की नवगठित इस्लामी रियासत बद्र की निर्णायक जीत (2 हिजरी) और उहुद की कठिन परीक्षा (3 हिजरी) पार कर चुकी थी। क़ुरैश समझ चुके थे कि उहुद से उनका मुख्य उद्देश्य पूरा नहीं हुआ, क्योंकि मुसलमान अभी भी एकजुट और हिजाज़ के व्यापारिक मार्गों पर प्रभावशाली थे। उधर यहूदी क़बीला बनू नज़ीर, जिसे 4 हिजरी में मीसाक़-ए-मदीना तोड़ने और नबी ﷺ की हत्या की साज़िश के कारण मदीना से निष्कासित किया गया था, उत्तर में स्थित ख़ैबर के मज़बूत क़िलों में बस चुका था।",
+          "ख़ैबर से बनू नज़ीर के प्रमुख नेताओं—हुयैय इब्न अख़तब, सल्लाम इब्न अबी अल-हुक़ैक़ और किनाना इब्न अर-रबी—ने मदीना को पूरी तरह मिटाने के लिए एक अभूतपूर्व कूटनीतिक अभियान चलाया। वे पहले मक्का गए और क़ुरैश को पूर्ण समर्थन का भरोसा दिलाया, यहाँ तक कि क़ुरैश के मूर्तिपूजक धर्म को इस्लाम से बेहतर बताया जिसकी क़ुरआन (सूरह अन-निसा 4:51–52) ने स्पष्ट निंदा की। फिर वे नजद के शक्तिशाली क़बीले ग़तफ़ान के पास गए और ख़ैबर की सालाना खजूर की आधी उपज के बदले हज़ारों योद्धा भेजने पर उन्हें राज़ी कर लिया।",
+          "बनू सुलैम, बनू असद, बनू मुर्रा, बनू अशजा और बनू फ़ज़ारा जैसे अन्य क़बीले भी इस गठबंधन में शामिल हो गए। अबू सुफ़यान इब्न हर्ब के नेतृत्व में लगभग दस हज़ार सैनिकों की विशाल सेना तैयार हुई। मदीना के केवल लगभग तीन हज़ार रक्षकों की तुलना में यह महागठबंधन (अल-अहज़ाब) मुस्लिम समुदाय के अस्तित्व के लिए सबसे बड़ा सैन्य संकट था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Chapter on Ghazwat al-Khandaq: Banu an-Nadir delegation to Quraysh and Ghatafan (exact page varies by edition)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Section on the Battle of the Confederates (Ghazwat al-Ahzab), mobilization of the 10,000-strong coalition",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Events Before the Siege: Shura, Salman's Counsel, and Digging the Trench",
+        "ur": "محاصرے سے قبل کے واقعات: مشاورت، حضرت سلمان فارسی کا مشورہ اور خندق کی کھدائی",
+        "ar": "الأحداث قبل الحصار: الشورى ومشورة سلمان وحفر الخندق",
+        "hi": "घेराबंदी से पहले की घटनाएँ: परामर्श, सलमान फ़ारसी का सुझाव और खंदक़ की खुदाई"
+      },
+      "paragraphs": {
+        "en": [
+          "Intelligence riders from the friendly tribe of Khuza'ah alerted the Prophet ﷺ in Madinah that an unprecedented coalition was marching from Makkah and Najd, leaving barely a week or slightly more before the enemy vanguard would arrive. True to the Quranic mandate of consultation (Shura), the Prophet ﷺ convened his Companions to evaluate defensive options. Marching out to meet ten thousand seasoned horsemen on an open plain risked catastrophic encirclement, whereas waiting passively inside scattered homes would expose Madinah's open northern flank.",
+          "It was at this critical juncture that Salman al-Farsi (RA), a Persian Companion intimately familiar with Sasanian siege warfare, proposed a stratagem wholly unknown in Arabian military history: 'O Messenger of Allah, in Persia, when we feared a cavalry assault, we would dig a trench (khandaq) around ourselves.' The Prophet ﷺ immediately recognized the brilliance of combining Madinah's natural defensive topography with this Persian military innovation. The east and west of Madinah were bordered by jagged volcanic lava fields (Harrah Waqim and Harrah al-Wabarah) impassable to cavalry, and the south was shielded by dense palm orchards and the fortified towers of Banu Qurayzah—who remained bound by a formal mutual-defense pact with the Prophet ﷺ. Only the northern approach lay exposed.",
+          "The Prophet ﷺ personally surveyed the northern boundary from the foot of Mount Sal' stretching eastward toward Shaykhayn and assigned every group of ten Companions a forty-cubit stretch to excavate. Working in biting winter chill with severe food scarcity, the Muslims dug day and night for roughly six days to two weeks (sources note variations in the exact day count). The Prophet ﷺ labored beside them, carrying baskets of earth until dust covered the hair on his chest, reciting poetic verses of Ibn Rawahah to lift their spirits, and even tying stones against his stomach to quell hunger. During the excavation, Sahih al-Bukhari records unforgettable scenes: the blessed multiplication of Jabir ibn Abdillah's (RA) modest meal of one kid goat and a sa' of barley to feed a thousand hungry workers, and the striking of an impenetrable boulder that emitted three sparks foretelling the future opening of Sham, Persia, and Yemen."
+        ],
+        "ur": [
+          "خیرخواہ قبیلہ خزاعہ کے سواروں نے مدینہ پہنچ کر نبی اکرم ﷺ کو اطلاع دی کہ عرب کی تاریخ کا سب سے بڑا اتحادی لشکر مکہ اور نجد سے کوچ کر چکا ہے اور دشمن کے پہنچنے میں محض چند دن باقی ہیں۔ قرآن کے حکمِ مشاورت (شوریٰ) پر عمل کرتے ہوئے آپ ﷺ نے صحابہ کرامؓ کے ساتھ دفاعی حکمت عملی پر غور فرمایا۔ کھلے میدان میں دس ہزار کے لشکر سے ٹکرانے میں محاصرے کا شدید خطرہ تھا، جبکہ شہر کے اندر محصور رہنے کی صورت میں شمالی کھلا راستہ دشمن کی گھڑسوار فوج کے لیے بالکل بے حفاظتی کا شکار تھا۔",
+          "اس نازک مرحلے پر حضرت سلمان فارسیؓ—جو فارس کی جنگی حکمت عملیوں سے واقف تھے—نے عرب کے لیے بالکل نیا مشورہ پیش کیا: 'یا رسول اللہ! فارس میں جب ہم پر گھڑسوار فوج کے حملے کا اندیشہ ہوتا تو ہم اپنے گرد خندق کھود لیتے تھے۔' نبی اکرم ﷺ نے فوراً اس تجویز کی افادیت کو محسوس فرمایا۔ مدینہ کے مشرق اور مغرب میں آتش فشانی پتھروں کے ناہموار میدان (حرہ واقم اور حرہ الوبرہ) تھے جہاں سے گھڑسوار فوج نہیں گزر سکتی تھی، جبکہ جنوب میں گھنے باغات اور بنو قریظہ کے قلعے تھے جن کے ساتھ باقاعدہ دفاعی معاہدہ موجود تھا۔ صرف شمالی سمت کھلی تھی۔",
+          "نبی اکرم ﷺ نے بذاتِ خود جبلِ سلع کے دامن سے مشرق کی جانب خندق کی نشان دہی فرمائی اور ہر دس صحابہؓ کے ذمے چالیس ہاتھ لمبی خندق کی کھدائی مقرر کی۔ سخت سردی اور شدید فاقہ کشی کے عالم میں صحابہؓ دن رات محنت کرتے رہے۔ خود رسول اللہ ﷺ مٹی ڈھوتے رہے یہاں تک کہ آپ ﷺ کے سینہ مبارک کے بال مٹی سے اَٹ گئے، اور بھوک کی شدت سے آپ ﷺ نے پیٹ مبارک پر پتھر باندھ رکھے تھے۔ صحیح بخاری میں اس کھدائی کے دوران دو عظیم معجزات تفصیل سے مروی ہیں: حضرت جابر بن عبداللہؓ کے ایک بکری کے بچے اور ایک صاع جو کے کھانے میں ایسی برکت ہوئی کہ ایک ہزار خندق کھودنے والوں نے سیر ہو کر کھایا، اور ایک سخت چٹان پر آپ ﷺ کی کدال کی تین ضربوں سے شعلے نکلے جن میں شام، فارس اور یمن کی آئندہ فتوحات کی بشارت دی گئی۔"
+        ],
+        "ar": [
+          "وصل ركبان من قبيلة خزاعة الصديقة إلى المدينة المنورة ليخبروا النبي ﷺ بمسير تحالف غير مسبوق من مكة ونجد، ولم يكن يفصلهم عن وصول طلائع العدو سوى أيام معدودة. وتطبيقاً لمبدأ الشورى القرآني، استشار النبي ﷺ أصحابه في خطة الدفاع. فالخروج لملاقاة عشرة آلاف مقاتل في أرض مفتوحة كان ينطوي على خطر الإطباق، بينما كان الانتظار داخل البيوت يترك الجهة الشمالية المكشوفة للمدينة عرضة لاقتحام الخيالة.",
+          "وعند هذه اللحظة الحاسمة اقترح سلمان الفارسي رضي الله عنه خطة عسكرية لم تعرفها العرب من قبل قائلاً: 'يا رسول الله، إنا كنا بأرض فارس إذا حوصرنا خندقنا علينا'. فأدرك النبي ﷺ فوراً عبقرية دمج هذه الحيلة الدفاعية بطبوغرافية المدينة الطبيعية؛ إذ تحمي المدينة من الشرق والغرب الحرتان البركانيتان الوعرتان اللتان تعوقان الخيل، ومن الجنوب البساتين الكثيفة وحصون بني قريظة المرتبطين بعهد دفاع مشترك، ولم تبق إلا الجهة الشمالية مكشوفة.",
+          "وخطّ النبي ﷺ الخندق بنفسه ممتداً من سفح جبل سلع شرقاً، وجعل لكل عشرة من الصحابة أربعين ذراعاً يحفرونها. وعمل المسلمون في برد الشتاء القارس ومع شدة الجوع أياماً متواصلة، وكان النبي ﷺ يشاركهم بنفسه ينقل التراب حتى غطى الغبار شعر صدره، ويرتجز معهم أبيات ابن رواحة لرفع هممهم، وقد شدّ على بطنه الحجارة من الجوع. ويوثق صحيح البخاري في هذه الأثناء معجزة تكثير طعام جابر بن عبد الله رضي الله عنه من عناق وصاع شعير حتى شبع ألف رجل، وضرب النبي ﷺ الصخرة الصماء فبرقت منها ثلاث برقّات بشر فيها بفتح الشام وفارس واليمن."
+        ],
+        "hi": [
+          "मित्र क़बीले ख़ुज़ाआ के घुड़सवारों ने मदीना पहुँचकर नबी ﷺ को ख़बर दी कि मक्का और नजद से एक विशाल गठबंधन सेना कूच कर चुकी है और उसके पहुँचने में बस कुछ ही दिन शेष हैं। क़ुरआन के मशवरा (शूरा) के सिद्धांत पर चलते हुए नबी ﷺ ने सहाबा के साथ रक्षात्मक रणनीति पर विचार किया। खुले मैदान में दस हज़ार सैनिकों से भिड़ने में घिर जाने का भारी ख़तरा था, जबकि घरों के भीतर बैठे रहने से मदीना की खुली उत्तरी दिशा घुड़सवारों के लिए असुरक्षित रह जाती।",
+          "इस निर्णायक घड़ी में हज़रत सलमान फ़ारसी (रज़ि.) ने, जो फ़ारस की युद्ध कला से परिचित थे, अरब युद्ध इतिहास के लिए एकदम नया सुझाव दिया: 'ऐ अल्लाह के रसूल, फ़ारस में जब हमें घुड़सवार हमले का डर होता था तो हम अपने चारों ओर खंदक़ (खाई) खोद लेते थे।' नबी ﷺ ने तुरंत इस विचार की उपयोगिता को समझा। मदीना के पूर्व और पश्चिम में ज्वालामुखीय पत्थरों के ऊबड़-खाबड़ मैदान (हर्रा) थे जिन्हें घुड़सवार पार नहीं कर सकते थे, और दक्षिण में घने बाग़ व बनू क़ुरैज़ा के क़िले थे जिनसे आपसी रक्षा संधि थी। केवल उत्तरी हिस्सा खुला था।",
+          "नबी ﷺ ने स्वयं जबल-ए-सलअ के पास से पूर्व की ओर खंदक़ की रेखा खींची और हर दस सहाबा को चालीस हाथ लंबी खाई खोदने की ज़िम्मेदारी दी। कड़ाके की सर्दी और भारी भुखमरी के बीच मुसलमान दिन-रात खुदाई करते रहे। नबी ﷺ स्वयं मिट्टी ढोते रहे जिससे उनके सीने पर धूल जम गई और भूख मिटाने के लिए पेट पर पत्थर बाँधे। सहीह अल-बुखारी में इस दौरान दो प्रसिद्ध चमत्कार दर्ज हैं: हज़रत जाबिर इब्न अब्दुल्लाह (रज़ि.) के थोड़े से भोजन में ऐसी बरकत हुई कि एक हज़ार खुदाई करने वालों ने पेट भर खाया, और एक कठोर चट्टान पर नबी ﷺ के तीन प्रहारों से निकली चिंगारियों में शाम, फ़ारस और यमन की भावी विजय की शुभ सूचना दी गई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Military Expeditions (Kitab al-Maghazi), Chapter on Ghazwat al-Khandaq (Hadiths 4100–4106: digging the trench, Jabir's feast, carrying earth)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4101"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Volume on the Fifth Year of Hijrah: Consultation of Salman al-Farsi and excavation of the trench",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Detailed Chronological Account of the Siege and Resolution",
+        "ur": "محاصرے اور اس کے انجام کا مفصل زمانی تسلسل",
+        "ar": "السرد الزمني المفصل لأحداث الحصار ونهايته",
+        "hi": "घेराबंदी और उसके अंत का विस्तृत कालानुक्रमिक विवरण"
+      },
+      "paragraphs": {
+        "en": [
+          "When Abu Sufyan and the confederate armies arrived north of Madinah in Shawwal 5 AH, they halted in disbelief before the deep, wide trench lining the horizon. Never before had Arab cavalry encountered such an obstacle. Unable to cross in force, the confederates pitched camp around Ruma and Uhud and settled into a protracted siege marked by daily arrow exchanges and probing patrols along narrow segments of the trench. The Muslims established their defensive base with their backs to Mount Sal', while women and children were housed inside fortified compounds (utum) in the city.",
+          "The crisis abruptly escalated from military containment to acute mortal peril when Huyayy ibn Akhtab slipped behind the lines and persuaded Ka'b ibn Asad, chief of Banu Qurayzah, to abrogate their solemn defense treaty with the Prophet ﷺ and join the coalition from the unprotected southern flank. When the Prophet ﷺ sent Sa'd ibn Mu'adh (RA) and Sa'd ibn Ubadah (RA) to verify the report, Banu Qurayzah responded with open hostility. Now trapped between ten thousand besiegers to the north and a hostile garrison directly beside the women and children to the south, the Muslims experienced the supreme terror described in Surah al-Ahzab (33:10): eyes grew wild, hearts reached the throats, and hypocrites began asking permission to abandon the defensive perimeter.",
+          "During the height of the siege, a small band of elite Quraysh horsemen—among them Amr ibn Abd Wudd, Ikrimah ibn Abi Jahl, and Dirar ibn al-Khattab—managed to leap a narrow stretch of the trench. Amr, renowned across Arabia as a peerless champion, issued a mocking challenge to single combat. Ali ibn Abi Talib (RA) stepped forward with the Prophet's ﷺ permission, invited Amr to Islam or peaceful withdrawal, and when Amr refused, engaged and slew him in a decisive duel that shattered the horsemen's morale and forced the remaining riders back across the trench. On another fierce day of sustained skirmishing, enemy pressure kept the Prophet ﷺ and his Companions pinned to the line so tightly that they missed the Asr prayer until after sunset, prompting the Prophet's ﷺ recorded supplication in Sahih al-Bukhari.",
+          "At this darkest hour, diplomatic providence intervened. Nu'aym ibn Mas'ud (RA), a respected Ghatafan leader who had secretly embraced Islam, came to the Prophet ﷺ and offered to sow strategic distrust between the allies. With the Prophet's ﷺ approval, Nu'aym spoke separately to Banu Qurayzah, advising them to demand noble hostages from Quraysh before fighting lest Quraysh withdraw and leave them exposed, and then warned Quraysh and Ghatafan that Banu Qurayzah regretted breaking their pact and planned to hand over Quraysh hostages to the Prophet ﷺ. When Abu Sufyan sent envoys to Banu Qurayzah on the eve of a coordinated Saturday assault, Banu Qurayzah cited the Sabbath and demanded hostages—confirming Nu'aym's words in both camps and paralyzing the joint offensive.",
+          "Shortly thereafter, in the dead of a freezing night after nearly three to four weeks of siege, Allah answered the Prophet's ﷺ prayers by unleashing a ferocious, freezing easterly gale (as-Saba) accompanied by unseen angelic hosts (Surah al-Ahzab 33:9). The hurricane ripped out the confederates' tent pegs, overturned their cooking pots, extinguished their fires, and hurled blinding sand into their faces. Hudhayfah ibn al-Yaman (RA), dispatched by the Prophet ﷺ on a courageous nocturnal reconnaissance mission recorded in Sahih Muslim, crept into the enemy camp and witnessed Abu Sufyan ordering an immediate, chaotic retreat back toward Makkah. By dawn, the great coalition had vanished without conquering a single street of Madinah. Immediately afterward, upon receiving the command conveyed by Jibril (AS), the Prophet ﷺ marched to Banu Qurayzah to address their wartime treason; after a twenty-five-night siege, they surrendered to the arbitration of their own longtime ally Sa'd ibn Mu'adh (RA), whose judgment—matching the biblical wartime law of Deuteronomy 20:10–14—closed the chapter of internal betrayal in Madinah."
+        ],
+        "ur": [
+          "شوال ۵ ہجری میں جب ابو سفیان اور اتحادی لشکر مدینہ کے شمال میں پہنچے تو ایک وسیع اور گہری خندق دیکھ کر حیرت زدہ رہ گئے، کیونکہ عرب کی گھڑسوار فوجوں نے اس سے پہلے ایسی رکاوٹ کبھی نہیں دیکھی تھی۔ خندق عبور کرنے سے قاصر ہو کر احزاب نے رُومہ اور احد کے نواح میں پڑاؤ ڈالا اور طویل محاصرہ شروع کر دیا، جس میں روزانہ تیر اندازی اور خندق کے تنگ حصوں سے گزرنے کی کوششیں ہوتی رہیں۔ مسلمانوں نے جبلِ سلع کو پشت پر رکھ کر دفاعی مورچے قائم کیے جبکہ خواتین اور بچوں کو شہر کے محفوظ قلعوں میں ٹھہرایا گیا۔",
+          "یہ عسکری محاصرہ اس وقت انتہائی جان لیوا بحران میں بدل گیا جب حیی بن اخطب نے چپکے سے بنو قریظہ کے سردار کعب بن اسد کو قائل کر کے رسول اللہ ﷺ کے ساتھ ان کا دفاعی معاہدہ تڑوا دیا اور انہیں جنوب سے مسلمانوں پر حملے کے لیے آمادہ کر لیا۔ نبی اکرم ﷺ نے تصدیق کے لیے حضرت سعد بن معاذؓ اور حضرت سعد بن عبادہؓ کو بھیجا تو بنو قریظہ نے کھلی عداوت اور بدزبانی کا مظاہرہ کیا۔ اب مسلمان شمال میں دس ہزار کے لشکر اور جنوب میں خواتین و بچوں کے بالکل قریب ایک غدار قبیلے کے درمیان گھر چکے تھے۔ سورۃ الاحزاب (۳۳: ۱۰) نے اس خوفناک کیفیت کو یوں بیان کیا کہ آنکھیں پتھرا گئیں، دل گلوں تک آ پہنچے اور منافقین گھروں کی حفاظت کا بہانہ بنا کر رخصت مانگنے لگے۔",
+          "محاصرے کی شدت کے دوران قریش کے چند نامور گھڑسوار—جن میں عمرو بن عبد ود، عکرمہ بن ابی جہل اور ضرار بن الخطاب شامل تھے—خندق کے ایک تنگ مقام سے گھوڑے کودا کر پار آ گئے۔ عرب کے مشہور پہلوان عمرو بن عبد ود نے تکبر کے ساتھ مبارزت طلب کی۔ نبی اکرم ﷺ کی اجازت سے حضرت علی بن ابی طالبؓ میدان میں اترے، پہلے اسے اسلام یا واپسی کی دعوت دی، اور اس کے انکار پر ایک فیصلہ کن مقابلے میں اسے قتل کر دیا جس سے باقی گھڑسوار بدحواس ہو کر واپس خندق پار بھاگ نکلے۔ ایک اور شدید دن مسلسل حملوں کے باعث رسول اللہ ﷺ اور صحابہؓ نمازِ عصر وقت پر ادا نہ کر سکے اور غروبِ آفتاب کے بعد قضا ادا فرمائی، جس کا ذکر صحیح بخاری میں موجود ہے۔",
+          "اسی کٹھن مرحلے پر تدبیر اور نصرتِ الٰہی کا ظہور ہوا۔ غطفان کے ایک بااثر رہنما حضرت نعیم بن مسعودؓ، جو خفیہ طور پر اسلام لا چکے تھے، خدمتِ نبوی میں حاضر ہوئے اور دشمن کی صفوں میں پھوٹ ڈالنے کی اجازت چاہی۔ آپ ﷺ کی منظوری سے انہوں نے پہلے بنو قریظہ کو مشورہ دیا کہ وہ قریش سے کچھ معزز افراد بطور یرغمال مانگیں تاکہ قریش انہیں اکیلا چھوڑ کر نہ بھاگ جائیں، اور پھر قریش و غطفان کو اطلاع دی کہ بنو قریظہ اپنے عہد شکنی پر نادم ہیں اور آپ سے یرغمال لے کر محمد ﷺ کے حوالے کرنا چاہتے ہیں۔ جب سنیچر کے مشترکہ حملے سے پہلے ابو سفیان نے پیغام بھیجا تو بنو قریظہ نے ہفتے کے دن کا عذر پیش کیا اور یرغمال طلب کر لیے؛ یوں دونوں طرف بداعتمادی پھیل گئی اور مشترکہ حملہ ناکام ہو گیا۔",
+          "اس کے فوراً بعد، تقریباً تین سے چار ہفتوں کے محاصرے کے اختتام پر ایک یخ بستہ رات میں اللہ تعالیٰ نے نبی اکرم ﷺ کی دعا قبول فرماتے ہوئے مشرق سے شدید طوفانی آندھی (صبا) اور غیبی فرشتوں کا لشکر بھیج دیا (سورۃ الاحزاب ۳۳: ۹)۔ طوفان نے دشمن کے خیموں کی طنابیں اکھاڑ دیں، ہانڈیاں الٹ دیں، آگ بجھا دی اور چہروں پر ریت کے تھپیڑے برسائے۔ صحیح مسلم کی مشہور روایت کے مطابق نبی اکرم ﷺ نے حضرت حذیفہ بن یمانؓ کو خبر لینے بھیجا جنہوں نے دشمن کے لشکر میں گھس کر ابو سفیان کو بوکھلاہٹ میں کوچ کا حکم دیتے دیکھا۔ صبح تک عظیم اتحادی لشکر مدینہ کی ایک گلی فتح کیے بغیر پسپا ہو چکا تھا۔ فوراً بعد جبریلؑ کے پیغام پر آپ ﷺ بنو قریظہ کی عہد شکنی کے تصفیے کے لیے روانہ ہوئے؛ پچیس راتوں کے محاصرے کے بعد انہوں نے اپنے پرانے حلیف حضرت سعد بن معاذؓ کی ثالثی قبول کی، جن کے فیصلے سے مدینہ میں اندرونی غداری کا باب بند ہوا۔"
+        ],
+        "ar": [
+          "حينما أقبل أبو سفيان والأحزاب شمال المدينة في شوال سنة ٥ هـ، وقفوا مذهولين أمام الخندق العميق العريض الذي لم تعهده فرسان العرب من قبل. وعجزوا عن اقتحامه، فعسكروا عند رومة وأحد وفرضوا حصاراً طويلاً تخللته مراشقات يومية بالسهام ومحاولات استطلاع عند المواضع الضيقة من الخندق. واتخذ المسلمون قاعدة دفاعهم وظهورهم إلى جبل سلع، بينما أُدخلت النساء والذراري في الآطام والحصون داخل المدينة.",
+          "وتصاعدت الأزمة فجأة من حصار عسكري إلى خطر وجودي داهم حين تسلل حيي بن أخطب إلى كعب بن أسد زعيم بني قريظة ولم يزل به حتى نقض عهده الدفاعي مع النبي ﷺ وانحاز إلى الأحزاب من الجهة الجنوبية المكشوفة. ولما أرسل النبي ﷺ سعد بن معاذ وسعد بن عبادة رضي الله عنهما للتحقق من الخبر، أظهر بنو قريظة العداوة الصريحة. فأصبح المسلمون مطوّقين بين عشرة آلاف مقاتل شمالاً وحصون غادرة مجاورة للنساء والأطفال جنوباً، وعاشوا الكرب العظيم الذي وصفته سورة الأحزاب (٣٣: ١٠) بزيغ الأبصار وبلوغ القلوب الحناجر واستئذان المنافقين للانسحاب.",
+          "وفي ذروة الحصار اقتحمت ثلة من فرسان قريش—منهم عمرو بن عبد ود وعكرمة بن أبي جهل وضرار بن الخطاب—موضعاً ضيقاً من الخندق بخيولهم. وطلب عمرو بن عبد ود، أحد أبطال العرب المعدودين، المبارزة بتكبر، فبرز له علي بن أبي طالب رضي الله عنه بإذن النبي ﷺ، فدعاه إلى الإسلام أو الرجوع، فلما أبى بارزه فقتله، فانهارت معنويات بقية الفرسان وفروا عائدين عبر الخندق. وفي يوم عصيب آخر اشتد فيه القتال، شُغل النبي ﷺ وأصحابه عن صلاة العصر حتى غربت الشمس، فدعا عليهم النبي ﷺ بالدعاء المشهور في صحيح البخاري.",
+          "وفي أحلك تلك الساعات، أذن الله بالفرج عبر تدبير استراتيجي بارع؛ فقد جاء نعيم بن مسعود الغطفاني رضي الله عنه إلى النبي ﷺ وقد أسلم سراً، وعرض أن يخذّل بين الأحزاب وبني قريظة. وبإذن النبي ﷺ، نصح نعيم بني قريظة بألا يقاتلوا حتى يأخذوا من قريش رهائن من أشرافهم ضماناً لعدم تخليهم عنهم، ثم حذّر قريشاً وغطفان بأن بني قريظة ندموا على نقض عهدهم وسيسلمون رهائن قريش إلى النبي ﷺ. ولما بعث أبو سفيان رسله عشية السبت لبدء الهجوم المشترك، احتج بنو قريظة بالسبت وطلبوا الرهائن، فتأكدت الشكوك في المعسكرين وشُلّ الهجوم الموحد.",
+          "وبعد نحو ثلاثة إلى أربعة أسابيع من الحصار، استجاب الله لدعاء النبي ﷺ في ليلة شاتية شديدة البرد، فأرسل ريح الصبا العاتية وجنوداً من الملائكة لم يروها (سورة الأحزاب ٣٣: ٩)، فاقتلعت خيام الأحزاب وأكفأت قدورهم وأطفأت نيرانهم. وفي رواية صحيح مسلم الشهيرة، أرسل النبي ﷺ حذيفة بن اليمان رضي الله عنه في مهمة استطلاع جريئة ليلاً، فتسلل إلى معسكر قريش وشاهد أبا سفيان يأمر بالرحيل الفوري المضطرب إلى مكة. ومع الفجر انقشع الحصار دون أن يدخل الأحزاب المدينة. وعقب ذلك مباشرة، جاء جبريل عليه السلام بالأمر بالمسير إلى بني قريظة لمعالجة خيانتهم الحربية؛ وبعد حصار دام خمساً وعشرين ليلة، نزلوا على حكم حليفهم القديم سعد بن معاذ رضي الله عنه، فأُغلق بذلك ملف الخيانة الداخلية في المدينة."
+        ],
+        "hi": [
+          "शव्वाल 5 हिजरी में जब अबू सुफ़यान और गठबंधन की सेनाएँ मदीना के उत्तर में पहुँचीं, तो चौड़ी और गहरी खंदक़ देखकर दंग रह गईं। अरब के घुड़सवारों ने पहले कभी ऐसी बाधा नहीं देखी थी। खंदक़ पार न कर पाने के कारण उन्होंने रूमा और उहुद के पास डेरा डाल दिया और लंबी घेराबंदी शुरू कर दी, जिसमें रोज़ाना तीरंदाज़ी और सँकरे हिस्सों से घुसने के प्रयास होते रहे। मुसलमानों ने जबल-ए-सलअ को अपनी पीठ पर रखकर मोर्चा संभाला, जबकि महिलाओं और बच्चों को शहर के सुरक्षित क़िलों में रखा गया।",
+          "यह संकट अचानक अत्यंत भयानक रूप ले बैठा जब हुयैय इब्न अख़तब ने बनू क़ुरैज़ा के सरदार काब इब्न असद को बहकाकर नबी ﷺ के साथ हुई रक्षा संधि तुड़वा दी और उन्हें दक्षिण से हमला करने के लिए राज़ी कर लिया। जब नबी ﷺ ने साद इब्न मुआज़ (रज़ि.) और साद इब्न उबादा (रज़ि.) को जाँच के लिए भेजा तो बनू क़ुरैज़ा ने खुला विरोध जताया। अब मुसलमान उत्तर में दस हज़ार सैनिकों और दक्षिण में महिलाओं व बच्चों के ठीक पास विश्वासघाती क़िलेबंद समूह के बीच घिर गए। सूरह अल-अहज़ाब (33:10) में इस भयावह परीक्षा का वर्णन है कि आँखें पथरा गईं और दिल गले तक आ गए।",
+          "घेराबंदी के चरम पर क़ुरैश के कुछ नामी घुड़सवार—अम्र इब्न अब्द वुद्द, इकरिमा इब्न अबी जहल और ज़िरार इब्न अल-ख़त्ताब—खंदक़ के एक सँकरे हिस्से से कूदकर पार आ गए। मशहूर योद्धा अम्र ने द्वंद्व युद्ध की चुनौती दी। नबी ﷺ की अनुमति से हज़रत अली इब्न अबी तालिब (रज़ि.) आगे बढ़े, उसे इस्लाम या वापसी का प्रस्ताव दिया, और इनकार करने पर निर्णायक द्वंद्व में उसे मार गिराया। इससे शेष घुड़सवारों का मनोबल टूट गया और वे भाग खड़े हुए। एक अन्य कठिन दिन शत्रु के निरंतर दबाव के कारण मुसलमान असर की नमाज़ सूर्यास्त के बाद ही अदा कर सके, जिसका उल्लेख सहीह अल-बुखारी में है।",
+          "इस सबसे कठिन समय में कूटनीतिक सूझबूझ से पासा पलट गया। ग़तफ़ान के सम्मानित नेता नुऐम इब्न मसऊद (रज़ि.), जो गुप्त रूप से इस्लाम स्वीकार कर चुके थे, नबी ﷺ की अनुमति से दोनों पक्षों के बीच अविश्वास पैदा करने निकल पड़े। उन्होंने बनू क़ुरैज़ा को सलाह दी कि वे क़ुरैश से कुछ प्रमुख व्यक्तियों को बंधक के रूप में लें ताकि क़ुरैश उन्हें अकेला छोड़कर न जाएँ, और क़ुरैश व ग़तफ़ान को चेताया कि बनू क़ुरैज़ा पछता रहे हैं और बंधकों को नबी ﷺ को सौंपना चाहते हैं। जब संयुक्त हमले की पूर्व संध्या पर अबू सुफ़यान का दूत गया और बनू क़ुरैज़ा ने बंधक माँगे, तो दोनों पक्षों का भरोसा टूट गया और संयुक्त आक्रमण ठप हो गया।",
+          "लगभग तीन से चार सप्ताह की घेराबंदी के बाद एक कड़ाके की ठंडी रात में अल्लाह ने नबी ﷺ की दुआ क़बूल की और प्रचंड पूर्वी आँधी (सबा) तथा अदृश्य फ़रिश्तों की सेना भेजी (सूरह अल-अहज़ाब 33:9)। तूफ़ान ने शत्रुओं के तंबू उखाड़ दिए, हाँडियाँ उलट दीं और आग बुझा दी। सहीह मुस्लिम के अनुसार नबी ﷺ ने हज़रत हुज़ैफ़ा इब्न अल-यमान (रज़ि.) को रात में टोह लेने भेजा, जिन्होंने शत्रु शिविर में जाकर अबू सुफ़यान को तुरंत पीछे हटने का आदेश देते देखा। सुबह होते ही विशाल गठबंधन मदीना की एक भी गली जीते बिना लौट चुका था। इसके तुरंत बाद जिब्रील (अलै.) के संदेश पर नबी ﷺ ने युद्धकालीन विश्वासघात के निपटारे हेतु बनू क़ुरैज़ा की ओर कूच किया; पच्चीस रातों के घेराव के बाद उन्होंने अपने पुराने मित्र साद इब्न मुआज़ (रज़ि.) की मध्यस्थता स्वीकार की, जिनके निर्णय से मदीना में आंतरिक विश्वासघात का अध्याय समाप्त हुआ।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Jihad and Expeditions (Kitab al-Jihad wa's-Siyar): Hudhayfah ibn al-Yaman's night reconnaissance into the confederate camp (Hadith 1788)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1788"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi: Delayed Asr prayer during Khandaq, victory by the East Wind (as-Saba), and arbitration of Sa'd ibn Mu'adh (Hadiths 4111–4122)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4111"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Personalities Involved",
+        "ur": "اہم شخصیات اور ان کا کردار",
+        "ar": "أبرز الشخصيات المشاركة وأدوارها",
+        "hi": "प्रमुख व्यक्ति और उनकी भूमिकाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ exemplified supreme strategic calm, physical solidarity, and spiritual reliance. He listened attentively to a non-Arab Companion's military counsel, broke boulders and hauled earth alongside the humblest workers, kept hope alive with prophecies of future civilizational openings while besieged by ten thousand enemies, and turned continuously to supplication at the Masjid al-Fath hillside.",
+          "Salman al-Farsi (RA) emerged as an icon of Islamic universality: both the Muhajirun and Ansar affectionately claimed him during the excavation until the Prophet ﷺ declared, 'Salman is from us, the People of the Household (Ahl al-Bayt)' (recorded by classical historians including Ibn Hisham and al-Hakim). Ali ibn Abi Talib (RA) demonstrated extraordinary courage by neutralizing Amr ibn Abd Wudd. Sa'd ibn Mu'adh (RA), leader of the Aws, sustained a severe arm-vein arrow wound during the siege, prayed to survive until he witnessed resolution against Banu Qurayzah, and later passed away from that wound in the Prophet's ﷺ Mosque tent, honored in Sahih al-Bukhari with the narration that the Throne of the Most Merciful shook at his death.",
+          "Nu'aym ibn Mas'ud (RA) showcased how a single resourceful believer using lawful wartime intelligence could dismantle a ten-thousand-man coalition without bloodshed. Hudhayfah ibn al-Yaman (RA) displayed remarkable obedience and nerve during his icy midnight infiltration of Abu Sufyan's camp. On the women's side, Safiyyah bint Abd al-Muttalib (RA), the Prophet's ﷺ aunt, courageously neutralized an armed infiltrator spying on the women's fortress (Fari'). On the opposing side, Abu Sufyan ibn Harb led Quraysh, Uyaynah ibn Hisn led Ghatafan, Huyayy ibn Akhtab orchestrated the diplomatic coalition and Banu Qurayzah's defection, and Ka'b ibn Asad made the fateful decision to break his tribe's covenant."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے اس معرکے میں اعلیٰ ترین عسکری بصیرت، جسمانی شراکت اور کامل توکل کی بے مثال قیادت فرمائی۔ آپ ﷺ نے ایک عجمی صحابی کے عسکری مشورے کو کھلے دل سے قبول کیا، عام مزدوروں کی طرح چٹانیں توڑیں اور مٹی ڈھوئی، دس ہزار دشمنوں کے محاصرے میں شام و فارس کی فتوحات کی امید دلائی، اور جبلِ سلع کے مقام (مسجد الفتح) پر اللہ تعالیٰ سے عاجزانہ دعائیں کرتے رہے۔",
+          "حضرت سلمان فارسیؓ اسلامی اخوت اور عالمگیریت کی علامت بن کر ابھرے؛ کھدائی کے دوران مہاجرین اور انصار دونوں نے محبت سے انہیں اپنا قرار دیا تو نبی اکرم ﷺ نے فرمایا: 'سلمان ہم اہلِ بیت میں سے ہیں۔' حضرت علی بن ابی طالبؓ نے عمرو بن عبد ود کو قتل کر کے دشمن کی ہیبت توڑ دی۔ قبیلہ اوس کے سردار حضرت سعد بن معاذؓ محاصرے میں بازو کی رگ میں تیر لگنے سے شدید زخمی ہوئے، بنو قریظہ کے فیصلے کے بعد مسجد نبوی کے خیمے میں شہید ہوئے، اور صحیح بخاری کے مطابق ان کی وفات پر عرشِ الٰہی ہل گیا۔",
+          "حضرت نعیم بن مسعودؓ نے ثابت کیا کہ ایک صاحبِ فراست مومن حربی تدبیر سے بغیر خونریزی کے دس ہزار کے اتحاد کو بکھیر سکتا ہے۔ حضرت حذیفہ بن یمانؓ نے سخت سردی میں دشمن کے لشکر کے اندر جا کر کمال اطاعت اور جرات دکھائی۔ خواتین میں نبی اکرم ﷺ کی پھوپھی حضرت صفیہ بنت عبد المطلبؓ نے خواتین کے قلعے (فارع) کی جاسوسی کرنے والے مسلح دشمن کو جرات سے ناکام بنایا۔ مخالف صف میں ابو سفیان بن حرب قریش کے، عیینہ بن حصن غطفان کے، حیی بن اخطب پورے اتحاد کے محرک، اور کعب بن اسد بنو قریظہ کی عہد شکنی کے ذمہ دار تھے۔"
+        ],
+        "ar": [
+          "جسّد النبي محمد ﷺ قمة الهدوء الاستراتيجي والمشاركة البدنية والتوكل الصادق؛ فاستمع لمشورة صحابي فارسي، وكسر الصخور ونقل التراب بيده الشريفة وسط أصحابه، وبث الأمل ببشارات الفتوح الكبرى في قلب الحصار، وتضرع إلى الله بالدعاء الصادق عند موضع مسجد الفتح على سفح سلع.",
+          "وبرز سلمان الفارسي رضي الله عنه رمزاً لعالمية الإسلام، حين تنازعه المهاجرون والأنصار حباً وإكراماً فقال النبي ﷺ: 'سلمان منا أهل البيت' (رواه ابن هشام والحاكم). وأبدى علي بن أبي طالب رضي الله عنه شجاعة فائقة بقتله عمرو بن عبد ود. وأُصيب سعد بن معاذ رضي الله عنه سيد الأوس بسهم في أكحله أثناء الحصار، ثم توفي بعد حكمه في بني قريظة في خيمة بالمسجد النبوي، وثبت في صحيح البخاري أن عرش الرحمن اهتز لموته.",
+          "وأظهر نعيم بن مسعود رضي الله عنه كيف استطاع مؤمن واحد بحنكة استخبارية مشروعة في الحرب أن يفتت تحالف عشرة آلاف دون دماء. وأثبت حذيفة بن اليمان رضي الله عنه طاعة وثباتاً نادرين في تسلله الليلي إلى معسكر أبي سفيان. ومن النساء برزت صفية بنت عبد المطلب رضي الله عنها عمة النبي ﷺ بشجاعتها في حماية أطم النساء (فارع) من متسلل معادٍ. أما في صف الأحزاب، فقاد أبو سفيان قريشاً، وعيينة بن حصن غطفان، ودبّر حيي بن أخطب التحالف، وأقدم كعب بن أسد على نقض ميثاق بني قريظة."
+        ],
+        "hi": [
+          "पैग़ंबर मुहम्मद ﷺ ने इस युद्ध में सर्वोच्च रणनीतिक धैर्य, शारीरिक सहभागिता और अल्लाह पर पूर्ण भरोसे का आदर्श प्रस्तुत किया। उन्होंने एक फ़ारसी सहाबी के सैन्य सुझाव को सम्मानपूर्वक अपनाया, सामान्य श्रमिकों के साथ चट्टानें तोड़ीं और मिट्टी ढोई, दस हज़ार दुश्मनों के घेरे में भी भविष्य की विजयों की आशा जगाई और निरंतर दुआ करते रहे।",
+          "हज़रत सलमान फ़ारसी (रज़ि.) इस्लामी भाईचारे के प्रतीक बन गए; खुदाई के समय मुहाजिर और अंसार दोनों उन्हें अपना कहने लगे तो नबी ﷺ ने कहा, 'सलमान हमारे परिवार (अहलुल-बैत) में से हैं।' हज़रत अली इब्न अबी तालिब (रज़ि.) ने अम्र इब्न अब्द वुद्द को पराजित कर अद्वितीय वीरता दिखाई। औस क़बीले के सरदार साद इब्न मुआज़ (रज़ि.) घेराबंदी में बाँह की नस में तीर लगने से घायल हुए और बाद में मस्जिद-ए-नबवी के तंबू में शहीद हुए; सहीह अल-बुखारी के अनुसार उनकी मृत्यु पर अल्लाह का अर्श हिल उठा।",
+          "नुऐम इब्न मसऊद (रज़ि.) ने सिद्ध किया कि एक बुद्धिमान व्यक्ति युद्धकालीन रणनीति से बिना रक्तपात के विशाल गठबंधन को तोड़ सकता है। हुज़ैफ़ा इब्न अल-यमान (रज़ि.) ने ठंडी रात में शत्रु शिविर में जाकर अद्भुत आज्ञाकारिता दिखाई। महिलाओं में नबी ﷺ की बुआ हज़रत सफ़िय्या बिन्त अब्दुल मुत्तलिब (रज़ि.) ने महिलाओं के क़िले की जासूसी करने वाले घुसपैठिये को साहस से निष्क्रिय किया। विपक्षी पक्ष में अबू सुफ़यान क़ुरैश के, उयैना इब्न हिस्न ग़तफ़ान के, हुयैय इब्न अख़तब गठबंधन के सूत्रधार, और काब इब्न असद बनू क़ुरैज़ा की संधि तोड़ने के मुख्य कर्ता थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Virtues of Sa'd ibn Mu'adh (Hadith 3803) and Kitab al-Maghazi on Banu Qurayzah",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3803"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Accounts of Salman al-Farsi, Ali ibn Abi Talib, Nu'aym ibn Mas'ud, and Safiyyah bint Abd al-Muttalib",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Geographic Context of the Trench",
+        "ur": "مقامات اور خندق کا جغرافیائی پس منظر",
+        "ar": "الأماكن والسياق الجغرافي للخندق",
+        "hi": "स्थान और खंदक़ की भौगोलिक पृष्ठभूमि"
+      },
+      "paragraphs": {
+        "en": [
+          "The Battle of the Trench cannot be fully appreciated without understanding the unique natural fortress formed by Madinah's volcanic geology. To the east lies Harrah Waqim (al-Harrah ash-Sharqiyyah) and to the west lies Harrah al-Wabarah (al-Harrah al-Gharbiyyah)—vast expanses of razor-sharp black basalt boulders that maimed horses' hooves and shattered organized infantry formations. To the south stretched dense groves of date palms intertwined with mud-brick walls and watchtowers, leaving only a wide northern corridor between the western lava ridge near Masjid al-Qiblatayn / Ruma and the eastern lava ridge toward Shaykhayn.",
+          "Across this northern corridor—estimated by historical geographers at roughly five to five-and-a-half kilometers long—the Companions dug a trench wide enough to defeat a charging horse's leap and deep enough to prevent easy scaling. Mount Sal', a prominent rocky hill inside the defensive perimeter on the northwest side of Madinah, served as the Prophet's ﷺ command post. Today, the cluster of historic mosques known as al-Masajid as-Sab'ah (the Seven Mosques), led by Masjid al-Fath on the slope of Mount Sal', commemorates the positions where the Prophet ﷺ prayed for victory and where Companions such as Abu Bakr, Umar, Ali, Salman, and Fatimah (RA) held watch.",
+          "Further south-east lay the fortified agricultural settlements of Banu Qurayzah, separated from the women's residential quarter by only a short distance—which explains why their wartime defection caused such immediate panic inside Madinah."
+        ],
+        "ur": [
+          "غزوہ خندق کی عسکری حکمت کو مدینہ منورہ کے قدرتی جغرافیے کو سمجھے بغیر پوری طرح نہیں سمجھا جا سکتا۔ مدینہ کے مشرق میں حرہ واقم (الحرۃ الشرقیہ) اور مغرب میں حرہ الوبرہ (الحرۃ الغربیہ) واقع ہیں—یہ سیاہ آتش فشانی پتھروں کے وسیع ناہموار میدان تھے جن میں گھوڑوں کے سم زخمی ہو جاتے اور منظم فوج کی پیش قدمی ممکن نہ رہتی۔ جنوب میں کھجوروں کے گھنے باغات اور کچی دیواریں تھیں، چنانچہ دشمن کے حملے کے لیے صرف شمالی راہداری کھلی تھی جو مغرب میں رُومہ/مسجد قبلتین کی سمت سے مشرق میں شیخین کے کنارے تک پھیلی ہوئی تھی۔",
+          "تاریخی جغرافیہ دانوں کے مطابق تقریباً پانچ سے ساڑھے پانچ کلومیٹر طویل اس شمالی راہداری پر صحابہؓ نے اتنی چوڑی اور گہری خندق کھودی کہ تیز رفتار گھوڑا اسے پھلانگ نہ سکے اور پیدل سپاہی آسانی سے چڑھ نہ پائے۔ مدینہ کے شمال مغرب میں دفاعی حصار کے اندر واقع جبلِ سلع نبی اکرم ﷺ کی قیادت کا مرکز بنا۔ آج جبلِ سلع کے دامن میں موجود مساجدِ سبعہ—جن میں مسجد الفتح سرِ فہرست ہے—ان مقامات کی یادگار ہیں جہاں نبی اکرم ﷺ نے فتح کی دعائیں مانگیں اور اکابر صحابہؓ نے پہرہ دیا۔",
+          "شہر کے جنوب مشرق میں بنو قریظہ کے قلعہ بند محلات اور باغات واقع تھے جو مسلمانوں کی خواتین اور بچوں کے قلعوں سے بہت کم فاصلے پر تھے—یہی وجہ تھی کہ عین محاصرے کے دوران ان کی عہد شکنی نے مدینہ کے اندر شدید اضطراب پیدا کر دیا۔"
+        ],
+        "ar": [
+          "لا يُفهم عمق التخطيط العسكري في غزوة الخندق إلا بإدراك الطبيعة الجغرافية الفريدة للمدينة المنورة؛ إذ تحيط بها من الشرق حرة واقم ومن الغرب حرة الوبرة، وهما مساحتان واسعتان من الصخور البركانية السوداء الحادة التي تمنع حركة الخيالة وتفكك تشكيلات الجيوش. كما تحميها من الجنوب بساتين النخيل الكثيفة والآطام المتلاصقة، فلم يبق سوى الممر الشمالي المفتوح بين الحرتين.",
+          "وعلى امتداد هذا الممر الشمالي—الذي قدّر الجغرافيون التاريخيون طوله بنحو خمسة كيلومترات إلى خمسة ونصف—حفر الصحابة خندقاً بعرض يعجز الخيل عن الوثب فوقه وبعمق يصعب تسلقه. وشكل جبل سلع داخل النطاق الدفاعي مقر قيادة النبي ﷺ وموضع تضرعه إلى الله. وتقف اليوم مجموعة المساجد السبعة وعلى رأسها مسجد الفتح عند سفح سلع تذكاراً لتلك المواضع التاريخية التي شهدت دعاء النبي ﷺ ورباط أصحابه.",
+          "أما حصون بني قريظة فكانت تقع في الجنوب الشرقي على مسافة قريبة من آطام النساء والأطفال، وهو ما يفسر شدة الهلع والخطر الذي أحدثه نقضهم للعهد في قلب الحصار."
+        ],
+        "hi": [
+          "खंदक़ के युद्ध की सैन्य सूझबूझ को मदीना के अद्वितीय प्राकृतिक भूगोल को समझे बिना पूरी तरह नहीं समझा जा सकता। मदीना के पूर्व में हर्रा वाक़िम और पश्चिम में हर्रा अल-वबरा स्थित हैं—काले ज्वालामुखीय पत्थरों के विशाल ऊबड़-खाबड़ क्षेत्र जहाँ घुड़सवार सेना आगे नहीं बढ़ सकती थी। दक्षिण में खजूर के घने बाग़ और दीवारें थीं। इसलिए आक्रमण के लिए केवल उत्तरी गलियारा ही खुला था।",
+          "ऐतिहासिक भूगोलवेत्ताओं के अनुसार लगभग पाँच से साढ़े पाँच किलोमीटर लंबे इस उत्तरी गलियारे में सहाबा ने इतनी चौड़ी और गहरी खाई खोदी कि तेज़ घोड़ा उसे लाँघ न सके। रक्षा घेरे के भीतर स्थित जबल-ए-सलअ पहाड़ी नबी ﷺ का कमान केंद्र बनी। आज जबल-ए-सलअ की ढलान पर स्थित मस्जिद अल-फ़तह और सात मस्जिदें (मसाजिद-ए-सबआ) उन स्थानों की स्मृति हैं जहाँ नबी ﷺ ने विजय की दुआ माँगी और प्रमुख सहाबा ने पहरा दिया।",
+          "दक्षिण-पूर्व में बनू क़ुरैज़ा की क़िलेबंद बस्तियाँ स्थित थीं, जो मुस्लिम महिलाओं और बच्चों के सुरक्षित घरों से बहुत कम दूरी पर थीं—यही कारण था कि युद्ध के बीच उनकी संधि-भंग ने मदीना में अत्यंत गंभीर संकट खड़ा कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Topographical description of Madinah's lava fields, Mount Sal', and the northern trench line",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Section on Ghazwat al-Ahzab and the geography of the defensive camp at Mount Sal'",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah al-Ahzab (33:9–25)",
+        "ur": "قرآنی شواہد: سورۃ الاحزاب (۳۳: ۹–۲۵)",
+        "ar": "الأدلة القرآنية: سورة الأحزاب (٣٣: ٩-٢٥)",
+        "hi": "क़ुरआनी प्रमाण: सूरह अल-अहज़ाब (33:9–25)"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran immortalizes the entire spiritual, psychological, and military drama of the Battle of the Trench in Surah al-Ahzab (verses 9 to 25). Opening with a direct reminder of divine favor, Allah reminds the believers that when overwhelming armies marched against them from above (the eastern Najd side) and from below (the western Makkah side), He sent against the besiegers a violent wind and unseen armies of angels.",
+          "Remarkably, the Surah places a diagnostic mirror before human psychology under extreme pressure. It contrasts two camps inside Madinah: the hypocrites (Munafiqun), who declared that Allah and His Messenger had promised nothing but delusion and begged to retreat to their supposedly exposed homes (33:12–13), and the sincere believers, who looked upon the ten-thousand-strong confederation and declared, 'This is what Allah and His Messenger promised us, and Allah and His Messenger have spoken the truth—and it only increased them in faith and submission' (33:22).",
+          "It is also right in the middle of this Surah (33:21) that the Quran proclaims the universal status of the Prophet ﷺ as the supreme role model (Uswatun Hasanah)—showing that his example is most luminous precisely under intense hardship, hunger, fear, and betrayal. Finally, verse 25 summarizes the bloodless triumph: Allah repelled those who disbelieved in their rage, having gained no good, and Allah was sufficient for the believers in battle."
+        ],
+        "ur": [
+          "قرآن مجید نے غزوہ خندق کی پوری روحانی، نفسیاتی اور عسکری تصویر سورۃ الاحزاب (آیات ۹ تا ۲۵) میں محفوظ فرما دی ہے۔ آغاز میں اللہ تعالیٰ اہلِ ایمان کو اپنا عظیم احسان یاد دلاتا ہے کہ جب لشکر تم پر اوپر (مشرق/نجد) اور نیچے (مغرب/مکہ) دونوں اطراف سے چڑھ آئے تو اللہ نے ان پر تیز آندھی اور ایسے غیبی لشکر (فرشتے) بھیجے جنہیں تم نے نہیں دیکھا۔",
+          "یہ آیات شدید بحران کے وقت انسانی نفسیات کا گہرا تجزیہ پیش کرتی ہیں۔ ایک طرف منافقین تھے جنہوں نے کہا کہ اللہ اور اس کے رسول نے ہم سے محض دھوکے کا وعدہ کیا تھا، اور اپنے گھروں کے غیر محفوظ ہونے کا بہانہ بنا کر میدان چھوڑنا چاہا (۳۳: ۱۲–۱۳)۔ دوسری طرف سچے مومن تھے جنہوں نے دس ہزار کے لشکر کو دیکھ کر پکار اٹھے: 'یہ وہی ہے جس کا اللہ اور اس کے رسول نے ہم سے وعدہ کیا تھا، اور اللہ اور اس کے رسول نے سچ فرمایا'، اور اس آزمائش نے ان کے ایمان اور اطاعت میں مزید اضافہ کر دیا (۳۳: ۲۲)۔",
+          "یہ بات خاص طور پر قابلِ غور ہے کہ رسول اللہ ﷺ کو پوری انسانیت کے لیے 'اسوۂ حسنہ' (بہترین نمونہ، ۳۳: ۲۱) قرار دینے والی عظیم آیت عین غزوہ احزاب کے سیاق میں نازل ہوئی، جو بتاتی ہے کہ آپ ﷺ کا اسوہ سب سے زیادہ کٹھن آزمائشوں، بھوک، خوف اور غداری کے لمحات میں چمکتا ہے۔ آخر میں آیت ۲۵ نے فتح کا خلاصہ بیان کیا کہ اللہ نے کافروں کو ان کے غصے سمیت ناکام لوٹا دیا اور جنگ میں اہلِ ایمان کے لیے اللہ ہی کافی ہو گیا۔"
+        ],
+        "ar": [
+          "خلّد القرآن الكريم المشهد الروحي والنفسي والعسكري الكامل لغزوة الخندق في سورة الأحزاب (الآيات ٩-٢٥). فتستهل الآيات بتذكير المؤمنين بنعمة الله عليهم إذ جاءتهم الجنود من فوقهم ومن أسفل منهم، فأرسل الله عليهم ريحاً وجنوداً لم يروها.",
+          "وتضع السورة مرآة دقيقة تكشف معادن النفوس تحت وطأة الشدة القصوى؛ فتعرض موقف المنافقين الذين قالوا ما وعدنا الله ورسوله إلا غروراً واستأذنوا بالرجوع بحجة أن بيوتهم عورة (٣٣: ١٢-١٣)، وتقابلهم بموقف المؤمنين الصادقين الذين لما رأوا الأحزاب قالوا: {هَذَا مَا وَعَدَنَا اللَّهُ وَرَسُولُهُ وَصَدَقَ اللَّهُ وَرَسُولُهُ وَمَا زَادَهُمْ إِلَّا إِيمَانًا وَتَسْلِيمًا} (٣٣: ٢٢).",
+          "ومن ألطف الدلالات أن آية الأسوة الحسنة {لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ} (٣٣: ٢١) نزلت في قلب سياق غزوة الأحزاب، لتؤكد أن الاقتداء به ﷺ يبلغ ذروته في ساعات الخوف والجوع والشدة. ثم تختم الآية ٢٥ المشهد برد الذين كفروا بغيظهم لم ينالوا خيراً وكفاية الله للمؤمنين القتال."
+        ],
+        "hi": [
+          "पवित्र क़ुरआन ने गज़वा-ए-खंदक़ के संपूर्ण आध्यात्मिक, मानसिक और सैन्य दृश्य को सूरह अल-अहज़ाब (आयत 9 से 25) में अमर कर दिया है। प्रारंभ में अल्लाह ईमान वालों को अपना उपकार याद दिलाता है कि जब सेनाएँ ऊपर (पूर्व) और नीचे (पश्चिम) से चढ़ आईं, तो उसने उन पर प्रचंड आँधी और अदृश्य सेनाएँ (फ़रिश्ते) भेजीं।",
+          "यह सूरह कठिन संकट के समय मानव मनोविज्ञान का अद्भुत विश्लेषण प्रस्तुत करती है। एक ओर मुनाफ़िक़ (कपटी) थे जिन्होंने कहा कि अल्लाह और उसके रसूल ने हमसे केवल धोखे का वादा किया था और अपने घरों के असुरक्षित होने का बहाना बनाकर लौटने की अनुमति माँगने लगे (33:12–13)। दूसरी ओर सच्चे विश्वासियों ने जब विशाल गठबंधन को देखा तो कहा, 'यह वही है जिसका अल्लाह और उसके रसूल ने हमसे वादा किया था, और अल्लाह व उसके रसूल ने सच कहा'—और इस परीक्षा ने उनके ईमान व समर्पण को और बढ़ा दिया (33:22)।",
+          "यह अत्यंत महत्वपूर्ण है कि नबी ﷺ को संपूर्ण मानवता के लिए 'उसवा-ए-हसना' (उत्तम आदर्श, 33:21) घोषित करने वाली आयत ठीक गज़वा-ए-अहज़ाब के प्रसंग में अवतरित हुई। अंत में आयत 25 बताती है कि अल्लाह ने विरोधियों को उनके क्रोध सहित विफल लौटा दिया और युद्ध में ईमान वालों के लिए अल्लाह ही पर्याप्त रहा।"
+        ]
+      },
+      "arabicQuote": "يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ إِذْ جَاءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا ۚ وَكَانَ اللَّهُ بِمَا تَعْمَلُونَ بَصِيرًا ۝ ... وَرَدَّ اللَّهُ الَّذِينَ كَفَرُوا بِغَيْظِهِمْ لَمْ يَنَالُوا خَيْرًا ۚ وَكَفَى اللَّهُ الْمُؤْمِنِينَ الْقِتَالَ",
+      "quoteTranslation": {
+        "en": "O you who have believed, remember the favor of Allah upon you when armies came to you and We sent upon them a wind and armies you did not see. And ever is Allah, of what you do, Seeing... And Allah repelled those who disbelieved, in their rage, not having obtained any good. And sufficient was Allah for the believers in battle. (Surah al-Ahzab 33:9, 25)",
+        "ur": "اے ایمان والو! اللہ کا وہ احسان یاد کرو جو تم پر ہوا جب تم پر لشکر چڑھ آئے تو ہم نے ان پر آندھی اور ایسے لشکر بھیجے جنہیں تم نے نہیں دیکھا، اور اللہ تمہارے اعمال کو دیکھنے والا ہے... اور اللہ نے کافروں کو ان کے غیظ و غضب سمیت پلٹا دیا، وہ کوئی بھلائی حاصل نہ کر سکے، اور اللہ جنگ میں مومنوں کے لیے کافی ہو گیا۔ (سورۃ الاحزاب ۳۳: ۹، ۲۵)",
+        "ar": "تذكير للمؤمنين بنعمة الله في غزوة الأحزاب حين أرسل على الجيوش المتحالفة ريحاً وجنوداً من الملائكة لم يروها، فردّ الله الكافرين بغيظهم خائبين وكفى المؤمنين القتال. (سورة الأحزاب ٣٣: ٩، ٢٥)",
+        "hi": "ऐ ईमान वालो! अल्लाह के उस उपकार को याद करो जब तुम पर सेनाएँ चढ़ आईं, तो हमने उन पर आँधी और ऐसी सेनाएँ भेजीं जिन्हें तुमने नहीं देखा... और अल्लाह ने इनकार करने वालों को उनके क्रोध के साथ वापस लौटा दिया, वे कोई भलाई न पा सके, और युद्ध में ईमान वालों के लिए अल्लाह ही पर्याप्त रहा। (सूरह अल-अहज़ाब 33:9, 25)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Ahzab",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Ahzab (33:9–25), complete Quranic account of the Battle of the Confederates",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/33/9-25"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence from Sahih al-Bukhari and Sahih Muslim",
+        "ur": "صحیح بخاری اور صحیح مسلم سے مستند احادیث",
+        "ar": "الأدلة الحديثية الصحيحة من البخاري ومسلم",
+        "hi": "सहीह अल-बुखारी और सहीह मुस्लिम से प्रामाणिक हदीसें"
+      },
+      "paragraphs": {
+        "en": [
+          "The two most authentic collections of Hadith preserve vivid eyewitness testimonies from Companions who stood inside the trench. Al-Bara' ibn Azib (RA) narrated in Sahih al-Bukhari (4104, 4106) that he saw the Prophet ﷺ personally hauling earth from the trench until dust covered the skin of his abdomen, reciting verses of Abdullah ibn Rawahah (RA) in unison with the Companions: 'O Allah, were it not for You, we would not have been guided, nor given charity, nor prayed; so send tranquility down upon us and make our feet firm when we meet the enemy!'",
+          "In another famous Sahih al-Bukhari narration (4105, 4110), Ibn Abbas (RA) reported that the Prophet ﷺ said, 'I have been aided by the East Wind (as-Saba), while the people of Ad were destroyed by the West Wind (ad-Dabur).' Likewise, Abdullah ibn Abi Awfa (RA) transmitted the exact supplication the Prophet ﷺ offered against the confederates (Sahih al-Bukhari 4115): 'O Allah, Revealer of the Book, Swift in reckoning, defeat the confederates! O Allah, defeat them and shake them!'",
+          "Crucially, after the coalition retreated, Sulayman ibn Surad (RA) narrated in Sahih al-Bukhari (4109, 4110) the Prophet's ﷺ strategic assessment that defined the remainder of the Madinan era: 'Now we shall march against them, and they shall no longer march against us; we shall go out to them.' Indeed, Quraysh never mounted another offensive expedition against Madinah."
+        ],
+        "ur": [
+          "صحیح بخاری اور صحیح مسلم میں ان صحابہ کرامؓ کی چشم دید شہادتیں محفوظ ہیں جنہوں نے خود خندق کھودی۔ حضرت براء بن عازبؓ صحیح بخاری (۴۱۰۴، ۴۱۰۶) میں بیان کرتے ہیں کہ انہوں نے نبی اکرم ﷺ کو خود خندق کی مٹی ڈھوتے دیکھا یہاں تک کہ آپ ﷺ کے شکم مبارک کی جلد مٹی سے چھپ گئی، اور آپ ﷺ حضرت عبداللہ بن رواحہؓ کے اشعار صحابہؓ کے ساتھ مل کر بلند آواز سے پڑھ رہے تھے: 'اے اللہ! اگر تو نہ ہوتا تو ہم ہدایت نہ پاتے، نہ صدقہ دیتے اور نہ نماز پڑھتے؛ پس ہم پر سکینت نازل فرما اور دشمن سے مقابلے کے وقت ہمارے قدم جما دے!'",
+          "صحیح بخاری (۴۱۰۵، ۴۱۱۰) میں حضرت ابن عباسؓ سے مروی ہے کہ نبی اکرم ﷺ نے فرمایا: 'میری مدد صبا (مشرقی ہوا) کے ذریعے کی گئی، جبکہ قومِ عاد کو دبور (مغربی ہوا) سے ہلاک کیا گیا تھا۔' اسی طرح حضرت عبداللہ بن ابی اوفیؓ (صحیح بخاری ۴۱۱۵) نے احزاب کے خلاف آپ ﷺ کی مسنون دعا نقل کی: 'اے اللہ! کتاب نازل فرمانے والے، جلد حساب لینے والے! ان اتحادی لشکروں کو شکست دے؛ اے اللہ انہیں شکست دے اور انہیں جھنجھوڑ کر رکھ دے!'",
+          "سب سے اہم اسٹریٹجک اعلان جو حضرت سلیمان بن صردؓ نے صحیح بخاری (۴۱۰۹، ۴۱۱۰) میں نقل کیا وہ یہ ہے کہ احزاب کی پسپائی کے بعد نبی اکرم ﷺ نے فرمایا: 'اب ہم ان پر چڑھائی کریں گے اور وہ ہم پر حملہ آور نہیں ہو سکیں گے؛ ہم خود ان کی طرف پیش قدمی کریں گے۔' تاریخ گواہ ہے کہ اس کے بعد قریش دوبارہ کبھی مدینہ پر حملہ نہ کر سکے۔"
+        ],
+        "ar": [
+          "تحفظ الصحيحان شهادات حية لصحابة شاركوا بأيديهم في حفر الخندق؛ فيروي البراء بن عازب رضي الله عنه في صحيح البخاري (٤١٠٤، ٤١٠٦) أنه رأى النبي ﷺ ينقل من تراب الخندق حتى وارى التراب جلدة بطنه، وهو يرتجز مع الصحابة بكلمات عبد الله بن رواحة: 'اللهم لولا أنت ما اهتدينا، ولا تصدقنا ولا صلينا، فأنزلن سكينة علينا، وثبت الأقدام إن لاقينا'.",
+          "وفي صحيح البخاري (٤١٠٥، ٤١١٠) عن ابن عباس رضي الله عنهما أن النبي ﷺ قال: 'نُصرتُ بالصَّبا، وأُهلكت عادٌ بالدَّبور'. كما نقل عبد الله بن أبي أوفى رضي الله عنه في صحيح البخاري (٤١١٥) دعاء النبي ﷺ على الأحزاب: 'اللهم منزل الكتاب، سريع الحساب، اهزم الأحزاب، اللهم اهزمهم وزلزلهم'.",
+          "وبعد انصراف الأحزاب، وثّق سليمان بن صرد رضي الله عنه في صحيح البخاري (٤١٠٩، ٤١١٠) القراءة الاستراتيجية النبوية التي رسمت ملامح المرحلة التالية: 'الآن نغزوهم ولا يغزوننا، نحن نسير إليهم'. وبالفعل لم تستطع قريش بعدها أن تجهز جيشاً لغزو المدينة أبداً."
+        ],
+        "hi": [
+          "सहीह अल-बुखारी और सहीह मुस्लिम में उन सहाबा के प्रत्यक्ष प्रमाण दर्ज हैं जो स्वयं खंदक़ में मौजूद थे। हज़रत बरा इब्न आज़िब (रज़ि.) सहीह अल-बुखारी (4104, 4106) में बताते हैं कि उन्होंने नबी ﷺ को स्वयं खंदक़ की मिट्टी ढोते देखा जिससे उनके पेट पर धूल जम गई थी, और वे सहाबा के साथ मिलकर अब्दुल्लाह इब्न रवाहा की पंक्तियाँ पढ़ रहे थे: 'ऐ अल्लाह! यदि तू न होता तो हम मार्गदर्शन न पाते, न दान देते और न नमाज़ पढ़ते; अतः हम पर शांति उतार और सामना होने पर हमारे क़दम जमा दे!'",
+          "सहीह अल-बुखारी (4105, 4110) में इब्न अब्बास (रज़ि.) से वर्णित है कि नबी ﷺ ने कहा, 'मेरी सहायता पूर्वी हवा (सबा) से की गई, जबकि आद की क़ौम पश्चिमी हवा (दबूर) से नष्ट हुई।' इसी प्रकार अब्दुल्लाह इब्न अबी औफ़ा (रज़ि.) ने सहीह अल-बुखारी (4115) में नबी ﷺ की दुआ दर्ज की: 'ऐ अल्लाह! किताब उतारने वाले, शीघ्र हिसाब लेने वाले! इन गठबंधन सेनाओं को पराजित कर; ऐ अल्लाह इन्हें हरा दे और इन्हें हिला दे!'",
+          "गठबंधन के लौटने के बाद सुलेमान इब्न सुरद (रज़ि.) ने सहीह अल-बुखारी (4109, 4110) में नबी ﷺ का ऐतिहासिक रणनीतिक कथन दर्ज किया: 'अब हम उन पर चढ़ाई करेंगे और वे हम पर आक्रमण नहीं कर सकेंगे।' इतिहास साक्षी है कि इसके बाद क़ुरैश फिर कभी मदीना पर हमला नहीं कर सके।"
+        ]
+      },
+      "arabicQuote": "اللَّهُمَّ مُنْزِلَ الكِتَابِ، سَرِيعَ الحِسَابِ، اهْزِمِ الأَحْزَابَ، اللَّهُمَّ اهْزِمْهُمْ وَزَلْزِلْهُمْ",
+      "quoteTranslation": {
+        "en": "O Allah, Revealer of the Book, Swift in reckoning, defeat the confederates! O Allah, defeat them and shake them! (Sahih al-Bukhari 4115)",
+        "ur": "اے اللہ! کتاب نازل فرمانے والے، جلد حساب لینے والے، ان لشکروں کو شکست دے، اے اللہ انہیں شکست دے اور انہیں جھنجھوڑ دے! (صحیح بخاری ۴۱۱۵)",
+        "ar": "دعاء النبي ﷺ على الأحزاب يوم الخندق في صحيح البخاري (٤١١٥).",
+        "hi": "ऐ अल्लाह! किताब उतारने वाले, शीघ्र हिसाब लेने वाले, इन गठबंधन सेनाओं को पराजित कर; ऐ अल्लाह इन्हें हरा दे और इन्हें हिला दे! (सहीह अल-बुखारी 4115)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi, Hadiths 4104, 4106, 4109, 4110, 4115 (trench labor, East Wind, supplication, strategic turning point)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4115"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Jihad and Expeditions, Hadith 1742 (supplication against the confederates) and Hadith 1788 (Hudhayfah's reconnaissance)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1742"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Detailed Scholarly Explanations: Combining Effort, Ethics, and Reliance on Allah",
+        "ur": "علما کی تفصیلی تشریحات: تدبیر، اخلاق اور توکل کا حسین امتزاج",
+        "ar": "الشروح العلمية المفصلة: الجمع بين الأخذ بالأسباب والأخلاق والتوكل",
+        "hi": "विद्वानों की विस्तृत व्याख्या: प्रयास, नैतिकता और तवक्कुल का संगम"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical jurists and Seerah commentators such as Imam Ibn al-Qayyim in Zad al-Ma'ad and Imam Ibn Kathir in his Tafsir of Surah al-Ahzab draw profound doctrinal and legal principles from Ghazwat al-Khandaq. First, the Prophet's ﷺ acceptance of Salman al-Farsi's Persian engineering tactic establishes a foundational rule of Islamic governance and civilization: beneficial knowledge, administrative innovation, and defensive technology are to be welcomed regardless of cultural or geographic origin so long as they violate no divine principle.",
+          "Second, Ibn al-Qayyim highlights the incident in which the Prophet ﷺ briefly considered offering Ghatafan one-third of Madinah's date harvest to peel them away from the siege—solely out of compassion to relieve the suffering of the Ansar—before consulting Sa'd ibn Mu'adh (RA) and Sa'd ibn Ubadah (RA). When the Ansar chiefs asked whether this was divine revelation or a merciful strategic proposal, and upon hearing it was the latter declared they would never yield out of humiliation after Allah had honored them with Islam, the Prophet ﷺ tore up the draft and praised their resolve. Scholars deduce from this both the binding dignity of genuine consultation (Shura) and the distinction between Prophetic revelation (Wahy) and consultative tactical judgment.",
+          "Third, commentators examine the legal ethics of Nu'aym ibn Mas'ud's (RA) wartime ruse alongside the Prophetic maxim 'War is strategy/deception' (al-Harbu khud'ah, Sahih al-Bukhari 3030). Jurists carefully note that this applies strictly to lawful military intelligence in active combat to avert massacre—never to breaking signed treaties, harming non-combatants, or lying in ordinary civic or commercial life. Indeed, the Prophet ﷺ refused to violate a single clause of his pact with Banu Qurayzah until they themselves formally repudiated it in the middle of an existential siege."
+        ],
+        "ur": [
+          "ائمہ سیرت و فقہ—مثلاً امام ابن القیم (زاد المعاد) اور حافظ ابن کثیر (تفسیر سورۃ الاحزاب)—نے غزوہ خندق سے گہرے علمی اور شرعی اصول مستنبط کیے ہیں۔ اولاً، حضرت سلمان فارسیؓ کے عجمی عسکری مشورے کو قبول فرمانے سے اسلامی تہذیب و سیاست کا یہ بنیادی اصول ثابت ہوتا ہے کہ نفع بخش علم، انتظامی جدت اور دفاعی ٹیکنالوجی خواہ کسی بھی قوم یا جغرافیے سے آئے، اگر وہ شریعت کے منافی نہ ہو تو اسے کھلے دل سے اختیار کیا جانا چاہیے۔",
+          "ثانیاً، امام ابن القیم نے اس مشہور واقعے کی حکمت بیان کی ہے جب نبی اکرم ﷺ نے انصار کی تکلیف کم کرنے کے لیے غطفان کو مدینہ کے ایک تہائی پھل دے کر صلح کرنے کا مسودہ زیرِ غور لایا اور حضرت سعد بن معاذؓ و حضرت سعد بن عبادہؓ سے مشورہ کیا۔ جب انہوں نے پوچھا کہ آیا یہ وحی الٰہی ہے یا آپ کی شفقت بھری تدبیر، اور تدبیر سن کر عرض کیا کہ اسلام کی عزت کے بعد ہم ذلت کی شرط پر صلح نہیں کریں گے، تو آپ ﷺ نے مسودہ پھاڑ دیا اور ان کے عزم کی تحسین فرمائی۔ علما اس سے حقیقی شوریٰ کی وقعت اور وحیِ الٰہی و اجتہادی تدبیر کے فرق کو واضح کرتے ہیں۔",
+          "ثالثاً، فقہا نے حضرت نعیم بن مسعودؓ کی حربی تدبیر کو حدیثِ نبوی 'الحرب خدعۃ' (جنگ تدبیر و حکمت عملی کا نام ہے، صحیح بخاری ۳۰۳۰) کے تناظر میں پرکھا ہے۔ علما واضح کرتے ہیں کہ یہ اصول صرف باقاعدہ جنگ میں خونریزی روکنے کے لیے حربی تدبیر تک محدود ہے، اس کا مطلب ہرگز معاہدوں کی خلاف ورزی، غیر محاربین کو نقصان پہنچانا یا عام زندگی میں جھوٹ بولنا نہیں۔ خود نبی اکرم ﷺ نے بنو قریظہ کے ساتھ معاہدے کی ایک شق بھی نہیں توڑی جب تک انہوں نے محاصرے کے دوران خود عہد شکنی کا اعلان نہ کیا۔"
+        ],
+        "ar": [
+          "استنبط كبار الفقهاء وعلماء السيرة—مثل ابن القيم في زاد المعاد وابن كثير في تفسير سورة الأحزاب—أصولاً شرعية وحضارية عميقة من غزوة الخندق. أولها أن قبول النبي ﷺ لخطة سلمان الفارسي الهندسية يؤسس قاعدة راسخة بأن الحكمة النافعة والابتكار الإداري والتقنيات الدفاعية تُقبل من أي ثقافة ما لم تخالف الشرع.",
+          "ثانياً، يبرز ابن القيم واقعة استشارة النبي ﷺ لسعد بن معاذ وسعد بن عبادة رضي الله عنهما حين فكر في مصالحة غطفان على ثلث ثمار المدينة تخفيفاً عن الأنصار؛ فلما سألاه هل هو وحي أم رأي رفقاً بهم، وأجابهما أنه رأي، رفضا إعطاء الدنية بعد أن أعزهم الله بالإسلام، فمحا النبي ﷺ الصحيفة وسُرّ بعزيمتهما. ويستدل العلماء بذلك على مكانة الشورى الحقيقية والتمييز الدقيق بين الوحي والتدبير الاجتهادي.",
+          "ثالثاً، يناقش الفقهاء خطة نعيم بن مسعود رضي الله عنه في ضوء الحديث الصحيح 'الحرب خدعة' (صحيح البخاري ٣٠٣٠)، مؤكدين أن هذا المبدأ مقصور على التدبير الحربي المشروع في ميدان القتال لحقن الدماء، ولا يجيز أبداً الغدر بالعهود أو الاعتداء على المدنيين أو الكذب في المعاملات اليومية؛ فقد التزم النبي ﷺ بعهده مع بني قريظة التزاماً كاملاً حتى نقضوه هم بأنفسهم أثناء الحصار."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम (ज़ाद अल-मआद) और इमाम इब्न कसीर जैसे विद्वानों ने गज़वा-ए-खंदक़ से गहन वैधानिक और सभ्यतागत सिद्धांत निकाले हैं। पहला यह कि हज़रत सलमान फ़ारसी के फ़ारसी सैन्य सुझाव को स्वीकार करना यह बुनियादी नियम स्थापित करता है कि उपयोगी ज्ञान, प्रशासनिक नवाचार और रक्षात्मक तकनीक किसी भी संस्कृति से आएँ, यदि वे नैतिक और ईश्वरीय सिद्धांतों के विरुद्ध न हों, तो उनका स्वागत किया जाना चाहिए।",
+          "दूसरा, इब्न अल-क़य्यिम उस प्रसंग को रेखांकित करते हैं जब नबी ﷺ ने अंसार की कठिनाई कम करने के लिए ग़तफ़ान को मदीना की एक-तिहाई उपज देकर समझौता करने पर विचार किया और साद इब्न मुआज़ व साद इब्न उबादा से परामर्श लिया। जब उन्होंने पूछा कि क्या यह ईश्वरीय आदेश (वह्य) है या केवल करुणापूर्ण रणनीतिक विचार, और विचार जानने पर स्वाभिमानपूर्वक इसे अस्वीकार किया, तो नबी ﷺ ने मसौदा फाड़ दिया और उनके संकल्प की प्रशंसा की। विद्वान इससे सच्चे परामर्श (शूरा) के सम्मान और वह्य व रणनीतिक विवेक के अंतर को स्पष्ट करते हैं।",
+          "तीसरा, न्यायविद् नुऐम इब्न मसऊद (रज़ि.) की युद्धकालीन युक्ति को सहीह अल-बुखारी (3030) की हदीस 'युद्ध रणनीति/कूटनीति है' के आलोक में समझते हैं। वे स्पष्ट करते हैं कि यह नियम केवल सक्रिय युद्ध में रक्तपात रोकने की वैध सैन्य रणनीति तक सीमित है—इसका अर्थ कभी भी संधि तोड़ना, निर्दोषों को हानि पहुँचाना या सामान्य जीवन में झूठ बोलना नहीं है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Legal and educational lessons derived from Ghazwat al-Ahzab (Shura with the two Sa'ds and wartime ethics)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Fighting for the Cause of Allah (Kitab al-Jihad): Hadith 3030 ('War is strategy')",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3030"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "The evidentiary architecture for the Battle of the Confederates rests on three converging tiers of verified scholarship. Tier 1 comprises the Quranic narrative in Surah al-Ahzab (33:9–27) and the extensive eyewitness Hadith chapters in Sahih al-Bukhari (Kitab al-Maghazi, Bab Ghazwat al-Khandaq wa hiya al-Ahzab) and Sahih Muslim (Kitab al-Jihad wa's-Siyar), which authenticate the trench digging, Jabir's miraculous meal, the delayed Asr prayer, the East Wind, Hudhayfah's night mission, and the post-siege arbitration of Sa'd ibn Mu'adh (RA).",
+          "Tier 2 encompasses the foundational Maghazi and Seerah chronicles: Ibn Ishaq's transmission preserved in Sirat Ibn Hisham, al-Waqidi's detailed topographical record in Kitab al-Maghazi (consulted critically alongside stronger chains), Ibn Sa'd's at-Tabaqat al-Kubra, and at-Tabari's Tarikh. Tier 3 synthesizes and critically evaluates those chains through later masterworks: Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, Ibn Hajar al-Asqalani's Fath al-Bari commentary on Bukhari's Maghazi, and modern verified syntheses such as Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum and Shibli Nu'mani's Seerat-un-Nabi ﷺ."
+        ],
+        "ur": [
+          "غزوہ احزاب کی تاریخی و علمی بنیاد تین معتبر درجات کے مآخذ پر قائم ہے۔ درجہ اول میں سورۃ الاحزاب (۳۳: ۹–۲۷) کا قرآنی بیان اور صحیح بخاری (کتاب المغازی، باب غزوۃ الخندق وھی الاحزاب) و صحیح مسلم (کتاب الجہاد والسیر) کی چشم دید مرفوع و موقوف روایات شامل ہیں، جو خندق کی کھدائی، حضرت جابرؓ کے کھانے کی برکت، نمازِ عصر کی قضا، مشرقی آندھی، حضرت حذیفہؓ کی شبانہ مہم اور حضرت سعد بن معاذؓ کی ثالثی کو قطعی طور پر ثابت کرتی ہیں۔",
+          "درجہ دوم میں مغازی اور سیرت کی بنیادی کتب شامل ہیں: سیرت ابن ہشام (بروایت ابن اسحاق)، طبقاتِ ابن سعد، تاریخِ طبری، اور جغرافیائی تفصیلات کے لیے الواقدی کی المغازی (اسناد کی تنقید کے ساتھ)۔ درجہ سوم میں بعد کے محققین کی تنقیدی و جامع تصانیف آتی ہیں: حافظ ابن کثیر کی البدایہ والنہایہ، امام ابن القیم کی زاد المعاد، حافظ ابن حجر عسقلانی کی فتح الباری، اور دورِ جدید کی مستند کتب جیسے الرحیق المختوم (مبارکپوری) اور سیرت النبی ﷺ (شبلی نعمانی و سید سلیمان ندوی)۔"
+        ],
+        "ar": [
+          "تقوم البنية التوثيقية لغزوة الأحزاب على ثلاث طبقات متكاملة من المصادر. الطبقة الأولى هي النص القرآني في سورة الأحزاب (٣٣: ٩-٢٧) والأبواب الموسعة في صحيح البخاري (كتاب المغازي، باب غزوة الخندق وهي الأحزاب) وصحيح مسلم (كتاب الجهاد والسير)، وهي توثق حفر الخندق، وبركة طعام جابر، وشغلهم عن صلاة العصر، ونصرة الصبا، ومهمة حذيفة الليلية، وتحكيم سعد بن معاذ رضي الله عنه.",
+          "وتضم الطبقة الثانية مصادر المغازي والسيرة الأولى مثل سيرة ابن هشام عن ابن إسحاق، والطبقات الكبرى لابن سعد، وتاريخ الطبري. أما الطبقة الثالثة فتجمع بين النقد الإسنادي والتحليل الفقهي والتاريخي، ومن أبرزها البداية والنهاية لابن كثير، وزاد المعاد لابن القيم، وفتح الباري لابن حجر العسقلاني، والرحيق المختوم للمباركفوري."
+        ],
+        "hi": [
+          "गज़वा-ए-अहज़ाब का प्रमाणिक ढाँचा तीन स्तरों के विश्वसनीय स्रोतों पर टिका है। प्रथम स्तर में सूरह अल-अहज़ाब (33:9–25) का क़ुरआनी विवरण तथा सहीह अल-बुखारी (किताब अल-मग़ाज़ी) और सहीह मुस्लिम की प्रत्यक्षदर्शी हदीसें शामिल हैं, जो खंदक़ की खुदाई, जाबिर के भोजन की बरकत, पूर्वी आँधी, हुज़ैफ़ा के रात्रि अभियान और साद इब्न मुआज़ की मध्यस्थता को प्रामाणिक बनाती हैं।",
+          "द्वितीय स्तर में सीरत इब्न हिशाम, इब्न साद की अत-तबक़ात अल-कुबरा और अत-तबरी की तारीख़ जैसी प्रारंभिक ऐतिहासिक कृतियाँ आती हैं। तृतीय स्तर में इब्न कसीर की अल-बिदाया वल-निहाया, इब्न अल-क़य्यिम की ज़ाद अल-मआद, इब्न हजर की फ़तह अल-बारी और सफ़ीउर्रहमान मुबारकपुरी की अर-रहीक़ अल-मख़तूम जैसे विश्लेषणात्मक ग्रंथ शामिल हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Critical harmonization of Ibn Ishaq, Musa ibn Uqbah, and the Sahihayn on the Battle of the Trench",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Seerat-un-Nabi ﷺ (7 Volumes)",
+          "author": "Allama Shibli Nu'mani & Sayyid Sulaiman Nadvi",
+          "referenceDetail": "Volume 1: Detailed critical discussion of Ghazwat al-Ahzab and the Banu Qurayzah arbitration (print reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات",
+        "ar": "اختلافات المؤرخين والروايات التاريخية",
+        "hi": "ऐतिहासिक विवरणों के बीच विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "In keeping with rigorous Islamic historiography, scholars openly document three secondary variations regarding the Battle of the Trench without concealing disagreements. First is the exact year of the siege: the overwhelming majority of historians—including Ibn Ishaq, Urwah ibn az-Zubayr, az-Zuhri, Ibn Kathir, and Mubarakpuri—date the battle to Shawwal 5 AH (627 CE). However, a notable minority report traced through Musa ibn Uqbah and echoed by Imam Malik ibn Anas places it in Shawwal 4 AH. Imam Ibn Hajar in Fath al-Bari reconciles the discrepancy by noting how Ibn Umar (RA) was turned away at Uhud (3 AH) at age fourteen and permitted to fight at Khandaq at age fifteen—which fits 4 AH if counted by incomplete lunar years, or 5 AH if counted by full completed years.",
+          "Second, sources vary on the precise duration of the trench excavation (ranging from six days in some rapid-work estimates to nearly two weeks or twenty days in broader accounts) and on the duration of the siege itself: Ibn Sa'd reports fifteen days, Ibn Ishaq states 'nearly a month' (around twenty-odd nights), and some reports mention twenty-four to twenty-seven days. These differences reflect whether narrators counted from the enemy vanguard's first appearance or from the full encirclement until the final departure.",
+          "Third, regarding the aftermath of Banu Qurayzah, while the authentic core—their wartime treason, their choice of Sa'd ibn Mu'adh (RA) as arbitrator, and his verdict applying to adult combatants—is firmly established in Sahih al-Bukhari (4121) and Sahih Muslim (1768), historians report differing estimates of the exact number of male combatants executed (ranging across reports from roughly 400 to 600–700, with some unverified high figures reaching 800–900). Careful scholars distinguish the undisputed Sahih core from variable numerical estimates found only in non-Sahih historical chronicles."
+        ],
+        "ur": [
+          "مستند اسلامی تاریخ نگاری کے اصول کے تحت علما نے غزوہ خندق کے تین ذیلی نکات پر روایات کے اختلافات کو کھل کر بیان کیا ہے۔ پہلا اختلاف سنہ وقوع کے بارے میں ہے: جمہور مؤرخین—بشمول ابن اسحاق، عروہ بن زبیر، زہری، ابن کثیر اور مبارکپوری—اسے شوال ۵ ہجری (۶۲۷ء) میں قرار دیتے ہیں، جبکہ موسیٰ بن عقبہ اور امام مالکؒ سے ایک قول شوال ۴ ہجری کا بھی منقول ہے۔ حافظ ابن حجرؒ نے فتح الباری میں اس کی عمدہ تطبیق یوں کی ہے کہ حضرت عبداللہ بن عمرؓ کو احد (۳ ہجری) میں چودہ سال کی عمر میں واپس کیا گیا اور خندق میں پندرہ سال کی عمر میں اجازت ملی؛ قمری سال کے کسر کو شمار کرنے یا نہ کرنے سے ۴ یا ۵ ہجری کا فرق پیدا ہوا۔",
+          "دوسرا اختلاف خندق کی کھدائی کی مدت (چھ دن سے لے کر دو ہفتے یا بیس دن) اور خود محاصرے کی مدت کے بارے میں ہے: ابن سعد پندرہ دن، ابن اسحاق تقریباً ایک ماہ (بیس سے زائد راتیں)، اور بعض روایات چوبیس تا ستائیس دن بیان کرتی ہیں۔ یہ فرق اس اعتبار سے ہے کہ بعض راویوں نے دشمن کے ہراول دستے کی آمد سے گنتی کی اور بعض نے مکمل محاصرے سے۔",
+          "تیسرا اختلاف بنو قریظہ کے محاربین کی تعداد کے بارے میں ہے۔ صحیح بخاری (۴۱۲۱) اور صحیح مسلم (۱۷۶۸) سے یہ بنیادی حقیقت قطعی طور پر ثابت ہے کہ انہوں نے دورانِ جنگ عہد شکنی کی، خود اپنے حلیف حضرت سعد بن معاذؓ کو ثالث مانا، اور فیصلہ صرف بالغ جنگجوؤں پر نافذ ہوا؛ تاہم تاریخی کتب میں ان کی تعداد چار سو سے چھ سات سو (اور بعض غیر مصدقہ روایات میں آٹھ نو سو) تک مختلف بیان ہوئی ہے۔ محقق علما متفق علیہ صحیح روایات اور تاریخی کتب کے عددی تخمینوں میں واضح فرق رکھتے ہیں۔"
+        ],
+        "ar": [
+          "توثّق كتب السيرة وشروح الحديث بأمانة علمية ثلاثة اختلافات فرعية في تفاصيل غزوة الخندق. الأول حول سنة الغزوة: فالجمهور—ومنهم ابن إسحاق وعروة والزهري وابن كثير—على أنها كانت في شوال سنة ٥ هـ، بينما نُقل عن موسى بن عقبة والإمام مالك أنها في شوال سنة ٤ هـ. وجمع ابن حجر في فتح الباري بين القولين من خلال حديث ابن عمر رضي الله عنهما إذ عُرض يوم أحد (٣ هـ) وهو ابن أربع عشرة سنة ويوم الخندق وهو ابن خمس عشرة، فأرجع الخلاف إلى طريقة حساب السنين الكاملة أو الكسور.",
+          "والثاني يتعلق بمدة حفر الخندق (بين ستة أيام ونحو أسبوعين) ومدة الحصار؛ فقد ذكر ابن سعد خمسة عشر يوماً، وقال ابن إسحاق بضعاً وعشرين ليلة قريباً من شهر، وذكرت روايات أخرى أربعاً وعشرين إلى سبع وعشرين ليلة، وذلك تبعاً لنقطة بدء الحساب من قدوم الطلائع أو اكتمال الإطباق.",
+          "والثالث يخص تقدير عدد مقاتلي بني قريظة الذين نفذ فيهم حكم حليفهم سعد بن معاذ رضي الله عنه؛ فبينما يثبت أصل القصة ونقضهم العهد وتحكيم سعد بالصحيحين (البخاري ٤١٢١ ومسلم ١٧٦٨)، تختلف كتب التاريخ في العدد الدقيق للمقاتلين البالغين بين نحو ٤٠٠ إلى ٦٠٠ أو ٧٠٠، مع روايات تاريخية أعلى لم تثبت بأسانيد صحيحة، ويميز المحققون بدقة بين الثابت في الصحيحين وبين التقديرات العددية الظنية."
+        ],
+        "hi": [
+          "प्रामाणिक इस्लामी इतिहास-लेखन की परंपरा के अनुसार विद्वानों ने गज़वा-ए-खंदक़ से जुड़े तीन गौण मतभेदों को पारदर्शिता से दर्ज किया है। पहला मतभेद वर्ष को लेकर है: अधिकांश इतिहासकार (इब्न इसहाक़, इब्न कसीर, मुबारकपुरी) इसे शव्वाल 5 हिजरी (627 ई.) मानते हैं, जबकि मूसा इब्न उक़बा और इमाम मालिक से एक मत शव्वाल 4 हिजरी का भी मिलता है। इमाम इब्न हजर ने फ़तह अल-बारी में अब्दुल्लाह इब्न उमर (रज़ि.) की आयु (उहुद में 14 वर्ष और खंदक़ में 15 वर्ष) के आधार पर पूर्ण और अपूर्ण चंद्र वर्षों की गणना से इसका समन्वय किया है।",
+          "दूसरा मतभेद खंदक़ की खुदाई की अवधि (छह दिन से लगभग दो सप्ताह) और घेराबंदी की अवधि (इब्न साद के अनुसार पंद्रह दिन और इब्न इसहाक़ के अनुसार लगभग एक माह) को लेकर है, जो गणना के प्रारंभिक बिंदु के अंतर से उत्पन्न हुआ।",
+          "तीसरा अंतर बनू क़ुरैज़ा के दंडित वयस्क योद्धाओं की सटीक संख्या पर है। सहीह अल-बुखारी (4121) और सहीह मुस्लिम (1768) से युद्धकालीन विश्वासघात, साद इब्न मुआज़ (रज़ि.) की मध्यस्थता और केवल वयस्क लड़ाकों पर निर्णय का मूल तथ्य पूर्णतः सिद्ध है, किंतु ऐतिहासिक पुस्तकों में संख्या का अनुमान 400 से लेकर 600–700 (और कुछ अपुष्ट विवरणों में 800–900) तक भिन्न-भिन्न मिलता है। सजग विद्वान प्रामाणिक हदीस के मूल तथ्य और ऐतिहासिक संख्यात्मक अनुमानों के बीच स्पष्ट भेद करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4097 (Ibn Umar's age at Uhud and Khandaq) and Hadith 4121 (Arbitration of Sa'd ibn Mu'adh)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4097"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Chronological analysis of 4 AH vs. 5 AH and siege duration reports",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Strategic Impact Across Arabia",
+        "ur": "نتائج اور پورے جزیرۃ العرب پر اسٹریٹجک اثرات",
+        "ar": "النتائج والآثار الاستراتيجية في جزيرة العرب",
+        "hi": "परिणाम और संपूर्ण अरब प्रायद्वीप पर रणनीतिक प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Battle of the Confederates was a decisive strategic turning point despite minimal battlefield casualties—historical chronicles record only six Muslim martyrs and roughly three enemy dead during the siege itself. By mobilizing every major tribe they could rally and still failing to breach Madinah's defenses, Quraysh suffered an irreversible collapse of prestige and economic momentum across the Arabian Peninsula.",
+          "First, the strategic initiative shifted permanently from Makkah to Madinah, exactly as the Prophet ﷺ foretold ('Now we shall march against them, and they shall not march against us'). Within a single year, the Muslims would march peacefully to Hudaybiyyah, compelling Quraysh to recognize Madinah as an equal sovereign power in a formal treaty. Second, nomadic tribes across Najd and the Hijaz realized that Quraysh could no longer guarantee protection or dominate regional trade, opening the door for waves of delegations and diplomatic accords with Madinah.",
+          "Third, internally, Madinah emerged unified and secure: the threat of internal fifth-column sabotage during foreign invasion was permanently eliminated, hypocrites were spiritually unmasked by Surah al-Ahzab, and the Muhajirun and Ansar were forged into an unbreakable community through shared hunger, toil, and divine deliverance."
+        ],
+        "ur": [
+          "میدانی جانی نقصان انتہائی کم ہونے کے باوجود—تاریخی روایات کے مطابق محاصرے کے دوران محض چھ مسلمان شہید ہوئے اور دشمن کے تقریباً تین افراد مارے گئے—غزوہ خندق ایک فیصلہ کن اسٹریٹجک موڑ ثابت ہوا۔ قریش نے عرب کی تمام ممکنہ طاقتیں مجتمع کر لیں، پھر بھی مدینہ کے دفاع میں شگاف نہ ڈال سکے، جس سے پورے جزیرۃ العرب میں ان کی عسکری ہیبت اور تجارتی بالادستی ہمیشہ کے لیے ٹوٹ گئی۔",
+          "اولاً، عسکری و سیاسی پہل ہمیشہ کے لیے مکہ سے مدینہ منتقل ہو گئی، بالکل ویسے ہی جیسے نبی اکرم ﷺ نے پیش گوئی فرمائی تھی کہ اب ہم ان کی طرف بڑھیں گے اور وہ ہم پر حملہ آور نہ ہو سکیں گے۔ محض ایک سال کے اندر مسلمان حدیبیہ پہنچے اور قریش کو مدینہ کی اسلامی ریاست کو مساوی فریق تسلیم کر کے باقاعدہ معاہدہ کرنا پڑا۔ ثانیاً، نجد اور حجاز کے بدوی قبائل نے جان لیا کہ قریش اب علاقائی تحفظ یا تجارت کی ضمانت نہیں دے سکتے، جس سے مدینہ کے ساتھ سفارتی روابط اور وفود کا سلسلہ تیز ہوا۔",
+          "ثالثاً، اندرونی طور پر مدینہ مکمل طور پر متحد اور محفوظ ہو گیا؛ بیرونی حملے کے وقت اندرونی غداری کا خطرہ ختم ہوا، سورۃ الاحزاب کے ذریعے منافقین کے رویے بے نقاب ہوئے، اور مشترکہ بھوک، محنت اور نصرتِ الٰہی نے مہاجرین و انصار کو ایک ناقابلِ شکست وحدت میں ڈھال دیا۔"
+        ],
+        "ar": [
+          "مثّلت غزوة الأحزاب تحولاً استراتيجياً حاسماً رغم قلة الخسائر البشرية—إذ تذكر المصادر استشهاد ستة من المسلمين ومقتل نحو ثلاثة من المشركين خلال الحصار. فقد حشدت قريش أقصى ما تستطيع من قبائل العرب وعجزت عن اختراق المدينة، فانهارت هيبتها العسكرية ومكانتها الاقتصادية في الجزيرة العربية إلى غير رجعة.",
+          "أولاً، انتقلت المبادرة الاستراتيجية نهائياً من مكة إلى المدينة، تماماً كما بشّر النبي ﷺ بقوله: 'الآن نغزوهم ولا يغزوننا'. ولم تمضِ سنة واحدة حتى خرج المسلمون إلى الحديبية واضطرت قريش للاعتراف الرسمي بدولة المدينة في معاهدة صلح. ثانياً، أدركت قبائل نجد والحجاز أن قريشاً فقدت زعامتها، فبدأت تتقارب دبلوماسياً مع المدينة.",
+          "ثالثاً، خرجت الجبهة الداخلية للمدينة أكثر تماسكاً وأمناً؛ إذ زال خطر الطعن من الخلف أثناء الحروب الخارجية، وانكشفت أساليب المنافقين بآيات سورة الأحزاب، وازدادت لحمة المهاجرين والأنصار رسوخاً بعد اشتراكهم في الجوع والعمل الشاق والنصر الرباني."
+        ],
+        "hi": [
+          "युद्धक्षेत्र में अत्यंत कम जनहानि के बावजूद—ऐतिहासिक ग्रंथों में घेराबंदी के दौरान लगभग छह मुस्लिम शहीदों और शत्रु पक्ष के करीब तीन लोगों के मारे जाने का उल्लेख है—गज़वा-ए-खंदक़ एक निर्णायक रणनीतिक मोड़ सिद्ध हुआ। अरब की हर संभव शक्ति को जुटाकर भी मदीना की रक्षा न तोड़ पाने के कारण क़ुरैश की सैन्य प्रतिष्ठा और आर्थिक दबदबा हमेशा के लिए टूट गया।",
+          "पहला, रणनीतिक पहल स्थायी रूप से मक्का से मदीना के हाथ में आ गई, ठीक वैसे ही जैसे नबी ﷺ ने भविष्यवाणी की थी। एक ही वर्ष के भीतर मुसलमान हुदैबिया पहुँचे और क़ुरैश को मदीना को एक समान शक्ति के रूप में औपचारिक संधि में मान्यता देनी पड़ी। दूसरा, नजद और हिजाज़ के क़बीलों को समझ आ गया कि क़ुरैश अब क्षेत्रीय प्रभुत्व नहीं रख सकते, जिससे मदीना के साथ कूटनीतिक संबंधों का मार्ग खुला।",
+          "तीसरा, आंतरिक रूप से मदीना एकजुट और सुरक्षित हो गया; विदेशी आक्रमण के समय भीतर से विश्वासघात का ख़तरा समाप्त हुआ, सूरह अल-अहज़ाब से कपटियों की मानसिकता उजागर हुई और साझा संघर्ष व ईश्वरीय सहायता ने मुहाजिरों व अंसार को अटूट एकता में बाँध दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Strategic assessment of the collapse of Quraysh's offensive capacity after al-Ahzab",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Battle of the Trench",
+        "ur": "غزوہ خندق سے حاصل ہونے والے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من غزوة الخندق",
+        "hi": "गज़वा-ए-खंदक़ से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Servant Leadership Inspires Unshakeable Morale: The Prophet ﷺ did not supervise the trench from a comfortable canopy; he shared the exact hunger, dust, cold, and exhaustion of his followers. When leaders shoulder hardship alongside their people, morale survives even under ten-to-one odds.",
+          "2. Openness to Innovation and Inclusive Shura: Accepting the tactical insight of Salman al-Farsi (RA)—a former Persian seeker of truth—demonstrates that merit, wisdom, and creative problem-solving transcend ethnicity, lineage, and seniority in Islam.",
+          "3. Hope and Vision During Darkest Crisis: Striking the boulder in the trench while starving and besieged, the Prophet ﷺ projected confident hope of future civilizational openings. True faith neither denies present danger nor succumbs to despair; it prepares thoroughly while trusting completely in Allah's relief.",
+          "4. Strategic Intelligence Over Unnecessary Bloodshed: The Battle of the Trench proves that thoughtful defense, topography, diplomacy, and psychological resilience can neutralize an overwhelming aggressor while preserving human life."
+        ],
+        "ur": [
+          "۱۔ خادمانہ قیادت غیر متزلزل حوصلہ پیدا کرتی ہے: نبی اکرم ﷺ نے کسی آرام دہ خیمے میں بیٹھ کر خندق کی نگرانی نہیں کی، بلکہ بھوک، گرد و غبار، سردی اور مشقت میں اپنے رفقا کے برابر شریک رہے۔ جب قائد خود عوام کے دکھ درد میں شریک ہو تو دس گنا بڑے دشمن کے سامنے بھی حوصلے پست نہیں ہوتے۔",
+          "۲۔ جدت اور شمولیتی مشاورت کا فروغ: حضرت سلمان فارسیؓ جیسے ایک عجمی صحابی کے عسکری مشورے کو قبول کرنا یہ سکھاتا ہے کہ اسلام میں اہلیت، حکمت اور تخلیقی حل کو نسل، نسب اور علاقائیت پر برتری حاصل ہے۔",
+          "۳۔ شدید ترین بحران میں امید اور بلند وژن: فاقہ کشی اور محاصرے کے عالم میں چٹان پر کدال مارتے ہوئے مستقبل کی فتوحات کی بشارت دینا سکھاتا ہے کہ سچا ایمان نہ موجودہ خطرے سے آنکھیں بند کرتا ہے اور نہ مایوسی کا شکار ہوتا ہے؛ وہ پوری تیاری کے ساتھ اللہ کی رحمت پر کامل بھروسہ رکھتا ہے۔",
+          "۴۔ بلاضرورت خونریزی پر حکمت اور دفاع کی برتری: غزوہ خندق ثابت کرتا ہے کہ مدبرانہ دفاع، جغرافیائی فہم، سفارتی بصیرت اور اعصابی مضبوطی انسانی جانیں بچاتے ہوئے عظیم سے عظیم جارحیت کو ناکام بنا سکتی ہے۔"
+        ],
+        "ar": [
+          "١. القيادة الخادمة تصنع صموداً لا يُقهر: لم يُشرف النبي ﷺ على الحفر من خيمة مريحة، بل شارك أصحابه الجوع والتراب والبرد والمشقة؛ وحين يتقدم القائد صفوف البذل تثبت المعنويات مهما عظم الفارق العددي.",
+          "٢. الانفتاح على الابتكار والشورى الشاملة: قبول خطة سلمان الفارسي رضي الله عنه يؤكد أن الكفاءة والحكمة وحل المشكلات الإبداعي تتجاوز في الإسلام حدود العرق والنسب والإقليم.",
+          "٣. الأمل والرؤية البعيدة في قلب الأزمة: تبشير النبي ﷺ بفتح الشام وفارس واليمن وهو جائع محاصر يعلّم المؤمن أن الإيمان الحق لا ينكر الواقع ولا يستسلم لليأس، بل يستفرغ الوسع ويثق بفرج الله.",
+          "٤. تغليب الحكمة والدفاع الذكي على إراقة الدماء: تثبت غزوة الخندق أن التخطيط الدفاعي، وحسن توظيف الجغرافيا، والدبلوماسية الحصيفة قادرة على إحباط أكبر عدوان بأقل الخسائر البشرية."
+        ],
+        "hi": [
+          "1. सेवक नेतृत्व अटूट मनोबल पैदा करता है: नबी ﷺ ने किसी आरामदायक तंबू से खुदाई की निगरानी नहीं की, बल्कि भूख, धूल, सर्दी और परिश्रम में अपने साथियों के बराबर भागीदार रहे। जब नेतृत्व स्वयं कठिनाई में साथ खड़ा होता है, तो दस गुना बड़े संकट में भी मनोबल नहीं टूटता।",
+          "2. नवाचार और समावेशी परामर्श: हज़रत सलमान फ़ारसी (रज़ि.) के सुझाव को स्वीकार करना सिखाता है कि इस्लाम में योग्यता, बुद्धिमत्ता और रचनात्मक समाधान को जाति, वंश या क्षेत्र से ऊपर स्थान दिया गया है।",
+          "3. घोर संकट में आशा और दूरदृष्टि: भूख और घेराबंदी के बीच चट्टान तोड़ते हुए भविष्य की सफलताओं की आशा जगाना बताता है कि सच्चा विश्वास न वर्तमान ख़तरे की अनदेखी करता है और न निराशा में डूबता है।",
+          "4. अनावश्यक रक्तपात पर बुद्धिमानी और रक्षा की श्रेष्ठता: यह युद्ध सिद्ध करता है कि सुनियोजित रक्षा, भूगोल की समझ और कूटनीतिक सूझबूझ मानव जीवन की रक्षा करते हुए भी बड़े से बड़े आक्रमण को विफल कर सकती है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Reflections on Prophetic leadership, patience, and strategic wisdom in al-Ahzab",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "In contemporary personal, family, and institutional life, Muslims frequently encounter overwhelming pressures—economic downturns, digital hostility, career setbacks, or organizational crises—that feel like an encirclement from every side. The Prophetic methodology of the Trench offers a clear four-step practical blueprint: first, gather accurate verified information rather than reacting to rumors; second, consult diverse, competent voices regardless of background and embrace innovative tools and skills; third, work with disciplined teamwork and shared sacrifice rather than passing burdens downward; and fourth, anchor the heart in prayer, moral integrity, and hopeful vision.",
+          "Community leaders, educators, and business founders can directly emulate the Prophet's ﷺ trench leadership by remaining visible, accessible, and hardworking during tough seasons, listening genuinely to junior team members (the 'Salman principle'), honoring every contract and ethical commitment even under competitive pressure, and refusing to let panic or cynicism dictate decisions."
+        ],
+        "ur": [
+          "آج کی انفرادی، خاندانی اور ادارہ جاتی زندگی میں مسلمانوں کو بارہا ایسے ہمہ گیر دباؤ—معاشی بحران، ڈیجیٹل مخالفت، کیریئر کی رکاوٹیں یا تنظیمی مشکلات—کا سامنا ہوتا ہے جو چاروں طرف سے محاصرے کی طرح محسوس ہوتے ہیں۔ غزوہ خندق کا نبوی منہج چار واضح عملی اصول فراہم کرتا ہے: اول، افواہوں پر ردِ عمل دینے کے بجائے مصدقہ معلومات حاصل کریں؛ دوم، پس منظر کی تفریق کے بغیر اہل اور ماہر افراد سے مشورہ کریں اور نئی مہارتیں و جدید ذرائع اپنائیں؛ سوم، بوجھ دوسروں پر ڈالنے کے بجائے منظم ٹیم ورک اور مشترکہ محنت کریں؛ اور چہارم، دل کو دعا، اخلاقی استقامت اور پرامید وژن سے وابستہ رکھیں۔",
+          "سماجی رہنما، اساتذہ اور کاروباری بانی مشکل حالات میں خود آگے بڑھ کر محنت کرنے، جونیئر اراکین کی تخلیقی رائے سننے (اصولِ سلمان)، شدید مسابقت میں بھی معاہدوں اور اخلاقی اقدار کی پاسداری کرنے، اور خوف یا مایوسی کے بجائے سکون و حکمت سے فیصلے کرنے میں اسوۂ خندق کو براہِ راست اپنا سکتے ہیں۔"
+        ],
+        "ar": [
+          "يواجه المسلمون في حياتهم المعاصرة—على الصعيد الشخصي والأسري والمؤسسي—ضغوطاً متراكمة كالأزمات الاقتصادية أو التحديات المهنية أو الهجمات الإعلامية تبدو كحصار متعدد الجبهات. ويمنحنا المنهج النبوي في الخندق خريطة عملية من أربع خطوات: التحقق الدقيق من المعلومات بعيداً عن الشائعات، ومشاورة أهل الكفاءة وتبني الابتكار والمهارات الحديثة دون تعصب، والعمل الجماعي المنظم بمشاركة القيادة، وتثبيت القلب بالدعاء والأمل والاستقامة الأخلاقية.",
+          "ويمكن لقادة المؤسسات والمربين ورواد الأعمال تطبيق هذا النموذج بوضوح عبر الحضور الميداني في الأزمات، والإصغاء الجاد لأفكار المبدعين مهما اختلفت خلفياتهم، والوفاء التام بالعقود والالتزامات الأخلاقية حتى تحت الضغط الشديد."
+        ],
+        "hi": [
+          "आधुनिक व्यक्तिगत, पारिवारिक और संस्थागत जीवन में मुसलमानों को अक्सर आर्थिक मंदी, करियर की चुनौतियों या सामाजिक दबाव जैसे चौतरफ़ा संकटों का सामना करना पड़ता है। खंदक़ का नबवी मॉडल चार व्यावहारिक चरण देता है: पहला, अफ़वाहों के बजाय सटीक जानकारी एकत्र करना; दूसरा, पृष्ठभूमि के भेदभाव के बिना योग्य लोगों से सलाह लेना और नई तकनीकों व कौशलों को अपनाना; तीसरा, बोझ दूसरों पर डालने के बजाय सामूहिक परिश्रम करना; और चौथा, हृदय को दुआ, नैतिक अखंडता और आशावादी दृष्टिकोण से जोड़े रखना।",
+          "समुदाय के नेता, शिक्षक और उद्यमी कठिन समय में स्वयं सक्रिय रहकर, कनिष्ठ सहयोगियों के रचनात्मक सुझाव सुनकर और प्रतिस्पर्धा के दबाव में भी हर अनुबंध व नैतिक वादे का पालन करके इस आदर्श को अपने जीवन में उतार सकते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Ahzab",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Ahzab (33:21): The Messenger of Allah as the timeless practical model (Uswatun Hasanah)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/33/21"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Students wishing to examine the primary Arabic texts, chain-verified Hadith narrations, and classical commentary on the Battle of the Confederates are encouraged to consult Surah al-Ahzab (33:9–27) directly alongside Sahih al-Bukhari (Kitab al-Maghazi, Chapter on Ghazwat al-Khandaq) and Sahih Muslim (Kitab al-Jihad wa's-Siyar). All online links below are accurately labeled according to whether they provide full online text, digital library records, catalog entries, or publisher editions."
+        ],
+        "ur": [
+          "جو طلبہ غزوہ احزاب کے بنیادی عربی متون، اسناد کے ساتھ مستند احادیث اور کلاسیکی شروحات کا براہِ راست مطالعہ کرنا چاہتے ہیں، وہ سورۃ الاحزاب (۳۳: ۹–۲۷) کے ساتھ صحیح بخاری (کتاب المغازی، باب غزوۃ الخندق) اور صحیح مسلم (کتاب الجہاد والسیر) سے رجوع کریں۔ ذیل میں تمام آن لائن روابط کی نوعیت واضح طور پر درج کی گئی ہے۔"
+        ],
+        "ar": [
+          "يُنصح الطلاب الراغبون في التوسع بمراجعة سورة الأحزاب (٣٣: ٩-٢٧) وتفسير ابن كثير لها، ثم قراءة باب غزوة الخندق كاملاً في صحيح البخاري وصحيح مسلم، ومقارنتها بكتب السيرة المعتمدة المبينة أدناه مع توضيح طبيعة كل رابط بدقة."
+        ],
+        "hi": [
+          "जो विद्यार्थी गज़वा-ए-अहज़ाब के मूल अरबी पाठ, प्रामाणिक हदीसों और शास्त्रीय व्याख्याओं का गहन अध्ययन करना चाहते हैं, वे सूरह अल-अहज़ाब (33:9–27) के साथ सहीह अल-बुखारी और सहीह मुस्लिम के संबंधित अध्यायों का अध्ययन करें। नीचे दिए गए सभी स्रोतों की लिंक-प्रकृति स्पष्ट रूप से अंकित है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Ahzab (33:9–27)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Complete Quranic text and translations on the Battle of the Confederates",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/33/9-27"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Chapter on the Battle of the Trench (Hadiths 4097–4122)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Jihad wa's-Siyar — Hudhayfah's night mission & supplication against al-Ahzab",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Book catalog and scholarly overview on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah al-Ahzab (33:9–27)",
+      "author": "Divine Revelation",
+      "referenceDetail": "Primary Quranic narrative of the Battle of the Confederates",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/33/9-27"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Kitab al-Maghazi",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Authenticated eyewitness reports of Ghazwat al-Khandaq",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Kitab al-Jihad wa's-Siyar",
+      "author": "Imam Muslim",
+      "referenceDetail": "Authenticated reports of Hudhayfah ibn al-Yaman and the retreat of al-Ahzab",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham",
+      "referenceDetail": "Classical Seerah account of Ghazwat al-Khandaq",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Prophetic guidance and legal insights from al-Ahzab",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Modern verified synthesis of the Battle of the Confederates",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

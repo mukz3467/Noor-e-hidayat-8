@@ -30,6 +30,12 @@ class BusinessAcademyViewModel(
     private val _uiState = MutableStateFlow<BusinessAcademyUiState>(BusinessAcademyUiState.Loading)
     val uiState: StateFlow<BusinessAcademyUiState> = _uiState.asStateFlow()
 
+    private val _bookManifestMap = MutableStateFlow<Map<String, BusinessBookManifestEntry>>(emptyMap())
+    val bookManifestMap: StateFlow<Map<String, BusinessBookManifestEntry>> = _bookManifestMap.asStateFlow()
+
+    private val _activeBook = MutableStateFlow<BusinessBookDocument?>(null)
+    val activeBook: StateFlow<BusinessBookDocument?> = _activeBook.asStateFlow()
+
     private val _selectedTab = MutableStateFlow(0) // 0=Curriculum, 1=Contracts, 2=Sectors, 3=Specialized, 4=Project/Tools, 5=Saved/Cert
     val selectedTab: StateFlow<Int> = _selectedTab.asStateFlow()
 
@@ -74,6 +80,21 @@ class BusinessAcademyViewModel(
             .map { list -> list.associateBy { it.stepNumber } }
             .stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
 
+    val pageProgressMap: StateFlow<Map<String, BusinessPageProgressEntity>> =
+        repository.observeAllPageProgress()
+            .map { list -> list.associateBy { it.itemId } }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
+
+    val pageBookmarksMap: StateFlow<Map<String, BusinessPageBookmarkEntity>> =
+        repository.observeAllPageBookmarks()
+            .map { list -> list.associateBy { it.bookmarkKey } }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
+
+    val pageNotesMap: StateFlow<Map<String, BusinessPageNoteEntity>> =
+        repository.observeAllPageNotes()
+            .map { list -> list.associateBy { it.noteKey } }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
+
     init {
         loadContent()
     }
@@ -82,9 +103,12 @@ class BusinessAcademyViewModel(
         viewModelScope.launch {
             _uiState.value = BusinessAcademyUiState.Loading
             try {
-                val ready = withContext(Dispatchers.IO) {
-                    BusinessContentLoader.loadAll(appContext)
+                val (ready, manifest) = withContext(Dispatchers.IO) {
+                    val content = BusinessContentLoader.loadAll(appContext)
+                    val m = BusinessBookContentLoader.loadManifestMap(appContext)
+                    content to m
                 }
+                _bookManifestMap.value = manifest
                 _uiState.value = ready
             } catch (e: Exception) {
                 _uiState.value = BusinessAcademyUiState.Error(e.message ?: "Failed to load Business Academy content")
@@ -106,18 +130,59 @@ class BusinessAcademyViewModel(
 
     fun openDetail(dest: BusinessDetailDestination) {
         _activeDetail.value = dest
-        viewModelScope.launch(Dispatchers.IO) {
-            when (dest) {
-                is BusinessDetailDestination.Lesson -> repository.markOpened(dest.lessonId, "lesson")
-                is BusinessDetailDestination.Contract -> repository.markOpened(dest.contractId, "contract")
-                is BusinessDetailDestination.Sector -> repository.markOpened(dest.sectorId, "sector")
-                is BusinessDetailDestination.Specialized -> repository.markOpened(dest.topicId, "specialized")
-            }
+        val (itemId, itemType) = when (dest) {
+            is BusinessDetailDestination.Lesson -> dest.lessonId to "lesson"
+            is BusinessDetailDestination.Contract -> dest.contractId to "contract"
+            is BusinessDetailDestination.Sector -> dest.sectorId to "sector"
+            is BusinessDetailDestination.Specialized -> dest.topicId to "specialized"
         }
+        _activeBook.value = null
+        viewModelScope.launch(Dispatchers.IO) {
+            repository.markOpened(itemId, itemType)
+            val book = BusinessBookContentLoader.loadBook(appContext, itemId)
+            _activeBook.value = book
+        }
+    }
+
+    fun openRelatedItemById(itemId: String) {
+        val ready = _uiState.value as? BusinessAcademyUiState.Ready ?: return
+        when {
+            ready.lessons.any { it.id == itemId } -> openDetail(BusinessDetailDestination.Lesson(itemId))
+            ready.contracts.any { it.id == itemId } -> openDetail(BusinessDetailDestination.Contract(itemId))
+            ready.sectors.any { it.id == itemId } -> openDetail(BusinessDetailDestination.Sector(itemId))
+            ready.specializedTopics.any { it.id == itemId } -> openDetail(BusinessDetailDestination.Specialized(itemId))
+        }
+    }
+
+    fun resolveItemTitle(itemId: String, language: AppLanguage): String? {
+        val ready = _uiState.value as? BusinessAcademyUiState.Ready ?: return null
+        return ready.lessons.firstOrNull { it.id == itemId }?.title?.get(language)
+            ?: ready.contracts.firstOrNull { it.id == itemId }?.name?.get(language)
+            ?: ready.sectors.firstOrNull { it.id == itemId }?.name?.get(language)
+            ?: ready.specializedTopics.firstOrNull { it.id == itemId }?.title?.get(language)
     }
 
     fun closeDetail() {
         _activeDetail.value = null
+        _activeBook.value = null
+    }
+
+    fun recordPageRead(itemId: String, itemType: String, pageNumber: Int, totalPages: Int = 20) {
+        viewModelScope.launch(Dispatchers.IO) {
+            repository.recordPageRead(itemId, itemType, pageNumber, totalPages)
+        }
+    }
+
+    fun togglePageBookmark(itemId: String, itemType: String, pageNumber: Int, pageTitleSnapshot: String) {
+        viewModelScope.launch(Dispatchers.IO) {
+            repository.togglePageBookmark(itemId, itemType, pageNumber, pageTitleSnapshot)
+        }
+    }
+
+    fun savePageNote(itemId: String, itemType: String, pageNumber: Int, noteText: String) {
+        viewModelScope.launch(Dispatchers.IO) {
+            repository.savePageNote(itemId, itemType, pageNumber, noteText)
+        }
     }
 
     fun toggleCompleted(itemId: String, itemType: String) {

@@ -1,0 +1,644 @@
+{
+  "articleId": "seerah_24_char_generosity",
+  "estimatedPages": 14,
+  "readingTimeMinutes": 24,
+  "methodologyNote": {
+    "en": "This chapter examines the Prophet's ﷺ unmatched generosity (Jud and Karam) and selfless altruism (Ithar), rooted in absolute trust in Allah (Tawakkul). Primary evidence is drawn from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah, supplemented by Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, Sirat Ibn Hisham, and Ar-Raheeq Al-Makhtum.",
+    "ur": "یہ باب نبی کریم ﷺ کی بے مثال سخاوت (جود و کرم) اور ایثار کا جامع مطالعہ پیش کرتا ہے جو کامل توکل علی اللہ پر استوار تھی۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تاریخی سیاق کے لیے زاد المعاد، البدایہ والنہایہ، سیرت ابن ہشام اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يدرس هذا الفصل جود النبي ﷺ وكرمه وإيثاره القائم على اليقين والتوكل على الله، استناداً إلى القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية، مع الاستئناس بزاد المعاد والبداية والنهاية وسيرة ابن هشام والرحيق المختوم.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ की अद्वितीय उदारता (जूद व करम) और निस्वार्थ परोपकार (ईसार) का अध्ययन प्रस्तुत करता है जो अल्लाह पर पूर्ण भरोसे (तवक्कुल) पर आधारित था। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह से लिए गए हैं, तथा ऐतिहासिक संदर्भ ज़ाद अल-मआद, अल-बिदाया वल-निहाया, सीरत इब्न हिशाम और अर-रहीक़ अल-मख़्तूम पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Tribal Munificence Versus Prophetic Charity",
+        "ur": "1. تاریخی پس منظر: جاہلی فیاضی بمقابلہ نبوی سخاوت",
+        "ar": "1. الخلفية التاريخية: الكرم القبلي الجاهلي مقابل الجود النبوي الإيماني",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: क़बीलाई दानशीलता बनाम पैग़म्बरी उदारता"
+      },
+      "paragraphs": {
+        "en": [
+          "Pre-Islamic Arab society admired hospitality and public generosity, celebrating figures like Hatim at-Ta'i in desert poetry. Yet Jahiliyyah generosity was overwhelmingly intertwined with tribal prestige, poetic fame, and social rivalry: chieftains slaughtered camels in public banquets to secure praise from panegyrists and intimidate rival clans, while often neglecting orphans, widows, debtors, and enslaved persons who offered no political return.",
+          "The Prophet Muhammad ﷺ transformed Arabian generosity from a stage for ego and tribal status into pure worship of Allah and tender solidarity with human need. He gave silently and openly without expecting gratitude or fame, honored impoverished guests alongside dignitaries, refused to hoard wealth overnight, and taught that true richness belongs to the content heart rather than overflowing coffers (Sahih al-Bukhari 6446)."
+        ],
+        "ur": [
+          "قبل از اسلام عرب معاشرے میں مہمان نوازی اور فیاضی کو پسند کیا جاتا تھا اور حاتم طائی جیسے افراد کے قصے شاعری میں گائے جاتے تھے۔ لیکن جاہلی سخاوت کا بڑا محرک قبائلی شہرت، شاعروں کی مدح سرائی اور باہمی مقابلہ بازی تھا؛ سردار ناموری کے لیے اونٹ نحر کرتے مگر اکثر ایسے یتیموں، بیواؤں اور قرض داروں کو فراموش کر دیتے جن سے کوئی سیاسی فائدہ یا شہرت حاصل نہ ہو۔",
+          "نبی کریم ﷺ نے عرب کی سخاوت کو ریاکاری اور قبائلی تفاخر سے نکال کر خالص عبادتِ الٰہی اور انسانی ہمدردی میں بدل دیا۔ آپ بغیر کسی بدلے یا شکرگزاری کی توقع کے عطا فرماتے، غریبوں اور ناداروں کو سرداروں کے برابر عزت دیتے، اپنے پاس دولت جمع نہ رکھتے، اور یہ اصول سکھایا کہ حقیقی امیری مال کی کثرت نہیں بلکہ دل کی بے نیازی ہے (صحیح البخاری 6446)۔"
+        ],
+        "ar": [
+          "عرف العرب قبل الإسلام قيمة الكرم والضيافة وتغنّى شعرهم بسير أجوادهم كحاتم الطائي، غير أن الكرم الجاهلي غالباً ما ارتبط بطلب الشهرة ومديح الشعراء والتفاخر القبلي، بينما بقي الفقراء واليتامى والغارمون الذين لا يملكون جاهاً خارج دائرة العناية في كثير من الأحيان.",
+          "فجاء النبي ﷺ ليسمو بالكرم من المباهاة إلى عبادة خالصة لله ورحمة صادقة بالخلق؛ فكان يُعطي دون منّ ولا انتظار ثناء، ويكرم الفقير قبل الوجيه، ويرفض اكتناز المال، ويقرر أن الغنى الحقيقي غنى النفس لا كثرة العَرَض (صحيح البخاري 6446)."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब समाज में अतिथि-सत्कार और उदारता की सराहना की जाती थी और हातिम ताई जैसे व्यक्तित्वों का काव्य में गुणगान होता था। किंतु जाहिलिय्याह की दानशीलता प्रायः क़बीलाई प्रतिष्ठा, कवियों से प्रशंसा और सामाजिक प्रतिस्पर्धा से जुड़ी थी, जबकि अनाथों, विधवाओं और निर्धनों की अक्सर उपेक्षा हो जाती थी।",
+          "पैग़म्बर मुहम्मद ﷺ ने उदारता को अहंकार और प्रसिद्धि के मंच से निकालकर शुद्ध ईश्वरीय उपासना और मानवीय संवेदना में बदल दिया। वे बिना किसी प्रतिदान की अपेक्षा के दान करते, निर्धनों को समान सम्मान देते, अपने पास धन संचित नहीं करते और सिखाते कि वास्तविक समृद्धि संपत्ति की अधिकता नहीं, बल्कि हृदय की संतुष्टि है (सहीह अल-बुख़ारी 6446)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6446 (True richness is richness of the soul)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6446"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Early Generosity in Makkah and the Spirit of Al-Ithar in Madinah",
+        "ur": "2. مکہ میں ابتدائی سخاوت اور مدینہ میں ایثار کی فضا",
+        "ar": "2. بدايات الجود في مكة وروح الإيثار في المجتمع المدني",
+        "hi": "2. मक्का में आरंभिक उदारता और मदीना में ईसार (निस्वार्थ त्याग) की भावना"
+      },
+      "paragraphs": {
+        "en": [
+          "Long before public state revenues existed in Madinah, Khadijah bint Khuwaylid (RA) bore witness on the day of the first revelation (Sahih al-Bukhari 3) that Muhammad ﷺ already had a lifelong habit of bearing others' financial burdens (tahmil al-kall), providing for the destitute (tuksib al-ma'dum), and honoring guests (taqri ad-dayf). With Khadijah's (RA) full support, their Makkan home became a shelter for the weak and persecuted.",
+          "After the Hijrah to Madinah, this prophetic generosity became the moral heartbeat of the entire community. The Ansar shared homes, orchards, and provisions with penniless Muhajirun immigrants, earning eternal Quranic praise in Surah al-Hashr (59:9) for preferring others over themselves even when they themselves were in need (wa yu'thiruna ala anfusihim wa law kana bihim khasasah). At the center of this culture stood the Prophet ﷺ, who personally fed the impoverished residents of the Suffah (Ahl as-Suffah) and distributed whatever arrived before sunset."
+        ],
+        "ur": [
+          "مدینہ میں بیت المال کے قیام سے بہت پہلے حضرت خدیجہ بنت خویلد رضی اللہ عنہا نے پہلی وحی کے دن (صحیح البخاری 3) گواہی دی تھی کہ آپ کی مستقل عادت ہے کہ آپ بے سہارا لوگوں کا بوجھ اٹھاتے، ناداروں کو کما کر دیتے اور مہمانوں کی تکریم فرماتے ہیں۔ حضرت خدیجہ رضی اللہ عنہا کے مکمل تعاون سے مکہ میں آپ کا گھر کمزوروں اور ستم رسیدہ افراد کی پناہ گاہ بنا رہا۔",
+          "ہجرت کے بعد یہی نبوی سخاوت پورے مدنی معاشرے کی روح بن گئی۔ انصار نے بے سروسامان مہاجرین کے ساتھ اپنے گھر، باغات اور وسائل بانٹ لیے، جس پر سورۃ الحشر (59:9) میں انہیں اس ابدی اعزاز سے نوازا گیا کہ وہ خود تنگی میں ہونے کے باوجود دوسروں کو اپنے اوپر ترجیح (ایثار) دیتے ہیں۔ اس پوری فضا کے مرکز میں نبی کریم ﷺ تھے جو اصحابِ صفہ کی کفالت فرماتے اور جو مال آتا شام سے پہلے تقسیم فرما دیتے۔"
+        ],
+        "ar": [
+          "قبل قيام بيت المال في المدينة بسنوات طويلة، شهدت خديجة رضي الله عنها يوم بدء الوحي (صحيح البخاري 3) بأن من سجاياه الثابتة حملَ الكَلّ وإكسابَ المعدوم وإقراءَ الضيف، فكان بيتهما بمكة ملاذاً للمحتاجين.",
+          "وبعد الهجرة غدا هذا الجود النبوي روح المجتمع المدني كله؛ إذ قاسم الأنصار إخوانهم المهاجرين دورهم وبساتينهم ونالوا ثناء سورة الحشر (59:9) لإيثارهم على أنفسهم ولو كان بهم خصاصة، وكان النبي ﷺ في قلب هذا العطاء يرعى أهل الصفة ويوزع ما يرد إليه قبل أن يبيت عنده."
+        ],
+        "hi": [
+          "मदीना में राजकोष की स्थापना से बहुत पहले, पहली वह्य के दिन ही हज़रत ख़दीजा (रज़ि.) ने गवाही दी थी (सहीह अल-बुख़ारी 3) कि पैग़म्बर ﷺ की स्थायी आदत है कि वे निर्बलों का बोझ उठाते, निर्धनों के लिए व्यवस्था करते और अतिथियों का सम्मान करते हैं।",
+          "हिजरत के बाद यही उदारता पूरे मदीना समाज की धड़कन बन गई। अंसार ने अपने घर और बाग़ मुहाजिरों के साथ बाँट लिए, जिसकी प्रशंसा सूरह अल-हश्र (59:9) में की गई कि वे स्वयं अभाव में होते हुए भी दूसरों को अपने ऊपर प्राथमिकता (ईसार) देते हैं। इस संस्कृति के केंद्र में पैग़म्बर ﷺ थे, जो असहाब-ए-सुफ़्फ़ा का भरण-पोषण करते और प्राप्त संसाधनों को तुरंत बाँट देते थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Hashr 59:9 (Praise of selfless altruism even in scarcity)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/59/9"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Remarkable Episodes of Prophetic Generosity: Ramadan, the Woven Cloak, and the Valley of Sheep",
+        "ur": "3. سخاوتِ نبوی کے حیرت انگیز واقعات: رمضان، نئی چادر اور بکریوں کی وادی",
+        "ar": "3. مواقف مدهشة من جوده ﷺ: رمضان والبردة المنسوجة والوادي من الغنم",
+        "hi": "3. पैग़म्बरी उदारता के अद्भुत प्रसंग: रमज़ान, नई चादर और भेड़ों की घाटी"
+      },
+      "paragraphs": {
+        "en": [
+          "The most celebrated description of the Prophet's ﷺ giving comes from Abdullah ibn Abbas (RA) in Sahih al-Bukhari (6 and 3554): 'The Messenger of Allah ﷺ was the most generous of all people, and he was even more generous in Ramadan when Jibril met him every night to review the Quran; indeed, the Messenger of Allah ﷺ was swifter in doing good than the blowing wind (ar-rih al-mursalah).' Like a rain-bearing wind that refreshes every patch of earth without discrimination or delay, his generosity flowed effortlessly whenever revelation filled his heart.",
+          "In everyday life, his willingness to part with even personal necessities left companions stunned. Sahl ibn Sa'd (RA) reports in Sahih al-Bukhari (1277 and 6036) that a woman brought a freshly woven cloak (burdah) to the Prophet ﷺ, who genuinely needed it and put it on. Immediately a companion asked, 'O Messenger of Allah, how lovely it is—clothe me in it!' Without hesitation, the Prophet ﷺ replied 'Yes,' returned to his room, folded the new cloak, and sent it straight to the man. When other companions scolded the requester for taking a garment the Prophet ﷺ needed, the man explained that he sought it only to be shrouded in it upon his death—and indeed it became his burial shroud.",
+          "On an even grander scale following the Battle of Hunayn (8 AH), Anas ibn Malik (RA) narrates in Sahih Muslim (2312) that a visitor asked the Prophet ﷺ for livestock and was gifted an entire flock of sheep filling the valley between two mountains. Overwhelmed, the man hurried back to his people exclaiming: 'O my people, embrace Islam! For Muhammad gives with the generosity of one who does not fear poverty (ata'a man la yakhsha al-faqr).' Similarly, when vast wealth arrived from Bahrain and was piled on the mosque courtyard floor (Sahih al-Bukhari 421), the Prophet ﷺ did not rise from his place until every single coin had been distributed to those who asked—and once, remembering during prayer that a small piece of gold remained inside his house, he rushed straight after the salutation to order it given away so not a single dinar would spend the night unshared (Sahih al-Bukhari 851)."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی سخاوت کا سب سے مشہور نقشہ حضرت عبداللہ بن عباس رضی اللہ عنہما نے صحیح البخاری (6 اور 3554) میں کھینچا ہے: 'رسول اللہ ﷺ تمام لوگوں میں سب سے زیادہ سخی تھے، اور رمضان میں جب حضرت جبرائیل علیہ السلام ہر رات آپ سے قرآن کا دور کرتے تو آپ کی سخاوت اور بڑھ جاتی؛ بلاشبہ آپ بھلائی پہنچانے میں تیز چلنے والی رحمت کی ہوا (الریح المرسلۃ) سے بھی زیادہ تیز تھے۔' جیسے بارش لانے والی ہوا بلا تفریق ہر خشک زمین کو سیراب کرتی ہے، ویسے ہی آپ کی عطا ہر ضرورت مند تک پہنچتی۔",
+          "روزمرہ زندگی میں آپ کی ایثار پسندی صحابہ کو دنگ کر دیتی تھی۔ صحیح البخاری (1277 اور 6036) میں حضرت سہل بن سعد رضی اللہ عنہ روایت کرتے ہیں کہ ایک خاتون نے اپنے ہاتھ سے بنی نئی چادر (بردہ) آپ کو ہدیہ کی اور آپ کو اس کی واقعی ضرورت تھی، چنانچہ آپ نے اسے زیب تن فرمایا۔ مجلس میں ایک صحابی نے عرض کیا: 'یا رسول اللہ! یہ کتنی خوبصورت ہے، مجھے عطا فرما دیجیے!' آپ نے بلا تامل 'ہاں' فرمایا، اندر جا کر وہ نئی چادر تہہ کی اور ان کے پاس بھجوا دی۔ جب دوسرے صحابہ نے سائل کو ملامت کی تو انہوں نے بتایا کہ انہوں نے اسے صرف اپنے کفن کے لیے برکتاً مانگا تھا۔",
+          "وسیع پیمانے پر سخاوت کی بے مثال جھلک صحیح مسلم (2312) میں حضرت انس رضی اللہ عنہ کی روایت میں ملتی ہے کہ ایک شخص نے آپ سے سوال کیا تو آپ نے دو پہاڑوں کے درمیان پھیلا ہوا بکریوں کا پورا ریوڑ اسے عطا فرما دیا۔ وہ اپنی قوم میں لوٹا اور پکار اٹھا: 'اے میری قوم! اسلام قبول کر لو، کیونکہ محمد ﷺ اس شخص کی طرح عطا کرتے ہیں جسے فقر کا کوئی خوف نہیں!' اسی طرح جب بحرین سے کثیر مال مسجد کے صحن میں لایا گیا (صحیح البخاری 421) تو آپ اس وقت تک وہاں سے نہ اٹھے جب تک ایک ایک درہم تقسیم نہ فرما دیا، اور ایک بار نماز میں یاد آ گیا کہ گھر میں سونے کا ٹکڑا رکھا ہے تو سلام پھیرتے ہی اسے تقسیم کرانے کے لیے تشریف لے گئے (صحیح البخاری 851)۔"
+        ],
+        "ar": [
+          "من أشهر أوصاف جوده ﷺ حديث ابن عباس رضي الله عنهما في صحيح البخاري (6 و3554): كان رسول الله ﷺ أجود الناس، وكان أجود ما يكون في رمضان حين يلقاه جبريل فيدارسه القرآن، فلرسول الله ﷺ أجود بالخير من الريح المرسلة—كالريح المحمّلة بالغيث التي تعمّ نفعها بلا تردد ولا تمييز.",
+          "وفي الحياة اليومية روى سهل بن سعد رضي الله عنه في صحيح البخاري (1277 و6036) أن امرأة أهدت النبي ﷺ بردة منسوجة وكان محتاجاً إليها فلبسها، فطلبها منه رجل في المجلس قائلاً: اكسنيها ما أحسنها! فقال ﷺ: نعم، ثم طواها وأرسل بها إليه. ولام القوم السائل، فبيّن أنه إنما أراد أن تكون كفنه يوم يموت.",
+          "وعلى صعيد أوسع، روى أنس رضي الله عنه في صحيح مسلم (2312) أنه أعطى رجلاً غنماً بين جبلين، فرجع إلى قومه يقول: يا قوم أسلموا فإن محمداً يعطي عطاء من لا يخشى الفاقة. ولما أُتي بمال من البحرين في المسجد (صحيح البخاري 421) لم يقم حتى لم يبقَ منه درهم، ومرة تذكر في الصلاة تبراً من صدقة في بيته فأسرع عقب السلام فأمر بقسمته كراهية أن يبيت عنده (صحيح البخاري 851)."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की उदारता का सबसे प्रसिद्ध वर्णन इब्न अब्बास (रज़ि.) से सहीह अल-बुख़ारी (6 और 3554) में मिलता है: 'अल्लाह के रसूल ﷺ सभी मनुष्यों में सबसे अधिक उदार थे, और रमज़ान में जब जिब्रील उनसे प्रति रात्रि क़ुरआन दोहराते तो उनकी उदारता और बढ़ जाती; वे भलाई करने में तेज़ चलती हुई हवा (अर-रीह अल-मुरसला) से भी अधिक तीव्र थे।'",
+          "दैनिक जीवन में उनकी त्याग-भावना सबको चकित कर देती थी। सहीह अल-बुख़ारी (1277 और 6036) के अनुसार एक महिला ने हाथ से बुनी नई चादर उन्हें भेंट की और उन्हें वास्तव में उसकी आवश्यकता थी, इसलिए उन्होंने पहन ली। तभी एक साथी ने कहा कि यह कितनी सुंदर है, कृपया मुझे दे दीजिए। पैग़म्बर ﷺ ने बिना झिझक 'हाँ' कहा और तुरंत वह नई चादर उन्हें भिजवा दी।",
+          "व्यापक स्तर पर सहीह मुस्लिम (2312) में अनस (रज़ि.) बताते हैं कि एक आगंतुक के माँगने पर पैग़म्बर ﷺ ने दो पहाड़ों के बीच की पूरी घाटी भर भेड़ें उसे दे दीं। वह अपने क़बीले में लौटकर पुकार उठा: 'हे मेरे लोगो, इस्लाम स्वीकार कर लो, क्योंकि मुहम्मद उस व्यक्ति की तरह देते हैं जिसे गरीबी का कोई भय नहीं!' इसी तरह बहरीन से आया संपूर्ण धन उन्होंने मस्जिद से उठने से पहले एक-एक दिरहम बाँट दिया (सहीह अल-बुख़ारी 421), और एक बार घर में रखे सोने के छोटे टुकड़े के याद आने पर नमाज़ समाप्त होते ही उसे तुरंत वितरित करवाया (सहीह अल-बुख़ारी 851)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6 & 3554 (Swifter in charity than the blowing wind in Ramadan) and Hadith 6036 (Gifting his newly woven cloak)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2312 (Gifting a valley of sheep as one who does not fear poverty)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2312"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 421 (Distributing all Bahrain wealth in the mosque) and Hadith 851 (Not keeping gold overnight)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:851"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. People Involved: Recipients, Companions, and Models of Giving",
+        "ur": "4. متعلقہ شخصیات: سائلین، صحابہ اور ایثار کے پیکر",
+        "ar": "4. الشخصيات المرتبطة: السائلون والصحابة ونماذج البذل والإيثار",
+        "hi": "4. प्रमुख व्यक्तित्व: याचक, साथी और दानशीलता के आदर्श"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ open hand transformed everyone around him. Jabir ibn Abdullah (RA) testified concisely in Sahih al-Bukhari (6034) and Sahih Muslim (2311): 'Never was the Messenger of Allah ﷺ asked for anything and he replied: No.' When a needy traveler arrived at the Prophet's ﷺ house in Sahih al-Bukhari (3798) and the Prophet's ﷺ own rooms contained nothing but water, an Ansari companion and his wife—identified in classical commentaries as Abu Talhah and Umm Sulaym (RA)—took the guest home, put their hungry children to sleep, dimmed the lamp so the guest would not notice their empty plates, and fed him their family's last meal, inspiring the Prophet ﷺ to smile at Allah's delight in their altruism.",
+          "Similarly, great companions competed in following his example: Abu Bakr (RA) donated his entire estate at Tabuk, Uthman ibn Affan (RA) purchased the Well of Rumah for public water and equipped the Tabuk army, Abd al-Rahman ibn Awf (RA) funded charity caravans, and Zaynab bint Jahsh (RA)—one of the Prophet's ﷺ wives—worked with her own hands tanning leather and sewing solely to give her earnings to the poor, earning the Prophet's ﷺ praise as 'the longest in reach (i.e., most generous in charity)' (Sahih Muslim 2452)."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی کشادہ دستی نے آپ کے اردگرد ہر فرد کی کایا پلٹ دی۔ حضرت جابر بن عبداللہ رضی اللہ عنہ صحیح البخاری (6034) اور صحیح مسلم (2311) میں مختصر مگر جامع گواہی دیتے ہیں: 'ایسا کبھی نہیں ہوا کہ رسول اللہ ﷺ سے کوئی چیز مانگی گئی ہو اور آپ نے نہیں فرمایا ہو۔' جب ایک بھوکا مہمان آپ کے پاس آیا (صحیح البخاری 3798) اور حجروں میں پانی کے سوا کچھ نہ تھا تو ایک انصاری صحابی اور ان کی اہلیہ نے مہمان کو گھر لے جا کر اپنے بچوں کو سلا دیا، چراغ مدھم کر کے خود بھوکے رہے اور گھر کا آخری کھانا مہمان کو کھلا دیا، جس پر اللہ تعالیٰ کی خوشنودی کی بشارت نازل ہوئی۔",
+          "اسی نبوی تربیت کے زیرِ اثر صحابہ اور ازواجِ مطہرات میں سخاوت کا مقابلہ رہتا: حضرت ابوبکر صدیق نے تبوک میں سارا مال پیش کر دیا، حضرت عثمان غنی نے بئرِ رومہ خرید کر وقف کیا اور جیشِ عسرہ کی تیاری فرمائی، اور ام المؤمنین حضرت زینب بنت جحش رضی اللہ عنہا خود محنت کر کے کمائی فقرا پر صدقہ کرتیں، جنہیں صحیح مسلم (2452) میں صدقے کے سبب 'سب سے لمبے ہاتھ والی' قرار دیا گیا۔"
+        ],
+        "ar": [
+          "أحدثت يد النبي ﷺ السخية أثراً عميقاً في مجتمعه؛ فقد لخّص جابر بن عبد الله رضي الله عنه حاله في صحيح البخاري (6034) وصحيح مسلم (2311) بقوله: ما سُئل رسول الله ﷺ شيئاً قط فقال لا. وحين نزل به ضيف جائع ولم يجد في بيوته إلا الماء (صحيح البخاري 3798) استضافه رجل من الأنصار وزوجته، فنوّما صبيانهما وأطفآ السراج وأطعماه قوت ليلتهما وباتا طاويين، فأخبر النبي ﷺ برضا الله عن صنيعهما.",
+          "واقتدى به أصحابه وأزواجه: فبذل أبو بكر ماله كله في تبوك، واشترى عثمان بئر رومة للمسلمين وجهز جيش العسرة، وكانت أم المؤمنين زينب بنت جحش رضي الله عنها تصنع بيدها وتتصدق، فبُشّرت بأنها أطول أمهات المؤمنين يداً بالصدقة (صحيح مسلم 2452)."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के उदार स्वभाव ने उनके पूरे समाज को रूपांतरित कर दिया। जाबिर बिन अब्दुल्लाह (रज़ि.) ने सहीह अल-बुख़ारी (6034) और सहीह मुस्लिम (2311) में संक्षिप्त गवाही दी: 'ऐसा कभी नहीं हुआ कि अल्लाह के रसूल ﷺ से कुछ माँगा गया हो और उन्होंने न कहा हो।' सहीह अल-बुख़ारी (3798) में जब एक भूखा अतिथि आया और पैग़म्बर ﷺ के घरों में पानी के सिवा कुछ न था, तो एक अंसारी साथी और उनकी पत्नी ने अपने बच्चों को सुलाकर और दीपक धीमा करके अपना अंतिम भोजन उस अतिथि को खिला दिया, जिस पर ईश्वरीय प्रसन्नता का समाचार मिला।",
+          "उन्हीं के आदर्श पर चलते हुए अबू बक्र (रज़ि.) ने तबूक के लिए अपनी सारी संपत्ति अर्पित की, उस्मान (रज़ि.) ने जनहित के लिए रूमा का कुआँ ख़रीदा और ज़ैनब बिंत जहश (रज़ि.) अपने हाथ से परिश्रम कर सारा धन निर्धनों में बाँटती थीं (सहीह मुस्लिम 2452)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6034 (Never saying 'No' to a seeker) and Hadith 3798 (Altruism of the Ansari host)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6034"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2452 (Charity of Zaynab bint Jahsh RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2452"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Context: The Suffah Platform, Ji'ranah Valley, and Public Distribution",
+        "ur": "5. مقامات اور تاریخی تناظر: صفہ کا چبوترہ، وادیٔ جعرانہ اور عوامی تقسیم",
+        "ar": "5. الأماكن والسياق: الصفة في المسجد النبوي ووادي الجعرانة",
+        "hi": "5. स्थान और संदर्भ: मस्जिद का सुफ़्फ़ा चबूतरा और जीराना की घाटी"
+      },
+      "paragraphs": {
+        "en": [
+          "Two physical locations vividly frame the Prophet's ﷺ generosity: the shaded platform of as-Suffah inside al-Masjid an-Nabawi, and the valley of al-Ji'ranah outside Makkah after the Battle of Hunayn. At the Suffah, scores of destitute seekers of knowledge lived without private homes; the Prophet ﷺ regularly ate with them, shared milk bowls among all of them—as in Abu Hurayrah's (RA) famous account in Sahih al-Bukhari (6452)—and sent them every charitable gift before his own household touched a morsel.",
+          "At al-Ji'ranah in 8 AH, when the spoils of Hawazin filled the valley with thousands of camels and sheep, the Prophet ﷺ distributed vast grants to newly reconciled Arab chiefs (al-mu'allafatu qulubuhum) to win their hearts for peace and faith, while taking nothing to enrich his own family. From poverty at the Suffah to abundance at al-Ji'ranah, his heart remained identically detached and generous."
+        ],
+        "ur": [
+          "دو تاریخی مقامات سخاوتِ نبوی کے دو نمایاں پہلو اجاگر کرتے ہیں: مسجدِ نبوی کا سایہ دار چبوترہ 'صفہ' اور غزوۂ حنین کے بعد مکہ کے قریب 'وادیٔ جعرانہ'۔ صفہ میں بے گھر اور نادار طلبہ و صحابہ مقیم رہتے؛ نبی کریم ﷺ ان کے ساتھ بیٹھ کر کھاتے، دودھ کا پیالہ ان سب میں بانٹتے—جیسا کہ صحیح البخاری (6452) میں حضرت ابوہریرہ رضی اللہ عنہ کا مشہور واقعہ ہے—اور آنے والے صدقات و ہدایا سب سے پہلے انہیں بھجواتے۔",
+          "دوسری طرف 8 ہجری میں جعرانہ کے مقام پر جب ہوازن کے ہزاروں اونٹ اور بکریاں جمع ہوئیں تو آپ نے تالیفِ قلب (المؤلفۃ قلوبہم) کے تحت نووارد سرداروں کو فراخ دلی سے عطا فرمایا تاکہ امن اور اسلام سے ان کے دل مانوس ہوں، مگر اپنے ذاتی گھرانے کے لیے خزانہ جمع نہ کیا۔ صفہ کی تنگی ہو یا جعرانہ کی وسعت، آپ کا دل ہر حال میں بے نیاز اور سخی رہا۔"
+        ],
+        "ar": [
+          "يرسم موضعان تاريخيان صورة كاملة لجوده ﷺ: الصفة في المسجد النبوي، ووادي الجعرانة بعد غزوة حنين. ففي الصفة أقام فقراء المهاجرين وطلبة العلم، وكان النبي ﷺ يتعهدهم بالطعام ويشركهم في قدح اللبن كما في قصة أبي هريرة الشهيرة في صحيح البخاري (6452).",
+          "وفي الجعرانة سنة 8 هـ حين امتلأ الوادي بغنائم هوازن، وزع العطايا السخية لتأليف قلوب حديثي العهد بالإسلام ولم يدخر منها لنفسه شيئاً. فاستوى قلبه في السعة والضيق عطاءً وزهداً."
+        ],
+        "hi": [
+          "दो ऐतिहासिक स्थान पैग़म्बर ﷺ की उदारता के पूर्ण आयाम दर्शाते हैं: मस्जिद-ए-नबवी का छायादार 'सुफ़्फ़ा' चबूतरा और हुनैन के बाद मक्का के पास 'जीराना' की घाटी। सुफ़्फ़ा में निर्धन और गृहविहीन विद्यार्थी निवास करते थे, जिनके साथ पैग़म्बर ﷺ स्वयं भोजन करते और दूध का प्याला बाँटते थे—जैसा सहीह अल-बुख़ारी (6452) में अबू हुरैरा (रज़ि.) के प्रसिद्ध प्रसंग में वर्णित है।",
+          "जीराना (8 हिजरी) में जब हजारों ऊँट और भेड़ें एकत्रित हुईं, तो उन्होंने नए समर्थकों के हृदय जीतने के लिए खुले हाथ से दान किया, पर अपने परिवार के लिए कोई निजी संचय नहीं किया। अभाव हो या प्रचुरता, उनका हृदय सदैव समान रूप से उदार रहा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6452 (Sharing a bowl of milk with Abu Hurayrah and the impoverished residents of as-Suffah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6452"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Multiplying Charity, Giving What One Loves, and Overcoming Greed",
+        "ur": "6. قرآنی دلائل: انفاق کی برکت، محبوب چیز خرچ کرنا اور بخل سے نجات",
+        "ar": "6. الأدلة القرآنية: مضاعفة الإنفاق وبذل المحبوب والوقاية من الشح",
+        "hi": "6. क़ुरआनी प्रमाण: दान की वृद्धि, प्रिय वस्तु का त्याग और लोभ से मुक्ति"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran constructs an entire spiritual economy around generosity. Surah al-Baqarah (2:261) compares those who spend in Allah's cause to 'a grain of corn that sprouts seven ears, in every ear a hundred grains—and Allah multiplies for whom He wills.' Surah Aal Imran (3:92) raises the bar from discarding leftovers to meaningful sacrifice: 'Never will you attain righteousness (al-birr) until you spend from that which you love.'",
+          "Equally incisive is Surah al-Hashr (59:9), which diagnoses greed (shuhh) as a spiritual prison: 'And whoever is protected from the stinginess of his own soul—it is those who will be the successful.' Meanwhile, Surah al-Baqarah (2:264) warns that charity must never be spoiled by reminding recipients of favors (mann) or causing emotional hurt (adha), while Surah Saba (34:39) assures believers that whatever they spend in goodness, Allah Himself replaces it."
+        ],
+        "ur": [
+          "قرآنِ مجید سخاوت کے گرد ایک مکمل روحانی معیشت قائم کرتا ہے۔ سورۃ البقرۃ (2:261) اللہ کی راہ میں خرچ کرنے کی مثال یوں بیان کرتی ہے جیسے ایک دانہ سات بالیاں اگائے اور ہر بالی میں سو دانے ہوں، اور اللہ جس کے لیے چاہے اور بڑھا دیتا ہے۔ سورۃ آل عمران (3:92) معیار بلند کرتے ہوئے فرماتی ہے: 'تم ہرگز نیکی (البر) کو نہیں پہنچ سکتے جب تک اپنی محبوب چیزوں میں سے خرچ نہ کرو۔'",
+          "سورۃ الحشر (59:9) بخل و حرص (شحِ نفس) کو روحانی قید قرار دیتے ہوئے فرماتی ہے: 'اور جو اپنے نفس کے بخل سے بچا لیے گئے وہی فلاح پانے والے ہیں۔' ساتھ ہی سورۃ البقرۃ (2:264) تنبیہ کرتی ہے کہ احسان جتلا کر اور دل دکھا کر اپنے صدقات ضائع نہ کرو، اور سورۃ سبا (34:39) وعدہ کرتی ہے کہ تم جو کچھ خیر میں خرچ کرتے ہو اللہ اس کا نعم البدل عطا فرماتا ہے۔"
+        ],
+        "ar": [
+          "يرسم القرآن الكريم منظومة إيمانية متكاملة للإنفاق؛ فتضرب سورة البقرة (2:261) مثلاً للمنفقين بحبة أنبتت سبع سنابل في كل سنبلة مائة حبة، وترفع سورة آل عمران (3:92) المعيار بقوله تعالى: لن تنالوا البر حتى تنفقوا مما تحبون.",
+          "وتشخّص سورة الحشر (59:9) الشح بوصفه حجاباً عن الفلاح: ومن يوق شح نفسه فأولئك هم المفلحون، كما تحذر سورة البقرة (2:264) من إبطال الصدقات بالمنّ والأذى، وتعد سورة سبأ (34:39) بأن ما أنفقه المؤمن فإن الله يخلفه."
+        ],
+        "hi": [
+          "क़ुरआन मजीद उदारता के इर्द-गिर्द एक संपूर्ण आध्यात्मिक अर्थशास्त्र प्रस्तुत करता है। सूरह अल-बक़रा (2:261) अल्लाह के मार्ग में खर्च करने की तुलना उस बीज से करती है जिससे सात बालियाँ उगती हैं और हर बाली में सौ दाने होते हैं। सूरह आल-इमरान (3:92) मानदंड ऊँचा करते हुए कहती है: 'तुम तब तक नेकी (अल-बिर्र) को नहीं पहुँच सकते जब तक उसमें से खर्च न करो जो तुम्हें प्रिय है।'",
+          "सूरह अल-हश्र (59:9) लोभ से रक्षा को सफलता की कुंजी बताती है, सूरह अल-बक़रा (2:264) अहसान जताकर या दिल दुखाकर दान को नष्ट करने से रोकती है, और सूरह सबा (34:39) आश्वस्त करती है कि जो भी भलाई में खर्च किया जाता है, अल्लाह उसकी भरपाई करता है।"
+        ]
+      },
+      "arabicQuote": "لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ ۚ وَمَا تُنفِقُوا مِن شَيْءٍ فَإِنَّ اللَّهَ بِهِ عَلِيمٌ",
+      "quoteTranslation": {
+        "en": "Never will you attain righteousness until you spend from that which you love; and whatever you spend, indeed Allah is Knowing of it. (Surah Aal Imran 3:92)",
+        "ur": "تم ہرگز نیکی کو نہیں پا سکتے جب تک اپنی محبوب چیزوں میں سے خرچ نہ کرو، اور جو کچھ تم خرچ کرتے ہو اللہ اسے خوب جاننے والا ہے۔ (سورۃ آل عمران 3:92)",
+        "ar": "سورة آل عمران (3:92): ارتقاء الإنفاق من الفضول إلى بذل ما تحبه النفس ابتغاء وجه الله.",
+        "hi": "तुम तब तक नेकी को नहीं पा सकते जब तक उस चीज़ में से खर्च न करो जो तुम्हें प्रिय है; और जो कुछ तुम खर्च करते हो, अल्लाह उसे भली-भाँति जानता है। (सूरह आल-इमरान 3:92)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Aal Imran 3:92, Surah al-Baqarah 2:261 & 2:264, and Surah Saba 34:39",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/92"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: The Upper Hand, Mount Uhud of Gold, and Everyday Charity",
+        "ur": "7. مستند احادیث: اوپر والا ہاتھ، احد کے برابر سونا اور ہر نیکی کا صدقہ ہونا",
+        "ar": "7. الأدلة من الحديث الصحيح: اليد العليا ومثل أُحد ذهباً وسعة الصدقة",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: देने वाला हाथ, उहुद के बराबर सोना और हर भलाई का सदक़ा होना"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet ﷺ taught generosity both through staggering personal example and through accessible principles for people of modest means. In Sahih al-Bukhari (2388 and 6445), Abu Dharr (RA) narrates the Prophet's ﷺ declaration: 'If I possessed gold equal to Mount Uhud, it would not please me that three nights should pass while I still had a single dinar of it left, except what I set aside to repay a debt.' In Sahih al-Bukhari (1427 and 1429), he taught that 'the upper hand (the giving hand) is better than the lower hand (the receiving hand),' and that the best charity is given while one is healthy, hopeful of life, and cautious of poverty (Sahih al-Bukhari 1419).",
+          "At the same time, he prevented the poor from ever feeling excluded from the virtue of generosity. In Sahih al-Bukhari (1417), he urged: 'Shield yourself from the Fire even with half a date—and if you do not have that, then with a kind word.' In Sahih Muslim (1006 and 1009), he broadened charity (sadaqah) to include every good deed: smiling warmly, reconciling two people, helping someone load their mount, removing a harmful obstacle from the road, and even spending lovingly on one's own family. And in Sahih al-Bukhari (1442), he reported that every morning two angels descend—one praying 'O Allah, give the generous spender replacement,' and the other praying 'O Allah, bring ruin upon the stingy hoarder.'"
+        ],
+        "ur": [
+          "نبی کریم ﷺ نے سخاوت کو غیر معمولی ذاتی مثال اور متوسط و غریب لوگوں کے لیے آسان اصولوں دونوں سے سکھایا۔ صحیح البخاری (2388 اور 6445) میں حضرت ابوذر رضی اللہ عنہ روایت کرتے ہیں کہ آپ ﷺ نے فرمایا: 'اگر میرے پاس احد پہاڑ کے برابر سونا ہو تو مجھے پسند نہیں کہ تین راتیں گزریں اور اس میں سے ایک دینار بھی میرے پاس باقی رہے، سوائے اس کے جو میں قرض کی ادائیگی کے لیے رکھوں۔' صحیح البخاری (1427 اور 1429) میں فرمایا: 'اوپر والا (دینے والا) ہاتھ نیچے والے (لینے والے) ہاتھ سے بہتر ہے۔'",
+          "ساتھ ہی آپ نے نادار افراد کو بھی سخاوت کے اجر سے محروم نہ رکھا۔ صحیح البخاری (1417) میں فرمایا: 'آگ سے بچو خواہ کھجور کے آدھے ٹکڑے کے ذریعے ہی سہی، اور اگر وہ بھی نہ ہو تو اچھی بات کہہ کر۔' صحیح مسلم (1006 اور 1009) میں ہر بھلائی کو صدقہ قرار دیا: خندہ پیشانی سے ملنا، دو لوگوں میں صلح کرانا، راستے سے تکلیف دہ چیز ہٹانا اور اپنے اہل و عیال پر محبت سے خرچ کرنا۔ اور صحیح البخاری (1442) میں بتایا کہ ہر صبح دو فرشتے اترتے ہیں: ایک خرچ کرنے والے کے لیے نعم البدل اور دوسرا بخل کرنے والے کے مال کی ہلاکت کی دعا کرتا ہے۔"
+        ],
+        "ar": [
+          "علّم النبي ﷺ الجود بقدوته الفريدة وبقواعد ميسرة تناسب الغني والفقير. ففي صحيح البخاري (2388 و6445) عن أبي ذر رضي الله عنه قال ﷺ: ما يسرني أن عندي مثل أحد هذا ذهباً تمضي عليّ ثالثة وعندي منه دينار إلا شيئاً أرصده لدَين. وفي صحيح البخاري (1427 و1429): اليد العليا خير من اليد السفلى.",
+          "وفتح باب الصدقة للفقراء أيضاً، فقال في صحيح البخاري (1417): اتقوا النار ولو بشق تمرة، فمن لم يجد فبكلمة طيبة. ووسّع مفهوم الصدقة في صحيح مسلم (1006 و1009) ليشمل كل معروف والنفقة على الأهل وإماطة الأذى عن الطريق. وأخبر في صحيح البخاري (1442) بدعاء الملكين كل صباح: اللهم أعط منفقاً خلفاً، وأعط ممسكاً تلفاً."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ ने उदारता को अपने असाधारण उदाहरण और सामान्य लोगों के लिए सरल सिद्धांतों दोनों के माध्यम से सिखाया। सहीह अल-बुख़ारी (2388 और 6445) में अबू ज़र (रज़ि.) से वर्णित है: 'यदि मेरे पास उहुद पर्वत के बराबर सोना हो, तो मुझे यह पसंद नहीं होगा कि तीन रातें बीतें और उसमें से एक दीनार भी मेरे पास बचा रहे, सिवाय उसके जो मैं कर्ज़ चुकाने के लिए अलग रखूँ।' सहीह अल-बुख़ारी (1427 और 1429) में उन्होंने बताया कि 'देने वाला हाथ लेने वाले हाथ से श्रेष्ठ है।'",
+          "साथ ही उन्होंने निर्धनों को भी उदारता के पुण्य से वंचित नहीं रखा। सहीह अल-बुख़ारी (1417) में कहा: 'आग से बचो चाहे आधे खजूर के दान से ही सही, और यदि वह भी न हो तो मधुर वचन से।' सहीह मुस्लिम (1006 और 1009) में हर नेकी—मुस्कान, रास्ते से काँटा हटाना और परिवार पर खर्च करना—को सदक़ा बताया, और सहीह अल-बुख़ारी (1442) में बताया कि प्रतिदिन सुबह दो फ़रिश्ते उदार दानदाता के लिए बरकत और कंजूस के लिए हानि की प्रार्थना करते हैं।"
+        ]
+      },
+      "arabicQuote": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ، فَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ",
+      "quoteTranslation": {
+        "en": "Protect yourselves from the Fire even with half a date; and if one cannot find that, then with a kind word. (Sahih al-Bukhari 1417; Sahih Muslim 1016)",
+        "ur": "جہنم کی آگ سے بچو اگرچہ کھجور کے آدھے ٹکڑے (کے صدقے) سے ہی سہی، اور اگر وہ بھی نہ پائے تو اچھی بات کہہ کر۔ (صحیح البخاری 1417؛ صحیح مسلم 1016)",
+        "ar": "متفق عليه: صحيح البخاري (1417) وصحيح مسلم (1016) في تيسير الصدقة وشرف الكلمة الطيبة.",
+        "hi": "नरक की आग से बचो चाहे आधे खजूर के दान से ही क्यों न हो, और यदि वह भी न मिले तो एक भली बात कहकर। (सहीह अल-बुख़ारी 1417; सहीह मुस्लिम 1016)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1417 (Half a date or a kind word), Hadith 1442 (Angels' daily supplication), and Hadith 6445 (Mount Uhud of gold)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1417"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1006 & 1009 (Every good deed as charity) and Hadith 2588 (Charity never decreases wealth)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1006"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Balanced Generosity Versus Financial Recklessness",
+        "ur": "8. علمی تشریحات: متوازن سخاوت بمقابلہ غیر ذمہ دارانہ اسراف",
+        "ar": "8. الشروح العلمية: الموازنة بين الجود المشروع والتفريط في حق الأهل",
+        "hi": "8. विद्वानों की व्याख्या: संतुलित उदारता बनाम आर्थिक लापरवाही"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars—including Imam Ibn al-Qayyim in Zad al-Ma'ad and Hafiz Ibn Hajar in Fath al-Bari—carefully explain the balance between extraordinary prophetic altruism and prudent family stewardship. While the Prophet ﷺ himself gave without fear because of his unmatched spiritual certitude (yaqin) and his household's willing consent, he explicitly guided ordinary believers not to impoverish their dependents. When Sa'd ibn Abi Waqqas (RA) fell ill and wished to bequeath all or half of his wealth to charity, the Prophet ﷺ restricted his bequest to one-third in Sahih al-Bukhari (1295), stating: 'Leaving your heirs financially secure is better than leaving them destitute, begging from people.'",
+          "Similarly, scholars point to Surah al-Furqan (25:67): 'Those who, when they spend, are neither extravagant (yusrifu) nor stingy (yaqturu), but hold a balanced middle course between them.' True Islamic generosity combines an open heart, disciplined personal budgeting, prioritizing close relatives and dependents first, giving quietly to preserve the recipient's dignity, and maintaining zero arrogance."
+        ],
+        "ur": [
+          "امام ابن القیم (زاد المعاد) اور حافظ ابن حجر (فتح الباری) جیسے علما غیر معمولی نبوی ایثار اور خاندانی مالی ذمہ داری کے درمیان درست توازن واضح کرتے ہیں۔ نبی کریم ﷺ کامل یقین اور اہلِ بیت کی رضامندی کے ساتھ سب کچھ عطا فرما دیتے تھے، مگر عام مسلمانوں کو اپنے زیرِ کفالت افراد کو بے سہارا چھوڑنے سے منع فرمایا۔ جب حضرت سعد بن ابی وقاص رضی اللہ عنہ نے بیماری میں اپنا سارا یا آدھا مال صدقہ کرنے کی وصیت چاہی تو صحیح البخاری (1295) میں آپ نے اسے ایک تہائی تک محدود فرمایا اور کہا: 'اپنے وارثوں کو خوش حال چھوڑنا اس سے بہتر ہے کہ انہیں لوگوں کے آگے ہاتھ پھیلانے پر مجبور چھوڑو۔'",
+          "اسی طرح علما سورۃ الفرقان (25:67) کے میزان کی طرف متوجہ کرتے ہیں کہ عباد الرحمن خرچ کرتے وقت نہ اسراف کرتے ہیں اور نہ بخل، بلکہ اعتدال پر رہتے ہیں۔ حقیقی اسلامی سخاوت کشادہ دل، منظم بجٹ، اہلِ خانہ اور رشتہ داروں کے حقوق کی اولیت، اور سائل کی عزتِ نفس کی حفاظت کا حسین امتزاج ہے۔"
+        ],
+        "ar": [
+          "يوضح ابن القيم في زاد المعاد وابن حجر في فتح الباري التوازن الدقيق بين جود النبي ﷺ الفائق وبين المسؤولية المالية للمسلم العادي. فبينما كان النبي ﷺ يُنفق بكمال يقينه ورضا أهله، أرشد الأمة إلى رعاية من يعولون؛ فلما أراد سعد بن أبي وقاص رضي الله عنه التصدق بماله كله أو شطره، قصره ﷺ على الثلث في صحيح البخاري (1295) قائلاً: إنك أن تذر ورثتك أغنياء خير من أن تذرهم عالة يتكففون الناس.",
+          "ويؤكد الفقهاء التوسط القرآني في سورة الفرقان (25:67): والذين إذا أنفقوا لم يسرفوا ولم يقتروا وكان بين ذلك قواماً، بحيث يجمع الجود بين سخاء القلب والإنفاق الواعي وحفظ كرامة المستفيد."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम (ज़ाद अल-मआद) और हाफ़िज़ इब्न हजर (फ़त्ह अल-बारी) पैग़म्बरी त्याग और पारिवारिक आर्थिक उत्तरदायित्व के बीच संतुलन स्पष्ट करते हैं। जहाँ पैग़म्बर ﷺ अपने अद्वितीय विश्वास (यक़ीन) और परिवार की सहमति से सब कुछ दे देते थे, वहीं उन्होंने सामान्य विश्वासियों को आश्रितों को असहाय छोड़ने से रोका। जब सअद बिन अबी वक़्क़ास (रज़ि.) ने अपनी सारी संपत्ति दान करने की इच्छा जताई, तो सहीह अल-बुख़ारी (1295) में उन्होंने वसीयत को एक-तिहाई तक सीमित करते हुए कहा: 'अपने उत्तराधिकारियों को आत्मनिर्भर छोड़ना उन्हें लोगों के सामने हाथ फैलाने के लिए छोड़ने से बेहतर है।'",
+          "विद्वान सूरह अल-फ़ुरक़ान (25:67) के मध्यमार्ग पर बल देते हैं कि सच्ची उदारता न अपव्यय है न कंजूसी—बल्कि आश्रितों की सुरक्षा, सचेत योजना और प्राप्तकर्ता की गरिमा की रक्षा के साथ खुले हृदय से देना है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1295 (Balancing charity with securing one's dependents — Sa'd ibn Abi Waqqas)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1295"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Furqan 25:67 (Balanced spending between extravagance and stinginess)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/25/67"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Hadith Compilations",
+        "ur": "9. متعلقہ تاریخی مآخذ اور حدیثی ذخائر",
+        "ar": "9. المصادر التاريخية والمجاميع الحديثية المعتمدة",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और हदीस संकलन"
+      },
+      "paragraphs": {
+        "en": [
+          "The historical record of prophetic generosity is anchored directly in Tier-1 Hadith collections: Sahih al-Bukhari (Hadiths 6, 421, 851, 1277, 1295, 1417, 1419, 1427, 1429, 1442, 2388, 3554, 3798, 6034, 6036, 6445, 6446, 6452) and Sahih Muslim (Hadiths 1006, 1009, 1016, 2311, 2312, 2452, 2588). These reports are transmitted through independent companion witnesses including Ibn Abbas, Jabir ibn Abdullah, Anas ibn Malik, Sahl ibn Sa'd, Abu Dharr, Abu Hurayrah, and Sa'd ibn Abi Waqqas (RA).",
+          "At Tier 2 and Tier 3, Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah documents his daily hospitality and food-sharing manners, while Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum provide the historical timeline of the Suffah, Tabuk fundraising, and the Ji'ranah distribution after Hunayn."
+        ],
+        "ur": [
+          "سخاوتِ نبوی کا تاریخی ریکارڈ براہِ راست درجہ اوّل کی کتبِ حدیث یعنی صحیح البخاری (احادیث 6، 421، 851، 1277، 1295، 1417، 1419، 1427، 1429، 1442، 2388، 3554، 3798، 6034، 6036، 6445، 6446، 6452) اور صحیح مسلم (1006، 1009، 1016، 2311، 2312، 2452، 2588) میں محفوظ ہے جن کے راوی متعدد جلیل القدر صحابہ ہیں۔",
+          "درجہ دوم میں الشمائل المحمدیہ آپ کی روزمرہ ضیافت و طعام کی عادات بیان کرتی ہے، جبکہ سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم صفہ، تبوک اور جعرانہ کی تقسیم کا مکمل تاریخی سیاق فراہم کرتی ہیں۔"
+        ],
+        "ar": [
+          "يتوثق جود النبي ﷺ في أوثق مصادر السنة: صحيح البخاري (6، 421، 851، 1277، 1295، 1417، 1419، 1427، 1429، 1442، 2388، 3554، 3798، 6034، 6036، 6445، 6446، 6452) وصحيح مسلم (1006، 1009، 1016، 2311، 2312، 2452، 2588) عن جمع كبير من الصحابة.",
+          "وتضيف الشمائل المحمدية وسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم السياقات التاريخية لأهل الصفة وغزوة تبوك وتوزيع غنائم الجعرانة."
+        ],
+        "hi": [
+          "पैग़म्बरी उदारता का प्रमाण सीधे प्रथम-श्रेणी ग्रंथों—सहीह अल-बुख़ारी (हदीस 6, 421, 851, 1277, 1295, 1417, 1419, 1427, 1429, 1442, 2388, 3554, 3798, 6034, 6036, 6445, 6446, 6452) और सहीह मुस्लिम (1006, 1009, 1016, 2311, 2312, 2452, 2588)—में सुरक्षित है।",
+          "द्वितीय और तृतीय श्रेणी में अश-शमाइल अल-मुहम्मदिय्याह, सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम सुफ़्फ़ा, तबूक और जीराना का विस्तृत ऐतिहासिक संदर्भ प्रस्तुत करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Narrations on the Prophet's hospitality, meals, and open-handed character",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Clarifications: 'Never Saying No' and the Etiquette of Asking",
+        "ur": "10. تاریخی وضاحتیں: 'کبھی نہیں نہ فرمانا' اور سوال کے آداب",
+        "ar": "10. الفروق التاريخية والتوضيحات: معنى عدم رده السائل وضوابط المسألة",
+        "hi": "10. ऐतिहासिक स्पष्टीकरण: 'कभी न न कहना' और याचना की मर्यादा"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars carefully reconcile Jabir's (RA) statement ('Never was he asked for anything and he said No') with the fact that the Prophet ﷺ also discouraged able-bodied people from habitual begging and sometimes had nothing physically in hand to give. Imam an-Nawawi explains that whenever he possessed something lawful to give, he gave it immediately; when he had nothing at hand, he never spoke a harsh 'No,' but either promised warmly for the future, remained gently silent, or prayed for the petitioner—echoing Surah al-Isra (17:28): 'Speak to them a gentle word.'",
+          "Likewise, while he gave freely to anyone who asked, he trained his companions in self-reliance and dignity. In Sahih al-Bukhari (1470–1471), he praised gathering firewood on one's own back over humiliating oneself by begging, and warned that repeated unnecessary begging erodes personal honor. Thus, prophetic generosity coexisted seamlessly with promoting economic self-respect."
+        ],
+        "ur": [
+          "شارحینِ حدیث حضرت جابر رضی اللہ عنہ کے قول ('کبھی سوال پر نہیں نہ فرمایا') اور ان مواقع کے درمیان تطبیق بیان کرتے ہیں جب آپ کے پاس فی الفور دینے کے لیے کچھ موجود نہ ہوتا یا آپ نے تندرست افراد کو گداگری سے روکا۔ امام نووی واضح کرتے ہیں کہ جب بھی کوئی جائز چیز موجود ہوتی آپ فوراً عطا فرما دیتے؛ اور اگر موجود نہ ہوتی تو سختی سے 'نہیں' کہنے کے بجائے نرم وعدہ یا دعا فرماتے، جو سورۃ الاسراء (17:28) کے حکم 'قولاً میسوراً' (نرم بات) کے عین مطابق ہے۔",
+          "ساتھ ہی آپ نے صحابہ کو خودداری اور محنت کی تربیت بھی دی۔ صحیح البخاری (1470-1471) میں آپ نے جنگل سے لکڑیاں کاٹ کر پیٹھ پر لاد کر بیچنے کو لوگوں کے آگے ہاتھ پھیلانے سے بہتر قرار دیا۔ یوں نبوی سخاوت اور معاشی خودداری دونوں ساتھ ساتھ چلتے تھے۔"
+        ],
+        "ar": [
+          "يجمع الإمام النووي وغيره بين قول جابر رضي الله عنه (ما سئل شيئاً قط فقال لا) وبين الأحوال التي لم يكن عنده ﷺ فيها ما يعطيه؛ فإذا وُجد المباح أعطاه فوراً، وإذا لم يوجد لم يجبه بـ(لا) الجافية، بل وعده بخير أو قال له قولاً ميسوراً عملاً بسورة الإسراء (17:28).",
+          "ومع جوده الواسع، ربّى أصحابه على التعفف والكسب الحلال؛ فمدح في صحيح البخاري (1470-1471) من يحتطب حزمة على ظهره ويستغني بها عن مسألة الناس، فجمع بين سخاء المعطي وكرامة الآخذ."
+        ],
+        "hi": [
+          "विद्वान जाबिर (रज़ि.) के कथन ('माँगने पर कभी न नहीं कहा') और उन परिस्थितियों का सुंदर सामंजस्य स्पष्ट करते हैं जब पैग़म्बर ﷺ के पास तत्काल देने को कुछ न होता। इमाम नववी बताते हैं कि जब भी वैध वस्तु उपलब्ध होती वे तुरंत दे देते, और न होने पर कठोर 'नहीं' कहने के बजाय कोमल वचन या आश्वासन देते—जो सूरह अल-इसरा (17:28) के अनुरूप है।",
+          "साथ ही उन्होंने स्वाभिमान और परिश्रम की शिक्षा भी दी: सहीह अल-बुख़ारी (1470-1471) में उन्होंने पीठ पर लकड़ी का गट्ठर लाकर बेचने को भीख माँगने से कहीं बेहतर बताया। इस प्रकार उदारता और आत्मसम्मान साथ-साथ चलते थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1470 & 1471 (Dignity of earning with one's own hands over begging)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1470"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Isra 17:28 (Speaking gently when unable to give immediately)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/17/28"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Economic-Social Impact",
+        "ur": "11. تاریخی اثرات اور معاشی و سماجی نتائج",
+        "ar": "11. الآثار التاريخية والنتائج الاقتصادية والاجتماعية",
+        "hi": "11. ऐतिहासिक परिणाम और आर्थिक-सामाजिक प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ example institutionalized wealth circulation so effectively that poverty steadily receded across early Madinan society. Combined with mandatory Zakah, voluntary Sadaqah, and perpetual endowments (Waqf), prophetic generosity prevented extreme wealth hoarding and bridged class divisions between rich merchants and penniless newcomers. As seen at al-Ji'ranah, generosity also softened hardened adversaries faster than polemical arguments ever could.",
+          "Across Islamic history, the Prophet's ﷺ teaching on ongoing charity (Sadaqah Jariyah, Sahih Muslim 1631) sparked one of the largest philanthropic networks in pre-modern world history—financing wells, canals, libraries, schools, debt-relief funds, and traveler hospices from Andalusia to South and Southeast Asia."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے اسوۂ سخاوت نے گردشِ دولت کو ایسا منظم کیا کہ ابتدائی مدنی معاشرے میں غربت بتدریج کم ہوتی گئی۔ فرض زکوٰۃ، نفلی صدقہ اور وقف کے امتزاج نے دولت کے ارتکاز کو روکا اور امیر و غریب کے درمیان فاصلے مٹائے۔ جعرانہ کے واقعے نے ثابت کیا کہ فراخ دلانہ عطا سخت ترین مخالفین کے دلوں کو بھی مسخر کر لیتی ہے۔",
+          "اسلامی تاریخ میں صدقۂ جاریہ کی نبوی تعلیم (صحیح مسلم 1631) نے عالمی تاریخ کا عظیم ترین فلاحی نیٹ ورک قائم کیا جس کے تحت اندلس سے جنوبی ایشیا تک کنویں، نہریں، کتب خانے، مدارس اور مسافر خانے صدیوں تک مفت خدمات انجام دیتے رہے۔"
+        ],
+        "ar": [
+          "رسّخ هدي النبي ﷺ في الجود تداول الثروة وتكافل المجتمع، فاجتمعت الزكاة والصدقة والوقف للحد من الفقر وتقليص الفجوة بين الأغنياء والفقراء، كما ألّف الجود قلوب خصوم الأمس كما حدث في الجعرانة.",
+          "وعبر التاريخ أثمرت تعليمات الصدقة الجارية (صحيح مسلم 1631) منظومة وقفية وخيرية كبرى مولت الآبار والمدارس والمكتبات ومساعدة الغارمين من الأندلس إلى شرق آسيا."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के उदार उदाहरण ने समाज में धन के प्रवाह को इतना प्रभावी बनाया कि निर्धनता धीरे-धीरे कम हुई। अनिवार्य ज़कात, स्वैच्छिक सदक़ा और स्थायी वक़्फ़ ने धन के केंद्रीकरण को रोका और वर्ग-भेद मिटाया। जीराना के प्रसंग ने दिखाया कि उदारता कठोर विरोधियों के हृदय भी जीत लेती है।",
+          "इस्लामी इतिहास में 'सदक़ा-ए-जारिया' (सहीह मुस्लिम 1631) की शिक्षा ने कुओं, पुस्तकालयों, विद्यालयों और धर्मशालाओं का एक विशाल लोक-कल्याणकारी तंत्र निर्मित किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1631 (Ongoing charity — Sadaqah Jariyah — whose reward continues after death)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1631"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from Prophetic Generosity",
+        "ur": "12. نبوی سخاوت سے حاصل ہونے والے اسباق",
+        "ar": "12. الدروس المستفادة من الجود والإيثار النبوي",
+        "hi": "12. पैग़म्बरी उदारता से मिलने वाली शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, generosity begins with trust in Allah, not with having a surplus: waiting until one feels 'rich enough' to give guarantees perpetual delay, because fear of future scarcity is a whisper of the ego. Second, quality matters—giving from what we genuinely value rather than discarded scraps fulfills Surah Aal Imran (3:92) and honors the dignity of recipients.",
+          "Third, generosity extends beyond currency to time, attention, hospitality, mentorship, forgiveness, and kind speech—ensuring no believer is ever too poor to be generous. Fourth, keeping charity free of boasting and condescension preserves its spiritual reward."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ سخاوت کی اصل بنیاد دولت کی فراوانی نہیں بلکہ اللہ پر توکل ہے؛ 'مزید مال آنے' کا انتظار انسان کو ہمیشہ کے لیے بخل میں مبتلا کر دیتا ہے۔ دوسرا سبق یہ ہے کہ ناکارہ بچا کھچا دینے کے بجائے اچھی اور محبوب چیز دینا سورۃ آل عمران (3:92) کا تقاضا اور مستحق کی عزت کا احترام ہے۔",
+          "تیسرا سبق یہ ہے کہ سخاوت صرف روپے پیسے تک محدود نہیں بلکہ وقت، توجہ، مہمان نوازی، علم بانٹنا اور اچھی بات کہنا بھی صدقہ ہے۔ چوتھا سبق یہ ہے کہ احسان جتلانے اور دکھاوے سے پاک دینا ہی اجر کو محفوظ رکھتا ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن الجود ثمرة اليقين بالله لا مجرد وفرة المال، فتأجيل الصدقة إلى وقت الغنى يفتح باب الشح. والدرس الثاني اختيار الجيد المحبوب للإنفاق لا الرديء، حفظاً لكرامة المحتاج وعملاً بسورة آل عمران (3:92).",
+          "والدرس الثالث شمول الجود للوقت والعلم والضيافة والكلمة الطيبة، فلا يعجز عنه فقير. والدرس الرابع صيانة العطاء عن المنّ والرياء."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि उदारता अतिरिक्त धन से नहीं बल्कि ईश्वर पर भरोसे से शुरू होती है; 'पर्याप्त अमीर' होने की प्रतीक्षा करने से दान सदैव टलता रहता है। दूसरी शिक्षा यह है कि बची-खुची अनुपयोगी वस्तुओं के बजाय अच्छी और प्रिय वस्तु देना प्राप्तकर्ता के सम्मान की रक्षा करता है।",
+          "तीसरी शिक्षा यह है कि उदारता धन तक सीमित नहीं—समय, ध्यान, आतिथ्य, मार्गदर्शन और मधुर वचन भी सदक़ा हैं। चौथी शिक्षा यह है कि दिखावे और अहसान जताने से मुक्त दान ही सच्चा पुण्य देता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1419 (Best charity is given in health and caution of need)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1419"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Planned Giving, Dignified Aid, and Generosity of Spirit",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: منظم انفاق، باعزت امداد اور دل کی فراخی",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: العطاء المنظم وحفظ كرامة المستفيد",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: नियोजित दान, सम्मानजनक सहायता और हृदय की विशालता"
+      },
+      "paragraphs": {
+        "en": [
+          "Muslims today can embody prophetic generosity systematically by automating a recurring portion of monthly income for verified charities, local food banks, student scholarships, clean-water Sadaqah Jariyah projects, and quiet support for struggling relatives—while intensifying giving during Ramadan just as the Prophet ﷺ did. Crucially, modern charitable work must strictly reject filming or photographing needy recipients for social media publicity, honoring the Quranic prohibition against harming recipients' dignity.",
+          "Beyond money, modern generosity shines when we share professional mentorship with young graduates, tip service workers fairly, host neighbors warmly, share useful knowledge without hoarding credit, and speak words of encouragement to discouraged people. Generosity of spirit heals an increasingly transactional world."
+        ],
+        "ur": [
+          "آج کے مسلمان ماہانہ آمدنی کا ایک مقررہ حصہ باقاعدگی سے مستند فلاحی اداروں، تعلیمی وظائف، صاف پانی کے صدقۂ جاریہ منصوبوں اور سفید پوش رشتہ داروں کی خاموش مدد کے لیے مختص کر کے نبوی سنت زندہ کر سکتے ہیں، خصوصاً رمضان المبارک میں انفاق بڑھا کر۔ نہایت ضروری ہے کہ جدید فلاحی کاموں میں مستحقین کی تصاویر اور ویڈیوز بنا کر سوشل میڈیا پر تشہیر کرنے سے مکمل گریز کیا جائے تاکہ ان کی عزتِ نفس مجروح نہ ہو۔",
+          "مالی صدقے کے علاوہ نوجوانوں کی پیشہ ورانہ رہنمائی کرنا، محنت کشوں کو کھلے دل سے اجرت دینا، پڑوسیوں کی مہمان نوازی اور دل جوئی کے کلمات کہنا جدید مادہ پرست دنیا میں روحانی سخاوت کی زندہ مثالیں ہیں۔"
+        ],
+        "ar": [
+          "يمكن للمسلم المعاصر تجسيد الجود النبوي بتخصيص نسبة ثابتة من دخله الشهري لمصارف موثوقة: إطعام الطعام، والمنح التعليمية، ومشاريع سقيا الماء كصدقة جارية، ودعم الأقارب المتعففين سراً—مع مضاعفة البذل في رمضان. ويجب تجنب تصوير المحتاجين لنشرهم على منصات التواصل صيانةً لكرامتهم.",
+          "كما يمتد الجود إلى بذل الخبرة المهنية للشباب، وإكرام العمال، وفتح البيت للضيافة، وتشجيع المكسورين بكلمة طيبة في عالم طغت عليه المادية."
+        ],
+        "hi": [
+          "आज मुस्लिम अपनी मासिक आय का एक निश्चित हिस्सा प्रामाणिक समाज-सेवा, छात्रवृत्ति, स्वच्छ पेयजल जैसी सदक़ा-ए-जारिया परियोजनाओं और ज़रूरतमंद रिश्तेदारों की गुप्त सहायता के लिए नियमित कर सकते हैं, विशेषकर रमज़ान में इसे बढ़ाते हुए। आधुनिक दान-कार्य में सोशल मीडिया प्रचार के लिए ज़रूरतमंदों के फ़ोटो या वीडियो बनाने से पूर्णतः बचना चाहिए ताकि उनकी गरिमा सुरक्षित रहे।",
+          "धन के अतिरिक्त युवाओं का करियर मार्गदर्शन करना, श्रमजीवियों को उदार पारिश्रमिक देना, पड़ोसियों का सत्कार करना और हताश लोगों को प्रोत्साहन देना आज की व्यावसायिक दुनिया में सच्ची उदारता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Baqarah 2:271 (Excellence of discreet charity to protect recipients' dignity)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/2/271"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic passages and Sahih Hadith cited in this chapter can be verified directly on Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah. Historical narratives of the Suffah, the Ansari hosts, Tabuk fundraising, and the Ji'ranah distribution are documented in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. Readers seeking juristic depth on Zakah and voluntary philanthropy may consult Kitab az-Zakah in Fath al-Bari and Sharh Sahih Muslim in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ میں براہِ راست قابلِ تصدیق ہیں۔ اصحابِ صفہ، تبوک اور جعرانہ کے واقعات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں دیکھے جا سکتے ہیں۔ مزید فقہی مطالعے کے لیے فتح الباری اور شرح صحیح مسلم کی کتاب الزکوٰۃ کے مطبوعہ نسخے مفید ہیں۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة المستشهد بها موثقة عبر Quran.com وSunnah.com في صحيح البخاري وصحيح مسلم والشمائل المحمدية، وتوثق كتب السيرة المعتمدة سياقات أهل الصفة وتبوك والجعرانة، وللاستزادة الفقهية يُرجع إلى كتاب الزكاة في فتح الباري وشرح صحيح مسلم."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह में सीधे सत्यापित की जा सकती हैं। सुफ़्फ़ा, तबूक और जीराना के ऐतिहासिक संदर्भ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sharh Sahih Muslim",
+          "author": "Imam Yahya ibn Sharaf an-Nawawi",
+          "referenceDetail": "Commentary on Kitab az-Zakah and Kitab al-Fada'il (the Prophet's generosity — print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Baqarah 2:261, 2:264, 2:271; Surah Aal Imran 3:92; Surah al-Hashr 59:9",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/59/9"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 6, 421, 851, 1277, 1295, 1417, 1419, 1427, 1442, 1470, 3554, 3798, 6034, 6036, 6445, 6452",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:6"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 1006, 1009, 1016, 1631, 2311, 2312, 2452, and 2588 on generosity and Sadaqah Jariyah",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2312"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Accounts of the Prophet's generosity and hospitality",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic guidance in spending, charity, and reliance on Allah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+      "author": "Abd al-Malik ibn Hisham",
+      "referenceDetail": "Distribution at al-Ji'ranah and brotherhood in Madinah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Chapters on the Prophet's generosity and the Tabuk endowment",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Comprehensive portrait of the Prophet's noble generosity",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

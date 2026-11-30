@@ -1,0 +1,631 @@
+{
+  "articleId": "seerah_03_cave_hira_first_revelation",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter relies directly on the Noble Quran (Surah al-Alaq 96:1-5, Surah al-Muddaththir 74:1-5, Surah al-Qadr 97:1) and Tier-1 Sahih Hadith (Sahih al-Bukhari 3 and 4; Sahih Muslim 160 and 161), supplemented by classical historical analysis in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. Historical discussions—such as the exact night in Ramadan, duration of the pause in revelation (fatrat al-wahy), and the nature of pre-revelation tahannuth—are presented transparently.",
+    "ur": "یہ باب بنیادی قرآنی نصوص (سورۃ العلق 96:1-5، سورۃ المدثر 74:1-5، سورۃ القدر 97:1) اور صحیح بخاری و مسلم کی درجہ اول احادیث (بخاری 3 اور 4؛ مسلم 160 اور 161) پر مبنی ہے، جس کے ساتھ سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کی کلاسیکی تشریحات شامل ہیں۔ رمضان کی متعین رات، فترتِ وحی کی مدت اور تحنث کی نوعیت سے متعلق علمی آراء دیانت داری سے بیان کی گئی ہیں۔",
+    "ar": "يعتمد هذا الفصل على النصوص القرآنية التأسيسية (العلق 96:1-5، المدثر 74:1-5، القدر 97:1) وأحاديث الصحيحين (البخاري 3 و4، مسلم 160 و161)، مع الاستعانة بسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، وعرض الفروق التاريخية في تحديد ليلة النزول ومدة فترة الوحي بموضوعية وأمانة.",
+    "hi": "यह अध्याय मूल कुरआनी आयतों (सूरह अल-अलक़ 96:1-5, सूरह अल-मुद्दस्सिर 74:1-5, सूरह अल-क़द्र 97:1) और प्रथम-श्रेणी सहीह हदीसों (सहीह अल-बुख़ारी 3 व 4; सहीह मुस्लिम 160 व 161) पर आधारित है, जिसे सीरत इब्न हिशाम, अल-बिदायह वन-निहायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम के शास्त्रीय विश्लेषण के साथ प्रस्तुत किया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Spiritual Crisis in Makkah & the Search for Pure Monotheism",
+        "ur": "1. تاریخی پس منظر: مکہ کا روحانی بحران اور خالص توحید کی تلاش",
+        "ar": "1. الخلفية التاريخية: أزمة مكة الروحية والبحث عن التوحيد الخالص",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: मक्का का आध्यात्मिक संकट और शुद्ध एकेश्वरवाद की खोज"
+      },
+      "paragraphs": {
+        "en": [
+          "By the year 610 CE, the Sanctuary of Makkah—built centuries earlier by Prophet Ibrahim (AS) and his son Isma'il (AS) for the worship of the One True God—had been crowded with hundreds of idols. Tribal arrogance, usury, exploitation of orphans and widows, and the horrific practice of burying infant daughters alive coexisted with outward pride in custodianship of the Ka'bah.",
+          "Deeply pained by this moral and spiritual decay, the forty-year-old Muhammad ibn Abdullah ﷺ never bowed to an idol, never swore by al-Lat or al-Uzza, and withdrew increasingly from Makkah's clamor to seek truth in quiet contemplation. Across the wider world, both the Byzantine and Sasanian empires were locked in devastating imperial wars while older scriptural traditions had fractured into bitter sectarian disputes. Humanity stood at the threshold of the final universal revelation."
+        ],
+        "ur": [
+          "610 عیسوی تک مکہ کا مقدس حرم—جسے صدیوں قبل حضرت ابراہیمؑ اور حضرت اسماعیلؑ نے اللہ وحدہ لا شریک کی عبادت کے لیے تعمیر کیا تھا—سینکڑوں بتوں سے بھر چکا تھا۔ قبائلی غرور، سود، یتیموں اور بیواؤں کا استحصال اور بچیوں کو زندہ درگور کرنے جیسی سفاکی کعبہ کی تولیت کے کھوکھلے فخر کے ساتھ جمع ہو گئی تھی۔",
+          "اس اخلاقی و روحانی زوال سے دل برداشتہ چالیس سالہ محمد بن عبد اللہ ﷺ نے کبھی کسی بت کو سجدہ نہ کیا، کبھی لات و عزیٰ کی قسم نہ کھائی، اور مکہ کے ہنگاموں سے الگ ہو کر تنہائی میں حق کی جستجو اور عبادت کی طرف مائل ہو گئے۔ عالمی سطح پر رومی اور ساسانی سلطنتیں تباہ کن جنگوں میں الجھی تھیں، اور انسانیت آخری آفاقی وحی کے نزول کی منتظر تھی۔"
+        ],
+        "ar": [
+          "بحلول عام 610م كان المسجد الحرام—الذي بناه إبراهيم وإسماعيل عليهما السلام لتوحيد الله—قد امتلأ بمئات الأصنام، وتفشّت العصبية والربا وأكل أموال اليتامى ووأد البنات إلى جانب التفاخر الشكلي بسدانة الكعبة.",
+          "تألم محمد بن عبد الله ﷺ وهو يشارف الأربعين من هذا الانحدار، ولم يسجد لصنم قط، وأخذ يعتزل صخب مكة للخلوة والتفكر في الكون وخالقه. وكانت الإنسانية آنذاك على أعتاب اللحظة الفاصلة في التاريخ: نزول الوحي الخاتم."
+        ],
+        "hi": [
+          "610 ईस्वी तक मक्का का पवित्र काबा—जिसे सदियों पहले पैग़ंबर इब्राहीम (अलै.) और इस्माईल (अलै.) ने एकमात्र ईश्वर की उपासना के लिए बनाया था—सैकड़ों मूर्तियों से भर चुका था। क़बायली अहंकार, सूदखोरी, अनाथों के शोषण और कन्या-वध जैसी कुप्रथाएँ समाज को जकड़े हुए थीं।",
+          "इस नैतिक पतन से व्यथित चालीस वर्षीय मुहम्मद इब्न अब्दुल्लाह ﷺ ने कभी किसी मूर्ति को प्रणाम नहीं किया और मक्का के कोलाहल से दूर एकांत में सत्य के चिंतन की ओर प्रवृत्त होने लगे। मानवता अंतिम सार्वभौमिक दिव्य संदेश के मुहाने पर खड़ी थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Spiritual condition of Arabia and the Prophet's ﷺ retreats before revelation",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Preceding Preparation: True Dreams (ar-Ru'ya as-Sadiqah) & Solitude in Cave Hira",
+        "ur": "2. پیشگی تیاری: سچے خواب (رؤیائے صادقہ) اور غارِ حرا میں خلوت نشینی",
+        "ar": "2. التمهيد الرباني: الرؤيا الصادقة والتحنث في غار حراء",
+        "hi": "2. पूर्ववर्ती तैयारी: सच्चे स्वप्न और हीरा की गुफा में एकांत साधना"
+      },
+      "paragraphs": {
+        "en": [
+          "As Aishah (RA) narrates in Sahih al-Bukhari (3), divine revelation did not arrive abruptly; Allah first prepared the Prophet's ﷺ heart through six months of crystal-clear true dreams (ar-ru'ya as-sadiqah) that came to pass as unmistakably as the breaking of dawn. Alongside these dreams, solitude became deeply beloved to him.",
+          "He would take simple provisions from his wife Khadijah (RA) and climb Jabal an-Nur to the small, quiet rocky cavity of Cave Hira, remaining there for nights at a time engaged in tahannuth (devotional reflection and worship of the Creator) before returning to Khadijah to replenish his supplies. Classical scholars note that this spiritual preparation conditioned his heart to receive the immense weight of divine revelation."
+        ],
+        "ur": [
+          "جیسا کہ حضرت عائشہؓ صحیح بخاری (3) میں روایت فرماتی ہیں، وحی کا آغاز اچانک نہیں ہوا بلکہ اللہ تعالیٰ نے چھ ماہ تک سچے خوابوں (رؤیائے صادقہ) کے ذریعے آپ ﷺ کے قلبِ مبارک کو تیار فرمایا؛ آپ جو خواب دیکھتے وہ صبح کی روشنی کی طرح پورا ہوتا۔ اسی دوران تنہائی آپ ﷺ کو محبوب بنا دی گئی۔",
+          "آپ ﷺ حضرت خدیجہؓ سے سادہ زادِ راہ لے کر جبلِ نور پر واقع غارِ حرا میں تشریف لے جاتے اور کئی کئی راتیں تحنث (یکسوئی سے اللہ کی عبادت و تفکر) میں گزارتے، پھر زادِ راہ لینے گھر واپس آتے۔ علماء کے نزدیک یہ روحانی خلوت وحی کے عظیم بوجھ کو برداشت کرنے کی الٰہی تیاری تھی۔"
+        ],
+        "ar": [
+          "كما روت أم المؤمنين عائشة رضي الله عنها في صحيح البخاري (3)، لم يفاجئ الوحي قلب النبي ﷺ بغتةً، بل مهّد الله له ستة أشهر بالرؤيا الصالحة في النوم فكان لا يرى رؤيا إلا جاءت مثل فلق الصبح، ثم حُبّب إليه الخلاء.",
+          "فكان يأخذ الزاد من بيت خديجة رضي الله عنها ويصعد إلى غار حراء فيتحنث فيه الليالي ذوات العدد—أي يتعبد ويتفكر—قبل أن يرجع إلى أهله ليتزود لمثلها، تهيئةً لقلبه الشريف لتحمّل أمانة الوحي."
+        ],
+        "hi": [
+          "सहीह अल-बुख़ारी (3) में आयशा (रज़ि.) के वर्णन के अनुसार, दिव्य संदेश अचानक नहीं आया; बल्कि अल्लाह ने पहले छह महीनों तक सच्चे स्वप्नों (रु'या सादिक़ा) के माध्यम से आपका हृदय तैयार किया, जो प्रभात की किरणों की तरह सत्य सिद्ध होते थे। इसके साथ ही एकांत आपको अत्यंत प्रिय हो गया।",
+          "आप ख़दीजा (रज़ि.) से साधारण भोजन लेकर जबल अन-नूर की हीरा गुफा में जाते और अनेक रातें 'तहन्नुस' (सृष्टिकर्ता के ध्यान और उपासना) में व्यतीत करते, फिर सामग्री लेने घर लौटते।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3 (Beginning of revelation: true dreams and solitude in Cave Hira)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Chronological Account: Jibril's Descent, 'Iqra', Khadijah's Consolation & Waraqah's Testimony",
+        "ur": "3. ترتیب وار تفصیل: جبریلؑ کی آمد، 'اقرأ'، حضرت خدیجہؓ کی تسلی اور ورقہ بن نوفل کی گواہی",
+        "ar": "3. السرد التاريخي: نزول جبريل و«اقرأ» وتثبيت خديجة وشهادة ورقة بن نوفل",
+        "hi": "3. कालानुक्रमिक विवरण: जिब्रील का आगमन, 'इक़रा', ख़दीजा की सांत्वना और वरक़ा की गवाही"
+      },
+      "paragraphs": {
+        "en": [
+          "During a blessed night of Ramadan in 610 CE, while Muhammad ﷺ was absorbed in devotion inside Cave Hira, Angel Jibril (AS) appeared before him and commanded: 'Read!' (Iqra!). Muhammad ﷺ replied honestly, 'I am not a reader' (Ma ana bi-qari'). The angel seized him in a powerful embrace until he reached the limit of his strength, released him, and commanded a second time: 'Read!' Again he replied, 'I am not a reader.' A second embrace followed, then a third, after which Jibril (AS) released him and recited the first five verses of Surah al-Alaq (96:1-5): 'Read in the name of your Lord who created—created man from a clinging substance. Read, and your Lord is the Most Generous—who taught by the pen, taught man that which he knew not.'",
+          "Overwhelmed by the awe of this direct heavenly encounter, the Prophet ﷺ hurried down the mountain to his wife Khadijah (RA), his heart trembling, crying out: 'Cover me! Cover me!' (Zammiluni, zammiluni!). She wrapped him gently until his fear subsided, listened carefully to what had occurred, and uttered one of the most profound declarations of moral insight in human history: 'Never! By Allah, Allah will never disgrace you! You maintain kinship ties, bear the burdens of the weak, earn for the destitute, honor your guests, and assist people in the calamities of truth.'",
+          "Showing remarkable wisdom, Khadijah (RA) then brought him to her elderly, learned Christian cousin Waraqah ibn Nawfal, a blind scholar who had studied the Hebrew and Aramaic scriptures. After listening attentively to the Prophet's ﷺ account, Waraqah declared with certainty: 'This is the Namus (the Angel of Revelation) whom Allah sent down to Musa (AS)! Would that I were a young man and alive when your own people drive you out!' Astonished, the Prophet ﷺ asked, 'Will they truly drive me out?' Waraqah replied, 'Yes—never has a man come with what you have brought except that he was met with hostility; and if I live to see your day, I will support you with a mighty support.'",
+          "Soon after Waraqah passed away, there followed a pause in revelation (fatrat al-wahy) that weighed heavily on the Prophet ﷺ. Then, as Jabir ibn Abdullah (RA) narrates in Sahih al-Bukhari (4), while walking he heard a voice from the sky, looked up, and beheld the same angel who had come to him at Hira seated on a throne between heaven and earth. Returning home saying 'Cover me,' Allah revealed the opening verses of Surah al-Muddaththir (74:1-5): 'O you who covers himself, arise and warn!'—inaugurating the active prophetic mission and ushering in continuous, uninterrupted revelation."
+        ],
+        "ur": [
+          "610ء کے ماہِ رمضان کی ایک بابرکت رات جب نبی اکرم ﷺ غارِ حرا میں عبادت میں مصروف تھے، حضرت جبریلؑ حاضر ہوئے اور فرمایا: 'پڑھیے!' (اقرأ)۔ آپ ﷺ نے سادگی سے عرض کیا: 'میں پڑھنا نہیں جانتا۔' فرشتے نے آپ کو مضبوطی سے بھینچا یہاں تک کہ شدت محسوس ہوئی، پھر چھوڑ کر دوبارہ فرمایا: 'پڑھیے!' آپ ﷺ نے پھر وہی جواب دیا۔ دوسری اور تیسری مرتبہ بھینچ کر چھوڑنے کے بعد حضرت جبریلؑ نے سورۃ العلق کی ابتدائی پانچ آیات (96:1-5) تلاوت فرمائیں: 'پڑھیے اپنے رب کے نام سے جس نے پیدا کیا، انسان کو جمے ہوئے خون سے پیدا کیا، پڑھیے اور آپ کا رب بڑا کریم ہے جس نے قلم کے ذریعے تعلیم دی، انسان کو وہ سکھایا جو وہ نہیں جانتا تھا۔'",
+          "اس عظیم آسمانی تجربے کی ہیبت سے لرزتے دل کے ساتھ آپ ﷺ گھر تشریف لائے اور حضرت خدیجہؓ سے فرمایا: 'مجھے چادر اُڑھا دو، مجھے چادر اُڑھا دو!' (زملونی، زملونی)۔ انہوں نے کمال محبت سے چادر اُڑھائی، جب اضطراب کم ہوا تو پورا واقعہ سنا اور تاریخِ انسانیت کے سب سے بصیرت افروز الفاظ میں تسلی دی: 'ہرگز نہیں! اللہ کی قسم، اللہ آپ کو کبھی رسوا نہیں کرے گا؛ آپ صلہ رحمی کرتے ہیں، بے کسوں کا بوجھ اٹھاتے ہیں، ناداروں کے لیے کماتے ہیں، مہمان نوازی کرتے ہیں اور حق کی آزمائشوں میں لوگوں کی مدد کرتے ہیں۔'",
+          "پھر حضرت خدیجہؓ کمال دانائی سے آپ ﷺ کو اپنے نابینا عالم چچازاد بھائی ورقہ بن نوفل کے پاس لے گئیں جو عبرانی کتبِ سابقہ کے عالم تھے۔ واقعہ سن کر ورقہ پکار اٹھے: 'یہ وہی ناموس (فرشتۂ وحی) ہے جو حضرت موسیٰؑ پر اترا تھا! کاش میں اس وقت جوان اور زندہ ہوتا جب آپ کی قوم آپ کو نکال دے گی!' آپ ﷺ نے حیرت سے پوچھا: 'کیا وہ مجھے نکال دیں گے؟' ورقہ نے کہا: 'ہاں، جو بھی آپ جیسا پیغام لے کر آیا اس سے دشمنی کی گئی؛ اگر میں وہ دن پا گیا تو آپ کی بھرپور مدد کروں گا۔'",
+          "ورقہ کے انتقال کے بعد کچھ عرصہ وحی رکی رہی (فترتِ وحی)۔ پھر صحیح بخاری (4) میں حضرت جابر بن عبد اللہؓ کی روایت کے مطابق ایک روز چلتے ہوئے آسمان سے آواز آئی، آپ ﷺ نے اوپر دیکھا تو حرا والا فرشتہ آسمان و زمین کے درمیان کرسی پر جلوہ افروز تھا۔ گھر آ کر چادر اوڑھنے کے بعد سورۃ المدثر کی ابتدائی آیات (74:1-5) نازل ہوئیں: 'اے چادر اوڑھنے والے! اٹھیے اور خبردار کیجیے!' اور یوں باقاعدہ تبلیغِ رسالت اور مسلسل وحی کا آغاز ہو گیا۔"
+        ],
+        "ar": [
+          "في ليلة مباركة من رمضان سنة 610م، بينما كان النبي ﷺ في غار حراء، جاءه الملك جبريل عليه السلام فقال: «اقرأ»، قال ﷺ: «ما أنا بقارئ»، فأخذه فغطّه حتى بلغ منه الجهد ثم أرسله وقال: «اقرأ»، ثلاث مرات، ثم تلا عليه مطلع سورة العلق (96:1-5): «اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ ۝ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ۝ الَّذِي عَلَّمَ بِالْقَلَمِ ۝ عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ».",
+          "فرجع النبي ﷺ يرجف فؤاده إلى السيدة خديجة رضي الله عنها قائلاً: «زملوني زملوني»، فزمّلته حتى ذهب عنه الروع ثم ثبتته بكلماتها الخالدة: «كلا والله ما يخزيك الله أبداً؛ إنك لتصل الرحم، وتحمل الكل، وتكسب المعدوم، وتقري الضيف، وتعين على نوائب الحق».",
+          "ثم انطلقت به بحكمة إلى ابن عمها ورقة بن نوفل—الذي كان يكتب الكتاب العبراني—فلما سمع الخبر قال: «هذا الناموس الذي نزّل الله على موسى، يا ليتني فيها جذعاً إذ يخرجك قومك»، فعجب النبي ﷺ: «أوَمخرجي هم؟» فقال ورقة: «نعم، لم يأتِ رجل قط بمثل ما جئت به إلا عودي».",
+          "وبعد وفاة ورقة فتر الوحي فترة، ثم كما روى جابر بن عبد الله رضي الله عنهما في صحيح البخاري (4)، رأى النبي ﷺ الملك الذي جاءه بحراء جالساً على كرسي بين السماء والأرض، فرجع يقول «دثروني»، فأنزل الله مطلع سورة المدثر (74:1-5): «يَا أَيُّهَا الْمُدَّثِّرُ ۝ قُمْ فَأَنذِرْ»، فحمي الوحي وتتابع وبدأت الدعوة."
+        ],
+        "hi": [
+          "610 ईस्वी में रमज़ान की एक पावन रात जब मुहम्मद ﷺ हीरा गुफा में ध्यानमग्न थे, फ़रिश्ते जिब्रील (अलै.) प्रकट हुए और कहा: 'पढ़ो!' (इक़रा!)। आपने कहा: 'मैं पढ़ना नहीं जानता।' फ़रिश्ते ने तीन बार आपको दृढ़ आलिंगन में लिया और फिर सूरह अल-अलक़ की प्रथम पाँच आयतें (96:1-5) सुनाईं: 'पढ़ो अपने पालनहार के नाम से जिसने सृष्टि रची—मनुष्य को जमे हुए रक्त-पिंड से बनाया। पढ़ो, और तुम्हारा पालनहार परम उदार है, जिसने क़लम से शिक्षा दी, मनुष्य को वह सिखाया जो वह नहीं जानता था।'",
+          "इस अद्भुत आध्यात्मिक अनुभव से काँपते हृदय के साथ आप घर लौटे और ख़दीजा (रज़ि.) से कहा: 'मुझे ओढ़ा दो, मुझे ओढ़ा दो!' उन्होंने स्नेह से आपको ढँका और इतिहास के सबसे अविस्मरणीय शब्दों में ढाँढस बँधाया: 'कदापि नहीं! अल्लाह की क़सम, अल्लाह आपको कभी अपमानित नहीं करेगा; आप रिश्तों को जोड़ते हैं, असहायों का बोझ उठाते हैं, निर्धनों की सहायता करते हैं, अतिथियों का सत्कार करते हैं और सत्य की विपत्तियों में लोगों का साथ देते हैं।'",
+          "इसके बाद ख़दीजा (रज़ि.) आपको अपने विद्वान चचेरे भाई वरक़ा इब्न नौफ़ल के पास ले गईं जो प्राचीन धर्मग्रंथों के ज्ञाता थे। घटना सुनकर वरक़ा बोले: 'यह वही नामूस (वह्य का फ़रिश्ता) है जो मूसा (अलै.) पर उतरा था! काश मैं तब जीवित होता जब आपका क़बीला आपको निकाल देगा!' पैग़ंबर ﷺ ने विस्मय से पूछा: 'क्या वे मुझे निकाल देंगे?' वरक़ा ने उत्तर दिया: 'हाँ, जो भी आपका-सा संदेश लाया उसका विरोध किया गया।'",
+          "वरक़ा के निधन के बाद कुछ समय वह्य रुकी रही (फ़तरत अल-वह्य)। फिर सहीह अल-बुख़ारी (4) के अनुसार आकाश में पुनः उसी फ़रिश्ते के दर्शन के बाद सूरह अल-मुद्दस्सिर (74:1-5) अवतरित हुई: 'हे चादर ओढ़ने वाले, उठो और सावधान करो!'—और इस प्रकार निरंतर वह्य और प्रचार-अभियान प्रारंभ हुआ।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3 (Cave Hira, Khadijah RA, Waraqah) & Hadith 4 (Fatrat al-Wahy & Surah al-Muddaththir)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 160 & 161 (Book of Faith — Beginning of Revelation to the Messenger of Allah ﷺ)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:160"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Key Figures at the Dawn of Revelation",
+        "ur": "4. آغازِ وحی کی مرکزی شخصیات",
+        "ar": "4. الشخصيات المحورية في فجر الوحي",
+        "hi": "4. वह्य के प्रभात की प्रमुख विभूतियाँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Four luminous figures frame the opening moment of Islamic history: the Prophet Muhammad ﷺ himself, receiving the final scripture at age forty with humility and awe rather than ambition; Angel Jibril (AS), the trustworthy spirit (ar-Ruh al-Amin) who conveyed the Quran from Allah; Umm al-Mu'minin Khadijah bint Khuwaylid (RA), the first believer in Islam whose emotional steadiness and moral discernment anchored the Prophet ﷺ immediately; and Waraqah ibn Nawfal, the aged monotheist scholar who connected the newly revealed Quran to the continuous prophetic lineage of Musa (AS) and Isa (AS).",
+          "Equally vital are Aishah bint Abi Bakr (RA) and Jabir ibn Abdullah (RA), the Companions whose meticulous narrations in Sahih al-Bukhari and Sahih Muslim preserved every nuance of this founding moment for all subsequent generations."
+        ],
+        "ur": [
+          "اسلامی تاریخ کے اس افتتاحی لمحے میں چار عظیم شخصیات نمایاں ہیں: نبی اکرم محمد ﷺ جنہوں نے چالیس برس کی عمر میں کسی اقتدار کی طلب کے بغیر کامل خشیت و تواضع سے آخری وحی وصول فرمائی؛ حضرت جبریلؑ (روح الامین) جو اللہ کا پیغام لے کر اترے؛ ام المؤمنین حضرت خدیجہؓ جو اسلام کی اولین مومنہ بنیں اور اپنے اخلاقی استدلال سے آپ ﷺ کا سہارا بنیں؛ اور معمر عالم ورقہ بن نوفل جنہوں نے نئی وحی کو حضرت موسیٰؑ اور سابقہ انبیاء کے تسلسل سے جوڑا۔",
+          "اسی کے ساتھ حضرت عائشہؓ اور حضرت جابر بن عبد اللہؓ کا کردار نہایت اہم ہے جن کی دقیق روایات نے صحیح بخاری و مسلم میں اس عظیم واقعے کی ہر تفصیل محفوظ کر دی۔"
+        ],
+        "ar": [
+          "تتألق في فجر الوحي أربع شخصيات محورية: النبي محمد ﷺ المتلقي للوحي بخشية وتواضع في الأربعين من عمره، وجبريل عليه السلام الروح الأمين، وأم المؤمنين خديجة بنت خويلد رضي الله عنها أول من آمن به وثبّتته، وورقة بن نوفل العالم المسن الذي شهد باتصال الوحي بنبوة موسى عليه السلام.",
+          "كما حفظت السيدة عائشة رضي الله عنها وجابر بن عبد الله رضي الله عنهما تفاصيل هذه اللحظة التأسيسية بأدق رواية في الصحيحين."
+        ],
+        "hi": [
+          "इस्लामी इतिहास के इस आरंभिक क्षण में चार प्रमुख व्यक्तित्व केंद्र में हैं: पैग़ंबर मुहम्मद ﷺ, फ़रिश्ते जिब्रील (अलै.), प्रथम विश्वासी ख़दीजा बिन्त ख़ुवैलद (रज़ि.), तथा प्राचीन शास्त्रों के विद्वान वरक़ा इब्न नौफ़ल जिन्होंने इस दिव्य संदेश को मूसा (अलै.) की पैग़ंबरी परंपरा से जोड़ा।",
+          "आयशा (रज़ि.) और जाबिर इब्न अब्दुल्लाह (रज़ि.) की सटीक रिवायतों ने इस ऐतिहासिक घटना को सहीहैन में सदा के लिए सुरक्षित रखा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3 & Hadith 4 (Narrations of Aishah RA and Jabir ibn Abdullah RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Geographic Context: Jabal an-Nur & Cave Hira Overlooking the Ka'bah",
+        "ur": "5. جغرافیائی تناظر: جبلِ نور اور کعبہ رخ غارِ حرا",
+        "ar": "5. السياق الجغرافي: جبل النور وغار حراء المطل على الكعبة",
+        "hi": "5. भौगोलिक संदर्भ: जबल अन-नूर और काबा की ओर खुलती हीरा गुफा"
+      },
+      "paragraphs": {
+        "en": [
+          "Jabal an-Nur (Mountain of Light) rises steeply about four kilometers northeast of al-Masjid al-Haram in Makkah to an elevation of roughly 640 meters. Near its summit lies Cave Hira—not a vast cavern, but a humble, narrow natural cleft in the rock just large enough for one or two people to sit or stand in prayer, opening directly in the direction of the Ka'bah below.",
+          "Climbing its rugged stone slopes took sustained physical effort, especially in the desert heat, underscoring how deeply the Prophet ﷺ cherished quiet devotion far above Makkah's markets—and how tenderly Khadijah (RA) supported him, even carrying food up the steep mountain path herself."
+        ],
+        "ur": [
+          "جبلِ نور مکہ مکرمہ میں مسجدِ حرام سے تقریباً چار کلومیٹر شمال مشرق میں واقع ایک بلند اور ڈھلوان پہاڑ ہے جس کی بلندی تقریباً 640 میٹر ہے۔ اس کی چوٹی کے قریب غارِ حرا واقع ہے—جو کوئی وسیع غار نہیں بلکہ چٹان کا ایک سادہ، مختصر شگاف ہے جہاں ایک یا دو افراد عبادت کر سکتے ہیں اور اس کا رخ براہِ راست نیچے واقع بیت اللہ کی طرف کھلتا ہے۔",
+          "اس کی کٹھن چڑھائی پر بارہا جانا اس امر کا ثبوت ہے کہ نبی اکرم ﷺ کو اللہ کی تنہا عبادت سے کس قدر گہری محبت تھی—اور حضرت خدیجہؓ کس قدر ایثار کے ساتھ ان کا سہارا بنتی تھیں۔"
+        ],
+        "ar": [
+          "يقع جبل النور شمال شرق المسجد الحرام بنحو أربعة كيلومترات ويرتفع قرابة 640 متراً، وقرب قمته يقع غار حراء وهو تجويف صخري متواضع يتسع لشخص أو شخصين ويطل باتجاه الكعبة المشرفة.",
+          "ويبرز صعود النبي ﷺ المتكرر إلى هذه القمة الوعرة مدى تعلقه بالخلوة والعبادة، كما يُظهر تضحية السيدة خديجة رضي الله عنها في تزويده بالطعام ودعمه."
+        ],
+        "hi": [
+          "जबल अन-नूर (प्रकाश का पर्वत) मक्का में मस्जिद-अल-हरम से लगभग चार किलोमीटर उत्तर-पूर्व में करीब 640 मीटर ऊँचा पर्वत है। इसके शिखर के निकट हीरा गुफा एक संकरी प्राकृतिक चट्टानी खोह है जो सीधे नीचे स्थित काबा की दिशा में खुलती है।",
+          "इसके दुर्गम पथ पर बार-बार चढ़ना पैग़ंबर ﷺ की एकांत उपासना के प्रति गहरी लगन और ख़दीजा (रज़ि.) के निस्वार्थ सहयोग को दर्शाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Description of Cave Hira on Jabal an-Nur and the night of revelation",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Primary Quranic Evidence: 'Iqra' — Knowledge, Creation & the Pen",
+        "ur": "6. قرآنی دلائل: 'اقرأ' — علم، تخلیق اور قلم کا عظیم پیغام",
+        "ar": "6. الأدلة القرآنية: «اقرأ» — العلم والخلق وشرف القلم",
+        "hi": "6. प्रमुख कुरआनी प्रमाण: 'इक़रा' — ज्ञान, सृष्टि और क़लम का संदेश"
+      },
+      "paragraphs": {
+        "en": [
+          "The very first words of the final divine scripture to humanity (Surah al-Alaq 96:1-5) were not a command to conquer, nor even a ritual code, but an exhilarating summons to read, learn, reflect on human creation, and honor the pen—always anchored 'in the name of your Lord who created.' Linking faith with literacy and knowledge at the dawn of Islam transformed a predominantly oral desert society into a civilization of libraries, scholarship, and preservation.",
+          "Surah al-Qadr (97:1) and Surah al-Baqarah (2:185) confirm that the descent of the Quran began on Laylat al-Qadr during the blessed month of Ramadan, while Surah al-Muddaththir (74:1-5) launched the public prophetic calling: 'Arise and warn, and glorify your Lord, and purify your garments, and shun defilement.'"
+        ],
+        "ur": [
+          "انسانیت کے نام آخری الٰہی کتاب کے اولین الفاظ (سورۃ العلق 96:1-5) کسی جنگ یا محض رسم کا حکم نہیں بلکہ پڑھنے، علم سیکھنے، انسانی تخلیق پر غور کرنے اور قلم کی عظمت کا اعلان تھے—جس کی بنیاد 'اپنے رب کے نام سے' رکھی گئی۔ ایمان کو علم و قلم سے جوڑ کر اسلام نے ایک اُمّی معاشرے کو علم و تہذیب کا علمبردار بنا دیا۔",
+          "سورۃ القدر (97:1) اور سورۃ البقرہ (2:185) تصدیق کرتی ہیں کہ نزولِ قرآن کا آغاز ماہِ رمضان کی شبِ قدر میں ہوا، جبکہ سورۃ المدثر (74:1-5) نے تبلیغ و انذار کے باقاعدہ مشن کا آغاز فرمایا۔"
+        ],
+        "ar": [
+          "لم تكن أولى كلمات القرآن الكريم للناس أمراً بالقتال بل كانت نداءً حضارياً خالداً للقراءة والعلم والتأمل في خلق الإنسان وتكريم القلم مرتبطاً بالتوحيد: «اقرأ باسم ربك الذي خلق» (العلق 96:1-5)، فحوّل الوحي مجتمعاً أمياً إلى حضارة علم وكتاب.",
+          "وتؤكد سورة القدر (97:1) وسورة البقرة (2:185) أن بدء نزول القرآن كان في ليلة القدر من شهر رمضان، فيما أطلقت سورة المدثر (74:1-5) مرحلة البلاغ والإنذار."
+        ],
+        "hi": [
+          "मानवता के नाम अंतिम दिव्य ग्रंथ के प्रथम शब्द (सूरह अल-अलक़ 96:1-5) ज्ञान, पठन, सृष्टि-चिंतन और क़लम के सम्मान का आह्वान थे—'पढ़ो अपने पालनहार के नाम से जिसने सृष्टि रची।' आस्था को ज्ञान और लेखनी से जोड़कर इस्लाम ने एक मौखिक समाज को ज्ञान-सभ्यता में बदल दिया।",
+          "सूरह अल-क़द्र (97:1) और सूरह अल-बक़रह (2:185) पुष्टि करती हैं कि कुरआन का अवतरण रमज़ान की लैलतुल-क़द्र में प्रारंभ हुआ, और सूरह अल-मुद्दस्सिर (74:1-5) ने प्रचार-मिशन का शुभारंभ किया।"
+        ]
+      },
+      "arabicQuote": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ ۝ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ۝ الَّذِي عَلَّمَ بِالْقَلَمِ ۝ عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ",
+      "quoteTranslation": {
+        "en": "Read in the name of your Lord who created—created man from a clinging substance. Read, and your Lord is the Most Generous—who taught by the pen, taught man that which he knew not. (Surah al-Alaq 96:1-5)",
+        "ur": "پڑھیے اپنے رب کے نام سے جس نے پیدا کیا، انسان کو جمے ہوئے خون سے پیدا کیا۔ پڑھیے اور آپ کا رب بڑا کریم ہے جس نے قلم کے ذریعے سکھایا، انسان کو وہ سکھایا جو وہ نہیں جانتا تھا۔ (سورۃ العلق 96:1-5)",
+        "ar": "القرآن الكريم — سورة العلق، الآيات 1-5: أول ما نزل من الوحي في غار حراء.",
+        "hi": "पढ़ो अपने पालनहार के नाम से जिसने सृष्टि की, मनुष्य को जमे हुए रक्त-पिंड से बनाया। पढ़ो, तुम्हारा पालनहार परम उदार है, जिसने क़लम द्वारा सिखाया, मनुष्य को वह सिखाया जो वह नहीं जानता था। (सूरह अल-अलक़ 96:1-5)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Alaq 96:1-5 (First revelation), Surah al-Muddaththir 74:1-5, Surah al-Qadr 97:1",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/96/1-5"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: The Opening Chapters of Sahih al-Bukhari & Sahih Muslim",
+        "ur": "7. صحیح احادیث کے دلائل: صحیح بخاری و مسلم کے ابوابِ بدء الوحی",
+        "ar": "7. الأدلة من الصحيحين: كتاب بدء الوحي في البخاري ومسلم",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: सहीह अल-बुख़ारी और सहीह मुस्लिम के प्रारंभिक अध्याय"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam al-Bukhari placed the Cave Hira narration (Hadith 3) right at the opening of his entire Sahih under Kitab Bad' al-Wahy (The Book of the Beginning of Revelation), followed immediately by Jabir ibn Abdullah's (RA) narration of Surah al-Muddaththir (Hadith 4). Imam Muslim likewise preserved both reports in his Book of Faith (Hadith 160 and 161).",
+          "These Tier-1 texts highlight two profound proofs of prophethood: first, Muhammad ﷺ did not seek or expect prophethood—his awe and trembling confirm he was receiving an external, overwhelming divine reality; second, Khadijah's (RA) immediate reasoning proved that Allah's mercy never abandons a person of spotless compassion and service to humanity."
+        ],
+        "ur": [
+          "امام بخاریؒ نے غارِ حرا کی مکمل روایت (حدیث 3) کو اپنی پوری کتاب کے آغاز میں 'کتاب بدء الوحی' کے تحت رکھا اور اس کے فوراً بعد حضرت جابرؓ کی سورۃ المدثر والی روایت (حدیث 4) درج کی؛ امام مسلمؒ نے بھی کتاب الایمان (160، 161) میں ان دونوں کو محفوظ فرمایا۔",
+          "یہ درجہ اول روایات نبوت کے دو عظیم دلائل سامنے لاتی ہیں: اول یہ کہ آپ ﷺ نے نبوت کی کوئی خواہش یا تیاری نہیں کی تھی بلکہ آپ کی گھبراہٹ بیرونی آسمانی حقیقت کی گواہ تھی؛ دوم یہ کہ حضرت خدیجہؓ کا استدلال ثابت کرتا ہے کہ خلقِ خدا کی خدمت کرنے والے سچے انسان کو اللہ کبھی ضائع نہیں کرتا۔"
+        ],
+        "ar": [
+          "استهل الإمام البخاري صحيحه بحديث غار حراء (حديث 3) في كتاب بدء الوحي، وأتبعه مباشرة بحديث جابر في سورة المدثر (حديث 4)، كما أخرجهما الإمام مسلم في كتاب الإيمان (160 و161).",
+          "وتبرز هذه النصوص الصريحة دليلين عظيمين على صدق النبوة: عدم تطلع النبي ﷺ للنبوة مسبقاً بدليل رهبته الصادقة، وشهادة السيدة خديجة بسيرته الأخلاقية التي تأبى أن يخزيه الله."
+        ],
+        "hi": [
+          "इमाम अल-बुख़ारी ने हीरा गुफा के वर्णन (हदीस 3) को अपनी पूरी पुस्तक के आरंभ 'किताब बद' अल-वह्य' में रखा और तुरंत बाद जाबिर (रज़ि.) की सूरह अल-मुद्दस्सिर वाली हदीस (4) दर्ज की। इमाम मुस्लिम ने भी इन्हें हदीस 160 व 161 में संकलित किया।",
+          "ये प्रथम-श्रेणी प्रमाण दर्शाते हैं कि पैग़ंबर ﷺ ने कभी पद या पैग़ंबरी की लालसा नहीं की थी और ख़दीजा (रज़ि.) की गवाही उनके निर्दोष चरित्र का प्रत्यक्ष प्रमाण थी।"
+        ]
+      },
+      "arabicQuote": "كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+      "quoteTranslation": {
+        "en": "Never! By Allah, Allah will never disgrace you! Indeed, you maintain kinship ties, bear the burdens of the weak, earn for the destitute, honor the guest, and assist in the calamities of truth. (Khadijah RA in Sahih al-Bukhari 3)",
+        "ur": "ہرگز نہیں! اللہ کی قسم، اللہ آپ کو کبھی رسوا نہیں کرے گا؛ بے شک آپ صلہ رحمی کرتے ہیں، بے کسوں کا بوجھ اٹھاتے ہیں، ناداروں کے لیے کماتے ہیں، مہمان نوازی کرتے ہیں اور حق کی آزمائشوں میں مدد کرتے ہیں۔ (حضرت خدیجہؓ، صحیح بخاری 3)",
+        "ar": "صحيح البخاري (3) — شهادة أم المؤمنين خديجة رضي الله عنها في تثبيت النبي ﷺ يوم بدء الوحي.",
+        "hi": "कदापि नहीं! अल्लाह की क़सम, अल्लाह आपको कभी अपमानित नहीं करेगा; आप रिश्तों को जोड़ते हैं, निर्बलों का बोझ उठाते हैं, दरिद्रों की सहायता करते हैं, अतिथि का सत्कार करते हैं और सत्य की विपत्तियों में साथ देते हैं। (ख़दीजा रज़ि., सहीह अल-बुख़ारी 3)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3 & Hadith 4 (Book of the Beginning of Revelation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 160 & Hadith 161 (Beginning of Revelation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:161"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: The Spiritual Meaning of the Three Embraces & Khadijah's Logic",
+        "ur": "8. علماء کی تشریحات: تین بار بھینچنے کی حکمت اور حضرت خدیجہؓ کا اخلاقی استدلال",
+        "ar": "8. شروح العلماء: حكمة الغطّات الثلاث ومنهج خديجة الاستدلالي",
+        "hi": "8. विद्वानों की व्याख्याएँ: तीन आलिंगनों का मर्म और ख़दीजा का नैतिक तर्क"
+      },
+      "paragraphs": {
+        "en": [
+          "In Fath al-Bari, Ibn Hajar al-Asqalani explained that Angel Jibril's (AS) three firm embraces served to detach the Prophet's ﷺ senses completely from the ordinary material world, focus his entire being upon the divine word, and confirm that what he was experiencing was a tangible, waking encounter—not a passing dream or illusion.",
+          "Scholars also marveled at Khadijah's (RA) theological intuition: without having studied formal philosophy, she deduced a universal spiritual law—that sound moral character and compassionate service to humanity are the surest signs of divine favor and protection against deception. Meanwhile, Ibn al-Qayyim in Zad al-Ma'ad classified the stages of revelation (true dreams, direct inspiration, angelic visits in human form, and the ringing-bell intensity) to explain how Allah gradually strengthened the Prophet ﷺ for twenty-three years of Quranic revelation."
+        ],
+        "ur": [
+          "حافظ ابن حجر عسقلانیؒ نے فتح الباری میں بیان کیا کہ حضرت جبریلؑ کے تین بار مضبوطی سے بھینچنے کی حکمت یہ تھی کہ آپ ﷺ کی تمام حسیات مادی دنیا سے کٹ کر کلامِ الٰہی کی طرف متوجہ ہو جائیں اور یہ یقین ہو جائے کہ یہ محض خواب نہیں بلکہ بیداری کا حقیقی آسمانی تجربہ ہے۔",
+          "علماء نے حضرت خدیجہؓ کی ایمانی فراست کی بھی بھرپور تحسین کی کہ انہوں نے حسنِ اخلاق اور خدمتِ خلق کو اللہ کی نصرت و حفاظت کی قطعی دلیل قرار دیا۔ علامہ ابن قیمؒ نے زاد المعاد میں وحی کے مختلف مراتب کی دقیق تشریح کی ہے۔"
+        ],
+        "ar": [
+          "أوضح الحافظ ابن حجر في فتح الباري أن الغطّات الثلاث من جبريل عليه السلام كانت لتفريغ قلب النبي ﷺ من شواغل الدنيا، وجمع همّته لتلقي القول الثقيل، وتأكيد أنه لقاء يقظة حقيقي لا خيال.",
+          "وأشاد العلماء بعمق فقه السيدة خديجة رضي الله عنها في ربطها بين مكارم الأخلاق وحفظ الله لصاحبها، كما فصّل ابن القيم في زاد المعاد مراتب الوحي وتدرجه."
+        ],
+        "hi": [
+          "इब्न हजर अल-असक़लानी ने 'फ़त्ह अल-बारी' में स्पष्ट किया कि जिब्रील (अलै.) के तीन दृढ़ आलिंगनों का उद्देश्य पैग़ंबर ﷺ का संपूर्ण ध्यान सांसारिक विचारों से हटाकर दिव्य वाणी पर केंद्रित करना और यह सुनिश्चित करना था कि यह जागृत अवस्था की वास्तविक अनुभूति थी।",
+          "विद्वानों ने ख़दीजा (रज़ि.) की अद्भुत आध्यात्मिक समझ की प्रशंसा की कि उन्होंने निःस्वार्थ मानव-सेवा और सत्यनिष्ठा को ईश्वरीय संरक्षण का अचूक प्रमाण माना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Chapter on the stages and forms of prophetic revelation (Maratib al-Wahy)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Source Verification: Unmatched Tier-1 Authenticity",
+        "ur": "9. تاریخی مصادر کی توثیق: درجہ اول کی بے مثال سند",
+        "ar": "9. توثيق المصادر: أعلى درجات الصحة في الصحيحين",
+        "hi": "9. स्रोत सत्यापन: प्रथम-श्रेणी की सर्वोच्च प्रामाणिकता"
+      },
+      "paragraphs": {
+        "en": [
+          "Unlike many events in ancient history known only from distant chronicles, the beginning of revelation at Cave Hira is documented at the highest Tier-1 level in both Sahih al-Bukhari (3 & 4) and Sahih Muslim (160 & 161), transmitted through az-Zuhri from Urwah ibn az-Zubayr directly from Aishah (RA), and through Yahya ibn Abi Kathir from Abu Salamah from Jabir ibn Abdullah (RA). Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum harmonize these authentic Hadith with the broader Makkan timeline."
+        ],
+        "ur": [
+          "قدیم تاریخ کے بہت سے واقعات کے برعکس غارِ حرا میں آغازِ وحی کی مکمل روداد صحیح بخاری (3 اور 4) اور صحیح مسلم (160 اور 161) میں اعلیٰ ترین سند کے ساتھ محفوظ ہے، جنہیں سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم نے مکی دور کے تاریخی تسلسل میں یکجا کیا ہے۔"
+        ],
+        "ar": [
+          "خلافاً لكثير من أحداث التاريخ القديم، فإن قصة بدء الوحي في غار حراء موثقة في أعلى درجات الصحة بالصحيحين (البخاري 3 و4، مسلم 160 و161) عبر أوثق الأسانيد عن عائشة وجابر رضي الله عنهما، وتكاملت معها كتب السيرة المعتمدة."
+        ],
+        "hi": [
+          "प्राचीन इतिहास की अनेक घटनाओं के विपरीत, हीरा गुफा में वह्य के आरंभ का संपूर्ण वृत्तांत सहीह अल-बुख़ारी (3 व 4) और सहीह मुस्लिम (160 व 161) में सर्वोच्च प्रामाणिकता के साथ दर्ज है, जिसका समन्वय सीरत इब्न हिशाम, अल-बिदायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में मिलता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3 & 4 (Kitab Bad' al-Wahy)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Chapter on the Beginning of Revelation and chronology of the first verses",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Differences Explained Transparently",
+        "ur": "10. تاریخی اختلافات کی دیانت دارانہ وضاحت",
+        "ar": "10. الاختلافات التاريخية وبيانها بأمانة",
+        "hi": "10. ऐतिहासिक मतभेदों का पारदर्शी विवरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Three historical details have been thoughtfully discussed by scholars. First, the exact night of Ramadan when revelation began: all agree it was on a Monday night during Ramadan (Sahih Muslim 1162 confirms Monday; Quran 2:185 & 97:1 confirm Ramadan and Laylat al-Qadr), while historians differed on the exact date—some suggesting 17 Ramadan, others 21 Ramadan (favored by Mubarakpuri), and others 24 or 27 Ramadan. Second, the length of the pause in revelation (fatrat al-wahy): reports vary from a few days or weeks up to two and a half or three years, with Ibn Hajar and Mubarakpuri favoring a shorter pause of days to weeks based on the wording of authentic reports.",
+          "Third, regarding the brief parenthetical remark added by Imam az-Zuhri (balaghana — 'it has reached us') in Sahih al-Bukhari (6982) about the Prophet's ﷺ profound grief during the pause in revelation: Hadith scholars such as Ibn Hajar al-Asqalani explicitly clarified that this appended line is a mursal statement of az-Zuhri (balagh) rather than part of Aishah's (RA) connected narration—a textbook example of why rigorous Hadith criticism distinguishes connected Sahih matn from unchained narrator remarks."
+        ],
+        "ur": [
+          "اس باب میں تین تاریخی جزئیات پر علماء میں علمی گفتگو رہی ہے۔ اول، رمضان کی متعین تاریخ: تمام علماء متفق ہیں کہ نزولِ وحی ماہِ رمضان کی شبِ قدر اور پیر کے دن ہوا، البتہ تاریخ کے بارے میں 17، 21 (جسے مبارکپوری نے ترجیح دی)، 24 اور 27 رمضان کے مختلف اقوال ملتے ہیں۔ دوم، فترتِ وحی کی مدت: بعض اقوال چند دن یا چند ہفتے اور بعض ڈھائی تین سال بتاتے ہیں؛ ابن حجرؒ اور مبارکپوریؒ نے چند دن کی مدت کو راجح قرار دیا۔",
+          "سوم، صحیح بخاری (6982) میں امام زہری کے بلاغ ('بلغنا') کے تحت فترتِ وحی کے شدید غم کا جو جملہ نقل ہوا، حافظ ابن حجر عسقلانیؒ نے واضح فرمایا کہ وہ حضرت عائشہؓ کی متصل روایت کا حصہ نہیں بلکہ امام زہری کا مرسل بلاغ ہے—جو محدثین کی غیر معمولی علمی احتیاط کی عمدہ مثال ہے۔"
+        ],
+        "ar": [
+          "تناول العلماء ثلاث مسائل فرعية في هذا الباب: أولاً تحديد ليلة النزول في رمضان بين السابع عشر والحادي والعشرين والرابع والعشرين والسبع والعشرين، مع الاتفاق التام على كونه يوم الإثنين في ليلة القدر من رمضان. ثانياً مدة فترة الوحي، حيث رجّح ابن حجر والمباركفوري أنها كانت أياماً أو أسابيع لا سنوات.",
+          "ثالثاً ما أورده الزهري بلفظ «فيما بلغنا» في رواية (البخاري 6982) من شدة حزنه ﷺ أثناء فترة الوحي، فقد نبه الحافظ ابن حجر في فتح الباري إلى أنه من بلاغات الزهري المرسلة وليس من مسند حديث عائشة رضي الله عنها."
+        ],
+        "hi": [
+          "विद्वानों ने तीन उप-बिंदुओं पर चर्चा की है। प्रथम, रमज़ान की सटीक तिथि पर 17, 21, 24 और 27 रमज़ान के भिन्न मत मिलते हैं, यद्यपि रमज़ान की लैलतुल-क़द्र और सोमवार पर सर्वसम्मति है। द्वितीय, 'फ़तरत अल-वह्य' की अवधि कुछ दिन/सप्ताह से लेकर दो-तीन वर्ष तक बताई गई है, जिनमें इब्न हजर और मुबारकपूरी ने संक्षिप्त अवधि को प्राथमिकता दी।",
+          "तृतीय, सहीह अल-बुख़ारी (6982) में इमाम ज़ुहरी की 'बलग़ना' टिप्पणी पर इब्न हजर ने स्पष्ट किया कि वह आयशा (रज़ि.) की प्रत्यक्ष श्रृंखला का भाग नहीं बल्कि ज़ुहरी की मुरसल टिप्पणी है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1162 (Prophet ﷺ confirming Monday as the day revelation began)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1162"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chronological analysis of Ramadan 610 CE and duration of Fatrat al-Wahy",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences: Birth of the Quranic Era & a Civilization of Knowledge",
+        "ur": "11. تاریخی نتائج: عہدِ قرآن اور علمی تہذیب کا آغاز",
+        "ar": "11. الآثار التاريخية: ميلاد العهد القرآني وحضارة العلم والقلم",
+        "hi": "11. ऐतिहासिक परिणाम: कुरआनी युग और ज्ञान-सभ्यता का उदय"
+      },
+      "paragraphs": {
+        "en": [
+          "That single night inside a quiet mountain cleft inaugurated twenty-three years of Quranic revelation that transformed world history. Within decades, the command 'Iqra' and the honor given to the pen inspired unprecedented devotion to literacy, manuscript preservation, jurisprudence, history, medicine, and astronomy from Cordoba to Baghdad and Samarkand.",
+          "Immediately within Makkah, Waraqah's prediction proved prophetic: the Messenger ﷺ who had been universally beloved as al-Amin would soon face boycott, persecution, and exile—yet his message would outlive every empire of his age."
+        ],
+        "ur": [
+          "پہاڑ کے ایک خاموش شگاف میں گزرنے والی اس ایک رات نے تئیس سالہ نزولِ قرآن کا آغاز کیا جس نے عالمی تاریخ بدل دی۔ 'اقرأ' اور قلم کی تکریم نے چند دہائیوں میں قرطبہ سے بغداد اور سمرقند تک علم، تدوینِ کتب، فقہ، تاریخ، طب اور فلکیات کی عظیم تہذیب کو جنم دیا۔",
+          "مکہ میں ورقہ کی پیش گوئی بھی جلد سچ ثابت ہوئی کہ 'الامین' کہلانے والے رسول ﷺ کو حق کے پیغام پر مخالفت اور جلاوطنی کا سامنا کرنا پڑے گا، مگر یہی پیغام ہر عارضی سلطنت سے آگے بڑھ کر دائمی ہدایت بن گیا۔"
+        ],
+        "ar": [
+          "دشّنت تلك الليلة الهادئة في غار حراء ثلاثة وعشرين عاماً من نزول القرآن غيّرت وجه التاريخ البشري، وألهمت كلمة «اقرأ» وتكريم القلم نهضة علمية غير مسبوقة امتدت من قرطبة إلى بغداد وسمرقند.",
+          "وصدقت نبوءة ورقة بن نوفل سريعاً، إذ واجه «الأمين» العداء والإخراج من بلده، لكن رسالته بقيت خالدة ومنارةً للعالمين."
+        ],
+        "hi": [
+          "पर्वत की एक शांत खोह में बीती उस एक रात ने तेईस वर्षों के कुरआनी अवतरण का आरंभ किया जिसने विश्व इतिहास बदल दिया। 'इक़रा' और क़लम के सम्मान ने कॉर्डोबा से बग़दाद और समरक़ंद तक साक्षरता, विज्ञान और विद्वत्ता की महान सभ्यता को जन्म दिया।",
+          "मक्का में वरक़ा की भविष्यवाणी भी सत्य हुई, और सत्य का यह संदेश अपने समय के सभी साम्राज्यों से आगे बढ़कर शाश्वत मार्गदर्शन बन गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Civilizational turning point inaugurated by the first revelation",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons: Lifelong Learning, Spiritual Stillness & Supportive Spouses",
+        "ur": "12. دائمی اسباق: مسلسل حصولِ علم، روحانی خلوت اور شریکِ حیات کا سہارا",
+        "ar": "12. الدروس الخالدة: طلب العلم والخلوة الصالحة ودعم الأسرة",
+        "hi": "12. शाश्वत शिक्षाएँ: आजीवन विद्यार्जन, आध्यात्मिक शांति और जीवनसाथी का संबल"
+      },
+      "paragraphs": {
+        "en": [
+          "First, Islam begins with reading, thinking, and humility before knowledge—always connected to the Creator ('in the name of your Lord'). Knowledge without moral grounding becomes arrogance, while faith without learning risks ignorance.",
+          "Second, moments of quiet reflection and detachment from daily noise are vital for spiritual clarity. Third, Khadijah's (RA) response teaches how a loving, discerning spouse strengthens a partner during moments of profound stress—not with panic, but with calm reassurance grounded in truth and wise counsel."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ اسلام کی ابتدا علم، مطالعے اور رب کے نام سے جڑی ہوئی عاجزی سے ہوتی ہے۔ اخلاق کے بغیر علم تکبر بن جاتا ہے اور علم کے بغیر جذبہ گمراہی کے خطرے میں رہتا ہے۔",
+          "دوسرا سبق یہ ہے کہ روزمرہ شور سے الگ ہو کر روحانی غور و فکر دل کو بصیرت بخشتا ہے۔ تیسرا سبق حضرت خدیجہؓ کے طرزِ عمل سے ملتا ہے کہ ایک سمجھدار شریکِ حیات مشکل ترین لمحے میں گھبراہٹ کے بجائے سکون، سچائی اور حکمت کے ساتھ حوصلہ دیتا ہے۔"
+        ],
+        "ar": [
+          "أول الدروس أن الإسلام يبدأ بالقراءة والعلم المقترنين بالإيمان («باسم ربك»)، فلا ينفصل العلم عن الأخلاق ولا الإيمان عن المعرفة.",
+          "وثانيها أهمية الخلوة الهادئة ومحاسبة النفس بعيداً عن ضجيج الحياة، وثالثها ما قدمته خديجة رضي الله عنها من نموذج فريد في الاحتواء العاطفي والحكمة الأسرية وقت الشدائد."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि इस्लाम का आरंभ पठन, चिंतन और ईश्वर से जुड़े ज्ञान से होता है। नैतिक आधार के बिना ज्ञान अहंकार बन जाता है और ज्ञान के बिना आस्था भ्रमित हो सकती है।",
+          "दूसरी शिक्षा एकांत आत्मचिंतन का महत्व है, और तीसरी शिक्षा ख़दीजा (रज़ि.) का आदर्श है कि संकट के समय धैर्यवान जीवनसाथी कैसे सबसे बड़ा संबल बनता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Alaq 96:1-5 (Faith anchored in reading and learning)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/96/1-5"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Practical Application Today: Pursuing Beneficial Knowledge & Protecting Inner Stillness",
+        "ur": "13. آج کے دور میں عملی تطبیق: نفع بخش علم کا حصول اور باطنی سکون کا تحفظ",
+        "ar": "13. التطبيق العملي اليوم: السعي للعلم النافع وصيانة السكينة الداخلية",
+        "hi": "13. आज के जीवन में व्यावहारिक अनुप्रयोग: उपयोगी ज्ञान की साधना और आंतरिक शांति"
+      },
+      "paragraphs": {
+        "en": [
+          "In an age of endless digital distraction, reviving the spirit of Cave Hira means carving out daily unplugged moments for Quran recitation, reflection, and sincere prayer—while honoring the command 'Iqra' by cultivating rigorous education for both sons and daughters, verifying information before sharing it, and using technology and the 'pen' to spread truth rather than noise.",
+          "At home, remembering Khadijah (RA) inspires spouses and families to become sanctuaries of encouragement, reminding one another of Allah's mercy whenever anxiety or daunting responsibilities strike."
+        ],
+        "ur": [
+          "ڈیجیٹل مصروفیات کے اس دور میں غارِ حرا کی روح زندہ کرنے کا مطلب ہے کہ روزانہ کچھ وقت موبائل اور شور سے الگ ہو کر تلاوتِ قرآن، تدبر اور دعا کے لیے مختص کیا جائے—اور بیٹوں و بیٹیوں سب کے لیے معیاری علم کے حصول اور قلم کے مثبت استعمال کو شعار بنایا جائے۔",
+          "گھر میں حضرت خدیجہؓ کی سیرت ہمیں ترغیب دیتی ہے کہ میاں بیوی مشکل اوقات میں ایک دوسرے کے لیے سکون، اعتماد اور خیرخواہی کا مضبوط سہارا بنیں۔"
+        ],
+        "ar": [
+          "في عصر التشتت الرقمي يعني إحياء روح غار حراء تخصيص وقت يومي هادئ لتلاوة القرآن والتدبر بعيداً عن الشاشات، وتطبيق أمر «اقرأ» بدعم التعليم الجاد للبنين والبنات وتوظيف القلم والتقنية في نشر العلم النافع.",
+          "وفي الأسرة يلهمنا موقف خديجة رضي الله عنها أن تكون بيوتنا واحات سكينة وتشجيع متبادل في أوقات التحديات."
+        ],
+        "hi": [
+          "डिजिटल व्यस्तता के इस युग में हीरा गुफा की भावना को जीवित करने का अर्थ है प्रतिदिन कुछ शांत समय कुरआन के अध्ययन और चिंतन के लिए निकालना, तथा 'इक़रा' के आदेश का पालन करते हुए बेटों और बेटियों दोनों की उच्च शिक्षा को प्राथमिकता देना।",
+          "घर में ख़दीजा (रज़ि.) का उदाहरण दंपतियों को कठिन घड़ियों में एक-दूसरे का शांत और बुद्धिमान संबल बनने की प्रेरणा देता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3 (Khadijah's reassurance and moral reasoning)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. Verified References & Further Reading",
+        "ur": "14. مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "14. المراجع الموثقة ومصادر التوسع",
+        "hi": "14. प्रमाणित संदर्भ एवं अतिरिक्त पठन"
+      },
+      "paragraphs": {
+        "en": [
+          "Verify all primary verses and Sahih narrations directly online at Quran.com (Surah al-Alaq 96:1-5, Surah al-Muddaththir 74:1-5, Surah al-Qadr 97:1) and Sunnah.com (Sahih al-Bukhari 3 & 4; Sahih Muslim 160, 161, 1162), and explore classical historical commentary in the verified records below."
+        ],
+        "ur": [
+          "تمام بنیادی قرآنی آیات اور صحیح احادیث کا براہِ راست مطالعہ Quran.com اور Sunnah.com پر کیا جا سکتا ہے، اور مزید تفصیلی مطالعے کے لیے ذیل میں درج مستند کتبِ سیرت سے رجوع کریں۔"
+        ],
+        "ar": [
+          "يمكن التحقق من جميع النصوص القرآنية وأحاديث بدء الوحي مباشرة عبر Quran.com وSunnah.com، والرجوع إلى المصادر الموثقة أدناه."
+        ],
+        "hi": [
+          "सभी प्राथमिक आयतें और प्रामाणिक हदीसें सीधे Quran.com और Sunnah.com पर देखी जा सकती हैं, तथा विस्तृत अध्ययन हेतु नीचे दिए गए संदर्भ देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Alaq 96:1-5 & Surah al-Muddaththir 74:1-5",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/96/1-5"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3 & 4 (Kitab Bad' al-Wahy)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah al-Alaq 96:1-5 & Surah al-Muddaththir 74:1-5",
+      "author": "Divine Revelation",
+      "referenceDetail": "First verses revealed at Cave Hira and the inaugural call to warn",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/96/1-5"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Book of the Beginning of Revelation",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 3 and 4",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Book of Faith",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 160 and 161",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:160"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham (d. 218 AH)",
+      "referenceDetail": "Beginning of Prophethood and Cave Hira",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+      "referenceDetail": "Stages of Revelation (Maratib al-Wahy)",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir (d. 774 AH)",
+      "referenceDetail": "Historical account of the First Revelation",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "In the Shade of the Message and Prophethood",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

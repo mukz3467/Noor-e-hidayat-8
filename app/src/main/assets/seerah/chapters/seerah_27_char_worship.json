@@ -1,0 +1,623 @@
+{
+  "articleId": "seerah_27_char_worship",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter examines the Prophet's ﷺ spiritual life: night prayer (Tahajjud), deep gratitude (Shukr), constant remembrance of Allah (Dhikr), tearful engagement with the Quran, and balanced devotion that rejected monastic excess. Primary proofs come from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah, supplemented by Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum.",
+    "ur": "یہ باب نبی کریم ﷺ کی روحانی زندگی—تہجد، شکرگزاری، کثرتِ ذکر، قرآن کے ساتھ گریہ و خشوع اور رہبانیت سے پاک متوازن عبادت—کا تحقیقی مطالعہ پیش کرتا ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور امام ترمذی کی الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تشریح و سیاق کے لیے زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يدرس هذا الفصل الحياة التعبدية للنبي ﷺ: قيام الليل، والشكر، ودوام الذكر، والخشوع والبكاء عند تلاوة القرآن، والاعتدال في العبادة دون رهبانية أو غلو، بالاعتماد على القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية وزاد المعاد والبداية والنهاية والرحيق المختوم.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ के आध्यात्मिक जीवन—तहज्जुद (रात्रि प्रार्थना), कृतज्ञता (शुक्र), निरंतर ईश-स्मरण (ज़िक्र), क़ुरआन के प्रति भावुक समर्पण और संतुलित इबादत—का विस्तृत अध्ययन प्रस्तुत करता है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह पर आधारित हैं, तथा व्याख्या ज़ाद अल-मआद, अल-बिदाया वल-निहाया और अर-रहीक़ अल-मख़्तूम से ली गई है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Ritual Extremes of the Ancient World Versus Balanced Prophetic Devotion",
+        "ur": "1. تاریخی پس منظر: قدیم دنیا کی مذہبی انتہا پسندی بمقابلہ متوازن نبوی عبادت",
+        "ar": "1. الخلفية التاريخية: التطرف التعبدي القديم مقابل التوازن النبوي",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: प्राचीन धार्मिक अतिवाद बनाम संतुलित पैग़म्बरी उपासना"
+      },
+      "paragraphs": {
+        "en": [
+          "Before the advent of Islam, spirituality across Arabia and the surrounding Late Antique world was split between two extremes. In Makkah, polytheism had degraded worship at the Ka'bah into empty whistling, clapping, and commercialized idol cults devoid of inward humility (Surah al-Anfal 8:35). Meanwhile, in parts of the Levant, Egypt, and neighboring regions, earnest ascetics often equated piety with total withdrawal from society, celibacy, self-mortification, and abandoning family duties.",
+          "The Prophet Muhammad ﷺ established an altogether distinct spiritual path: intense, intimate, joyful devotion to Allah in private night prayer and constant remembrance, seamlessly integrated with active leadership, marriage, parenting, trade, and social service during the day. His worship was driven neither by dread of a harsh deity nor by contempt for the physical world, but by overflowing love and gratitude (Shukr)."
+        ],
+        "ur": [
+          "بعثتِ نبوی سے قبل عرب اور گردونواح کی دنیا میں روحانیت دو انتہاؤں میں بٹی ہوئی تھی۔ مکہ میں شرک نے کعبہ کی عبادت کو سیٹیوں، تالیوں اور بے روح بت پرستی میں بدل دیا تھا (سورۃ الانفال 8:35)۔ دوسری طرف شام، مصر اور دیگر خطوں میں بعض زاہدوں نے تقویٰ کا مطلب رہبانیت، ترکِ دنیا، تجرد اور عائلی ذمہ داریوں سے فرار سمجھ لیا تھا۔",
+          "نبی کریم ﷺ نے ایک منفرد اور متوازن روحانی منہج قائم فرمایا: رات کی تنہائیوں میں نہایت گہری، پرخشوع عبادت اور کثرتِ ذکر، اور دن کے اجالے میں بھرپور عائلی زندگی، قیادت، سماجی خدمت اور حلال معاش۔ آپ کی عبادت کا محرک خوف و قنوطیت یا دنیا سے نفرت نہیں بلکہ اللہ کی بے پایاں محبت اور شکرگزاری تھی۔"
+        ],
+        "ar": [
+          "توزعت الروحانية في العالم القديم قبل الإسلام بين نقيضين: شرك مكيّ أفرغ العبادة عند الكعبة إلى مكاء وتصدية وطقوس وثنية خالية من الخشوع (الأنفال 8:35)، ورهبانية في بعض الأقاليم المجاورة ربطت الصلاح بترك الزواج والانقطاع عن الحياة والمجتمع.",
+          "فأرسى النبي ﷺ منهجاً تعبدياً فريداً يجمع بين ذروة الخشوع وقيام الليل ودوام الذكر في الخلوة، وبين القيام الكامل بحقوق الأسرة والقيادة والعمل الاجتماعي في النهار، بدافع أصيل من المحبة والشكر لله."
+        ],
+        "hi": [
+          "इस्लाम के आगमन से पूर्व आध्यात्मिकता दो चरम सीमाओं में बँटी थी। मक्का में काबा की उपासना खोखले कर्मकांड और मूर्तिपूजा में बदल गई थी (सूरह अल-अनफ़ाल 8:35), जबकि कुछ पड़ोसी क्षेत्रों में वैराग्य का अर्थ समाज, विवाह और पारिवारिक कर्तव्यों का पूर्ण त्याग मान लिया गया था।",
+          "पैग़म्बर मुहम्मद ﷺ ने एक अत्यंत संतुलित आध्यात्मिक मार्ग स्थापित किया: रात्रि के एकांत में गहन, भावपूर्ण प्रार्थना और निरंतर ईश-स्मरण, और दिन में सक्रिय नेतृत्व, पारिवारिक स्नेह तथा जनसेवा। उनकी उपासना किसी कष्ट-प्रदर्शन से नहीं, बल्कि ईश्वर के प्रति प्रेम और कृतज्ञता से प्रेरित थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Anfal 8:35 (Hollow pre-Islamic rituals at the Ka'bah) and Surah al-Hadid 57:27 (Excessive monasticism not prescribed by Allah)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/8/35"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Early Devotional Roots: Contemplation in Cave Hira and the Command of Surah al-Muzzammil",
+        "ur": "2. عبادت کی ابتدائی جڑیں: غارِ حرا کی خلوت اور سورۃ المزمل کا حکم",
+        "ar": "2. الجذور المبكرة للعبادة: التحنث في غار حراء وأمر سورة المزمل",
+        "hi": "2. उपासना की आरंभिक जड़ें: ग़ार-ए-हिरा का एकांत चिंतन और सूरह अल-मुज़म्मिल का आदेश"
+      },
+      "paragraphs": {
+        "en": [
+          "Even prior to prophethood, Muhammad ﷺ withdrew periodically to Cave Hira atop Jabal an-Nur for nights of quiet contemplation and worship (tahannuth), distancing his heart from Makkan idolatry and moral corruption (Sahih al-Bukhari 3). Immediately after the first revelation of Surah al-Alaq, early Makkan revelation in Surah al-Muzzammil (73:1–5) trained him and the first believers in regular night vigil (Qiyam al-Layl) and measured Quranic recitation (tartil), explicitly explaining why: 'Indeed, We will cast upon you a heavy word.'",
+          "Long before the five daily obligatory prayers were gifted during al-Isra wa al-Mi'raj, those quiet nights of prolonged recitation and prostration forged the spiritual resilience that sustained the early community through thirteen years of persecution and ten years of state-building in Madinah."
+        ],
+        "ur": [
+          "بعثت سے پہلے بھی نبی کریم ﷺ جبلِ نور کی چوٹی پر واقع غارِ حرا میں کئی کئی راتیں خلوت اور عبادت (تحنث) میں گزارتے اور مکہ کی بت پرستی و اخلاقی بگاڑ سے اپنے دل کو محفوظ رکھتے تھے (صحیح البخاری 3)۔ سورۃ العلق کی پہلی وحی کے فوراً بعد ابتدائی مکی دور میں سورۃ المزمل (73:1-5) نے آپ اور اولین مومنوں کو تہجد اور ٹھہر ٹھہر کر قرآن پڑھنے (ترتیل) کی تربیت دی اور حکمت بیان فرمائی: 'بے شک ہم عنقریب آپ پر ایک بھاری کلام نازل کرنے والے ہیں۔'",
+          "معراج میں پنجگانہ نمازوں کی فرضیت سے بہت پہلے، راتوں کی ان پُرسکون عبادات اور سجدوں نے وہ روحانی قوت پیدا کی جس نے تیرہ سالہ مکی مصائب اور دس سالہ مدنی تعمیرِ امت کا بوجھ اٹھایا۔"
+        ],
+        "ar": [
+          "حتى قبل البعثة كان النبي ﷺ يتحنث في غار حراء الليالي ذوات العدد متجرداً عن أوثان مكة (صحيح البخاري 3). وعقب نزول الوحي مباشرة جاءت سورة المزمل (73:1-5) لتؤسس مدرسة قيام الليل وترتيل القرآن إعداداً لتحمل القول الثقيل.",
+          "وقد صنعت تلك الليالي الخاشعة قبل فرض الصلوات الخمس في المعراج الطاقةَ الروحية التي حملت أعباء الدعوة في مكة وبناء المجتمع والدولة في المدينة."
+        ],
+        "hi": [
+          "नबुव्वत से पहले भी मुहम्मद ﷺ ग़ार-ए-हिरा में एकांत चिंतन और उपासना (तहन्नुस) में रातें बिताते थे (सहीह अल-बुख़ारी 3)। पहली वह्य के शीघ्र बाद सूरह अल-मुज़म्मिल (73:1-5) ने उन्हें और आरंभिक विश्वासियों को रात्रि-प्रार्थना (क़ियाम अल-लैल) और शांत क़ुरआन-पाठ (तरतील) में प्रशिक्षित किया, जिसका उद्देश्य 'भारी दायित्व' के लिए आत्मिक तैयारी थी।",
+          "मेराज में पाँच दैनिक नमाज़ों के अनिवार्य होने से बहुत पहले इन शांत रात्रियों ने वह आध्यात्मिक दृढ़ता निर्मित की जिसने तेरह वर्षों के उत्पीड़न और मदीना के निर्माण में समुदाय को थामे रखा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Muzzammil 73:1–5 (Establishment of night prayer and measured Quranic recitation)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/73/1-5"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Living Rhythm of Prophetic Devotion: Swollen Feet in Tahajjud, Tearful Recitation, and Constant Dhikr",
+        "ur": "3. عبادتِ نبوی کا زندہ معمول: تہجد میں قدموں کا ورم، خشوع کے آنسو اور ہر حال میں ذکر",
+        "ar": "3. الإيقاع اليومي لعبادته ﷺ: تفطّر القدمين في التهجد والبكاء عند القرآن ودوام الذكر",
+        "hi": "3. पैग़म्बरी उपासना की जीवंत लय: तहज्जुद में सूजे हुए पैर, भावुक पाठ और निरंतर ज़िक्र"
+      },
+      "paragraphs": {
+        "en": [
+          "Both Sahih al-Bukhari (1130 and 4837) and Sahih Muslim (2819–2820), through al-Mughirah ibn Shu'bah (RA) and Aishah (RA), preserve one of the most moving scenes in religious history. The Prophet ﷺ would stand in late-night Tahajjud prayer for such long, absorbed hours that his feet and ankles swelled and cracked. Gently asking him why he exerted himself so intensely when Allah had already forgiven all his past and future shortcomings, he answered simply: 'Should I not be a grateful servant (Afala akunu abdan shakura)?' In Sahih Muslim (772), Hudhayfah ibn al-Yaman (RA) describes praying behind him one night as he recited Surah al-Baqarah, an-Nisa, and Aal Imran in a single standing—pausing at every verse of mercy to ask Allah for mercy, at every verse of warning to seek refuge, and at every verse of glorification to praise Him.",
+          "His heart was equally tender when listening to the Quran. In Sahih al-Bukhari (4582 and 5050), he asked Abdullah ibn Mas'ud (RA) to recite to him, saying 'I love to hear it from someone else.' When Ibn Mas'ud reached Surah an-Nisa (4:41)—'How will it be when We bring from every nation a witness and bring you as a witness over these?'—the Prophet ﷺ whispered 'Enough for now,' and Ibn Mas'ud looked up to see tears streaming down both of his eyes. Ash-Shama'il al-Muhammadiyyah likewise describes a soft murmuring sound in his chest during prayer like the gentle simmering of a kettle from suppressed weeping.",
+          "Outside formal prayer, Aishah (RA) summed up his entire day in Sahih Muslim (373): 'The Messenger of Allah ﷺ remembered Allah in all of his states (yadhkurullaha ala kulli ahyanihi).' Waking, dressing, leaving home, riding, eating, greeting rain or wind, entering the mosque, enduring distress, or retiring to sleep—every ordinary human transition became a mindful moment of gratitude and whispered supplication. Whenever a serious concern weighed upon him, he turned immediately to prayer, calling out to Bilal (RA): 'Comfort us with it, O Bilal!'—declaring in Sunan an-Nasa'i that the coolness of his eyes (qurrat ayni) was placed in prayer."
+        ],
+        "ur": [
+          "صحیح البخاری (1130 اور 4837) اور صحیح مسلم (2819-2820) میں حضرت مغیرہ بن شعبہ اور حضرت عائشہ رضی اللہ عنہما سے تاریخِ عبادت کا سب سے اثر انگیز منظر محفوظ ہے۔ نبی کریم ﷺ رات کے پچھلے پہر تہجد میں اتنا طویل قیام فرماتے کہ آپ کے قدمِ مبارک پر ورم آ جاتا۔ جب پوچھا گیا کہ اللہ نے تو آپ کی اگلی پچھلی لغزشیں معاف فرما دی ہیں پھر اتنی مشقت کیوں؟ تو آپ نے نہایت دل نشیں جواب دیا: 'کیا میں اللہ کا شکر گزار بندہ نہ بنوں (أفلا أكون عبداً شكوراً)؟' صحیح مسلم (772) میں حضرت حذیفہ رضی اللہ عنہ بیان کرتے ہیں کہ ایک رات آپ نے ایک رکعت میں سورۃ البقرۃ، النساء اور آل عمران ٹھہر ٹھہر کر پڑھیں؛ رحمت کی آیت پر دعا مانگتے اور وعید کی آیت پر پناہ طلب فرماتے۔",
+          "قرآن سننے پر بھی آپ کا دل بے حد رقیق ہو جاتا۔ صحیح البخاری (4582 اور 5050) میں آپ نے حضرت عبداللہ بن مسعود رضی اللہ عنہ سے فرمایا کہ مجھے قرآن سناؤ کیونکہ میں دوسرے سے سننا پسند کرتا ہوں۔ جب وہ سورۃ النساء (4:41) پر پہنچے تو آپ نے فرمایا 'بس کرو'—حضرت ابن مسعود نے دیکھا تو آپ کی آنکھوں سے آنسو رواں تھے۔ الشمائل المحمدیہ میں بیان ہے کہ نماز میں آپ کے سینۂ مبارک سے گریہ کے باعث ہنڈیا کے ابلنے جیسی دھیمی آواز آتی تھی۔",
+          "نماز کے علاوہ بھی حضرت عائشہ رضی اللہ عنہا صحیح مسلم (373) میں گواہی دیتی ہیں کہ 'رسول اللہ ﷺ اپنے ہر حال میں اللہ کا ذکر فرماتے تھے۔' جاگنے، کھانے، گھر سے نکلنے، سواری، بارش، خوشی اور غم—ہر معمول دعا اور شکر میں ڈھلا ہوا تھا، اور جب کوئی پریشانی پیش آتی تو آپ فوراً نماز کی طرف متوجہ ہوتے اور اسے اپنی آنکھوں کی ٹھنڈک قرار دیتے۔"
+        ],
+        "ar": [
+          "يحفظ صحيح البخاري (1130 و4837) وصحيح مسلم (2819-2820) عن المغيرة بن شعبة وعائشة رضي الله عنهما أروع مشاهد العبادة؛ إذ كان النبي ﷺ يقوم الليل حتى تتفطر قدماه، فلما قيل له قد غفر الله لك ما تقدم من ذنبك وما تأخر قال: أفلا أكون عبداً شكوراً؟ وفي صحيح مسلم (772) صلى حذيفة خلفه ليلة فقرأ البقرة والنساء وآل عمران مترسلاً، إذا مرّ بآية تسبيح سبّح وإذا مرّ بسؤال سأل وإذا مرّ بتعوذ تعوّذ.",
+          "وكان قلبه شديد التأثر بسماع القرآن؛ ففي صحيح البخاري (4582 و5050) طلب من ابن مسعود أن يقرأ عليه، فلما بلغ سورة النساء (4:41) قال حسبك الآن، فإذا عيناه تذرفان. وتصف الشمائل المحمدية أزيز صدره بالبكاء في الصلاة.",
+          "أما خارج الصلاة فلخصت عائشة رضي الله عنها يومه كله في صحيح مسلم (373): كان النبي ﷺ يذكر الله على كل أحيانه. فكل حركة في حياته—من الاستيقاظ والطعام والسفر إلى الشدة والرخاء—كانت متصلة بذكر الله، وكانت الصلاة قرة عينه وراحته."
+        ],
+        "hi": [
+          "सहीह अल-बुख़ारी (1130 और 4837) तथा सहीह मुस्लिम (2819-2820) में मुग़ीरा बिन शुअबा और आयशा (रज़ि.) से उपासना का अत्यंत मार्मिक दृश्य संकलित है। पैग़म्बर ﷺ रात्रि-प्रार्थना (तहज्जुद) में इतनी देर तक लीन रहते कि उनके पैर सूज जाते। जब पूछा गया कि जब अल्लाह ने आपको पूर्णतः क्षमा कर दिया है तो इतना श्रम क्यों, तो उन्होंने उत्तर दिया: 'क्या मैं एक कृतज्ञ सेवक न बनूँ?' सहीह मुस्लिम (772) में हुज़ैफ़ा (रज़ि.) बताते हैं कि वे अत्यंत शांत गति से पाठ करते, दया की आयत पर दया माँगते और चेतावनी पर शरण माँगते थे।",
+          "सहीह अल-बुख़ारी (4582 और 5050) में जब उन्होंने इब्न मसऊद (रज़ि.) से क़ुरआन सुना और सूरह अन-निसा (4:41) आई, तो उनकी आँखों से आँसू बहने लगे। अश-शमाइल अल-मुहम्मदिय्याह भी प्रार्थना में उनके गहरे भावुक समर्पण का वर्णन करती है।",
+          "नमाज़ के बाहर भी हज़रत आयशा (रज़ि.) सहीह मुस्लिम (373) में बताती हैं कि वे हर अवस्था में अल्लाह को याद करते थे—जागना, भोजन करना, यात्रा करना, वर्षा देखना या चिंता का क्षण, हर सामान्य गतिविधि कृतज्ञता और प्रार्थना का अवसर थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1130 & 4837 ('Should I not be a grateful servant?') and Hadith 5050 (Weeping while listening to Ibn Mas'ud recite)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4837"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2820 (Swollen feet in night prayer), Hadith 772 (Reflective night recitation), and Hadith 373 (Remembering Allah in all states)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2820"
+        },
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's worship, night prayer, fasting, and weeping in devotion",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Eyewitnesses and Companions Guided to Sustainable Devotion",
+        "ur": "4. چشم دید گواہ اور متوازن عبادت کی تربیت پانے والے صحابہ",
+        "ar": "4. الشهود والصحابة الذين وجّههم النبي ﷺ إلى الاعتدال في العبادة",
+        "hi": "4. प्रत्यक्ष साक्षी और संतुलित उपासना का मार्गदर्शन पाने वाले साथी"
+      },
+      "paragraphs": {
+        "en": [
+          "Because much of the Prophet's ﷺ private worship occurred inside his chamber at night, his wives—especially Aishah (RA), Umm Salamah (RA), and Maymunah (RA)—and young relatives such as Abdullah ibn Abbas (RA) (who once spent the night at his aunt Maymunah's house specifically to watch the Prophet's ﷺ night prayer, Sahih al-Bukhari 183) serve as the primary eyewitnesses to his intimate devotion.",
+          "Equally revealing is how the Prophet ﷺ gently corrected devoted companions who veered toward unsustainable self-punishment. In Sahih al-Bukhari (5063), three companions vowed to pray every night without sleep, fast every day without break, and abstain from marriage forever; the Prophet ﷺ firmly stepped in: 'By Allah, I am the most conscious and mindful of Allah among you, yet I fast and break my fast, I pray and sleep, and I marry women. Whoever turns away from my Sunnah is not of me.' Similarly, he instructed Abdullah ibn Amr ibn al-As (RA) in Sahih al-Bukhari (1975) to moderate his continuous fasting and sleepless nights: 'Your body has a right over you, your eyes have a right over you, your wife has a right over you, and your guests have a right over you.' And when he saw a rope tied between two mosque pillars for Zaynab (RA) to hold when exhausted during prayer (Sahih al-Bukhari 1150), he ordered it untied: 'Let one pray while energetic, and when tired, let him sit and rest.'"
+        ],
+        "ur": [
+          "چونکہ نبی کریم ﷺ کی نجی عبادت کا بڑا حصہ رات کو حجرے میں ہوتا تھا، اس لیے ازواجِ مطہرات—خصوصاً حضرت عائشہ، حضرت ام سلمہ اور حضرت میمونہ رضی اللہ عنہن—اور حضرت عبداللہ بن عباس رضی اللہ عنہما (جنہوں نے تہجد کا طریقہ دیکھنے کے لیے خالہ میمونہ کے گھر رات گزاری، صحیح البخاری 183) آپ کی نجی عبادت کے بنیادی چشم دید گواہ ہیں۔",
+          "اتنا ہی اہم یہ پہلو ہے کہ آپ نے غیر متوازن شدت اختیار کرنے والے صحابہ کی اصلاح فرمائی۔ صحیح البخاری (5063) میں تین صحابہ نے ساری رات جاگنے، ہمیشہ روزہ رکھنے اور نکاح نہ کرنے کا عزم کیا تو آپ نے واضح تنبیہ فرمائی: 'میں تم سب سے زیادہ اللہ سے ڈرنے والا ہوں، مگر میں روزہ رکھتا بھی ہوں اور افطار بھی کرتا ہوں، نماز پڑھتا ہوں اور سوتا بھی ہوں، اور نکاح بھی کرتا ہوں؛ جس نے میری سنت سے اعراض کیا وہ مجھ سے نہیں۔' اسی طرح حضرت عبداللہ بن عمرو بن عاص رضی اللہ عنہما کو (صحیح البخاری 1975) جسم، آنکھوں، بیوی اور مہمانوں کے حقوق یاد دلائے، اور مسجد میں تھکن کے وقت سہارا لینے کے لیے باندھی گئی رسی کھلوا کر (صحیح البخاری 1150) فرمایا کہ چستی کے وقت نماز پڑھو اور تھک جاؤ تو آرام کرو۔"
+        ],
+        "ar": [
+          "لأن شطراً كبيراً من عبادته ﷺ كان في بيته ليلاً، جاءت أمهات المؤمنين—كعائشة وأم سلمة وميمونة رضي الله عنهن—وابن عباس رضي الله عنهما (صحيح البخاري 183) في طليعة الشهود المباشرين على قيامه وخشوعه.",
+          "وقد صحح ﷺ مسار من مال إلى الغلو المرهق؛ ففي صحيح البخاري (5063) ردّ على النفر الثلاثة الذين عزموا على ترك النوم والزواج وصيام الدهر بقوله: لكني أصوم وأفطر، وأصلي وأرقد، وأتزوج النساء، فمن رغب عن سنتي فليس مني. وأوصى عبد الله بن عمرو (البخاري 1975) بمراعاة حق الجسد والعين والزوج والزائر، وأمر بحل حبل زينب في المسجد (البخاري 1150) قائلاً: ليصل أحدكم نشاطه، فإذا فتر فليقعد."
+        ],
+        "hi": [
+          "चूँकि पैग़म्बर ﷺ की निजी उपासना का बड़ा भाग रात्रि में घर के भीतर होता था, इसलिए उनकी पत्नियाँ—आयशा, उम्म सलमा और मैमूना (रज़ि.)—तथा इब्न अब्बास (रज़ि., सहीह अल-बुख़ारी 183) इसके प्रमुख प्रत्यक्षदर्शी हैं।",
+          "उतना ही महत्वपूर्ण यह है कि उन्होंने अत्यधिक कठोरता अपनाने वाले साथियों को संतुलन सिखाया। सहीह अल-बुख़ारी (5063) में जब तीन साथियों ने सदैव जागने, निरंतर रोज़ा रखने और विवाह न करने का प्रण किया, तो उन्होंने स्पष्ट कहा: 'मैं रोज़ा रखता हूँ और खोलता भी हूँ, प्रार्थना करता हूँ और सोता भी हूँ, तथा विवाह भी करता हूँ; जो मेरी सुन्नत से मुँह मोड़े वह मुझसे नहीं।' सहीह अल-बुख़ारी (1975) में उन्होंने अब्दुल्लाह बिन अम्र (रज़ि.) को शरीर, आँखों, पत्नी और अतिथियों के अधिकार याद दिलाए, और थकने पर सहारे के लिए मस्जिद में बँधी रस्सी खुलवाकर (सहीह अल-बुख़ारी 1150) कहा कि स्फूर्ति के समय प्रार्थना करो और थकान होने पर विश्राम करो।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5063 (Rejecting monastic excess), Hadith 1975 (Rights of body, eyes, spouse, and guests), and Hadith 1150 (Praying with energy and resting when fatigued)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5063"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1975 (Teaching Abdullah ibn Amr balanced fasting and worship)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1975"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Sacred Spaces of Devotion: Cave Hira, Al-Masjid an-Nabawi, and Ramadan I'tikaf",
+        "ur": "5. عبادت کے مقدس مقامات: غارِ حرا، مسجدِ نبوی اور رمضان کا اعتکاف",
+        "ar": "5. أماكن التعبد النبوي: غار حراء والمسجد النبوي ومعتكف رمضان",
+        "hi": "5. उपासना के पवित्र स्थान: ग़ार-ए-हिरा, मस्जिद-ए-नबवी और रमज़ान का एतिकाफ़"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ devotional geography moved from the solitary summit of Cave Hira in Makkah to the communal heartbeat of al-Masjid an-Nabawi in Madinah and the weekly Saturday visits to Masjid Quba (Sahih al-Bukhari 1193). Each year during the final ten nights of Ramadan, he retreated into spiritual seclusion (I'tikaf) inside a small tent pitched in al-Masjid an-Nabawi (Sahih al-Bukhari 2026), tightening his waist-wrapper, keeping the nights alive in prayer, and waking his family to seek Laylat al-Qadr (Sahih al-Bukhari 2024).",
+          "Yet he also taught that worship is never restricted to a single building: in Sahih al-Bukhari (335), he celebrated that 'the entire earth has been made a place of prayer (masjid) and a means of purification' for his community—whether praying in a desert camp, a quiet home corner, or a bustling city."
+        ],
+        "ur": [
+          "عبادتِ نبوی کے مقامات مکہ میں غارِ حرا کی تنہائی سے لے کر مدینہ میں مسجدِ نبوی کی باجماعت روحانیت اور ہر ہفتے مسجدِ قبا کی زیارت (صحیح البخاری 1193) تک پھیلے ہوئے تھے۔ ہر سال رمضان کے آخری عشرے میں آپ مسجدِ نبوی میں ایک چھوٹے سے خیمے میں اعتکاف فرماتے (صحیح البخاری 2026)، کمر کس لیتے، راتیں عبادت میں گزارتے اور لیلۃ القدر کی تلاش کے لیے اہلِ خانہ کو بھی جگاتے (صحیح البخاری 2024)۔",
+          "ساتھ ہی آپ نے سکھایا کہ عبادت کسی ایک عمارت تک محدود نہیں؛ صحیح البخاری (335) میں فرمایا کہ میری امت کے لیے پوری زمین کو مسجد اور پاک بنا دیا گیا ہے۔"
+        ],
+        "ar": [
+          "تنوعت مواضع تعبده ﷺ بين خلوة غار حراء في مكة، والمسجد النبوي في المدينة، وإتيانه مسجد قباء كل سبت (صحيح البخاري 1193). وفي العشر الأواخر من رمضان كل عام كان يعتكف في المسجد النبوي (البخاري 2026)، ويشد مئزره ويحيي ليله ويوقظ أهله التماساً لليلة القدر (البخاري 2024).",
+          "ومع ذلك قرّر أن العبادة لا تنحصر في جدران محدودة؛ ففي صحيح البخاري (335): جُعلت لي الأرض مسجداً وطهوراً."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के उपासना-स्थल मक्का की ग़ार-ए-हिरा से लेकर मदीना की मस्जिद-ए-नबवी और हर शनिवार मस्जिद क़ुबा की यात्रा (सहीह अल-बुख़ारी 1193) तक विस्तृत थे। प्रतिवर्ष रमज़ान की अंतिम दस रातों में वे मस्जिद-ए-नबवी में एतिकाफ़ करते (सहीह अल-बुख़ारी 2026), रातें प्रार्थना में बिताते और अपने परिवार को भी लैलतुल-क़द्र की खोज के लिए जगाते थे (सहीह अल-बुख़ारी 2024)।",
+          "साथ ही उन्होंने सिखाया कि उपासना किसी एक इमारत तक सीमित नहीं; सहीह अल-बुख़ारी (335) में उन्होंने बताया कि संपूर्ण पृथ्वी को प्रार्थना-स्थल (मस्जिद) और पवित्र बनाया गया है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2024 & 2026 (Last ten nights of Ramadan and I'tikaf) and Hadith 1193 (Weekly visits to Masjid Quba)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2024"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Night Vigil, Gratitude, Remembrance, and Ease in Religion",
+        "ur": "6. قرآنی دلائل: تہجد، شکرگزاری، کثرتِ ذکر اور دین میں آسانی",
+        "ar": "6. الأدلة القرآنية: التهجد والشكر وكثرة الذكر واليسر في التشريع",
+        "hi": "6. क़ुरआनी प्रमाण: रात्रि-प्रार्थना, कृतज्ञता, ईश-स्मरण और धर्म में सरलता"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran links devotion directly to inner peace, gratitude, and sustainable practice. Surah al-Isra (17:79) commands the Prophet ﷺ: 'And from part of the night, pray Tahajjud with it as an additional prayer for you; it is expected that your Lord will resurrect you to a praised station (maqaman mahmuda).' Surah al-Muzzammil (73:20) then reveals divine compassion by easing the strict nocturnal schedule for ordinary believers who are ill, traveling, or earning a livelihood, instructing them to recite 'what is easy of the Quran.'",
+          "Regarding the inner spirit of devotion, Surah ar-Ra'd (13:28) proclaims: 'Unquestionably, by the remembrance of Allah hearts find tranquility,' while Surah Ibrahim (14:7) anchors gratitude in divine promise: 'If you are grateful, I will surely increase you [in favor].' Together with Surah al-Baqarah (2:185)—'Allah intends for you ease and does not intend for you hardship'—these verses frame worship as nourishment for the heart rather than an oppressive burden."
+        ],
+        "ur": [
+          "قرآنِ مجید عبادت کو براہِ راست سکونِ قلب، شکرگزاری اور اعتدال سے جوڑتا ہے۔ سورۃ الاسراء (17:79) میں نبی کریم ﷺ کو تہجد اور مقامِ محمود کی بشارت دی گئی، جبکہ سورۃ المزمل (73:20) میں بیماروں، مسافروں اور رزق کی تلاش کرنے والوں کی سہولت کے لیے رات کے قیام میں تخفیف فرما کر حکم دیا گیا کہ 'قرآن میں سے جتنا آسانی سے ممکن ہو پڑھا کرو۔'",
+          "عبادت کی روح بیان کرتے ہوئے سورۃ الرعد (13:28) اعلان کرتی ہے: 'خبردار! اللہ کے ذکر ہی سے دلوں کو اطمینان نصیب ہوتا ہے'، اور سورۃ ابراہیم (14:7) شکر کا قانون بیان کرتی ہے: 'اگر تم شکر ادا کرو گے تو میں تمہیں اور زیادہ عطا کروں گا۔' سورۃ البقرۃ (2:185) کے اس اصول کے ساتھ کہ 'اللہ تمہارے لیے آسانی چاہتا ہے اور تنگی نہیں چاہتا'، یہ آیات عبادت کو بوجھ کے بجائے روح کی غذا قرار دیتی ہیں۔"
+        ],
+        "ar": [
+          "يربط القرآن الكريم العبادة بالطمأنينة والشكر والتيسير؛ فتأمر سورة الإسراء (17:79) بالتهجد وتعد بالمقام المحمود، ثم تأتي سورة المزمل (73:20) بالتخفيف الرحيم عن المرضى والمسافرين والعاملين في طلب الرزق: فاقرءوا ما تيسر من القرآن.",
+          "وتقرر سورة الرعد (13:28) أثر الذكر: ألا بذكر الله تطمئن القلوب، وتربط سورة إبراهيم (14:7) الشكر بالزيادة: لئن شكرتم لأزيدنكم، مع قاعدة سورة البقرة (2:185): يريد الله بكم اليسر ولا يريد بكم العسر."
+        ],
+        "hi": [
+          "क़ुरआन मजीद उपासना को सीधे हृदय की शांति, कृतज्ञता और सरलता से जोड़ता है। सूरह अल-इसरा (17:79) में तहज्जुद और 'मक़ाम-ए-महमूद' का उल्लेख है, जबकि सूरह अल-मुज़म्मिल (73:20) बीमारों, यात्रियों और आजीविका कमाने वालों के लिए रात्रि-प्रार्थना को सहज बनाते हुए कहती है कि 'क़ुरआन में से जितना सहज हो, पाठ करो।'",
+          "सूरह अर-रअद (13:28) घोषित करती है: 'निःसंदेह अल्लाह के स्मरण से ही हृदयों को शांति मिलती है,' और सूरह इब्राहीम (14:7) कृतज्ञता पर बरकत बढ़ाने का वादा करती है। सूरह अल-बक़रा (2:185) के सिद्धांत—'अल्लाह तुम्हारे लिए आसानी चाहता है, कठिनाई नहीं'—के साथ उपासना आत्मा का पोषण बन जाती है।"
+        ]
+      },
+      "arabicQuote": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "quoteTranslation": {
+        "en": "Unquestionably, by the remembrance of Allah hearts find tranquility. (Surah ar-Ra'd 13:28)",
+        "ur": "خبردار! اللہ کے ذکر ہی سے دلوں کو اطمینان حاصل ہوتا ہے۔ (سورۃ الرعد 13:28)",
+        "ar": "سورة الرعد (13:28): تقرير قرآني لأثر الذكر في سكون القلب واستقرار النفس.",
+        "hi": "निःसंदेह अल्लाह के स्मरण से ही हृदयों को शांति मिलती है। (सूरह अर-रअद 13:28)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah ar-Ra'd 13:28, Surah al-Isra 17:79, Surah Ibrahim 14:7, and Surah al-Muzzammil 73:20",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/13/28"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Consistency, Daily Istighfar, and Living Remembrance",
+        "ur": "7. مستند احادیث: اعمال میں مداومت، روزانہ استغفار اور زندہ ذکر",
+        "ar": "7. الأدلة من الحديث الصحيح: المداومة على القليل والاستغفار اليومي وحياة القلب بالذكر",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: निरंतरता, दैनिक इस्तिग़फ़ार और जीवंत स्मरण"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet ﷺ taught that spiritual depth grows through steady consistency rather than short-lived bursts of exhaustion. In Sahih al-Bukhari (6464 and 6465), Aishah (RA) narrates his principle: 'The most beloved deeds to Allah are those done most consistently (adwamuha), even if they are small,' noting that whenever the Prophet ﷺ adopted a voluntary practice, he kept it faithfully. In Sahih al-Bukhari (39), he reminded believers: 'Indeed, this religion is ease (yusr), and no one overburdens himself in religion except that it overcomes him; so aim for what is right, draw near to perfection, and receive glad tidings.'",
+          "Even while standing at the summit of human sinlessness, the Prophet ﷺ modeled daily humility and repentance. In Sahih al-Bukhari (6307), Abu Hurayrah (RA) narrates his words: 'By Allah, I seek Allah's forgiveness and turn to Him in repentance more than seventy times every day' (and in Sahih Muslim 2702, one hundred times). And in Sahih al-Bukhari (6407), he captured the life-giving power of Dhikr with an unforgettable metaphor: 'The likeness of one who remembers his Lord and one who does not remember his Lord is like the living and the dead.'"
+        ],
+        "ur": [
+          "نبی کریم ﷺ نے سکھایا کہ روحانی ترقی عارضی جوش اور تھکن کے بجائے مستقل مزاجی سے حاصل ہوتی ہے۔ صحیح البخاری (6464 اور 6465) میں حضرت عائشہ رضی اللہ عنہا روایت کرتی ہیں: 'اللہ کے نزدیک سب سے محبوب عمل وہ ہے جو ہمیشگی کے ساتھ کیا جائے خواہ تھوڑا ہی ہو۔' اور صحیح البخاری (39) میں فرمایا: 'بے شک یہ دین آسان ہے اور جو شخص دین میں سختی کرے گا دین اس پر غالب آ جائے گا؛ پس میانہ روی اختیار کرو، قریب رہو اور خوش ہو جاؤ۔'",
+          "معصومیت کے بلند ترین مقام پر فائز ہونے کے باوجود آپ روزانہ عاجزی اور توبہ کا نمونہ پیش فرماتے: صحیح البخاری (6307) کے مطابق آپ دن میں ستر سے زیادہ مرتبہ (اور صحیح مسلم 2702 کے مطابق سو مرتبہ) استغفار و توبہ فرماتے تھے۔ اور صحیح البخاری (6407) میں ذکر کی اہمیت یوں بیان فرمائی: 'اپنے رب کو یاد کرنے والے اور یاد نہ کرنے والے کی مثال زندہ اور مردہ کی سی ہے۔'"
+        ],
+        "ar": [
+          "علّم النبي ﷺ أن الرسوخ الروحي يُبنى بالاستمرارية الهادئة لا بالحماس المؤقت المرهق؛ ففي صحيح البخاري (6464 و6465) عن عائشة رضي الله عنها: أحب الأعمال إلى الله أدومها وإن قلّ. وفي صحيح البخاري (39): إن الدين يسر ولن يشادّ الدين أحد إلا غلبه، فسددوا وقاربوا وأبشروا.",
+          "ومع مقامه المعصوم ﷺ كان يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة (البخاري 6307) وفي صحيح مسلم (2702) مائة مرة. ولخّص أثر الذكر في صحيح البخاري (6407): مثل الذي يذكر ربه والذي لا يذكر ربه مثل الحي والميت."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ ने सिखाया कि आध्यात्मिक गहराई क्षणिक उत्साह और थकान से नहीं, बल्कि शांत निरंतरता से बनती है। सहीह अल-बुख़ारी (6464 और 6465) में आयशा (रज़ि.) से वर्णित है: 'अल्लाह को सबसे प्रिय वे कर्म हैं जो निरंतर किए जाएँ, भले ही वे छोटे हों।' और सहीह अल-बुख़ारी (39) में उन्होंने कहा: 'यह धर्म सरल है; जो कोई इसमें स्वयं पर अत्यधिक कठोरता लादेगा, धर्म उस पर भारी पड़ जाएगा—अतः संतुलन और मध्यम मार्ग अपनाओ।'",
+          "सर्वोच्च पवित्रता के बावजूद वे प्रतिदिन सत्तर से सौ बार इस्तिग़फ़ार (क्षमा-याचना) करते थे (सहीह अल-बुख़ारी 6307; सहीह मुस्लिम 2702), और सहीह अल-बुख़ारी (6407) में उन्होंने ज़िक्र की तुलना जीवन से करते हुए कहा: 'जो अपने रब को याद करता है और जो नहीं करता, उनकी मिसाल जीवित और मृत व्यक्ति की सी है।'"
+        ]
+      },
+      "arabicQuote": "أَفَلَا أَكُونُ عَبْدًا شَكُورًا",
+      "quoteTranslation": {
+        "en": "Should I not be a grateful servant? (Sahih al-Bukhari 1130 & 4837; Sahih Muslim 2819–2820)",
+        "ur": "کیا میں (اللہ کا) شکر گزار بندہ نہ بنوں؟ (صحیح البخاری 1130 و 4837؛ صحیح مسلم 2819-2820)",
+        "ar": "متفق عليه: صحيح البخاري (1130 و4837) وصحيح مسلم (2819-2820) في تعليل قيامه الليل بالشكر والمحبة.",
+        "hi": "क्या मैं एक कृतज्ञ सेवक न बनूँ? (सहीह अल-बुख़ारी 1130 व 4837; सहीह मुस्लिम 2819-2820)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6464 (Consistent modest deeds), Hadith 39 (Religion is ease), Hadith 6307 (Daily repentance), and Hadith 6407 (Living vs. dead heart)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6464"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2702 (Seeking forgiveness daily) and Hadith 2819 (Worship motivated by gratitude)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2702"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: The Spiritual Psychology of Gratitude-Driven Worship",
+        "ur": "8. علمی تشریحات: شکر پر مبنی عبادت کی روحانی حکمت",
+        "ar": "8. الشروح العلمية: فقه عبادة الشكر والجمع بين الخلوة والخدمة",
+        "hi": "8. विद्वानों की व्याख्या: कृतज्ञता-प्रेरित उपासना का आध्यात्मिक दर्शन"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam Ibn al-Qayyim devotes much of the opening volume of Zad al-Ma'ad to reconstructing the Prophet's ﷺ daily and seasonal worship. He notes a profound insight in the Prophet's ﷺ reply 'Should I not be a grateful servant?': forgiveness and blessings never cause a sincere believer to relax into neglect; instead, recognizing Allah's grace transforms worship from anxious duty into heartfelt gratitude. Scholars define complete Shukr as operating across three levels: gratitude of the heart (acknowledging every blessing comes from Allah), gratitude of the tongue (praising Him), and gratitude of the limbs (using one's body, time, and wealth in obedience and service).",
+          "Scholars also emphasize the Prophet's ﷺ integration of inward Khushu' (presence of heart) with outward responsibility. His night prayers recharged his compassion, courage, and wisdom for daytime leadership—proving that deep devotion and active worldly engagement strengthen rather than compete with each other."
+        ],
+        "ur": [
+          "امام ابن القیم نے زاد المعاد کی ابتدائی جلد کا بڑا حصہ نبی کریم ﷺ کی روزمرہ اور موسمی عبادات کے بیان کے لیے مختص کیا ہے۔ وہ 'کیا میں شکر گزار بندہ نہ بنوں' کی گہری حکمت واضح کرتے ہوئے لکھتے ہیں کہ مغفرت اور نعمتوں کا ادراک سچے مومن کو غافل نہیں کرتا بلکہ عبادت کو محض خوف کے بوجھ سے نکال کر محبت اور شکر کی لذت میں بدل دیتا ہے۔ علما شکر کے تین ارکان بیان کرتے ہیں: دل سے نعمت کو اللہ کی طرف منسوب کرنا، زبان سے حمد بیان کرنا، اور اعضا و اوقات کو نیکی اور خدمتِ خلق میں استعمال کرنا۔",
+          "مزید برآں علما واضح کرتے ہیں کہ رات کی خلوت و خشوع نے ہی دن کی قیادت، رحمت اور صبر کو روحانی توانائی فراہم کی—یوں ثابت ہوا کہ گہری عبادت اور متحرک سماجی زندگی ایک دوسرے کی ضد نہیں بلکہ معاون ہیں۔"
+        ],
+        "ar": [
+          "خصّص ابن القيم جزءاً كبيراً من أول زاد المعاد لبيان هدي النبي ﷺ في عبادته اليومية والموسمية، وبيّن أن قوله (أفلا أكون عبداً شكوراً) يكشف أسمى مقامات العبودية؛ حيث يثمر إدراك النعم محبةً وشكراً عملياً يقوم على ثلاثة أركان: اعتراف القلب بالمنعم، وثناء اللسان، واستعمال الجوارح في الطاعة وخدمة الخلق.",
+          "ويوضح العلماء أن قيام الليل والخلوة الهادئة كانا مصدر الطاقة الروحية لقيادته النهارية ورحمته وعدله، فلا تعارض بين عمق التعبد وفاعلية العمل الاجتماعي."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम ने ज़ाद अल-मआद में पैग़म्बर ﷺ की दैनिक और वार्षिक उपासना का विस्तृत विश्लेषण किया है। वे स्पष्ट करते हैं कि 'क्या मैं एक कृतज्ञ सेवक न बनूँ' यह दर्शाता है कि ईश्वर की कृपा का बोध सच्चे विश्वासी को लापरवाह नहीं बनाता, बल्कि उपासना को भय के बोझ से निकालकर प्रेम और कृतज्ञता में बदल देता है। विद्वान शुक्र के तीन स्तर बताते हैं: हृदय से कृपा को स्वीकार करना, वाणी से प्रशंसा करना और शरीर व समय को नेकी और सेवा में लगाना।",
+          "विद्वान यह भी बताते हैं कि रात्रि की शांत उपासना ही दिन के नेतृत्व, करुणा और धैर्य की आध्यात्मिक ऊर्जा थी—अतः गहन भक्ति और सक्रिय सामाजिक जीवन एक-दूसरे के पूरक हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Detailed study of the Prophet's daily prayers, Tahajjud, fasting, Dhikr, and Ramadan I'tikaf",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Devotional Literature",
+        "ur": "9. متعلقہ تاریخی مآخذ اور عبادتِ نبوی کے مستند ذخائر",
+        "ar": "9. المصادر التاريخية والمؤلفات المعتمدة في العبادة النبوية",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और प्रामाणिक उपासना-ग्रंथ"
+      },
+      "paragraphs": {
+        "en": [
+          "The devotional life of the Prophet ﷺ is among the most exhaustively documented subjects in all of human history. At Tier 1, Sahih al-Bukhari (Hadiths 3, 39, 183, 335, 1130, 1150, 1193, 1975, 2024, 2026, 4582, 4837, 5050, 5063, 6307, 6407, 6464) and Sahih Muslim (Hadiths 373, 772, 2702, 2819–2820) record minute-by-minute details of his prayers, recitations, weeping, fasting, and supplications.",
+          "At Tier 2, Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah dedicates entire chapters to his voluntary prayers, fasting schedule, Quran recitation style, and tearful humility, while Imam Ibn al-Qayyim's Zad al-Ma'ad, Ibn Kathir's Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum synthesize these reports into a coherent spiritual biography."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی عبادت انسانی تاریخ کے سب سے زیادہ مفصل اور مستند موضوعات میں سے ہے۔ درجہ اوّل میں صحیح البخاری (احادیث 3، 39، 183، 335، 1130، 1150، 1193، 1975، 2024، 2026، 4582، 4837، 5050، 5063، 6307، 6407، 6464) اور صحیح مسلم (373، 772، 2702، 2819-2820) میں آپ کی نماز، تلاوت، گریہ، روزوں اور اذکار کی باریک تفصیلات محفوظ ہیں۔",
+          "درجہ دوم میں الشمائل المحمدیہ، زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم ان تمام روایات کو مربوط روحانی سیرت کی صورت میں پیش کرتی ہیں۔"
+        ],
+        "ar": [
+          "تُعد الحياة التعبدية للنبي ﷺ من أدق الجوانب توثيقاً؛ ففي الدرجة الأولى تحفظ روايات صحيح البخاري (3، 39، 183، 335، 1130، 1150، 1193، 1975، 2024، 2026، 4582، 4837، 5050، 5063، 6307، 6407، 6464) وصحيح مسلم (373، 772، 2702، 2819-2820) تفاصيل صلاته وقراءته وبكائه وأذكاره.",
+          "وتكمل الشمائل المحمدية وزاد المعاد والبداية والنهاية والرحيق المختوم الصورة المنهجية المتكاملة لهديه التعبدي."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ का उपासना-जीवन मानव इतिहास के सबसे विस्तृत रूप से प्रमाणित विषयों में से एक है। प्रथम श्रेणी में सहीह अल-बुख़ारी (3, 39, 183, 335, 1130, 1150, 1193, 1975, 2024, 2026, 4582, 4837, 5050, 5063, 6307, 6407, 6464) और सहीह मुस्लिम (373, 772, 2702, 2819-2820) उनकी प्रार्थना, पाठ, आँसुओं और स्मरण का सूक्ष्म विवरण संकलित करते हैं।",
+          "द्वितीय श्रेणी में अश-शमाइल अल-मुहम्मदिय्याह, ज़ाद अल-मआद, अल-बिदाया वल-निहाया और अर-रहीक़ अल-मख़्तूम इन्हें एक सुसंगत आध्यात्मिक जीवनी के रूप में प्रस्तुत करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Documentation of the Prophet's devotional routine, night vigils, and fasting",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Nuances: Night Prayer Unit Counts and Special Prophetic Dispensations",
+        "ur": "10. تاریخی و فقہی باریکیاں: رکعاتِ تہجد کی تعداد اور نبوی خصوصیات",
+        "ar": "10. التفصيلات العلمية: عدد ركعات قيام الليل وخصائص النبي ﷺ في العبادة",
+        "hi": "10. ऐतिहासिक व न्यायिक सूक्ष्मताएँ: तहज्जुद की रकअतों की संख्या और पैग़म्बरी विशिष्टताएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars note helpful nuances in the Hadith reports of the Prophet's ﷺ night prayer. Aishah (RA) stated in Sahih al-Bukhari (1147) that he did not exceed eleven rak'ahs in Ramadan or outside it, whereas Ibn Abbas (RA) observed thirteen rak'ahs (including the two brief introductory rak'ahs or Witr variations, Sahih al-Bukhari 1138). Scholars harmonize these easily by noting that the Prophet ﷺ varied the length and number slightly according to occasion, while teaching broadly in Sahih al-Bukhari (990) that 'night prayer is two by two (mathna mathna),' allowing flexible unit counts without rigidity.",
+          "Similarly, jurists explain why the Prophet ﷺ occasionally practiced uninterrupted multi-day fasting (al-wisal) while forbidding his companions from copying it (Sahih al-Bukhari 1965): it was a unique spiritual sustenance granted specifically to him, whereas his Sunnah for the Ummah prioritizes sustainable balance, breaking the fast promptly, and preserving bodily strength."
+        ],
+        "ur": [
+          "محدثین و فقہا تہجد کی رکعات کی روایات میں حسین تطبیق بیان کرتے ہیں: حضرت عائشہ رضی اللہ عنہا (صحیح البخاری 1147) نے عام معمول گیارہ رکعات بیان کیا جبکہ حضرت ابن عباس رضی اللہ عنہما (صحیح البخاری 1138) نے تیرہ رکعات (دو ہلکی ابتدائی رکعات یا وتر کی صورت سمیت) نقل فرمائیں، اور امت کے لیے آپ نے صحیح البخاری (990) میں عام اصول بیان فرمایا کہ 'رات کی نماز دو دو رکعت ہے'، یعنی تعداد میں کشادگی ہے۔",
+          "اسی طرح علما واضح کرتے ہیں کہ صومِ وصال (افطار کیے بغیر مسلسل روزہ رکھنا) نبی کریم ﷺ کی خصوصیت تھی جس سے آپ نے امت پر شفقت فرماتے ہوئے صحابہ کو منع فرمایا (صحیح البخاری 1965)، تاکہ امت کی عبادت پائیدار اور متوازن رہے۔"
+        ],
+        "ar": [
+          "يجمع العلماء بين رواية عائشة رضي الله عنها (البخاري 1147) أنه كان يصلي إحدى عشرة ركعة وبين رواية ابن عباس (البخاري 1138) ثلاث عشرة ركعة—باحتساب ركعتين خفيفتين افتتاحاً—مع تقرير القاعدة الواسعة في صحيح البخاري (990): صلاة الليل مثنى مثنى.",
+          "كما يبيّن الفقهاء أن صوم الوصال كان من خصائصه ﷺ رحمةً بالأمة حين نهاهم عنه (البخاري 1965)، لتظل عبادة المسلم متزنة ومستدامة."
+        ],
+        "hi": [
+          "विद्वान तहज्जुद की रकअतों के विवरणों में सुंदर सामंजस्य स्पष्ट करते हैं: आयशा (रज़ि., सहीह अल-बुख़ारी 1147) ने सामान्यतः ग्यारह रकअतों का उल्लेख किया और इब्न अब्बास (रज़ि., सहीह अल-बुख़ारी 1138) ने तेरह रकअतों का, जबकि समुदाय के लिए सहीह अल-बुख़ारी (990) में सरल नियम दिया कि रात्रि की नमाज़ दो-दो रकअत करके पढ़ी जाती है।",
+          "इसी प्रकार बिना इफ़्तार किए निरंतर रोज़ा (विसाल) रखना पैग़म्बर ﷺ की निजी विशिष्टता थी, जिससे उन्होंने करुणावश साथियों को मना किया (सहीह अल-बुख़ारी 1965) ताकि समुदाय की उपासना सदैव संतुलित रहे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 990 (Night prayer in pairs), Hadith 1147 (Aishah's report), and Hadith 1965 (Forbidding al-wisal out of mercy)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:990"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Spiritual Legacy Across the Muslim World",
+        "ur": "11. تاریخی اثرات اور امت کی روحانی میراث",
+        "ar": "11. الآثار التاريخية والإرث الروحي للأمة",
+        "hi": "11. ऐतिहासिक परिणाम और मुस्लिम जगत की आध्यात्मिक विरासत"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ balanced devotional rhythm produced a uniquely grounded spiritual civilization—one whose finest scholars, physicians, judges, and builders were simultaneously people of quiet Tahajjud, Quranic reflection, and daily Dhikr. Because Islam rejected cloistered monasticism, spirituality permeated homes, marketplaces, farms, and classrooms rather than being locked away behind monastery walls.",
+          "His authentic morning and evening remembrances (Adhkar as-Sabah wa al-Masa'), prophetic prayers for distress and gratitude, and annual Ramadan I'tikaf continue to anchor the daily emotional resilience and inner peace of hundreds of millions of believers across every continent."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی متوازن عبادت نے ایک ایسی زندہ روحانی تہذیب کو جنم دیا جس کے بہترین علما، طبیب، قاضی اور معمار ایک ہی وقت میں شب بیدار عابد اور فعال شہری تھے۔ چونکہ اسلام نے رہبانیت کو رد کیا، اس لیے روحانیت خانقاہوں تک محدود رہنے کے بجائے گھروں، بازاروں اور درسگاہوں میں رچ بس گئی۔",
+          "آپ کے مسنون صبح و شام کے اذکار، خوشی و غم کی دعائیں اور رمضان کا اعتکاف آج بھی کروڑوں مسلمانوں کے دلوں کو سکون اور روحانی استقامت بخشتے ہیں۔"
+        ],
+        "ar": [
+          "أنتج التوازن التعبدي النبوي حضارة روحية فاعلة جمعت بين قيام الليل وعمارة الأرض، فصار العلماء والقضاة والتجار والآباء أهل ذكر وخشوع دون انعزال عن الحياة.",
+          "ولا تزال أذكار الصباح والمساء المأثورة، وأدعية الكرب والشكر، واعتكاف رمضان تمثل مصدراً يومياً للسكينة النفسية لمئات الملايين في كل أنحاء العالم."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की संतुलित उपासना ने एक ऐसी आध्यात्मिक सभ्यता रची जहाँ श्रेष्ठ विद्वान, चिकित्सक, न्यायाधीश और गृहस्थ एक साथ शांत रात्रि-उपासक और सक्रिय नागरिक थे। मठवादी अलगाव के बजाय आध्यात्मिकता घरों, बाज़ारों और विद्यालयों में रच-बस गई।",
+          "उनके प्रामाणिक सुबह-शाम के अज़कार, कृतज्ञता व संकट की दुआएँ और रमज़ान का एतिकाफ़ आज भी करोड़ों लोगों को मानसिक शांति और आत्मिक दृढ़ता प्रदान करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Synthesis of the Prophet's spiritual devotion and enduring impact",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from Prophetic Devotion and Gratitude",
+        "ur": "12. نبوی عبادت و شکرگزاری سے حاصل ہونے والے اسباق",
+        "ar": "12. الدروس المستفادة من العبادة والشكر النبوي",
+        "hi": "12. पैग़म्बरी उपासना और कृतज्ञता से मिलने वाली शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, worship should be fueled by gratitude and love, not merely guilt or crisis: asking 'Should I not be a grateful servant?' transforms prayer from a chore into a refuge. Second, small consistent habits outlast dramatic temporary bursts—ten unhurried minutes of daily Quran reflection and two calm units of night prayer beat exhausting burnout.",
+          "Third, honoring the body, sleep, family, and work is part of the Sunnah, not an obstacle to spirituality. Fourth, mindful Dhikr turns ordinary moments—commuting, cooking, walking—into living connection with Allah."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ عبادت کی محرک محبت اور شکرگزاری ہونی چاہیے، نہ کہ محض مصیبت کے وقت کا خوف۔ دوسرا سبق یہ ہے کہ قلیل مگر مستقل معمولات—روزانہ دس منٹ تدبرِ قرآن اور دو رکعت پرخشوع تہجد—عارضی جوش و خروش سے کہیں بہتر ہیں۔",
+          "تیسرا سبق یہ ہے کہ جسم، نیند، اہلِ خانہ اور روزگار کے حقوق ادا کرنا سنت کا حصہ ہے، روحانیت کے منافی نہیں۔ چوتھا سبق یہ ہے کہ ذکرِ الٰہی سفر، کام کاج اور روزمرہ کے عام لمحات کو بھی زندہ عبادت بنا دیتا ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن عبادة الشكر والمحبة أعمق أثراً من عبادة الاضطرار. والدرس الثاني أن القليل الدائم من القرآن والذكر والقيام أثبت من الاندفاع المؤقت الذي يعقبه فتور.",
+          "والدرس الثالث أن رعاية حق الجسد والأسرة والعمل جزء أصيل من السنة. والدرس الرابع أن دوام الذكر يحوّل ساعات اليوم العادية إلى صلة حية بالله."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि उपासना का आधार कृतज्ञता और प्रेम होना चाहिए, न कि केवल संकटकालीन भय। दूसरी शिक्षा यह है कि छोटे किंतु निरंतर अभ्यास—प्रतिदिन दस मिनट शांत क़ुरआन-चिंतन और दो रकअत तहज्जुद—अल्पकालिक अतिउत्साह से कहीं श्रेष्ठ हैं।",
+          "तीसरी शिक्षा यह है कि शरीर, नींद, परिवार और कार्य के अधिकारों का सम्मान करना सुन्नत का ही भाग है। चौथी शिक्षा यह है कि सचेत ईश-स्मरण साधारण दैनिक क्षणों को भी जीवंत उपासना में बदल देता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6465 (Steadfastness of the Prophet in consistent voluntary acts)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6465"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Fighting Distraction, Burnout, and Spiritual Dryness",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: انتشارِ ذہنی، تھکن اور روحانی خشکی کا علاج",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: علاج التشتت الرقمي والجفاف الروحي",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: डिजिटल भटकाव और मानसिक थकान का उपचार"
+      },
+      "paragraphs": {
+        "en": [
+          "In an era of nonstop smartphone notifications, anxiety, and sleep deprivation, the Prophet's ﷺ devotional rhythm offers a practical daily anchor: praying the five daily prayers unhurriedly with phones silenced, setting aside five minutes after Fajr and Asr for authentic morning and evening Adhkar, reflecting slowly over a single page of Quran with its meaning rather than racing through words, and waking just fifteen minutes before Fajr even once or twice a week for quiet Tahajjud and heartfelt Du'a.",
+          "Equally practical is cultivating daily Shukr: ending each day by thanking Allah specifically for three blessings, replacing idle scrolling during commutes with quiet Istighfar and Salawat upon the Prophet ﷺ, and resting responsibly so worship remains joyful and sustainable across every season of life."
+        ],
+        "ur": [
+          "موبائل نوٹیفکیشنز، ذہنی دباؤ اور نیند کی کمی کے اس دور میں عبادتِ نبوی کا معمول ایک عملی روحانی لنگر فراہم کرتا ہے: فون خاموش کر کے پنجگانہ نمازیں اطمینان سے ادا کرنا، فجر اور عصر کے بعد پانچ منٹ صبح و شام کے مسنون اذکار کے لیے مختص کرنا، روزانہ قرآن کا ایک صفحہ ترجمہ و تدبر کے ساتھ پڑھنا، اور ہفتے میں کم از کم ایک دو بار فجر سے پندرہ منٹ پہلے اٹھ کر تہجد اور دعا کا اہتمام کرنا۔",
+          "اسی طرح روزانہ شکر کی عادت ڈالنا، سفر کے دوران فضول اسکرولنگ کے بجائے استغفار و درود شریف پڑھنا اور مناسب آرام کرنا عبادت کو تروتازہ اور پائیدار رکھتا ہے۔"
+        ],
+        "ar": [
+          "في عصر الإشعارات الرقمية والتشتت والقلق يمنحنا الهدي النبوي توازناً عملياً: أداء الصلوات الخمس بهدوء بعيداً عن الهاتف، وتخصيص دقائق لأذكار الصباح والمساء، وتدبر صفحة يومية من القرآن بفهم، والاستيقاظ قبل الفجر بربع ساعة ولو أياماً في الأسبوع لركعتي تهجد ودعاء صادق.",
+          "كما يغرس الاستغفار والصلاة على النبي ﷺ أثناء التنقل، واستحضار نعم الله اليومية بالشكر، والنوم المعتدل استدامةً وبهجةً في العبادة."
+        ],
+        "hi": [
+          "स्मार्टफ़ोन नोटिफ़िकेशन, चिंता और अनिद्रा के इस युग में पैग़म्बरी उपासना-लय एक व्यावहारिक आध्यात्मिक सहारा देती है: फ़ोन शांत कर पाँचों नमाज़ें इत्मीनान से पढ़ना, सुबह-शाम के प्रामाणिक अज़कार के लिए पाँच मिनट निकालना, प्रतिदिन क़ुरआन का एक पृष्ठ अर्थ सहित शांत चिंतन से पढ़ना, और सप्ताह में एक-दो बार फ़ज्र से पंद्रह मिनट पहले उठकर शांत तहज्जुद व प्रार्थना करना।",
+          "यात्रा के समय अनावश्यक स्क्रीन स्क्रॉलिंग के बजाय शांत इस्तिग़फ़ार व दरूद पढ़ना, प्रतिदिन कृतज्ञता व्यक्त करना और संतुलित विश्राम लेना उपासना को आनंदमय और स्थायी बनाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6407 (Remembrance of Allah as the life of the heart)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6407"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic passages and Sahih Hadith references in this chapter are verifiable online at Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah. Comprehensive classical analysis of the Prophet's ﷺ daily worship, supplications, and Ramadan seclusion is found in Imam Ibn al-Qayyim's Zad al-Ma'ad, Ibn Kathir's Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum. For verified daily Prophetic supplications, readers may also consult Imam an-Nawawi's Al-Adhkar in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ میں براہِ راست دستیاب ہیں۔ عبادتِ نبوی کے تفصیلی مطالعے کے لیے زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم کے ساتھ ساتھ مسنون اذکار و دعاؤں کے لیے امام نووی کی 'الاذکار' کے مستند مطبوعہ نسخے سے استفادہ کیا جا سکتا ہے۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة في هذا الفصل موثقة عبر Quran.com وSunnah.com في صحيح البخاري وصحيح مسلم والشمائل المحمدية، وللتوسع في هدي النبي ﷺ في العبادة والأذكار يُرجع إلى زاد المعاد لابن القيم وكتاب الأذكار للإمام النووي في طبعاتهما المحققة."
+        ],
+        "hi": [
+          "इस अध्याय की सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सीधे सत्यापित की जा सकती हैं। पैग़म्बर ﷺ की दैनिक उपासना और दुआओं के विस्तृत अध्ययन के लिए ज़ाद अल-मआद और इमाम नववी की अल-अज़कार के प्रामाणिक मुद्रित संस्करण देखे जा सकते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Adhkar an-Nawawiyyah",
+          "author": "Imam Yahya ibn Sharaf an-Nawawi",
+          "referenceDetail": "Authenticated compendium of Prophetic daily remembrances and supplications (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Muzzammil 73:1–5 & 73:20, Surah al-Isra 17:79, Surah ar-Ra'd 13:28, Surah Ibrahim 14:7",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/73/1-5"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 39, 183, 990, 1130, 1150, 1975, 2024, 4837, 5050, 5063, 6307, 6407, and 6464",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:4837"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 373, 772, 2702, and 2819–2820 on night prayer, gratitude, and constant Dhikr",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2820"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Chapters on the Prophet's worship, weeping, fasting, and Quranic recitation",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Comprehensive manual of the Prophet's daily and seasonal worship",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Historical record of the Prophet's spiritual life and Ramadan devotion",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Portrait of the Prophet's worship and spiritual balance",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

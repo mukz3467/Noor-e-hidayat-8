@@ -1,0 +1,613 @@
+{
+  "articleId": "seerah_29_char_father_grandfather",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter studies the Prophet Muhammad ﷺ as an affectionate father and tender grandfather—highlighting how he honored daughters, expressed open physical warmth to children, carried his granddaughter during prayer, and grieved deeply yet patiently over six children who passed away in his lifetime. Primary proofs come from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah, supplemented by verified classical Sunan and Seerah works.",
+    "ur": "یہ باب نبی کریم ﷺ کی بطور ایک شفیق والد اور مہربان نانا زندگی کا تحقیقی مطالعہ پیش کرتا ہے—جس میں بیٹیوں کی تکریم، بچوں سے کھلی محبت، نماز کے دوران نواسی کو گود میں اٹھانے اور اپنی حیات میں چھ اولاد کی وفات پر صبر و رحمت کے واقعات شامل ہیں۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ سے اخذ کیے گئے ہیں۔",
+    "ar": "يدرس هذا الفصل سيرة النبي ﷺ أباً رحيماً وجداً حنوناً، مبرزاً تكريمه للبنات وإظهاره المودة الصريحة للأطفال وحمله حفيدته أمامة في الصلاة وصبره الرحيم عند فقد أولاده، استناداً إلى القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية وكتب السيرة المعتمدة.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ के स्नेही पिता और कोमल नाना के रूप में जीवन का अध्ययन प्रस्तुत करता है—जिसमें बेटियों का सम्मान, बच्चों के प्रति खुला स्नेह, नमाज़ में नातिन उमामा को गोद में उठाना और संतानों के वियोग में करुणामय धैर्य शामिल हैं। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Daughters, Fatherhood, and Emotional Distance in Pre-Islamic Arabia",
+        "ur": "1. تاریخی پس منظر: قبل از اسلام عرب میں بیٹیوں سے بیزاری اور سخت گیر پدرانہ مزاج",
+        "ar": "1. الخلفية التاريخية: النظرة الجاهلية للبنات وقسوة الأبوة قبل الإسلام",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: इस्लाम-पूर्व अरब में बेटियों के प्रति उपेक्षा और कठोर पितृत्व"
+      },
+      "paragraphs": {
+        "en": [
+          "In pre-Islamic Arabia, fatherhood was heavily shaped by tribal pride and son preference. Surah an-Nahl (16:58–59) vividly records the social stigma surrounding the birth of a girl: 'When one of them is informed of a female child, his face becomes dark, and he suppresses grief; he hides himself from the people because of the ill of which he has been informed.' Among certain tribes, extreme poverty or distorted honor even drove fathers to bury infant daughters alive (wa'd al-banat). Even toward sons, tribal norms often equated masculine authority with emotional aloofness—so much so that a prominent chieftain could boast openly that he had ten children and had never kissed a single one of them.",
+          "Into this harsh climate, the Prophet Muhammad ﷺ brought a complete emotional and moral revolution. Not only did Islam abolish female infanticide and elevate raising daughters into a direct path to Paradise, the Prophet ﷺ himself—father to four daughters (Zaynab, Ruqayyah, Umm Kulthum, and Fatimah) and three sons who died in infancy (al-Qasim, Abdullah, and Ibrahim)—modeled joyful, public, physical affection toward every daughter, son, grandson, and granddaughter."
+        ],
+        "ur": [
+          "قبل از اسلام عرب میں پدرانہ رویہ قبائلی غرور اور بیٹوں کی ترجیح کے زیرِ اثر تھا۔ سورۃ النحل (16:58-59) میں بیٹی کی پیدائش پر جاہلی ردعمل کا نقشہ کھینچا گیا ہے کہ خبر سنتے ہی باپ کا چہرہ سیاہ پڑ جاتا اور وہ شرم سے لوگوں سے منہ چھپاتا پھرتا؛ بعض قبائل میں بچیوں کو زندہ دفن کرنے (وأد البنات) جیسی لرزہ خیز رسم تک موجود تھی۔ بیٹوں کے معاملے میں بھی سخت گیری کو رعب سمجھا جاتا، یہاں تک کہ سردار فخر سے کہتے کہ دس بچے ہیں مگر کبھی کسی کو چوما نہیں۔",
+          "اسی سنگ دل ماحول میں نبی کریم ﷺ نے جذباتی اور اخلاقی انقلاب برپا فرمایا۔ اسلام نے نہ صرف بیٹیوں کے قتل کو ختم کر کے ان کی پرورش کو جنت کی ضمانت قرار دیا، بلکہ خود نبی کریم ﷺ نے—جن کی چار بیٹیاں (زینب، رقیہ، ام کلثوم اور فاطمہ) اور تین بیٹے (قاسم، عبداللہ اور ابراہیم جو کم سنی میں وفات پا گئے) تھے—بیٹیوں، بیٹوں، نواسوں اور نواسیوں کے ساتھ کھلی، پُرمحبت اور شفیق پدرانہ رفاقت کا لازوال نمونہ پیش کیا۔"
+        ],
+        "ar": [
+          "سادت في الجاهلية نظرة قاسية للبنات صوّرتها سورة النحل (16:58-59) بقوله تعالى: وإذا بُشّر أحدهم بالأنثى ظل وجهه مسوداً وهو كظيم، وبلغت القسوة في بعض القبائل حد وأد البنات. وحتى مع الذكور، عُدّت القسوة والجمود العاطفي من هيبة الرجل حتى تفاخر بعض السادة بأن له عشرة من الولد ما قبّل منهم أحداً.",
+          "فأحدث النبي ﷺ ثورة رحيمة في مفهوم الأبوة؛ فأبطل وأد البنات وجعل الإحسان إليهن طريقاً إلى الجنة، وقدّم بنفسه أسمى نموذج للأب والجد المحب لبناته الأربع (زينب ورقية وأم كلثوم وفاطمة) وأبنائه الثلاثة (القاسم وعبد الله وإبراهيم) وأحفاده جميعاً."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब में पितृत्व क़बीलाई अहंकार और पुत्र-मोह से प्रभावित था। सूरह अन-नहल (16:58-59) बताती है कि बेटी के जन्म की सूचना पर पिता का चेहरा स्याह पड़ जाता था और कुछ क़बीलों में नवजात कन्याओं को जीवित दफ़नाने जैसी क्रूर प्रथा थी। बेटों के प्रति भी कठोरता और भावनात्मक दूरी को पौरुष माना जाता था।",
+          "इस कठोर परिवेश में पैग़म्बर मुहम्मद ﷺ ने भावनात्मक और नैतिक क्रांति ला दी। उन्होंने न केवल कन्या-वध को समाप्त कर बेटियों के लालन-पालन को जन्नत का मार्ग बताया, बल्कि स्वयं चार बेटियों (ज़ैनब, रुक़य्याह, उम्म कुलसूम और फ़ातिमा) और तीन बेटों (क़ासिम, अब्दुल्लाह और इब्राहीम) के पिता तथा नाना के रूप में स्नेह और सम्मान का अद्वितीय आदर्श प्रस्तुत किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nahl 16:58–59 and Surah at-Takwir 81:8–9 (Condemning pre-Islamic disdain and harm toward infant girls)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/16/58-59"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Fatherhood Through Makkan Persecution and Early Family Bereavement",
+        "ur": "2. مکی مصائب اور ابتدائی اولاد کی جدائی میں پدرانہ شفقت",
+        "ar": "2. الأبوة النبوية في سنوات مكة وابتلاء فقد الأبناء",
+        "hi": "2. मक्की उत्पीड़न और आरंभिक संतान-वियोग में पितृत्व"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ earliest years of fatherhood unfolded in Makkah alongside Khadijah (RA). Together they experienced the joy of welcoming their sons al-Qasim and Abdullah and their four daughters, as well as the deep sorrow of burying both infant sons in Makkah—prompting cruel Makkan mockers to taunt him as 'cut off without male legacy' (abtar), which Allah answered decisively in Surah al-Kawthar (108:1–3).",
+          "During the Makkan persecution, his daughters stood bravely beside him. His youngest daughter Fatimah (RA) walked out as a little girl to wipe the filth of camel entrails off his back beside the Ka'bah while weeping (Sahih al-Bukhari 240); Ruqayyah (RA) migrated with her husband Uthman (RA) to Abyssinia and then Madinah; and Zaynab (RA) endured separation and injury while migrating later from Makkah to Madinah. Each daughter grew up knowing she was deeply cherished, defended, and respected by her father."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی پدرانہ زندگی کے ابتدائی برس مکہ میں حضرت خدیجہ رضی اللہ عنہا کے ساتھ گزرے۔ دونوں نے قاسم اور عبداللہ اور چار صاحبزادیوں کی ولادت کی خوشی دیکھی اور دونوں ننھے بیٹوں کو مکہ میں سپردِ خاک کرنے کا غم بھی سہا—جس پر سنگ دل قریشیوں نے آپ کو 'ابتر' (بے نسل) کہہ کر طعنہ دیا، مگر اللہ تعالیٰ نے سورۃ الکوثر (108:1-3) نازل فرما کر ان کے طعنے کو رد فرمایا۔",
+          "مکہ کے مصائب میں آپ کی صاحبزادیوں نے دلیری سے ساتھ دیا: ننھی فاطمہ کعبہ کے صحن میں روتی ہوئی آئیں اور آپ کی پشت سے اوجھڑی ہٹائی (صحیح البخاری 240)، حضرت رقیہ نے حبشہ اور پھر مدینہ ہجرت کی، اور حضرت زینب نے ہجرت میں کٹھن آزمائشیں برداشت کیں۔ ہر بیٹی کو اپنے والد کی بھرپور محبت اور تحفظ کا یقین حاصل تھا۔"
+        ],
+        "ar": [
+          "عاش النبي ﷺ سنوات أبوته الأولى في مكة مع خديجة رضي الله عنها، ففرح بولادة القاسم وعبد الله وبناته الأربع، ثم صبر على وفاة ابنيه طفلين في مكة، حتى عيّره خصومه بالأبتر فأنزل الله سورة الكوثر (108:1-3) تكريماً له.",
+          "وقد نشأت بناته الأربع في ظل محبته ورعايته، فكانت فاطمة رضي الله عنها تهرع صغيرة لتميط الأذى عن ظهره عند الكعبة (البخاري 240)، وهاجرت رقية مع عثمان إلى الحبشة والمدينة، وتحملت زينب مشقة الهجرة."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ का आरंभिक पितृत्व मक्का में ख़दीजा (रज़ि.) के साथ बीता। दोनों ने क़ासिम और अब्दुल्लाह तथा चार बेटियों के जन्म की खुशी देखी और दोनों नन्हे बेटों के निधन का दुख भी सहा—जिस पर मक्का के विरोधियों ने उन्हें 'निःसंतान' (अब्तर) कहकर ताना मारा, जिसका उत्तर सूरह अल-कौसर (108:1-3) में दिया गया।",
+          "मक्की उत्पीड़न में उनकी बेटियाँ साहसपूर्वक उनके साथ खड़ी रहीं—छोटी फ़ातिमा (रज़ि.) काबा के प्रांगण में उनकी पीठ से गंदगी हटाने दौड़ पड़ीं (सहीह अल-बुख़ारी 240), और प्रत्येक बेटी ने अपने पिता का गहरा स्नेह और संरक्षण पाया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Kawthar 108:1–3 (Divine honor answering Makkan taunts over the Prophet's deceased infant sons)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/108/1-3"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Unforgettable Scenes: Rising for Fatimah, Carrying Umamah in Prayer, and Kissing Hasan and Husayn",
+        "ur": "3. ناقابلِ فراموش مناظر: فاطمہ کے لیے کھڑے ہونا، نماز میں امامہ کو اٹھانا اور حسن و حسین کو چومنا",
+        "ar": "3. مشاهد خالدة: قيامه لفاطمة وحمله أمامة في الصلاة وتقبيله الحسن والحسين",
+        "hi": "3. अविस्मरणीय दृश्य: फ़ातिमा के लिए खड़े होना, नमाज़ में उमामा को गोद में लेना और हसन-हुसैन को चूमना"
+      },
+      "paragraphs": {
+        "en": [
+          "The dignity the Prophet ﷺ showed his daughter Fatimah (RA) transformed how Muslim fathers view their daughters forever. Authenticated narrations in Jami' at-Tirmidhi, Sunan Abi Dawud, and Sahih al-Bukhari (3714, 3767, and 6285) record that whenever Fatimah entered the room, the Prophet ﷺ stood up in warm welcome, walked to meet her, took her by the hand, kissed her forehead, and seated her in his very own place; and whenever he visited her, she welcomed him with the same loving honor. He publicly declared: 'Fatimah is a part of me (bad'atun minni); whatever distresses her distresses me.' When he returned from any journey, after praying two rak'ahs in the mosque, Fatimah's house was his first stop; and before departing on any journey, she was the last family member he bade farewell.",
+          "As a grandfather, his tenderness melted every rigid social barrier. In Sahih al-Bukhari (516) and Sahih Muslim (543), Abu Qatadah (RA) reports that the Prophet ﷺ led the entire congregation in prayer while carrying his tiny granddaughter Umamah bint Zaynab on his shoulder—gently placing her on the floor whenever he bowed and prostrated, and lifting her back onto his shoulder as he rose! Similarly, in Sunan an-Nasa'i (authenticated), when his little grandson climbed onto his back during prostration, he prolonged the prostration until the child climbed down on his own, explaining simply: 'My son mounted my back and I disliked rushing him until he had fulfilled his wish.'",
+          "In Sahih al-Bukhari (5997) and Sahih Muslim (2318), while the Prophet ﷺ kissed his grandson al-Hasan ibn Ali (RA), the tribal elder al-Aqra' ibn Habis remarked in surprise: 'I have ten children and I have never kissed any one of them!' Looking steadily at him, the Prophet ﷺ replied: 'Whoever does not show mercy will not be shown mercy (Man la yarham la yurham).' In Sahih al-Bukhari (3735 and 6003), Usamah ibn Zayd (RA) recalls how the Prophet ﷺ would seat Usamah on one thigh and al-Hasan on the other, pull both boys close to his chest, and pray: 'O Allah, have mercy on them, for I have mercy on them!' And when his daughter Zaynab sent word that her young child was dying (Sahih al-Bukhari 1284), he hurried to her home, cradled the gasping infant in his lap, and wept openly—explaining that those tears were the mercy Allah places in the hearts of His compassionate servants."
+        ],
+        "ur": [
+          "نبی کریم ﷺ نے اپنی صاحبزادی سیدہ فاطمہ الزہرا رضی اللہ عنہا کو جو عزت اور محبت عطا فرمائی اس نے مسلم معاشرے میں بیٹیوں کا وقار ہمیشہ کے لیے بلند کر دیا۔ صحیح البخاری (3714، 3767، 6285) اور سنن کی مستند روایات کے مطابق جب بھی فاطمہ آپ کے پاس آتیں آپ ان کے استقبال کے لیے کھڑے ہو جاتے، ان کا ہاتھ تھامتے، پیشانی پر بوسہ دیتے اور اپنی نشست پر بٹھاتے۔ آپ نے فرمایا: 'فاطمہ میرے جگر کا ٹکڑا ہے، جس چیز نے اسے تکلیف دی اس نے مجھے تکلیف دی۔' سفر پر جاتے وقت سب سے آخر میں ان سے رخصت ہوتے اور واپسی پر مسجد کے بعد سب سے پہلے انہی سے ملاقات فرماتے۔",
+          "بطور نانا آپ کی شفقت نے تمام خشک معاشرتی دیواریں گرا دیں۔ صحیح البخاری (516) اور صحیح مسلم (543) میں حضرت ابوقتادہ رضی اللہ عنہ بیان کرتے ہیں کہ آپ ﷺ جماعت کی امامت فرماتے ہوئے اپنی ننھی نواسی امامہ بنت زینب کو کندھے پر اٹھائے رہتے—رکوع و سجدے میں نرمی سے زمین پر بٹھا دیتے اور کھڑے ہوتے تو پھر کندھے پر اٹھا لیتے! سنن نسائی کی مستند روایت کے مطابق جب نواسے سجدے میں پشتِ مبارک پر سوار ہو گئے تو آپ نے سجدہ طویل فرمایا تاکہ بچہ اپنی خوشی سے خود اتر جائے۔",
+          "صحیح البخاری (5997) اور صحیح مسلم (2318) میں جب آپ نے نواسے حضرت حسن رضی اللہ عنہ کو بوسہ دیا تو سردار اقرع بن حابس نے حیرت سے کہا کہ میرے دس بچے ہیں مگر کبھی کسی کو نہیں چوما! آپ نے فرمایا: 'جو رحم نہیں کرتا اس پر رحم نہیں کیا جاتا۔' صحیح البخاری (3735 اور 6003) میں آپ ایک زانو پر حسن اور دوسرے پر اسامہ بن زید کو بٹھا کر سینے سے لگاتے اور دعا فرماتے: 'اے اللہ! ان سے محبت فرما کیونکہ میں ان سے محبت کرتا ہوں۔' اور جب حضرت زینب کے ننھے بچے کی وفات پر (صحیح البخاری 1284) آپ نے بچے کو گود میں لے کر آنسو بہائے تو فرمایا کہ یہ وہ رحمت ہے جو اللہ اپنے رحم دل بندوں کے دلوں میں رکھتا ہے۔"
+        ],
+        "ar": [
+          "رفع النبي ﷺ مكانة الابنة بتكريمه الفريد لفاطمة الزهراء رضي الله عنها؛ ففي صحيح البخاري (3714 و3767 و6285) والسنن أنه كان إذا دخلت عليه قام إليها فأخذ بيدها وقبّلها وأجلسها في مجلسه، وقال: فاطمة بضعة مني فمن أغضبها أغضبني، وكان آخر عهده بها عند السفر وأول من يزورها عند القدوم.",
+          "وتجلت حنانه جداً بأروع صورة في صحيح البخاري (516) وصحيح مسلم (543) حين صلى ﷺ بالناس وهو يحمل حفيدته أمامة بنت زينب على عاتقه، فإذا سجد وضعها وإذا قام حملها. وفي سنن النسائي أطال السجود حين ارتحل حفيده ظهره الشريف كراهية أن يعجله حتى يقضي حاجته.",
+          "وفي صحيح البخاري (5997) وصحيح مسلم (2318) لما قبّل الحسن بن علي رضي الله عنهما عند الأقرع بن حابس الذي قال إن لي عشرة من الولد ما قبلت منهم أحداً، قال ﷺ: من لا يرحم لا يُرحم. وكان يضع الحسن على فخذ وأسامة بن زيد على الأخرى ويضمهما داعياً لهما (البخاري 3735 و6003)، ودمعت عيناه رحمةً وهو يحتضن طفل ابنته زينب عند وفاته (البخاري 1284)."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ ने अपनी पुत्री फ़ातिमा (रज़ि.) को जो अद्वितीय सम्मान दिया, उसने बेटियों के प्रति समाज का दृष्टिकोण सदा के लिए बदल दिया। सहीह अल-बुख़ारी (3714, 3767, 6285) और सुनन ग्रंथों के अनुसार जब भी फ़ातिमा आतीं, पैग़म्बर ﷺ उनके स्वागत के लिए खड़े हो जाते, उनका हाथ थामते, माथा चूमते और उन्हें अपने स्थान पर बैठाते। उन्होंने कहा: 'फ़ातिमा मेरे शरीर का हिस्सा है; जो चीज़ उसे दुख दे वह मुझे दुख देती है।'",
+          "नाना के रूप में उनका वात्सल्य अद्वितीय था। सहीह अल-बुख़ारी (516) और सहीह मुस्लिम (543) के अनुसार वे अपनी नन्ही नातिन उमामा बिंत ज़ैनब को कंधे पर उठाकर जमात की नमाज़ पढ़ाते—सज्दे में उन्हें धीरे से ज़मीन पर बैठा देते और खड़े होते ही फिर उठा लेते। सुनन अन-नसाई में वर्णित है कि जब सज्दे में उनका नवासा पीठ पर चढ़ गया तो उन्होंने सज्दा लंबा कर दिया ताकि बच्चा स्वयं अपनी खुशी से उतर जाए।",
+          "सहीह अल-बुख़ारी (5997) और सहीह मुस्लिम (2318) में जब उन्होंने नवासे हसन (रज़ि.) को चूमा और सरदार अक़रा बिन हाबिस ने कहा कि मेरे दस बच्चे हैं पर मैंने कभी किसी को नहीं चूमा, तो पैग़म्बर ﷺ ने उत्तर दिया: 'जो दया नहीं करता उस पर दया नहीं की जाती।' सहीह अल-बुख़ारी (3735 और 6003) में वे एक जाँघ पर हसन और दूसरी पर उसामा को बैठाकर सीने से लगाते और प्रार्थना करते: 'हे अल्लाह, इनसे प्रेम कर क्योंकि मैं इनसे प्रेम करता हूँ।'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 516 (Carrying granddaughter Umamah during prayer), Hadith 3767 (Honoring Fatimah RA), and Hadith 5997 (Kissing al-Hasan before al-Aqra')",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:516"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5997 ('Whoever does not show mercy will not be shown mercy') and Hadith 1284 (Weeping over Zaynab's dying child)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5997"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 543 (Carrying Umamah during prayer) and Hadith 2318 (Expressing physical affection to children)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2318"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. The Prophet's Children, Grandchildren, and Adopted/Step-Children",
+        "ur": "4. نبی کریم ﷺ کی اولاد، نواسے نواسیاں اور پروردہ بچے",
+        "ar": "4. أبناء النبي ﷺ وبناته وأحفاده وربائبه",
+        "hi": "4. पैग़म्बर ﷺ की संतानें, नाती-नातिन और पालित बच्चे"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ fatherly heart embraced his biological children, grandchildren, step-children, and young companions alike. His seven children were al-Qasim, Zaynab, Ruqayyah, Umm Kulthum, Fatimah, Abdullah (all from Khadijah RA), and Ibrahim (from Mariyah al-Qibtiyyah RA). He buried six of them during his lifetime—only Fatimah (RA) outlived him by roughly six months, passing in 11 AH after he had lovingly whispered to her during his final illness that she would be the first of his family to join him and the leader of the women of Paradise (Sahih al-Bukhari 3623–3624).",
+          "His grandchildren—al-Hasan, al-Husayn, Zaynab, and Umm Kulthum (children of Fatimah and Ali RA), Umamah and Ali (children of Zaynab RA), and Abdullah (son of Ruqayyah RA)—as well as his step-children like Umar ibn Abi Salamah (whom he gently taught mealtime etiquette in Sahih al-Bukhari 5376: 'Young boy, say Bismillah, eat with your right hand, and eat from what is nearest to you') and his adopted son's child Usamah ibn Zayd (RA), all experienced the same warm, playful, respectful fatherly care."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کا شفیق دل اپنی صلبی اولاد، نواسے نواسیوں، ربیب بچوں اور کم سن صحابہ سب کے لیے یکساں محبت رکھتا تھا۔ آپ کی سات اولاد تھیں: قاسم، زینب، رقیہ، ام کلثوم، فاطمہ، عبداللہ (حضرت خدیجہ سے) اور ابراہیم (حضرت ماریہ قبطیہ سے)۔ چھ بچے آپ کی حیاتِ مبارکہ ہی میں وفات پا گئے؛ صرف سیدہ فاطمہ رضی اللہ عنہا آپ کے تقریباً چھ ماہ بعد رخصت ہوئیں، جنہیں مرضِ وفات میں آپ نے سرگوشی میں بشارت دی تھی کہ اہلِ بیت میں سب سے پہلے وہ آپ سے ملیں گی (صحیح البخاری 3623-3624)۔",
+          "نواسوں اور نواسیوں—حسن، حسین، زینب، ام کلثوم، امامہ—کے علاوہ ربیب بچے حضرت عمر بن ابی سلمہ (جنہیں صحیح البخاری 5376 میں نہایت نرمی سے کھانے کے آداب سکھائے) اور حضرت اسامہ بن زید رضی اللہ عنہما نے بھی وہی بے پایاں پدرانہ شفقت پائی۔"
+        ],
+        "ar": [
+          "اتسع قلب النبي ﷺ لأولاده السبعة—القاسم وزينب ورقية وأم كلثوم وفاطمة وعبد الله من خديجة، وإبراهيم من مارية القبطية—وقد توفي ستة منهم في حياته ولم تبقَ بعده إلا فاطمة رضي الله عنها بنحو ستة أشهر، بعد أن أسرّ إليها في مرض وفاته أنها أول أهله لحوقاً به (صحيح البخاري 3623-3624).",
+          "وشمل حنانه أحفاده الحسن والحسين وأمامة وربائبه كعمر بن أبي سلمة الذي علّمه آداب الطعام برفق (صحيح البخاري 5376): يا غلام سمّ الله، وكل بيمينك، وكل مما يليك."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ का वात्सल्यमय हृदय अपनी संतानों, नाती-नातिनों और सौतेले व पालित बच्चों—सभी के लिए समान रूप से खुला था। उनकी सात संतानें थीं—क़ासिम, ज़ैनब, रुक़य्याह, उम्म कुलसूम, फ़ातिमा, अब्दुल्लाह (ख़दीजा रज़ि. से) और इब्राहीम (मारिया क़िब्तिया से)—जिनमें छह का निधन उनके जीवनकाल में ही हो गया और केवल फ़ातिमा (रज़ि.) उनके लगभग छह माह बाद दुनिया से गईं (सहीह अल-बुख़ारी 3623-3624)।",
+          "उनके नाती-नातिनों हसन, हुसैन, उमामा के साथ ही सौतेले पुत्र उमर बिन अबी सलमा (जिन्हें सहीह अल-बुख़ारी 5376 में अत्यंत स्नेह से भोजन के शिष्टाचार सिखाए) और उसामा बिन ज़ैद को भी वही स्नेहिल पितृत्व मिला।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3623–3624 (Final tender conversation with Fatimah RA) and Hadith 5376 (Gentle table-manners guidance to step-son Umar ibn Abi Salamah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3624"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Public Spaces: Bringing Children Warmly Into the Mosque and Community Life",
+        "ur": "5. مقامات اور معاشرتی فضا: مسجدِ نبوی اور عوامی زندگی میں بچوں کی خوشگوار شرکت",
+        "ar": "5. الأماكن والفضاء العام: إشراك الأطفال بحب في المسجد والحياة الاجتماعية",
+        "hi": "5. स्थान और सामुदायिक परिवेश: मस्जिद और सामाजिक जीवन में बच्चों का स्नेहपूर्ण स्वागत"
+      },
+      "paragraphs": {
+        "en": [
+          "Notably, the Prophet's ﷺ grandfatherly warmth did not hide away solely inside private bedrooms—it unfolded openly in al-Masjid an-Nabawi, along the streets of Madinah, and even on the pulpit during a Friday sermon! Classical Sunan collections (Jami' at-Tirmidhi, Sunan Abi Dawud, and Sunan an-Nasa'i) preserve the unforgettable scene of little al-Hasan and al-Husayn (RA) stumbling into the mosque wearing bright red shirts while the Prophet ﷺ was delivering a sermon; he paused his address, stepped down from the pulpit, scooped both toddlers into his arms, and recited Surah at-Taghabun (64:15) while smiling at the congregation.",
+          "Whenever he returned from expeditions, children of Madinah ran joyfully to greet him at the city outskirts, and he lifted them onto his mount in front of and behind him (Sahih al-Bukhari 5966). Children grew up associating the mosque and the Messenger of Allah with warmth, laughter, and safety."
+        ],
+        "ur": [
+          "قابلِ غور امر یہ ہے کہ نبی کریم ﷺ کی شفقت صرف گھر کی چار دیواری تک محدود نہ تھی بلکہ مسجدِ نبوی، مدینہ کی گلیوں اور منبرِ خطبہ تک پھیلی ہوئی تھی۔ سنن کی مستند روایات میں محفوظ ہے کہ ایک بار دورانِ خطبہ ننھے حسن اور حسین سرخ قمیصیں پہنے گرتے پڑتے مسجد میں داخل ہوئے تو آپ نے خطبہ روکا، منبر سے اتر کر دونوں کو گود میں اٹھایا اور فرمایا کہ اللہ نے سچ فرمایا کہ تمہارے مال اور اولاد آزمائش ہیں۔",
+          "جب بھی آپ کسی سفر سے واپس تشریف لاتے تو مدینہ کے بچے دوڑ کر استقبال کرتے اور آپ محبت سے انہیں اپنی سواری پر آگے اور پیچھے بٹھا لیتے (صحیح البخاری 5966)۔ یوں بچے مسجد اور دین کو محبت، مسکراہٹ اور تحفظ کی علامت سمجھ کر پروان چڑھتے۔"
+        ],
+        "ar": [
+          "لم يقتصر حنانه ﷺ على داخل البيت، بل تجلّى علانيةً في المسجد النبوي وطرقات المدينة؛ فقد ثبت في السنن أنه قطع خطبته ونزل من المنبر ليحمل الحسن والحسين وهما يتعثران في قميصين أحمرين.",
+          "وكان إذا قدم من سفر تلقّاه صبيان أهل بيته فيحمل بعضهم أمامه وبعضهم خلفه على دابته (صحيح البخاري 5966)، فنشأ الأطفال وهم يربطون المسجد والرسول بالمحبة والبهجة والأمان."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ का वात्सल्य केवल घर के भीतर तक सीमित नहीं था, बल्कि मस्जिद-ए-नबवी, मदीना की गलियों और यहाँ तक कि उपदेश के मंच तक फैला था। प्रामाणिक सुनन ग्रंथों में दर्ज है कि उपदेश के दौरान नन्हे हसन और हुसैन लड़खड़ाते हुए मस्जिद में आए तो वे मंच से उतर आए और दोनों को स्नेह से गोद में उठा लिया।",
+          "यात्रा से लौटते समय मदीना के बच्चे दौड़कर उनका स्वागत करते और वे उन्हें अपनी सवारी पर आगे-पीछे बैठा लेते (सहीह अल-बुख़ारी 5966)—जिससे बच्चे मस्जिद और धर्म को स्नेह व सुरक्षा से जोड़कर देखते थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5966 (Lifting children joyfully onto his mount upon returning from journeys)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5966"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Righteous Offspring as Comfort of the Eyes and Moral Stewardship",
+        "ur": "6. قرآنی دلائل: نیک اولاد کی دعا (قرۃ اعین) اور تربیت کی ذمہ داری",
+        "ar": "6. الأدلة القرآنية: الدعاء بقرة الأعين ومسؤولية التربية الرحيمة",
+        "hi": "6. क़ुरआनी प्रमाण: नेक संतान की प्रार्थना और नैतिक पालन-पोषण का दायित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran presents children as a sacred trust and a source of deep joy and spiritual legacy. Surah al-Furqan (25:74) teaches believers one of the most cherished family supplications: 'Our Lord, grant us from among our wives and offspring comfort to our eyes (qurrata a'yun) and make us an example for the righteous.' Surah ash-Shura (42:49) deliberately mentions daughters first when affirming that both girls and boys are divine gifts: 'He bestows female children upon whom He wills, and He bestows male children upon whom He wills.'",
+          "At the same time, Surah at-Tahrim (66:6) reminds parents of moral stewardship—nurturing faith and character—while Surah Luqman (31:13–19) models ideal parental dialogue: addressing one's child tenderly as 'O my dear son (Ya bunayya),' teaching monotheism, gratitude, prayer, humility, and gentle speech through loving persuasion rather than intimidation."
+        ],
+        "ur": [
+          "قرآنِ مجید اولاد کو مقدس امانت اور آنکھوں کی ٹھنڈک قرار دیتا ہے۔ سورۃ الفرقان (25:74) میں اہلِ ایمان کو یہ جامع دعا سکھائی گئی: 'اے ہمارے رب! ہمیں ہماری ازواج اور اولاد سے آنکھوں کی ٹھنڈک عطا فرما اور ہمیں متقین کا پیشوا بنا۔' سورۃ الشوریٰ (42:49) میں اللہ کی نعمت کا ذکر کرتے ہوئے سب سے پہلے بیٹیوں کا نام لیا گیا: 'وہ جسے چاہتا ہے بیٹیاں عطا فرماتا ہے اور جسے چاہتا ہے بیٹے دیتا ہے۔'",
+          "ساتھ ہی سورۃ التحریم (66:6) والدین کو اخلاقی تربیت کی ذمہ داری یاد دلاتی ہے اور سورۃ لقمان (31:13-19) مثالی پدرانہ گفتگو کا انداز سکھاتی ہے کہ بچے کو محبت سے 'یا بنی' (اے میرے پیارے بیٹے) کہہ کر توحید، نماز، تواضع اور نرم گفتگو کی تعلیم دی جائے۔"
+        ],
+        "ar": [
+          "يقدم القرآن الأبناء أمانةً وقرة عين؛ فتعلّم سورة الفرقان (25:74) الدعاء الجامع: ربنا هب لنا من أزواجنا وذرياتنا قرة أعين واجعلنا للمتقين إماماً، وتبدأ سورة الشورى (42:49) بذكر الإناث تكريماً لهن: يهب لمن يشاء إناثاً ويهب لمن يشاء الذكور.",
+          "وتجسد وصايا لقمان لابنه (سورة لقمان 31:13-19) أرقى أسلوب تربوي قائم على النداء الحنون (يا بني) والإقناع الحكيم والقدوة الحسنة بعيداً عن القسوة."
+        ],
+        "hi": [
+          "क़ुरआन मजीद संतान को पवित्र अमानत और आँखों की ठंडक बताता है। सूरह अल-फ़ुरक़ान (25:74) की प्रसिद्ध प्रार्थना है: 'हे हमारे रब, हमें हमारी पत्नियों और संतानों से आँखों की ठंडक प्रदान कर और हमें धर्मपरायण लोगों का मार्गदर्शक बना।' सूरह अश-शूरा (42:49) में ईश्वरीय उपहार के रूप में पहले बेटियों का उल्लेख किया गया है।",
+          "वहीं सूरह लुक़मान (31:13-19) आदर्श अभिभावक-संवाद सिखाती है: बच्चे को स्नेह से 'ऐ मेरे प्यारे पुत्र' कहकर प्रेमपूर्ण तर्क से सत्य, प्रार्थना और विनम्रता की शिक्षा देना।"
+        ]
+      },
+      "arabicQuote": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "quoteTranslation": {
+        "en": "Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous. (Surah al-Furqan 25:74)",
+        "ur": "اے ہمارے رب! ہمیں ہماری ازواج اور اولاد سے آنکھوں کی ٹھنڈک عطا فرما اور ہمیں پرہیزگاروں کا پیشوا بنا۔ (سورۃ الفرقان 25:74)",
+        "ar": "سورة الفرقان (25:74): دعاء عباد الرحمن بصلاح الأسرة والذرية والقدوة الصالحة.",
+        "hi": "हे हमारे रब, हमें हमारी पत्नियों और संतानों से आँखों की ठंडक प्रदान कर और हमें नेक लोगों का आदर्श बना। (सूरह अल-फ़ुरक़ान 25:74)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Furqan 25:74, Surah ash-Shura 42:49, and Surah Luqman 31:13–19",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/25/74"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Honoring Daughters, Kissing Children, and Responsible Parenting",
+        "ur": "7. مستند احادیث: بیٹیوں کی پرورش پر جنت، بچوں کو چومنا اور تربیت کی ذمہ داری",
+        "ar": "7. الأدلة من الحديث الصحيح: فضل تربية البنات وتقبيل الأطفال ومسؤولية الراعي",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: बेटियों के पालन पर जन्नत, बच्चों के प्रति स्नेह और अभिभावक का उत्तरदायित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "To uproot centuries of bias against daughters, the Prophet ﷺ promised extraordinary eternal honor for parents who raise girls lovingly. In Sahih al-Bukhari (1418) and Sahih Muslim (2629), Aishah (RA) narrates his words: 'Whoever is tested with anything regarding these daughters and treats them kindly, they will be a shield for him from the Fire.' In Sahih Muslim (2631), Anas ibn Malik (RA) narrates an even closer promise: 'Whoever raises two daughters until they reach maturity—he and I will come on the Day of Resurrection like this,' and the Prophet ﷺ joined his two fingers tightly together.",
+          "Regarding emotional warmth, Sahih al-Bukhari (5998) preserves the incident of Bedouins who asked in astonishment: 'Do you kiss your children? We do not kiss them!' The Prophet ﷺ responded gently yet profoundly: 'What can I do if Allah has removed mercy from your hearts?' Alongside affection stands moral responsibility: in Sahih al-Bukhari (893 and 7138), he declared that every parent is a shepherd (ra'in) accountable before Allah for the care, education, and equity of their children, and in Sahih al-Bukhari (2587) he forbade favoring one child over another."
+        ],
+        "ur": [
+          "صدیوں کے تعصب کو جڑ سے ختم کرنے کے لیے نبی کریم ﷺ نے بیٹیوں کی محبت بھری پرورش پر غیر معمولی اخروی بشارتیں عطا فرمائیں۔ صحیح البخاری (1418) اور صحیح مسلم (2629) میں حضرت عائشہ رضی اللہ عنہا روایت کرتی ہیں: 'جس شخص کو ان بیٹیوں کے ذریعے آزمایا گیا اور اس نے ان کے ساتھ حسنِ سلوک کیا تو وہ اس کے لیے جہنم کی آگ سے ڈھال بن جائیں گی۔' اور صحیح مسلم (2631) میں حضرت انس رضی اللہ عنہ روایت کرتے ہیں کہ جس نے دو بیٹیوں کی بلوغت تک عمدہ پرورش کی وہ قیامت کے دن میرے ساتھ یوں ہوگا—اور آپ نے اپنی دو انگلیاں ملا کر دکھائیں۔",
+          "صحیح البخاری (5998) میں جب بعض دیہاتیوں نے حیرت سے پوچھا کہ کیا آپ لوگ اپنے بچوں کو چومتے ہیں، ہم تو نہیں چومتے؟ تو آپ نے فرمایا: 'اگر اللہ نے تمہارے دلوں سے رحمت نکال لی ہے تو میں کیا کر سکتا ہوں؟' اور صحیح البخاری (893 اور 7138) میں ہر والدین کو اپنی اولاد کی تربیت، تعلیم اور عدل کا ذمہ دار نگران (راعی) قرار دیا۔"
+        ],
+        "ar": [
+          "لاقتلاع جذور تفضيل الذكور، ربط النبي ﷺ الإحسان للبنات بأعظم الجزاء؛ ففي صحيح البخاري (1418) وصحيح مسلم (2629): من ابتُلي من هذه البنات بشيء فأحسن إليهن كنّ له ستراً من النار، وفي صحيح مسلم (2631): من عال جاريتين حتى تبلغا جاء يوم القيامة أنا وهو هكذا وضمّ أصابعه.",
+          "وفي صحيح البخاري (5998) لما تعجب أعراب من تقبيل الأطفال قال ﷺ: أوأملك لك أن نزع الله من قلبك الرحمة! ومع المودة قرّر المسؤولية في صحيح البخاري (893 و7138): كلكم راعٍ وكلكم مسؤول عن رعيته."
+        ],
+        "hi": [
+          "सदियों के लैंगिक भेदभाव को जड़ से मिटाने के लिए पैग़म्बर ﷺ ने बेटियों के स्नेहपूर्ण पालन-पोषण पर सर्वोच्च सम्मान घोषित किया। सहीह अल-बुख़ारी (1418) और सहीह मुस्लिम (2629) में कहा गया है कि जो बेटियों के साथ भलाई करेगा, वे उसके लिए नरक से ढाल बनेंगी; और सहीह मुस्लिम (2631) में उन्होंने अपनी दो उँगलियाँ मिलाकर कहा कि जो दो बेटियों का भली-भाँति पालन-पोषण करेगा, वह प्रलय के दिन मेरे इतना निकट होगा।",
+          "सहीह अल-बुख़ारी (5998) में बच्चों को चूमने पर आश्चर्य करने वाले ग्रामीणों से उन्होंने कहा: 'यदि अल्लाह ने तुम्हारे हृदय से करुणा निकाल ली है तो मैं क्या कर सकता हूँ?' और सहीह अल-बुख़ारी (893) में प्रत्येक अभिभावक को अपनी संतान के पालन-पोषण व न्याय के लिए उत्तरदायी संरक्षक बताया।"
+        ]
+      },
+      "arabicQuote": "مَنْ لَا يَرْحَمْ لَا يُرْحَمْ",
+      "quoteTranslation": {
+        "en": "Whoever does not show mercy [to children and others] will not be shown mercy. (Sahih al-Bukhari 5997; Sahih Muslim 2318)",
+        "ur": "جو (بچوں اور مخلوق پر) رحم نہیں کرتا اس پر رحم نہیں کیا جاتا۔ (صحیح البخاری 5997؛ صحیح مسلم 2318)",
+        "ar": "متفق عليه: صحيح البخاري (5997) وصحيح مسلم (2318) عند تقبيل الحسن رضي الله عنه.",
+        "hi": "जो दया नहीं करता उस पर दया नहीं की जाती। (सहीह अल-बुख़ारी 5997; सहीह मुस्लिम 2318)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2631 (Closeness to the Prophet in Paradise for raising daughters well) and Hadith 2629 (Kindness to daughters)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2631"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5998 (Mercy in kissing children) and Hadith 893 (Every parent is a responsible shepherd)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5998"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Combining Warmth, Respect, and Gentle Guidance",
+        "ur": "8. علمی تشریحات: محبت، احترام اور نرم تربیت کا نبوی توازن",
+        "ar": "8. الشروح العلمية: المنهج التربوي النبوي بين الحنان والقدوة والتوجيه اللطيف",
+        "hi": "8. विद्वानों की व्याख्या: स्नेह, सम्मान और कोमल मार्गदर्शन का पैग़म्बरी संतुलन"
+      },
+      "paragraphs": {
+        "en": [
+          "Islamic educational thinkers—such as Imam Ibn al-Qayyim in Tuhfat al-Mawdud and Zad al-Ma'ad—highlight four core pillars of prophetic parenting. First is unconditional emotional security expressed through hugging, kissing, lifting, playing, and praying aloud for children so they hear themselves loved. Second is respect for a child's dignity: standing up for Fatimah (RA), greeting children in the street, asking young Abu Umayr affectionately about his little pet bird Nughayr (Sahih al-Bukhari 6129), and never mocking or belittling children in public.",
+          "Third is gentle, constructive instruction: instead of yelling at young Umar ibn Abi Salamah when his hand wandered over the food platter, the Prophet ﷺ calmly told him what to do ('Say Bismillah, eat with your right hand, eat from what is nearest you'). Fourth is spiritual mentorship paired with independence: when Fatimah and Ali (RA) came requesting a household helper due to blisters from grinding grain, he offered them something far more enduring—a nightly spiritual prescription of SubhanAllah, Alhamdulillah, and Allahu Akbar (Sahih al-Bukhari 3113)—while letting them run their own home without intrusive micromanagement."
+        ],
+        "ur": [
+          "امام ابن القیم (تحفۃ المودود اور زاد المعاد) جیسے اسلامی مفکرین نبوی تربیتِ اولاد کے چار بنیادی ستون بیان کرتے ہیں: اول، گلے لگانے، بوسہ دینے، کھیلنے اور بچوں کے سامنے ان کے لیے دعا کرنے کے ذریعے بھرپور جذباتی تحفظ؛ دوم، بچے کی عزتِ نفس کا احترام—سیدہ فاطمہ کے لیے کھڑے ہونا، راستے میں بچوں کو سلام کرنا، ننھے ابو عمیر سے اس کی چڑیا 'نغیر' کا حال پوچھنا (صحیح البخاری 6129) اور کبھی بچوں کی تذلیل نہ کرنا۔",
+          "سوم، چیخنے کے بجائے مثبت اور نرم رہنمائی (جیسے حضرت عمر بن ابی سلمہ کو کھانے کے آداب سکھائے)؛ اور چہارم، روحانی تربیت کے ساتھ آزادانہ زندگی کا احترام—جب حضرت فاطمہ اور حضرت علی نے مشقت کے سبب خادم مانگا تو آپ نے انہیں رات سوتے وقت تسبیحِ فاطمہ (سبحان اللہ، الحمد للہ، اللہ اکبر، صحیح البخاری 3113) کا دائمی روحانی تحفہ عطا فرمایا۔"
+        ],
+        "ar": [
+          "يستخلص علماء التربية الإسلامية—مثل ابن القيم في تحفة المودود وزاد المعاد—أربعة أركان للتربية النبوية: الأمان العاطفي الصريح بالتقبيل والضم والدعاء، واحترام شخصية الطفل وكرامته كما في قيامه لفاطمة وملاطفته لأبي عمير في طائره الصغير النغير (البخاري 6129)، والتوجيه الإيجابي الهادئ بلا صراخ، والتقوية الروحية كما في وصية التسبيح والتحميد والتكبير لفاطمة وعلي (البخاري 3113).",
+          "وبهذا التوازن يخرج الطفل واثقاً محباً لدينه وأسرته، غير منكسر ولا متمرد."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम जैसे शिक्षाविद पैग़म्बरी परवरिश के चार स्तंभ रेखांकित करते हैं: प्रथम, गले लगाने, चूमने और बच्चों के सामने उनके लिए प्रार्थना करने के माध्यम से भावनात्मक सुरक्षा; द्वितीय, बच्चे की गरिमा का सम्मान—फ़ातिमा के लिए खड़े होना, बच्चों को सलाम करना और नन्हे अबू उमैर से उसकी चिड़िया 'नुग़ैर' का हाल पूछना (सहीह अल-बुख़ारी 6129)।",
+          "तृतीय, डांटने के बजाय शांत सकारात्मक मार्गदर्शन (जैसे उमर बिन अबी सलमा को भोजन के शिष्टाचार सिखाना); और चतुर्थ, आध्यात्मिक संबल—जब फ़ातिमा और अली (रज़ि.) ने थकान की बात कही तो उन्हें सोने से पहले तस्बीह-ए-फ़ातिमा (सहीह अल-बुख़ारी 3113) का स्थायी आध्यात्मिक उपहार दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6129 (Playful warmth with little Abu Umayr) and Hadith 3113 (Spiritual gift of Tasbih to Fatimah and Ali RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3113"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Family Biographies",
+        "ur": "9. متعلقہ تاریخی مآخذ اور اہلِ بیت کے سوانح",
+        "ar": "9. المصادر التاريخية وتراجم آل البيت المعتمدة",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और पारिवारिक जीवनियाँ"
+      },
+      "paragraphs": {
+        "en": [
+          "All core scenes of the Prophet's ﷺ fatherhood and grandfatherhood are preserved at Tier 1 in Sahih al-Bukhari (Hadiths 516, 893, 1284, 1303, 1418, 2587, 3113, 3623–3624, 3714, 3735, 3767, 5376, 5966, 5997–5998, 6003, 6129) and Sahih Muslim (Hadiths 543, 2318, 2629, 2631).",
+          "At Tier 2 and Tier 3, Ash-Shama'il al-Muhammadiyyah, Sunan an-Nasa'i, Jami' at-Tirmidhi, Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum preserve the full family chronology of his seven children and beloved grandchildren."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی بطور والد اور نانا تمام مرکزی روایات صحیح البخاری (516، 893، 1284، 1303، 1418، 2587، 3113، 3623-3624، 3714، 3735، 3767، 5376، 5966، 5997-5998، 6003، 6129) اور صحیح مسلم (543، 2318، 2629، 2631) میں محفوظ ہیں۔",
+          "تکمیلی تاریخی تفصیلات الشمائل المحمدیہ، سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں دستیاب ہیں۔"
+        ],
+        "ar": [
+          "تتوثق مشاهد أبوته وجدومته ﷺ في صحيح البخاري (516، 893، 1284، 1303، 1418، 2587، 3113، 3623-3624، 3714، 3735، 3767، 5376، 5966، 5997-5998، 6003، 6129) وصحيح مسلم (543، 2318، 2629، 2631)، وتكمل الشمائل المحمدية وسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم السياق التاريخي الكامل."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के पिता और नाना के रूप में सभी प्रमुख प्रसंग सहीह अल-बुख़ारी (516, 893, 1284, 1303, 1418, 2587, 3113, 3623-3624, 3714, 3735, 3767, 5376, 5966, 5997-5998, 6003, 6129) और सहीह मुस्लिम (543, 2318, 2629, 2631) में सुरक्षित हैं, तथा अश-शमाइल अल-मुहम्मदिय्याह, ज़ाद अल-मआद और अल-बिदाया वल-निहाया से पुष्ट हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Section on the Prophet's children, grandchildren, and family chronology",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Clarifications: Birth Order of Children and Sons' Titles",
+        "ur": "10. تاریخی وضاحتیں: اولاد کی ترتیب اور صاحبزادوں کے القاب",
+        "ar": "10. التفصيلات التاريخية: ترتيب ولادة الأبناء وألقاب عبد الله",
+        "hi": "10. ऐतिहासिक स्पष्टीकरण: संतानों का जन्म-क्रम और उपाधियाँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Biographers unanimously agree that the Prophet ﷺ had four daughters (Zaynab, Ruqayyah, Umm Kulthum, and Fatimah) and three sons (al-Qasim, Abdullah, and Ibrahim), and that al-Qasim was the eldest son (giving the Prophet ﷺ his kunyah Abu al-Qasim) while Ibrahim was the youngest child, born in Madinah around 8 AH. Historians note minor chronological differences on whether Abdullah was known by the honorific titles at-Tayyib and at-Tahir—the predominant scholarly view (favored by Ibn Kathir and Ibn al-Qayyim) holds that at-Tayyib and at-Tahir were titles of Abdullah rather than two additional sons, giving a verified total of seven children.",
+          "Likewise, historians note slight differences on the exact birth years of his four daughters prior to revelation, while agreeing completely that all four embraced Islam, migrated to Madinah, and were honored profoundly by their father."
+        ],
+        "ur": [
+          "سیرت نگاروں کا اتفاق ہے کہ نبی کریم ﷺ کی چار صاحبزادیاں (زینب، رقیہ، ام کلثوم، فاطمہ) اور تین صاحبزادے (قاسم، عبداللہ، ابراہیم) تھے؛ قاسم سب سے بڑے تھے (جن کے نام پر آپ کی کنیت ابوالقاسم تھی) اور ابراہیم سب سے چھوٹے تھے جو مدینہ میں تقریباً 8 ہجری میں پیدا ہوئے۔ محققین (بشمول ابن کثیر اور ابن القیم) کے نزدیک راجح قول یہی ہے کہ طیب اور طاہر حضرت عبداللہ ہی کے القاب تھے، الگ بیٹے نہیں، یوں کل اولاد سات تھی۔",
+          "صاحبزادیوں کے قبل از نبوت عین سالِ پیدائش میں معمولی تاریخی اختلاف کے باوجود تمام مؤرخین متفق ہیں کہ چاروں نے اسلام قبول کیا، مدینہ ہجرت کی اور والدِ گرامی سے غیر معمولی محبت و تکریم پائی۔"
+        ],
+        "ar": [
+          "يتفق المحققون على أن أولاد النبي ﷺ سبعة: القاسم وعبد الله وإبراهيم، وزينب ورقية وأم كلثوم وفاطمة. والقول الراجح عند ابن كثير وابن القيم أن الطيب والطاهر لقبان لعبد الله وليسا ابنين مستقلين، بينما وقع خلاف يسير في تحديد سنوات ميلاد البنات قبل البعثة مع الإجماع على إسلامهن وهجرتهن ومكانتهن.",
+          "وإثبات هذا التحقيق يحفظ دقة السيرة ويجنب الخلط في تعداد ذريته ﷺ."
+        ],
+        "hi": [
+          "जीवनीकार इस पर एकमत हैं कि पैग़म्बर ﷺ की चार बेटियाँ (ज़ैनब, रुक़य्याह, उम्म कुलसूम, फ़ातिमा) और तीन बेटे (क़ासिम, अब्दुल्लाह, इब्राहीम) थे। इब्न कसीर और इब्न अल-क़य्यिम जैसे विद्वानों का प्रमुख मत है कि 'तय्यिब' और 'ताहिर' अब्दुल्लाह की ही उपाधियाँ थीं, अलग पुत्र नहीं—अतः कुल संतानें सात थीं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Critical verification of the Prophet's seven children and their titles",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Lasting Cultural Impact on Muslim Parenting",
+        "ur": "11. تاریخی اثرات اور مسلم خاندانی ثقافت پر دائمی نقوش",
+        "ar": "11. الآثار التاريخية والتربوية على ثقافة الأسرة المسلمة",
+        "hi": "11. ऐतिहासिक परिणाम और मुस्लिम परिवार-संस्कृति पर स्थायी प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ fatherly revolution eradicated female infanticide in Arabia within a single generation and gave daughters legal inheritance, spiritual prestige, and emotional security. His warm, loving upbringing of Fatimah (RA) and his grandchildren Hasan and Husayn (RA) shaped generations of noble leadership, scholarship, and moral courage—remembered to this day through the Prophet's ﷺ lineage descending uniquely through his beloved daughter Fatimah (RA).",
+          "Equally enduring is the prophetic affirmation that tenderness toward children does not diminish piety or authority—carrying a granddaughter during public prayer permanently dismantled any notion that children are a nuisance in sacred spaces."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے پدرانہ انقلاب نے ایک ہی نسل کے اندر عرب سے دختر کشی کی لعنت کا خاتمہ کر دیا اور بیٹیوں کو وراثت، روحانی وقار اور جذباتی تحفظ عطا کیا۔ سیدہ فاطمہ اور حسنین کریمین رضی اللہ عنہم کی محبت بھری تربیت نے علم، شجاعت اور قیادت کی ایسی نسل تیار کی جس کے ذریعے آج تک آپ کا نسب مبارک جاری ہے۔",
+          "اسی طرح نماز کے دوران نواسی امامہ کو کندھے پر اٹھانے کے عمل نے ہمیشہ کے لیے ثابت کر دیا کہ بچوں سے شفقت عبادت اور وقار کے منافی نہیں بلکہ اس کا حسن ہے۔"
+        ],
+        "ar": [
+          "أنهى الهدي النبوي ظاهرة وأد البنات في جيل واحد، ورسخ مكانة البنت قانونياً وعاطفياً، وبارك الله في ذرية النبي ﷺ عبر ابنته فاطمة الزهراء وسبطيه الحسن والحسين رضي الله عنهم.",
+          "كما أسقط حمله لأمامة في الصلاة أي تصور خاطئ يرى حضور الأطفال في المساجد تشويشاً يجب زجره."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की इस पितृत्व-क्रांति ने एक ही पीढ़ी में अरब से कन्या-वध की कुप्रथा समाप्त कर दी और बेटियों को उत्तराधिकार व सम्मान दिलाया। उनकी पुत्री फ़ातिमा (रज़ि.) तथा नाती हसन व हुसैन (रज़ि.) के माध्यम से उनका वंश आज तक स्नेह और सम्मान के साथ जीवित है।",
+          "नमाज़ के दौरान उमामा को कंधे पर उठाने के दृश्य ने सदा के लिए स्थापित कर दिया कि बच्चों के प्रति वात्सल्य उपासना की मर्यादा घटाता नहीं, बल्कि उसे और सुंदर बनाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Account of the Prophet's children, grandchildren, and compassionate parenting",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons for Fathers, Mothers, and Grandparents",
+        "ur": "12. والدین اور نانا دادی کے لیے نبوی سیرت کے دائمی اسباق",
+        "ar": "12. الدروس المستفادة للآباء والأمهات والأجداد",
+        "hi": "12. माता-पिता और दादा-नाना के लिए स्थायी शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, express love openly—through hugs, kisses, warm greetings, and heartfelt words—never assuming children simply 'know' they are loved without hearing and feeling it. Second, celebrate daughters with full joy and equal opportunity in education, care, and inheritance, rejecting every trace of pre-Islamic son-preference.",
+          "Third, guide children through calm explanation and living example rather than humiliation, harsh shouting, or favoritism between siblings. Fourth, remember that presence matters more than expensive gifts: pausing a busy schedule to kneel down, listen, play, and pray with children builds lifelong faith."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ بچوں سے محبت کا اظہار کھل کر—گلے لگانے، بوسہ دینے اور پیار بھرے الفاظ سے—کیا جائے، یہ فرض نہ کر لیا جائے کہ وہ خود ہی سمجھ جائیں گے۔ دوسرا سبق یہ ہے کہ بیٹیوں کی پیدائش پر بھرپور خوشی منائی جائے اور تعلیم، توجہ اور وراثت میں انہیں بیٹوں کے برابر رکھا جائے۔",
+          "تیسرا سبق یہ ہے کہ بچوں کی اصلاح چیخنے یا طعنہ زنی کے بجائے نرمی اور عملی مثال سے کی جائے اور بہن بھائیوں میں امتیازی سلوک نہ ہو۔ چوتھا سبق یہ ہے کہ مہنگے تحائف سے بڑھ کر والدین کا وقت، توجہ اور بچوں کے ساتھ کھیلنا و دعا کرنا پائیدار ایمان تعمیر کرتا ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول إظهار المحبة للأبناء قولاً وفعلاً بالضم والتقبيل والدعاء. والدرس الثاني الفرح بالبنات وإكرامهن بالعدل والمساواة في التعليم والرعاية والميراث.",
+          "والدرس الثالث التربية بالقدوة والتوجيه الهادئ دون قسوة أو تمييز بين الأبناء. والدرس الرابع أن حضور الوالدين ووقتهما مع الأطفال أثمن من الهدايا المادية."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि बच्चों के प्रति स्नेह खुले रूप से—गले लगाकर, चूमकर और मधुर शब्दों से—व्यक्त करें। दूसरी शिक्षा यह है कि बेटियों के जन्म पर पूर्ण प्रसन्नता मनाएँ और शिक्षा, स्नेह व अधिकारों में उन्हें पूर्ण समानता दें।",
+          "तीसरी शिक्षा यह है कि डांटने या अपमानित करने के बजाय शांत संवाद और जीवंत उदाहरण से मार्गदर्शन करें। चौथी शिक्षा यह है कि महँगे उपहारों से अधिक महत्वपूर्ण माता-पिता का समय, उपस्थिति और बच्चों के साथ खेलना व प्रार्थना करना है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2587 (Strict equality among all children)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2587"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Families: Active Fatherhood and Child-Friendly Mosques",
+        "ur": "13. عصرِ حاضر کے مسلم خاندانوں میں عملی تطبیق: فعال پدرانہ کردار اور بچوں کے لیے خوشگوار مساجد",
+        "ar": "13. التطبيق المعاصر في الأسرة المسلمة: الأبوة الفاعلة والمساجد الصديقة للطفل",
+        "hi": "13. आधुनिक मुस्लिम परिवारों में व्यावहारिक उपयोग: सक्रिय पितृत्व और बाल-अनुकूल मस्जिदें"
+      },
+      "paragraphs": {
+        "en": [
+          "In busy modern households where parents often feel drained by careers and devices, living the Prophet's ﷺ fatherhood means scheduling daily device-free play and storytelling time, greeting daughters and sons warmly when returning from work, listening seriously to a child's small worries (just as he listened to Abu Umayr's grief over his pet bird), teaching prayer and Quran with warmth rather than fear, and ensuring daughters enjoy full access to higher education and respectful support.",
+          "At the community level, reviving the Sunnah of Umamah bint Zaynab means making our mosques genuinely welcoming for toddlers, parents, and young people—smiling at children rather than scolding them—so the next generation grows up loving the house of Allah."
+        ],
+        "ur": [
+          "آج کی مصروف زندگی میں نبوی پدرانہ اسوہ اپنانے کا عملی طریقہ یہ ہے کہ روزانہ موبائل بند کر کے بچوں کے ساتھ کھیلنے اور کہانیاں سنانے کا وقت نکالا جائے، کام سے واپسی پر بیٹوں اور بیٹیوں کو گرمجوشی سے گلے لگایا جائے، ان کی چھوٹی چھوٹی باتوں کو اہمیت دی جائے (جیسے ابو عمیر کی چڑیا کا حال پوچھا گیا)، خوف کے بجائے محبت سے نماز و قرآن سکھایا جائے اور بیٹیوں کو اعلیٰ تعلیم اور مکمل اعتماد فراہم کیا جائے۔",
+          "اجتماعی سطح پر نواسی امامہ کی سنت زندہ کرتے ہوئے مساجد کو بچوں اور والدین کے لیے خوشگوار اور شفیق بنایا جائے تاکہ نئی نسل اللہ کے گھر سے محبت کے ساتھ جڑی رہے۔"
+        ],
+        "ar": [
+          "في خضم الانشغال الحديث، يعني إحياء الأبوة النبوية تخصيص وقت يومي بعيد عن الهواتف للعب والحوار مع الأبناء، واحتضانهم عند العودة من العمل، والإنصات لاهتماماتهم الصغيرة، وتعليمهم الصلاة والقرآن بالحب لا بالتخويف، وتمكين البنات من التعليم الكريم والثقة بالنفس.",
+          "وعلى مستوى المجتمع يعني تهيئة المساجد لتكون بيئة رحيمة مرحّبة بالأطفال على هدي حمله ﷺ لأمامة في الصلاة."
+        ],
+        "hi": [
+          "व्यस्त आधुनिक जीवन में पैग़म्बरी पितृत्व अपनाने का अर्थ है प्रतिदिन फ़ोन अलग रखकर बच्चों के साथ खेलना व संवाद करना, काम से लौटकर बच्चों को स्नेह से गले लगाना, उनकी छोटी-छोटी बातों को गंभीरता से सुनना, भय के बजाय प्रेम से प्रार्थना व नैतिकता सिखाना और बेटियों को उच्च शिक्षा व आत्मविश्वास देना।",
+          "सामुदायिक स्तर पर मस्जिदों को बच्चों के लिए स्नेही और स्वागतपूर्ण बनाना चाहिए ताकि नई पीढ़ी प्रेम के साथ आस्था से जुड़े।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 516 (Welcoming children gently even during congregational worship)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:516"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith references cited in this chapter are verifiable online at Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah. Historical biographies of the Prophet's ﷺ children and grandchildren are preserved in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. For a dedicated classical treatise on Islamic child-rearing, readers may consult Ibn al-Qayyim's Tuhfat al-Mawdud bi-Ahkam al-Mawlud in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر براہِ راست دیکھی جا سکتی ہیں۔ اولادِ نبوی کے تفصیلی سوانح سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں موجود ہیں، جبکہ اسلامی تربیتِ اولاد پر مستقل مطالعے کے لیے امام ابن القیم کی 'تحفۃ المودود بأحکام المولود' کا مستند مطبوعہ نسخہ نہایت مفید ہے۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة في هذا الفصل قابلة للتحقق عبر Quran.com وSunnah.com، وتوثق كتب السيرة المعتمدة تراجم أولاده وأحفاده ﷺ، وللتوسع في التربية الإسلامية يُرجع إلى تحفة المودود بأحكام المولود لابن القيم في طبعاته المحققة."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सीधे सत्यापित की जा सकती हैं। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Tuhfat al-Mawdud bi-Ahkam al-Mawlud",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Classical manual on child-rearing, affection, and parental ethics (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Furqan 25:74, Surah Luqman 31:13–19, Surah ash-Shura 42:49, Surah an-Nahl 16:58–59",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/25/74"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 516, 893, 1284, 1303, 1418, 2587, 3113, 3624, 3767, 5376, 5966, 5997–5998, 6003, 6129",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:5997"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 543, 2318, 2629, and 2631 on carrying grandchildren and honoring daughters",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2631"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Narrations on the Prophet's warmth with family and children",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Chronicle of the Prophet's children, grandchildren, and gentle educational method",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Biographies of the Prophet's offspring and Ahl al-Bayt",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Family portrait of the Prophet ﷺ as father and grandfather",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

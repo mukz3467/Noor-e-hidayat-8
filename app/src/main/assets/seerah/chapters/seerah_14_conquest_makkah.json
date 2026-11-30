@@ -1,0 +1,692 @@
+{
+  "articleId": "seerah_14_conquest_makkah",
+  "estimatedPages": 18,
+  "readingTimeMinutes": 30,
+  "methodologyNote": {
+    "en": "This chapter on the Conquest of Makkah (20 Ramadan 8 AH / January 630 CE) is grounded in Surah an-Nasr (110:1–3), Surah al-Isra (17:81), Surah al-Mumtahanah (60:1, 12), and Tier-1 eyewitness narrations in Sahih al-Bukhari (Kitab al-Maghazi, Chapter on Ghazwat al-Fath, Hadiths 4274–4313) and Sahih Muslim (Kitab al-Jihad wa's-Siyar 1780–1782). Chronological details and diplomatic context are synthesized from Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum, with transparent distinction between Sahihayn narrations and classical historical reports.",
+    "ur": "فتحِ مکہ (۲۰ رمضان ۸ ہجری / جنوری ۶۳۰ء) پر یہ تحقیقی باب سورۃ النصر (۱۱۰: ۱–۳)، سورۃ الاسراء (۱۷: ۸۱)، سورۃ الممتحنہ (۶۰: ۱، ۱۲) اور صحیح بخاری (کتاب المغازی، باب غزوۃ الفتح ۴۲۷۴–۴۳۱۳) و صحیح مسلم (۱۷۸۰–۱۷۸۲) کی مستند چشم دید روایات پر استوار ہے۔ تاریخی تسلسل اور تفصیلات کے لیے سیرت ابن ہشام، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم) اور الرحیق المختوم (صفی الرحمن مبارکپوری) سے استفادہ کیا گیا ہے، اور صحیحین کی روایات و تاریخی روایات کے علمی درجات کو واضح رکھا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول فتح مكة الأعظم (٢٠ رمضان سنة ٨ هـ / يناير ٦٣٠م) إلى سورة النصر (١١٠: ١-٣)، وسورة الإسراء (١٧: ٨١)، وسورة الممتحنة (٦٠: ١، ١٢)، والروايات الصحيحة في صحيح البخاري (كتاب المغازي، باب غزوة الفتح ٤٢٧٤-٤٣١٣) وصحيح مسلم (١٧٨٠-١٧٨٢)، مع توثيق السياق التاريخي من سيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري.",
+    "hi": "मक्का विजय (20 रमज़ान 8 हिजरी / जनवरी 630 ई.) पर यह शोध-आधारित अध्याय सूरह अन-नस्र (110:1–3), सूरह अल-इसरा (17:81), सूरह अल-मुम्तहिना (60:1, 12) तथा सहीह अल-बुखारी (किताब अल-मग़ाज़ी 4274–4313) और सहीह मुस्लिम (1780–1782) की प्रामाणिक हदीसों पर आधारित है। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से सत्यापित किए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: The Breach of al-Hudaybiyyah",
+        "ur": "تاریخی پس منظر: صلح حدیبیہ کی خلاف ورزی",
+        "ar": "الخلفية التاريخية: نقض قريش لصلح الحديبية",
+        "hi": "ऐतिहासिक पृष्ठभूमि: हुदैबिया संधि का उल्लंघन"
+      },
+      "paragraphs": {
+        "en": [
+          "Under the Treaty of al-Hudaybiyyah signed in Dhul-Qa'dah 6 AH, Quraysh and the Islamic state of Madinah had committed to a ten-year truce under which any Arabian tribe could freely join the covenant of either party. Banu Khuza'ah entered into formal alliance with the Prophet ﷺ, while their ancient rivals Banu Bakr entered into alliance with Quraysh. For nearly twenty months, peace held across the Hijaz and Islam spread rapidly by peaceful persuasion.",
+          "In Sha'ban 8 AH, however, Banu Bakr exploited the darkness of night to launch a treacherous surprise massacre against unsuspecting Banu Khuza'ah pilgrims camped by the spring of al-Watir on the outskirts of Makkah. Worse still, senior Quraysh figures—including Ikrimah ibn Abi Jahl, Safwan ibn Umayyah, and Suhayl ibn Amr—covertly supplied Banu Bakr with weapons, mounts, and disguised fighters. Even when fleeing Khuza'ah tribesmen sought refuge inside the inviolable boundaries of the Sacred Sanctuary (al-Haram), their attackers cut them down inside Makkah itself.",
+          "Surviving Khuza'ah emissaries led by Amr ibn Salim al-Khuza'i raced to Madinah and stood inside Masjid an-Nabawi reciting poignant Arabic verses invoking the solemn treaty of protection. Rising with resolute compassion, the Prophet ﷺ answered: 'You have been aided, O Amr ibn Salim!'—signaling that the ten-year truce had been unilaterally shattered by Quraysh's complicity in bloodshed."
+        ],
+        "ur": [
+          "ذوالقعدہ ۶ ہجری میں طے پانے والے صلح حدیبیہ کے تحت قریش اور مدینہ کی اسلامی ریاست دس سالہ امن کے پابند تھے اور عرب کے ہر قبیلے کو کسی ایک فریق کا حلیف بننے کی آزادی تھی۔ چنانچہ بنو خزاعہ رسول اللہ ﷺ کے عہد میں اور ان کے قدیم حریف بنو بکر قریش کے عہد میں شامل ہو گئے۔ تقریباً بیس ماہ تک حجاز میں امن قائم رہا اور اسلام نہایت تیزی سے پھیلا۔",
+          "لیکن شعبان ۸ ہجری میں بنو بکر نے رات کے اندھیرے میں مکہ کے نواح میں چشمۂ وتیر پر مقیم بنو خزاعہ کے بے خبر لوگوں پر اچانک شب خون مارا۔ سنگین تر بات یہ تھی کہ قریش کے سرکردہ افراد—جن میں عکرمہ بن ابی جہل، صفوان بن امیہ اور سہیل بن عمرو شامل تھے—نے خفیہ طور پر بنو بکر کو ہتھیار، سواریاں اور نقاب پوش جنگجو فراہم کیے۔ جب بنو خزاعہ جان بچانے کے لیے حدودِ حرم کے اندر داخل ہو گئے تو حملہ آوروں نے حرم کی تقدیس پامال کرتے ہوئے وہاں بھی انہیں قتل کیا۔",
+          "بنو خزاعہ کے وفد نے عمرو بن سالم خزاعی کی قیادت میں مدینہ پہنچ کر مسجد نبوی میں دردناک اشعار کے ذریعے عہدِ تحفظ کی دہائی دی۔ نبی اکرم ﷺ نے پرعزم شفقت کے ساتھ فرمایا: 'اے عمرو بن سالم! تمہاری مدد کی گئی!'—یوں قریش کی عہد شکنی اور خونریزی نے صلح حدیبیہ کو عملاً ختم کر دیا۔"
+        ],
+        "ar": [
+          "بموجب صلح الحديبية المبرم في ذي القعدة سنة ٦ هـ، التزمت قريش والدولة الإسلامية بهدنة عشر سنوات، ودخلت خزاعة في عقد النبي ﷺ بينما دخلت بنو بكر في عقد قريش. وطوال نحو عشرين شهراً ساد السلام وانتشر الإسلام بسلام وسرعة فائقة.",
+          "غير أنه في شعبان سنة ٨ هـ اغتنمت بنو بكر ظلمة الليل وأغارت غدراً على خزاعة وهم آمنون عند ماء الوتير قرب مكة. والأخطر أن زعماء من قريش—منهم عكرمة بن أبي جهل وصفوان بن أمية وسهيل بن عمرو—أمدّوا بني بكر بالسلاح والدواب وقاتلوا معهم متنكرين، بل تتبعوا الفارين من خزاعة وقتلوهم داخل حدود الحرم الآمن.",
+          "فانطلق عمرو بن سالم الخزاعي في رهط من قومه إلى المدينة، ووقف في المسجد النبوي ينشد أبياتاً مؤثرة يستنصر فيها بالعهد والميثاق، فأجابه النبي ﷺ بحزم: 'نُصرت يا عمرو بن سالم!'—معلناً أن قريشاً نقضت الصلح بسفك دماء حلفائه."
+        ],
+        "hi": [
+          "ज़ुल-क़ादा 6 हिजरी की हुदैबिया संधि के अंतर्गत क़ुरैश और मदीना दस वर्ष के युद्धविराम से बँधे थे और कोई भी क़बीला किसी भी पक्ष का मित्र बन सकता था। बनू ख़ुज़ाआ नबी ﷺ के गठबंधन में और बनू बक्र क़ुरैश के गठबंधन में शामिल हुए। लगभग बीस माह तक शांति बनी रही।",
+          "किंतु शाबान 8 हिजरी में बनू बक्र ने रात के अंधेरे में मक्का के पास वतीर झरने पर निश्चिंत सो रहे बनू ख़ुज़ाआ पर विश्वासघाती हमला कर दिया। इससे भी गंभीर यह था कि क़ुरैश के प्रमुख नेताओं—इकरिमा, सफ़वान और सुहैल—ने गुप्त रूप से उन्हें हथियार और छिपे हुए योद्धा उपलब्ध कराए, और भागते हुए लोगों को पवित्र हरम की सीमा के भीतर भी मार डाला।",
+          "अम्र इब्न सालिम अल-ख़ुज़ाई मदीना पहुँचे और मस्जिद-ए-नबवी में संधि की दुहाई दी। नबी ﷺ ने दृढ़ता से कहा, 'ऐ अम्र इब्न सालिम, तुम्हारी सहायता की जाएगी!'—क्योंकि क़ुरैश ने स्वयं रक्तपात कर शांति संधि तोड़ दी थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Chapter on Ghazwat al-Fath: Banu Bakr raid at al-Watir and Amr ibn Salim's appeal in Madinah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Prelude to the Conquest of Makkah: Breach of the Hudaybiyyah truce",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Events Before the Entry: Abu Sufyan's Mission, Secrecy, and 10,000 Campfires",
+        "ur": "داخلے سے قبل کے واقعات: ابو سفیان کا دورۂ مدینہ، رازداری اور دس ہزار شعلے",
+        "ar": "الأحداث قبل الدخول: رحلة أبي سفيان والكتمان وعشرة آلاف شعلة",
+        "hi": "प्रवेश से पहले की घटनाएँ: अबू सुफ़यान की मदीना यात्रा, गोपनीयता और दस हज़ार मशालें"
+      },
+      "paragraphs": {
+        "en": [
+          "Realizing the gravity of their treaty violation, Quraysh hastily sent Abu Sufyan ibn Harb to Madinah to renegotiate and extend the truce. Arriving in Madinah, Abu Sufyan visited his own daughter, Umm Habibah (RA)—a wife of the Prophet ﷺ—and attempted to sit on the Prophet's ﷺ bedding, whereupon she respectfully folded it away, explaining that the bedding of Allah's Messenger was too sacred for a polytheist. Finding no renewal from the Prophet ﷺ, Abu Bakr, Umar, Ali, or Fatimah (RA), Abu Sufyan returned to Makkah empty-handed and anxious.",
+          "Meanwhile, the Prophet ﷺ aimed above all to take Makkah completely bloodlessly—preserving the sanctity of the Sacred Sanctuary and sparing civilian lives. To achieve total strategic surprise so Quraysh would see resistance was futile, he kept the destination strictly confidential even from senior Companions and prayed: 'O Allah, keep spies and news away from Quraysh until we take them by surprise in their land.' When a veteran of Badr, Hatib ibn Abi Balta'ah (RA), secretly sent a letter via a courier woman warning Quraysh purely out of fear for his unprotected family in Makkah, revelation informed the Prophet ﷺ immediately. Ali, az-Zubayr, and al-Miqdad (RA) intercepted the letter at Rawdat Khakh (Sahih al-Bukhari 4274). Though Umar (RA) asked to execute Hatib for treason, the Prophet ﷺ checked Hatib's sincere explanation and forgave him—declaring of the veterans of Badr: 'Perhaps Allah looked upon the people of Badr and said: Do whatever you wish, for I have forgiven you!'",
+          "On 10 Ramadan 8 AH, an unprecedented army of ten thousand disciplined Muslim troops—from Madinah, Sulaym, Muzaynah, Juhaynah, Ghifar, and Aslam—marched southward while fasting until they paused to break their fast at al-Kadid so the troops would remain strong (Sahih al-Bukhari 4276). Reaching Marr az-Zahran (modern Wadi Fatimah) just outside Makkah by nightfall, the Prophet ﷺ ordered every single soldier to light a separate campfire. Ten thousand flames illuminated the entire valley like a sea of stars, awe-striking Abu Sufyan when he rode out to investigate. Escorted safely to the Prophet's ﷺ tent by al-Abbas ibn Abd al-Muttalib (RA), Abu Sufyan embraced Islam at dawn and received the Prophet's ﷺ celebrated peace proclamation (Sahih Muslim 1780): 'Whoever enters the house of Abu Sufyan is safe; whoever locks his own door is safe; and whoever enters the Sacred Mosque is safe.'"
+        ],
+        "ur": [
+          "اپنی عہد شکنی کی سنگینی کا احساس ہوتے ہی قریش نے گھبرا کر ابو سفیان بن حرب کو صلح کی تجدید کے لیے مدینہ بھیجا۔ مدینہ پہنچ کر ابو سفیان اپنی بیٹی ام المومنین حضرت ام حبیبہؓ کے گھر گئے اور نبی اکرم ﷺ کے بستر پر بیٹھنے لگے تو انہوں نے احترام سے بستر لپیٹ دیا کہ رسول اللہ ﷺ کے بستر پر کوئی مشرک نہیں بیٹھ سکتا۔ نبی اکرم ﷺ، حضرت ابوبکرؓ، عمرؓ، علیؓ اور فاطمہؓ کسی سے بھی تجدیدِ عہد نہ پا کر ابو سفیان مایوس اور پریشان مکہ لوٹ گئے۔",
+          "دوسری طرف نبی اکرم ﷺ کا سب سے بڑا مقصد یہ تھا کہ مکہ بغیر کسی خونریزی کے فتح ہو تاکہ حرم کی تقدیس اور شہریوں کی جانیں محفوظ رہیں۔ مکمل رازداری کے لیے آپ ﷺ نے منزل مخفی رکھی اور دعا فرمائی کہ قریش تک خبریں نہ پہنچیں۔ اسی دوران ایک بدری صحابی حضرت حاطب بن ابی بلتعہؓ نے مکہ میں اپنے غیر محفوظ اہل و عیال کی حفاظت کی خاطر ایک عورت کے ہاتھ قریش کو خفیہ خط بھیجا، جس کی اطلاع وحی کے ذریعے ہو گئی۔ حضرت علیؓ، زبیرؓ اور مقدادؓ نے روضۂ خاخ سے خط برآمد کر لیا (صحیح بخاری ۴۲۷۴)۔ حضرت عمرؓ نے سزا کی اجازت چاہی تو نبی اکرم ﷺ نے حضرت حاطبؓ کا سچا عذر قبول کرتے ہوئے اہلِ بدر کی فضیلت بیان کر کے انہیں معاف فرما دیا۔",
+          "۱۰ رمضان ۸ ہجری کو دس ہزار منظم مجاہدین کا عظیم الشان لشکر مدینہ سے روانہ ہوا؛ کدید کے مقام پر نبی اکرم ﷺ نے لشکر کی سہولت کے لیے روزہ افطار فرما دیا (صحیح بخاری ۴۲۷۶)۔ مکہ کے قریب مر الظہران (وادی فاطمہ) میں رات کے وقت آپ ﷺ نے ہر سپاہی کو الگ الگ آگ جلانے کا حکم دیا۔ دس ہزار شعلوں سے پوری وادی جگمگا اٹھی۔ خبر لینے نکلے ابو سفیان کو حضرت عباسؓ امان دے کر نبی اکرم ﷺ کے خیمے میں لائے، جہاں صبح کے وقت ابو سفیان نے اسلام قبول کر لیا۔ نبی اکرم ﷺ نے ان کا اکرام فرماتے ہوئے امن کا عظیم اعلان فرمایا (صحیح مسلم ۱۷۸۰): 'جو ابو سفیان کے گھر میں داخل ہو گیا وہ محفوظ ہے، جو اپنے گھر کا دروازہ بند کر لے وہ محفوظ ہے، اور جو مسجد الحرام میں داخل ہو جائے وہ محفوظ ہے۔'"
+        ],
+        "ar": [
+          "أدركت قريش فداحة نقضها للصلح، فأوفدت أبا سفيان بن حرب إلى المدينة ليجدد العهد. وحين دخل على ابنته أم المؤمنين أم حبيبة رضي الله عنها وأراد الجلوس على فراش النبي ﷺ، طوته عنه إجلالاً لرسول الله ﷺ. وعاد أبو سفيان إلى مكة خالي الوفاض قلقاً.",
+          "وكان هدف النبي ﷺ الأسمى فتح مكة بغير قتال حفظاً لحرمة البيت وحقناً للدماء؛ فأخفى وجهته ودعا الله أن يعمّي الأخبار عن قريش. وحين أرسل الصحابي البدري حاطب بن أبي بلتعة رضي الله عنه كتاباً سراً يخبر فيه قريشاً حمايةً لأهله المستضعفين بمكة، أطلع الله نبيه على الأمر فاسترد علي والزبير والمقداد الكتاب في روضة خاخ (صحيح البخاري ٤٢٧٤). وقبل النبي ﷺ عذر حاطب الصادق وعفا عنه تقديراً لسابقته في بدر.",
+          "وفي العاشر من رمضان سنة ٨ هـ انطلق جيش قوامه عشرة آلاف مقاتل، فأفطر النبي ﷺ عند الكديد تخفيفاً عن الجيش (صحيح البخاري ٤٢٧٦). ولما نزل بمرّ الظهران ليلاً أمر كل مقاتل أن يوقد ناراً، فتوهّج الوادي بعشرة آلاف شعلة. وخرج أبو سفيان يستطلع فاستجاره العباس بن عبد المطلب وأدخله على النبي ﷺ فأسلم، فأكرمه النبي ﷺ بإعلان الأمان العام (صحيح مسلم ١٧٨٠): 'من دخل دار أبي سفيان فهو آمن، ومن أغلق عليه بابه فهو آمن، ومن دخل المسجد الحرام فهو آمن'."
+        ],
+        "hi": [
+          "संधि तोड़ने के गंभीर परिणाम समझकर क़ुरैश ने तुरंत अबू सुफ़यान को मदीना भेजा। वहाँ अपनी पुत्री उम्मे हबीबा (रज़ि.)—जो नबी ﷺ की पत्नी थीं—के घर वे नबी ﷺ के बिस्तर पर बैठने लगे तो उन्होंने सम्मानपूर्वक बिस्तर समेट दिया। संधि का नवीनीकरण न मिलने पर अबू सुफ़यान चिंतित होकर मक्का लौट गए।",
+          "नबी ﷺ का सर्वोच्च उद्देश्य मक्का में बिना रक्तपात के प्रवेश करना था ताकि पवित्र हरम की मर्यादा और नागरिकों का जीवन सुरक्षित रहे। इसलिए अभियान पूरी तरह गुप्त रखा गया। जब बद्र के एक साथी हातिब इब्न अबी बलताआ (रज़ि.) ने मक्का में अपने परिवार की सुरक्षा के लिए गुप्त पत्र भेजा, तो वह्य से सूचना मिल गई और हज़रत अली (रज़ि.) ने पत्र पकड़ लिया (सहीह अल-बुखारी 4274)। नबी ﷺ ने उनकी सच्ची सफ़ाई सुनकर बद्र में उनके योगदान का सम्मान करते हुए उन्हें क्षमा कर दिया।",
+          "10 रमज़ान 8 हिजरी को 10,000 अनुशासित सैनिक मदीना से कूच कर गए। मक्का के बाहर मर्र अज़-ज़हरान में रात के समय नबी ﷺ ने हर सैनिक को अलग मशाल/आग जलाने का आदेश दिया। दस हज़ार आग की लपटों से पूरी घाटी दमक उठी। जाँच करने आए अबू सुफ़यान को हज़रत अब्बास (रज़ि.) सुरक्षा में नबी ﷺ के पास लाए, जहाँ प्रातःकाल उन्होंने इस्लाम स्वीकार किया। नबी ﷺ ने शांति की ऐतिहासिक घोषणा की (सहीह मुस्लिम 1780): 'जो अबू सुफ़यान के घर में प्रवेश करे वह सुरक्षित है, जो अपने घर का दरवाज़ा बंद कर ले वह सुरक्षित है, और जो मस्जिद अल-हराम में प्रवेश करे वह सुरक्षित है।'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadiths 4274, 4276): Hatib ibn Abi Balta'ah incident and Ramadan march",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4274"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Jihad wa's-Siyar (Hadith 1780): Abu Sufyan's Islam and the general safety proclamation",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1780"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Chronological Account: Humble Entry, Cleansing the Ka'bah, Bilal's Adhan, and General Amnesty",
+        "ur": "واقعات کا زمانی تسلسل: عاجزانہ داخلہ، کعبہ کی تطہیر، اذانِ بلال اور عام معافی",
+        "ar": "السرد الزمني: الدخول المتواضع وتطهير الكعبة وأذان بلال والعفو العام",
+        "hi": "कालानुक्रमिक विवरण: विनम्र प्रवेश, काबा की शुद्धि, बिलाल की अज़ान और आम माफ़ी"
+      },
+      "paragraphs": {
+        "en": [
+          "On the morning of Friday, 20 Ramadan 8 AH (January 630 CE), the Prophet ﷺ divided the 10,000-strong force into four synchronized columns entering Makkah from every direction—commanded by az-Zubayr ibn al-Awwam, Khalid ibn al-Walid, Abu Ubaydah ibn al-Jarrah, and Qays ibn Sa'd (after replacing Sa'd ibn Ubadah RA when Sa'd uttered an overly stern slogan, declaring instead: 'Today is the Day of Mercy!'). Every commander received strict orders not to draw a sword except in direct self-defense. Three columns entered completely peacefully; only Khalid's southern column met a brief armed ambush by a small diehard faction under Ikrimah and Safwan at al-Khandamah, swiftly ending resistance with minimal casualties.",
+          "The Prophet Muhammad ﷺ himself entered from the upper pass of Kada' riding his camel al-Qaswa with Usamah ibn Zayd (RA) seated behind him—wearing a simple black turban, reciting Surah al-Fath softly in a melodious cadence (Sahih al-Bukhari 4281), and bowing his head in such overwhelming humility and gratitude to Allah that his beard nearly touched the front of his saddle. No triumphant boast, no arrogance of a conqueror—only utter awe before the Lord Who had brought back the exiled orphan of Makkah.",
+          "Proceeding directly to al-Masjid al-Haram, the Prophet ﷺ performed Tawaf around the Ka'bah and pointed with his staff at each of the 360 idols surrounding the sanctuary; one by one they toppled onto their faces as he recited Surah al-Isra (17:81): 'Truth has come, and falsehood has vanished; indeed, falsehood is ever bound to vanish!' (Sahih al-Bukhari 4287). He summoned Uthman ibn Talhah (RA) to unlock the Ka'bah, ordered all pagan murals inside erased, prayed two Rak'ahs inside the Sacred House, and then—fulfilling Surah an-Nisa (4:58) commanding trusts to be restored to their rightful custodians—handed the permanent key of the Ka'bah back to Uthman ibn Talhah and his family (Banu Shaybah), who still hold it to this day.",
+          "Then came one of the most iconic moments in human history: the Prophet ﷺ commanded Bilal ibn Rabah (RA)—the former Abyssinian slave once tortured on Makkah's scorching sand under boulders for saying 'Ahad, Ahad!'—to climb atop the roof of the Ka'bah and proclaim the first public Adhan of Islam echoing across the valley of Makkah.",
+          "Standing at the threshold of the Ka'bah before the hushed, trembling crowds of Quraysh—who had persecuted, boycotted, tortured, expropriated, and waged war against him and his followers for twenty-one years—the Prophet ﷺ asked: 'O people of Quraysh, what do you think I am about to do with you?' They answered: 'Good—you are a noble brother and the son of a noble brother.' Echoing the words of Prophet Yusuf (AS) to his repentant brothers (Surah Yusuf 12:92), he declared: 'I say to you as Yusuf said to his brothers: No blame will there be upon you today! Go, for you are free!' With only a handful of notorious war criminals initially excluded—and even most of those, including Ikrimah ibn Abi Jahl, Safwan ibn Umayyah, Hind bint Utbah, and Wahshi, subsequently pardoned upon seeking mercy—the Conquest of Makkah became the most merciful bloodless victory in world history. On Mount Safa, crowds of men and women pledged allegiance to Islam, and the Prophet ﷺ delivered a landmark sermon affirming Makkah's eternal inviolability (Sahih al-Bukhari 4295)."
+        ],
+        "ur": [
+          "جمعہ ۲۰ رمضان ۸ ہجری (جنوری ۶۳۰ء) کی صبح نبی اکرم ﷺ نے دس ہزار کے لشکر کو چار منظم دستوں میں تقسیم فرمایا جو چاروں سمتوں سے بیک وقت مکہ میں داخل ہوئے—جن کی قیادت حضرت زبیر بن العوامؓ، خالد بن ولیدؓ، ابو عبیدہ بن الجراحؓ اور قیس بن سعدؓ کے سپرد تھی (جب حضرت سعد بن عبادہؓ نے جوش میں سخت نعرہ لگایا تو آپ ﷺ نے فوراً فرمایا: 'آج رحمت کا دن ہے!' اور جھنڈا ان کے بیٹے قیس کو دے دیا)۔ تمام کمانڈروں کو سخت حکم تھا کہ جب تک حملہ نہ کیا جائے تلوار نہ اٹھائیں۔ تین دستے مکمل امن سے داخل ہوئے؛ صرف جنوب میں خندمہ کے مقام پر عکرمہ اور صفوان کے مختصر مسلح گروہ نے خالدؓ پر تیر برسائے جسے فوراً ناکام بنا دیا گیا۔",
+          "رسول اللہ ﷺ بذاتِ خود کداء کی بالائی گھاٹی سے اپنی اونٹنی قصواء پر حضرت اسامہ بن زیدؓ کو پیچھے بٹھا کر داخل ہوئے—سر مبارک پر سیاہ عمامہ، زبانِ اقدس پر سورۃ الفتح کی پرسوز تلاوت (صحیح بخاری ۴۲۸۱)، اور اللہ کی بارگاہ میں شکر و عاجزی سے سر مبارک اتنا جھکا ہوا تھا کہ داڑھی مبارک کجاوے سے جا لگی۔ فاتحانہ غرور کا شائبہ تک نہ تھا، بلکہ مکہ کے سابقہ جلاوطن کی بے مثال فروتنی تھی۔",
+          "مسجد الحرام پہنچ کر آپ ﷺ نے کعبے کا طواف کیا اور ہاتھ کی چھڑی سے گرد و پیش نصب ۳۶۰ بتوں کی طرف اشارہ کرتے جاتے اور وہ منہ کے بل گرتے جاتے، جبکہ آپ ﷺ سورۃ الاسراء (۱۷: ۸۱) تلاوت فرما رہے تھے: 'حق آ گیا اور باطل مٹ گیا، بے شک باطل مٹنے ہی والا ہے!' (صحیح بخاری ۴۲۸۷)۔ پھر حضرت عثمان بن طلحہؓ سے چابی لے کر کعبہ کھلوایا، اندرونی تصاویر مٹوائیں، اندر دو رکعت نفل ادا کیے، اور سورۃ النساء (۴: ۵۸) کی تعمیل میں کعبہ کی چابی ہمیشہ کے لیے حضرت عثمان بن طلحہؓ اور بنو شیبہ کے سپرد فرما دی جو آج بھی ان کے خاندان کے پاس ہے۔",
+          "پھر انسانی تاریخ کا ایک لازوال منظر رونما ہوا: نبی اکرم ﷺ نے حضرت بلال بن رباحؓ کو—جنہیں کبھی مکہ کی تپتی ریت پر 'احد، احد' کہنے پر اذیتیں دی جاتی تھیں—حکم دیا کہ وہ کعبہ کی چھت پر چڑھ کر مکہ کی وادی میں اسلام کی پہلی آزاد اذان بلند کریں۔",
+          "کعبہ کے دروازے پر کھڑے ہو کر آپ ﷺ نے قریش کے لرزاں مجمع سے—جنہوں نے اکیس سال تک ظلم، بائیکاٹ، جلاوطنی اور جنگیں مسلط کی تھیں—پوچھا: 'اے قریش! تمہارا کیا گمان ہے کہ میں آج تمہارے ساتھ کیا سلوک کروں گا؟' انہوں نے کہا: 'بھلائی کا، آپ کریم بھائی اور کریم بھائی کے بیٹے ہیں۔' آپ ﷺ نے حضرت یوسفؑ کے الفاظ دہراتے ہوئے فرمایا: 'آج تم پر کوئی ملامت نہیں؛ جاؤ، تم سب آزاد ہو!' چند مخصوص جنگی مجرموں کے سوا—جن میں سے بھی عکرمہ، صفوان، ہند اور وحشی سمیت اکثر کو بعد ازاں معاف کر دیا گیا—فتحِ مکہ انسانی تاریخ کی سب سے رحیم اور بے خون فتح بن گئی۔ کوہِ صفا پر مردوں اور خواتین نے جوق در جوق اسلام کی بیعت کی، اور آپ ﷺ نے تاریخی خطبے میں مکہ کی ابدی حرمت کا اعلان فرمایا (صحیح بخاری ۴۲۹۵)۔"
+        ],
+        "ar": [
+          "في صبيحة يوم الجمعة ٢٠ رمضان سنة ٨ هـ، قسّم النبي ﷺ الجيش إلى أربعة أرتال دخلت مكة من جميع جهاتها بقيادة الزبير وخالد بن الوليد وأبي عبيدة وقيس بن سعد (بعد أن صحّح النبي ﷺ عبارة سعد بن عبادة قائلاً: 'اليوم يوم المرحمة'). وصدرت الأوامر الصارمة بعدم القتال إلا لمن قاتلهم؛ فدخلت ثلاثة أرتال بلا قتال، ولم يقع إلا اشتباك محدود في الخندمة مع فئة قليلة بقيادة عكرمة وصفوان سرعان ما انتهى.",
+          "ودخل النبي ﷺ من أعلى مكة (كداء) على ناقته القصواء ورديفه أسامة بن زيد رضي الله عنه، يقرأ سورة الفتح بترجيع هادئ (صحيح البخاري ٤٢٨١)، وقد طأطأ رأسه تواضعاً وشكراً لله حتى كادت لحيته الشريفة تمسّ واسطة الرحل، بلا كبر ولا خيلاء.",
+          "وتوجه إلى المسجد الحرام فطاف بالكعبة وجعل يطعن الأصنام الـ٣٦٠ بعود في يده وهي تتساقط وهو يتلو: {وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا} (صحيح البخاري ٤٢٨٧). ثم دعا عثمان بن طلحة ففتح الكعبة، وأمر بمحو الصور، وصلى فيها ركعتين، ثم ردّ مفتاح الكعبة إلى عثمان بن طلحة وآل شيبة أمانة مؤبدة تنفيذاً لقوله تعالى {إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا}، ولا يزال المفتاح في أيديهم حتى اليوم.",
+          "وعندئذ أمر النبي ﷺ بلال بن رباح رضي الله عنه—العبد الحبشي الذي عُذّب طويلاً على رمضاء مكة—أن يصعد فوق ظهر الكعبة ويصدح بأول أذان للتوحيد في سماء مكة المحررة.",
+          "ووقف النبي ﷺ على باب الكعبة مخاطباً قريشاً التي حاربته إحدى وعشرين سنة: 'يا معشر قريش، ما ترون أني فاعل بكم؟' قالوا: خيراً، أخ كريم وابن أخ كريم. فقال: 'أقول لكم كما قال يوسف لإخوته: لا تثريب عليكم اليوم، اذهبوا فأنتم الطلقاء'. وحتى النفر القليل المستثنى عُفي عن معظمهم لاحقاً كعكرمة وصفوان وهند ووحشي. وعلى الصفا بايع الرجال والنساء على الإسلام، وخطب النبي ﷺ خطبة عظيمة قرر فيها حرمة مكة الأبدية (صحيح البخاري ٤٢٩٥)."
+        ],
+        "hi": [
+          "शुक्रवार, 20 रमज़ान 8 हिजरी (जनवरी 630 ई.) की सुबह नबी ﷺ ने 10,000 सैनिकों को चार टुकड़ियों में बाँटकर चारों दिशाओं से मक्का में प्रवेश कराया, और कठोर आदेश दिया कि जब तक हमला न हो तलवार न उठाएँ। जब एक सेनापति ने कठोर नारा लगाया तो नबी ﷺ ने तुरंत सुधारते हुए कहा, 'आज दया का दिन है!' तीन टुकड़ियाँ बिना किसी संघर्ष के प्रविष्ट हुईं; केवल दक्षिणी छोर पर ख़ालिद (रज़ि.) की टुकड़ी पर एक छोटे गुट ने हमला किया जिसे शीघ्र शांत कर दिया गया।",
+          "पैग़ंबर मुहम्मद ﷺ स्वयं ऊँटनी क़सवा पर उसामा इब्न ज़ैद (रज़ि.) को पीछे बैठाकर प्रविष्ट हुए—धीमे स्वर में सूरह अल-फ़तह पढ़ते हुए (सहीह अल-बुखारी 4281) और अल्लाह के प्रति कृतज्ञता व विनम्रता में सिर इतना झुकाए हुए कि दाढ़ी काठी को छूने लगी थी। विजेता का कोई अभिमान नहीं, केवल परम विनम्रता थी।",
+          "मस्जिद अल-हराम पहुँचकर उन्होंने काबा का तवाफ़ किया और छड़ी के संकेत से वहाँ रखी 360 मूर्तियों को गिराते हुए सूरह अल-इसरा (17:81) पढ़ा: 'सत्य आ गया और असत्य मिट गया!' (सहीह अल-बुखारी 4287)। फिर उस्मान इब्न तल्हा (रज़ि.) से काबा खुलवाकर भीतर दो रकात नमाज़ अदा की और सूरह अन-निसा (4:58) का पालन करते हुए काबा की चाबी स्थायी रूप से उन्हीं के परिवार (बनू शैबा) को लौटा दी, जो आज भी उन्हीं के पास है।",
+          "इसके बाद मानव इतिहास का अविस्मरणीय क्षण आया: नबी ﷺ ने हज़रत बिलाल (रज़ि.) को—जिन्हें कभी मक्का की तपती रेत पर प्रताड़ित किया गया था—काबा की छत पर चढ़कर इस्लाम की प्रथम अज़ान देने का आदेश दिया।",
+          "काबा के द्वार पर खड़े होकर उन्होंने भयभीत क़ुरैश से पूछा—जिन्होंने इक्कीस वर्षों तक अत्याचार और युद्ध थोपे थे—'तुम्हें क्या लगता है मैं तुम्हारे साथ क्या करूँगा?' उन्होंने कहा, 'भलाई, आप उदार भाई और उदार भाई के पुत्र हैं।' नबी ﷺ ने पैग़ंबर यूसुफ़ (अलै.) के शब्द दोहराए: 'आज तुम पर कोई दोष नहीं; जाओ, तुम सब मुक्त हो!' इस आम माफ़ी ने मक्का विजय को विश्व इतिहास की सबसे दयालु और रक्तहीन विजय बना दिया। सफ़ा पहाड़ी पर स्त्री-पुरुषों ने इस्लाम की बैअत की और नबी ﷺ ने मक्का की शाश्वत पवित्रता का ऐतिहासिक उपदेश दिया (सहीह अल-बुखारी 4295)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadiths 4281, 4287, 4295): Humble entry reciting Surah al-Fath, cleansing the Ka'bah, sermon on Makkah's sanctity",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4287"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Entry of Makkah, Bilal's Adhan atop the Ka'bah, Uthman ibn Talhah receiving the key, and the general amnesty",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Personalities Involved",
+        "ur": "اہم شخصیات اور ان کا کردار",
+        "ar": "أبرز الشخصيات المشاركة وأدوارها",
+        "hi": "प्रमुख व्यक्ति और उनकी भूमिकाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ stands at the summit of moral greatness at the Conquest of Makkah—achieving total victory over twenty-one years of persecution without vengeance, property confiscation, or triumphalism, returning even the confiscated homes of the Muhajirun to peace rather than reclaiming his own seized house (Sahih al-Bukhari 4282–4284).",
+          "Bilal ibn Rabah (RA) epitomized Islam's abolition of racial and social hierarchy by proclaiming Tawhid from the roof of the Ka'bah. Al-Abbas ibn Abd al-Muttalib (RA) played the pivotal diplomatic role of guiding Abu Sufyan safely to Islam and preventing bloodshed. Abu Sufyan ibn Harb (RA), long the commander of Quraysh, accepted Islam and called his people to peace. Uthman ibn Talhah (RA), who had once harshly refused the Prophet ﷺ entry into the Ka'bah years earlier in Makkah, was honored with the perpetual custodianship of the Ka'bah's key.",
+          "Abu Quhafah (RA), the elderly blind father of Abu Bakr as-Siddiq (RA), was brought to accept Islam, moving Abu Bakr to tears as the Prophet ﷺ gently remarked, 'Why did you not leave the old man at home so I could come to him myself?' And Hind bint Utbah (RA), Ikrimah ibn Abi Jahl (RA), and Safwan ibn Umayyah (RA) demonstrated how Prophetic clemency transformed bitter lifelong enemies into loyal servants of Islam."
+        ],
+        "ur": [
+          "فتحِ مکہ کے دن نبی اکرم ﷺ اخلاقی عظمت کی معراج پر جلوہ گر نظر آتے ہیں—اکیس سالہ ظلم و ستم کے بعد کامل فتح پانے کے باوجود نہ انتقام، نہ لوٹ مار اور نہ ہی غرور؛ حتیٰ کہ آپ ﷺ نے مکہ میں اپنا غصب شدہ مکان بھی واپس نہ لیا (صحیح بخاری ۴۲۸۲–۴۲۸۴)۔",
+          "حضرت بلال بن رباحؓ نے کعبہ کی چھت پر اذان دے کر نسلی و طبقاتی امتیاز کے خاتمے کا عالمی اعلان کیا۔ حضرت عباس بن عبد المطلبؓ نے ابو سفیان کو اسلام اور امن کی طرف لا کر خونریزی روکنے میں کلیدی سفارتی کردار ادا کیا۔ حضرت ابو سفیانؓ نے اسلام قبول کر کے اہلِ مکہ کو ہتھیار ڈالنے کی تلقین کی۔ حضرت عثمان بن طلحہؓ—جنہوں نے کبھی ہجرت سے پہلے آپ ﷺ کو کعبہ میں داخل ہونے سے سختی سے روکا تھا—کو کعبہ کی چابی کا دائمی شرف ملا۔",
+          "حضرت ابوبکر صدیقؓ اپنے نابینا بزرگ والد حضرت ابو قحافہؓ کو اسلام کے لیے لائے تو نبی اکرم ﷺ نے شفقت سے فرمایا: 'آپ بزرگ کو گھر ہی رہنے دیتے، میں خود ان کے پاس آ جاتا!' اور ہند بنت عتبہؓ، عکرمہ بن ابی جہلؓ اور صفوان بن امیہؓ کی معافی نے ثابت کیا کہ نبوی رحمت کس طرح جانی دشمنوں کو مخلص فدائیوں میں بدل دیتی ہے۔"
+        ],
+        "ar": [
+          "بلغ النبي محمد ﷺ في فتح مكة ذروة العظمة الأخلاقية؛ انتصار كامل بعد إحدى وعشرين سنة من الأذى دون انتقام أو تشفٍّ، بل إنه لم يسترد داره التي استولى عليها أقاربه في مكة (صحيح البخاري ٤٢٨٢-٤٢٨٤).",
+          "وجسّد بلال بن رباح رضي الله عنه بأذانه فوق الكعبة سقوط العصبية والعنصرية. ولعب العباس بن عبد المطلب دوراً دبلوماسياً حاسماً في حقن الدماء بإسلام أبي سفيان. وأُكرم عثمان بن طلحة بمفتاح الكعبة أمانةً مؤبدة. وتجلى تواضع النبي ﷺ حين جاء أبو بكر بوالده المسن أبي قحافة ليسلم فقال النبي ﷺ برفق: 'هلا تركت الشيخ في بيته حتى أكون أنا آتيه فيه!'. وأثبت عفوه عن هند وعكرمة وصفوان كيف تحوّل الرحمةُ ألدّ الأعداء إلى أنصار صادقين."
+        ],
+        "hi": [
+          "मक्का विजय के दिन पैग़ंबर मुहम्मद ﷺ नैतिक महानता के शिखर पर दिखते हैं—इक्कीस वर्षों के उत्पीड़न के बाद पूर्ण विजय पाकर भी न प्रतिशोध, न संपत्ति ज़ब्ती और न अहंकार; यहाँ तक कि उन्होंने मक्का में अपना छीना हुआ घर भी वापस नहीं लिया (सहीह अल-बुखारी 4282–4284)।",
+          "हज़रत बिलाल (रज़ि.) ने काबा की छत से अज़ान देकर नस्लीय और सामाजिक ऊँच-नीच के अंत का उद्घोष किया। हज़रत अब्बास (रज़ि.) ने अबू सुफ़यान को शांति व इस्लाम की राह दिखाकर रक्तपात रोका। उस्मान इब्न तल्हा (रज़ि.) को काबा की चाबी की स्थायी अमानत मिली। जब अबू बक्र (रज़ि.) अपने वृद्ध नेत्रहीन पिता अबू क़ुहाफ़ा को लाए तो नबी ﷺ ने विनम्रता से कहा, 'आपने बुज़ुर्ग को घर पर ही क्यों न छोड़ा, मैं स्वयं उनके पास आ जाता!' और इकरिमा, सफ़वान व हिंद की क्षमा ने दिखाया कि दया कैसे शत्रुओं को सच्चे मित्रों में बदल देती है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 4282–4284 (Prophet ﷺ not reclaiming his seized Makkan house) and 4305 (Fath Makkah narrations)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4282"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Sacred Geography of the Conquest",
+        "ur": "مقامات اور فتحِ مکہ کا مقدس جغرافیائی پس منظر",
+        "ar": "الأماكن والجغرافيا المقدسة لفتح مكة",
+        "hi": "स्थान और मक्का विजय की पवित्र भौगोलिक पृष्ठभूमि"
+      },
+      "paragraphs": {
+        "en": [
+          "The geographic arc of the Conquest spans the historic Hijrah road in reverse—from Madinah through al-Abwa', al-Kadid (where the troops broke their Ramadan fast), and Marr az-Zahran (modern Wadi Fatimah, roughly 25 kilometers northwest of Makkah where the 10,000 campfires blazed), to Dhu Tuwa on the threshold of Makkah where the Prophet ﷺ paused to make Ghusl and organize the four entry columns.",
+          "Inside Makkah itself, the focal sites are Kada' (the upper northern pass through which the Prophet ﷺ entered humbly), Kuda (the lower southern pass assigned to Khalid ibn al-Walid), al-Hujun (where the Prophet's ﷺ tent was pitched near the graves of Khadijah RA and Abu Talib), al-Masjid al-Haram and the Ka'bah (where the idols were cleared, Bilal called Adhan, and the universal amnesty was proclaimed), and Mount Safa (where the citizens of Makkah swore their pledge of allegiance to Islam)."
+        ],
+        "ur": [
+          "فتحِ مکہ کا جغرافیائی سفر ہجرت کے تاریخی راستے کی واپسی تھی—مدینہ منورہ سے ابواء، کدید (جہاں رمضان کا روزہ افطار کیا گیا) اور مر الظہران (موجودہ وادی فاطمہ، مکہ سے تقریباً پچیس کلومیٹر شمال مغرب جہاں دس ہزار شعلے روشن ہوئے) سے ہوتا ہوا ذی طویٰ تک، جہاں نبی اکرم ﷺ نے غسل فرمایا اور چار دستے ترتیب دیے۔",
+          "مکہ کے اندر مرکزی مقامات یہ ہیں: کداء (بالائی شمالی راستہ جہاں سے آپ ﷺ عاجزی سے داخل ہوئے)، کدیٰ (زیریں جنوبی راستہ جہاں خالد بن ولید داخل ہوئے)، حجون (جہاں حضرت خدیجہؓ کی قبر کے قریب نبی اکرم ﷺ کا خیمہ نصب ہوا)، مسجد الحرام اور خانہ کعبہ (جہاں بت شکنی، اذانِ بلال اور عام معافی کا اعلان ہوا)، اور کوہِ صفا جہاں اہلِ مکہ نے اسلام کی بیعت کی۔"
+        ],
+        "ar": [
+          "يمتد المسار الجغرافي للفتح عبر طريق الهجرة التاريخي معكوساً؛ من المدينة إلى الأبواء ثم الكديد ثم مرّ الظهران (وادي فاطمة) حيث أُشعلت عشرة آلاف نار، فذي طوى على مشارف مكة حيث اغتسل النبي ﷺ ونظم الأرتال الأربعة.",
+          "وداخل مكة تبرز المعالم التاريخية: كداء (أعلى مكة الذي دخله النبي ﷺ متواضعاً)، وكُدى (أسفل مكة)، والحجون حيث ضُربت قبة النبي ﷺ، والمسجد الحرام والكعبة المشرفة، وجبل الصفا حيث بويع ﷺ على الإسلام."
+        ],
+        "hi": [
+          "मक्का विजय का भौगोलिक मार्ग हिजरत के रास्ते का उलटा सफ़र था—मदीना से कदीद और मर्र अज़-ज़हरान (मक्का से करीब 25 किमी उत्तर-पश्चिम जहाँ दस हज़ार आगें जलीं) होते हुए ज़ी तुवा तक, जहाँ से चार टुकड़ियाँ व्यवस्थित की गईं।",
+          "मक्का के भीतर प्रमुख स्थान हैं: कदा (ऊपरी मार्ग जहाँ से नबी ﷺ विनम्रता से प्रविष्ट हुए), हुजून (जहाँ उनका तंबू लगा), मस्जिद अल-हराम और काबा (जहाँ मूर्तियाँ हटाई गईं, बिलाल ने अज़ान दी और आम माफ़ी की घोषणा हुई), और सफ़ा पहाड़ी जहाँ मक्का वासियों ने बैअत की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Route from Madinah to Marr az-Zahran, Dhu Tuwa, Kada', al-Hujun, and Mount Safa",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah an-Nasr (110:1–3), Surah al-Isra (17:81), and Surah an-Nisa (4:58)",
+        "ur": "قرآنی شواہد: سورۃ النصر (۱۱۰: ۱–۳)، سورۃ الاسراء (۱۷: ۸۱) اور سورۃ النساء (۴: ۵۸)",
+        "ar": "الأدلة القرآنية: سورة النصر (١١٠: ١-٣) وسورة الإسراء (١٧: ٨١) وسورة النساء (٤: ٥٨)",
+        "hi": "क़ुरआनी प्रमाण: सूरह अन-नस्र (110:1–3), सूरह अल-इसरा (17:81) और सूरह अन-निसा (4:58)"
+      },
+      "paragraphs": {
+        "en": [
+          "The spiritual meaning of the Conquest of Makkah is crowned by Surah an-Nasr (110:1–3): 'When the victory of Allah has come and the conquest, and you see the people entering into the religion of Allah in multitudes, then exalt Him with praise of your Lord and ask forgiveness of Him; indeed, He is ever Accepting of repentance.' Instead of instructing triumphal monuments or celebrations of power, the Quran directed the victorious Prophet ﷺ to humility, glorification (Tasbih), praise (Hamd), and seeking forgiveness (Istighfar).",
+          "Equally intertwined with the day of the Conquest are three additional Quranic revelations: Surah al-Mumtahanah (60:1) revealed regarding Hatib's letter, Surah al-Isra (17:81) recited by the Prophet ﷺ as the idols around the Ka'bah fell, Surah an-Nisa (4:58) commanding the restoration of the Ka'bah's key to Uthman ibn Talhah (RA), and Surah al-Mumtahanah (60:12) detailing the ethical pledge of the Makkan women on Mount Safa."
+        ],
+        "ur": [
+          "فتحِ مکہ کی روحانی حقیقت سورۃ النصر (۱۱۰: ۱–۳) میں سمو دی گئی ہے: 'جب اللہ کی مدد اور فتح آ پہنچے، اور آپ لوگوں کو اللہ کے دین میں فوج در فوج داخل ہوتے دیکھ لیں، تو اپنے رب کی حمد کے ساتھ اس کی تسبیح کریں اور اس سے مغفرت طلب کریں؛ بے شک وہ بڑا توبہ قبول کرنے والا ہے۔' فتح کے لمحے میں جاہ و جلال کے جشن کے بجائے قرآن نے تسبیح، حمد اور استغفار کی تعلیم دی۔",
+          "اسی طرح چار دیگر قرآنی آیات اس دن سے براہِ راست جڑی ہوئی ہیں: حضرت حاطبؓ کے خط پر سورۃ الممتحنہ (۶۰: ۱)، بت شکنی کے وقت سورۃ الاسراء (۱۷: ۸۱)، کعبہ کی چابی حضرت عثمان بن طلحہؓ کو لوٹانے پر سورۃ النساء (۴: ۵۸)، اور کوہِ صفا پر خواتین کی بیعت کے اصولوں پر سورۃ الممتحنہ (۶۰: ۱۲)۔"
+        ],
+        "ar": [
+          "تتوج سورة النصر (١١٠: ١-٣) المعنى الروحي لفتح مكة، إذ وجّهت النبي ﷺ عند تحقق النصر ودخول الناس في دين الله أفواجاً إلى التسبيح والحمد والاستغفار لا إلى التفاخر والانتقام.",
+          "كما ارتبط بيوم الفتح مباشرة قوله تعالى {وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ} (الإسراء ١٧: ٨١) عند إسقاط الأصنام، وقوله تعالى {إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا} (النساء ٤: ٥٨) في رد مفتاح الكعبة لعثمان بن طلحة، وقوله تعالى في بيعة النساء (الممتحنة ٦٠: ١٢)."
+        ],
+        "hi": [
+          "मक्का विजय के आध्यात्मिक अर्थ को सूरह अन-नस्र (110:1–3) पूर्ण करती है: जब अल्लाह की सहायता और विजय आ जाए और लोग समूहों में ईश्वर के धर्म में प्रवेश करने लगें, तो शक्ति के प्रदर्शन के बजाय ईश्वर की स्तुति, प्रशंसा और क्षमायाचना करो।",
+          "इसी दिन से चार अन्य क़ुरआनी आयतें सीधे जुड़ी हैं: हातिब के पत्र पर सूरह अल-मुम्तहिना (60:1), मूर्तियाँ हटाते समय सूरह अल-इसरा (17:81), काबा की चाबी लौटाने पर सूरह अन-निसा (4:58), और महिलाओं की बैअत पर सूरह अल-मुम्तहिना (60:12)।"
+        ]
+      },
+      "arabicQuote": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ ۝ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا ۝ فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا",
+      "quoteTranslation": {
+        "en": "When the victory of Allah has come and the conquest, and you see the people entering into the religion of Allah in multitudes, then exalt Him with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance. (Surah an-Nasr 110:1–3)",
+        "ur": "جب اللہ کی مدد اور فتح آ جائے، اور آپ لوگوں کو اللہ کے دین میں جوق در جوق داخل ہوتے دیکھ لیں، تو اپنے رب کی حمد کے ساتھ تسبیح کریں اور اس سے بخشش مانگیں؛ بے شک وہ بڑا توبہ قبول کرنے والا ہے۔ (سورۃ النصر ۱۱۰: ۱–۳)",
+        "ar": "سورة النصر التي تربط الفتح الأعظم بالتسبيح والحمد والاستغفار والتواضع لله. (سورة النصر ١١٠: ١-٣)",
+        "hi": "जब अल्लाह की सहायता और विजय आ जाए, और तुम लोगों को अल्लाह के धर्म में समूह-दर-समूह प्रवेश करते देख लो, तो अपने पालनहार की प्रशंसा के साथ उसका गुणगान करो और उससे क्षमा माँगो। निश्चय ही वह अत्यंत क्षमाशील है। (सूरह अन-नस्र 110:1–3)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah an-Nasr",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nasr (110:1–3) & Surah al-Isra (17:81)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/110/1-3"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence on the Sanctity and Mercy of Fath Makkah",
+        "ur": "فتحِ مکہ کی حرمت اور رحمت پر مستند احادیث",
+        "ar": "الأدلة الحديثية الصحيحة في حرمة مكة ورحمة الفتح",
+        "hi": "मक्का विजय की पवित्रता और दया पर प्रामाणिक हदीसें"
+      },
+      "paragraphs": {
+        "en": [
+          "Sahih al-Bukhari (4295, 1834) and Sahih Muslim (1353) record the Prophet's ﷺ solemn public sermon on the morrow of the Conquest defining Makkah's inviolable legal and ecological sanctuary: 'Indeed, Allah made this city sacred on the day He created the heavens and the earth; it is sacred by Allah's sanctification until the Day of Resurrection. Fighting in it was never lawful for anyone before me, nor was it made lawful for me except for a brief hour of a single day—and now it has returned to its full sanctity as it was yesterday: its thorny shrubs shall not be cut, its game shall not be frightened, its lost property shall not be picked up except by one who announces it, and its fresh grass shall not be uprooted!'",
+          "Also preserved in Sahih al-Bukhari (2783, 4308) is the Prophet's ﷺ historic announcement that Makkah had now become a land of enduring faith: 'There is no Hijrah [mandatory emigration from Makkah] after the Conquest—only Jihad [striving in Allah's cause] and sincere intention.' And in Sahih al-Bukhari (4288), Abdullah ibn Umar (RA) confirms that the Prophet ﷺ prayed inside the Ka'bah between its two front pillars and then departed leaving Makkah forever purified for pure monotheism."
+        ],
+        "ur": [
+          "صحیح بخاری (۴۲۹۵، ۱۸۳۴) اور صحیح مسلم (۱۳۵۳) میں فتحِ مکہ کے دوسرے دن نبی اکرم ﷺ کا وہ عظیم خطبہ محفوظ ہے جس میں آپ ﷺ نے مکہ کی ابدی قانونی و ماحولیاتی حرمت کا اعلان فرمایا: 'بے شک اللہ نے اس شہر کو اس دن سے حرمت والا بنایا جس دن آسمان و زمین پیدا کیے، اور یہ قیامت تک اللہ کی حرمت کے باعث محترم رہے گا۔ مجھ سے پہلے اس میں لڑائی کسی کے لیے حلال نہ ہوئی اور میرے لیے بھی دن کی ایک گھڑی کے سوا حلال نہ کی گئی، اور اب یہ دوبارہ ویسا ہی حرم ہے جیسا کل تھا: اس کے کانٹے نہ کاٹے جائیں، اس کا شکار نہ بھڑکایا جائے، اس کی گری ہوئی چیز صرف اعلان کرنے والا اٹھائے، اور اس کی ہری گھاس نہ اکھاڑی جائے!'",
+          "صحیح بخاری (۲۷۸۳، ۴۳۰۸) میں آپ ﷺ کا تاریخی اعلان بھی منقول ہے: 'فتحِ مکہ کے بعد (مکہ سے) ہجرت باقی نہیں رہی، البتہ جہاد اور نیک نیت باقی ہیں۔' اور صحیح بخاری (۴۲۸۸) میں حضرت عبداللہ بن عمرؓ نے خانہ کعبہ کے اندر نبی اکرم ﷺ کے دو رکعت نماز ادا کرنے کی گواہی دی ہے۔"
+        ],
+        "ar": [
+          "يحفظ صحيح البخاري (٤٢٩٥، ١٨٣٤) وصحيح مسلم (١٣٥٣) خطبة النبي ﷺ الجامعة في اليوم التالي للفتح: 'إن هذا البلد حرّمه الله يوم خلق السماوات والأرض، فهو حرام بحرمة الله إلى يوم القيامة... لا يُعضد شوكه، ولا يُنفّر صيده، ولا يلتقط لقطته إلا من عرّفها، ولا يُختلى خلاه'، إرساءً لحرمة الإنسان والحيوان والنبات في البلد الحرام.",
+          "كما يروي صحيح البخاري (٢٧٨٣، ٤٣٠٨) قوله ﷺ يوم الفتح: 'لا هجرة بعد الفتح ولكن جهاد ونية'، ويوثق ابن عمر (٤٢٨٨) صلاته ﷺ داخل الكعبة المشرفة."
+        ],
+        "hi": [
+          "सहीह अल-बुखारी (4295, 1834) और सहीह मुस्लिम (1353) में विजय के अगले दिन नबी ﷺ का ऐतिहासिक उपदेश सुरक्षित है: 'निश्चय ही अल्लाह ने इस नगर को उसी दिन से पवित्र बनाया जिस दिन आकाश और पृथ्वी की रचना की; यह क़यामत तक पवित्र रहेगा। यहाँ युद्ध केवल एक दिन के छोटे-से हिस्से के लिए अनुमत हुआ था और अब यह पुनः पूर्णतः पवित्र है—न इसके काँटेदार पौधे काटे जाएँ, न इसके पक्षी-पशु डराए जाएँ, न इसकी खोई वस्तु घोषणा करने वाले के अतिरिक्त कोई उठाए और न इसकी हरी घास उखाड़ी जाए!'",
+          "सहीह अल-बुखारी (2783, 4308) में यह घोषणा भी दर्ज है: 'मक्का विजय के बाद (मक्का से) हिजरत नहीं रही, केवल नेक संघर्ष और सच्ची नीयत शेष है।'"
+        ]
+      },
+      "arabicQuote": "إِنَّ هَذَا البَلَدَ حَرَّمَهُ اللَّهُ يَوْمَ خَلَقَ السَّمَاوَاتِ وَالأَرْضَ، فَهُوَ حَرَامٌ بِحُرْمَةِ اللَّهِ إِلَى يَوْمِ القِيَامَةِ",
+      "quoteTranslation": {
+        "en": "Indeed, Allah made this city sacred on the day He created the heavens and the earth, so it is sacred by the sanctification of Allah until the Day of Resurrection. (Sahih al-Bukhari 1834, 4295)",
+        "ur": "بے شک اس شہر کو اللہ نے اس دن سے حرمت والا بنایا جب آسمان و زمین پیدا فرمائے، پس یہ اللہ کی حرمت کے سبب قیامت تک محترم ہے۔ (صحیح بخاری ۱۸۳۴، ۴۲۹۵)",
+        "ar": "من خطبة النبي ﷺ يوم فتح مكة في صحيح البخاري (١٨٣٤، ٤٢٩٥).",
+        "hi": "निश्चय ही अल्लाह ने इस नगर को उसी दिन पवित्र बनाया जिस दिन आकाश और पृथ्वी को रचा, अतः यह क़यामत के दिन तक अल्लाह की पवित्रता से पवित्र है। (सहीह अल-बुखारी 1834, 4295)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1834, 4288, 4295, 4308 (Sanctity of Makkah sermon, prayer inside Ka'bah, end of Makkan Hijrah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4295"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Pilgrimage (Hadith 1353: Inviolability of Makkah proclaimed on Fath Makkah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1353"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Jurisprudence of Mercy, Amnesty, and Governance",
+        "ur": "علما کی تشریحات: رحمت، عام معافی اور حکمرانی کی فقہ",
+        "ar": "الشروح العلمية: فقه الرحمة والعفو العام والحكم الرشيد",
+        "hi": "विद्वानों की व्याख्या: दया, आम माफ़ी और सुशासन का दर्शन"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam Ibn al-Qayyim calls the Conquest of Makkah 'the Supreme Conquest (al-Fath al-A'zam) by which Allah honored His religion, His Messenger, His army, and His Sacred House.' Jurists highlight three monumental principles from this event. First, the Prophet's ﷺ refusal to confiscate the homes or estates of the Makkans—even his own seized property—and his declaration of general amnesty transformed a military triumph into a complete conquest of hearts. People who had resisted Islam by the sword for two decades entered it voluntarily in droves within days because they witnessed power wedded to extraordinary mercy.",
+          "Second, returning the Ka'bah's key to Uthman ibn Talhah (RA) even when al-Abbas (RA)—the Prophet's ﷺ own uncle—asked to combine custodianship with his existing role of supplying water (Siqayah) established a bedrock constitutional rule of Islamic governance: public offices and trusts belong to their rightful, trustworthy custodians, never to nepotism or political favoritism (Surah an-Nisa 4:58).",
+          "Third, classical jurists debated whether Makkah was legally classified as conquered by force (anwatan) or by peace (sulhan)—precisely because the Prophet ﷺ entered with overwhelming military capacity yet deliberately treated the Makkans with all the protections of a peaceful settlement, neither enslaving residents nor expropriating property."
+        ],
+        "ur": [
+          "امام ابن القیم نے فتحِ مکہ کو 'الفتح الاعظم' قرار دیا ہے جس کے ذریعے اللہ نے اپنے دین، رسول، لشکر اور بیت اللہ کو عزت بخشی۔ فقہا اس واقعے سے تین عظیم اصول اخذ کرتے ہیں۔ اول، مکہ والوں کے گھر اور جائیدادیں—حتیٰ کہ خود اپنا چھینا ہوا مکان—ضبط نہ کرنے اور عام معافی دینے نے ایک عسکری فتح کو دلوں کی کامل فتح میں بدل دیا؛ جو لوگ بیس سال تک تلوار لے کر کھڑے رہے وہ اس بے مثال رحمت کو دیکھ کر چند دنوں میں جوق در جوق مسلمان ہو گئے۔",
+          "دوم، اپنے سگے چچا حضرت عباسؓ کی درخواست کے باوجود خانہ کعبہ کی چابی حضرت عثمان بن طلحہؓ ہی کو لوٹانے نے اسلامی حکمرانی کا بنیادی آئینی اصول قائم کر دیا کہ عوامی مناصب اور امانتیں اقربا پروری کے بجائے اصل حقداروں اور امینوں کے سپرد کی جائیں (سورۃ النساء ۴: ۵۸)۔",
+          "سوم، فقہا نے اس نکتے پر علمی بحث کی کہ آیا مکہ 'عنوةً' (بزورِ قوت) فتح ہوا یا 'صلحاً'—کیونکہ نبی اکرم ﷺ نے مکمل غلبے کے باوجود اہلِ مکہ کے ساتھ صلح کا سا رحیمانہ برتاؤ کیا، کسی کو غلام نہ بنایا اور کسی کا مال ضبط نہ کیا۔"
+        ],
+        "ar": [
+          "وصف ابن القيم فتح مكة بـ'الفتح الأعظم الذي أعزّ الله به دينه ورسوله وجنده وحرمه الأمين'. ويستخلص الفقهاء منه ثلاثة مبادئ دستورية كبرى: أولها أن العفو العام وعدم مصادرة الأملاك حوّل الفتح العسكري إلى فتح للقلوب فدخل الناس في دين الله أفواجاً.",
+          "وثانيها أن ردّ مفتاح الكعبة لعثمان بن طلحة رغم طلب عمه العباس رضي الله عنه أرسى قاعدة دستورية راسخة ضد المحاباة وتكريساً لأداء الأمانات إلى أهلها (النساء ٤: ٥٨).",
+          "وثالثها نقاش الفقهاء حول وصف فتح مكة هل هو عنوة أم صلحاً؛ إذ دخلها ﷺ بقدرة عسكرية كاملة ولكنه عامل أهلها بأسمى درجات الأمان والرحمة فلم يُسترقّ أحد ولم يُصادر مال."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम ने मक्का विजय को 'अल-फ़तह अल-आज़म' (महानतम विजय) कहा है। विद्वान इससे तीन महान सिद्धांत निकालते हैं: पहला, संपत्ति ज़ब्त न करने और आम माफ़ी देने से यह सैन्य जीत दिलों की जीत में बदल गई और बीस वर्षों के विरोधी स्वेच्छा से इस्लाम से जुड़ गए।",
+          "दूसरा, अपने चाचा हज़रत अब्बास (रज़ि.) के अनुरोध के बावजूद काबा की चाबी उस्मान इब्न तल्हा (रज़ि.) को लौटाना सुशासन का स्थायी नियम स्थापित करता है कि सार्वजनिक दायित्व भाई-भतीजावाद से नहीं, बल्कि पात्र और विश्वसनीय लोगों को दिए जाते हैं (सूरह अन-निसा 4:58)।",
+          "तीसरा, न्यायविदों ने इस बात की सराहना की कि पूर्ण सैन्य क्षमता होते हुए भी नबी ﷺ ने नागरिकों को शांतिपूर्ण समझौते की हर सुरक्षा प्रदान की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Detailed juristic chapter on al-Fath al-A'zam (Conquest of Makkah)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "The Noble Quran — Surah an-Nisa",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa (4:58): Rendering trusts to their rightful holders (Ka'bah key)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/58"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Tier-1 verification for Fath Makkah comes from Surah an-Nasr (110:1–3), Surah al-Mumtahanah (60:1, 12), Surah an-Nisa (4:58), and extensive chapters in Sahih al-Bukhari (Kitab al-Maghazi, Hadiths 4274–4313) and Sahih Muslim (Kitab al-Jihad wa's-Siyar 1780–1782 and Kitab al-Hajj 1353). Tier-2 and Tier-3 classical works—Sirat Ibn Hisham, Ibn Sa'd's at-Tabaqat, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, Ibn Hajar's Fath al-Bari, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum—preserve the complete chronological narrative, names of column commanders, and biographical accounts of the pardoned Makkans."
+        ],
+        "ur": [
+          "فتحِ مکہ کے درجہ اول کے شواہد سورۃ النصر (۱۱۰: ۱–۳)، سورۃ الممتحنہ (۶۰: ۱، ۱۲)، سورۃ النساء (۴: ۵۸)، اور صحیح بخاری (کتاب المغازی ۴۲۷۴–۴۳۱۳) و صحیح مسلم (۱۷۸۰–۱۷۸۲، ۱۳۵۳) میں محفوظ ہیں۔ درجہ دوم و سوم میں سیرت ابن ہشام، طبقات ابن سعد، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم)، فتح الباری اور الرحیق المختوم (مبارکپوری) تمام تفصیلات اور دستوں کی ترتیب فراہم کرتے ہیں۔"
+        ],
+        "ar": [
+          "تُستمد أدلة الطبقة الأولى من سورة النصر (١١٠: ١-٣)، والممتحنة (٦٠: ١، ١٢)، والنساء (٤: ٥٨)، وباب غزوة الفتح في صحيح البخاري (٤٢٧٤-٤٣١٣) وصحيح مسلم (١٧٨٠-١٧٨٢، ١٣٥٣). وتُكملها كتب السيرة المعتمدة كسيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري."
+        ],
+        "hi": [
+          "मक्का विजय के प्रथम स्तरीय प्रमाण सूरह अन-नस्र, सूरह अल-मुम्तहिना, सूरह अन-निसा और सहीह अल-बुखारी (4274–4313) व सहीह मुस्लिम (1780–1782, 1353) में सुरक्षित हैं। सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम संपूर्ण ऐतिहासिक विवरण प्रदान करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Chapter on the Conquest of Makkah (Hadiths 4274–4313)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Events of Ramadan 8 AH: Comprehensive critical study of Fath Makkah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts and Chain Grading Transparency",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات اور اسنادی وضاحت",
+        "ar": "اختلافات الروايات التاريخية وبيان درجات الأسانيد",
+        "hi": "ऐतिहासिक विवरणों में मतभेद और स्रोतों की पारदर्शिता"
+      },
+      "paragraphs": {
+        "en": [
+          "In strict adherence to authentic Hadith scholarship, three scholarly nuances must be clearly stated. First, regarding the famous sentence 'Go, for you are free (Idhhabu fa-antum at-tulaqa')': while the historical reality of the Prophet's ﷺ sweeping general amnesty for Makkah is established beyond dispute by multiple authentic narrations (including the safety proclamation in Sahih Muslim 1780 and the legal category of 'at-Tulaqa'' attested in Sahih al-Bukhari), Hadith critics note that the specific dialogue wording 'What do you think I will do with you? ... Go, for you are free' is transmitted via Mursal and Seerah chains in Ibn Ishaq/Ibn Hisham, at-Tabari, and al-Bayhaqi rather than in Sahih al-Bukhari or Sahih Muslim. Scholars accept its historical substance while honestly noting its chain grade.",
+          "Second, historians record slight variations in the exact day of Ramadan 8 AH on which the entry took place: the majority (including Ibn Ishaq, Ibn Kathir, and Mubarakpuri) state 20 Ramadan, while other reports mention 17, 18, or 19 Ramadan. Third, classical accounts vary slightly on the exact number of individuals initially excluded from the general amnesty (ranging from 4 to 9 names across reports), though all agree that only a very small number (three or four convicted murderers/instigators) were actually executed while the rest—including Ikrimah, Safwan, and Abdullah ibn Sa'd ibn Abi Sarh—were pardoned upon appealing for clemency."
+        ],
+        "ur": [
+          "اصولِ حدیث کی علمی دیانت کے مطابق تین نکات کی وضاحت ضروری ہے۔ اول، مشہور جملہ 'جاؤ تم سب آزاد ہو (اذهبوا فأنتم الطلقاء)': مکہ والوں کے لیے عام معافی کی تاریخی حقیقت صحیح مسلم (۱۷۸۰) کے اعلانِ امان اور صحیح بخاری میں 'طلقاء' کی اصطلاح سے قطعی ثابت ہے؛ تاہم محدثین واضح کرتے ہیں کہ مکالمے کے یہ مخصوص الفاظ صحیحین کے بجائے ابن اسحاق/ابن ہشام، طبری اور بیہقی میں مرسل و سیرتی اسناد سے مروی ہیں۔ علما اس کے تاریخی مضمون کو قبول کرتے ہوئے اسنادی درجہ واضح رکھتے ہیں۔",
+          "دوم، داخلے کی تاریخ میں معمولی اختلاف ہے: جمہور مؤرخین (ابن اسحاق، ابن کثیر، مبارکپوری) ۲۰ رمضان ۸ ہجری قرار دیتے ہیں، جبکہ بعض روایات میں ۱۷، ۱۸ یا ۱۹ رمضان بھی آیا ہے۔ سوم، عام معافی سے ابتدا میں مستثنیٰ کیے گئے مجرموں کی تعداد مختلف روایات میں چار سے نو تک بیان ہوئی ہے، تاہم سب اس پر متفق ہیں کہ عملاً محض تین یا چار شدید مجرموں کو سزا ہوئی جبکہ عکرمہ، صفوان اور عبداللہ بن سعد سمیت باقی سب کو امان اور معافی مل گئی۔"
+        ],
+        "ar": [
+          "التزاماً بالأمانة الحديثية، ينبغي توضيح ثلاث نقاط علمية. الأولى حول لفظة 'اذهبوا فأنتم الطلقاء': فأصل العفو العام عن أهل مكة ثابت قطعاً بالصحيحين (كإعلان الأمان في صحيح مسلم ١٧٨٠ وتسميتهم بالطلقاء في صحيح البخاري)، غير أن المحدثين ينبهون إلى أن صيغة المحاورة المحددة وردت بأسانيد مرسلة في سيرة ابن هشام وتاريخ الطبري والبيهقي وليس في الصحيحين، فيُقبل معناها التاريخي المتواتر مع بيان درجة الإسناد.",
+          "والثانية في يوم الدخول من رمضان سنة ٨ هـ: فالجمهور على أنه ٢٠ رمضان، وقيل ١٧ أو ١٨ أو ١٩ رمضان. والثالثة في عدد النفر المستثنين ابتداءً من العفو (بين أربعة وتسعة في الروايات)، مع الإجماع على أن من نُفذ فيهم الحكم لم يتجاوزوا ثلاثة أو أربعة بينما عُفي عن الباقين عند استئمانهم."
+        ],
+        "hi": [
+          "हदीस विज्ञान की पारदर्शिता के अनुसार तीन बिंदु स्पष्ट किए जाने चाहिए। पहला, प्रसिद्ध संवाद 'जाओ, तुम सब मुक्त हो (तुलक़ा)': मक्का की आम माफ़ी का ऐतिहासिक तथ्य सहीह मुस्लिम (1780) की सुरक्षा घोषणा और सहीह अल-बुखारी में 'तुलक़ा' शब्द के प्रयोग से पूर्णतः सिद्ध है; तथापि विद्वान स्पष्ट करते हैं कि संवाद के सटीक शब्द सीरत इब्न हिशाम और अल-बैहक़ी की ऐतिहासिक शृंखलाओं से आते हैं, सहीहैन से नहीं।",
+          "दूसरा, प्रवेश की तिथि में अधिकांश इतिहासकार 20 रमज़ान 8 हिजरी मानते हैं जबकि कुछ विवरण 17–19 रमज़ान का उल्लेख करते हैं। तीसरा, प्रारंभ में आम माफ़ी से बाहर रखे गए अपराधियों की संख्या अलग-अलग विवरणों में 4 से 9 बताई गई है, पर सभी इस पर एकमत हैं कि वास्तव में केवल तीन-चार को ही दंड मिला और इकरिमा व सफ़वान सहित शेष सबको क्षमा मिल गई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Critical review of Fath Makkah dates (20 Ramadan), the amnesty narrations, and pardoned individuals",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Civilizational Impact Across Arabia",
+        "ur": "نتائج اور پورے جزیرۃ العرب پر تہذیبی اثرات",
+        "ar": "النتائج والآثار الحضارية في جزيرة العرب",
+        "hi": "परिणाम और संपूर्ण अरब पर सभ्यतागत प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The bloodless Conquest of Makkah decisively ended polytheism in the Arabian Peninsula. For centuries, Arab tribes had watched Quraysh—custodians of the Sacred House—waiting to see how the struggle between the Prophet ﷺ and his own people would conclude (as narrated by Amr ibn Salamah RA in Sahih al-Bukhari 4302: 'The Arabs waited for the Conquest of Makkah, saying: Leave him and his people; if he prevails over them, he is truly a Prophet!').",
+          "Once Makkah embraced Islam peacefully, delegations from every corner of Arabia streamed into Madinah during the following Year of Delegations (9 AH), fulfilling Surah an-Nasr's vision of 'people entering into the religion of Allah in multitudes.' Yet remarkably, despite Makkah being his cherished birthplace, the Prophet ﷺ honored his solemn oath to the Ansar and returned to live and be buried in Madinah (Sahih al-Bukhari 4330)—preserving an eternal bond of loyalty. Meanwhile, Makkah was forever restored to the pure monotheism of Prophet Ibrahim (AS) as the spiritual heart of global Islam."
+        ],
+        "ur": [
+          "مکہ کی پرامن فتح نے جزیرۃ العرب میں شرک اور بت پرستی کا فیصلہ کن خاتمہ کر دیا۔ صدیوں سے عرب کے تمام قبائل قریش—جو بیت اللہ کے متولی تھے—اور نبی اکرم ﷺ کے معاملے کے انجام کے منتظر تھے، جیسا کہ حضرت عمرو بن سلمہؓ صحیح بخاری (۴۳۰۲) میں بیان کرتے ہیں: 'عرب قبائل فتحِ مکہ کے منتظر تھے اور کہتے تھے کہ انہیں اور ان کی قوم کو چھوڑ دو؛ اگر وہ اپنی قوم پر غالب آ گئے تو یقیناً سچے نبی ہیں۔'",
+          "جیسے ہی مکہ پرامن طور پر حلقہ بگوشِ اسلام ہوا، اگلے سال (۹ ہجری، عام الوفود) میں پورے جزیرۃ العرب سے قبائل کے وفود جوق در جوق مدینہ آنے لگے اور سورۃ النصر کی پیش گوئی حرف بہ حرف پوری ہوئی۔ یہ بات بھی بے حد متاثر کن ہے کہ مکہ اپنا محبوب وطن ہونے کے باوجود نبی اکرم ﷺ نے انصار سے کیا ہوا اپنا عہد نبھایا اور مستقل سکونت کے لیے مدینہ منورہ ہی واپس تشریف لے گئے (صحیح بخاری ۴۳۳۰)۔"
+        ],
+        "ar": [
+          "أنهى فتح مكة السلمي عهد الوثنية في جزيرة العرب؛ فقد كانت القبائل العربية تترقب نتيجة الصراع بين النبي ﷺ وقومه قريش كما روى عمرو بن سلمة في صحيح البخاري (٤٣٠٢): 'كانت العرب تلوّم بإسلامهم الفتح، فيقولون اتركوه وقومه فإنه إن ظهر عليهم فهو نبي صادق'.",
+          "وما إن فُتحت مكة وعفا النبي ﷺ عن أهلها حتى توافدت الوفود من أرجاء الجزيرة في عام الوفود (٩ هـ) تحقيقاً لسورة النصر. ومع شدة حبه لمكة، وفّى النبي ﷺ بعهده للأنصار فعاد ليعيش ويدفن في المدينة المنورة (صحيح البخاري ٤٣٣٠)، وعادت مكة منارة للتوحيد الإبراهيمي إلى الأبد."
+        ],
+        "hi": [
+          "मक्का की शांतिपूर्ण विजय ने अरब प्रायद्वीप में मूर्तिपूजा का निर्णायक अंत किया। सहीह अल-बुखारी (4302) में अम्र इब्न सलमा (रज़ि.) बताते हैं कि समूचे अरब क़बीले मक्का विजय की प्रतीक्षा कर रहे थे और कहते थे कि यदि वे अपनी क़ौम पर विजयी हुए तो निश्चय ही सच्चे पैग़ंबर हैं।",
+          "मक्का के शांतिपूर्वक इस्लाम स्वीकार करते ही अगले वर्ष (9 हिजरी, प्रतिनिधिमंडलों का वर्ष) पूरे अरब से लोग समूहों में मदीना आने लगे। उल्लेखनीय बात यह थी कि मक्का अपनी जन्मभूमि होने के बावजूद नबी ﷺ ने अंसार से किया अपना वचन निभाया और मदीना ही लौट गए (सहीह अल-बुखारी 4330), जबकि मक्का सदैव के लिए एकेश्वरवाद का विश्व केंद्र बन गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4302 (Arab tribes awaiting the Conquest of Makkah) and Hadith 4330 (Loyalty to the Ansar)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4302"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Conquest of Makkah",
+        "ur": "فتحِ مکہ سے حاصل ہونے والے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من فتح مكة",
+        "hi": "मक्का विजय से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Humility at the Peak of Success: The Prophet's ﷺ bowed head entering Makkah and Surah an-Nasr's command to seek forgiveness at the moment of triumph inoculate believers against arrogance whenever Allah grants success.",
+          "2. Forgiveness When Capable of Revenge Is True Strength: Pardoning twenty-one years of persecution at the moment of absolute military power proved that Islam wins hearts through mercy, not vengeance.",
+          "3. Merit and Trustworthiness Over Nepotism: Returning the Ka'bah's key to Uthman ibn Talhah (RA) teaches that public trusts belong to their rightful guardians regardless of kinship.",
+          "4. Radical Human Equality: Raising Bilal ibn Rabah (RA) atop the holiest house on earth shattered racial supremacy permanently."
+        ],
+        "ur": [
+          "۱۔ کامیابی کی بلندی پر عاجزی: مکہ میں جھکے ہوئے سر کے ساتھ داخل ہونا اور فتح کے وقت استغفار کا حکم ہمیں سکھاتا ہے کہ کامیابی کے لمحے میں تکبر نہیں بلکہ شکر اور انکسار ہونا چاہیے۔",
+          "۲۔ قدرت کے باوجود معاف کرنا اصل طاقت ہے: اکیس سالہ مظالم پر کامل اقتدار کے باوجود عام معافی نے ثابت کیا کہ اسلام انتقام سے نہیں بلکہ رحمت سے دل فتح کرتا ہے۔",
+          "۳۔ اقربا پروری پر امانت کی برتری: کعبہ کی چابی حضرت عثمان بن طلحہؓ کو لوٹانا سکھاتا ہے کہ مناصب رشتہ داری کے بجائے استحقاق اور امانت کی بنیاد پر دیے جائیں۔",
+          "۴۔ انسانی مساوات کا عملی اعلان: حضرت بلالؓ کو کعبہ کی چھت پر اذان کا شرف بخش کر نسلی برتری کا بت ہمیشہ کے لیے توڑ دیا گیا۔"
+        ],
+        "ar": [
+          "١. التواضع في ذروة النصر: دخول النبي ﷺ مطأطئ الرأس وأمر سورة النصر بالاستغفار يحصّن المؤمن من الغرور عند التمكين.",
+          "٢. العفو عند المقدرة هو القوة الحقيقية: العفو بعد إحدى وعشرين سنة من الأذى أثبت أن القلوب تُفتح بالرحمة لا بالانتقام.",
+          "٣. الأمانة فوق القرابة: ردّ مفتاح الكعبة لعثمان بن طلحة مبدأ خالد ضد المحاباة.",
+          "٤. المساواة الإنسانية الكاملة: صعود بلال فوق الكعبة حطم العنصرية إلى الأبد."
+        ],
+        "hi": [
+          "1. सफलता के शिखर पर विनम्रता: झुके सिर के साथ प्रवेश और सूरह अन-नस्र का संदेश सिखाता है कि विजय के क्षण में अहंकार नहीं, कृतज्ञता होनी चाहिए।",
+          "2. सामर्थ्य होने पर क्षमा ही सच्ची शक्ति है: पूर्ण अधिकार होते हुए आम माफ़ी देना सिद्ध करता है कि हृदय प्रतिशोध से नहीं, दया से जीते जाते हैं।",
+          "3. भाई-भतीजावाद से ऊपर पात्रता: काबा की चाबी उस्मान इब्न तल्हा (रज़ि.) को लौटाना निष्पक्ष शासन का आदर्श है।",
+          "4. पूर्ण मानवीय समानता: हज़रत बिलाल (रज़ि.) को काबा की छत पर अज़ान का सम्मान देकर नस्लभेद को हमेशा के लिए समाप्त कर दिया गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Moral and civilizational lessons of the Conquest of Makkah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "Every believer encounters moments of personal vindication—winning a dispute, earning a promotion over rivals, or seeing critics proven wrong. The Conquest of Makkah prescribes an extraordinary discipline for those moments: bow your head in gratitude to Allah, refuse to humiliate defeated rivals, let go of old grudges with 'No blame upon you today,' and remember the loyal companions who stood beside you during years of obscurity.",
+          "In community institutions, mosques, and workplaces, Muslims honor the legacy of Fath Makkah by eradicating every trace of ethnic or class bias (remembering Bilal atop the Ka'bah), awarding roles strictly by trustworthiness rather than family ties (remembering Uthman ibn Talhah's key), and protecting the natural environment just as the Prophet ﷺ protected Makkah's trees, grass, and wildlife."
+        ],
+        "ur": [
+          "ہر انسان کی زندگی میں کبھی نہ کبھی کامیابی اور غلبے کے لمحات آتے ہیں—کسی تنازع میں جیت، ناقدین پر برتری یا عہدے میں ترقی۔ فتحِ مکہ ان لمحات کے لیے ایک عظیم اخلاقی ضابطہ دیتی ہے: اللہ کے حضور شکر و عاجزی سے سر جھکائیں، ہارنے والوں کی تذلیل نہ کریں، پرانی رنجشوں کو 'لا تثریب علیکم الیوم' کہہ کر معاف کر دیں، اور مشکل دنوں میں ساتھ دینے والے مخلص رفقا کی وفاداری نہ بھولیں۔",
+          "مساجد، اداروں اور کاروباری مراکز میں مسلمان نسلی و لسانی تعصب کے خاتمے (اذانِ بلال)، اقربا پروری کے بجائے اہلیت کی بنیاد پر ذمہ داریوں کی تفویض (کلیدِ کعبہ)، اور ماحول و فطرت کے تحفظ (خطبۂ حرمتِ مکہ) کے ذریعے فتحِ مکہ کے پیغام کو زندہ کر سکتے ہیں۔"
+        ],
+        "ar": [
+          "تمرّ بكل إنسان لحظات تفوّق أو انتصار في خلاف أو منصب أو منافسة؛ ويعلّمنا فتح مكة أدب الانتصار: أن نحني الرأس شكراً لله، ونعفو عن المسيئين بعبارة 'لا تثريب عليكم اليوم'، ولا ننسى وفاء من ساندونا في أيام الشدة.",
+          "وفي المؤسسات والمساجد وأماكن العمل، نحيي رسالة الفتح بمحاربة كل أشكال العنصرية (ذكرى بلال فوق الكعبة)، وإسناد الأمانات للأكفاء لا للمقربين (مفتاح عثمان بن طلحة)، وحماية البيئة والكائنات."
+        ],
+        "hi": [
+          "प्रत्येक व्यक्ति के जीवन में सफलता और श्रेष्ठता के क्षण आते हैं—किसी विवाद में जीत या प्रतिस्पर्धा में आगे बढ़ना। मक्का विजय उन क्षणों का आचरण सिखाती है: ईश्वर के समक्ष विनम्रता से सिर झुकाएँ, पराजित विरोधियों को अपमानित न करें, पुरानी कड़वाहट को क्षमा से समाप्त करें और कठिन समय में साथ देने वालों के प्रति वफ़ादार रहें।",
+          "संस्थानों, मस्जिदों और कार्यस्थलों में नस्लीय या वर्गीय भेदभाव को समाप्त कर, योग्यता के आधार पर ज़िम्मेदारियाँ देकर और प्रकृति व पर्यावरण की रक्षा करके हम मक्का विजय के संदेश को जीवित रख सकते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah an-Nasr",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nasr (110:1–3): Gratitude, humility, and seeking forgiveness at moments of triumph",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/110/1-3"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Consult the verified Quranic chapters, Sahih al-Bukhari and Sahih Muslim collections, and classical Seerah masterworks below for deeper textual study of the Conquest of Makkah."
+        ],
+        "ur": [
+          "فتحِ مکہ کے مزید تفصیلی مطالعے کے لیے ذیل میں درج مستند قرآنی، حدیثی اور کلاسیکی سیرت کے حوالہ جات ملاحظہ فرمائیں۔"
+        ],
+        "ar": [
+          "للمزيد من التوسع والتوثيق حول فتح مكة الأعظم يُنصح بمراجعة المصادر الموثقة أدناه."
+        ],
+        "hi": [
+          "मक्का विजय के गहन अध्ययन के लिए नीचे दिए गए प्रामाणिक क़ुरआनी, हदीस और शास्त्रीय स्रोतों का अध्ययन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah an-Nasr (110:1–3)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nasr & Surah al-Isra (17:81)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/110/1-3"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Chapter on Fath Makkah (Hadiths 4274–4313)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4287"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1780 (Safety proclamation) & Hadith 1353 (Sanctity of Makkah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1780"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Catalog entry on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah an-Nasr (110:1–3)",
+      "author": "Divine Revelation",
+      "referenceDetail": "Quranic culmination of the Conquest of Makkah",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/110/1-3"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Fath Makkah",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Hadiths 4274–4313",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:4287"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim",
+      "referenceDetail": "Hadiths 1780 & 1353",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1780"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Al-Fath al-A'zam analysis",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Verified narrative of Fath Makkah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

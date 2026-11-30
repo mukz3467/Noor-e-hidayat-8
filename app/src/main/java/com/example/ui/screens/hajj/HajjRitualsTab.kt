@@ -13,6 +13,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -31,12 +32,18 @@ fun HajjRitualsTab(
     onSelectMode: (PilgrimageMode) -> Unit,
     onSelectSubType: (HajjSubType) -> Unit,
     onSelectSchool: (FiqhSchool) -> Unit,
-    onToggleStepComplete: (String) -> Unit
+    onToggleStepComplete: (String) -> Unit,
+    onOpenAcademyRoute: (HajjAcademyRoute) -> Unit = {}
 ) {
+    val context = LocalContext.current
     val steps = remember(state.selectedMode) {
         HajjGuideRepository.allStepsForMode(state.selectedMode)
     }
     val completedCount = steps.count { state.completedStepIds.contains(it.id) }
+    val activeStageNumber = if (state.selectedMode == PilgrimageMode.UMRAH) 3 else 4
+    val deepCurriculumLessons = remember(activeStageNumber) {
+        HajjAcademyDataLoader.getStageByNumber(context, activeStageNumber)?.lessons.orEmpty()
+    }
 
     LazyColumn(
         contentPadding = PaddingValues(16.dp),
@@ -167,6 +174,42 @@ fun HajjRitualsTab(
             )
         }
 
+        item(key = "rituals_academy_chips") {
+            LazyRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                item {
+                    AssistChip(
+                        onClick = { onOpenAcademyRoute(HajjAcademyRoute.StageBrowser(3)) },
+                        label = { Text(HajjAcademyStrings.t(language, "Stage 3: Umrah (15)", "مرحلہ 3: عمرہ (15)", "المرحلة ٣: العمرة (١٥)", "चरण 3: उमराह (15)")) },
+                        modifier = Modifier.heightIn(min = 48.dp).testTag("hajj_rituals_stage3_chip")
+                    )
+                }
+                item {
+                    AssistChip(
+                        onClick = { onOpenAcademyRoute(HajjAcademyRoute.StageBrowser(4)) },
+                        label = { Text(HajjAcademyStrings.t(language, "Stage 4: Hajj (12)", "مرحلہ 4: حج (12)", "المرحلة ٤: الحج (١٢)", "चरण 4: हज (12)")) },
+                        modifier = Modifier.heightIn(min = 48.dp).testTag("hajj_rituals_stage4_chip")
+                    )
+                }
+                item {
+                    AssistChip(
+                        onClick = { onOpenAcademyRoute(HajjAcademyRoute.StageBrowser(7)) },
+                        label = { Text(HajjAcademyStrings.t(language, "Stage 7: Women & Elderly (18)", "مرحلہ 7: خواتین و بزرگ (18)", "المرحلة ٧: النساء وكبار السن (١٨)", "चरण 7: महिलाएँ व बुज़ुर्ग (18)")) },
+                        modifier = Modifier.heightIn(min = 48.dp).testTag("hajj_rituals_stage7_chip")
+                    )
+                }
+                item {
+                    AssistChip(
+                        onClick = { onOpenAcademyRoute(HajjAcademyRoute.StageBrowser(8)) },
+                        label = { Text(HajjAcademyStrings.t(language, "Stage 8: Fidyah & Dam (13)", "مرحلہ 8: فدیہ و دم (13)", "المرحلة ٨: الفدية والدم (١٣)", "चरण 8: फ़िद्या व दम (13)")) },
+                        modifier = Modifier.heightIn(min = 48.dp).testTag("hajj_rituals_stage8_chip")
+                    )
+                }
+            }
+        }
+
         items(steps, key = { it.id }) { step ->
             val isCompleted = state.completedStepIds.contains(step.id)
             GuideStepCard(
@@ -176,6 +219,54 @@ fun HajjRitualsTab(
                 isCompleted = isCompleted,
                 onToggleCompleted = { onToggleStepComplete(step.id) }
             )
+        }
+
+        if (deepCurriculumLessons.isNotEmpty()) {
+            item(key = "rituals_deep_curriculum_header_$activeStageNumber") {
+                Column(modifier = Modifier.padding(top = 8.dp)) {
+                    Text(
+                        text = if (activeStageNumber == 3) {
+                            HajjAcademyStrings.t(
+                                language,
+                                "Stage 3: Deep Umrah Curriculum (${deepCurriculumLessons.size} Detailed Lessons)",
+                                "مرحلہ 3: عمرہ کا تفصیلی تعلیمی نصاب (${deepCurriculumLessons.size} اسباق)",
+                                "المرحلة ٣: منهج العمرة التفصيلي (${deepCurriculumLessons.size} درساً)",
+                                "चरण 3: उमराह का विस्तृत पाठ्यक्रम (${deepCurriculumLessons.size} पाठ)"
+                            )
+                        } else {
+                            HajjAcademyStrings.t(
+                                language,
+                                "Stage 4: Day-by-Day Hajj Curriculum (${deepCurriculumLessons.size} Detailed Lessons)",
+                                "مرحلہ 4: حج کا روز بہ روز تفصیلی نصاب (${deepCurriculumLessons.size} اسباق)",
+                                "المرحلة ٤: منهج الحج المفصل يوماً بيوم (${deepCurriculumLessons.size} درساً)",
+                                "चरण 4: हज का दिन-प्रतिदिन विस्तृत पाठ्यक्रम (${deepCurriculumLessons.size} पाठ)"
+                            )
+                        },
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.testTag("hajj_rituals_inline_curriculum_header")
+                    )
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = HajjAcademyStrings.t(
+                            language,
+                            "Tap any lesson below for complete step-by-step rulings, Quranic verses, Hadith & 4-Madhhab notes.",
+                            "مکمل تفصیلی احکام، قرآنی آیات، احادیث اور چاروں مسالک کے نوٹس کے لیے کسی بھی سبق پر کلک کریں۔",
+                            "اضغط على أي درس للاطلاع على التفصيل الشرعي والآيات والأحاديث والمذاهب الأربعة.",
+                            "संपूर्ण नियम, क़ुरआनी आयतें, हदीस और 4-मज़हब नोट्स पढ़ने के लिए किसी भी पाठ पर टैप करें।"
+                        ),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+            items(deepCurriculumLessons, key = { "inline_ritual_${it.id}" }) { lesson ->
+                HajjInlineAcademyLessonCard(
+                    lesson = lesson,
+                    language = language,
+                    onClick = { onOpenAcademyRoute(HajjAcademyRoute.LessonReader(lesson.id, activeStageNumber)) }
+                )
+            }
         }
     }
 }

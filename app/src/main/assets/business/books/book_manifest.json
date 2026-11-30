@@ -1,0 +1,1553 @@
+{
+  "version": 1,
+  "totalCatalogItems": 91,
+  "items": [
+    {
+      "itemId": "lesson_l1_m1",
+      "category": "lesson",
+      "title": {
+        "en": "Halal Livelihood as Worship & Economic Stewardship",
+        "ur": "حلال رزق بطور عبادت اور معاشی امانتداری",
+        "ar": "الكسب الحلال عبادة وأمانة اقتصادية",
+        "hi": "हलाल रोज़ी एक इबादत और आर्थिक ज़िम्मेदारी"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "business/books/lesson_l1_m1.json"
+    },
+    {
+      "itemId": "lesson_l1_m2",
+      "category": "lesson",
+      "title": {
+        "en": "Core Verses of Commerce, Weights, Consent & Honesty",
+        "ur": "تجارت کی بنیادی آیات، ناپ تول، باہمی رضامندی اور دیانت",
+        "ar": "الآيات المؤسسة للتجارة والوفاء والتراضي والوزن",
+        "hi": "व्यापार की मूल आयतें: नाप-तौल, सहमति और ईमानदारी"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l1_m3",
+      "category": "lesson",
+      "title": {
+        "en": "Unlawful Goods, Contracts, Doubtful Matters & Wealth Purification",
+        "ur": "ناجائز اشیاء و عقود، مشتبہ امور اور حرام آمدنی کی تطہیر",
+        "ar": "المحرمات والمشتبهات وأحكام تطهير المال",
+        "hi": "अवैध वस्तुएं, संदिग्ध मामले और धन शुद्धिकरण"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l1_m4",
+      "category": "lesson",
+      "title": {
+        "en": "Truthfulness, Defect Disclosure, Anti-Hoarding & Ethical Marketing",
+        "ur": "سچائی، عیب کا اظہار، ذخیرہ اندوزی کی حرمت اور بااخلاق تشہیر",
+        "ar": "الإبانة ومنع الغش والاحتكار والنجش",
+        "hi": "सच्चाई, दोष प्रकटीकरण, जमाखोरी निषेध और नैतिक विज्ञापन"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l1_m5",
+      "category": "lesson",
+      "title": {
+        "en": "As-Sadiq Al-Amin in Makkah, Mudarabah with Khadijah (RA) & Madinah Market Justice",
+        "ur": "الصادق الامین، حضرت خدیجہؓ کے ساتھ تجارتی مضاربت اور مدینہ کا عادلانہ بازار",
+        "ar": "الصادق الأمين، والمضاربة مع خديجة رضي الله عنها، وتنظيم سوق المدينة",
+        "hi": "अस-सादिक़ अल-अमीन, हज़रत ख़दीजा (रज़ि.) संग व्यापार और मदीना बाज़ार व्यवस्था"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l1_m6",
+      "category": "lesson",
+      "title": {
+        "en": "Abdur Rahman ibn Awf, Uthman ibn Affan, Abu Bakr & Talhah (RA)",
+        "ur": "حضرت عبد الرحمٰن بن عوفؓ، عثمان غنیؓ، ابوبکر صدیقؓ اور طلحہؓ کے مستند کاروباری اصول",
+        "ar": "عبد الرحمن بن عوف، عثمان بن عفان، أبو بكر الصديق، وطلحة بن عبيد الله رضي الله عنهم",
+        "hi": "अब्दुर्रहमान बिन औफ़, उस्मान, अबू बक्र व तल्हा (रज़ि.) के व्यापारिक सिद्धांत"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m7",
+      "category": "lesson",
+      "title": {
+        "en": "Offer & Acceptance, Ownership, Qabd (Possession) & Avoiding Gharar",
+        "ur": "ایجاب و قبول، ملکیت و قبضہ اور بیعِ غرر سے بچاؤ",
+        "ar": "الإيجاب والقبول والملك والقبض وتجنب الغرر",
+        "hi": "प्रस्ताव-स्वीकृति, स्वामित्व, क़ब्ज़ और ग़रर से बचाव"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m8",
+      "category": "lesson",
+      "title": {
+        "en": "Why Profit Percentage Alone Does Not Determine Halal or Haram",
+        "ur": "صرف نفع کا فیصد حلال و حرام کا معیار نہیں — اصل شرعی اصول کیا ہیں؟",
+        "ar": "ضوابط الربح والتسعير: لماذا لا تحدد نسبة الربح وحدها الحلّ والحرمة؟",
+        "hi": "केवल लाभ का प्रतिशत हलाल-हराम तय नहीं करता — वास्तविक मानदंड"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m9",
+      "category": "lesson",
+      "title": {
+        "en": "Quranic Warnings (2:275–279), Types of Riba, Banking Interest & Late Penalties",
+        "ur": "قرآنی وعیدیں (2:275-279)، ربا النسیئہ و ربا الفضل، بینک سود اور تاخیری جرمانے",
+        "ar": "آيات تحريم الربا (٢:٢٧٥-٢٧٩)، ربا النسيئة وربا الفضل وغرامات التأخير",
+        "hi": "रिबा पर क़ुरआनी चेतावनी (2:275-279), प्रकार, बैंक ब्याज और विलंब दंड"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m10",
+      "category": "lesson",
+      "title": {
+        "en": "Choosing the Right Halal Structure: Exchange, Partnership, Lease & Guarantee",
+        "ur": "مناسب شرعی عقد کا انتخاب: بیع، شراکت، اجارہ اور ضمانتی عقود",
+        "ar": "اختيار العقد الشرعي المناسب: البيوع، الشركات، الإجارة، والضمانات",
+        "hi": "सही हलाल अनुबंध चुनना: व्यापार, साझेदारी, पट्टा और जमानत"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m11",
+      "category": "lesson",
+      "title": {
+        "en": "Capital Valuation, Profit Ratio vs Loss Allocation, Exit & Accounting",
+        "ur": "سرمائے کی مالیت، نفع بمقابلہ نقصان کا اصول، شراکت سے اخراج اور شفاف حساب",
+        "ar": "تقويم الحصص، توزيع الربح والخسارة، التخارج والمحاسبة",
+        "hi": "पूंजी मूल्यांकन, लाभ बनाम हानि नियम, निकास और लेखांकन"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m12",
+      "category": "lesson",
+      "title": {
+        "en": "No-Procrastination Rule (Bukhari 2400), Debtor Relief (2:280) & Charity Deterrence",
+        "ur": "ادائیگی میں ٹال مٹول کی حرمت (بخاری 2400)، تنگدست کو مہلت (2:280) اور غیر منافع بخش جرمانہ صدقہ",
+        "ar": "حرمة المماطلة (البخاري ٢٤٠٠)، إنظار المعسر (٢:٢٨٠)، والالتزام بالتصدق",
+        "hi": "टालमटोल का निषेध (बुखारी 2400), देनदार को मोहलत (2:280) और दान-आधारित दंड"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m13",
+      "category": "lesson",
+      "title": {
+        "en": "Gambling (Maysir), Pyramid MLM, Bribery, Speculative Derivatives & Monopolies",
+        "ur": "جوا/لاٹری (میسر)، پیرامڈ اسکیمز (MLM)، رشوت، سٹہ بازی اور ناجائز اجارہ داری",
+        "ar": "الميسر والقمار والتسويق الشبكي الهرمي والرشوة والمشتقات المضاربية",
+        "hi": "जुआ (मैसिर), पिरामिड MLM, रिश्वत, सट्टा और एकाधिकार"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l2_m14",
+      "category": "lesson",
+      "title": {
+        "en": "Written Agreements (2:282), Arbitration (Tahkim), Sulh & Regulatory Compliance",
+        "ur": "تحریری دستاویزات (البقرہ 2:282)، ثالثی (تحکیم)، صلح اور قانونی تقاضے",
+        "ar": "توثيق العقود (٢:٢٨٢)، التحكيم، الصلح، والالتزام التنظيمي",
+        "hi": "लिखित अनुबंध (2:282), मध्यस्थता (तहकीम), सुलह और कानूनी नियम"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m15",
+      "category": "lesson",
+      "title": {
+        "en": "Prompt Fair Wages (Ibn Majah 2443), Clear Job Terms & Worker Dignity",
+        "ur": "بروقت منصفانہ اجرت (ابن ماجہ 2443)، واضح معاہدہ اور کارکن کا وقار",
+        "ar": "الوفاء بالأجر فوراً (ابن ماجه ٢٤٤٣) وضوابط التوظيف والعدالة",
+        "hi": "समय पर उचित वेतन (इब्न माजा 2443), स्पष्ट अनुबंध व श्रमिक सम्मान"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m16",
+      "category": "lesson",
+      "title": {
+        "en": "Zakatable Assets, Trade Inventory Valuation, Receivables & Liabilities",
+        "ur": "قابلِ زکوٰۃ تجارتی اثاثے، اسٹاک کی قیمت کا حساب، وصولیاں اور واجب الادا قرض",
+        "ar": "تقييم عروض التجارة، النقد، الذمم المدينة، وحسم الالتزامات الحالة",
+        "hi": "ज़कात योग्य व्यापारिक स्टॉक, नक़द, प्राप्य और देनदारियों की गणना"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m17",
+      "category": "lesson",
+      "title": {
+        "en": "Cash-Flow Reserves, Debt Restraint, Profit Allocation & Halal Reinvestment",
+        "ur": "کیش فلو محفوظ رکھنا، غیر ضروری قرض سے پرہیز، بجٹنگ اور حلال سرمایہ کاری",
+        "ar": "إدارة السيولة، ضبط الديون، الميزانية، وإعادة الاستثمار الحلال",
+        "hi": "नक़दी भंडार, ऋण संयम, बजट और हलाल पुनर्निवेश"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m18",
+      "category": "lesson",
+      "title": {
+        "en": "Shura Consultation, Servant Accountability (Sahih Muslim 1829) & Itqan (Excellence)",
+        "ur": "مشاورت (شوریٰ)، ذمہ داری کا احساس (صحیح مسلم 1829) اور کام میں مہارت و اتقان",
+        "ar": "الشورى، والأمانة القيادية (مسلم ١٨٢٩)، والإتقان في العمل",
+        "hi": "शुरा परामर्श, नेतृत्व जवाबदेही (मुस्लिम 1829) और कार्य दक्षता"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m19",
+      "category": "lesson",
+      "title": {
+        "en": "Beyond Profit: Community Relief, Environmental Stewardship & Corporate Waqf",
+        "ur": "منافع سے آگے: سماجی فلاح، آلودگی سے بچاؤ اور کارپوریٹ وقف",
+        "ar": "البركة المجتمعية، حماية البيئة، والوقف التجاري",
+        "hi": "लाभ से आगे: सामुदायिक सेवा, पर्यावरण संरक्षण और कॉर्पोरेट वक़्फ़"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m20",
+      "category": "lesson",
+      "title": {
+        "en": "Independent Financial Rights (4:32), Khadijah (RA) & Ethical Women Entrepreneurship",
+        "ur": "خواتین کی آزاد مالی ملکیت (النساء 4:32)، حضرت خدیجہؓ کا ماڈل اور باحیا کاروباری اصول",
+        "ar": "الذمة المالية المستقلة للمرأة (النساء ٣٢)، نموذج خديجة رضي الله عنها وضوابط العمل",
+        "hi": "महिलाओं के स्वतंत्र वित्तीय अधिकार (4:32), हज़रत ख़दीजा (रज़ि.) मॉडल और शालीन उद्यमिता"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m21",
+      "category": "lesson",
+      "title": {
+        "en": "Spot Currency Rules (Sarf), Islamic Letters of Credit & Customs Integrity",
+        "ur": "کرنسی کا فوری تبادلہ (بیعِ صرف)، اسلامی لیٹر آف کریڈٹ (L/C) اور کسٹمز کی دیانت",
+        "ar": "أحكام الصرف الفوري، والاعتمادات المستندية الإسلامية، والأمانة الجمركية",
+        "hi": "तत्काल मुद्रा विनिमय (सर्फ़), इस्लामी लेटर ऑफ़ क्रेडिट और कस्टम ईमानदारी"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m22",
+      "category": "lesson",
+      "title": {
+        "en": "Amazon, Daraz, Dropshipping, Affiliate, Freelancing, SaaS, Ads & Digital Wallets",
+        "ur": "ایمازون، دراز، ڈراپ شپنگ، ایفلی ایٹ، فری لانسنگ، سافٹ ویئر، یوٹیوب اشتہارات، سپانسرشپ اور ڈیجیٹل والٹس",
+        "ar": "أمازون، دراز، الدروبشيبينغ، التسويق بالعمولة، العمل الحر، الإعلانات والمحافظ الرقمية",
+        "hi": "अमेज़न, दराज़, ड्रॉपशीपिंग, एफ़िलिएट, फ़्रीलांसिंग, डिजिटल सेवाएं, विज्ञापन व डिजिटल वॉलेट"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m23",
+      "category": "lesson",
+      "title": {
+        "en": "Scaling Without Debt Traps, Quality Reputation, Sabr & Tawakkul",
+        "ur": "بغیر سودی قرض کے توسیع، معیاری ساکھ، صبر و استقامت اور توکل علی اللہ",
+        "ar": "التوسع دون ديون ربوية، السمعة الحسنة، الصبر والتوكل",
+        "hi": "ऋण जाल के बिना विस्तार, गुणवत्ता साख, सब्र और तवक्कुल"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "lesson_l4_m24",
+      "category": "lesson",
+      "title": {
+        "en": "Capstone Blueprint: From Ethical Niyyah & Fiqh Screening to Launch & Zakat Plan",
+        "ur": "عملی منصوبہ: نیت، شرعی جانچ، معاہدے، مارکیٹنگ اور زکوٰۃ کے نظام تک 13 مراحل",
+        "ar": "خطة التأسيس الشاملة: من النية والفحص الشرعي إلى العقود والتسويق والزكاة",
+        "hi": "कैपस्टोन ब्लूप्रिंट: नीयत व शरीअत जांच से लेकर अनुबंध, लॉन्च और ज़कात योजना तक"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "title": {
+        "en": "1. Murabaha (Cost-Plus Sale)",
+        "ur": "1. مرابحہ (لاگت اور متعین نفع کے ساتھ بیع)",
+        "ar": "١. المرابحة للآمر بالشراء",
+        "hi": "1. मुराबहा (लागत-प्लस विक्रय अनुबंध)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "business/books/contract_murabaha.json"
+    },
+    {
+      "itemId": "contract_mudarabah",
+      "category": "contract",
+      "title": {
+        "en": "2. Mudarabah (Trust Capital Partnership)",
+        "ur": "2. مضاربت (سرمایہ اور محنت کی شراکت)",
+        "ar": "٢. المضاربة",
+        "hi": "2. मुदारबाह (पूंजी व श्रम साझेदारी)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_musharakah",
+      "category": "contract",
+      "title": {
+        "en": "3. Musharakah (Equity Joint Partnership)",
+        "ur": "3. مشارکہ (مشترکہ سرمایہ و شراکت)",
+        "ar": "٣. المشاركة (شركة العقد)",
+        "hi": "3. मुशारकाह (संयुक्त इक्विटी साझेदारी)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_diminishing_musharakah",
+      "category": "contract",
+      "title": {
+        "en": "4. Diminishing Musharakah (Home / Asset Co-Ownership)",
+        "ur": "4. شرکتِ متناقصہ (گھر یا اثاثے کی بتدریج خریداری)",
+        "ar": "٤. المشاركة المتناقصة المنتهية بالتمليك",
+        "hi": "4. डिमिनिशिंग मुशारकाह (क्रमिक स्वामित्व साझेदारी)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_ijarah",
+      "category": "contract",
+      "title": {
+        "en": "5. Ijarah (Islamic Leasing & Employment Services)",
+        "ur": "5. اجارہ (کرایہ داری اور ملازمت کا عقد)",
+        "ar": "٥. الإجارة",
+        "hi": "5. इजाराह (इस्लामी पट्टा व सेवा अनुबंध)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_salam",
+      "category": "contract",
+      "title": {
+        "en": "6. Salam (Forward Sale with Full Advance Payment)",
+        "ur": "6. سلم (پیشگی مکمل ادائیگی کے ساتھ مستقبل کی خریداری)",
+        "ar": "٦. بيع السلم",
+        "hi": "6. सलम (पूर्ण अग्रिम भुगतान सहित भविष्य विक्रय)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_istisna",
+      "category": "contract",
+      "title": {
+        "en": "7. Istisna (Manufacturing & Construction Contract)",
+        "ur": "7. استصناع (تیاری، مینوفیکچرنگ اور تعمیرات کا عقد)",
+        "ar": "٧. عقد الاستصناع",
+        "hi": "7. इस्तिसना (विनिर्माण और निर्माण अनुबंध)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_wakalah",
+      "category": "contract",
+      "title": {
+        "en": "8. Wakalah (Commercial & Investment Agency)",
+        "ur": "8. وکالت (تجارتی و سرمایہ کاری نمائندگی)",
+        "ar": "٨. الوكالة",
+        "hi": "8. वकालह (व्यापारिक एवं निवेश एजेंसी)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_kafalah",
+      "category": "contract",
+      "title": {
+        "en": "9. Kafalah (Third-Party Guarantee & Suretyship)",
+        "ur": "9. کفالت و ضمانت (ادائیگی یا ذمہ داری کی ضمانت)",
+        "ar": "٩. الكفالة والضمان",
+        "hi": "9. कफ़ालह (तीसरे पक्ष की गारंटी व जमानत)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_qard_hasan",
+      "category": "contract",
+      "title": {
+        "en": "10. Qard Hasan (Interest-Free Benevolent Loan)",
+        "ur": "10. قرضِ حسن (بغیر سود و اضافے کے قرض)",
+        "ar": "١٠. القرض الحسن",
+        "hi": "10. क़र्ज़-ए-हसन (ब्याज-मुक्त परोपकारी ऋण)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_rahn",
+      "category": "contract",
+      "title": {
+        "en": "11. Rahn (Halal Collateral & Security Pledge)",
+        "ur": "11. رہن (کاروباری ضمانت و گروی کا شرعی نظام)",
+        "ar": "١١. عقد الرهن",
+        "hi": "11. रहन (हलाल जमानत व गिरवी अनुबंध)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_hawalah",
+      "category": "contract",
+      "title": {
+        "en": "12. Hawalah (Lawful Debt Transfer & Remittance)",
+        "ur": "12. حوالہ (قرض یا ذمہ داری کی شرعی منتقلی)",
+        "ar": "١٢. الحوالة",
+        "hi": "12. हवालह (ऋण हस्तांतरण एवं प्रेषण अनुबंध)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_musawamah",
+      "category": "contract",
+      "title": {
+        "en": "13. Musawamah (Bargained / Negotiated Price Sale)",
+        "ur": "13. مساومہ (لاگت بتائے بغیر باہمی بھاؤ تاؤ کی بیع)",
+        "ar": "١٣. بيع المساومة",
+        "hi": "13. मुसावमह (आपसी मोलभाव से बिक्री)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "contract_jualah",
+      "category": "contract",
+      "title": {
+        "en": "14. Ju'alah (Result-Based Reward / Bounty Contract)",
+        "ur": "14. جعالہ (نتیجہ یا ہدف پورا کرنے پر مقررہ انعام/فیس)",
+        "ar": "١٤. الجعالة",
+        "hi": "14. जुआलाह (परिणाम-आधारित पुरस्कार/कमीशन अनुबंध)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_1_retail",
+      "category": "sector",
+      "title": {
+        "en": "1. Retail Store Business",
+        "ur": "1. ریٹیل اسٹور اور دکان داری",
+        "ar": "١. تجارة التجزئة والمحلات",
+        "hi": "1. खुदरा दुकान व्यवसाय"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "business/books/sector_1_retail.json"
+    },
+    {
+      "itemId": "sector_2_wholesale",
+      "category": "sector",
+      "title": {
+        "en": "2. Wholesale Distribution Business",
+        "ur": "2. ہول سیل اور تھوک ڈسٹری بیوشن",
+        "ar": "٢. تجارة الجملة والتوزيع",
+        "hi": "2. थोक एवं वितरण व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_3_grocery",
+      "category": "sector",
+      "title": {
+        "en": "3. Grocery & Food Store",
+        "ur": "3. کریانہ اور غذائی اشیاء کی دکان",
+        "ar": "٣. البقالة والمواد الغذائية",
+        "hi": "3. किराना और खाद्य भंडार"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_4_restaurant",
+      "category": "sector",
+      "title": {
+        "en": "4. Halal Restaurant & Catering",
+        "ur": "4. حلال ریسٹورنٹ اور کیٹرنگ سروس",
+        "ar": "٤. المطاعم والتموين الغذائي الحلال",
+        "hi": "4. हलाल रेस्टोरेंट और केटरिंग व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_5_clothing",
+      "category": "sector",
+      "title": {
+        "en": "5. Clothing & Fashion Business",
+        "ur": "5. ملبوسات اور فیشن کا کاروبار",
+        "ar": "٥. تجارة الملابس والأزياء",
+        "hi": "5. वस्त्र और फ़ैशन व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_6_ecommerce",
+      "category": "sector",
+      "title": {
+        "en": "6. E-Commerce Store Business",
+        "ur": "6. ای کامرس اور آن لائن اسٹور",
+        "ar": "٦. التجارة الإلكترونية والمتاجر الرقمية",
+        "hi": "6. ई-कॉमर्स और ऑनलाइन स्टोर व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_7_dropship_affiliate",
+      "category": "sector",
+      "title": {
+        "en": "7. Dropshipping & Affiliate Business",
+        "ur": "7. ڈراپ شپنگ اور ایفلی ایٹ مارکیٹنگ",
+        "ar": "٧. الدروبشيبينغ والتسويق بالعمولة",
+        "hi": "7. ड्रॉपशीपिंग और एफ़िलिएट व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_8_realestate",
+      "category": "sector",
+      "title": {
+        "en": "8. Real Estate & Property Business",
+        "ur": "8. رئیل اسٹیٹ اور پراپرٹی کا کاروبار",
+        "ar": "٨. العقارات والوساطة العقارية",
+        "hi": "8. रियल एस्टेट और प्रॉपर्टी व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_9_construction",
+      "category": "sector",
+      "title": {
+        "en": "9. Construction & Contracting Business",
+        "ur": "9. تعمیرات اور ٹھیکیداری کا کاروبار",
+        "ar": "٩. المقاولات والإنشاءات",
+        "hi": "9. निर्माण और ठेकेदारी व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_10_agriculture",
+      "category": "sector",
+      "title": {
+        "en": "10. Agriculture & Farming Business",
+        "ur": "10. زراعت اور کھیتی باڑی کا کاروبار",
+        "ar": "١٠. الزراعة والإنتاج النباتي",
+        "hi": "10. कृषि और खेती व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_11_livestock",
+      "category": "sector",
+      "title": {
+        "en": "11. Livestock & Dairy Business",
+        "ur": "11. مویشی پالنا اور ڈیری فارمنگ",
+        "ar": "١١. الثروة الحيوانية ومزارع الألبان",
+        "hi": "11. पशुपालन और डेयरी व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_12_textile",
+      "category": "sector",
+      "title": {
+        "en": "12. Textile & Garments Manufacturing",
+        "ur": "12. ٹیکسٹائل اور گارمنٹس مینوفیکچرنگ",
+        "ar": "١٢. صناعة النسيج والملبوسات",
+        "hi": "12. टेक्सटाइल और गारमेंट्स उद्योग"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_13_import_export",
+      "category": "sector",
+      "title": {
+        "en": "13. Import & Export Business",
+        "ur": "13. درآمد اور برآمد کا کاروبار (امپورٹ و ایکسپورٹ)",
+        "ar": "١٣. تجارة الاستيراد والتصدير",
+        "hi": "13. आयात और निर्यात व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_14_transport",
+      "category": "sector",
+      "title": {
+        "en": "14. Transport & Logistics Business",
+        "ur": "14. ٹرانسپورٹ اور مال برداری (لاجسٹکس)",
+        "ar": "١٤. النقل والخدمات اللوجستية",
+        "hi": "14. परिवहन और लॉजिस्टिक्स व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_15_automobiles",
+      "category": "sector",
+      "title": {
+        "en": "15. Automobile Buying & Selling",
+        "ur": "15. گاڑیوں کی خرید و فروخت اور ڈیلرشپ",
+        "ar": "١٥. تجارة السيارات والمعارض",
+        "hi": "15. ऑटोमोबाइल खरीद और बिक्री व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_16_tech_software",
+      "category": "sector",
+      "title": {
+        "en": "16. Technology & Software Business",
+        "ur": "16. ٹیکنالوجی، سافٹ ویئر اور آئی ٹی کمپنی",
+        "ar": "١٦. شركات التكنولوجيا والبرمجيات",
+        "hi": "16. प्रौद्योगिकी और सॉफ्टवेयर व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_17_freelancing",
+      "category": "sector",
+      "title": {
+        "en": "17. Freelancing & Digital Agency",
+        "ur": "17. فری لانسنگ اور ڈیجیٹل سروس ایجنسی",
+        "ar": "١٧. العمل الحر والوكالات الرقمية",
+        "hi": "17. फ़्रीलांसिंग और डिजिटल एजेंसी व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_18_education",
+      "category": "sector",
+      "title": {
+        "en": "18. Education & Online Courses",
+        "ur": "18. تعلیم، کوچنگ اور آن لائن کورسز",
+        "ar": "١٨. التعليم والدورات التدريبية",
+        "hi": "18. शिक्षा और ऑनलाइन पाठ्यक्रम व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_19_healthcare",
+      "category": "sector",
+      "title": {
+        "en": "19. Healthcare, Pharmacy & Clinics",
+        "ur": "19. ہیلتھ کیئر، فارمیسی اور کلینکس",
+        "ar": "١٩. الرعاية الصحية والصيدليات والعيادات",
+        "hi": "19. स्वास्थ्य सेवा, फ़ार्मेसी और क्लिनिक"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_20_cosmetics",
+      "category": "sector",
+      "title": {
+        "en": "20. Halal Cosmetics & Personal Care",
+        "ur": "20. حلال کاسمیٹکس اور ذاتی نگہداشت",
+        "ar": "٢٠. مستحضرات التجميل والعناية الشخصية الحلال",
+        "hi": "20. हलाल कॉस्मेटिक्स और पर्सनल केयर व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_21_manufacturing",
+      "category": "sector",
+      "title": {
+        "en": "21. Manufacturing & Factory Business",
+        "ur": "21. مینوفیکچرنگ اور فیکٹری کا کاروبار",
+        "ar": "٢١. التصنيع والمصانع الإنتاجية",
+        "hi": "21. विनिर्माण और फ़ैक्टरी व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_22_repair",
+      "category": "sector",
+      "title": {
+        "en": "22. Repair & Maintenance Services",
+        "ur": "22. مرمت اور دیکھ بھال کی خدمات (ریپئرنگ و مینٹیننس)",
+        "ar": "٢٢. خدمات الصيانة والإصلاح",
+        "hi": "22. मरम्मत और रखरखाव सेवा व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_23_printing",
+      "category": "sector",
+      "title": {
+        "en": "23. Printing, Publishing & Media",
+        "ur": "23. پرنٹنگ، اشاعت اور تعلیمی میڈیا",
+        "ar": "٢٣. الطباعة والنشر والإعلام الهادف",
+        "hi": "23. प्रिंटिंग, प्रकाशन और मीडिया व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_24_photography",
+      "category": "sector",
+      "title": {
+        "en": "24. Photography, Videography & Content Creation",
+        "ur": "24. فوٹوگرافی، ویڈیوگرافی اور کانٹینٹ کریشن",
+        "ar": "٢٤. التصوير الفوتوغرافي والفيديو وصناعة المحتوى",
+        "hi": "24. फ़ोटोग्राफ़ी, वीडियोग्राफ़ी और कंटेंट क्रिएशन"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_25_events",
+      "category": "sector",
+      "title": {
+        "en": "25. Event Management & Conferences",
+        "ur": "25. ایونٹ مینجمنٹ اور کانفرنسز",
+        "ar": "٢٥. تنظيم الفعاليات والمؤتمرات",
+        "hi": "25. इवेंट मैनेजमेंट और सम्मेलन व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_26_travel_hajj",
+      "category": "sector",
+      "title": {
+        "en": "26. Travel, Tourism & Hajj/Umrah Services",
+        "ur": "26. ٹریول، ٹورزم اور حج و عمرہ سروسز",
+        "ar": "٢٦. السفر والسياحة وخدمات الحج والعمرة",
+        "hi": "26. यात्रा, पर्यटन और हज/उमराह सेवाएं"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_27_delivery",
+      "category": "sector",
+      "title": {
+        "en": "27. Delivery & Courier Business",
+        "ur": "27. ڈیلیوری اور کوریئر کا کاروبار",
+        "ar": "٢٧. التوصيل والبريد السريع",
+        "hi": "27. डिलीवरी और कूरियर व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_28_recycling",
+      "category": "sector",
+      "title": {
+        "en": "28. Recycling & Waste Management",
+        "ur": "28. ری سائیکلنگ اور ویسٹ مینجمنٹ",
+        "ar": "٢٨. إعادة التدوير وإدارة النفايات",
+        "hi": "28. रीसाइक्लिंग और अपशिष्ट प्रबंधन व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_29_solar",
+      "category": "sector",
+      "title": {
+        "en": "29. Renewable Energy & Solar Business",
+        "ur": "29. قابلِ تجدید توانائی اور سولر کاروبار",
+        "ar": "٢٩. الطاقة المتجددة وأعمال الطاقة الشمسية",
+        "hi": "29. नवीकरणीय ऊर्जा और सोलर व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "sector_30_homebased",
+      "category": "sector",
+      "title": {
+        "en": "30. Home-Based Small Businesses",
+        "ur": "30. گھریلو سطح کے چھوٹے کاروبار",
+        "ar": "٣٠. المشاريع المنزلية الصغيرة",
+        "hi": "30. घरेलू स्तर के लघु व्यवसाय"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_01_currency_exchange",
+      "category": "specialized",
+      "title": {
+        "en": "1. Currency Exchange (Sarf)",
+        "ur": "1. کرنسی کا تبادلہ (بیع الصرف)",
+        "ar": "١. الصرف وتبادل العملات",
+        "hi": "1. मुद्रा विनिमय (सर्फ़)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_02_gold_silver",
+      "category": "specialized",
+      "title": {
+        "en": "2. Gold & Silver Transactions",
+        "ur": "2. سونے اور چاندی کے معاملات",
+        "ar": "٢. أحكام بيع الذهب والفضة",
+        "hi": "2. सोना और चांदी के लेनदेन"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_03_agriculture",
+      "category": "specialized",
+      "title": {
+        "en": "3. Agricultural Contracts (Muzara'ah & Musaqah)",
+        "ur": "3. زرعی معاہدے (مزارعت اور مساقات)",
+        "ar": "٣. عقود المزارعة والمساقاة",
+        "hi": "3. कृषि अनुबंध (मुज़ारआ व मुसाक़ात)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_04_livestock",
+      "category": "specialized",
+      "title": {
+        "en": "4. Livestock Partnership & Dairy Contracts",
+        "ur": "4. مویشی پالن اور ڈیری کے معاہدے",
+        "ar": "٤. عقود تربية المواشي والألبان",
+        "hi": "4. पशुपालन और डेयरी अनुबंध"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_05_manufacturing",
+      "category": "specialized",
+      "title": {
+        "en": "5. Manufacturing Agreements (Istisna)",
+        "ur": "5. مینوفیکچرنگ معاہدے (استصناع)",
+        "ar": "٥. عقود التصنيع والاستصناع",
+        "hi": "5. विनिर्माण अनुबंध (इस्तिसना)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_06_construction",
+      "category": "specialized",
+      "title": {
+        "en": "6. Construction & Infrastructure Agreements",
+        "ur": "6. تعمیراتی و انفراسٹرکچر معاہدے",
+        "ar": "٦. عقود المقاولات والإنشاءات",
+        "hi": "6. निर्माण और बुनियादी ढांचा अनुबंध"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_07_rent_leasing",
+      "category": "specialized",
+      "title": {
+        "en": "7. Rent, Leasing & Maintenance Rules (Ijarah)",
+        "ur": "7. کرایہ داری اور لیزنگ کے اصول (اجارہ)",
+        "ar": "٧. الإيجار والتأجير وأحكام الصيانة",
+        "hi": "7. किराया, लीज़िंग और रखरखाव नियम (इजाराह)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_08_franchise",
+      "category": "specialized",
+      "title": {
+        "en": "8. Franchise Agreements",
+        "ur": "8. فرنچائز معاہدے",
+        "ar": "٨. عقود الامتياز التجاري (الفرنشايز)",
+        "hi": "8. फ्रेंचाइज़ी समझौते"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_09_agency_commission",
+      "category": "specialized",
+      "title": {
+        "en": "9. Agency & Commission Business (Wakalah / Simsarah / Ju'alah)",
+        "ur": "9. ایجنسی اور کمیشن کا کاروبار (وکالت، سمسرہ، جعالہ)",
+        "ar": "٩. الوكالة والسمسرة والجعالة",
+        "hi": "9. एजेंसी व कमीशन व्यवसाय (वकालह, दलाली, जुआलाह)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_10_insurance_takaful",
+      "category": "specialized",
+      "title": {
+        "en": "10. Conventional Insurance vs Takaful",
+        "ur": "10. روایتی انشورنس بمقابلہ تکافل",
+        "ar": "١٠. التأمين التجاري التقليدي والتكافل الإسلامي",
+        "hi": "10. पारंपरिक बीमा बनाम तकाफ़ुल"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_11_shares_stocks",
+      "category": "specialized",
+      "title": {
+        "en": "11. Company Shares & Stock Market Investing",
+        "ur": "11. کمپنی شیئرز اور اسٹاک مارکیٹ سرمایہ کاری",
+        "ar": "١١. الأسهم والضوابط الشرعية لسوق المال",
+        "hi": "11. कंपनी शेयर और स्टॉक मार्केट निवेश"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_12_sukuk",
+      "category": "specialized",
+      "title": {
+        "en": "12. Sukuk Basics (Asset-Backed vs Asset-Based)",
+        "ur": "12. صکوک کی بنیادی تفہیم (Asset-Backed بمقابلہ Asset-Based)",
+        "ar": "١٢. الصكوك الإسلامية وضوابطها (أيوفي ١٧)",
+        "hi": "12. सुकूक की मूल बातें (AAOIFI 17)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_13_intellectual_property",
+      "category": "specialized",
+      "title": {
+        "en": "13. Intellectual Property Rights (IIFA Res. 43)",
+        "ur": "13. حقوقِ ملکیتِ فکری (کاپی رائٹ و پیٹنٹ — مجمع الفقہ 43)",
+        "ar": "١٣. الحقوق المعنوية والملكية الفكرية (المجمع ٤٣)",
+        "hi": "13. बौद्धिक संपदा अधिकार (IIFA प्रस्ताव 43)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_14_digital_ownership",
+      "category": "specialized",
+      "title": {
+        "en": "14. Digital Ownership Rights & SaaS Licensing",
+        "ur": "14. ڈیجیٹل ملکیت اور سافٹ ویئر لائسنسنگ",
+        "ar": "١٤. الملكية الرقمية وتراخيص البرمجيات والبيانات",
+        "hi": "14. डिजिटल स्वामित्व अधिकार और SaaS लाइसेंस"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_15_cryptocurrency",
+      "category": "specialized",
+      "title": {
+        "en": "15. Cryptocurrency & Digital Assets (Disputed)",
+        "ur": "15. کرپٹو کرنسی اور ڈیجیٹل اثاثے (مختلف فیہ معاصر مسئلہ)",
+        "ar": "١٥. العملات المشفرة والأصول الرقمية (مسألة معاصرة مختلف فيها)",
+        "hi": "15. क्रिप्टोकरेंसी और डिजिटल संपत्तियाँ (विवादित समकालीन मुद्दा)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "business/books/spec_15_cryptocurrency.json"
+    },
+    {
+      "itemId": "spec_16_bankruptcy",
+      "category": "specialized",
+      "title": {
+        "en": "16. Bankruptcy & Insolvency",
+        "ur": "16. دیوالیہ پن اور افلاس کے احکام",
+        "ar": "١٦. أحكام الإفلاس وإعسار التاجر",
+        "hi": "16. दिवालियापन और शोधन अक्षमता नियम"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_17_debt_restructuring",
+      "category": "specialized",
+      "title": {
+        "en": "17. Debt Restructuring Without Riba",
+        "ur": "17. سود کے بغیر قرض کی ری اسٹرکچرنگ",
+        "ar": "١٧. جدولة الديون دون ربا",
+        "hi": "17. सूद-मुक्त ऋण पुनर्गठन"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_18_consumer_protection",
+      "category": "specialized",
+      "title": {
+        "en": "18. Consumer Protection (Hisbah & Khiyar)",
+        "ur": "18. تحفظِ صارفین (حسبہ اور خیار کے شرعی حقوق)",
+        "ar": "١٨. حماية المستهلك (نظام الحسبة والخيارات)",
+        "hi": "18. उपभोक्ता संरक्षण (हिसबा व ख़ियार अधिकार)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_19_monopoly",
+      "category": "specialized",
+      "title": {
+        "en": "19. Fair Competition & Monopoly Prevention (Ihtikar)",
+        "ur": "19. آزادانہ مسابقت اور ذخیرہ اندوزی/اجارہ داری کی ممانعت",
+        "ar": "١٩. المنافسة العادلة وتحريم الاحتكار",
+        "hi": "19. निष्पक्ष प्रतिस्पर्धा व एकाधिकार निषेध (इह्तिकार)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_20_succession",
+      "category": "specialized",
+      "title": {
+        "en": "20. Business Succession & Inheritance Transfer",
+        "ur": "20. کاروباری جانشینی اور وراثت کی منتقلی (میراث)",
+        "ar": "٢٠. تخطيط تعاقب الأعمال وانتقال التركة (الميراث)",
+        "hi": "20. व्यापार उत्तराधिकार और विरासत हस्तांतरण (मीरास)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_21_family_business",
+      "category": "specialized",
+      "title": {
+        "en": "21. Family-Owned Businesses & Governance",
+        "ur": "21. خاندانی کاروبار اور شفاف انتظام",
+        "ar": "٢١. الشركات العائلية والحوكمة الشرعية",
+        "hi": "21. पारिवारिक व्यवसाय और शासन प्रणाली"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_22_wills",
+      "category": "specialized",
+      "title": {
+        "en": "22. Business Wills (Wasiyyat Limits & Ethics)",
+        "ur": "22. کاروباری وصیت (وصیت کی شرعی حدود)",
+        "ar": "٢٢. الوصية التجارية وأحكامها الشرعية",
+        "hi": "22. व्यापारिक वसीयत (वसीयत की सीमाएं)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    },
+    {
+      "itemId": "spec_23_charity_zakat",
+      "category": "specialized",
+      "title": {
+        "en": "23. Business Charity, Zakat & Waqf Planning",
+        "ur": "23. کاروباری زکوٰۃ، صدقہ اور وقف کی منصوبہ بندی",
+        "ar": "٢٣. زكاة التجارة والصدقة والتخطيط الوقفي",
+        "hi": "23. व्यापारिक ज़कात, सदक़ा और वक़्फ़ योजना"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referenceVerificationStatus": "PENDING",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "bookAssetPath": ""
+    }
+  ]
+}

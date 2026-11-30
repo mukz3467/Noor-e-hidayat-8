@@ -98,6 +98,76 @@ class BusinessAcademyRepository(private val dao: BusinessDao) {
         }
     }
 
+    fun observeAllPageProgress(): Flow<List<BusinessPageProgressEntity>> = dao.observeAllPageProgress()
+    fun observeAllPageBookmarks(): Flow<List<BusinessPageBookmarkEntity>> = dao.observeAllPageBookmarks()
+    fun observeAllPageNotes(): Flow<List<BusinessPageNoteEntity>> = dao.observeAllPageNotes()
+
+    suspend fun recordPageRead(itemId: String, itemType: String, pageNumber: Int, totalPages: Int = 20) {
+        val safePage = pageNumber.coerceIn(1, totalPages.coerceAtLeast(1))
+        val existing = dao.getPageProgressById(itemId)
+        val mergedPages = (existing?.pagesReadSet() ?: emptySet()) + safePage
+        val highest = maxOf(existing?.highestPageReached ?: 1, safePage)
+        dao.upsertPageProgress(
+            BusinessPageProgressEntity(
+                itemId = itemId,
+                itemType = itemType,
+                lastReadPage = safePage,
+                highestPageReached = highest,
+                pagesReadCsv = mergedPages.sorted().joinToString(","),
+                totalPages = totalPages,
+                updatedAt = System.currentTimeMillis()
+            )
+        )
+        if (mergedPages.size >= totalPages) {
+            setCompleted(itemId, itemType, true)
+        }
+    }
+
+    suspend fun togglePageBookmark(
+        itemId: String,
+        itemType: String,
+        pageNumber: Int,
+        pageTitleSnapshot: String
+    ): Boolean {
+        val key = "$itemId:$pageNumber"
+        val existing = dao.getPageBookmarkByKey(key)
+        return if (existing != null) {
+            dao.deletePageBookmarkByKey(key)
+            false
+        } else {
+            dao.insertPageBookmark(
+                BusinessPageBookmarkEntity(
+                    bookmarkKey = key,
+                    itemId = itemId,
+                    itemType = itemType,
+                    pageNumber = pageNumber,
+                    pageTitleSnapshot = pageTitleSnapshot,
+                    createdAt = System.currentTimeMillis()
+                )
+            )
+            true
+        }
+    }
+
+    suspend fun savePageNote(itemId: String, itemType: String, pageNumber: Int, noteText: String) {
+        val key = "$itemId:$pageNumber"
+        val clean = noteText.trim()
+        if (clean.isEmpty()) {
+            dao.deletePageNoteByKey(key)
+        } else {
+            dao.upsertPageNote(
+                BusinessPageNoteEntity(
+                    noteKey = key,
+                    itemId = itemId,
+                    itemType = itemType,
+                    pageNumber = pageNumber,
+                    noteText = clean,
+                    updatedAt = System.currentTimeMillis()
+                )
+            )
+        }
+    }
+
     suspend fun saveStartupStep(stepNumber: Int, answerText: String, isCompleted: Boolean) {
         dao.upsertStartupProjectStep(
             BusinessStartupProjectEntity(

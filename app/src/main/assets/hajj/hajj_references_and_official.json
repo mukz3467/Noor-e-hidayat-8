@@ -1,0 +1,462 @@
+{
+  "referenceBooks": [
+    {
+      "id": "sano_encyclopaedia_hajj",
+      "category": "International Modern Reference",
+      "title": "Encyclopaedia of Hajj and Umrah (4th Edition reference / Arabic-English Compendium)",
+      "author": "Prof. Dr. Koutoub Moustapha Sano",
+      "publisherOrInstitution": "International Islamic Fiqh Academy (IIFA — OIC) / Ministry of Hajj",
+      "editionAndAccessNote": {
+        "en": "Bibliographic details verified via OIC Journal Issue 50 and IIFA publications; full internal print pagination was not directly opened offline, so terminology and conceptual scope are cited without inventing page numbers.",
+        "ur": "او آئی سی جرنل شمارہ 50 اور مجمع الفقہ الاسلامی الدولی کے حوالوں سے کتابی تفصیلات کی تصدیق کی گئی؛ چونکہ مکمل پی ڈی ایف کے اندرونی صفحات براہِ راست نہیں کھولے گئے، اس لیے فرضی صفحہ نمبر درج نہیں کیے گئے۔",
+        "ar": "تم التحقق من البيانات الببليوغرافية عبر مجلة منظمة التعاون الإسلامي العدد ٥٠ ومنشورات مجمع الفقه الإسلامي الدولي؛ ولم تُذكر أرقام صفحات طباعية غير مفتوحة مباشرة.",
+        "hi": "ओआईसी जर्नल अंक 50 और आईआईएफए प्रकाशनों से ग्रंथसूची विवरण सत्यापित किए गए हैं; बिना खोले किसी भी आंतरिक पृष्ठ संख्या का अनुमान नहीं लगाया गया है।"
+      },
+      "scholarlyRole": {
+        "en": "Terminology of Hajj and Umrah, legal definitions, contemporary pilgrimage issues, and special practical cases.",
+        "ur": "حج و عمرہ کی اصطلاحات، شرعی تعریفات، عصری مسائل اور خصوصی عملی صورتیں۔",
+        "ar": "مصطلحات الحج والعمرة والتعريفات الفقهية والنوازل المعاصرة والأحوال الخاصة.",
+        "hi": "हज व उमराह की शब्दावली, फ़िक़्ही परिभाषाएँ, समकालीन प्रश्न और विशेष व्यावहारिक परिस्थितियाँ।"
+      },
+      "url": "https://new.oic-oci.org/Lists/Journals/Attachments/21/oic_journal_issue_50_en.pdf"
+    },
+    {
+      "id": "itr_four_sunni_schools",
+      "category": "International Comparative Manual",
+      "title": "How to Perform Hajj & Umrah According to the Four Sunni Schools of Law (trans. Amjad Mahmood)",
+      "author": "Shaykh Nūr al-Dīn ʿItr (1937–2020)",
+      "publisherOrInstitution": "Contemporary Comparative Sunni Fiqh Manual",
+      "editionAndAccessNote": {
+        "en": "Verified bibliographic reference (author, English translator Amjad Mahmood, comparative 4-school scope). Specific edition page numbers omitted where print copy was not opened directly.",
+        "ur": "مصنف شیخ نور الدین عتر اور انگریزی مترجم امجد محمود کی مستند تقابلی کتاب؛ مخصوص طباعت کے صفحہ نمبر براہِ راست کھولے بغیر درج نہیں کیے گئے۔",
+        "ar": "مرجع فقهي مقارن معاصر للشيخ نور الدين عتر رحمه الله يشمل المذاهب الأربعة مع بيان الجوانب الروحية والعملية.",
+        "hi": "प्रसिद्ध विद्वान शैख़ नूरुद्दीन इत्र की तुलनात्मक फ़िक़्ह पुस्तक (अंग्रेज़ी अनुवाद: अमजद महमूद), जिसमें चारों सुन्नी मज़हबों का विवरण है।"
+      },
+      "scholarlyRole": {
+        "en": "Comparative Hanafi, Maliki, Shafi'i, and Hanbali rulings on validity, obligations, Sunnah acts, and pilgrim ease.",
+        "ur": "حنفی، مالکی، شافعی اور حنبلی مسالک کے عملی و فقہی اختلافات اور آسانی کے پہلو۔",
+        "ar": "مقارنة الأحكام العملية بين الحنفية والمالكية والشافعية والحنابلة في الأركان والواجبات والسنن.",
+        "hi": "हनफ़ी, मालिकी, शाफ़ेई और हंबली मतों में वैधता, वाजिब, सुन्नत और व्यावहारिक अंतर का अध्ययन।"
+      },
+      "url": "https://obnb.uk/p16518557-how-to-perform-hajj-umrah-according-to-the-four-sunni-schools-of-law"
+    },
+    {
+      "id": "qazi_fazl_ullah_four_schools",
+      "category": "Supplementary Comparative Reference",
+      "title": "Hajj & Umrah According to All Four Schools of Jurisprudence",
+      "author": "Qazi Fazl Ullah",
+      "publisherOrInstitution": "Hund International Publishing (2018 / 2022 editions, ~182–220 pp.)",
+      "editionAndAccessNote": {
+        "en": "Used strictly as a supplementary comparative index; all major rulings cross-checked against primary classical madhhab works and authentic Hadith.",
+        "ur": "معاون تقابلی کتاب کے طور پر استعمال؛ ہر اہم شرعی حکم کی تصدیق بنیادی کلاسیکی فقہی کتب اور صحیح احادیث سے کی گئی ہے۔",
+        "ar": "مرجع مقارن مساند، وقد جرى توثيق المسائل الرئيسة بالرجوع إلى أمهات كتب المذاهب والأحاديث الصحيحة.",
+        "hi": "पूरक तुलनात्मक संदर्भ के रूप में प्रयुक्त; सभी मुख्य नियमों का मिलान मूल शास्त्रीय फ़िक़्ह ग्रंथों और प्रामाणिक हदीस से किया गया है।"
+      },
+      "scholarlyRole": {
+        "en": "Supplementary comparative overview across the four Sunni schools of jurisprudence.",
+        "ur": "چاروں فقہی مذاہب کے تقابلی خلاصے کے لیے معاون حوالہ۔",
+        "ar": "عرض مقارن مساند لاختلافات المذاهب الأربعة.",
+        "hi": "चारों फ़िक़्ही मज़हबों के तुलनात्मक अवलोकन के लिए सहायक संदर्भ।"
+      },
+      "url": "https://books.google.com/books?id=29qfzwEACAAJ"
+    },
+    {
+      "id": "moia_guide_hajj_umrah",
+      "category": "Official Scholarly Pilgrim Guide",
+      "title": "A Guide to Hajj, Umrah and Visiting the Prophet's Mosque",
+      "author": "Supervised by Saudi Ministry of Islamic Affairs (approved by Permanent Committee & Shaykh Muhammad ibn Salih al-Uthaymin)",
+      "publisherOrInstitution": "Ministry of Islamic Affairs, Dawah and Guidance, Kingdom of Saudi Arabia",
+      "editionAndAccessNote": {
+        "en": "Reflects the Hanbali / Saudi Permanent Committee scholarly approach; clearly distinguished wherever other Sunni schools hold valid differing opinions.",
+        "ur": "یہ کتاب حنبلی / اللجنۃ الدائمۃ اور شیخ ابن عثیمین کے منہج پر مبنی ہے؛ جہاں دیگر مسالک کا معتبر اختلاف ہے اسے الگ واضح کیا گیا ہے۔",
+        "ar": "يمثل منهج اللجنة الدائمة للبحوث العلمية والإفتاء والشيخ ابن عثيمين رحمه الله؛ ولا يُقدَّم رأي مذهب واحد كإجماع حيث يوجد خلاف معتبر.",
+        "hi": "यह मार्गदर्शिका हंबली / स्थायी फ़तवा समिति और शैख़ इब्न उसैमीन की शैली पर आधारित है; जहाँ अन्य मज़हबों का मान्य मतभेद है उसे स्पष्ट दिखाया गया है।"
+      },
+      "scholarlyRole": {
+        "en": "Practical Hajj, Umrah, and Masjid an-Nabawi visitor guidance and preparation.",
+        "ur": "عملی مناسکِ حج و عمرہ اور مسجدِ نبوی کی زیارت کے آداب۔",
+        "ar": "الإرشادات العملية للحج والعمرة وآداب زيارة المسجد النبوي.",
+        "hi": "हज, उमराह और मस्जिद-ए-नबवी की ज़ियारत के व्यावहारिक निर्देश।"
+      },
+      "url": "https://ebook.moia.gov.sa/files/book/17140214410826282162.pdf"
+    },
+    {
+      "id": "al_aqeel_hajj_guide",
+      "category": "Supplementary Practical Reference",
+      "title": "Hajj and Umrah Guide",
+      "author": "Talal bin Ahmad Al-Aqeel",
+      "publisherOrInstitution": "Practical Pilgrim Guidance Publication (Alaswaf)",
+      "editionAndAccessNote": {
+        "en": "Supplementary practical reference on Meeqat, Ihram, Arafat, Muzdalifah, Mina, women's rulings, and supplications; cross-verified against classical sources.",
+        "ur": "میقات، احرام، عرفات، مزدلفہ، منیٰ، خواتین کے مسائل اور دعاؤں کے لیے معاون عملی کتاب۔",
+        "ar": "مرجع عملي مساند للمواقيت والإحرام وأيام الحج وأحكام النساء والأدعية.",
+        "hi": "मीक़ात, इहराम, अरफ़ात, मुज़दलिफ़ा, मिना, महिलाओं के नियम और दुआओं के लिए सहायक व्यावहारिक संदर्भ।"
+      },
+      "scholarlyRole": {
+        "en": "Practical day-by-day checklist and pilgrim orientation across sacred sites.",
+        "ur": "مقاماتِ مقدسہ میں روزمرہ عملی رہنمائی۔",
+        "ar": "التنظيم العملي لمناسك الأيام والمشاعر المقدسة.",
+        "hi": "पवित्र स्थलों पर दिन-प्रतिदिन की व्यावहारिक मार्गदर्शन।"
+      },
+      "url": "https://www.alaswaf.sa/assets/eng_book.pdf"
+    },
+    {
+      "id": "ibn_rushd_bidayat",
+      "category": "Classical Comparative Fiqh",
+      "title": "Bidayat al-Mujtahid wa Nihayat al-Muqtasid (Kitab al-Hajj)",
+      "author": "Ibn Rushd al-Hafid (d. 595 AH / 1198 CE)",
+      "publisherOrInstitution": "Classical Maliki & Comparative Jurisprudence Masterwork",
+      "editionAndAccessNote": {
+        "en": "Consulted for structured causes of juristic disagreement (Asbab al-Khilaf) across Meeqat, Ihram, Tawaf, Sa'i, Wuquf, Rami, Hady, and Hajj types.",
+        "ur": "فقہاء کے اختلافات کے دلائل اور اسبابِ اختلاف (میقات، احرام، طواف، سعی، وقوف، رمی، ہدی) کے لیے بنیادی کلاسیکی ماخذ۔",
+        "ar": "المرجع الكلاسيكي الأبرز في بيان أسباب الخلاف الفقهي وأدلة المذاهب في كتاب الحج.",
+        "hi": "मीक़ात, इहराम, तवाफ़, सई, वुक़ूफ़, रमी और हदी पर फ़िक़्ही मतभेदों के कारणों (असबाब अल-ख़िलाफ़) के लिए शास्त्रीय ग्रंथ।"
+      },
+      "scholarlyRole": {
+        "en": "Core analytical source explaining WHY Sunni jurists differ on pilgrimage rulings.",
+        "ur": "اس بات کی علمی وضاحت کہ ائمہ کرام کے درمیان فقہی اختلافات کن دلائل کی بنیاد پر پیدا ہوئے۔",
+        "ar": "تحليل أسباب اختلاف الفقهاء وتوجيه الأدلة في مسائل الحج والعمرة.",
+        "hi": "यह स्पष्ट करना कि सुन्नी फ़क़ीह किन प्रमाणों के आधार पर भिन्न मत रखते हैं।"
+      },
+      "url": "https://www.ihyaussunnah.co.uk/kutub/bidayat-al-mujtahid.html"
+    },
+    {
+      "id": "ibn_qudamah_mughni",
+      "category": "Classical Comparative & Hanbali Fiqh",
+      "title": "Al-Mughni (Kitab al-Hajj)",
+      "author": "Imam Muwaffaq al-Din Ibn Qudamah al-Maqdisi (d. 620 AH / 1223 CE)",
+      "publisherOrInstitution": "Classical Hanbali & Comparative Fiqh Encyclopedia",
+      "editionAndAccessNote": {
+        "en": "Primary classical reference for Hanbali rulings, detailed Ihram restrictions, Fidyah/Hady, missed rituals, and comparative debate across schools.",
+        "ur": "حنبلی فقہ، احرام کی پابندیوں، فدیہ و ہدی، فوت شدہ ارکان اور دیگر مسالک سے تقابل کا عظیم کلاسیکی موسوعہ۔",
+        "ar": "عمدة الفقه الحنبلي والمقارن في تفاصيل محظورات الإحرام والهدي والفدية وفوات المناسك.",
+        "hi": "हंबली फ़िक़्ह, इहराम निषेध, फ़िद्या, हदी, छूटे हुए अरकान और तुलनात्मक चर्चा का प्रमुख शास्त्रीय ग्रंथ।"
+      },
+      "scholarlyRole": {
+        "en": "Hanbali positions, evidence analysis, penalties, and exceptional pilgrim scenarios.",
+        "ur": "حنبلی مؤقف، دلائل، کفارات اور استثنائی صورتوں کی تفصیل۔",
+        "ar": "تفصيل المذهب الحنبلي والأدلة وأحكام الأعذار والفدية.",
+        "hi": "हंबली मत, प्रमाण, फ़िद्या और विशेष परिस्थितियों का विस्तृत अध्ययन।"
+      },
+      "url": "https://www.themuhaqiq.com/en/kitab/al-mughni-ibn-qudama/"
+    },
+    {
+      "id": "nawawi_majmu",
+      "category": "Classical Shafi'i & Comparative Fiqh",
+      "title": "Al-Majmu' Sharh al-Muhadhdhab & Minhaj al-Talibin (Kitab al-Hajj)",
+      "author": "Imam Abu Zakariyya Yahya ibn Sharaf al-Nawawi (d. 676 AH / 1277 CE)",
+      "publisherOrInstitution": "Authoritative Classical Shafi'i Jurisprudence",
+      "editionAndAccessNote": {
+        "en": "Consulted for verified Shafi'i pillars, conditions, Hadith evaluation, and comparative views; no unverified print edition page numbers are fabricated.",
+        "ur": "شافعی فقہ کے ارکان، شرائط اور احادیث کی تحقیق کے لیے مستند ماخذ؛ کوئی غیر مصدقہ صفحہ نمبر ایجاد نہیں کیا گیا۔",
+        "ar": "المعتمد في الفقه الشافعي وتخريج أحاديث الحج، مع الالتزام بعدم افتراض أرقام طبعات غير محققة.",
+        "hi": "शाफ़ेई फ़िक़्ह के स्तंभों, शर्तों और हदीस विश्लेषण का प्रामाणिक ग्रंथ; किसी अपुष्ट पृष्ठ संख्या का उल्लेख नहीं किया गया है।"
+      },
+      "scholarlyRole": {
+        "en": "Authoritative Shafi'i rulings on Tawaf purity, Sa'i, Muzdalifah, Mina nights, and penalties.",
+        "ur": "شافعی مسلک کے مستند احکام اور دلائل۔",
+        "ar": "الأحكام المعتمدة في المذهب الشافعي وأدلتها الحديثية.",
+        "hi": "तवाफ़ पाकी, सई, मुज़दलिफ़ा और मिना पर प्रामाणिक शाफ़ेई नियम।"
+      },
+      "url": "https://sunnah.com/"
+    },
+    {
+      "id": "jaziri_four_madhahib",
+      "category": "Modern-Classical Comparative Fiqh",
+      "title": "Al-Fiqh 'ala al-Madhahib al-Arba'ah (Kitab al-Hajj)",
+      "author": "Shaykh Abd al-Rahman al-Jaziri (d. 1360 AH / 1941 CE)",
+      "publisherOrInstitution": "Standard Four-School Comparative Fiqh Manual",
+      "editionAndAccessNote": {
+        "en": "Structured four-school taxonomy cross-verified against Hanafi (Al-Hidayah, Bada'i al-Sana'i, Mukhtasar al-Quduri, Al-Mabsut), Maliki (Al-Mudawwanah, Mukhtasar Khalil), Shafi'i (Minhaj, Al-Majmu'), and Hanbali (Zad al-Mustaqni', Al-Mughni, Kashshaf al-Qina') primary texts.",
+        "ur": "چاروں مسالک کا منظم تقابلی خلاصہ، جسے حنفی (الہدایہ، بدائع الصنائع، قدوری، المبسوط)، مالکی (المدونہ، مختصر خلیل)، شافعی (منہاج، المجموع) اور حنبلی (زاد المستقنع، المغنی، کشاف القناع) بنیادی متون سے ملا کر تصدیق کیا گیا ہے۔",
+        "ar": "مرجع منظم للمقارنة بين المذاهب الأربعة جرى توثيق مسائله على أمهات كتب الحنفية والمالكية والشافعية والحنابلة.",
+        "hi": "चारों मज़हबों का सुव्यवस्थित तुलनात्मक ग्रंथ, जिसे हनफ़ी, मालिकी, शाफ़ेई और हंबली के मूल शास्त्रीय ग्रंथों से सत्यापित किया गया है।"
+      },
+      "scholarlyRole": {
+        "en": "Side-by-side matrix of pillars, obligations, Sunnahs, women's rulings, and penalties across all 4 schools.",
+        "ur": "ارکان، واجبات، خواتین کے احکام اور فدیہ و دم کا چار مسالک پر مشتمل تقابلی خاکہ۔",
+        "ar": "تصنيف دقيق للأركان والواجبات وأحكام النساء والفدية عند المذاهب الأربعة.",
+        "hi": "चारों मज़हबों में स्तंभ, वाजिब, महिलाओं के नियम और फ़िद्या का तुलनात्मक ढाँचा।"
+      },
+      "url": "https://www.makteb.org/book/bidayat-al-mujtahid-wa-nihayat-al-muqtasid"
+    },
+    {
+      "id": "hanafi_maliki_primary_texts",
+      "category": "Madhhab Primary Texts",
+      "title": "Primary Madhhab Texts: Al-Hidayah, Bada'i al-Sana'i, Al-Quduri, Al-Mabsut (Hanafi) • Al-Mudawwanah & Mukhtasar Khalil (Maliki) • Zad al-Mustaqni' & Kashshaf al-Qina' (Hanbali)",
+      "author": "Al-Marghinani, Al-Kasani, Al-Quduri, Al-Sarakhsi, Imam Malik/Sahnun, Khalil ibn Ishaq, Al-Hajjawi, Al-Buhuti",
+      "publisherOrInstitution": "Classical Sunni Jurisprudence Primary Corpus",
+      "editionAndAccessNote": {
+        "en": "Authoritative intra-school reference works for verifying relied-upon (Mu'tamad) positions within each Sunni school; educational summaries do not replace personal fatwa consultation.",
+        "ur": "ہر مسلک کے معتمد (راجح) قول کی تصدیق کے لیے بنیادی متون؛ تعلیمی خلاصہ انفرادی فتویٰ کا متبادل نہیں۔",
+        "ar": "أمهات المتون المعتمدة لتحرير المعتمد في كل مذهب؛ مع التنبيه أن العرض التعليمي لا يغني عن استفتاء أهل العلم في النوازل الفردية.",
+        "hi": "प्रत्येक मज़हब के प्रमुख प्रामाणिक मूल ग्रंथ; यह शैक्षणिक सारांश व्यक्तिगत फ़तवा परामर्श का स्थान नहीं लेता।"
+      },
+      "scholarlyRole": {
+        "en": "Ensures accurate representation of each school's established internal terminology (Fard/Wajib vs Rukn/Wajib).",
+        "ur": "ہر مسلک کی دقیق اصطلاحات (فرض و واجب بمقابلہ رکن و واجب) کی درست ترجمانی۔",
+        "ar": "ضبط الاصطلاحات الدقيقة لكل مذهب مثل التمييز الحنفي بين الفرض والواجب.",
+        "hi": "प्रत्येक मज़हब की सटीक शब्दावली (जैसे हनफ़ी फ़र्ज़ व वाजिब का अंतर) सुनिश्चित करना।"
+      },
+      "url": "https://quran.com/"
+    },
+    {
+      "id": "primary_quran_portals",
+      "category": "Primary Scriptural Evidence",
+      "title": "The Holy Quran (Verbatim Bundled Uthmani Dataset • Quran.com • Tanzil.net • Corpus.quran.com)",
+      "author": "Divine Revelation — Key Hajj Passages: 2:125–129, 2:158, 2:189, 2:196–203, 3:96–97, 5:95–96, 22:26–37, 48:27",
+      "publisherOrInstitution": "Verified Offline Uthmani Text & International Verification Portals",
+      "editionAndAccessNote": {
+        "en": "Every Arabic Quran verse inside this Academy is loaded verbatim offline from assets/quran/surah_*.json without alteration.",
+        "ur": "اس اکیڈمی میں شامل ہر قرآنی آیت ایپ کے محفوظ عربی متن سے بعینہٖ بلا تبدیلی پیش کی جاتی ہے۔",
+        "ar": "تُعرض جميع الآيات القرآنية بنصها العثماني الموثق من ملفات التطبيق دون أي تعديل.",
+        "hi": "इस अकादमी की हर अरबी क़ुरआन आयत ऐप की मूल संलग्न फ़ाइलों से अक्षरशः ली गई है।"
+      },
+      "scholarlyRole": {
+        "en": "Primary scriptural foundation for every Hajj and Umrah pillar, prohibition, and supplication.",
+        "ur": "حج و عمرہ کے ہر رکن، حکم اور قرآنی دعا کی اولین دلیل۔",
+        "ar": "الدليل القرآني الأول لأركان الحج والعمرة وأحكامهما وأدعيتهما.",
+        "hi": "हज व उमराह के हर स्तंभ, नियम और क़ुरआनी दुआ का प्राथमिक आधार।"
+      },
+      "url": "https://quran.com/"
+    },
+    {
+      "id": "primary_hadith_portals",
+      "category": "Primary Prophetic Sunnah",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan Collections (Sunnah.com & Dorar.net)",
+      "author": "Imam al-Bukhari, Imam Muslim, Abu Dawud, al-Tirmidhi, al-Nasa'i, Ibn Majah",
+      "publisherOrInstitution": "Verified Primary Hadith Collections & Grading Reference",
+      "editionAndAccessNote": {
+        "en": "Only verified Hadith numbers and gradings are cited (e.g., Jabir's comprehensive Hajj Hadith in Sahih Muslim 1218; Bukhari Kitab al-Hajj). No Hadith numbers or gradings are invented.",
+        "ur": "صرف مصدقہ احادیث (مثلاً حدیثِ جابرؓ، صحیح مسلم 1218 اور صحیح بخاری کتاب الحج) کے مستند حوالے درج ہیں؛ کوئی غیر مصدقہ نمبر یا درجہ گھڑا نہیں گیا۔",
+        "ar": "تقتصر الإحالات على الأحاديث الموثقة كحديث جابر الطويل في صحيح مسلم ١٢١٨ وكتاب الحج من صحيح البخاري دون اختلاق أرقام أو درجات.",
+        "hi": "केवल प्रामाणिक हदीस संख्याएँ और दर्जे (जैसे सहीह मुस्लिम 1218 में हदीस-ए-जाबिर व बुख़ारी किताबुल-हज) उद्धृत हैं; कोई भी संख्या मनगढ़ंत नहीं है।"
+      },
+      "scholarlyRole": {
+        "en": "Primary Prophetic demonstration of how Prophet Muhammad ﷺ performed Hajj and Umrah.",
+        "ur": "نبی کریم ﷺ کے عملی حج اور عمروں کی مستند تفصیل۔",
+        "ar": "التفصيل النبوي العملي لصفة حجة النبي ﷺ وعمراته.",
+        "hi": "पैगंबर मुहम्मद ﷺ द्वारा किए गए हज व उमराह का प्रामाणिक व्यावहारिक विवरण।"
+      },
+      "url": "https://sunnah.com/"
+    }
+  ],
+  "officialGovernmentNotices": [
+    {
+      "id": "gov_moha_portal",
+      "authority": {
+        "en": "Ministry of Hajj and Umrah — Kingdom of Saudi Arabia",
+        "ur": "وزارتِ حج و عمرہ — مملکتِ سعودی عرب",
+        "ar": "وزارة الحج والعمرة — المملكة العربية السعودية",
+        "hi": "हज एवं उमराह मंत्रालय — सऊदी अरब"
+      },
+      "title": {
+        "en": "Official Ministry of Hajj & Umrah Portal & Seasonal Procedures",
+        "ur": "سعودی وزارتِ حج و عمرہ کا سرکاری پورٹل اور موسمی ضوابط",
+        "ar": "البوابة الرسمية لوزارة الحج والعمرة والإجراءات الموسمية",
+        "hi": "हज व उमराह मंत्रालय का आधिकारिक पोर्टल एवं मौसमी प्रक्रियाएँ"
+      },
+      "summary": {
+        "en": "Official source for statutory Hajj/Umrah regulations, authorized service providers, crowd safety instructions, transport arrangements, and seasonal announcements.",
+        "ur": "حج و عمرہ کے قانونی ضوابط، منظور شدہ سروس کمپنیوں، ہجوم میں حفاظت، ٹرانسپورٹ اور موسمی اعلانات کا واحد سرکاری ماخذ۔",
+        "ar": "المصدر الرسمي للأنظمة الموسمية ومقدمي الخدمات المعتمدين وإرشادات السلامة والنقل في المشاعر.",
+        "hi": "हज व उमराह नियमों, अधिकृत सेवा प्रदाताओं, भीड़ सुरक्षा, परिवहन और मौसमी घोषणाओं का आधिकारिक स्रोत।"
+      },
+      "sourceUrl": "https://haj.gov.sa/",
+      "lastVerifiedDate": "2026-11-29",
+      "applicableSeason": "Seasonal / Annual Updates (Confirm before each Hajj & Umrah trip)",
+      "scopeOrEligibilityNote": {
+        "en": "Applies to both domestic and international pilgrims; visa quotas and authorized operators vary by country of residence.",
+        "ur": "ملکی اور غیر ملکی تمام عازمین کے لیے؛ ویزا کوٹہ اور مجاز ادارے ملک کے لحاظ سے مختلف ہوتے ہیں۔",
+        "ar": "يشمل حجاج الداخل والخارج؛ وتختلف حصص التأشيرات والمسارات حسب بلد الإقامة.",
+        "hi": "घरेलू और अंतर्राष्ट्रीय दोनों यात्रियों पर लागू; वीज़ा कोटा व अधिकृत ऑपरेटर देश के अनुसार भिन्न होते हैं।"
+      },
+      "confirmationNotice": {
+        "en": "Government procedures are kept strictly separate from religious Fiqh. Always verify current permits, vaccines, and transport rules directly on haj.gov.sa before travel.",
+        "ur": "سرکاری ضوابط شرعی فقہ سے الگ ہیں۔ سفر سے پہلے تازہ ترین پرمٹ، ویکسین اور ٹرانسپورٹ قواعد براہِ راست haj.gov.sa پر تصدیق کریں۔",
+        "ar": "الأنظمة الحكومية منفصلة تماماً عن الأحكام الفقهية الدائمة. يُرجى التحقق المباشر من haj.gov.sa قبل السفر.",
+        "hi": "सरकारी नियम स्थायी धार्मिक फ़िक़्ह से अलग हैं। यात्रा से पहले नवीनतम परमिट, टीकाकरण व परिवहन नियम सीधे haj.gov.sa पर सत्यापित करें।"
+      }
+    },
+    {
+      "id": "gov_moha_awareness_center",
+      "authority": {
+        "en": "Saudi Ministry of Hajj & Umrah — Awareness Center",
+        "ur": "سعودی وزارتِ حج و عمرہ — آگاہی مرکز",
+        "ar": "مركز التوعية — وزارة الحج والعمرة",
+        "hi": "सऊदी हज व उमराह मंत्रालय — जागरूकता केंद्र"
+      },
+      "title": {
+        "en": "Official Multilingual Pilgrim Awareness Guides Hub",
+        "ur": "عازمین کے لیے کثیر لسانی سرکاری آگاہی گائیڈز",
+        "ar": "أدلة التوعية الرسمية للحاج والمعتمر بعدة لغات",
+        "hi": "तीर्थयात्रियों के लिए आधिकारिक बहुभाषी जागरूकता मार्गदर्शिकाएँ"
+      },
+      "summary": {
+        "en": "Central hub of official downloadable guides covering Hajj, Umrah, Ihram, Meeqat, Mina, Muzdalifah, Arafat, Jamarat, Makkah, Madinah, and pilgrim health & safety.",
+        "ur": "حج، عمرہ، احرام، میقات، منیٰ، مزدلفہ، عرفات، جمرات، مکہ، مدینہ اور صحت و سلامتی سے متعلق سرکاری گائیڈز کا مرکز۔",
+        "ar": "المرجع الرسمي للأدلة الإرشادية حول الحج والعمرة والإحرام والمشاعر ومكة والمدينة وسلامة الضيوف.",
+        "hi": "हज, उमराह, इहराम, मीक़ात, मिना, मुज़दलिफ़ा, अरफ़ात, जमरह, मक्का, मदीना और स्वास्थ्य-सुरक्षा पर आधिकारिक गाइड केंद्र।"
+      },
+      "sourceUrl": "https://haj.gov.sa/en/Awareness-Center/Awareness-Guides",
+      "lastVerifiedDate": "2026-11-29",
+      "applicableSeason": "Current & Upcoming Hajj / Umrah Seasons",
+      "scopeOrEligibilityNote": {
+        "en": "Public educational awareness downloads available in multiple languages for all travelers.",
+        "ur": "تمام عازمین کے لیے متعدد زبانوں میں مفت سرکاری آگاہی گائیڈز۔",
+        "ar": "أدلة توعوية متاحة مجاناً بعدة لغات لجميع الزوار والمعتمرين والحجاج.",
+        "hi": "सभी यात्रियों के लिए कई भाषाओं में निःशुल्क आधिकारिक जागरूकता गाइड उपलब्ध।"
+      },
+      "confirmationNotice": {
+        "en": "Check the Awareness Center for the latest seasonal editions and crowd-flow safety updates.",
+        "ur": "تازہ ترین موسمی ایڈیشن اور حفاظتی ہدایات کے لیے سرکاری آگاہی مرکز دیکھیں۔",
+        "ar": "يُنصح بالاطلاع على أحدث طبعات مركز التوعية قبل كل موسم.",
+        "hi": "नवीनतम मौसमी संस्करणों और भीड़-प्रबंधन सुरक्षा निर्देशों के लिए जागरूकता केंद्र देखें।"
+      }
+    },
+    {
+      "id": "gov_official_hajj_guide_pdf",
+      "authority": {
+        "en": "Saudi Ministry of Hajj & Umrah",
+        "ur": "سعودی وزارتِ حج و عمرہ",
+        "ar": "وزارة الحج والعمرة السعودية",
+        "hi": "सऊदी हज व उमराह मंत्रालय"
+      },
+      "title": {
+        "en": "Official Hajj Guide (English PDF)",
+        "ur": "سرکاری حج گائیڈ (انگریزی پی ڈی ایف)",
+        "ar": "دليل الحج الرسمي (ملف PDF)",
+        "hi": "आधिकारिक हज गाइड (अंग्रेज़ी PDF)"
+      },
+      "summary": {
+        "en": "Official operational and ritual overview PDF covering Mina camps, Arafat movement, Muzdalifah transit, Jamarat scheduling, and safety guidelines.",
+        "ur": "منیٰ کیمپس، عرفات و مزدلفہ منتقلی، جمرات کے اوقات اور حفاظتی ضوابط پر مشتمل سرکاری پی ڈی ایف۔",
+        "ar": "دليل إرشادي رسمي يشمل التنظيم الميداني في منى وعرفات ومزدلفة والجمرات وإرشادات السلامة.",
+        "hi": "मिना शिविर, अरफ़ात, मुज़दलिफ़ा आवागमन, जमरह समय-सारणी और सुरक्षा निर्देशों पर आधिकारिक PDF गाइड।"
+      },
+      "sourceUrl": "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/Awareness-Guides/HAJJ-GUIDE/en-hajj-guide.pdf",
+      "lastVerifiedDate": "2026-11-29",
+      "applicableSeason": "Annual Hajj Season (verify updated PDF release prior to departure)",
+      "scopeOrEligibilityNote": {
+        "en": "Operational timetables (such as Jamarat grouping schedules) are updated per Hajj season by Saudi authorities.",
+        "ur": "جمرات کے گروپ اوقات اور ٹرانسپورٹ شیڈول ہر حج سیزن میں اپ ڈیٹ کیے جاتے ہیں۔",
+        "ar": "تتجدد جداول التفويج للجمرات وخطط النقل في كل موسم حج.",
+        "hi": "जमरह समूह समय और परिवहन अनुसूचियाँ हर हज सीज़न में सऊदी अधिकारियों द्वारा अद्यतन की जाती हैं।"
+      },
+      "confirmationNotice": {
+        "en": "Confirm current season PDF directly via haj.gov.sa before departure.",
+        "ur": "روانگی سے پہلے تازہ ترین پی ڈی ایف haj.gov.sa سے تصدیق کریں۔",
+        "ar": "تأكد من أحدث نسخة للدليل عبر haj.gov.sa قبل السفر.",
+        "hi": "प्रस्थान से पहले haj.gov.sa पर नवीनतम PDF संस्करण की पुष्टि करें।"
+      }
+    },
+    {
+      "id": "gov_official_ihram_guide_pdf",
+      "authority": {
+        "en": "Saudi Ministry of Hajj & Umrah",
+        "ur": "سعودی وزارتِ حج و عمرہ",
+        "ar": "وزارة الحج والعمرة السعودية",
+        "hi": "सऊदी हज व उमराह मंत्रालय"
+      },
+      "title": {
+        "en": "Official Ihram Guide (English PDF)",
+        "ur": "سرکاری احرام گائیڈ (انگریزی پی ڈی ایف)",
+        "ar": "دليل الإحرام الرسمي (ملف PDF)",
+        "hi": "आधिकारिक इहराम गाइड (अंग्रेज़ी PDF)"
+      },
+      "summary": {
+        "en": "Official awareness pamphlet detailing Meeqat facilities, airport arrival guidance, Ihram preparation, and permitted comfort items.",
+        "ur": "میقات کی سہولیات، ہوائی اڈے کی آمد اور احرام کی عملی تیاری پر مشتمل سرکاری رہنما کتابچہ۔",
+        "ar": "دليل رسمي يوضح خدمات المواقيت وإرشادات القادمين جواً والاستعداد للإحرام.",
+        "hi": "मीक़ात सुविधाओं, हवाई यात्रा आगमन और इहराम की व्यावहारिक तैयारी पर आधिकारिक गाइड।"
+      },
+      "sourceUrl": "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/Awareness-Guides/Ihram-Guide/English/en-ihram-guide.pdf",
+      "lastVerifiedDate": "2026-11-29",
+      "applicableSeason": "Year-round Umrah & Seasonal Hajj",
+      "scopeOrEligibilityNote": {
+        "en": "Airport Miqat facilities and airline announcements vary by carrier and arrival terminal (Jeddah / Madinah).",
+        "ur": "ہوائی جہاز میں میقات کا اعلان اور ایئرپورٹ کی سہولیات ایئرلائن اور ٹرمینل (جدہ/مدینہ) کے مطابق مختلف ہو سکتی ہیں۔",
+        "ar": "تختلف إعلانات الميقات في الطائرات والخدمات الأرضية بحسب شركة الطيران ومطار الوصول.",
+        "hi": "विमान में मीक़ात की घोषणा और हवाई अड्डा सुविधाएँ एयरलाइन व टर्मिनल (जेद्दा/मदीना) के अनुसार भिन्न हो सकती हैं।"
+      },
+      "confirmationNotice": {
+        "en": "Verify airline Miqat timing and current Saudi airport transit procedures before flying.",
+        "ur": "پرواز سے پہلے ایئرلائن سے میقات کا وقت اور موجودہ ایئرپورٹ ضوابط معلوم کریں۔",
+        "ar": "تحقق من توقيت الميقات مع شركة الطيران وإجراءات المطارات الحالية قبل السفر.",
+        "hi": "उड़ान से पहले अपनी एयरलाइन से मीक़ात का समय और वर्तमान एयरपोर्ट प्रक्रियाएँ सत्यापित करें।"
+      }
+    },
+    {
+      "id": "gov_official_umrah_guide_pdf",
+      "authority": {
+        "en": "Saudi Ministry of Hajj & Umrah",
+        "ur": "سعودی وزارتِ حج و عمرہ",
+        "ar": "وزارة الحج والعمرة السعودية",
+        "hi": "सऊदी हज व उमराह मंत्रालय"
+      },
+      "title": {
+        "en": "Official Umrah Guide (English PDF)",
+        "ur": "سرکاری عمرہ گائیڈ (انگریزی پی ڈی ایف)",
+        "ar": "دليل العمرة الرسمي (ملف PDF)",
+        "hi": "आधिकारिक उमराह गाइड (अंग्रेज़ी PDF)"
+      },
+      "summary": {
+        "en": "Official Ministry of Hajj & Umrah guide covering Masjid al-Haram entry gates, Mataf access, wheelchair/electric cart services, Zamzam stations, and Rawdah booking etiquette.",
+        "ur": "مسجدِ حرام کے دروازے، مطاف تک رسائی، وہیل چیئر/الیکٹرک کارٹ سہولیات، زمزم اسٹیشنز اور روضۂ رسول ﷺ کی بکنگ کے سرکاری ضوابط۔",
+        "ar": "دليل رسمي يوضح بوابات المسجد الحرام وخدمات العربات الكهربائية ومواقع زمزم وضوابط زيارة الروضة الشريفة.",
+        "hi": "मस्जिद अल-हरम के द्वार, मताफ़ प्रवेश, व्हीलचेयर/इलेक्ट्रिक कार्ट, ज़मज़म और रौज़ा बुकिंग पर आधिकारिक गाइड।"
+      },
+      "sourceUrl": "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/Awareness-Guides/Umrah-Guide/English/EN-Umrah-Guide.pdf",
+      "lastVerifiedDate": "2026-11-29",
+      "applicableSeason": "Year-round Umrah Season (Ramadan & Peak Season rules may differ)",
+      "scopeOrEligibilityNote": {
+        "en": "Mataf ground-floor access and Rawdah Al-Sharifah permit slots change during Ramadan and peak periods.",
+        "ur": "رمضان اور رش کے دنوں میں صحنِ مطاف اور ریاض الجنہ کے پرمٹ کے اوقات تبدیل ہو سکتے ہیں۔",
+        "ar": "تتغير ضوابط الدخول لصحن المطاف وحجز الروضة الشريفة خلال شهر رمضان ومواسم الذروة.",
+        "hi": "रमज़ान और भीड़ के मौसम में मताफ़ भूतल प्रवेश और रौज़ा-ए-शरीफ़ा परमिट स्लॉट बदल सकते हैं।"
+      },
+      "confirmationNotice": {
+        "en": "Check official Nusuk & Ministry updates for live Haram access and permit rules.",
+        "ur": "حرمین کے تازہ ترین اوقات اور پرمٹ قوانین کے لیے نسک اور وزارتِ حج کی ویب سائٹ دیکھیں۔",
+        "ar": "راجع تحديثات نسك ووزارة الحج لضوابط الدخول والتصاريح الحية.",
+        "hi": "लाइव हरम प्रवेश और परमिट नियमों के लिए आधिकारिक नुसुक व मंत्रालय अपडेट देखें।"
+      }
+    },
+    {
+      "id": "gov_nusuk_hajj_and_main",
+      "authority": {
+        "en": "Nusuk & Nusuk Hajj — Official Saudi Digital Platform",
+        "ur": "نسک اور نسک حج — سرکاری سعودی ڈیجیٹل پلیٹ فارم",
+        "ar": "منصة نسك ونسك حج — البوابة الرقمية السعودية الرسمية",
+        "hi": "नुसुक एवं नुसुक हज — आधिकारिक सऊदी डिजिटल प्लेटफ़ॉर्म"
+      },
+      "title": {
+        "en": "Nusuk Hajj Guidelines & Official Digital Permits (hajj.nusuk.sa & nusuk.sa)",
+        "ur": "نسک حج ہدایات اور سرکاری ڈیجیٹل پرمٹس (hajj.nusuk.sa / nusuk.sa)",
+        "ar": "إرشادات نسك حج والتصاريح الرقمية الرسمية (hajj.nusuk.sa / nusuk.sa)",
+        "hi": "नुसुक हज दिशानिर्देश और आधिकारिक डिजिटल परमिट (hajj.nusuk.sa / nusuk.sa)"
+      },
+      "summary": {
+        "en": "Official Saudi portal for direct international Hajj registration (serviced countries), Umrah e-visas, Rawdah Al-Sharifah appointment permits, Nusuk card, and official health/travel checklists.",
+        "ur": "بین الاقوامی حج رجسٹریشن (متعلقہ ممالک کے لیے)، عمرہ ای ویزا، ریاض الجنہ کا پرمٹ، نسک کارڈ اور سرکاری سفری و طبی ہدایات کا آفیشل پورٹل۔",
+        "ar": "البوابة الرسمية للتسجيل في الحج للدول المشمولة، وتأشيرات العمرة، وحجز الروضة الشريفة، وبطاقة نسك، والاشتراطات الصحية.",
+        "hi": "अंतर्राष्ट्रीय हज पंजीकरण (पात्र देशों के लिए), उमराह ई-वीज़ा, रौज़ा परमिट, नुसुक कार्ड और स्वास्थ्य-यात्रा दिशानिर्देशों का आधिकारिक पोर्टल।"
+      },
+      "sourceUrl": "https://hajj.nusuk.sa/nusuk/guidelines",
+      "lastVerifiedDate": "2026-11-29",
+      "applicableSeason": "Current Hajj & Umrah Digital Services",
+      "scopeOrEligibilityNote": {
+        "en": "Nusuk Hajj direct-booking eligibility depends on your country of residence/citizenship; other countries process Hajj via official national Hajj missions. Rawdah permits require the official Nusuk app.",
+        "ur": "نسک حج براہِ راست بکنگ کی اہلیت آپ کے ملکِ رہائش پر منحصر ہے؛ دیگر ممالک سرکاری حج مشن کے ذریعے حج کرواتے ہیں۔ ریاض الجنہ کے لیے نسک ایپ کا پرمٹ درکار ہوتا ہے۔",
+        "ar": "تعتمد أهلية الحجز المباشر عبر نسك حج على بلد الإقامة، بينما تُنظم دول أخرى الحج عبر بعثاتها الرسمية.",
+        "hi": "नुसुक हज सीधी बुकिंग की पात्रता आपके निवास देश पर निर्भर करती है; अन्य देश आधिकारिक हज मिशनों के माध्यम से प्रक्रिया करते हैं।"
+      },
+      "confirmationNotice": {
+        "en": "Always verify live eligibility, visa rules, Nusuk card requirements, and vaccination mandates at https://hajj.nusuk.sa/nusuk/guidelines and https://www.nusuk.sa/.",
+        "ur": "تازہ ترین اہلیت، ویزا قوانین، نسک کارڈ اور ویکسین شرائط کی تصدیق ہمیشہ https://hajj.nusuk.sa/nusuk/guidelines اور https://www.nusuk.sa/ پر کریں۔",
+        "ar": "تحقق دائماً من الأهلية الحالية والتأشيرات وبطاقة نسك والاشتراطات الصحية عبر hajj.nusuk.sa و nusuk.sa.",
+        "hi": "वर्तमान पात्रता, वीज़ा नियम, नुसुक कार्ड और टीकाकरण शर्तें सदैव https://hajj.nusuk.sa/nusuk/guidelines तथा https://www.nusuk.sa/ पर सत्यापित करें।"
+      }
+    }
+  ]
+}

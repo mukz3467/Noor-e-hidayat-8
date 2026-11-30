@@ -1,0 +1,582 @@
+{
+  "articleId": "seerah_04_early_mission_makkah",
+  "estimatedPages": 14,
+  "readingTimeMinutes": 24,
+  "methodologyNote": {
+    "en": "This chapter builds upon primary Quranic passages (Surah ash-Shu'ara 26:214, Surah al-Hijr 15:94, Surah al-Masad 111:1-5) and Tier-1 Sahih Hadith (Sahih al-Bukhari 3612, 3854, 3855, 4770; Sahih Muslim 208), integrated with classical Seerah chronicles in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. Historical debates—such as who after Khadijah (RA) was strictly the very first male convert—are presented accurately without exaggeration.",
+    "ur": "یہ باب بنیادی قرآنی آیات (سورۃ الشعراء 26:214، سورۃ الحجر 15:94، سورۃ المسد 111:1-5) اور صحیح بخاری و مسلم کی درجہ اول احادیث (بخاری 3612، 3854، 3855، 4770؛ مسلم 208) کو سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کے مستند تاریخی بیانات کے ساتھ یکجا کرتا ہے۔ اولین ایمان لانے والوں کی ترتیب سے متعلق علمی آراء کو دیانت داری سے واضح کیا گیا ہے۔",
+    "ar": "يبني هذا الفصل سرده على الآيات القرآنية التأسيسية (الشعراء 26:214، الحجر 15:94، المسد 111:1-5) وأحاديث الصحيحين (البخاري 3612، 3854، 3855، 4770؛ مسلم 208) مع روايات سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، ويعرض الفروق التاريخية في ترتيب أوائل المسلمين بأمانة علمية.",
+    "hi": "यह अध्याय मूल कुरआनी आयतों (सूरह अश-शुअरा 26:214, अल-हिज्र 15:94, अल-मसद 111:1-5) और प्रथम-श्रेणी सहीह हदीसों (सहीह अल-बुख़ारी 3612, 3854, 3855, 4770; सहीह मुस्लिम 208) को सीरत इब्न हिशाम, अल-बिदायह वन-निहायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम के साथ प्रस्तुत करता है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Power, Idolatry & Economic Interests in Makkah",
+        "ur": "1. تاریخی پس منظر: مکہ میں بت پرستی، قبائلی اقتدار اور معاشی مفادات",
+        "ar": "1. الخلفية التاريخية: الوثنية والسلطة القبلية والمصالح الاقتصادية في مكة",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: मक्का में मूर्तिपूजा, क़बायली सत्ता और आर्थिक स्वार्थ"
+      },
+      "paragraphs": {
+        "en": [
+          "The Quraysh oligarchy of Makkah did not oppose Islam merely out of theological conservatism; their social prestige, inter-tribal alliances, and lucrative pilgrimage commerce were tightly woven around the idols housed in and around the Ka'bah. A message proclaiming the radical oneness of God (tawhid), accountability after death, and human equality before Allah directly threatened the hierarchy of clan aristocrats who dominated both the sanctuary and Makkah's vulnerable enslaved and poor classes.",
+          "Consequently, when Allah commanded Muhammad ﷺ to invite humanity to pure monotheism, wisdom dictated a phased strategy: three years of quiet, personal invitation building a resilient moral core, followed by open public proclamation that challenged polytheism directly."
+        ],
+        "ur": [
+          "مکہ کے سردارانِ قریش نے اسلام کی مخالفت محض مذہبی جمود کی وجہ سے نہیں کی؛ ان کا سماجی اقتدار، قبائلی برتری اور حج سے وابستہ تجارتی مفادات کعبہ کے گرد رکھے بتوں سے جڑے ہوئے تھے۔ توحیدِ خالص، آخرت میں جوابدہی اور اللہ کے سامنے انسانی مساوات کا پیغام اس قبائلی اشرافیہ کے تسلط کے لیے براہِ راست چیلنج تھا جو غلاموں اور کمزور طبقات پر حاکم تھی۔",
+          "اسی لیے حکمتِ الٰہی کا تقاضا تھا کہ دعوت مرحلہ وار ہو: ابتدائی تین سال خاموش اور انفرادی تبلیغ کے ذریعے ایک مضبوط اخلاقی جماعت تیار کی گئی، اور پھر اعلانیہ دعوت کے ذریعے شرک کے نظام کو للکارا گیا۔"
+        ],
+        "ar": [
+          "لم تعارض قريش الإسلام بدافع عقائدي فحسب، بل كانت زعامتها ومصالحها التجارية المرتبطة بموسم الحج متشابكة مع منظومة الأصنام حول الكعبة. فجاءت دعوة التوحيد والمساواة والبعث لتهدد امتيازات الملأ واستعباد المستضعفين.",
+          "ولذلك اقتضت الحكمة النبوية التدرج: ثلاث سنوات من الدعوة الفردية السرية لبناء نواة صلبة، تلتها مرحلة الجهر العام بالدعوة."
+        ],
+        "hi": [
+          "मक्का के क़ुरैश अभिजात वर्ग ने इस्लाम का विरोध केवल धार्मिक रूढ़िवादिता के कारण नहीं किया; उनकी सामाजिक प्रतिष्ठा और तीर्थ-व्यापार काबा की मूर्तियों से जुड़ा था। एकेश्वरवाद, परलोक में उत्तरदायित्व और मानव समानता के संदेश ने उस वर्चस्व को सीधी चुनौती दी।",
+          "अतः विवेकपूर्ण क्रम अपनाया गया: पहले तीन वर्षों तक व्यक्तिगत और शांत दावत द्वारा एक सुदृढ़ नैतिक केंद्र निर्मित किया गया, और उसके बाद सार्वजनिक उद्घोषणा की गई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Phases of the Makkan call: secret invitation and open proclamation",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Preceding Context: From Surah al-Muddaththir to the First Circle of Believers",
+        "ur": "2. پیشگی حالات: سورۃ المدثر سے اولین مومنین کے حلقے تک",
+        "ar": "2. السياق الممهد: من سورة المدثر إلى السابقين الأولين",
+        "hi": "2. पूर्ववर्ती संदर्भ: सूरह अल-मुद्दस्सिर से प्रथम विश्वासियों के समूह तक"
+      },
+      "paragraphs": {
+        "en": [
+          "Immediately after the command 'Arise and warn' (Surah al-Muddaththir 74:1-2), the Prophet ﷺ quietly invited the people who knew his character best. His wife Khadijah (RA) had already embraced the truth on the very night of revelation. Within days, his freedman and close household companion Zayd ibn Harithah (RA), his young cousin Ali ibn Abi Talib (RA), and his lifelong friend Abu Bakr as-Siddiq (RA) accepted Islam without hesitation.",
+          "Abu Bakr (RA), a beloved and honorable merchant, quietly brought several of Makkah's most upright young men to the Prophet ﷺ—including Uthman ibn Affan, az-Zubayr ibn al-Awwam, Abd ar-Rahman ibn Awf, Sa'd ibn Abi Waqqas, and Talhah ibn Ubaydullah (RA). Alongside them entered vulnerable enslaved and freed believers such as Bilal ibn Rabah, Ammar ibn Yasir and his parents Yasir and Sumayyah, Suhayb ar-Rumi, and Khabbab ibn al-Aratt (RA)—forming an astonishingly diverse fellowship united solely by faith."
+        ],
+        "ur": [
+          "سورۃ المدثر (74:1-2) کے حکم 'اٹھیے اور خبردار کیجیے' کے فوراً بعد نبی اکرم ﷺ نے خاموشی سے ان قریبی افراد کو دعوت دی جو آپ کے کردار کو سب سے بہتر جانتے تھے۔ حضرت خدیجہؓ نزولِ وحی کی رات ہی ایمان لا چکی تھیں؛ ان کے بعد حضرت زید بن حارثہؓ، کمسن چچازاد حضرت علیؓ اور قریبی دوست حضرت ابو بکر صدیقؓ نے بلا تامل اسلام قبول کیا۔",
+          "حضرت ابو بکرؓ کی کوششوں سے حضرت عثمان بن عفان، زبیر بن عوام، عبد الرحمن بن عوف، سعد بن ابی وقاص اور طلحہ بن عبید اللہؓ جیسے معزز نوجوان ایمان لائے، جبکہ کمزور اور غلام طبقے سے حضرت بلالؓ، یاسر و سمیہ و عمارؓ، صہیب رومیؓ اور خباب بن ارتؓ بھی اس قافلۂ ایمان میں شامل ہو گئے۔"
+        ],
+        "ar": [
+          "عقب نزول سورة المدثر (74:1-2) بدأ النبي ﷺ بدعوة أقرب الناس إليه معرفةً بصدقه: فآمنت خديجة رضي الله عنها، ثم زيد بن حارثة وعلي بن أبي طالب وصديقه أبو بكر الصديق رضي الله عنهم دون تردد.",
+          "وعلى يد أبي بكر أسلم نخبة من خيار شباب مكة كعثمان بن عفان والزبير بن العوام وعبد الرحمن بن عوف وسعد بن أبي وقاص وطلحة بن عبيد الله، كما أسلم مستضعفون كبلال بن رباح وآل ياسر وصهيب وخباب رضي الله عنهم."
+        ],
+        "hi": [
+          "सूरह अल-मुद्दस्सिर (74:1-2) के आदेश के तुरंत बाद पैग़ंबर ﷺ ने उन निकटस्थ लोगों को शांत निमंत्रण दिया जो आपके चरित्र को सबसे अच्छी तरह जानते थे। ख़दीजा (रज़ि.) पहले ही विश्वास ला चुकी थीं; उनके बाद ज़ैद इब्न हारिसा, अली इब्न अबी तालिब और अबू बक्र अस-सिद्दीक़ (रज़ि.) ने बिना हिचक इस्लाम स्वीकार किया।",
+          "अबू बक्र (रज़ि.) के माध्यम से उस्मान, ज़ुबैर, अब्दुर रहमान इब्न औफ़, सअद और तल्हा (रज़ि.) जैसे प्रतिष्ठित युवक आए, वहीं बिलाल, यासिर, सुमैया, अम्मार और ख़ब्बाब (रज़ि.) जैसे निर्बल और दास वर्ग के लोग भी समान भाव से इस समुदाय में जुड़े।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Names and backgrounds of the earliest converts (as-Sabiqun al-Awwalun)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Chronological Account: Dar al-Arqam, Mount Safa & the Fire of Makkan Persecution",
+        "ur": "3. ترتیب وار تفصیل: دارِ ارقم، کوہِ صفا کی پکار اور مکی مظالم کا آغاز",
+        "ar": "3. السرد التاريخي: دار الأرقم ونداء الصفا واشتداد اضطهاد قريش",
+        "hi": "3. कालानुक्रमिक विवरण: दार अल-अरक़म, सफ़ा पहाड़ी की पुकार और मक्का का उत्पीड़न"
+      },
+      "paragraphs": {
+        "en": [
+          "During the quiet formative period, the Prophet ﷺ gathered the believers discreetly for Quran instruction, prayer, and moral education at Dar al-Arqam—the home of the young Companion al-Arqam ibn Abi al-Arqam (RA) situated near Mount Safa—protecting the fragile community from premature confrontation.",
+          "After three years, Allah revealed Surah ash-Shu'ara (26:214)—'And warn your closest kindred'—followed by Surah al-Hijr (15:94)—'Then declare openly what you are commanded and turn away from the polytheists.' As narrated in Sahih al-Bukhari (4770), the Prophet ﷺ ascended Mount Safa and called out the clans of Quraysh by name. When they assembled, he asked: 'If I informed you that horsemen were in the valley ready to raid you, would you believe me?' They answered unanimously, 'Yes! We have never experienced anything from you except truthfulness!' He then proclaimed: 'Indeed, I am a warner to you before a severe punishment.' His hostile uncle Abu Lahab erupted in anger, shouting, 'Perish you for the rest of the day! Did you gather us for this?'—whereupon Surah al-Masad (111:1-5) was revealed.",
+          "Open proclamation unleashed a fierce campaign of ridicule, economic pressure, and physical torture. Unprotected converts suffered terribly: Bilal ibn Rabah (RA) was dragged onto scorching midday sand by Umayyah ibn Khalaf with a heavy boulder pinned on his chest while repeating 'Ahad, Ahad' (One, One) until Abu Bakr (RA) purchased and freed him. Yasir and his wife Sumayyah (RA) were tortured until Sumayyah was murdered by Abu Jahl—becoming the first martyr in Islam—while the Prophet ﷺ passed by unable yet to fight back and comforted them: 'Patience, O family of Yasir! Your appointed place is Paradise.'",
+          "The Prophet ﷺ himself was not spared: Uqbah ibn Abi Mu'ayt dumped the heavy entrails of a slaughtered camel onto his back while he prostrated at the Ka'bah until his young daughter Fatimah (RA) wept and removed them (Sahih al-Bukhari 3854), and on another occasion Uqbah tried to strangle him with his cloak until Abu Bakr (RA) rushed forward crying, 'Would you kill a man merely for saying My Lord is Allah?' (Sahih al-Bukhari 3856). Yet when tortured Companions like Khabbab ibn al-Aratt (RA) pleaded for relief (Sahih al-Bukhari 3612), the Prophet ﷺ forbade armed retaliation in Makkah and assured them that Allah would perfect this cause until a traveler could ride safely from San'a to Hadramawt fearing none except Allah."
+        ],
+        "ur": [
+          "ابتدائی خفیہ مرحلے میں نبی اکرم ﷺ نے کوہِ صفا کے قریب نوجوان صحابی ارقم بن ابی الارقمؓ کے گھر (دارِ ارقم) کو تعلیمِ قرآن، نماز اور اخلاقی تربیت کا مرکز بنایا تاکہ نوزائیدہ جماعت قبل از وقت تصادم سے محفوظ رہے۔",
+          "تین برس بعد سورۃ الشعراء (26:214) 'اور اپنے قریبی رشتہ داروں کو ڈرائیے' اور سورۃ الحجر (15:94) 'پس جو حکم آپ کو دیا گیا ہے اسے کھل کر بیان کر دیجیے' نازل ہوئیں۔ صحیح بخاری (4770) کے مطابق آپ ﷺ نے کوہِ صفا پر چڑھ کر قریش کے تمام قبائل کو پکارا اور فرمایا: 'اگر میں تمہیں خبر دوں کہ اس وادی کے پیچھے ایک لشکر تم پر حملہ کرنے کو ہے تو کیا تم میری تصدیق کرو گے؟' سب نے یک زبان کہا: 'ہاں، ہم نے آپ سے ہمیشہ سچ ہی سنا ہے!' آپ ﷺ نے فرمایا: 'تو میں تمہیں ایک سخت عذاب سے پہلے ڈرانے والا ہوں۔' اس پر چچا ابو لہب بھڑک اٹھا اور بدکلامی کی، جس کے جواب میں سورۃ المسد (111:1-5) نازل ہوئی۔",
+          "اعلانیہ دعوت سے استہزاء، بائیکاٹ اور جسمانی تشدد کا طوفان کھڑا ہو گیا۔ حضرت بلالؓ کو امیہ بن خلف تپتی ریت پر لٹا کر سینے پر بھاری چٹان رکھ دیتا مگر وہ 'احد، احد' پکارتے رہے، یہاں تک کہ حضرت ابو بکرؓ نے انہیں خرید کر آزاد کر دیا۔ حضرت یاسر اور ان کی اہلیہ سمیہؓ پر وحشیانہ تشدد کیا گیا اور ابو جہل نے حضرت سمیہؓ کو شہید کر کے اسلام کی پہلی شہیدہ بنا دیا؛ نبی اکرم ﷺ گزرتے ہوئے انہیں تسلی دیتے: 'اے آلِ یاسر! صبر کرو، تمہارا ٹھکانا جنت ہے۔'",
+          "خود نبی اکرم ﷺ بھی محفوظ نہ رہے: کعبہ میں سجدے کے دوران عقبہ بن ابی معیط نے اونٹ کی اوجھڑی آپ کی پشت مبارک پر رکھ دی جسے کمسن حضرت فاطمہؓ نے روتے ہوئے ہٹایا (بخاری 3854)، اور ایک بار عقبہ نے چادر سے گلا گھونٹنے کی کوشش کی تو حضرت ابو بکرؓ نے چھڑاتے ہوئے کہا: 'کیا تم ایک انسان کو صرف اس لیے قتل کرتے ہو کہ وہ کہتا ہے میرا رب اللہ ہے؟' (بخاری 3856)۔ جب حضرت خباب بن ارتؓ نے تشدد سے تنگ آ کر دعا کی درخواست کی (بخاری 3612) تو آپ ﷺ نے صبر کی تلقین فرمائی اور بشارت دی کہ اللہ اس دین کو کامل فرمائے گا یہاں تک کہ ایک سوار صنعاء سے حضرموت تک بے خوف سفر کرے گا۔"
+        ],
+        "ar": [
+          "خلال المرحلة السرية اتخذ النبي ﷺ دار الأرقم بن أبي الأرقم قرب الصفا مدرسةً هادئة لتعليم القرآن وتزكية النفوس بعيداً عن الصدام المبكر.",
+          "وبعد ثلاث سنوات نزل الأمر الإلهي في سورة الشعراء (26:214) ثم سورة الحجر (15:94)، فصعد النبي ﷺ الصفا كما في صحيح البخاري (4770) ونادى بطون قريش وشهدوا جميعاً بصدقه، ثم أنذرهم عذاب الله، فثار أبو لهب غاضباً فأنزل الله سورة المسد (111:1-5).",
+          "فاندلعت موجة قاسية من السخرية والتعذيب؛ فعُذّب بلال بن رباح على رمضاء مكة وهو يردد «أحد أحد» حتى اشتراه أبو بكر وأعتقه، وعُذّب آل ياسر واستشهدت سمية رضي الله عنها على يد أبي جهل فكانت أول شهيدة في الإسلام، وكان النبي ﷺ يمر بهم ويقول: «صبراً آل ياسر فإن موعدكم الجنة».",
+          "ولم يسلم النبي ﷺ نفسه من الأذى، فقد ألقى عقبة بن أبي معيط سلى الجزور على ظهره وهو ساجد حتى أزالته فاطمة رضي الله عنها (البخاري 3854)، وخنقه عقبة مرة فدافع عنه أبو بكر قائلاً: «أتقتلون رجلاً أن يقول ربي الله؟» (البخاري 3856). وحين شكا خباب بن الأرت شدة البلاء (البخاري 3612) أمرهم بالصبر وبشّرهم بتمام هذا الأمر وأمان الجزيرة."
+        ],
+        "hi": [
+          "प्रारंभिक शांत अवधि में पैग़ंबर ﷺ ने सफ़ा पहाड़ी के पास युवा सहाबी अरक़म इब्न अबी अल-अरक़म के घर (दार अल-अरक़म) में विश्वासियों को कुरआन की शिक्षा और नैतिक प्रशिक्षण दिया।",
+          "तीन वर्षों के बाद सूरह अश-शुअरा (26:214) और सूरह अल-हिज्र (15:94) के आदेश पर आपने सफ़ा पहाड़ी पर चढ़कर क़ुरैश के सभी कुलों को पुकारा (सहीह अल-बुख़ारी 4770)। सभी ने एक स्वर में आपकी सत्यनिष्ठा की गवाही दी, किंतु जैसे ही आपने एकेश्वरवाद और उत्तरदायित्व की चेतावनी दी, अबू लहब क्रोधित हो उठा और सूरह अल-मसद (111:1-5) अवतरित हुई।",
+          "खुले प्रचार से उत्पीड़न की लहर फूट पड़ी। बिलाल (रज़ि.) को तपती रेत पर भारी पत्थर रखकर यातना दी गई पर वे 'अहद, अहद' कहते रहे, जब तक अबू बक्र (रज़ि.) ने उन्हें मुक्त न कराया। यासिर और सुमैया (रज़ि.) को भीषण यातना दी गई और सुमैया इस्लाम की प्रथम शहीद बनीं।",
+          "स्वयं पैग़ंबर ﷺ पर भी काबा में सज्दे के समय ऊँट की अंतड़ियाँ डाली गईं (बुख़ारी 3854) और गला घोंटने का प्रयास हुआ जिसे अबू बक्र (रज़ि.) ने रोका (बुख़ारी 3856)। ख़ब्बाब (रज़ि.) की पीड़ा पर (बुख़ारी 3612) आपने धैर्य का उपदेश दिया और भविष्य में पूर्ण शांति व विजय की शुभ सूचना दी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4770 (Mount Safa), Hadith 3854 & 3856 (persecution at Ka'bah), Hadith 3612 (Khabbab ibn al-Aratt)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4770"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Dar al-Arqam, torture of Bilal (RA), and martyrdom of Sumayyah (RA)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Heroes of Steadfastness & Leaders of Opposition",
+        "ur": "4. استقامت کے پیکر اور مخالفت کے سرکردہ افراد",
+        "ar": "4. رموز الثبات وقادة المعارضة في مكة",
+        "hi": "4. दृढ़ता के नायक और विरोध के प्रमुख नेता"
+      },
+      "paragraphs": {
+        "en": [
+          "On the side of faith stood a remarkable coalition cutting across Makkah's rigid class divisions: noble merchants like Abu Bakr and Uthman (RA), youth like Ali, al-Arqam, and Mus'ab ibn Umayr (RA), courageous women like Khadijah, Sumayyah, and the young Fatimah (RA), and enslaved or foreign believers like Bilal (from Abyssinia), Suhayb (raised in Byzantine lands), and Khabbab (RA). Later in this early period, the conversions of the Prophet's ﷺ brave uncle Hamzah ibn Abd al-Muttalib (RA) and the resolute Umar ibn al-Khattab (RA) brought immense moral strength to the beleaguered believers.",
+          "Opposing them stood chief architects of persecution—Abu Jahl (Amr ibn Hisham), Abu Lahab and his wife Umm Jamil, Umayyah ibn Khalaf, al-Walid ibn al-Mughirah, and Uqbah ibn Abi Mu'ayt—while Abu Talib, though not embracing Islam himself, steadfastly shielded his nephew through Banu Hashim's clan protection."
+        ],
+        "ur": [
+          "اہلِ ایمان میں مکہ کے طبقاتی نظام کو توڑنے والا بے مثال اتحاد تھا: حضرت ابو بکر و عثمانؓ جیسے معزز تاجر، حضرت علی و ارقم و مصعب بن عمیرؓ جیسے نوجوان، حضرت خدیجہ و سمیہ و فاطمہؓ جیسی باہمت خواتین، اور حضرت بلال حبشی، صہیب رومی اور خبابؓ جیسے غلام و غیر مقامی افراد۔ اس دور کے بعد حضرت حمزہؓ اور حضرت عمر بن خطابؓ کے قبولِ اسلام نے مسلمانوں کو عظیم حوصلہ بخشا۔",
+          "مخالفین میں ابو جہل، ابو لہب اور اس کی بیوی ام جمیل، امیہ بن خلف، ولید بن مغیرہ اور عقبہ بن ابی معیط پیش پیش تھے، جبکہ ابو طالب نے بنو ہاشم کی قبائلی حمایت سے اپنے بھتیجے کی حفاظت جاری رکھی۔"
+        ],
+        "ar": [
+          "تشكّل صف الإيمان من طيف متلاحم كسر الطبقية المكية: من وجهاء كأبي بكر وعثمان، وشباب كعلي والأرقم ومصعب، ونساء صامدات كخديجة وسمية وفاطمة، ومستضعفين كبلال وصهيب وخباب، ثم تعزز الصف لاحقاً بإسلام حمزة بن عبد المطلب وعمر بن الخطاب رضي الله عنهم.",
+          "وفي المقابل تزعم الأذى أبو جهل وأبو لهب وأمية بن خلف والوليد بن المغيرة وعقبة بن أبي معيط، بينما ظل أبو طالب يدافع عن النبي ﷺ بحماية بني هاشم."
+        ],
+        "hi": [
+          "विश्वासियों के पक्ष में मक्का की वर्ग-व्यवस्था को तोड़ने वाला अनूठा संगम था—अबू बक्र और उस्मान जैसे सम्मानित व्यापारी, अली, अरक़म व मुसअब जैसे युवक, ख़दीजा, सुमैया व फ़ातिमा जैसी साहसी स्त्रियाँ, तथा बिलाल, सुहैब और ख़ब्बाब जैसे दास एवं प्रवासी विश्वासी। आगे चलकर हम्ज़ा और उमर (रज़ि.) के इस्लाम स्वीकार करने से समुदाय को महान बल मिला।",
+          "विरोध का नेतृत्व अबू जहल, अबू लहब, उमय्या इब्न ख़लफ़ और उक़बा इब्न अबी मुऐत ने किया, जबकि अबू तालिब ने बनू हाशिम के संरक्षण से भतीजे की रक्षा की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Profiles of the early Makkan believers and the conversions of Hamzah and Umar (RA)",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Geographic Context: Mount Safa, Dar al-Arqam & the Courtyard of al-Masjid al-Haram",
+        "ur": "5. جغرافیائی تناظر: کوہِ صفا، دارِ ارقم اور مسجدِ حرام کا صحن",
+        "ar": "5. السياق الجغرافي: جبل الصفا ودار الأرقم وفناء المسجد الحرام",
+        "hi": "5. भौगोलिक संदर्भ: सफ़ा पहाड़ी, दार अल-अरक़म और मस्जिद-अल-हरम का प्रांगण"
+      },
+      "paragraphs": {
+        "en": [
+          "The early Makkan drama unfolded within a compact sacred radius around the Ka'bah. Mount Safa, immediately southeast of the Ka'bah, served as Makkah's natural public speaker's mound from which urgent warnings echoed across the valley. Tucked unobtrusively on Safa's slope sat Dar al-Arqam, strategically ideal because al-Arqam was young and from Banu Makhzum—meaning Quraysh spies did not suspect his home as the quiet academy of Islam.",
+          "Meanwhile, the open courtyard of the Ka'bah and the sun-baked stony plains outside Makkah (al-Batha') witnessed both heroic public prayer and brutal torture—turning Makkah's very sands into witnesses of unbreakable faith."
+        ],
+        "ur": [
+          "ابتدائی مکی دور کے واقعات کعبہ مشرفہ کے گرد مختصر جغرافیائی دائرے میں رونما ہوئے۔ کوہِ صفا مکہ کا قدرتی عوامی منبر تھا جہاں سے اہم اعلان پوری وادی میں سنائی دیتا۔ اسی کی ڈھلوان پر دارِ ارقم واقع تھا جو حکمتِ عملی کے اعتبار سے نہایت موزوں تھا کیونکہ حضرت ارقمؓ کم عمر اور بنو مخزوم سے تھے چنانچہ قریش کو ان کے گھر پر شبہ نہ ہوتا۔",
+          "دوسری طرف کعبہ کا کھلا صحن اور مکہ کی تپتی سنگلاخ وادیاں (بطحاء) نماز کی استقامت اور تشدد پر صبر دونوں کی گواہ بنیں۔"
+        ],
+        "ar": [
+          "دارت أحداث الدعوة المبكرة في نطاق مكاني قريب من الكعبة؛ فكان جبل الصفا منبر النداء العام في مكة، وعلى سفحه وقعت دار الأرقم التي اختيرت بحكمة لصغر سن صاحبها وانتمائه لبني مخزوم بعيداً عن شبهات قريش.",
+          "أما فناء الكعبة وبطحاء مكة الحارة فشهدتا ثبات النبي ﷺ في صلاته وصبر المستضعفين تحت التعذيب."
+        ],
+        "hi": [
+          "प्रारंभिक मक्का काल की घटनाएँ काबा के आसपास के छोटे भौगोलिक क्षेत्र में घटित हुईं। सफ़ा पहाड़ी मक्का का पारंपरिक सार्वजनिक उद्घोषणा स्थल था, और उसकी ढलान पर स्थित दार अल-अरक़म शांत शिक्षा-केंद्र के लिए रणनीतिक रूप से अत्यंत उपयुक्त था।",
+          "काबा का प्रांगण और मक्का की तपती पथरीली भूमि (बतहा) अडिग प्रार्थना और भीषण यातना के सामने धैर्य दोनों की साक्षी बनी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Strategic choice of Dar al-Arqam on Mount Safa and early Makkan sites",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Primary Quranic Evidence: Calling Kin, Open Proclamation & Steadfastness",
+        "ur": "6. قرآنی دلائل: قریبی رشتہ داروں کو انذار، اعلانیہ تبلیغ اور استقامت",
+        "ar": "6. الأدلة القرآنية: إنذار العشيرة والصدع بالدعوة والثبات",
+        "hi": "6. प्रमुख कुरआनी प्रमाण: परिजनों को चेतावनी, खुली घोषणा और दृढ़ता"
+      },
+      "paragraphs": {
+        "en": [
+          "Three Quranic milestones chart this entire stage: Surah ash-Shu'ara (26:214) commanding 'And warn your closest kindred,' Surah al-Hijr (15:94) ordering 'Then declare openly what you are commanded and turn away from the polytheists,' and Surah al-Masad (111:1-5) addressing the defiant hostility of Abu Lahab and his wife. Equally, Surah al-Ankabut (29:2-3) explained the spiritual meaning of persecution—'Do the people think they will be left to say We believe and they will not be tested?'—fortifying early Muslims against despair."
+        ],
+        "ur": [
+          "تین قرآنی آیات اس پورے مرحلے کی سمت متعین کرتی ہیں: سورۃ الشعراء (26:214) میں قریبی رشتہ داروں کو ڈرانے کا حکم، سورۃ الحجر (15:94) میں اعلانیہ تبلیغ کا امر، اور سورۃ المسد (111:1-5) میں ابو لہب کی عداوت کا جواب۔ نیز سورۃ العنکبوت (29:2-3) نے آزمائشوں کی حکمت واضح کر کے اہلِ ایمان کے حوصلے بلند کیے۔"
+        ],
+        "ar": [
+          "ترسم ثلاث محطات قرآنية معالم هذه المرحلة: إنذار العشيرة الأقربين (الشعراء 26:214)، والصدع بالأمر (الحجر 15:94)، والرد على عداء أبي لهب (المسد 111:1-5)، إلى جانب تثبيت سورة العنكبوت (29:2-3) للمؤمنين في الابتلاء."
+        ],
+        "hi": [
+          "तीन कुरआनी आदेश इस संपूर्ण चरण को दिशा देते हैं: परिजनों को चेतावनी (सूरह अश-शुअरा 26:214), खुले प्रचार का आदेश (सूरह अल-हिज्र 15:94), और अबू लहब के विरोध का उत्तर (सूरह अल-मसद 111:1-5), साथ ही सूरह अल-अंकबूत (29:2-3) ने परीक्षाओं में धैर्य का मर्म समझाया।"
+        ]
+      },
+      "arabicQuote": "فَاصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ",
+      "quoteTranslation": {
+        "en": "Then declare openly what you are commanded and turn away from the polytheists. (Surah al-Hijr 15:94)",
+        "ur": "پس جو حکم آپ کو دیا گیا ہے اسے کھل کر بیان کر دیجیے اور مشرکین سے اعراض کیجیے۔ (سورۃ الحجر 15:94)",
+        "ar": "القرآن الكريم — سورة الحجر، الآية 94: الأمر بالصدع بالدعوة علانية.",
+        "hi": "अतः तुम्हें जो आदेश दिया गया है उसे खुलकर घोषित करो और बहुदेववादियों से विमुख हो जाओ। (सूरह अल-हिज्र 15:94)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Hijr 15:94, Surah ash-Shu'ara 26:214, Surah al-Masad 111:1-5",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/15/94"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Mount Safa, Persecution at the Ka'bah & Khabbab's Counsel",
+        "ur": "7. صحیح احادیث کے دلائل: کوہِ صفا، حرم میں ایذاء رسانی اور حضرت خبابؓ کو نصیحت",
+        "ar": "7. الأدلة من الصحيحين: موقف الصفا وأذى الحرم وتثبيت خباب بن الأرت",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: सफ़ा पहाड़ी, काबा में उत्पीड़न और ख़ब्बाब को धैर्य का उपदेश"
+      },
+      "paragraphs": {
+        "en": [
+          "Sahih al-Bukhari (4770) and Sahih Muslim (208) preserve the historic Mount Safa address in complete detail, proving that even the Prophet's ﷺ own kin could not rely on lineage without faith and righteous action ('O Fatimah daughter of Muhammad, ask me what you will of my wealth, for I cannot avail you anything before Allah'). Sahih al-Bukhari (3854, 3856) documents the direct physical assaults upon the Prophet ﷺ at the Ka'bah, while Sahih al-Bukhari (3612) preserves Khabbab's plea and the Prophet's ﷺ calm long-term vision that truth prevails through patient endurance rather than haste."
+        ],
+        "ur": [
+          "صحیح بخاری (4770) اور صحیح مسلم (208) میں کوہِ صفا کا تاریخی خطاب مکمل محفوظ ہے جس میں آپ ﷺ نے نسب کے بجائے ایمان و عمل کو نجات کا معیار قرار دیا۔ صحیح بخاری (3854، 3856) میں حرم میں آپ ﷺ پر جسمانی حملوں کی تفصیل اور صحیح بخاری (3612) میں حضرت خبابؓ کو صبر و بشارت کی تلقین محفوظ ہے۔"
+        ],
+        "ar": [
+          "يوثق البخاري (4770) ومسلم (208) خطبة الصفا وتأكيده ﷺ أن النسب لا يغني عن العمل، كما يروي البخاري (3854 و3856) الاعتداء البدني على النبي ﷺ في الحرم، ويروي البخاري (3612) توجيهه لخباب بالصبر وعدم الاستعجال."
+        ],
+        "hi": [
+          "सहीह अल-बुख़ारी (4770) और सहीह मुस्लिम (208) में सफ़ा पहाड़ी के ऐतिहासिक संबोधन का विवरण सुरक्षित है। सहीह अल-बुख़ारी (3854, 3856) काबा में पैग़ंबर ﷺ पर हुए शारीरिक आक्रमणों को तथा हदीस 3612 ख़ब्बाब (रज़ि.) को दिए गए धैर्य व भावी विजय के आश्वासन को प्रमाणित करती है।"
+        ]
+      },
+      "arabicQuote": "وَاللَّهِ لَيُتِمَّنَّ هَذَا الْأَمْرُ حَتَّى يَسِيرَ الرَّاكِبُ مِنْ صَنْعَاءَ إِلَى حَضْرَمَوْتَ لَا يَخَافُ إِلَّا اللَّهَ وَالذِّئْبَ عَلَى غَنَمِهِ، وَلَكِنَّكُمْ تَسْتَعْجِلُونَ",
+      "quoteTranslation": {
+        "en": "By Allah, this matter will surely be perfected until a rider travels from San'a to Hadramawt fearing none except Allah and the wolf for his sheep—but you are being hasty! (Sahih al-Bukhari 3612)",
+        "ur": "اللہ کی قسم! یہ دین ضرور مکمل ہو کر رہے گا یہاں تک کہ ایک سوار صنعاء سے حضرموت تک سفر کرے گا اور اللہ کے سوا کسی کا خوف نہ ہوگا (یا بکریوں پر بھیڑیے کا)، لیکن تم جلدی مچا رہے ہو! (صحیح بخاری 3612)",
+        "ar": "صحيح البخاري (3612) — بشارة النبي ﷺ لخباب بن الأرت في أشد أيام الاضطهاد المكي.",
+        "hi": "अल्लाह की क़सम, यह धर्म अवश्य पूर्ण होगा यहाँ तक कि एक सवार सनआ से हज़रमौत तक बिना किसी भय के यात्रा करेगा—केवल अल्लाह के डर के सिवा—किंतु तुम शीघ्रता कर रहे हो! (सहीह अल-बुख़ारी 3612)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3612, 3854, 3856, and 4770",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3612"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 208 (Warning his closest kin at Mount Safa)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:208"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Why Armed Retaliation Was Prohibited in Makkah",
+        "ur": "8. علماء کی تشریحات: مکہ میں مسلح جوابی کارروائی سے ممانعت کی حکمت",
+        "ar": "8. شروح العلماء: الحكمة من كف الأيدي عن القتال في العهد المكي",
+        "hi": "8. विद्वानों की व्याख्याएँ: मक्का काल में सशस्त्र प्रतिशोध पर रोक का विवेक"
+      },
+      "paragraphs": {
+        "en": [
+          "Ibn al-Qayyim in Zad al-Ma'ad and Ibn Kathir in Al-Bidaya wa al-Nihaya analyzed the deep wisdom behind Allah's command 'Restrain your hands and establish prayer' (Surah an-Nisa 4:77) throughout the thirteen Makkan years. Had the small, scattered Muslim minority retaliated violently inside Makkah's clans, inter-family blood feuds would have wiped out the young community and distorted Islam's universal message into a local tribal vendetta. Patient moral endurance instead won admiration from onlookers across Quraysh—eventually winning over figures like Hamzah and Umar (RA)."
+        ],
+        "ur": [
+          "علامہ ابن قیمؒ (زاد المعاد) اور امام ابن کثیرؒ (البدایہ والنہایہ) نے پورے تیرہ سالہ مکی دور میں 'اپنے ہاتھ روکے رکھو اور نماز قائم کرو' (سورۃ النساء 4:77) کی عظیم حکمت بیان فرمائی۔ اگر مکہ میں مٹھی بھر مسلمان مسلح تصادم کرتے تو قبائلی خانہ جنگی نوزائیدہ جماعت کو مٹا دیتی اور دعوتِ توحید قبائلی لڑائی بن کر رہ جاتی۔ اس کے برعکس صبر اور اخلاقی استقامت نے قریش کے غیر جانبدار دلوں کو جیتا اور حضرت حمزہ و عمرؓ جیسی شخصیات اسلام میں داخل ہوئیں۔"
+        ],
+        "ar": [
+          "حلّل ابن القيم في زاد المعاد وابن كثير في البداية والنهاية حكمة الأمر القرآني «كفوا أيديكم وأقيموا الصلاة» طوال العهد المكي؛ إذ لو لجأت الأقلية المسلمة للقتال داخل مكة لتحولت الدعوة إلى ثأر قبلي واستؤصلت نواتها، بينما أثمر الصبر الثابت تعاطف العقلاء وإسلام رجال كحمزة وعمر رضي الله عنهما."
+        ],
+        "hi": [
+          "इब्न अल-क़य्यिम और इब्न कसीर ने पूरे मक्का काल में सशस्त्र प्रतिशोध से रोके जाने का गहरा विवेक स्पष्ट किया: यदि अल्पसंख्यक विश्वासियों ने हिंसा का सहारा लिया होता तो क़बायली रक्तपात नवजात समुदाय को समाप्त कर देता, जबकि अडिग धैर्य ने हम्ज़ा और उमर (रज़ि.) जैसे साहसी हृदयों को जीत लिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Phased wisdom of Makkan patience before Madinan self-defense",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Source Verification Across Hadith and Classical Seerah",
+        "ur": "9. احادیث اور کتبِ سیرت میں مصادر کی توثیق",
+        "ar": "9. توثيق المصادر بين الصحيحين وكتب السيرة",
+        "hi": "9. हदीस और शास्त्रीय सीरत में स्रोत सत्यापन"
+      },
+      "paragraphs": {
+        "en": [
+          "Mount Safa (Bukhari 4770; Muslim 208), assaults at the Ka'bah (Bukhari 3854, 3856), and Khabbab's conversation (Bukhari 3612) stand on Tier-1 Sahih authority. The quiet gatherings at Dar al-Arqam, Abu Bakr's manumission of Bilal and other enslaved Muslims, the suffering and martyrdom of the family of Yasir, and the detailed conversion stories of Hamzah and Umar (RA) are preserved across Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "کوہِ صفا (بخاری 4770، مسلم 208)، حرم میں ایذاء رسانی (بخاری 3854، 3856) اور حضرت خبابؓ کی روایت (بخاری 3612) درجہ اول صحیح احادیث ہیں، جبکہ دارِ ارقم، حضرت بلالؓ کی آزادی، آلِ یاسرؓ کی قربانیاں اور حضرت حمزہ و عمرؓ کے قبولِ اسلام کے تفصیلی واقعات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تثبت وقائع الصفا والأذى في الحرم وحديث خباب في الصحيحين، بينما تحفظ سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم تفاصيل دار الأرقم وعتق بلال واستشهاد سمية وإسلام حمزة وعمر رضي الله عنهم."
+        ],
+        "hi": [
+          "सफ़ा पहाड़ी (बुख़ारी 4770, मुस्लिम 208), काबा में उत्पीड़न (बुख़ारी 3854, 3856) और ख़ब्बाब का संवाद (बुख़ारी 3612) प्रथम-श्रेणी प्रमाण हैं, जबकि दार अल-अरक़म, बिलाल की मुक्ति और सुमैया की शहादत सीरत इब्न हिशाम, अल-बिदायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में सुरक्षित हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3612, 3854, 3856, and 4770",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3854"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Differences Explained Transparently",
+        "ur": "10. تاریخی اختلافات کی دیانت دارانہ وضاحت",
+        "ar": "10. الاختلافات التاريخية وبيانها بأمانة",
+        "hi": "10. ऐतिहासिक मतभेदों का निष्पक्ष स्पष्टीकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars reconciled the famous discussion regarding who was the very first to accept Islam after Khadijah (RA) with elegant harmony: Imam Abu Hanifah and Ibn Kathir noted that each category had a pioneer—Khadijah (RA) was first among women and overall, Abu Bakr (RA) first among free adult men, Ali (RA) first among youths/boys, and Zayd ibn Harithah (RA) first among freedmen. Likewise, while the conversion of Umar ibn al-Khattab (RA) is universally established in year 5–6 of Prophethood (including authentic reports in Bukhari 3863–3865 of his fearless public worship), historians note variations in the exact chain of the popular dramatic narration involving his sister Fatimah's scroll of Surah Ta-Ha."
+        ],
+        "ur": [
+          "حضرت خدیجہؓ کے بعد سب سے پہلے ایمان لانے والے کی ترتیب پر علماء نے نہایت خوبصورت تطبیق دی: امام ابو حنیفہؒ اور امام ابن کثیرؒ کے مطابق ہر طبقے میں الگ اولیت تھی—مجموعی طور پر اور خواتین میں حضرت خدیجہؓ، آزاد مردوں میں حضرت ابو بکرؓ، بچوں میں حضرت علیؓ، اور آزاد کردہ غلاموں میں حضرت زید بن حارثہؓ۔ اسی طرح حضرت عمرؓ کا قبولِ اسلام اور ان کے بعد مسلمانوں کی جرات بخاری (3863-3865) میں ثابت ہے، جبکہ ان کی بہن فاطمہؓ اور سورۃ طہٰ والے مشہور تفصیلی قصے کی مختلف اسانید پر محدثین نے علمی تبصرہ کیا ہے۔"
+        ],
+        "ar": [
+          "جمع العلماء كأبي حنيفة وابن كثير بين الروايات في أول من أسلم بأجمل توفيق: خديجة أولاً مطلقاً ومن النساء، وأبو بكر أول الرجال الأحرار، وعلي أول الصبيان، وزيد أول الموالي. كما تثبت شجاعة إسلام عمر رضي الله عنه في البخاري (3863-3865) مع تفاوت أسانيد القصة التفصيلية لصحيفة سورة طه."
+        ],
+        "hi": [
+          "ख़दीजा (रज़ि.) के बाद प्रथम विश्वासी के क्रम पर इमाम अबू हनीफ़ा और इब्न कसीर ने सुंदर सामंजस्य प्रस्तुत किया: स्त्रियों व समग्र में ख़दीजा, स्वतंत्र पुरुषों में अबू बक्र, बालकों में अली और मुक्त दासों में ज़ैद (रज़ि.) प्रथम थे। उमर (रज़ि.) के इस्लाम स्वीकार करने का प्रभाव बुख़ारी (3863-3865) में प्रमाणित है, जबकि सूरह ताहा वाली विस्तृत कथा की शृंखलाओं पर विद्वानों ने सूक्ष्म टिप्पणियाँ दर्ज की हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3863–3865 (Conversion and public courage of Umar ibn al-Khattab RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3863"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences: Forging an Unbreakable Generation of Leaders",
+        "ur": "11. تاریخی نتائج: ناقابلِ شکست قیادت کی تیاری",
+        "ar": "11. الآثار التاريخية: صياغة جيل قيادي لا ينكسر",
+        "hi": "11. ऐतिहासिक परिणाम: अडिग नेतृत्व की पीढ़ी का निर्माण"
+      },
+      "paragraphs": {
+        "en": [
+          "The crucible of Dar al-Arqam and Makkan persecution forged the core leadership of Islamic history. The ten promised Paradise, the future Rightly Guided Caliphs, the first mu'adhdhin of Islam (Bilal RA), and the foremost teachers of the Quran all graduated from this small, persecuted Makkan circle—proving that depth of conviction matters infinitely more than initial numbers."
+        ],
+        "ur": [
+          "دارِ ارقم کی تربیت اور مکہ کی آزمائشوں نے اسلامی تاریخ کی مرکزی قیادت تیار کی۔ عشرہ مبشرہ، خلفائے راشدین، اسلام کے اولین مؤذن حضرت بلالؓ اور قرآن کے بڑے معلمین اسی مختصر مگر مضبوط مکی حلقے سے نکلے—جس نے ثابت کر دیا کہ تعداد سے زیادہ عقیدے کی گہرائی اور کردار کی پختگی فیصلہ کن ہوتی ہے۔"
+        ],
+        "ar": [
+          "صنعت مدرسة دار الأرقم ومحن مكة قيادات التاريخ الإسلامي: الخلفاء الراشدين والعشرة المبشرين وأول مؤذن في الإسلام بلال رضي الله عنه، مثبتةً أن عمق الإيمان والتربية يغلب كثرة العدد."
+        ],
+        "hi": [
+          "दार अल-अरक़म के प्रशिक्षण और मक्का की परीक्षाओं ने इस्लामी इतिहास का प्रमुख नेतृत्व गढ़ा—राशिदून ख़लीफ़ा, प्रथम मुअज़्ज़िन बिलाल (रज़ि.) और कुरआन के प्रमुख शिक्षक इसी छोटे किंतु दृढ़ समूह से निकले।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Role of Dar al-Arqam in shaping the pioneering generation of Companions",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons: Strategic Wisdom, Human Equality & Patient Courage",
+        "ur": "12. دائمی اسباق: حکمتِ عملی، انسانی مساوات اور صابرانہ استقامت",
+        "ar": "12. الدروس الخالدة: الحكمة المرحلية والمساواة والصبر الجميل",
+        "hi": "12. शाश्वत शिक्षाएँ: रणनीतिक विवेक, मानव समानता और धैर्यपूर्ण साहस"
+      },
+      "paragraphs": {
+        "en": [
+          "First, meaningful reform requires structured spiritual education (like Dar al-Arqam) before public contention. Second, Islam dismantled class and racial hierarchy from day one—placing noble Abu Bakr beside enslaved Bilal in equal brotherhood. Third, the Prophet's ﷺ reply to Khabbab teaches believers never to succumb to impatience or cynicism when good causes face hardship."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ پائیدار اصلاح کے لیے عوامی کشمکش سے پہلے منظم روحانی تربیت (دارِ ارقم جیسی) ضروری ہے۔ دوسرا سبق یہ کہ اسلام نے پہلے ہی دن طبقاتی و نسلی امتیاز مٹا کر ابو بکر و بلالؓ کو برابر بھائی بنایا۔ تیسرا سبق حضرت خبابؓ والی حدیث سے ملتا ہے کہ حق کے راستے میں جلد بازی اور مایوسی کے بجائے طویل صبر اختیار کیا جائے۔"
+        ],
+        "ar": [
+          "أول الدروس ضرورة البناء التربوي المتين قبل الصدام؛ وثانيها تحطيم الطبقية والعنصرية منذ اليوم الأول؛ وثالثها الثقة بوعد الله وعدم الاستعجال في طريق الإصلاح."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि सार्थक सुधार के लिए पहले सुदृढ़ नैतिक निर्माण आवश्यक है। दूसरी शिक्षा यह कि इस्लाम ने पहले दिन से वर्ग और नस्लीय भेदभाव समाप्त कर अबू बक्र और बिलाल को समान भाई बनाया। तीसरी शिक्षा कठिनाइयों में उतावलेपन के बजाय दीर्घ धैर्य है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3612 (Patient confidence in Allah's promise)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3612"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Practical Application Today: Ethical Da'wah, Equal Community & Resilience",
+        "ur": "13. آج کے دور میں عملی تطبیق: حکمت بھری دعوت، مساوی معاشرہ اور ثابت قدمی",
+        "ar": "13. التطبيق العملي اليوم: الدعوة بالحكمة وبناء مجتمع المساواة",
+        "hi": "13. आज के जीवन में व्यावहारिक अनुप्रयोग: विवेकपूर्ण संवाद, समतामूलक समाज और दृढ़ता"
+      },
+      "paragraphs": {
+        "en": [
+          "Today, honoring the early Makkan legacy means building welcoming mosques and study circles where every person—regardless of ethnicity, income, or social rank—sits as an equal sibling in faith, investing wealth like Abu Bakr (RA) to liberate the oppressed from debt or exploitation, and presenting truth with courage, clarity, and dignified non-violent patience."
+        ],
+        "ur": [
+          "آج مکی دور کی میراث زندہ کرنے کا تقاضا ہے کہ ہماری مساجد اور تعلیمی حلقوں میں نسل، دولت یا سماجی رتبے کے بغیر ہر شخص کو برابر عزت ملے، حضرت ابو بکرؓ کی طرح مال مظلوموں کو قرض اور استحصال سے آزاد کرانے میں خرچ ہو، اور حق کی بات حکمت و صبر سے پہنچائی جائے۔"
+        ],
+        "ar": [
+          "يقتضي إحياء هذا الإرث اليوم بناء مساجد وحلقات علم تحتضن الجميع بمساواة دون تمييز طبقي أو عرقي، وبذل المال في فك كرب المستضعفين، وحمل الرسالة بثبات وحكمة ورفق."
+        ],
+        "hi": [
+          "आज इस विरासत को जीने का अर्थ है ऐसे समावेशी अध्ययन-केंद्र और समुदाय बनाना जहाँ जाति, भाषा या आर्थिक स्तर के बिना प्रत्येक व्यक्ति को समान सम्मान मिले, तथा अबू बक्र (रज़ि.) की भाँति धन का उपयोग असहायों को शोषण से मुक्त कराने में हो।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Hijr 15:94 (Courageous, dignified proclamation of truth)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/15/94"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. Verified References & Further Reading",
+        "ur": "14. مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "14. المراجع الموثقة ومصادر التوسع",
+        "hi": "14. प्रमाणित संदर्भ एवं अतिरिक्त पठन"
+      },
+      "paragraphs": {
+        "en": [
+          "Inspect the primary scriptural and Sahih records online via Quran.com (26:214, 15:94, 111:1-5) and Sunnah.com (Sahih al-Bukhari 3612, 3854, 3856, 3863, 4770; Sahih Muslim 208), and explore extended classical biography through the verified links below."
+        ],
+        "ur": [
+          "بنیادی قرآنی آیات اور صحیح احادیث کا مطالعہ Quran.com اور Sunnah.com پر کریں اور مزید تاریخی تفصیلات کے لیے ذیل میں درج مستند کتبِ سیرت سے رجوع کریں۔"
+        ],
+        "ar": [
+          "تُراجع النصوص الأولية مباشرة عبر Quran.com وSunnah.com، والمصادر التاريخية الكلاسيكية عبر السجلات الموثقة أدناه."
+        ],
+        "hi": [
+          "प्राथमिक कुरआनी आयतें और हदीसें सीधे Quran.com और Sunnah.com पर देखी जा सकती हैं, तथा विस्तृत अध्ययन के लिए नीचे दिए गए प्रमाणित स्रोत देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3612, 3854, 3856, 3863, and 4770",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4770"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Secret call, Dar al-Arqam, and Makkan persecution",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah ash-Shu'ara 26:214 & Surah al-Hijr 15:94",
+      "author": "Divine Revelation",
+      "referenceDetail": "Transition from private call to public proclamation",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/15/94"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Book of Virtues & Tafsir",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 3612, 3854, 3856, 3863, and 4770",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:4770"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Book of Faith",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadith 208 (Mount Safa warning to Quraysh)",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:208"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham (d. 218 AH)",
+      "referenceDetail": "Earliest believers, Dar al-Arqam, and persecution in Makkah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir (d. 774 AH)",
+      "referenceDetail": "Detailed chronicle of the early Makkan mission",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Secret and open phases of the Islamic call in Makkah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

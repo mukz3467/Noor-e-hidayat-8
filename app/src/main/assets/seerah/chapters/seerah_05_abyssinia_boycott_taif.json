@@ -1,0 +1,584 @@
+{
+  "articleId": "seerah_05_abyssinia_boycott_taif",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter anchors its core events in Sahih al-Bukhari (Hadiths 3231, 3876, 3882, 4230) and Sahih Muslim (Hadith 1795), alongside Quranic verses (Surah Maryam 19, Surah Az-Zumar 39:10, Surah Al-Ahqaf 46:29–32) and detailed historical documentation from Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum.",
+    "ur": "اس باب کے بنیادی واقعات صحیح بخاری (احادیث 3231، 3876، 3882، 4230)، صحیح مسلم (1795) اور قرآنِ مجید (سورۃ مریم، الزمر 39:10، الاحقاف 46:29-32) پر مبنی ہیں، جبکہ تاریخی تفصیلات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے مرتب کی گئی ہیں۔",
+    "ar": "يستند هذا الفصل إلى صحيح البخاري (3231، 3876، 3882، 4230) وصحيح مسلم (1795) وسور مريم والزمر (39: 10) والأحقاف (46: 29–32)، مع استيفاء السرد التاريخي من سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "यह अध्याय सहीह अल-बुखारी (3231, 3876, 3882, 4230), सहीह मुस्लिम (1795) और क़ुरआन की आयतों (सूरह मरयम, अज़-ज़ुमर 39:10, अल-अहक़ाफ़ 46:29–32) पर आधारित है, जबकि ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Escalating Persecution from Years 5 to 10 of Prophethood",
+        "ur": "تاریخی پس منظر: نبوت کے پانچویں تا دسویں سال میں مظالم کی انتہا",
+        "ar": "الخلفية التاريخية: تصاعد الاضطهاد بين السنتين الخامسة والعاشرة للبعثة",
+        "hi": "ऐतिहासिक पृष्ठभूमि: नुबुव्वत के पाँचवें से दसवें वर्ष तक उत्पीड़न की पराकाष्ठा"
+      },
+      "paragraphs": {
+        "en": [
+          "Between the fifth and tenth years of Prophethood (c. 615–620 CE), the young Muslim community endured its darkest consecutive trials in Makkah. Realizing that verbal mockery and isolated beatings had failed to halt conversions, Quraysh moved from harassing individuals to systemic suppression: first driving vulnerable believers out of Makkah altogether, then imposing a crippling total blockade on the entire clan of Banu Hashim and Banu al-Muttalib, and finally exploiting the tragic loss of the Prophet's ﷺ two pillars of earthly support—Abu Talib and Khadijah (RA)—to make life in Makkah nearly impossible.",
+          "Yet it was precisely during these five agonizing years that the Prophet ﷺ demonstrated unmatched strategic foresight, geopolitical realism, and spiritual mercy: building Islam's first interfaith diplomatic refuge across the Red Sea in Christian Abyssinia, holding his clan together through three years of near-starvation, and searching boldly beyond Makkah in Ta'if despite bleeding feet and stony rejection."
+        ],
+        "ur": [
+          "نبوت کے پانچویں سے دسویں سال (تقریباً 615 تا 620ء) کے درمیان مکہ کی ابتدائی مسلم جماعت نے تاریخ کی شدید ترین مسلسل آزمائشیں برداشت کیں۔ جب قریش نے دیکھا کہ تمسخر اور انفرادی تشدد اسلام کی اشاعت نہیں روک سکا تو انہوں نے منظم ظلم کا راستہ اپنایا: پہلے کمزور مسلمانوں کا جینا دوبھر کیا، پھر پورے بنو ہاشم اور بنو المطلب کا تین سالہ مکمل سماجی و معاشی مقاطعہ کیا، اور بالآخر ابو طالب و حضرت خدیجہؓ کے انتقال کے بعد مکہ میں دعوت کا دائرہ تنگ ترین کر دیا۔",
+          "تاہم انہی کٹھن ترین پانچ برسوں میں رسول اللہ ﷺ کی غیر معمولی بصیرت، سفارتی فہم اور بے پایاں رحمت نمایاں ہوئی: بحرِ احمر کے پار حبشہ کے عادل مسیحی بادشاہ نجاشی کی مملکت میں مسلمانوں کو محفوظ پناہ دلائی، شعبِ ابی طالب میں تین سالہ فاقہ کشی صبر سے کاٹی اور طائف میں پتھروں سے لہولہان ہونے کے باوجود بددعا کے بجائے ہدایت کی دعا فرمائی۔"
+        ],
+        "ar": [
+          "بين السنتين الخامسة والعاشرة للبعثة (نحو 615–620م) واجهت الجماعة المؤمنة أشد سنوات المحنة المتلاحقة في مكة؛ إذ انتقلت قريش من الأذى الفردي إلى الحصار الجماعي الشامل لبني هاشم وبني المطلب، ثم استغلت رحيل أبي طالب وخديجة رضي الله عنها لتضييق الخناق على النبي ﷺ.",
+          "ومع ذلك، تجلّت في هذه السنوات العبقرية القيادية والرحمة النبوية في أسمى صورها: عبر الهجرة إلى الحبشة تحت حكم الملك العادل النجاشي، والصمود ثلاث سنوات في شِعب أبي طالب، والخروج الشجاع إلى الطائف بحثاً عن نصرة جديدة للدعوة."
+        ],
+        "hi": [
+          "नुबुव्वत के पाँचवें से दसवें वर्ष (लगभग 615–620 ई.) के बीच मक्का के प्रारंभिक मुसलमानों ने सबसे कठिन लगातार परीक्षाएँ झेलीं। व्यक्तिगत उत्पीड़न विफल होने पर क़ुरैश ने व्यवस्थित दमन शुरू किया—पहले कमज़ोर विश्वासियों का जीना दूभर किया, फिर पूरे बनू हाशिम और बनू मुत्तलिब का तीन वर्षीय सामाजिक-आर्थिक बहिष्कार किया, और अंततः अबू तालिब व ख़दीजा (रज़ि.) के निधन के बाद मक्का में प्रचार लगभग असंभव बना दिया।",
+          "किंतु इन्हीं पाँच कठिन वर्षों में नबी ﷺ की अद्वितीय दूरदर्शिता, राजनयिक सूझबूझ और करुणा प्रकट हुई—लाल सागर के पार न्यायप्रिय ईसाई सम्राट नजाशी के राज्य अबीसीनिया में शरण, तीन वर्ष के बहिष्कार में दृढ़ता और ताइफ़ में पथराव के बावजूद क्षमा व मार्गदर्शन की प्रार्थना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapters on the Migrations to Abyssinia, the Boycott, Year of Sorrow, and Ta'if",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Strategic Decision for Abyssinia: Seeking Justice Under a Righteous Christian King",
+        "ur": "ہجرتِ حبشہ کا حکیمانہ فیصلہ: ایک عادل مسیحی بادشاہ کے ہاں پناہ",
+        "ar": "القرار الاستراتيجي بالهجرة إلى الحبشة: اللجوء إلى ملك مسيحي عادل",
+        "hi": "अबीसीनिया की ओर हिजरत का विवेकपूर्ण निर्णय: न्यायप्रिय ईसाई राजा के यहाँ शरण"
+      },
+      "paragraphs": {
+        "en": [
+          "In Rajab of the fifth year of Prophethood (615 CE), seeing the unbearable torture inflicted upon believers in Makkah, the Prophet ﷺ offered a remarkable geopolitical recommendation: 'If you were to go to the land of Abyssinia (Habashah), indeed there is a king there under whom no one is wronged; it is a land of truth, until Allah grants you relief from what you are experiencing.'",
+          "Notice the breadth of his vision: he did not send his followers to a neighboring pagan Arab tribe bound by unstable tribal alliances, but across the Red Sea to the Christian Kingdom of Aksum ruled by Ashamah ibn Abjar (the Negus / An-Najashi), recognizing that principled rule of law and monotheistic scriptural ethics offered believers genuine religious freedom."
+        ],
+        "ur": [
+          "نبوت کے پانچویں سال ماہِ رجب (615ء) میں مکہ کے مسلمانوں پر ناقابلِ برداشت مظالم دیکھ کر رسول اللہ ﷺ نے ایک غیر معمولی بصیرت افروز مشورہ دیا: 'اگر تم حبشہ کی سرزمین کی طرف نکل جاؤ تو وہاں ایک ایسا بادشاہ ہے جس کے ہاں کسی پر ظلم نہیں ہوتا، وہ سچائی کی سرزمین ہے؛ یہاں تک کہ اللہ تمہارے لیے کوئی کشادگی پیدا فرما دے۔'",
+          "آپ ﷺ کی سیاسی و انسانی بصیرت ملاحظہ کیجیے کہ آپ نے صحابہ کو عرب کے غیر مستحکم بت پرست قبائل کے بجائے بحرِ احمر کے پار حبشہ کے عادل مسیحی بادشاہ اصحمہ نجاشی کی مملکت میں بھیجا، کیونکہ وہاں قانون کی حکمرانی اور اہلِ کتاب کی اخلاقی قدریں مذہبی آزادی کی ضمانت دیتی تھیں۔"
+        ],
+        "ar": [
+          "في رجب من السنة الخامسة للبعثة (615م)، وحين اشتد البلاء على المؤمنين، أشار النبي ﷺ بحكمة نافذة قائلاً: «لو خرجتم إلى أرض الحبشة، فإن بها ملكاً لا يُظلم عنده أحد، وهي أرض صدق، حتى يجعل الله لكم فرجاً مما أنتم فيه».",
+          "وتكشف هذه التوجيهات وعياً دولياً دقيقاً بالعدالة والقانون؛ فقد اختار مملكة أكسوم المسيحية بقيادة النجاشي أصحمة لأنها كانت تحترم الكرامة الإنسانية وحرية العبادة."
+        ],
+        "hi": [
+          "नुबुव्वत के पाँचवें वर्ष रजब (615 ई.) में असहनीय यातना देखकर नबी ﷺ ने अद्भुत दूरदर्शिता से सुझाव दिया: 'यदि तुम अबीसीनिया (हब्शा) चले जाओ, तो वहाँ एक ऐसा राजा है जिसके राज्य में किसी पर अन्याय नहीं होता; वह सत्य की भूमि है, जब तक अल्लाह तुम्हारे लिए कोई मार्ग न खोल दे।'",
+          "यह निर्णय उनकी व्यापक विश्वदृष्टि को दर्शाता है कि उन्होंने अस्थिर मूर्तिपूजक क़बीलों के बजाय लाल सागर के पार न्यायप्रिय ईसाई शासक नजाशी के राज्य को चुना, जहाँ क़ानून का शासन और धार्मिक स्वतंत्रता सुरक्षित थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Abdul-Malik ibn Hisham",
+          "referenceDetail": "The Prophet's ﷺ recommendation of Abyssinia and the two migrations led by Uthman (RA) and Ja'far (RA)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Detailed Chronological Account: Abyssinia, the Three-Year Boycott, Year of Sorrow, and Journey to Ta'if",
+        "ur": "مفصل تاریخی ترتیب: ہجرتِ حبشہ، شعبِ ابی طالب کا مقاطعہ، عام الحزن اور سفرِ طائف",
+        "ar": "السرد الزمني المفصل: الهجرتان إلى الحبشة، والحصار في الشِّعب، وعام الحزن، ورحلة الطائف",
+        "hi": "विस्तृत कालानुक्रमिक विवरण: अबीसीनिया हिजरत, तीन वर्षीय बहिष्कार, शोक वर्ष और ताइफ़ यात्रा"
+      },
+      "paragraphs": {
+        "en": [
+          "The first emigration to Abyssinia consisted of roughly eleven or twelve men and four women—including Uthman ibn Affan and his wife Ruqayyah bint Rasulillah (RA). Soon a larger second emigration followed, numbering roughly eighty-three men and eighteen women led by Ja'far ibn Abi Talib (RA). Alarmed, Quraysh dispatched Amr ibn al-As and Abdullah ibn Abi Rabi'ah with lavish gifts to demand extradition. Refusing to condemn refugees without a fair hearing, the Negus summoned the Muslims to his court. Ja'far (RA) delivered one of the finest speeches in human history summarizing how Islam lifted them from idolatry, bloodshed, and cruelty toward orphans to pure monotheism, truthfulness, honesty, kindness to neighbors, and chastity—and then recited the opening verses of Surah Maryam about Jesus (Isa AS) and his mother Mary (Maryam AS). Tears streamed down the Negus's beard as he declared: 'Indeed this and what Jesus brought come from the very same niche of light!' He returned Quraysh's gifts and granted the Muslims full asylum.",
+          "Enraged by their diplomatic defeat in Abyssinia and the conversions of Hamzah and Umar (RA), Quraysh drafted a written pact in Muharram of the seventh year of Prophethood (617 CE) and hung it inside the Ka'bah: no one would marry into, buy from, sell to, or speak with Banu Hashim and Banu al-Muttalib until they handed Muhammad ﷺ over to be killed. Both Muslim and non-Muslim members of both clans—save Abu Lahab—stood loyally beside Abu Talib and endured three agonizing years confined in Shi'b Abi Talib. Supplies dwindled until families ate dry hides and tree leaves (as Sa'd ibn Abi Waqqas RA later recalled in Sahih al-Bukhari 3728), while children's cries of hunger echoed through the valley. Finally, five conscientious Makkans—led by Hisham ibn Amr and Zuhayr ibn Abi Umayyah—publicly tore down the unjust pact, discovering that termites had already eaten the entire parchment except the words 'Bismika Allahumma' (In Your name, O Allah).",
+          "Barely had the blockade lifted in the tenth year of Prophethood (619–620 CE) when double tragedy struck in what history calls Am al-Huzn (the Year of Sorrow). First, his devoted uncle and lifelong protector Abu Talib passed away. Despite the Prophet's ﷺ tearful pleading at his deathbed ('O uncle, say La ilaha illallah so I may intercede for you with Allah'), Abu Jahl and Abdullah ibn Abi Umayyah pressured Abu Talib to remain on the religion of Abdul-Muttalib (Sahih al-Bukhari 3884). Only days or weeks later, his beloved wife, confidante, and first believer Khadijah (RA) passed away as well. With both external protection and domestic refuge gone, Makkan hostility grew brazen—a reckless fool even threw dust over the Prophet's ﷺ head in the street, which his weeping daughter Fatimah (RA) gently washed away as he comforted her: 'Do not weep, my daughter, for Allah will surely protect your father.'",
+          "Refusing to surrender to despair, the Prophet ﷺ walked roughly 100 kilometers southeast on foot with Zayd ibn Harithah (RA) to the mountain city of Ta'if, hoping the tribe of Thaqif might listen and grant protection. Instead, its three chief brothers—Abd Yalil, Mas'ud, and Habib—mocked him cruelly and incited mobs and youths to line the road and pelt him with stones until his blessed sandals filled with blood and Zayd was wounded shielding him. Taking refuge in an orchard owned by Utbah and Shaybah ibn Rabi'ah, the Prophet ﷺ poured out a heart-rending prayer of utter humility to Allah ('To You I complain of my weakness... if You are not angry with me, I do not care'). There, a Christian orchard worker named Addas from Nineveh was deeply moved upon hearing Muhammad ﷺ say 'Bismillah' and mention his fellow Prophet Yunus ibn Matta (AS). On the return journey at Qarn ath-Tha'alib, as narrated in Sahih al-Bukhari (3231), Jibril (AS) appeared with the Angel of the Mountains offering to crush Makkah's two mountains over the hostile people; yet the Mercy to the Worlds replied: 'No—rather I hope Allah will bring forth from their loins people who will worship Allah alone and associate nothing with Him!' On the road home at Nakhlah, a group of jinn listened to his night recitation of the Quran and believed (Surah Al-Ahqaf 46:29–32), and the noble Makkan chieftain al-Mut'im ibn Adi granted him formal protection to re-enter Makkah safely."
+        ],
+        "ur": [
+          "حبشہ کی پہلی ہجرت میں تقریباً گیارہ یا بارہ مرد اور چار خواتین شامل تھیں، جن میں حضرت عثمان بن عفانؓ اور ان کی اہلیہ حضرت رقیہ بنت رسول اللہؓ بھی تھیں۔ جلد ہی دوسری بڑی ہجرت ہوئی جس میں حضرت جعفر بن ابی طالبؓ کی قیادت میں تقریباً تراسی مرد اور اٹھارہ خواتین شامل ہوئیں۔ قریش نے گھبرا کر عمرو بن العاص اور عبد اللہ بن ابی ربیعہ کو قیمتی تحائف دے کر مہاجرین کی واپسی کے لیے بھیجا۔ عادل نجاشی نے دوسرے فریق کا مؤقف سنے بغیر فیصلہ کرنے سے انکار کر دیا۔ دربار میں حضرت جعفرؓ نے تاریخ کی فصیح ترین تقریر فرمائی کہ اسلام نے ہمیں بت پرستی، ظلم اور یتیم کا مال کھانے سے نکال کر توحید، سچائی، امانت، صلہ رحمی اور حسنِ سلوک کی طرف بلایا، اور پھر سورۃ مریم کی آیات تلاوت کیں۔ نجاشی کی داڑھی آنسوؤں سے تر ہو گئی اور اس نے فرمایا: 'یہ کلام اور جو حضرت عیسیٰ لائے تھے ایک ہی چراغ سے نکلے ہیں!' اس نے قریش کے تحائف واپس کر دیے اور مسلمانوں کو مکمل پناہ عطا فرمائی۔",
+          "حبشہ میں سفارتی ناکامی اور حضرت حمزہ و عمرؓ کے قبولِ اسلام سے مشتعل ہو کر قریش نے ساتویں نبوی کے محرم (617ء) میں ایک تحریری بائیکاٹ معاہدہ کعبہ میں لٹکا دیا کہ بنو ہاشم اور بنو المطلب سے کوئی خرید و فروخت، رشتہ داری یا میل جول نہ رکھا جائے جب تک وہ محمد ﷺ کو قتل کے لیے حوالے نہ کر دیں۔ ابو لہب کے سوا دونوں خاندانوں کے مسلمان و غیر مسلم سب افراد تین سال تک شعبِ ابی طالب میں محصور رہے۔ فاقہ کشی اس حد تک بڑھی کہ درختوں کے پتے اور خشک چمڑے کھانے کی نوبت آ گئی (جیسا کہ حضرت سعد بن ابی وقاصؓ صحیح بخاری 3728 میں بیان کرتے ہیں)۔ بالآخر ہشام بن عمرو اور زہیر بن ابی امیہ سمیت پانچ منصف مزاج مکی افراد نے اس ظالمانہ صحیفے کو چاک کرنے کی مہم چلائی تو معلوم ہوا کہ دیمک نے 'باسمک اللھم' کے سوا پورا معاہدہ کھا لیا تھا۔",
+          "دسویں نبوی (619-620ء) میں ابھی محاصرہ ختم ہی ہوا تھا کہ دو عظیم صدمے یکے بعد دیگرے پیش آئے، جسے 'عام الحزن' (غم کا سال) کہا جاتا ہے۔ پہلے آپ ﷺ کے شفیق چچا اور محافظ ابو طالب وفات پا گئے؛ بسترِ مرگ پر آپ ﷺ نے بارہا التجا کی کہ چچا کلمہ پڑھ لیں مگر ابو جہل اور عبد اللہ بن ابی امیہ کے دباؤ کے باعث وہ عبد المطلب کے دین پر قائم رہے (صحیح بخاری 3884)۔ چند ہی دن یا ہفتوں بعد آپ کی محبوب رفیقہ اور اولین مومنہ حضرت خدیجہؓ بھی وصال فرما گئیں۔ بیرونی تحفظ اور گھریلو تسلی دونوں کے چلے جانے سے قریش کی جرات حد سے بڑھ گئی؛ ایک بدبخت نے راستے میں آپ کے سرِ اطہر پر مٹی ڈال دی، جسے حضرت فاطمہؓ روتے ہوئے دھوتی رہیں اور آپ تسلی دیتے رہے: 'بیٹی مت رو، اللہ تمہارے باپ کی ضرور حفاظت فرمائے گا۔'",
+          "مایوسی کے بجائے آپ ﷺ نے حضرت زید بن حارثہؓ کے ہمراہ تقریباً سو کلومیٹر پیدل سفر کر کے پہاڑی شہر طائف کا رخ کیا تاکہ قبیلۂ ثقیف کو اسلام کی دعوت دیں۔ لیکن اس کے تین سردار بھائیوں (عبد یالیل، مسعود اور حبیب) نے تمسخر اڑایا اور اوباشوں کو پیچھے لگا دیا جنہوں نے اتنے پتھر برسائے کہ آپ ﷺ کے نعلین مبارک خون سے بھر گئے اور زیدؓ آپ کو بچاتے ہوئے زخمی ہو گئے۔ عتبہ و شیبہ کے باغ میں پناہ لے کر آپ نے اللہ کے حضور عاجزی سے بھری تاریخی دعا فرمائی اور نینوا کے نصرانی خادم عداس آپ کے اخلاق اور حضرت یونس علیہ السلام کے ذکر سے بے حد متاثر ہوئے۔ واپسی پر قرن الثعالب کے مقام پر (صحیح بخاری 3231) جبرائیل علیہ السلام اور پہاڑوں کے فرشتے نے اجازت چاہی کہ اگر حکم ہو تو مکہ کے دو پہاڑ ان پر ملا دیے جائیں، مگر رحمۃ للعالمین ﷺ نے فرمایا: 'نہیں! بلکہ مجھے امید ہے کہ اللہ ان کی نسلوں سے ایسے لوگ پیدا فرمائے گا جو صرف اللہ کی عبادت کریں گے۔' واپسی میں نخلہ کے مقام پر جنات کی جماعت نے قرآن سن کر ایمان قبول کیا (سورۃ الاحقاف 46:29-32) اور شریف سردار مطعم بن عدی کی امان میں آپ مکہ واپس تشریف لائے۔"
+        ],
+        "ar": [
+          "خرجت الهجرة الأولى إلى الحبشة بنحو أحد عشر أو اثني عشر رجلاً وأربع نسوة فيهم عثمان بن عفان وزوجته رقية بنت رسول الله ﷺ، ثم تلتها الهجرة الثانية الكبرى بنحو ثلاثة وثمانين رجلاً وثماني عشرة امرأة بقيادة جعفر بن أبي طالب رضي الله عنه. فأرسلت قريش عمرو بن العاص وعبد الله بن أبي ربيعة بالهدايا لاستردادهم، لكن النجاشي العادل استمع إلى المسلمين أولاً؛ فألقى جعفر خطبته التاريخية البليغة وتلا مطلع سورة مريم، فبكى النجاشي حتى اخضلت لحيته وقال: «إن هذا والذي جاء به عيسى ليخرج من مشكاة واحدة»، ورد هدايا قريش وآمن المسلمين في بلاده.",
+          "واشتد غيظ قريش بعد إسلام حمزة وعمر، فكتبت في محرم من السنة السابعة للبعثة (617م) صحيفة المقاطعة الشاملة ضد بني هاشم وبني المطلب وعلّقتها في جوف الكعبة، فحُوصروا ثلاث سنوات عصيبة في شِعب أبي طالب حتى أكلوا أوراق الشجر والجلود اليابسة (صحيح البخاري 3728)، إلى أن نقضها خمسة من عقلاء قريش فوجدوا الأَرَضة قد أكلت الصحيفة إلا «باسمك اللهم».",
+          "وما لبث أن حلّ «عام الحزن» في السنة العاشرة للبعثة بوفاة عمه وحاميه أبي طالب (صحيح البخاري 3884)، ثم وفاة زوجته الحنون أم المؤمنين خديجة رضي الله عنها، فاشتد أذى السفهاء للنبي ﷺ في مكة. ومع ذلك لم ييأس، بل سار على قدميه مع زيد بن حارثة نحو مئة كيلومتر إلى الطائف لدعوة ثقيف، فردّه زعماؤها بسخرية وأغروا به السفهاء فرجموه حتى أُدميت قدماه الشريفتان.",
+          "ولجأ ﷺ إلى بستان عتبة وشيبة فدعا بدعائه الخاشع المؤثر، وتأثر الغلام النصراني عداس من نينوى بأدبه وبذكره لأخيه يونس بن متى عليه السلام. وفي طريق العودة عند قرن الثعالب (صحيح البخاري 3231) استأذنه ملك الجبال أن يطبق الأخشبين على أهل مكة فأبى ﷺ رحمةً بهم قائلاً: «بل أرجو أن يخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئاً». ثم استمع نفر من الجن لتلاوته بنخلة وآمنوا (الأحقاف 46: 29–32)، ودخل مكة في جوار المطعم بن عدي."
+        ],
+        "hi": [
+          "अबीसीनिया की पहली हिजरत में लगभग ग्यारह-बारह पुरुष और चार महिलाएँ (जिनमें उस्मान और रुक़य्या रज़ि. सम्मिलित थे) गए, तथा दूसरी बड़ी हिजरत में जाफ़र बिन अबी तालिब (रज़ि.) के नेतृत्व में लगभग तिरासी पुरुष और अठारह महिलाएँ गईं। क़ुरैश ने अम्र बिन अल-आस को बहुमूल्य उपहारों सहित उन्हें वापस लाने भेजा, पर न्यायप्रिय राजा नजाशी ने एकपक्षीय निर्णय नहीं किया। दरबार में जाफ़र (रज़ि.) ने इस्लाम का सार प्रस्तुत कर सूरह मरयम की आयतें पढ़ीं; नजाशी की आँखों से आँसू बह निकले और उन्होंने कहा—'यह वाणी और जो ईसा लाए थे, एक ही प्रकाश-स्रोत से हैं!' उन्होंने क़ुरैश के उपहार लौटाकर मुसलमानों को पूर्ण शरण दी।",
+          "अबीसीनिया की विफलता और हम्ज़ा व उमर (रज़ि.) के इस्लाम लाने से क्रुद्ध क़ुरैश ने सातवें वर्ष (617 ई.) में बनू हाशिम और बनू मुत्तलिब के पूर्ण सामाजिक-आर्थिक बहिष्कार का लिखित दस्तावेज़ काबा में टाँग दिया। तीन वर्षों तक शअ्ब अबी तालिब में घिरे परिवारों ने पेड़ों के पत्ते और सूखा चमड़ा खाकर भूख सही (सहीह अल-बुखारी 3728), जब तक पाँच न्यायप्रिय मक्कावासियों ने इस अन्यायपूर्ण समझौते को समाप्त नहीं किया।",
+          "दसवें वर्ष (619–620 ई.) में घेराबंदी हटते ही 'आम अल-हुज़्न' (शोक वर्ष) आया—पहले आजीवन रक्षक चाचा अबू तालिब का निधन हुआ (सहीह अल-बुखारी 3884) और कुछ ही समय बाद प्रिय पत्नी व प्रथम विश्वासिन हज़रत ख़दीजा (रज़ि.) भी चल बसीं। मक्का में विरोध चरम पर पहुँचने पर नबी ﷺ ने ज़ैद बिन हारिसा (रज़ि.) के साथ लगभग सौ किलोमीटर पैदल चलकर ताइफ़ का रुख़ किया।",
+          "ताइफ़ के सरदारों ने उपहास किया और उपद्रवियों से पथराव कराया, जिससे नबी ﷺ के पाँव लहूलुहान हो गए। एक बाग़ में शरण लेकर उन्होंने अत्यंत विनम्रता से अल्लाह से प्रार्थना की और नीनेवा के ईसाई श्रमिक अद्दास उनके सदव्यवहार से अत्यंत प्रभावित हुए। लौटते समय क़र्न अस-सआलिब पर (सहीह अल-बुखारी 3231) पर्वतों के फ़रिश्ते ने दोनों पहाड़ गिराने की अनुमति माँगी, किंतु विश्व-करुणा नबी ﷺ ने कहा—'नहीं, मुझे आशा है कि अल्लाह इनकी संतानों में ऐसे लोग उत्पन्न करेगा जो केवल एक अल्लाह की उपासना करेंगे!' नख़ला में जिन्नों के एक समूह ने क़ुरआन सुनकर ईमान स्वीकार किया और मुतइम बिन अदी के संरक्षण में आप मक्का लौटे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 59 (Beginning of Creation), Hadith 3231 — The Prophet's ﷺ hardest day at Ta'if and the Angel of the Mountains",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3231"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 63, Hadith 3884 — Passing of Abu Talib",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3884"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Figures: Ja'far ibn Abi Talib, the Negus (An-Najashi), Abu Talib, Khadijah (RA), Zayd ibn Harithah, and al-Mut'im ibn Adi",
+        "ur": "اہم شخصیات: حضرت جعفر طیارؓ، شاہ نجاشی، ابو طالب، حضرت خدیجہؓ، زید بن حارثہؓ اور مطعم بن عدی",
+        "ar": "الشخصيات المحورية: جعفر بن أبي طالب، والنجاشي، وأبو طالب، وخديجة، وزيد، والمطعم بن عدي",
+        "hi": "प्रमुख व्यक्तित्व: जाफ़र (रज़ि.), सम्राट नजाशी, अबू तालिब, ख़दीजा (रज़ि.), ज़ैद (रज़ि.) और मुतइम बिन अदी"
+      },
+      "paragraphs": {
+        "en": [
+          "This tumultuous five-year span highlights extraordinary nobility across Muslims and non-Muslims alike. Ja'far ibn Abi Talib (RA) emerged as Islam's first international ambassador, articulating the faith with clarity, courage, and respect before a foreign monarch. King Ashamah (An-Najashi) embodied righteous leadership, later embracing Islam secretly; when he died years later in 9 AH, the Prophet ﷺ led the funeral prayer in absentia (Salat al-Gha'ib) for him in Madinah (Sahih al-Bukhari 3877).",
+          "Equally unforgettable are the principled Makkans who stood against tribal cruelty despite not being Muslim: Hisham ibn Amr and his four allies who tore down the boycott pact, and al-Mut'im ibn Adi who armed his sons to escort the wounded Prophet ﷺ back into Makkah after Ta'if—an act of chivalry the Prophet ﷺ still honored years later after the Battle of Badr, declaring that had al-Mut'im lived and asked for the captives, he would have freed them all for him (Sahih al-Bukhari 3139)."
+        ],
+        "ur": [
+          "یہ پانچ سالہ دور مسلمانوں اور غیر مسلموں دونوں میں بلند اخلاقی کردار کی عظیم مثالیں پیش کرتا ہے۔ حضرت جعفر بن ابی طالبؓ اسلام کے اولین بین الاقوامی سفیر کے طور پر ابھرے۔ عادل بادشاہ اصحمہ نجاشی نے حق پرستی کی مثال قائم کی اور بعد میں خفیہ طور پر ایمان لائے؛ 9 ہجری میں ان کے انتقال پر حضور ﷺ نے مدینہ میں ان کی غائبانہ نمازِ جنازہ پڑھائی (صحیح بخاری 3877)۔",
+          "غیر مسلم اہلِ مکہ میں سے وہ منصف مزاج افراد بھی ناقابلِ فراموش ہیں جنہوں نے ظلم کے خلاف آواز اٹھائی: ہشام بن عمرو اور ان کے چار ساتھی جنہوں نے مقاطعے کا صحیفہ چاک کیا، اور مطعم بن عدی جنہوں نے طائف سے واپسی پر اپنے بیٹوں سمیت مسلح ہو کر آپ ﷺ کو پناہ دی—جس احسان کو حضور ﷺ نے جنگِ بدر کے قیدیوں کے موقع پر بھی یاد فرمایا (صحیح بخاری 3139)۔"
+        ],
+        "ar": [
+          "تبرز في هذه المرحلة نماذج إنسانية رفيعة: فجعفر بن أبي طالب كان أول سفير حكيم للإسلام، والملك أصحمة النجاشي نموذجٌ للحاكم العادل الذي آمن لاحقاً فصلى عليه النبي ﷺ صلاة الغائب في المدينة (صحيح البخاري 3877).",
+          "كما لا تُنسى مواقف النخوة والإنصاف من غير المسلمين أمثال هشام بن عمرو الذي سعى لنقض الصحيفة، والمطعم بن عدي الذي أجار النبي ﷺ عند عودته من الطائف، وهو المعروف الذي حفظه ﷺ له حتى بعد بدر (صحيح البخاري 3139)."
+        ],
+        "hi": [
+          "यह पाँच वर्षीय कालखंड मुस्लिम और ग़ैर-मुस्लिम दोनों के बीच अद्भुत मानवता को उजागर करता है। जाफ़र बिन अबी तालिब (रज़ि.) इस्लाम के प्रथम अंतरराष्ट्रीय दूत बने, और न्यायप्रिय सम्राट नजाशी ने बाद में इस्लाम स्वीकार किया जिनकी अनुपस्थित जनाज़ा नमाज़ नबी ﷺ ने मदीना में पढ़ी (सहीह अल-बुखारी 3877)।",
+          "साथ ही वे न्यायप्रिय ग़ैर-मुस्लिम मक्कावासी भी अविस्मरणीय हैं जिन्होंने अन्याय का विरोध किया—हिशाम बिन अम्र जिन्होंने बहिष्कार समाप्त कराया और मुतइम बिन अदी जिन्होंने ताइफ़ के बाद नबी ﷺ को संरक्षण दिया, जिसे आपने बद्र के बाद भी कृतज्ञता से याद किया (सहीह अल-बुखारी 3139)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadith 3877 (Funeral prayer for An-Najashi) & Hadith 3139 (Honoring al-Mut'im ibn Adi after Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3877"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Historical Geography: Aksum (Abyssinia), Shi'b Abi Talib, Ta'if, and Nakhlah",
+        "ur": "مقامات اور تاریخی جغرافیہ: حبشہ (اکسوم)، شعبِ ابی طالب، طائف اور نخلہ",
+        "ar": "الأماكن والجغرافيا التاريخية: الحبشة (أكسوم)، وشِعب أبي طالب، والطائف، ونخلة",
+        "hi": "स्थान और ऐतिहासिक भूगोल: अबीसीनिया (अक्सुम), शअ्ब अबी तालिब, ताइफ़ और नख़ला"
+      },
+      "paragraphs": {
+        "en": [
+          "Geographically, this period expanded Islam beyond Makkah for the very first time. From the Red Sea port of Shu'aybah near Jeddah, Muslim emigrants sailed westward to the Horn of Africa—the Kingdom of Aksum (modern Ethiopia/Eritrea)—making Africa the very first continent outside Arabia to welcome Islam. Inside Makkah, Shi'b Abi Talib was a narrow rocky gorge east of the Ka'bah easily blockaded at its entrance by Quraysh guards.",
+          "Southeast of Makkah, the high fertile plateau of Ta'if (at ~1,800 meters elevation) stood roughly 100 kilometers away across steep mountain passes—an arduous journey on foot. Between Ta'if and Makkah lay Qarn ath-Tha'alib (now Qarn al-Manazil) and the valley of Nakhlah, where the Prophet ﷺ paused in prayer and received unexpected spiritual solace."
+        ],
+        "ur": [
+          "جغرافیائی اعتبار سے اسی دور میں اسلام پہلی بار مکہ کی حدود سے باہر نکلا۔ جدہ کے قریب بندرگاہ شعیبہ سے بحرِ احمر عبور کر کے مسلمان مہاجرین افریقہ کے ملک حبشہ (سلطنتِ اکسوم) پہنچے—یوں افریقہ عرب کے بعد اسلام کا استقبال کرنے والا پہلا براعظم بنا۔ مکہ کے اندر شعبِ ابی طالب کعبہ کے مشرق میں ایک تنگ چٹانی گھاٹی تھی جس کا راستہ قریش آسانی سے بند کر سکتے تھے۔",
+          "مکہ کے جنوب مشرق میں تقریباً سو کلومیٹر دور طائف کا بلند و سرسبز پہاڑی علاقہ واقع تھا جہاں پیدل سفر نہایت دشوار تھا، اور واپسی کے راستے پر قرن الثعالب (قرن المنازل) اور وادیِ نخلہ واقع تھے جہاں اللہ تعالیٰ نے آپ ﷺ کو غیر متوقع روحانی تسلی عطا فرمائی۔"
+        ],
+        "ar": [
+          "جغرافياً، خرج الإسلام في هذه المرحلة لأول مرة خارج مكة عبر ميناء الشعيبة على البحر الأحمر إلى مملكة أكسوم في الحبشة، فكانت إفريقيا أول قارة تحتضن المسلمين المهاجرين. أما شِعب أبي طالب فكان ممرّاً جبلياً ضيقاً شرقي الكعبة سهّل على قريش إحكام الحصار.",
+          "وتقع الطائف على هضبة جبلية مرتفعة على نحو مئة كيلومتر جنوب شرقي مكة، وفي طريق العودة منها تقع قرن الثعالب ووادي نخلة حيث أنزل الله السكينة والبشارة على نبيه ﷺ."
+        ],
+        "hi": [
+          "भौगोलिक दृष्टि से इसी दौर में इस्लाम पहली बार मक्का से बाहर फैला। लाल सागर के शुऐबा बंदरगाह से मुस्लिम शरणार्थी अफ़्रीका के अक्सुम (अबीसीनिया) पहुँचे। मक्का के भीतर शअ्ब अबी तालिब एक संकरी पहाड़ी घाटी थी जिसकी नाकेबंदी क़ुरैश ने की थी।",
+          "मक्का के दक्षिण-पूर्व में लगभग सौ किलोमीटर दूर ऊँचा पहाड़ी नगर ताइफ़ स्थित था, और वापसी मार्ग पर क़र्न अस-सआलिब तथा नख़ला की घाटी में नबी ﷺ को अद्वितीय आध्यात्मिक सांत्वना प्राप्त हुई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Seerat-un-Nabi ﷺ",
+          "author": "Allama Shibli Nomani",
+          "referenceDetail": "Vol. 1 — Geography of Abyssinian migration, Shi'b Abi Talib, and the Ta'if mountain road",
+          "linkType": "bibliographic_print_only",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Emigration for Faith, Surah Maryam, Surah Al-Ahqaf, and Surah Al-Jinn",
+        "ur": "قرآنی دلائل: ہجرت کی فضیلت، سورۃ مریم، سورۃ الاحقاف اور سورۃ الجن",
+        "ar": "الأدلة القرآنية: آيات الهجرة، وسورة مريم، وسورة الأحقاف، وسورة الجن",
+        "hi": "क़ुरआनी प्रमाण: हिजरत की आयतें, सूरह मरयम, सूरह अल-अहक़ाफ़ और सूरह अल-जिन्न"
+      },
+      "paragraphs": {
+        "en": [
+          "Several Quranic passages directly illuminate these events. Surah Az-Zumar (39:10)—'And the earth of Allah is spacious; indeed the patient will be given their reward without account'—and Surah An-Nahl (16:41) comforted those leaving home for Abyssinia. Surah Maryam (19:16–36), recited by Ja'far (RA) in the court of the Negus, demonstrated Islam's profound reverence for Mary and Jesus (AS) while preserving pure monotheism.",
+          "Following the grief of Ta'if, Allah revealed Surah Al-Ahqaf (46:29–32) and Surah Al-Jinn (72:1–2), announcing that while the chiefs of Ta'if closed their doors and threw stones, a delegation of jinn stood silently listening at Nakhlah, exclaimed 'Indeed we have heard an amazing Quran that guides to the right path, so we have believed in it,' and returned to their people as warners."
+        ],
+        "ur": [
+          "قرآنِ مجید کی متعدد آیات اس دور کے واقعات پر روشنی ڈالتی ہیں۔ سورۃ الزمر (39:10) 'اور اللہ کی زمین وسیع ہے، بے شک صبر کرنے والوں کو ان کا اجر بے حساب دیا جائے گا' اور سورۃ النحل (16:41) نے ہجرتِ حبشہ کرنے والوں کو تسلی دی۔ دربارِ نجاشی میں حضرت جعفرؓ کی تلاوت کردہ سورۃ مریم (19:16-36) نے خالص توحید کے ساتھ حضرت مریم و حضرت عیسیٰ علیہما السلام کے بلند احترام کو آشکار کیا۔",
+          "سفرِ طائف کے غم کے بعد اللہ تعالیٰ نے سورۃ الاحقاف (46:29-32) اور سورۃ الجن (72:1-2) نازل فرما کر بشارت دی کہ اگرچہ طائف کے سرداروں نے پتھر برسائے، مگر نخلہ میں جنات کی ایک جماعت نے خاموشی سے قرآن سن کر ایمان قبول کیا اور اپنی قوم میں داعی بن کر لوٹے۔"
+        ],
+        "ar": [
+          "تنير آيات متعددة أحداث هذه المرحلة: كقوله تعالى في سورة الزمر (39: 10): ﴿وَأَرْضُ اللَّهِ وَاسِعَةٌ ۗ إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ﴾، وسورة مريم (19: 16–36) التي تلاها جعفر أمام النجاشي فكشفت تكريم الإسلام لعيسى ومريم عليهما السلام في إطار التوحيد الخالص.",
+          "وعقب محنة الطائف جاءت البشارة الإلهية في سورة الأحقاف (46: 29–32) وسورة الجن (72: 1–2) بإيمان نفر من الجن استمعوا للقرآن بوادي نخلة وولّوا إلى قومهم منذرين."
+        ],
+        "hi": [
+          "अनेक क़ुरआनी आयतें इस चरण को प्रकाशित करती हैं: सूरह अज़-ज़ुमर (39:10) 'अल्लाह की धरती विशाल है, धैर्य रखने वालों को अनगिनत प्रतिफल मिलेगा' ने अबीसीनिया जाने वालों को संबल दिया, तथा नजाशी के दरबार में पढ़ी गई सूरह मरयम (19:16–36) ने एकेश्वरवाद के साथ मरयम और ईसा (अलै.) के सम्मान को दर्शाया।",
+          "ताइफ़ की पीड़ा के बाद सूरह अल-अहक़ाफ़ (46:29–32) और सूरह अल-जिन्न (72:1–2) ने शुभ सूचना दी कि नख़ला में जिन्नों के एक समूह ने क़ुरआन सुनकर ईमान स्वीकार किया।"
+        ]
+      },
+      "arabicQuote": "وَإِذْ صَرَفْنَا إِلَيْكَ نَفَرًا مِّنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ فَلَمَّا حَضَرُوهُ قَالُوا أَنصِتُوا ۖ فَلَمَّا قُضِيَ وَلَّوْا إِلَىٰ قَوْمِهِم مُّنذِرِينَ",
+      "quoteTranslation": {
+        "en": "And when We directed to you a few of the jinn listening to the Quran; when they attended it, they said 'Listen quietly,' and when it was concluded, they went back to their people as warners. (Surah Al-Ahqaf 46:29)",
+        "ur": "اور جب ہم نے جنات کی ایک جماعت کو آپ کی طرف پھیر دیا جو قرآن سن رہے تھے، پس جب وہ حاضر ہوئے تو کہنے لگے خاموش رہو، پھر جب تلاوت پوری ہوئی تو اپنی قوم کی طرف ڈرانے والے بن کر لوٹے۔ (سورۃ الاحقاف 46:29)",
+        "ar": "إيمان نفر من الجن عقب استماعهم للقرآن بوادي نخلة. (سورة الأحقاف 46: 29)",
+        "hi": "और जब हमने जिन्नों के एक समूह को तुम्हारी ओर फेरा जो क़ुरआन सुन रहे थे, और सुनकर अपनी क़ौम को सचेत करने वाले बनकर लौट गए। (सूरह अल-अहक़ाफ़ 46:29)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Al-Ahqaf",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Al-Ahqaf (46:29–32)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/46/29-32"
+        },
+        {
+          "bookTitle": "The Noble Quran — Surah Az-Zumar",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Az-Zumar (39:10)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/39/10"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence: The Hardest Day of the Prophet's ﷺ Life and Mercy Over Vengeance",
+        "ur": "مستند احادیث: سیرتِ طیبہ کا سب سے سخت دن اور انتقام پر رحمت کا غلبہ",
+        "ar": "الأدلة الحديثية الصحيحة: أشد يوم مرّ على النبي ﷺ وغلبة الرحمة على الانتقام",
+        "hi": "प्रामाणिक हदीस प्रमाण: नबी ﷺ के जीवन का सबसे कठिन दिन और प्रतिशोध पर करुणा की विजय"
+      },
+      "paragraphs": {
+        "en": [
+          "In Sahih al-Bukhari (3231) and Sahih Muslim (1795), Aishah (RA) asked the Prophet ﷺ: 'Have you ever encountered a day harder than the Day of Uhud?' He replied: 'Your tribes have troubled me very much, and the worst trouble was on the Day of Aqabah when I presented myself to Ibn Abd Yalil ibn Abd Kulal (in Ta'if) and he did not respond to what I wanted. So I departed overwhelmed with sorrow and did not recover until I reached Qarn ath-Tha'alib. Then I raised my head and saw a cloud shading me; inside it was Jibril, who called out: Allah has heard what your people said to you and how they rejected you, and He has sent the Angel of the Mountains to you so you may command him whatever you wish! The Angel of the Mountains greeted me and said: If you wish, I will collapse the two great mountains (Al-Akhshabayn) upon them! The Prophet ﷺ answered: No—rather I hope Allah will bring forth from their descendants those who worship Allah alone and associate nothing with Him.'",
+          "Similarly, Sahih al-Bukhari (3876–3877, 4230) documents the Abyssinian emigrants' joyful reunion with the Prophet ﷺ at Khaybar and his honoring of the Negus, while Sahih al-Bukhari (3884) preserves the exact dialogue at Abu Talib's deathbed and the revelation of Surah Al-Qasas (28:56): 'Indeed, you do not guide whom you like, but Allah guides whom He wills.'"
+        ],
+        "ur": [
+          "صحیح بخاری (3231) اور صحیح مسلم (1795) میں حضرت عائشہؓ نے حضور ﷺ سے پوچھا: 'کیا آپ پر کوئی دن غزوۂ احد سے بھی زیادہ سخت گزرا ہے؟' آپ ﷺ نے فرمایا: 'تمہاری قوم سے مجھے بہت تکلیف پہنچی، مگر سب سے سخت دن طائف میں ابن عبد یالیل کے پاس پیش ہونے کا تھا جب اس نے میری دعوت رد کر دی؛ میں غم سے نڈھال ہو کر چلا یہاں تک کہ قرن الثعالب پر جا کر ہوش آیا۔ میں نے سر اٹھایا تو ایک بادل سایہ فگن تھا جس میں حضرت جبرائیل نے پکارا کہ اللہ نے آپ کی قوم کا جواب سن لیا اور پہاڑوں کا فرشتہ آپ کے حکم کے لیے بھیج دیا ہے! فرشتے نے عرض کیا: اگر آپ فرمائیں تو مکہ کے دو پہاڑ (اخشبین) ان پر ملا دوں؟ آپ ﷺ نے فرمایا: نہیں، بلکہ مجھے امید ہے کہ اللہ ان کی نسلوں سے ایسے لوگ پیدا فرمائے گا جو صرف اللہ کی عبادت کریں گے۔'",
+          "اسی طرح صحیح بخاری (3876-3877، 4230) میں مہاجرینِ حبشہ اور نجاشی کے فضائل، اور صحیح بخاری (3884) میں ابو طالب کی وفات اور سورۃ القصص (28:56) 'بے شک آپ جسے چاہیں ہدایت نہیں دے سکتے، بلکہ اللہ جسے چاہتا ہے ہدایت دیتا ہے' کا نزول محفوظ ہے۔"
+        ],
+        "ar": [
+          "في صحيح البخاري (3231) وصحيح مسلم (1795) سألت عائشة رضي الله عنها النبي ﷺ: هل أتى عليك يوم كان أشد من يوم أحد؟ فأجاب بذكر يوم الطائف حين رده ابن عبد ياليل وانطلق مهموماً حتى أفاق بقرن الثعالب، فعرض عليه ملك الجبال أن يطبق الأخشبين على أهل مكة، فأبى ﷺ وقال: «بل أرجو أن يخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئاً».",
+          "كما يوثّق صحيح البخاري (3876–3877 و3884) مكانة النجاشي ووفاة أبي طالب ونزول قوله تعالى: ﴿إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ﴾."
+        ],
+        "hi": [
+          "सहीह अल-बुखारी (3231) और सहीह मुस्लिम (1795) में हज़रत आइशा (रज़ि.) ने पूछा कि क्या उहुद से भी कठिन कोई दिन आप पर आया था? नबी ﷺ ने ताइफ़ का दिन बताया जब वे गहरे दुख में क़र्न अस-सआलिब पहुँचे और पर्वतों के फ़रिश्ते ने दोनों पहाड़ गिराने की अनुमति माँगी, पर आपने मना कर दिया और उनकी भावी पीढ़ियों के लिए मार्गदर्शन की आशा व्यक्त की।",
+          "सहीह अल-बुखारी (3876–3877, 3884) में नजाशी के सम्मान और अबू तालिब के निधन तथा सूरह अल-क़सस (28:56) के अवतरण का प्रामाणिक विवरण सुरक्षित है।"
+        ]
+      },
+      "arabicQuote": "بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلَابِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ، لَا يُشْرِكُ بِهِ شَيْئًا",
+      "quoteTranslation": {
+        "en": "Rather, I hope that Allah will bring forth from their descendants those who will worship Allah alone and associate nothing with Him. (Sahih al-Bukhari 3231)",
+        "ur": "بلکہ مجھے امید ہے کہ اللہ ان کی نسلوں سے ایسے لوگ پیدا فرمائے گا جو صرف ایک اللہ کی عبادت کریں گے اور اس کے ساتھ کسی کو شریک نہ ٹھہرائیں گے۔ (صحیح بخاری 3231)",
+        "ar": "جواب الرحمة المهداة ﷺ لملك الجبال عقب محنة الطائف. (صحيح البخاري 3231)",
+        "hi": "बल्कि मुझे आशा है कि अल्लाह इनकी संतानों में ऐसे लोग उत्पन्न करेगा जो केवल एक अल्लाह की उपासना करेंगे और किसी को उसका साझेदार न बनाएँगे। (सहीह अल-बुखारी 3231)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadith 3231 (Ta'if & Angel of the Mountains)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3231"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim",
+          "referenceDetail": "Book 32 (Jihad & Expeditions), Hadith 1795 — Aishah's (RA) question on the hardest day",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1795"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Detailed Scholarly Explanations: Asylum in a Non-Muslim State, Lawful Self-Preservation, and Prophetic Mercy",
+        "ur": "علمی تشریحات: غیر مسلم عادل ریاست میں پناہ، اسباب اختیار کرنا اور رحمتِ نبوی ﷺ",
+        "ar": "الشروح العلمية: اللجوء إلى دولة غير مسلمة عادلة، والأخذ بالأسباب، والرحمة النبوية",
+        "hi": "विस्तृत विद्वत्तापूर्ण व्याख्या: न्यायप्रिय ग़ैर-मुस्लिम राज्य में शरण, व्यावहारिक प्रयास और पैग़ंबरी करुणा"
+      },
+      "paragraphs": {
+        "en": [
+          "Jurists derive several major legal and ethical rulings from these three events. First, the Abyssinian migration proves decisively that Muslims may reside peacefully, obey fair laws, and contribute constructively inside a non-Muslim state whenever their freedom to worship and live securely is protected; in fact, some companions stayed in Abyssinia for over a decade until 7 AH.",
+          "Second, the Prophet's ﷺ journey to Ta'if and subsequent acceptance of al-Mut'im ibn Adi's protection demonstrate that true Tawakkul (reliance on Allah) never rejects lawful practical planning, diplomacy, or civic protection. Third, his refusal to destroy Ta'if and Makkah illustrates the very essence of Surah Al-Anbiya (21:107) ('Mercy to all worlds'): the prophetic objective is never to annihilate enemies, but to save future generations—and indeed within eleven years, both Makkah and Ta'if embraced Islam wholeheartedly."
+        ],
+        "ur": [
+          "فقہاء و محققین ان تین واقعات سے اہم شرعی و اخلاقی اصول اخذ کرتے ہیں۔ اول، ہجرتِ حبشہ ثابت کرتی ہے کہ مسلمان کسی ایسے غیر مسلم ملک میں پُرامن شہری بن کر رہ سکتے ہیں جہاں عدل ہو اور مذہبی آزادی محفوظ ہو؛ چنانچہ بعض صحابہ 7 ہجری تک ایک دہائی سے زیادہ عرصہ حبشہ میں مقیم رہے۔",
+          "دوم، طائف کا سفر اور مطعم بن عدی کی پناہ قبول کرنا اس بات کا ثبوت ہے کہ سچا توکل جائز عملی تدابیر اور قانونی تحفظ کے خلاف نہیں۔ سوم، طائف اور مکہ والوں پر پہاڑ گرانے سے انکار 'رحمۃ للعالمین' (21:107) کی عملی تفسیر ہے: نبوت کا مقصد انسانوں کو مٹانا نہیں بلکہ نسلوں کو ہدایت تک پہنچانا ہے—اور گیارہ سال کے اندر مکہ اور طائف دونوں اسلام کے قلعے بن گئے۔"
+        ],
+        "ar": [
+          "يستنبط الفقهاء من هذه الأحداث قواعد كبرى: أولها جواز إقامة المسلم بأمان واحترام للقانون العادل في بلد غير مسلم يكفل حرية العبادة كما في هجرة الحبشة. وثانيها أن التوكل الحقيقي يقترن بالأخذ بالأسباب المشروعة كالسعي إلى الطائف وقبول جوار المطعم بن عدي.",
+          "وثالثها أن رفضه ﷺ إهلاك خصومه رغم أشد الأذى يجسد معنى ﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ﴾، وقد تحققت نبوءته فدخلت مكة والطائف جميعاً في الإسلام."
+        ],
+        "hi": [
+          "इस्लामी विधिवेत्ता इन घटनाओं से महत्वपूर्ण सिद्धांत निकालते हैं। प्रथम, अबीसीनिया की हिजरत सिद्ध करती है कि जहाँ न्याय और धार्मिक स्वतंत्रता सुरक्षित हो, वहाँ मुस्लिम किसी ग़ैर-मुस्लिम राज्य में शांतिपूर्ण और जिम्मेदार नागरिक के रूप में रह सकते हैं। द्वितीय, ताइफ़ की यात्रा और मुतइम बिन अदी का संरक्षण स्वीकार करना बताता है कि सच्चा तवक्कुल (ईश्वर-भरोसा) व्यावहारिक प्रयासों और कूटनीति के विपरीत नहीं है।",
+          "तृतीय, पहाड़ों के फ़रिश्ते को रोकना 'विश्व के लिए करुणा' (21:107) का सजीव प्रमाण है—पैग़ंबरी उद्देश्य शत्रुओं का विनाश नहीं, बल्कि भावी पीढ़ियों का उद्धार है; और ग्यारह वर्षों में मक्का व ताइफ़ दोनों ने इस्लाम स्वीकार कर लिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Vol. 3 — Legal and spiritual wisdom from Abyssinia, the Boycott, and Ta'if",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Historical Sources",
+        "ur": "متعلقہ تاریخی مآخذ",
+        "ar": "المصادر التاريخية المعتمدة",
+        "hi": "संबंधित ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "These events are documented across Sahih al-Bukhari (3139, 3231, 3728, 3876–3884), Sahih Muslim (1795), Musnad Imam Ahmad (Umm Salamah's RA detailed narrative of Ja'far's speech before the Negus), Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, Seerat-un-Nabi, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "یہ واقعات صحیح بخاری (3139، 3231، 3728، 3876-3884)، صحیح مسلم (1795)، مسند احمد (دربارِ نجاشی میں حضرت امِ سلمہؓ کی مفصل روایت)، سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد، سیرت النبی ﷺ اور الرحیق المختوم میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تُوثّق هذه الأحداث في صحيح البخاري وصحيح مسلم ومسند الإمام أحمد (حديث أم سلمة المطول في هجرة الحبشة) وسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "इन घटनाओं का दस्तावेज़ीकरण सहीह बुखारी, सहीह मुस्लिम, मुसनद अहमद (उम्मे सलमा रज़ि. द्वारा अबीसीनिया का विस्तृत विवरण), सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम में मिलता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Detailed chapters on Abyssinia, Shi'b Abi Talib, Year of Sorrow, and Ta'if",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts: The Ta'if Supplication Chain and Return of First Abyssinian Emigrants",
+        "ur": "تاریخی روایات کے اختلافات: دعائے طائف کی سند اور مہاجرینِ حبشہ کی پہلی واپسی",
+        "ar": "اختلاف الروايات التاريخية: إسناد دعاء الطائف وسبب عودة المهاجرين الأولين",
+        "hi": "ऐतिहासिक विवरणों के मतभेद: ताइफ़ की दुआ की सनद और प्रथम शरणार्थियों की वापसी"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars note two critical distinctions in this chapter. First, while the heart-rending Ta'if supplication ('Allahumma ilayka ashku da'fa quwwati...') recorded by Ibn Ishaq and at-Tabarani is celebrated for its sublime spiritual meaning and consistent with the Quran, Hadith critics note that its chain of transmission is Mursal/weak (Tier 2 Seerah report), whereas the Angel of the Mountains incident in Sahih al-Bukhari (3231) and Sahih Muslim (1795) is Tier 1 Muttafaqun Alayh (agreed upon as Sahih).",
+          "Second, regarding why a small group of the first Abyssinian emigrants briefly returned to Makkah before emigrating a second time, classical historians like Ibn Hisham report false rumors reaching Abyssinia that Makkah had accepted Islam after Quraysh prostrated in awe upon hearing the Prophet ﷺ recite Surah An-Najm (Sahih al-Bukhari 1071). Scholars such as Imam al-Bayhaqi, Qadi Iyad, Ibn Kathir, and al-Albani conclusively refuted the fabricated 'Gharaniq' interpolation attached in later weak chronicles, affirming that Quraysh simply prostrated involuntarily to the majesty of Surah An-Najm's final verse."
+        ],
+        "ur": [
+          "اس باب میں محققین دو اہم علمی امتیازات بیان کرتے ہیں۔ اول، طائف کی مشہور رقت انگیز دعا ('اللھم الیک اشکو ضعف قوتی...') جو ابن اسحاق اور طبرانی میں منقول ہے، معنوی اعتبار سے نہایت جلیل القدر ہے مگر اسنادی لحاظ سے درجہ دوم کی مرسل/ضعیف تاریخی روایت ہے، جبکہ پہاڑوں کے فرشتے کا واقعہ صحیح بخاری (3231) اور صحیح مسلم (1795) میں درجہ اول کی متفق علیہ صحیح حدیث ہے۔",
+          "دوم، حبشہ سے چند مہاجرین کی عارضی واپسی کا سبب یہ افواہ تھی کہ اہلِ مکہ مسلمان ہو گئے ہیں، جو سورۃ النجم کی تلاوت پر قریش کے سجدہ کرنے کے واقعے (صحیح بخاری 1071) سے پھیلی تھی۔ امام بیہقی، قاضی عیاض اور حافظ ابن کثیر نے اس سے جوڑے جانے والے باطل 'قصۂ غرانیق' کو اسنادی و عقلی دلائل سے قطعی طور پر مردود قرار دیا ہے۔"
+        ],
+        "ar": [
+          "ينبّه المحققون على مسألتين: الأولى أن دعاء الطائف المشهور «اللهم إليك أشكو ضعف قوتي...» وإن صح معناه ووافق أصول الشرع إلا أن إسناده عند ابن إسحاق والطبراني ضعيف مرسل، بينما ثبت حديث ملك الجبال بأعلى درجات الصحة في الصحيحين.",
+          "والثانية سبب رجوع بعض مهاجري الحبشة الأولين عقب إشاعة إسلام قريش لسجودهم عند تلاوة سورة النجم (صحيح البخاري 1071)، وقد فند العلماء المحققون كالقاضي عياض والبيهقي وابن كثير قصة «الغرانيق» المكذوبة سنداً ومتناً."
+        ],
+        "hi": [
+          "विद्वान यहाँ दो महत्वपूर्ण अंतर स्पष्ट करते हैं। प्रथम, ताइफ़ की प्रसिद्ध मर्मस्पर्शी दुआ ('ऐ अल्लाह, मैं अपनी दुर्बलता की शिकायत तुझसे करता हूँ...') का भाव अत्यंत उच्च है, किंतु हदीस-आलोचना की दृष्टि से इसकी सनद स्तर-2 ऐतिहासिक है, जबकि पर्वतों के फ़रिश्ते का प्रसंग सहीह बुखारी (3231) व सहीह मुस्लिम (1795) में स्तर-1 सर्वसम्मत सहीह है।",
+          "द्वितीय, सूरह अन-नज्म के पाठ पर क़ुरैश के सजदे (सहीह अल-बुखारी 1071) के बाद अफ़वाह से कुछ शरणार्थी लौटे; बैहक़ी, क़ाज़ी इयाज़ और इब्न कसीर ने इससे जोड़ी गई निराधार 'ग़रानीक़' कथा का पूर्ण खंडन किया है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 17, Hadith 1071 — Prostration of Muslims and Makkans upon hearing Surah An-Najm",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1071"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Impact: Internationalizing Islam and Preparing for the Breakthrough of Isra and Madinah",
+        "ur": "اثرات و نتائج: اسلام کی بین الاقوامی وسعت اور اسراء و مدینہ کے باب کی تمہید",
+        "ar": "الآثار والنتائج: عالمية الدعوة والتمهيد لمعجزة الإسراء وفتح باب المدينة",
+        "hi": "परिणाम और प्रभाव: इस्लाम का अंतरराष्ट्रीय विस्तार और इसरा व मदीना के नए अध्याय की भूमिका"
+      },
+      "paragraphs": {
+        "en": [
+          "Though the Year of Sorrow and Ta'if appeared outwardly like total defeat, they marked the exact pivot from local survival to universal expansion. Abyssinia established an enduring bridge of African-Islamic solidarity; the boycott exposed Quraysh's cruelty to fair-minded Makkans; and Ta'if's rejection prompted the Prophet ﷺ to look toward visiting pilgrimage tribes from across Arabia—opening the door directly to the miracle of Al-Isra wal-Mi'raj and the delegations of Yathrib at Aqabah."
+        ],
+        "ur": [
+          "بظاہر عام الحزن اور سفرِ طائف شدید ترین شکست و ناکامی کے لمحات محسوس ہوتے تھے، مگر حقیقت میں یہی دور اسلام کی عالمگیر توسیع کا نقطۂ آغاز بنا۔ حبشہ نے افریقہ کے ساتھ دائمی اخوت قائم کی، مقاطعے نے قریش کا ظلم خود اہلِ مکہ کے سامنے بے نقاب کیا، اور طائف کے انکار کے بعد آپ ﷺ نے حج پر آنے والے عرب قبائل کو دعوت دی—جس سے معجزۂ اسراء و معراج اور یثرب (مدینہ) کی نصرت کا دروازہ کھل گیا۔"
+        ],
+        "ar": [
+          "رغم أن عام الحزن ورحلة الطائف بدَوا ظاهرياً ذروة المحنة، إلا أنهما كانا نقطة التحول نحو العالمية؛ فقد فتحت الحبشة أفق الإسلام في إفريقيا، وكشف الحصار قسوة قريش، ومهّد رفض الطائف لمعجزة الإسراء والمعراج ولقاء وفود يثرب في العقبة."
+        ],
+        "hi": [
+          "बाह्य रूप से शोक वर्ष और ताइफ़ पराजय जैसे प्रतीत होते थे, किंतु वास्तव में वे विश्वव्यापी विस्तार के निर्णायक मोड़ बने। अबीसीनिया ने अफ़्रीका में इस्लाम की आधारशिला रखी, बहिष्कार ने क़ुरैश की क्रूरता उजागर की, और ताइफ़ के बाद नबी ﷺ ने हज के अवसर पर बाहरी क़बीलों को संदेश देना आरंभ किया—जिससे इसरा-मेअराज और मदीना की राह खुली।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Transition from the Year of Sorrow and Ta'if to the broader Arabian mission",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Key Lessons: Refusing Despair, Choosing Mercy Over Revenge, and Valuing Justice Everywhere",
+        "ur": "اہم اسباق: مایوسی سے انکار، انتقام پر رحمت کی ترجیح اور ہر جگہ عدل کی قدر",
+        "ar": "الدروس والعبر: رفض اليأس، وإيثار الرحمة على الانتقام، وتقدير العدل حيثما وُجد",
+        "hi": "प्रमुख शिक्षाएँ: निराशा का त्याग, प्रतिशोध के स्थान पर करुणा और सर्वत्र न्याय का सम्मान"
+      },
+      "paragraphs": {
+        "en": [
+          "Three profound lessons anchor this chapter. First, when every earthly door closes—loss of loved ones, economic siege, violent rejection—the believer turns directly to Allah without bitterness, trusting that relief often stands right behind the darkest hour. Second, the Prophet's ﷺ refusal to crush Ta'if teaches that anger must never hijack a believer's vision for future generations. Third, his praise of the Christian Negus and non-Muslim al-Mut'im ibn Adi proves that Islam recognizes, respects, and reciprocates justice and human decency wherever they appear."
+        ],
+        "ur": [
+          "اس باب کے تین گہرے اسباق ہیں۔ اول، جب تمام دنیاوی سہارے ٹوٹ جائیں تو مومن مایوسی یا کڑواہٹ کے بجائے اللہ کی طرف رجوع کرتا ہے، کیونکہ شدید تاریکی کے فوراً بعد کشادگی کی سحر طلوع ہوتی ہے۔ دوم، طائف میں پہاڑ گرانے سے انکار سکھاتا ہے کہ غصہ کبھی داعی کی بصیرت پر غالب نہیں آنا چاہیے۔ سوم، عادل نجاشی اور مطعم بن عدی کی تحسین واضح کرتی ہے کہ اسلام عدل، مروت اور انسانی احسان کی قدر ہر انسان میں کرتا ہے۔"
+        ],
+        "ar": [
+          "نتعلم من هذا الفصل ثلاثة دروس جوهرية: أولها أن المؤمن لا ييأس عند انغلاق الأسباب بل يصدق اللجوء إلى الله؛ وثانيها أن الرحمة بالمستقبل وأجياله تسمو فوق شهوة الانتقام؛ وثالثها أن الإسلام يعترف بالعدل والفضل للناس جميعاً كما كرّم النبي ﷺ النجاشي والمطعم بن عدي."
+        ],
+        "hi": [
+          "इस अध्याय से तीन गहन शिक्षाएँ मिलती हैं: प्रथम, सभी सांसारिक सहारे छूटने पर भी विश्वासी निराश नहीं होता और अल्लाह की ओर उन्मुख रहता है; द्वितीय, क्रोध को कभी भावी पीढ़ियों के प्रति करुणा पर हावी नहीं होने देना चाहिए; और तृतीय, नजाशी व मुतइम बिन अदी के प्रति सम्मान दर्शाता है कि इस्लाम प्रत्येक व्यक्ति के न्याय और मानवता की कद्र करता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Al-Inshirah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Al-Inshirah (94:5–6) — With hardship comes ease",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/94/5-6"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life: Dignified Citizenship, Interfaith Dialogue, and Resilience in Grief",
+        "ur": "عصرِ حاضر میں تطبیق: باوقار شہریت، بین المذاہب مکالمہ اور غم و صدمے میں استقامت",
+        "ar": "التطبيق المعاصر: المواطنة الصالحة، والحوار الحضاري، والصمود في الفقد",
+        "hi": "आधुनिक जीवन में अनुप्रयोग: गरिमामय नागरिकता, अंतरधार्मिक संवाद और शोक में धैर्य"
+      },
+      "paragraphs": {
+        "en": [
+          "Muslims living as minorities in diverse societies today find their finest prophetic blueprint in Ja'far ibn Abi Talib (RA) in Abyssinia: articulating Islamic values clearly and honestly without apologetics or arrogance, emphasizing shared moral ground (compassion, truthfulness, reverence for the prophets), and contributing loyally to a just society. Likewise, anyone enduring bereavement, economic boycott, or career rejection can draw living strength from the Year of Sorrow and Ta'if—turning pain into prayer rather than hatred."
+        ],
+        "ur": [
+          "مختلف معاشروں میں اقلیت کے طور پر بسنے والے مسلمانوں کے لیے حبشہ میں حضرت جعفر طیارؓ کا طرزِ عمل بہترین رہنمائی ہے: بلا خوف و مرعوبیت اسلام کی اخلاقی تعلیمات کی سچی ترجمانی، مشترکہ انسانی اقدار کی بنیاد پر باوقار مکالمہ اور عادل معاشرے کا وفادار و مثبت شہری بننا۔ اسی طرح عزیزوں کی جدائی یا شدید معاشی بحران میں مبتلا ہر فرد عام الحزن اور طائف سے حوصلہ پا سکتا ہے کہ دکھ کو نفرت کے بجائے دعا اور صبر میں ڈھالا جائے۔"
+        ],
+        "ar": [
+          "يجد المسلمون المقيمون في المجتمعات المتنوعة قدوتهم المثلى في موقف جعفر رضي الله عنه بالحبشة: عرضٌ صادقٌ وواثقٌ لقيم الإسلام، وحوارٌ محترمٌ يبرز المشترك الإنساني، ومواطنةٌ صالحة تحفظ العهود. كما يجد كل من مرّ بفقدٍ أو أزمةٍ في عام الحزن والطائف سلوى لتحويل الألم إلى دعاء ورحمة."
+        ],
+        "hi": [
+          "विविध समाजों में रहने वाले मुसलमानों के लिए अबीसीनिया में जाफ़र (रज़ि.) का आचरण सर्वोत्तम आदर्श है—आत्मविश्वास और सम्मान के साथ इस्लामी मूल्यों का स्पष्ट प्रस्तुतीकरण, साझा मानवीय नैतिकता पर संवाद और न्यायप्रिय समाज में सकारात्मक योगदान। साथ ही शोक या संकट से गुज़र रहा प्रत्येक व्यक्ति शोक वर्ष और ताइफ़ से पीड़ा को घृणा के बजाय प्रार्थना व धैर्य में बदलने की प्रेरणा ले सकता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Al-Mumtahanah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Al-Mumtahanah (60:8) — Acting kindly and justly toward peaceful non-Muslims",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/60/8"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المصادر والمراجع للاستزادة",
+        "hi": "संदर्भ ग्रंथ और आगे का अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "For full primary texts, study Sahih al-Bukhari (3139, 3231, 3728, 3876–3884), Sahih Muslim (1795), Surah Maryam (19), and Surah Al-Ahqaf (46:29–32), alongside Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "مکمل بنیادی متون کے لیے صحیح بخاری (3139، 3231، 3728، 3876-3884)، صحیح مسلم (1795)، سورۃ مریم اور سورۃ الاحقاف کے ساتھ سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کا مطالعہ کریں۔"
+        ],
+        "ar": [
+          "للاستزادة يُراجع صحيح البخاري وصحيح مسلم وسورتا مريم والأحقاف مع سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "पूर्ण मूल पाठ के लिए सहीह बुखारी (3139, 3231, 3728, 3876–3884), सहीह मुस्लिम (1795), सूरह मरयम व अल-अहक़ाफ़ के साथ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम पढ़ें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari — Book 63",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Chapters on the Migration to Abyssinia, Death of Abu Talib, and Makkan Trials",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari/63"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (Urdu)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Publisher book edition — Abyssinia, Boycott, Year of Sorrow & Ta'if",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Abdul-Malik ibn Hisham",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Islam Museum Source Catalogue Record",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    }
+  ]
+}

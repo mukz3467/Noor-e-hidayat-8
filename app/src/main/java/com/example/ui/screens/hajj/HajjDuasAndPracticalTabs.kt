@@ -39,6 +39,11 @@ fun HajjDuasTab(
     val uriHandler = LocalUriHandler.current
     val currentPlayingId by DuaAudioPlayer.currentDuaId.collectAsStateWithLifecycle()
     val isPlaying by DuaAudioPlayer.isPlaying.collectAsStateWithLifecycle()
+    val academyDuas = remember { HajjAcademyDataLoader.loadAcademyDuas(context) }
+    var selectedCategory by remember { mutableStateOf<HajjDuaCategory?>(null) }
+    val filteredAcademyDuas = remember(academyDuas, selectedCategory) {
+        if (selectedCategory == null) academyDuas else academyDuas.filter { it.category == selectedCategory }
+    }
 
     LazyColumn(
         contentPadding = PaddingValues(16.dp),
@@ -196,6 +201,34 @@ fun HajjDuasTab(
                 }
             }
         }
+
+        if (academyDuas.isNotEmpty()) {
+            item(key = "stage6_dua_academy_hdr") {
+                Column(modifier = Modifier.padding(top = 8.dp)) {
+                    Text(
+                        text = HajjAcademyStrings.t(
+                            language,
+                            "Stage 6: Complete Hajj & Umrah Dua Academy (23 Occasions)",
+                            "مرحلہ 6: حج و عمرہ کی مستند دعاؤں کی اکیڈمی (23 مواقع)",
+                            "المرحلة ٦: أكاديمية الأدعية والأذكار المأثورة (٢٣ موضعاً)",
+                            "चरण 6: संपूर्ण हज व उमराह दुआ अकादमी (23 अवसर)"
+                        ),
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        color = MaterialTheme.colorScheme.onBackground,
+                        modifier = Modifier.testTag("hajj_duas_stage6_header")
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    HajjDuaCategoryFilterRow(
+                        language = language,
+                        selected = selectedCategory,
+                        onSelect = { selectedCategory = it }
+                    )
+                }
+            }
+            items(filteredAcademyDuas, key = { "acad_${it.id}" }) { academyDua ->
+                HajjAcademyDuaCard(language = language, dua = academyDua)
+            }
+        }
     }
 }
 
@@ -209,7 +242,9 @@ fun HajjPracticalTab(
     onSaveNote: (title: String, content: String, noteId: String?) -> Unit,
     onDeleteNote: (String) -> Unit
 ) {
+    val context = LocalContext.current
     val uriHandler = LocalUriHandler.current
+    val officialNotices = remember { HajjAcademyDataLoader.loadOfficialNotices(context) }
     val allItems = remember(state.customChecklistItems) {
         HajjDuasAndChecklistsData.defaultChecklists + state.customChecklistItems
     }
@@ -492,6 +527,36 @@ fun HajjPracticalTab(
                     }
                     Icon(Icons.Default.OpenInNew, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
                 }
+            }
+        }
+
+        if (officialNotices.isNotEmpty()) {
+            item(key = "separated_official_notices_hdr") {
+                Card(
+                    shape = RoundedCornerShape(14.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 6.dp)
+                        .testTag("hajj_practical_official_banner")
+                ) {
+                    Column(modifier = Modifier.padding(14.dp)) {
+                        Text(
+                            text = HajjAcademyStrings.officialSeparationHeader(language),
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                            color = MaterialTheme.colorScheme.onTertiaryContainer
+                        )
+                        Spacer(modifier = Modifier.height(4.dp))
+                        Text(
+                            text = HajjAcademyStrings.officialSeparationSub(language),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onTertiaryContainer
+                        )
+                    }
+                }
+            }
+            items(officialNotices, key = { "notice_${it.id}" }) { notice ->
+                OfficialGovernmentNoticeCard(language = language, notice = notice)
             }
         }
     }

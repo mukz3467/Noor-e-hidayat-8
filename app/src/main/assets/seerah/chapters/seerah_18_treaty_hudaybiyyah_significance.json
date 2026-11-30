@@ -1,0 +1,607 @@
+{
+  "articleId": "seerah_18_treaty_hudaybiyyah_significance",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 26,
+  "methodologyNote": {
+    "en": "Companion to Lesson 12's narrative of the journey, this analytical chapter examines the Treaty of al-Hudaybiyyah (6–8 AH) as a masterwork of Islamic diplomacy, international law (Siyar), and strategic statesmanship. It draws directly on Surah al-Fath (48:1–29), Surah al-Mumtahanah (60:10), Sahih al-Bukhari (Kitab ash-Shurut 2731–2732, including the complete Abu Basir episode and Umrat al-Qada'), Sahih Muslim (1783–1785), Imam az-Zuhri's classical assessment in Sirat Ibn Hisham, Ibn al-Qayyim's Zad al-Ma'ad, Ibn Kathir's Al-Bidaya wa al-Nihaya, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+    "ur": "سبق ۱۲ کے تاریخی تسلسل کے تکملے کے طور پر یہ تجزیاتی باب صلح حدیبیہ (۶ تا ۸ ہجری) کا اسلامی سفارت کاری، بین الاقوامی قانون (سیر) اور دوراندیش ریاست سازی کے تناظر میں گہرا مطالعہ پیش کرتا ہے۔ اس کی بنیاد سورۃ الفتح (۴۸: ۱–۲۹)، سورۃ الممتحنہ (۶۰: ۱۰)، صحیح بخاری (کتاب الشروط ۲۷۳۱–۲۷۳۲—بشمول حضرت ابو بصیرؓ کا واقعہ اور عمرۃ القضاء)، صحیح مسلم (۱۷۸۳–۱۷۸۵)، امام زہری کے مشہور تجزیے (سیرت ابن ہشام)، زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم پر ہے۔",
+    "ar": "يستكمل هذا الفصل التحليلي الدرس الثاني عشر بدراسة معمّقة لصلح الحديبية (٦-٨ هـ) بوصفه أنموذجاً عبقرياً للدبلوماسية الإسلامية والقانون الدولي (السير) وبُعد النظر الاستراتيجي، استناداً إلى سورة الفتح (٤٨: ١-٢٩)، والممتحنة (٦٠: ١٠)، وصحيح البخاري (كتاب الشروط ٢٧٣١-٢٧٣٢ وقصة أبي بصير)، وصحيح مسلم، وتحليل الإمام الزهري في سيرة ابن هشام، وزاد المعاد والبداية والنهاية والرحيق المختوم.",
+    "hi": "पाठ 12 के ऐतिहासिक वृत्तांत के पूरक के रूप में यह विश्लेषणात्मक अध्याय हुदैबिया की संधि (6–8 हिजरी) का इस्लामी कूटनीति, अंतर्राष्ट्रीय विधि (सियर) और दीर्घकालिक रणनीति की दृष्टि से गहन विश्लेषण करता है। यह सूरह अल-फ़तह (48:1–29), सूरह अल-मुम्तहिना (60:10), सहीह अल-बुखारी (2731–2732, अबू बसीर प्रकरण सहित), सहीह मुस्लिम, इमाम ज़ुहरी के विश्लेषण, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम पर आधारित है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Strategic Context: Breaking a Nineteen-Year Wall of Hostility",
+        "ur": "اسٹریٹجک پس منظر: انیس سالہ عداوت کی دیوار کا انہدام",
+        "ar": "السياق الاستراتيجي: كسر جدار العداء الممتد تسعة عشر عاماً",
+        "hi": "रणनीतिक संदर्भ: उन्नीस वर्षों की शत्रुता की दीवार को तोड़ना"
+      },
+      "paragraphs": {
+        "en": [
+          "To understand why Allah called the Treaty of al-Hudaybiyyah 'a manifest victory' (Fathan Mubina, Surah al-Fath 48:1) before a single sword was drawn, one must grasp the structural barrier Islam faced in 6 AH. For nineteen years—thirteen in Makkah and six in Madinah—Quraysh had maintained an iron ideological and military blockade around the Prophet's ﷺ message. Constant warfare kept tribal Arabia polarized into armed camps: ordinary citizens rarely had the calm, unthreatened space to sit with Muslims, hear the Quran recited, or observe Islamic character firsthand.",
+          "Prophet Muhammad ﷺ recognized a timeless truth of human persuasion: truth flourishes fastest in peace, whereas falsehood depends on fear and perpetual war to silence inquiry. Securing a ten-year cessation of hostilities—even at the cost of temporary symbolic concessions—dismantled Quraysh's sole remaining weapon: the psychological state of war."
+        ],
+        "ur": [
+          "یہ سمجھنے کے لیے کہ اللہ تعالیٰ نے بغیر کسی تلوار چلائے صلح حدیبیہ کو 'فتحِ مبین' (سورۃ الفتح ۴۸: ۱) کیوں قرار دیا، ۶ ہجری کی اصل رکاوٹ کو سمجھنا ضروری ہے۔ انیس سال تک—تیرہ سال مکہ میں اور چھ سال مدینہ میں—قریش نے اسلام کے گرد ایک آہنی عسکری اور پروپیگنڈا حصار کھینچ رکھا تھا۔ مسلسل جنگی ماحول کے باعث عام عرب قبائل کو کبھی پرامن ماحول میں مسلمانوں کے قریب بیٹھ کر قرآن سننے اور اسلامی اخلاق کا مشاہدہ کرنے کا موقع نہ ملتا تھا۔",
+          "نبی اکرم ﷺ نے انسانی دعوت کی ایک آفاقی حقیقت کو بھانپ لیا تھا کہ حق ہمیشہ امن کے ماحول میں تیزی سے پھیلتا ہے جبکہ باطل کو بقا کے لیے خوف اور جنگ کے ماحول کی ضرورت ہوتی ہے۔ چنانچہ وقتی ظاہری شرائط قبول کر کے دس سالہ امن حاصل کر لینے نے قریش کا سب سے بڑا ہتھیار—یعنی مستقل حالتِ جنگ—ان کے ہاتھ سے چھین لیا۔"
+        ],
+        "ar": [
+          "لفهم سر تسمية القرآن لصلح الحديبية 'فتحاً مبيناً' (الفتح ٤٨: ١)، ينبغي إدراك العائق الأكبر الذي واجه الدعوة حتى السنة السادسة للهجرة؛ فقد فرضت قريش طوال تسعة عشر عاماً حصاراً نفسياً وعسكرياً حال دون تواصل العرب السلمي مع المسلمين وسماع القرآن بهدوء. وأدرك النبي ﷺ ببصيرته أن الحق ينتشر أسرع في أجواء السلم، فانتزع هدنة عشر سنوات أسقطت سلاح قريش الوحيد: استمرار الحرب."
+        ],
+        "hi": [
+          "यह समझने के लिए कि अल्लाह ने हुदैबिया की संधि को 'स्पष्ट विजय' (सूरह अल-फ़तह 48:1) क्यों कहा, 6 हिजरी की वास्तविक बाधा को जानना आवश्यक है। उन्नीस वर्षों से क़ुरैश ने निरंतर युद्ध और भय की ऐसी दीवार खड़ी कर रखी थी कि सामान्य लोग शांत वातावरण में मुसलमानों से मिल नहीं पाते थे। नबी ﷺ जानते थे कि सत्य शांति में सबसे तेज़ी से फैलता है; अतः दस वर्ष का युद्धविराम प्राप्त कर उन्होंने क़ुरैश का सबसे बड़ा हथियार—निरंतर युद्ध का वातावरण—समाप्त कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fath (48:1): Naming the Treaty of Hudaybiyyah a Manifest Victory",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/1"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Diplomatic Architecture: Analyzing Every Clause of the Treaty",
+        "ur": "سفارتی ساخت: صلح حدیبیہ کی ایک ایک شق کا تجزیہ",
+        "ar": "الهندسة الدبلوماسية: تحليل بنود معاهدة الحديبية بنداً بنداً",
+        "hi": "कूटनीतिक संरचना: संधि के प्रत्येक अनुच्छेद का विश्लेषण"
+      },
+      "paragraphs": {
+        "en": [
+          "Each of the four core clauses negotiated between the Prophet ﷺ and Suhayl ibn Amr carried hidden strategic brilliance that initially escaped short-term observers:",
+          "Clause 1 — Ten-Year Armistice: Both sides agreed to lay down arms for ten years, ensuring total safety of travel, trade, and speech. For Quraysh, this seemed to protect their Syrian trade route; for Islam, it immediately legalized open Da'wah across the entire Arabian Peninsula and freed Madinah's flanks from Makkan interference.",
+          "Clause 2 — Sovereign Recognition & Postponed Umrah: Agreeing to postpone the Umrah to the following year—when Quraysh would vacate Makkah entirely for three full days while the Muslims entered openly to worship at the Ka'bah—extracted something unprecedented: Quraysh's formal diplomatic recognition of the Madinan state as an equal sovereign treaty partner and guaranteed public Muslim worship in the heart of Makkah within twelve months.",
+          "Clause 3 — Freedom of Tribal Alliances: Allowing any Arabian tribe to ally freely with Muhammad ﷺ broke Quraysh's centuries-old monopoly over tribal legitimacy. Banu Khuza'ah immediately aligned with the Prophet ﷺ, placing a friendly tribal network right on Makkah's doorstep.",
+          "Clause 4 — The Asymmetric Extradition Clause: Returning Makkan men who came to Madinah without guardian permission initially looked harsh, yet the Prophet ﷺ foresaw its deeper wisdom: any sincere Muslim returned to Makkah would become a living preacher inside Quraysh's own homes, while anyone abandoning Islam to join Makkah was of no benefit to Madinah anyway—and as the Abu Basir episode soon proved, the clause ultimately backfired completely on Quraysh themselves."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ اور سہیل بن عمرو کے مابین طے پانے والی چاروں شقوں میں گہری اسٹریٹجک حکمت پوشیدہ تھی جو وقتی جذبات میں بظاہر نظر نہیں آ رہی تھی:",
+          "شق ۱ — دس سالہ جنگ بندی: اس سے سفر، تجارت اور دعوت کے لیے مکمل امن قائم ہو گیا۔ قریش نے سمجھا ان کا شامی تجارتی راستہ محفوظ ہو گیا، جبکہ اسلام کو پورے عرب میں کھلی تبلیغ کا آئینی حق مل گیا۔",
+          "شق ۲ — مساوی ریاستی تسلیم شدگی اور اگلے سال عمرہ: اگلے سال قریش کا تین دن کے لیے مکہ خالی کر کے مسلمانوں کو بیت اللہ میں آزادانہ عبادت کا موقع دینا اس بات کا باضابطہ اعلان تھا کہ قریش نے مدینہ کی اسلامی ریاست کو برابر کی خود مختار طاقت تسلیم کر لیا ہے۔",
+          "شق ۳ — قبائلی حلف کی آزادی: اس شق نے عرب قبائل پر قریش کی صدیوں کی اجارہ داری ختم کر دی، اور بنو خزاعہ نے فوراً نبی اکرم ﷺ کا حلیف بن کر مکہ کے دروازے پر اسلامی حلیفوں کا دائرہ قائم کر دیا۔",
+          "شق ۴ — پناہ گزینوں کی واپسی کی غیر متوازن شق: بظاہر یہ شرط سخت تھی، مگر نبی اکرم ﷺ کی دوربینی یہ تھی کہ جو مخلص مسلمان مکہ لوٹایا جائے گا وہ وہیں دعوت کا چراغ بنے گا اور جو اسلام چھوڑ کر مکہ جائے اس کی مدینہ کو ضرورت نہیں—اور جلد ہی حضرت ابو بصیرؓ کے واقعے نے اس شق کو خود قریش کے لیے ناقابلِ برداشت بنا دیا۔"
+        ],
+        "ar": [
+          "انطوى كل بند من بنود الحديبية الأربعة على عبقرية استراتيجية بعيدة المدى: فالبند الأول (هدنة عشر سنوات) أتاح حرية الدعوة في أنحاء الجزيرة؛ والبند الثاني (عمرة القضاء مع إخلاء مكة ثلاثة أيام) انتزع اعترافاً دبلوماسياً رسمياً بدولة المدينة نداً مساوياً؛ والبند الثالث (حرية تحالف القبائل) كسر احتكار قريش للزعامة العربية ودخلت خزاعة فوراً في عقد النبي ﷺ؛ أما البند الرابع (ردّ من جاء من قريش دون إذن وليه) فقد سرعان ما انقلب وبالاً على قريش نفسها في قضية أبي بصير."
+        ],
+        "hi": [
+          "नबी ﷺ और सुहैल इब्न अम्र के बीच तय हुए चारों प्रमुख अनुच्छेदों में गहरी रणनीतिक दूरदर्शिता छिपी थी: (1) दस वर्ष का युद्धविराम पूरे अरब में शांतिपूर्ण संवाद और प्रचार का द्वार खोल गया; (2) अगले वर्ष तीन दिन के लिए मक्का ख़ाली कर मुसलमानों को उमराह करने देने से क़ुरैश ने मदीना राज्य को समान संप्रभु शक्ति के रूप में मान्यता दी; (3) क़बीलों को स्वतंत्र गठबंधन की अनुमति ने क़ुरैश का एकाधिकार तोड़ा; और (4) प्रत्यर्पण की शर्त जल्द ही अबू बसीर प्रकरण के माध्यम से स्वयं क़ुरैश पर भारी पड़ गई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab ash-Shurut (Hadith 2731): Exact treaty terms and subsequent diplomatic evolution",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Post-Treaty Evolution: Abu Basir, Female Refugees, Umrat al-Qada', and Top Conversions",
+        "ur": "معاہدے کے بعد کے اہم موڑ: حضرت ابو بصیرؓ، مہاجر خواتین، عمرۃ القضاء اور نامور سرداروں کا اسلام",
+        "ar": "تطورات ما بعد الصلح: أبو بصير والمهاجرات وعمرة القضاء وإسلام القادة",
+        "hi": "संधि के बाद के घटनाक्रम: अबू बसीर, महिला शरणार्थी, उमराह अल-क़ज़ा और प्रमुख सेनापतियों का इस्लाम"
+      },
+      "paragraphs": {
+        "en": [
+          "The two years between Hudaybiyyah (Dhul-Qa'dah 6 AH) and Fath Makkah (Ramadan 8 AH) vindicated the Prophet's ﷺ diplomacy with astonishing precision through four sequential developments:",
+          "1. The Legal Exemption of Believing Women (Surah al-Mumtahanah 60:10): Shortly after the treaty, believing women such as Umm Kulthum bint Uqbah (RA) fled Makkah to Madinah. When her brothers demanded her extradition, Allah revealed Surah al-Mumtahanah (60:10), prohibiting the return of tested believing women while instructing Muslims to reimburse their former husbands' dowries fairly—honoring financial equity without compromising women's safety and faith.",
+          "2. The Abu Basir Episode & Repeal of the Extradition Clause (Sahih al-Bukhari 2731): A newly converted Makkan named Abu Basir (Utbah ibn Asid, RA) escaped to Madinah. True to his signed word, the Prophet ﷺ handed him back to two Quraysh envoys. En route to Makkah at Dhul-Hulayfah, Abu Basir outsmarted his captors, broke free, and—knowing the Prophet ﷺ would honor the treaty if he stayed in Madinah—relocated independently to al-Is on the Red Sea coast outside Madinah's territory. Soon Abu Jandal (RA) and roughly seventy escaped Makkan Muslims joined him there. Bound by no treaty with Quraysh, this independent coastal enclave began intercepting Quraysh's lucrative Syrian trade caravans until Quraysh desperately wrote to the Prophet ﷺ pleading with him—by Allah and ties of kinship—to absorb Abu Basir's men into Madinah and formally cancel the extradition clause!",
+          "3. Umrat al-Qada' (Dhul-Qa'dah 7 AH): Exactly one year after Hudaybiyyah, the Prophet ﷺ and 2,000 Companions entered Makkah peacefully for three days while Quraysh watched in silence from the surrounding hills of Abu Qubays and Qu'ayqi'an. Witnessing the disciplined, dignified devotion of 2,000 Muslims praying behind the Prophet ﷺ in the Sacred Mosque melted decades of propaganda.",
+          "4. Voluntary Conversion of Quraysh's Premier Strategists (Safar 8 AH): Deeply moved by the peace and dignity of Umrat al-Qada', three of Makkah's sharpest minds—Khalid ibn al-Walid (the undefeated cavalry master of Uhud), Amr ibn al-As (Quraysh's premier diplomat), and Uthman ibn Talhah (keeper of the Ka'bah's key)—journeyed voluntarily to Madinah together and embraced Islam, prompting the Prophet ﷺ to remark happily: 'Makkah has cast to us the finest pieces of its own liver!'"
+        ],
+        "ur": [
+          "صلح حدیبیہ (ذوالقعدہ ۶ ہجری) اور فتحِ مکہ (رمضان ۸ ہجری) کے درمیانی دو برسوں نے چار تاریخی مراحل میں نبوی سفارت کاری کی صداقت پر مہر تصدیق ثبت کر دی:",
+          "۱۔ مومن مہاجر خواتین کا استثنا (سورۃ الممتحنہ ۶۰: ۱۰): معاہدے کے فوراً بعد حضرت ام کلثوم بنت عقبہؓ ہجرت کر کے مدینہ آئیں تو سورۃ الممتحنہ (۶۰: ۱۰) نازل ہوئی، جس نے مومن خواتین کی واپسی ممنوع قرار دی اور عدل کے تقاضے کے تحت ان کے مہر کی واپسی کا حکم دیا۔",
+          "۲۔ حضرت ابو بصیرؓ کا واقعہ اور سخت شرط کی منسوخی (صحیح بخاری ۲۷۳۱): مکہ سے فرار ہو کر مدینہ آنے والے حضرت ابو بصیرؓ کو نبی اکرم ﷺ نے معاہدے کی پاسداری کرتے ہوئے قریش کے دو نمائندوں کے حوالے کر دیا۔ راستے میں ذوالحلیفہ کے مقام پر ابو بصیرؓ ان کے قبضے سے آزاد ہو گئے اور مدینہ کے بجائے بحیرۂ احمر کے ساحل 'عیص' میں جا بسے جہاں حضرت ابو جندلؓ سمیت ستر کے قریب مکی مسلمان ان سے آ ملے۔ چونکہ وہ مدینہ کے معاہدے کے پابند نہ تھے، انہوں نے قریش کے شامی تجارتی قافلوں کا راستہ روک لیا، جس سے گھبرا کر خود قریش نے رسول اللہ ﷺ کو خط لکھ کر اللہ اور قرابت کا واسطہ دیا کہ ان سب کو مدینہ میں پناہ دے دیں اور واپسی کی شرط ختم کر دیں!",
+          "۳۔ عمرۃ القضاء (ذوالقعدہ ۷ ہجری): ٹھیک ایک سال بعد نبی اکرم ﷺ دو ہزار صحابہؓ کے ساتھ تین دن کے لیے پرامن مکہ میں داخل ہوئے جبکہ قریش پہاڑوں کی چوٹیوں سے مسلمانوں کے پرشکوہ طواف اور نماز کا منظر خاموشی سے دیکھتے رہے، جس سے برسوں کے تعصبات پگھل گئے۔",
+          "۴۔ قریش کے تین عظیم سرداروں کا قبولِ اسلام (صفر ۸ ہجری): عمرۃ القضاء کے گہرے اثر سے حضرت خالد بن ولیدؓ، حضرت عمرو بن العاصؓ اور حضرت عثمان بن طلحہؓ بخوشی مدینہ جا کر مسلمان ہو گئے، جس پر آپ ﷺ نے مسرت سے فرمایا: 'مکہ نے اپنے جگر کے بہترین ٹکڑے ہمارے حوالے کر دیے!'"
+        ],
+        "ar": [
+          "أثبتت السنتان التاليتان للصلح صحة الرؤية النبوية عبر أربعة تحولات متسارعة: أولاً، استثناء المهاجرات المؤمنات بنزول سورة الممتحنة (٦٠: ١٠) مع رد المهور بالعدل. ثانياً، قضية أبي بصير رضي الله عنه (صحيح البخاري ٢٧٣١) حين وفّى النبي ﷺ بردّه، فانفلت أبو بصير واستقر بساحل العيص ومعه أبو جندل وسبعون مسلماً يهددون تجارة قريش إلى الشام، حتى أرسلت قريش تناشد النبي ﷺ بالله والرحم أن يضمهم إلى المدينة ويلغي شرط الردّ!",
+          "ثالثاً، أداء عمرة القضاء (ذو القعدة ٧ هـ) في ألفي صحابي لمدة ثلاثة أيام وسط ذهول قريش المراقبين من الجبال. رابعاً، إسلام دهاة قريش وقادتها طوعاً في صفر سنة ٨ هـ: خالد بن الوليد وعمرو بن العاص وعثمان بن طلحة رضي الله عنهم، فقال النبي ﷺ: 'رمتكم مكة بأفلاذ كبدها!'."
+        ],
+        "hi": [
+          "हुदैबिया के बाद के दो वर्षों ने चार प्रमुख घटनाओं से नबी ﷺ की कूटनीति को पूरी तरह सही सिद्ध किया: (1) सूरह अल-मुम्तहिना (60:10) द्वारा मुस्लिम महिला शरणार्थियों की सुरक्षा और न्यायपूर्ण महर प्रतिपूर्ति; (2) अबू बसीर (रज़ि.) प्रकरण (सहीह अल-बुखारी 2731), जिसमें नबी ﷺ ने संधि निभाते हुए उन्हें लौटाया, पर वे रास्ते में मुक्त होकर मदीना की सीमा से बाहर अल-ईस तट पर जा बसे जहाँ अबू जंदल सहित 70 मुस्लिम उनके साथ जुड़ गए और क़ुरैश के व्यापार मार्ग को बाधित किया—अंततः स्वयं क़ुरैश ने नबी ﷺ से प्रत्यर्पण की शर्त समाप्त करने की विनती की!; (3) 7 हिजरी में 2,000 साथियों के साथ शांतिपूर्ण उमराह अल-क़ज़ा; और (4) ख़ालिद इब्न अल-वलीद, अम्र इब्न अल-आस और उस्मान इब्न तल्हा (रज़ि.) का स्वेच्छा से मदीना जाकर इस्लाम स्वीकार करना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab ash-Shurut (Hadith 2731): Complete Abu Basir & Abu Jandal narrative and Quraysh begging to repeal the extradition clause",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadith 4251–4256): Umrat al-Qada' in Dhul-Qa'dah 7 AH",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4251"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Diplomatic and Strategic Figures",
+        "ur": "کلیدی سفارتی و اسٹریٹجک شخصیات",
+        "ar": "أبرز الشخصيات الدبلوماسية والاستراتيجية",
+        "hi": "प्रमुख कूटनीतिक और रणनीतिक व्यक्तित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ modeled long-horizon visionary leadership—able to see two years ahead when almost every companion saw only immediate disappointment. Abu Bakr as-Siddiq (RA) stood as the lone companion whose immediate intuition matched the Prophet's ﷺ confidence. Umar ibn al-Khattab (RA) later acknowledged that Surah al-Fath completely transformed his understanding of strategic patience.",
+          "Abu Basir (RA) and Abu Jandal (RA) demonstrated resourcefulness and fidelity without compromising the Prophet's ﷺ treaty obligations. Umm Kulthum bint Uqbah (RA) catalyzed the Quranic protection of female refugees. Khalid ibn al-Walid (RA), Amr ibn al-As (RA), and Uthman ibn Talhah (RA) embodied the decisive intellectual victory of Hudaybiyyah, while Imam Ibn Shihab az-Zuhri (d. 124 AH) provided classical historiography's most celebrated analytical summary of the treaty."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے طویل المدت دوربینی کا وہ معیار قائم کیا جو دو سال آگے کے نتائج دیکھ رہا تھا جب دیگر افراد وقتی مایوسی کا شکار تھے۔ حضرت ابوبکر صدیقؓ نے پہلے ہی لمحے کامل اعتماد کا مظاہرہ کیا اور حضرت عمرؓ نے بعد ازاں کھلے دل سے اس حکمت کا اعتراف کیا۔",
+          "حضرت ابو بصیرؓ اور حضرت ابو جندلؓ نے معاہدۂ مدینہ کو زد پہنچائے بغیر قریش کو سخت شرط واپس لینے پر مجبور کیا۔ حضرت ام کلثوم بنت عقبہؓ کی ہجرت پر خواتین کے تحفظ کا قرآنی قانون نازل ہوا۔ حضرت خالد بن ولیدؓ، عمرو بن العاصؓ اور عثمان بن طلحہؓ کے اسلام نے حدیبیہ کی فکری فتح کو آشکار کر دیا، اور امام ابن شہاب زہریؒ نے اس پر تاریخ کا جامع ترین علمی تجزیہ پیش کیا۔"
+        ],
+        "ar": [
+          "جسّد النبي ﷺ رؤية استراتيجية بعيدة المدى، وسانده أبو بكر الصديق بثقة تامة، وأدرك عمر بن الخطاب لاحقاً عمق هذا الفتح. وبرز أبو بصير وأبو جندل وأم كلثوم بنت عقبة رضي الله عنهم في تطورات بنود الصلح، وتوّج إسلام خالد بن الوليد وعمرو بن العاص وعثمان بن طلحة انتصار الدبلوماسية النبوية."
+        ],
+        "hi": [
+          "नबी ﷺ ने दीर्घकालिक दूरदृष्टि दिखाई और अबू बक्र (रज़ि.) ने पूर्ण विश्वास व्यक्त किया। अबू बसीर, अबू जंदल और उम्मे कुलसूम (रज़ि.) संधि के व्यावहारिक विकास के प्रमुख पात्र रहे, जबकि ख़ालिद इब्न अल-वलीद, अम्र इब्न अल-आस और उस्मान इब्न तल्हा (रज़ि.) के इस्लाम स्वीकार करने ने हुदैबिया की बौद्धिक विजय पर मुहर लगा दी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Imam az-Zuhri's assessment and conversions of Khalid, Amr, and Uthman ibn Talhah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Strategic Geography: Makkah, al-Is, and the Red Sea Trade Corridor",
+        "ur": "اسٹریٹجک جغرافیہ: مکہ، عیص اور بحیرۂ احمر کی تجارتی شاہراہ",
+        "ar": "الجغرافيا الاستراتيجية: مكة والعيص وطريق التجارة الساحلي",
+        "hi": "रणनीतिक भूगोल: मक्का, अल-ईस और लाल सागर व्यापार मार्ग"
+      },
+      "paragraphs": {
+        "en": [
+          "Understanding the geography of the Hijaz explains why Abu Basir's base at al-Is (Sayf al-Bahr, along the Red Sea coastal trade corridor between Makkah and Syria) proved decisive. Because al-Is lay entirely outside Madinah's jurisdiction, the Prophet ﷺ upheld the Hudaybiyyah treaty with absolute legal scrupulousness while Quraysh's Syrian caravans faced complete disruption—leaving Makkah's merchants no choice but to request cancellation of the extradition clause themselves. Simultaneously, the truce opened free movement across Madinah, Makkah, Khaybar, Najd, and the international diplomatic roads to Egypt, Syria, Persia, and Abyssinia."
+        ],
+        "ur": [
+          "حجاز کے جغرافیے کو سمجھنے سے واضح ہوتا ہے کہ بحیرۂ احمر کے ساحلی تجارتی راستے پر واقع 'عیص' میں حضرت ابو بصیرؓ کا قیام کیوں فیصلہ کن ثابت ہوا۔ چونکہ عیص مدینہ کی حدود سے باہر تھا، نبی اکرم ﷺ معاہدے کے کامل پابند رہے جبکہ قریش کے شامی قافلوں کا راستہ بند ہو گیا، جس کے نتیجے میں خود قریش نے واپسی کی شرط ختم کرنے کی درخواست کی۔"
+        ],
+        "ar": [
+          "يوضح موقع 'العيص' (سيف البحر) على طريق قوافل قريش الساحلي نحو الشام سبب نجاح موقف أبي بصير القانوني والاستراتيجي؛ فقد التزم النبي ﷺ ببنود المعاهدة حرفياً داخل نطاق المدينة، بينما اضطرت قريش لحماية تجارتها إلى طلب إلغاء شرط الرد بنفسها."
+        ],
+        "hi": [
+          "मक्का और सीरिया के बीच लाल सागर तटीय व्यापार मार्ग पर स्थित 'अल-ईस' की भौगोलिक स्थिति स्पष्ट करती है कि अबू बसीर का कदम इतना प्रभावी क्यों रहा। मदीना की सीमा से बाहर होने के कारण नबी ﷺ ने संधि का अक्षरशः पालन किया और क़ुरैश को अपने व्यापार की रक्षा के लिए स्वयं प्रत्यर्पण की शर्त हटानी पड़ी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Geographic dynamics of al-Is (Sayf al-Bahr) and Quraysh's Syrian caravan trade",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Redefining True Victory (Surah al-Fath 48:1 & Surah al-Mumtahanah 60:10)",
+        "ur": "قرآنی شواہد: حقیقی فتح کا نیا تصور (سورۃ الفتح ۴۸: ۱ اور سورۃ الممتحنہ ۶۰: ۱۰)",
+        "ar": "الأدلة القرآنية: إعادة تعريف النصر الحقيقي (الفتح ٤٨: ١ والممتحنة ٦٠: ١٠)",
+        "hi": "क़ुरआनी प्रमाण: वास्तविक विजय की परिभाषा (सूरह अल-फ़तह 48:1 और सूरह अल-मुम्तहिना 60:10)"
+      },
+      "paragraphs": {
+        "en": [
+          "When Umar ibn al-Khattab (RA) asked upon hearing Surah al-Fath (48:1), 'O Messenger of Allah, is this truly a victory?' the Prophet ﷺ replied calmly, 'Yes!' (Sahih al-Bukhari 4833). By applying the word Fath ('Opening / Conquest') to a diplomatic peace treaty rather than a military battle, the Quran permanently redefined Islamic success: true victory is not shedding blood or humiliating opponents, but opening hearts, securing peace, and expanding the space for truth and justice."
+        ],
+        "ur": [
+          "جب حضرت عمرؓ نے سورۃ الفتح (۴۸: ۱) سن کر پوچھا: 'یا رسول اللہ! کیا واقعی یہ فتح ہے؟' تو نبی اکرم ﷺ نے اطمینان سے فرمایا: 'ہاں!' (صحیح بخاری ۴۸۳۳)۔ عسکری معرکے کے بجائے ایک سفارتی امن معاہدے کو 'فتحِ مبین' قرار دے کر قرآن نے کامیابی کا پیمانہ ہمیشہ کے لیے متعین کر دیا کہ اصل فتح خونریزی نہیں بلکہ دلوں اور دعوت کے دروازوں کا کھلنا ہے۔"
+        ],
+        "ar": [
+          "حين سأل عمر بن الخطاب رضي الله عنه عند نزول سورة الفتح: 'أوفتح هو يا رسول الله؟' قال ﷺ: 'نعم' (صحيح البخاري ٤٨٣٣). فتسمية معاهدة سلام بـ'الفتح المبين' تعيد صياغة مفهوم النصر في الإسلام بوصفه فتحاً للقلوب ومساحات السلام والعدل لا مجرد غلبة بالسلاح."
+        ],
+        "hi": [
+          "जब हज़रत उमर (रज़ि.) ने सूरह अल-फ़तह (48:1) सुनकर पूछा, 'ऐ अल्लाह के रसूल, क्या यह सचमुच विजय है?' तो नबी ﷺ ने कहा, 'हाँ!' (सहीह अल-बुखारी 4833)। एक शांति संधि को 'स्पष्ट विजय' कहकर क़ुरआन ने सफलता की परिभाषा बदल दी कि वास्तविक जीत रक्तपात नहीं, बल्कि शांति और संवाद के द्वार खोलना है।"
+        ]
+      },
+      "arabicQuote": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا ۝ لِّيَغْفِرَ لَكَ اللَّهُ مَا تَقَدَّمَ مِن ذَنبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعْمَتَهُ عَلَيْكَ وَيَهْدِيَكَ صِرَاطًا مُّسْتَقِيمًا",
+      "quoteTranslation": {
+        "en": "Indeed, We have given you a clear conquest, that Allah may forgive for you what preceded of your sin and what will follow and complete His favor upon you and guide you to a straight path. (Surah al-Fath 48:1–2)",
+        "ur": "بے شک ہم نے آپ کو ایک کھلی فتح عطا فرمائی، تاکہ اللہ آپ کی اگلی پچھلی تمام لغزشیں معاف فرمائے اور آپ پر اپنی نعمت تمام کرے اور آپ کو سیدھے راستے پر چلائے۔ (سورۃ الفتح ۴۸: ۱–۲)",
+        "ar": "مطلع سورة الفتح التي سمّت صلح الحديبية فتحاً مبيناً. (سورة الفتح ٤٨: ١-٢)",
+        "hi": "निश्चय ही हमने तुम्हें एक स्पष्ट विजय प्रदान की है, ताकि अल्लाह तुम्हारे पिछले और अगले दोष क्षमा कर दे और तुम पर अपना अनुग्रह पूर्ण करे तथा तुम्हें सीधे मार्ग पर चलाए। (सूरह अल-फ़तह 48:1–2)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab at-Tafsir (Hadith 4833: Umar's question 'Is it a victory?' and the Prophet's ﷺ reply)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4833"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence on the Fruit of the Treaty",
+        "ur": "صلح حدیبیہ کے ثمرات پر مستند احادیث",
+        "ar": "الأدلة الحديثية الصحيحة حول ثمار الصلح",
+        "hi": "संधि के परिणामों पर प्रामाणिक हदीसें"
+      },
+      "paragraphs": {
+        "en": [
+          "Sahih al-Bukhari (2731) preserves the Prophet's ﷺ calm foresight regarding the extradition clause: 'Whoever leaves us to go to them, may Allah keep him far away; and whoever comes to us from them and is returned, Allah will surely grant him relief and a way out.' And when Abu Basir's independent band later pressured Quraysh's trade, the Prophet ﷺ remarked with appreciative amazement at Abu Basir's courage while strictly refraining from violating a single letter of Madinah's own treaty.",
+          "Sahih al-Bukhari (4251–4256) further documents the triumphant fulfillment of Umrat al-Qada' in 7 AH, where the Prophet ﷺ performed Ramal (brisk, dignified pacing) during the first three circuits of Tawaf so Quraysh watching from Mount Qu'ayqi'an would see the vitality and strength of the Muslims—directly inspiring respect and subsequent conversions."
+        ],
+        "ur": [
+          "صحیح بخاری (۲۷۳۱) میں واپسی کی شرط پر نبی اکرم ﷺ کی بصیرت افروز وضاحت محفوظ ہے: 'جو ہم سے نکل کر ان کے پاس جائے اللہ اسے دور رکھے، اور جو ان کی طرف سے ہمارے پاس آئے اور واپس کیا جائے تو اللہ جلد اس کے لیے کشادگی اور نکلنے کا راستہ پیدا فرما دے گا۔'",
+          "صحیح بخاری (۴۲۵۱–۴۲۵۶) میں ۷ ہجری کے عمرۃ القضاء کی تکمیل کا بیان ہے کہ طواف کے پہلے تین چکروں میں آپ ﷺ نے صحابہؓ کو رمل (اکڑ کر تیز چلنے) کا حکم دیا تاکہ پہاڑوں سے دیکھنے والے قریش مسلمانوں کی توانائی اور وقار دیکھ سکیں، جس نے ان کے دلوں پر گہرا اثر ڈالا۔"
+        ],
+        "ar": [
+          "يحفظ صحيح البخاري (٢٧٣١) الرؤية النبوية الدقيقة لشرط الرد بقوله ﷺ: 'من ذهب منا إليهم فأبعده الله، ومن جاءنا منهم سيجعل الله له فرجاً ومخرجاً'. كما يوثق صحيح البخاري (٤٢٥١-٤٢٥٦) عمرة القضاء والرمل في الطواف لإظهار قوة المسلمين ووقارهم أمام قريش."
+        ],
+        "hi": [
+          "सहीह अल-बुखारी (2731) में नबी ﷺ का दूरदर्शी कथन दर्ज है कि जो मक्का लौटेंगे अल्लाह शीघ्र ही उनके लिए राहत का मार्ग बनाएगा। साथ ही सहीह अल-बुखारी (4251–4256) में 7 हिजरी के शांतिपूर्ण उमराह अल-क़ज़ा का विस्तृत वर्णन है जिसने पहाड़ियों से देख रहे क़ुरैश के हृदय में गहरा सम्मान उत्पन्न किया।"
+        ]
+      },
+      "arabicQuote": "مَنْ ذَهَبَ مِنَّا إِلَيْهِمْ فَأَبْعَدَهُ اللَّهُ، وَمَنْ جَاءَنَا مِنْهُمْ سَيَجْعَلُ اللَّهُ لَهُ فَرَجًا وَمَخْرَجًا",
+      "quoteTranslation": {
+        "en": "Whoever leaves us to go to them, may Allah distance him; and whoever comes to us from them [and is returned], Allah will surely grant him relief and a way out. (Sahih Muslim 1784)",
+        "ur": "جو ہم سے نکل کر ان کے پاس جائے اللہ اسے دور کرے، اور جو ان میں سے ہمارے پاس آئے (اور واپس کیا جائے) تو اللہ عنقریب اس کے لیے کشادگی اور راہِ نجات پیدا فرما دے گا۔ (صحیح مسلم ۱۷۸۴)",
+        "ar": "قول النبي ﷺ في الحكمة من شرط الرد في صلح الحديبية، صحيح مسلم (١٧٨٤).",
+        "hi": "जो हमसे निकलकर उनके पास जाए अल्लाह उसे दूर करे, और जो उनमें से हमारे पास आए (और लौटाया जाए), अल्लाह शीघ्र उसके लिए राहत और निकलने का मार्ग बना देगा। (सहीह मुस्लिम 1784)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Jihad wa's-Siyar (Hadith 1784: Prophetic explanation of the treaty terms)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1784"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Imam az-Zuhri and Imam Ibn al-Qayyim on Diplomacy",
+        "ur": "علما کی تشریحات: امام زہری اور امام ابن القیم کا سفارتی تجزیہ",
+        "ar": "الشروح العلمية: تحليل الإمام الزهري وابن القيم لدبلوماسية الحديبية",
+        "hi": "विद्वानों की व्याख्या: इमाम ज़ुहरी और इमाम इब्न अल-क़य्यिम का कूटनीतिक विश्लेषण"
+      },
+      "paragraphs": {
+        "en": [
+          "The early master historian Imam Muhammad ibn Muslim az-Zuhri (d. 124 AH) summarized the strategic genius of al-Hudaybiyyah in a classic verdict preserved across Ibn Hisham and Ibn Kathir: 'No victory in Islam before it was greater than al-Hudaybiyyah. Before it, there was only war whenever people met; when the truce took effect, war laid down its burdens, people felt safe with one another, met, spoke, and reasoned calmly—and no person of sound mind heard of Islam without embracing it! In those two years alone, as many or more people entered Islam as had entered in all prior years combined.'",
+          "Imam Ibn al-Qayyim in Zad al-Ma'ad adds a vital constitutional principle of Islamic international law (Siyar): when an Islamic leader enters a lawful treaty, strict fidelity to every signed obligation takes precedence even over emotional impulses, and when a treaty yields genuine peace, diplomatic patience outperforms military escalation."
+        ],
+        "ur": [
+          "نامور تابعی مؤرخ امام محمد بن مسلم زہریؒ (متوفی ۱۲۴ھ) کا مشہور تجزیہ سیرت ابن ہشام اور البدایہ والنہایہ میں محفوظ ہے: 'اسلام میں اس سے پہلے کوئی فتح صلح حدیبیہ سے بڑی نہیں ہوئی؛ پہلے جب لوگ ملتے تو لڑائی ہوتی تھی، لیکن صلح کے بعد جنگ تھم گئی، لوگوں نے امن پایا، آپس میں ملے اور گفتگو کی، تو جس صاحبِ عقل نے بھی اسلام کا پیغام سنا وہ مسلمان ہو گیا؛ چنانچہ ان دو سالوں میں اتنے لوگ اسلام لائے جتنے پہلے تمام برسوں میں مل کر نہیں لائے تھے!'",
+          "امام ابن القیم نے زاد المعاد میں اسلامی بین الاقوامی قانون (سیر) کا بنیادی اصول واضح کیا کہ معاہدے کی ہر شق کی دیانتدارانہ پاسداری جذباتی ردِ عمل پر مقدم ہے، اور پائیدار امن پیدا کرنے والی سفارت کاری عسکری کشیدگی سے کہیں زیادہ نتیجہ خیز ہوتی ہے۔"
+        ],
+        "ar": [
+          "لخّص الإمام الزهري (ت ١٢٤ هـ) عبقرية الحديبية بقوله الخالد في سيرة ابن هشام والبداية والنهاية: 'فما فُتح في الإسلام فتح قبله كان أعظم منه؛ إنما كان القتال حيث التقى الناس، فلما كانت الهدنة ووضعت الحرب أوزارها وأمن الناس كلّم بعضهم بعضاً، فلم يُكلَّم أحد بالإسلام يعقل شيئاً إلا دخل فيه، فلقد دخل في تينك السنتين مثل من كان في الإسلام قبل ذلك أو أكثر'. وأكد ابن القيم في زاد المعاد أن هذا الصلح أصل عظيم في السياسة الشرعية والقانون الدولي."
+        ],
+        "hi": [
+          "प्रख्यात प्राचीन इतिहासकार इमाम ज़ुहरी (निधन 124 हिजरी) ने हुदैबिया की कूटनीतिक श्रेष्ठता को स्पष्ट किया: 'इससे पहले इस्लाम में इससे बड़ी कोई विजय नहीं हुई; पहले मिलने पर युद्ध होता था, किंतु संधि के बाद जब शांति स्थापित हुई और लोग निर्भय होकर बातचीत करने लगे, तो हर विवेकशील व्यक्ति इस्लाम को समझकर स्वीकार करने लगा—अतः इन दो वर्षों में उतने ही या उससे अधिक लोग मुसलमान हुए जितने पिछले सभी वर्षों में मिलाकर हुए थे।'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Section on the diplomatic and international-law jurisprudence of Sulh al-Hudaybiyyah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Primary verification rests on Surah al-Fath (48:1–29), Surah al-Mumtahanah (60:10), Sahih al-Bukhari (Kitab ash-Shurut 2731–2732; Kitab al-Maghazi 4251–4256; Kitab at-Tafsir 4833), and Sahih Muslim (1783–1785). Classical commentary and strategic syntheses are preserved in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, Fath al-Bari, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "بنیادی مآخذ میں سورۃ الفتح، سورۃ الممتحنہ (۶۰: ۱۰)، صحیح بخاری (۲۷۳۱–۲۷۳۲، ۴۲۵۱–۴۲۵۶، ۴۸۳۳) اور صحیح مسلم (۱۷۸۳–۱۷۸۵) شامل ہیں، جبکہ تجزیاتی شروحات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد، فتح الباری اور الرحیق المختوم میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تستند المصادر الأولية إلى سورة الفتح والممتحنة وصحيح البخاري (٢٧٣١، ٤٢٥١، ٤٨٣٣) وصحيح مسلم (١٧٨٣-١٧٨٥)، وتُستكمل التحليلات في سيرة ابن هشام والبداية والنهاية وزاد المعاد وفتح الباري والرحيق المختوم."
+        ],
+        "hi": [
+          "प्राथमिक स्रोत सूरह अल-फ़तह, सूरह अल-मुम्तहिना, सहीह अल-बुखारी (2731, 4251, 4833) और सहीह मुस्लिम (1783–1785) हैं; विश्लेषणात्मक व्याख्याएँ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 2731, 4251, 4833 (Treaty, Abu Basir, Umrat al-Qada', and Surah al-Fath)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Analysis of the Treaty of Hudaybiyyah and Imam az-Zuhri's commentary",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Among Jurists and Historians on Treaty Legalities",
+        "ur": "معاہدے کے قانونی پہلوؤں پر فقہا و مؤرخین کے علمی اختلافات",
+        "ar": "اختلافات الفقهاء والمؤرخين حول الأحكام الفقهية للصلح",
+        "hi": "संधि के वैधानिक पहलुओं पर विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "Islamic jurists carefully record two classic legal debates stemming from al-Hudaybiyyah. First, regarding the maximum permissible duration of a peace treaty: the Shafi'i school cited the ten-year term of Hudaybiyyah as an upper guideline (renewable afterward), whereas the Hanafi, Maliki, and Hanbali (including Ibn Taymiyyah and Ibn al-Qayyim) schools held that ten years was a contextual agreement, not a ceiling—permitting longer or open-ended peace treaties whenever they serve justice and public welfare.",
+          "Second, jurists examined whether the extradition clause was abrogated specifically for believing women by Surah al-Mumtahanah (60:10) or whether the original wording ('rajul' — any man) had excluded women from the start; Imam Ibn Hajar documents both textual readings transparently, noting that in either case women refugees were firmly protected."
+        ],
+        "ur": [
+          "فقہائے کرام نے صلح حدیبیہ سے متعلق دو معروف علمی مباحث درج کیے ہیں۔ اول، امن معاہدے کی زیادہ سے زیادہ مدت: شافعی فقہا نے حدیبیہ کی دس سالہ مدت کو عمومی حد قرار دیا (جو قابلِ تجدید ہے)، جبکہ حنفی، مالکی اور حنبلی فقہا (بشمول ابن تیمیہ اور ابن القیم) کے نزدیک دس سال اس وقت کے حالات کے مطابق تھے اور مصالحِ عامہ کے تحت اس سے طویل یا غیر معینہ مدت کے امن معاہدے بھی جائز ہیں۔",
+          "دوم، مومن خواتین کی واپسی نہ کرنے کے بارے میں بعض علما نے فرمایا کہ معاہدے میں لفظ 'رجل' (مرد) تھا اس لیے خواتین پہلے ہی شامل نہ تھیں، اور بعض نے فرمایا کہ سورۃ الممتحنہ (۶۰: ۱۰) نے انہیں مستثنیٰ قرار دیا؛ حافظ ابن حجرؒ نے دونوں اقوال کو واضح کیا ہے۔"
+        ],
+        "ar": [
+          "يناقش الفقهاء مسألتين مشهورتين: الأولى مدة الهدنة القصوى، حيث استأنس الشافعية بمدة عشر سنوات قابلة للتجديد، بينما رأى الحنفية والمالكية والحنابلة وابن القيم جواز المدد الأطول بحسب المصلحة العامة. والثانية حول استثناء النساء المؤمنات: هل كان النص الأصلي مقصوراً على الرجال أم خصّصته سورة الممتحنة (٦٠: ١٠)، وقد عرض ابن حجر القولين بأمانة."
+        ],
+        "hi": [
+          "न्यायविद दो प्रमुख वैधानिक चर्चाएँ दर्ज करते हैं: पहला, शांति संधि की अवधि पर कुछ विद्वानों ने दस वर्ष को आदर्श सीमा माना जबकि हनफ़ी, मालिकी और इब्न अल-क़य्यिम जैसे विद्वानों ने जनहित में इससे लंबी या दीर्घकालिक शांति संधियों को भी पूर्णतः वैध माना; दूसरा, महिला शरणार्थियों की सुरक्षा मूल पाठ में ही निहित थी या सूरह अल-मुम्तहिना (60:10) द्वारा विशेष रूप से स्थापित हुई—दोनों दृष्टिकोणों में महिलाओं की सुरक्षा पूर्णतः सुनिश्चित रही।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Comparative juristic discussion on peace-treaty duration and female refugee protection",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Strategic Domino Effect: From 1,400 Pilgrims to 10,000 at Makkah",
+        "ur": "اسٹریٹجک سلسلہ وار اثرات: چودہ سو سے دس ہزار تک کا سفر",
+        "ar": "الأثر الاستراتيجي المتسلسل: من ألف وأربعمائة إلى عشرة آلاف",
+        "hi": "रणनीतिक प्रभाव: 1,400 तीर्थयात्रियों से मक्का में 10,000 तक की यात्रा"
+      },
+      "paragraphs": {
+        "en": [
+          "Quantitatively and geopolitically, no peace agreement in Arabian history produced a faster transformation: in twenty-two months of truce, the Muslim community grew more than sevenfold in mobilized strength (from 1,400 at Hudaybiyyah to 10,000 at the Conquest of Makkah), neutralized Khaybar in the north, entered global diplomacy with Byzantium, Persia, Egypt, and Abyssinia, welcomed Quraysh's ablest generals voluntarily into Islam, and rendered the eventual Conquest of Makkah almost completely bloodless."
+        ],
+        "ur": [
+          "تاریخی اور جغرافیائی اعداد و شمار کے لحاظ سے عرب کی تاریخ میں کسی امن معاہدے نے اتنا تیز رفتار انقلاب برپا نہیں کیا: صلح کے محض بائیس ماہ میں مسلمانوں کی منظم قوت سات گنا سے زائد بڑھ گئی (۱۴۰۰ سے ۱۰۰۰۰ تک)، شمال میں خیبر کا خطرہ ختم ہوا، عالمی بادشاہوں تک اسلام کی دعوت پہنچی، قریش کے نامور جرنیل بخوشی مسلمان ہوئے، اور فتحِ مکہ بغیر خونریزی کے ممکن ہو گئی۔"
+        ],
+        "ar": [
+          "خلال اثنين وعشرين شهراً فقط من الهدنة تضاعفت قوة الأمة أكثر من سبعة أضعاف (من ١٤٠٠ إلى ١٠٠٠٠ مقاتل)، وحُسم تهديد خيبر، وانطلقت الرسائل إلى ملوك العالم، وأسلم خيرة قادة قريش، ومُهّد الطريق لفتح مكة الأعظم بلا إراقة دماء."
+        ],
+        "hi": [
+          "मात्र बाईस माह की शांति में मुस्लिम समुदाय की संगठित शक्ति सात गुना से अधिक बढ़ गई (1,400 से 10,000), उत्तरी ख़ैबर की चुनौती समाप्त हुई, विश्व के सम्राटों से कूटनीतिक संवाद शुरू हुआ, क़ुरैश के सर्वश्रेष्ठ सेनापति स्वेच्छा से मुसलमान हुए और मक्का की रक्तहीन विजय का मार्ग प्रशस्त हुआ।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Quantitative and diplomatic outcomes of the twenty-two-month Hudaybiyyah truce",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Diplomatic and Leadership Lessons",
+        "ur": "سفارت کاری اور قیادت کے دائمی اسباق",
+        "ar": "الدروس الدبلوماسية والقيادية الخالدة",
+        "hi": "कूटनीति और नेतृत्व के शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Truth Thrives in Peace, Not Perpetual Conflict: Confident faith welcomes dialogue, coexistence, and open conversation.",
+          "2. Separate Substance from Ego: Yielding formal titles on parchment while securing ten years of peace proves that substance always outweighs pride.",
+          "3. Unshakeable Honesty Builds Unbeatable Credibility: Honoring even painful clauses convinced former enemies that Muhammad ﷺ was a man of his word.",
+          "4. Judge Strategy by Long-Term Outcomes, Not Day-One Emotions: What looks like a setback on day one often proves to be a manifest victory two years later."
+        ],
+        "ur": [
+          "۱۔ حق امن میں پھیلتا ہے، مستقل جنگ میں نہیں: پراعتماد ایمان مکالمے اور پرامن بقائے باہمی کا خیر مقدم کرتا ہے۔",
+          "۲۔ اصل مقصد کو انا سے الگ رکھیں: کاغذی القاب چھوڑ کر دس سالہ امن حاصل کرنا سکھاتا ہے کہ جوہر ہمیشہ ظاہری انا سے برتر ہے۔",
+          "۳۔ عہد کی سخت پاسداری بے مثال ساکھ پیدا کرتی ہے: کٹھن شرائط نبھانے سے مخالفین کو بھی نبوی صداقت پر کامل یقین ہو گیا۔",
+          "۴۔ حکمت عملی کا پیمانہ وقتی جذبات نہیں بلکہ دور رس نتائج ہوتے ہیں۔"
+        ],
+        "ar": [
+          "١. الحق ينتشر في أجواء السلام والحوار الهادئ.",
+          "٢. تقديم الجوهر والمصلحة العليا على الشكليات وحظوظ النفس.",
+          "٣. الوفاء الصارم بالعهود يبني مصداقية لا تُقهر لدى الخصوم قبل الأصدقاء.",
+          "٤. تقويم القرارات الاستراتيجية بمآلاتها بعيدة المدى لا بردود الأفعال اللحظية."
+        ],
+        "hi": [
+          "1. सत्य शांति और मुक्त संवाद में फलता-फूलता है, निरंतर टकराव में नहीं।",
+          "2. मूल उद्देश्य को अहंकार से ऊपर रखें: औपचारिक शब्दों को छोड़कर दीर्घकालिक शांति चुनना सच्ची परिपक्वता है।",
+          "3. कठिन शर्तों का भी ईमानदारी से पालन अटूट विश्वसनीयता बनाता है।",
+          "4. रणनीति का मूल्यांकन पहले दिन की भावनाओं से नहीं, दीर्घकालिक परिणामों से होता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fath (48:1–4)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/1-4"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "In business negotiations, family reconciliation, legal mediation, and public advocacy, modern Muslims should apply the Hudaybiyyah lens: ask 'Where will this agreement position us two years from now?' rather than 'Who won the loudest argument today?' Be willing to step back from ego-driven wording to preserve peace and open doors for long-term trust, keep every promise you sign even when inconvenient, and let calm character speak louder than angry rhetoric."
+        ],
+        "ur": [
+          "کاروباری مذاکرات، خاندانی مصالحت، قانونی تصفیوں اور سماجی نمائندگی میں آج کے مسلمان حدیبیہ کی عینک استعمال کریں: یہ نہ دیکھیں کہ آج اونچی آواز میں بحث کون جیتا، بلکہ یہ سوچیں کہ دو سال بعد یہ معاہدہ ہمیں کہاں پہنچائے گا! پائیدار امن کے لیے انا پر مبنی الفاظ سے درگزر کریں، ہر تحریری وعدہ پورا کریں، اور پرشور تقریروں کے بجائے پرسکون کردار کو بولنے دیں۔"
+        ],
+        "ar": [
+          "في المفاوضات التجارية والإصلاح الأسري والعمل العام، يطبّق المسلم المعاصر منطق الحديبية: النظر إلى المآل البعيد بدلاً من الانتصار اللحظي للأنا، والوفاء بكل التزام مكتوب، وجعل الأخلاق الهادئة أبلغ وسيلة للتأثير والإقناع."
+        ],
+        "hi": [
+          "व्यापारिक समझौतों, पारिवारिक सुलह और सार्वजनिक जीवन में आधुनिक मुसलमान हुदैबिया की दृष्टि अपनाएँ: यह न देखें कि आज ऊँची आवाज़ में बहस किसने जीती, बल्कि यह सोचें कि दो वर्ष बाद यह शांति हमें कहाँ ले जाएगी। अहंकार के शब्दों से पीछे हटें, हर लिखित वादा निभाएँ और शांत चरित्र को बोलने दें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2731 (Model of principled negotiation and covenant fidelity)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Read alongside Lesson 12 and consult the verified Quranic, Sahihayn, and classical juristic sources below for complete study of the diplomatic architecture of al-Hudaybiyyah."
+        ],
+        "ur": [
+          "سبق ۱۲ کے ساتھ ملا کر مطالعہ کریں اور صلح حدیبیہ کے سفارتی و قانونی پہلوؤں کے لیے ذیل میں درج مستند حوالہ جات سے رجوع کریں۔"
+        ],
+        "ar": [
+          "يُستحسن الجمع بين هذا الفصل والدرس الثاني عشر مع مراجعة المصادر القرآنية والحديثية والفقهية الموثقة أدناه."
+        ],
+        "hi": [
+          "पाठ 12 के साथ इसका अध्ययन करें और हुदैबिया संधि के कूटनीतिक व वैधानिक पहलुओं के लिए नीचे दिए गए प्रामाणिक स्रोत देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath (48:1–29)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Primary Quranic framework for Hudaybiyyah as Manifest Victory",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/1-29"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab ash-Shurut (2731–2732), Umrat al-Qada' (4251), Tafsir (4833)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Jihad wa's-Siyar (1783–1785)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1784"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah al-Fath (48:1–29)",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Fath & Surah al-Mumtahanah (60:10)",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/48/1-29"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Kitab ash-Shurut",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Hadiths 2731, 4251, 4833",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:2731"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "International law & diplomatic jurisprudence of Hudaybiyyah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Strategic assessment of Sulh al-Hudaybiyyah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

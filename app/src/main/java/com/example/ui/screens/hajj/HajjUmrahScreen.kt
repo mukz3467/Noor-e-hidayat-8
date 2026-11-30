@@ -1,27 +1,35 @@
 package com.example.ui.screens.hajj
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.data.hajj.GuideSectionTab
+import com.example.data.hajj.HajjAcademyDataLoader
+import com.example.data.hajj.HajjAcademyStorage
 import com.example.data.hajj.HajjGuideRepository
 import com.example.data.model.AppLanguage
 import com.example.data.repository.DuaAudioPlayer
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.draw.clip
 import com.example.localization.AppLocalization
+import com.example.ui.components.AppDirectionProvider
 import com.example.ui.components.Feature3DBannerStrip
 import com.example.ui.components.NoorTopBar
 import com.example.ui.components.noorSelectableChipColors
@@ -35,13 +43,29 @@ fun HajjUmrahScreen(
     val context = LocalContext.current
     LaunchedEffect(Unit) {
         HajjGuideRepository.init(context)
+        HajjAcademyStorage.init(context)
     }
     DisposableEffect(Unit) {
         onDispose { DuaAudioPlayer.stop() }
     }
 
     val state by HajjGuideRepository.state.collectAsStateWithLifecycle()
+    val academyProgress by HajjAcademyStorage.state.collectAsStateWithLifecycle()
+    val totalAcademyLessons = remember { HajjAcademyDataLoader.getAllLessons(context).size }
     var activeTab by rememberSaveable { mutableStateOf(GuideSectionTab.RITUALS) }
+    var academyOverlayRoute by remember { mutableStateOf<HajjAcademyRoute?>(null) }
+
+    AppDirectionProvider(language = language) {
+    academyOverlayRoute?.let { currentRoute ->
+        HajjAcademyCourseOverlay(
+            language = language,
+            selectedSchool = state.selectedSchool,
+            initialRoute = currentRoute,
+            onSelectSchool = { HajjGuideRepository.setSchool(context, it) },
+            onClose = { academyOverlayRoute = null }
+        )
+        return@AppDirectionProvider
+    }
 
     val tabs = listOf(
         GuideSectionTab.INTRO to Triple("hajj_tab_intro", Icons.Default.MenuBook, "hajj_tab_intro"),
@@ -72,56 +96,68 @@ fun HajjUmrahScreen(
                     .widthIn(max = 680.dp)
                     .fillMaxSize()
             ) {
-                val bannerBadge = when (language) {
-                    AppLanguage.URDU -> "مکہ مکرمہ و مدینہ منورہ"
-                    AppLanguage.ARABIC -> "مكة المكرمة والمدينة المنورة"
-                    AppLanguage.HINDI -> "मक्का व मदीना"
-                    AppLanguage.ENGLISH -> "Makkah & Madinah"
-                }
-                val bannerTitle = when (activeTab) {
-                    GuideSectionTab.INTRO -> when (language) {
-                        AppLanguage.URDU -> "ارکان، فرائض اور بنیادی تعارف"
-                        AppLanguage.ARABIC -> "الأركان والواجبات والتعريف الشامل"
-                        AppLanguage.HINDI -> "अर्कान, फ़राइज़ व बुनियादी परिचय"
-                        AppLanguage.ENGLISH -> "Pillars, Rulings & Overview"
-                    }
-                    GuideSectionTab.IHRAM -> when (language) {
-                        AppLanguage.URDU -> "میقات، احرام اور ممنوعات"
-                        AppLanguage.ARABIC -> "المواقيت وأحكام الإحرام"
-                        AppLanguage.HINDI -> "मीक़ात व इहराम के अहकाम"
-                        AppLanguage.ENGLISH -> "Meeqat & Ihram Guidance"
-                    }
-                    GuideSectionTab.RITUALS -> when (language) {
-                        AppLanguage.URDU -> "مرحلہ وار مناسکِ حج و عمرہ"
-                        AppLanguage.ARABIC -> "مناسك الحج والعمرة خطوة بخطوة"
-                        AppLanguage.HINDI -> "चरण-दर-चरण मनासिक मार्गदर्शिका"
-                        AppLanguage.ENGLISH -> "Step-by-Step Manasik Guide"
-                    }
-                    GuideSectionTab.DUAS -> when (language) {
-                        AppLanguage.URDU -> "تلبیہ اور مسنون دعائیں"
-                        AppLanguage.ARABIC -> "التلبية والأدعية المأثورة"
-                        AppLanguage.HINDI -> "तल्बिया और मसनून दुआएँ"
-                        AppLanguage.ENGLISH -> "Talbiyah & Authentic Supplications"
-                    }
-                    GuideSectionTab.PRACTICAL -> when (language) {
-                        AppLanguage.URDU -> "سفر کی تیاری اور چیک لسٹ"
-                        AppLanguage.ARABIC -> "الاستعداد للسفر وقائمة المهام"
-                        AppLanguage.HINDI -> "यात्रा की तैयारी व चेकलिस्ट"
-                        AppLanguage.ENGLISH -> "Travel Preparation & Checklist"
-                    }
-                }
-                Feature3DBannerStrip(
-                    artworkRes = MoreFeaturesVisualThemeResolver.resolveHajjArtwork(activeTab.name),
-                    badgeText = bannerBadge,
-                    title = bannerTitle,
-                    contentDescription = bannerTitle,
-                    height = 56.dp,
+                val goldAccent = Color(0xFFE5C158)
+                val deepEmerald = Color(0xFF062C20)
+                val richTeal = Color(0xFF0D4A35)
+                Card(
+                    onClick = { academyOverlayRoute = HajjAcademyRoute.Hub },
+                    shape = RoundedCornerShape(14.dp),
+                    colors = CardDefaults.cardColors(containerColor = deepEmerald),
+                    border = BorderStroke(1.2.dp, goldAccent.copy(alpha = 0.65f)),
+                    elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
                     modifier = Modifier
-                        .padding(horizontal = 16.dp, vertical = 6.dp)
-                        .clip(RoundedCornerShape(14.dp))
-                )
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp, vertical = 4.dp)
+                        .testTag("hajj_open_academy_btn")
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(Brush.horizontalGradient(listOf(deepEmerald, richTeal)))
+                            .padding(horizontal = 12.dp, vertical = 8.dp)
+                    ) {
+                        Surface(
+                            shape = RoundedCornerShape(10.dp),
+                            color = goldAccent.copy(alpha = 0.22f),
+                            border = BorderStroke(0.8.dp, goldAccent.copy(alpha = 0.7f)),
+                            modifier = Modifier.size(36.dp)
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Icon(
+                                    imageVector = Icons.Default.School,
+                                    contentDescription = HajjAcademyStrings.academyTitle(language),
+                                    tint = goldAccent,
+                                    modifier = Modifier.size(20.dp)
+                                )
+                            }
+                        }
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = HajjAcademyStrings.academyTitle(language),
+                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                color = Color.White,
+                                maxLines = 1
+                            )
+                            Text(
+                                text = "${HajjAcademyStrings.openAcademyBtn(language)} • ${academyProgress.studiedLessonIds.size}/$totalAcademyLessons",
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                                color = goldAccent,
+                                maxLines = 1
+                            )
+                        }
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                            contentDescription = null,
+                            tint = goldAccent,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
+                }
+
                 LazyRow(
-                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 6.dp),
+                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
@@ -151,11 +187,13 @@ fun HajjUmrahScreen(
                         GuideSectionTab.INTRO -> HajjIntroTab(
                             language = language,
                             state = state,
-                            onSelectSchool = { HajjGuideRepository.setSchool(context, it) }
+                            onSelectSchool = { HajjGuideRepository.setSchool(context, it) },
+                            onOpenAcademyRoute = { academyOverlayRoute = it }
                         )
                         GuideSectionTab.IHRAM -> HajjIhramTab(
                             language = language,
-                            state = state
+                            state = state,
+                            onOpenAcademyRoute = { academyOverlayRoute = it }
                         )
                         GuideSectionTab.RITUALS -> HajjRitualsTab(
                             language = language,
@@ -163,7 +201,8 @@ fun HajjUmrahScreen(
                             onSelectMode = { HajjGuideRepository.setMode(context, it) },
                             onSelectSubType = { HajjGuideRepository.setSubType(context, it) },
                             onSelectSchool = { HajjGuideRepository.setSchool(context, it) },
-                            onToggleStepComplete = { HajjGuideRepository.toggleStepCompleted(context, it) }
+                            onToggleStepComplete = { HajjGuideRepository.toggleStepCompleted(context, it) },
+                            onOpenAcademyRoute = { academyOverlayRoute = it }
                         )
                         GuideSectionTab.DUAS -> HajjDuasTab(language = language)
                         GuideSectionTab.PRACTICAL -> HajjPracticalTab(
@@ -181,5 +220,6 @@ fun HajjUmrahScreen(
                 }
             }
         }
+    }
     }
 }

@@ -1,0 +1,768 @@
+{
+  "articleId": "seerah_32_char_nonmuslims_captives",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter synthesizes primary Quranic mandates (Surah al-Mumtahanah 60:8, Surah al-Baqarah 2:256, Surah al-Insan 76:8-9) and Tier-1 Sahih Hadith from Sahih al-Bukhari and Sahih Muslim regarding the Prophet's ﷺ ethical conduct toward non-Muslim neighbors, citizens under covenant, delegations, and prisoners of war, alongside Tier-2/3 historical accounts in Sirat Ibn Hisham, Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum. Scholarly discussions over legal nuances—such as standing for a funeral and juristic options regarding captives—are presented transparently without asserting unverified details.",
+    "ur": "یہ باب بنیادی قرآنی احکام (سورۃ الممتحنہ 60:8، سورۃ البقرہ 2:256، سورۃ الانسان 76:8-9) اور صحیح بخاری و صحیح مسلم کی درجہ اول احادیث کی روشنی میں غیر مسلم پڑوسیوں، معاہد شہریوں، وفود اور جنگی قیدیوں کے ساتھ نبی اکرم ﷺ کے اخلاقی برتاؤ کو بیان کرتا ہے، نیز سیرت ابن ہشام، زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم کے تاریخی بیانات کو مستند حوالوں کے ساتھ شامل کرتا ہے۔ فقہی و تاریخی مباحث—مثلاً جنازے کے لیے کھڑے ہونے کا حکم اور قیدیوں سے متعلق اختیارات—کو غیر مصدقہ دعووں کے بغیر دیانت داری سے واضح کیا گیا ہے۔",
+    "ar": "يجمع هذا الفصل بين النصوص القرآنية التأسيسية (سورة الممتحنة 60:8، البقرة 2:256، الإنسان 76:8-9) وأحاديث الصحيحين في أخلاق النبي ﷺ مع غير المسلمين من الجيران والمعاهدين والوفود وأسرى الحرب، إلى جانب الروايات التاريخية الموثقة في سيرة ابن هشام وزاد المعاد والبداية والنهاية والرحيق المختوم. كما يعرض المسائل الفقهية والتاريخية الخلافية كالقيام للجنازة وأحكام الأسرى بأمانة علمية دون جزم بغير المثبت.",
+    "hi": "यह अध्याय मूल कुरआनी आदेशों (सूरह अल-मुम्तहिनह 60:8, सूरह अल-बक़रह 2:256, सूरह अल-इन्सान 76:8-9) तथा सहीह अल-बुख़ारी और सहीह मुस्लिम की प्रथम-श्रेणी प्रामाणिक हदीसों के आधार पर ग़ैर-मुस्लिम पड़ोसियों, संधि-बद्ध नागरिकों, प्रतिनिधिमंडलों और युद्धबंदियों के साथ पैग़ंबर ﷺ के नैतिक व्यवहार का अध्ययन प्रस्तुत करता है, साथ ही सीरत इब्न हिशाम, ज़ाद अल-मआद, अल-बिदायह वन-निहायह और अर-रहीक़ अल-मख़्तूम के ऐतिहासिक विवरणों को सम्मिलित करता है। विद्वानों के विधिक व ऐतिहासिक मतभेदों को पारदर्शिता के साथ स्पष्ट किया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Tribal Ethics, Wartime Brutality & Pluralistic Arabia",
+        "ur": "1. تاریخی پس منظر: قبائلی اخلاقیات، جنگی سفاکی اور تکثیری عرب معاشرہ",
+        "ar": "1. الخلفية التاريخية: أخلاق القبلية وقسوة الحروب والتعدد الديني في الجزيرة",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: क़बायली नैतिकता, युद्धकालीन क्रूरता और बहुलतावादी अरब समाज"
+      },
+      "paragraphs": {
+        "en": [
+          "In late-antique Arabia and the surrounding Byzantine and Sasanian empires, ethical obligation was overwhelmingly bounded by kinship, tribe, or imperial allegiance. Outside formal tribal protection (jiwar) or bilateral pacts, a stranger or a defeated combatant possessed virtually no enforceable legal rights. Pre-Islamic inter-tribal raids (ayyam al-Arab) routinely involved the indiscriminate killing of non-combatants, mutilation of the fallen, confiscation of property without accountability, and prolonged humiliation or execution of captives.",
+          "At the same time, seventh-century Arabia was not religiously uniform. Makkah was dominated by polytheistic Quraysh clans alongside small pockets of monotheistic hanifs and individual Christians. When the Prophet Muhammad ﷺ migrated to Madinah (Yathrib), he entered a deeply pluralistic oasis settlement inhabited by the Arab tribes of Aws and Khazraj, long-established Jewish tribes (including Banu Qaynuqa, Banu an-Nadir, and Banu Qurayzah, alongside smaller Jewish clans), and later regular diplomatic visitors from Christian Arabia such as the delegation of Najran and envoys from Abyssinia and the northern frontier.",
+          "Against this backdrop, the Prophet's ﷺ conduct toward non-Muslims and prisoners of war represented a profound moral and constitutional transformation. Rather than grounding compassion in tribal bloodlines or reciprocating hostility with cruelty, Islam anchored human dignity in creation itself and established clear legal boundaries separating peaceful coexistence from armed combat, while imposing strict humanitarian ethics even during active warfare."
+        ],
+        "ur": [
+          "عہدِ جاہلیت کے عرب اور گرد و نواح کی رومی و ساسانی سلطنتوں میں اخلاقی ذمہ داریاں عموماً خاندانی رشتے، قبیلے یا سلطنتی وفاداری تک محدود تھیں۔ قبائلی پناہ (جوار) یا باقاعدہ معاہدے کے باہر کسی اجنبی یا شکست خوردہ مخالف کے لیے کوئی قابلِ نفاذ قانونی حق موجود نہ تھا۔ ایامِ عرب کی قبائلی جنگوں میں غیر محارب افراد کا قتل، مقتولین کا مثلہ کرنا، بلا حساب اموال کی لوٹ مار اور قیدیوں کی تذلیل یا قتل ایک عام رواج بن چکا تھا۔",
+          "اسی کے ساتھ ساتویں صدی کا جزیرہ نمائے عرب مذہبی طور پر یک رنگ نہ تھا۔ مکہ میں مشرک قریش کے ساتھ چند حنفاء اور بعض عیسائی افراد موجود تھے۔ جب نبی اکرم ﷺ ہجرت فرما کر مدینہ منورہ (یثرب) تشریف لائے تو وہاں ایک تکثیری معاشرہ آباد تھا جس میں اوس و خزرج کے عرب قبائل کے ساتھ قدیم یہودی قبائل (بنو قینقاع، بنو نضیر، بنو قریظہ اور دیگر چھوٹے یہودی خاندان) مقیم تھے، اور بعد ازاں نجران کے عیسائی وفد، حبشہ اور شمالی سرحدی علاقوں کے سفراء کی آمد و رفت بھی جاری رہی۔",
+          "اس تاریخی ماحول میں غیر مسلموں اور جنگی قیدیوں کے ساتھ نبی اکرم ﷺ کا طرزِ عمل ایک ہمہ گیر اخلاقی اور آئینی انقلاب تھا۔ اسلام نے رحمت و عدل کو قبائلی عصبیت یا انتقام کے تابع کرنے کے بجائے انسانی تکریم کو تخلیقِ الٰہی سے جوڑا، پُرامن شہریوں اور مسلح محاربین کے درمیان واضح قانونی حد بندی قائم کی، اور حالتِ جنگ میں بھی سخت انسانی اصول نافذ کیے۔"
+        ],
+        "ar": [
+          "في الجزيرة العربية قبيل الإسلام وفي الإمبراطوريتين البيزنطية والساسانية المجاورتين، كانت الالتزامات الأخلاقية محصورة في الغالب في إطار العصبية القبلية أو التبعية السياسية. وخارج نطاق الجوار القبلي أو الأحلاف المباشرة، لم يكن للأجنبي أو الأسير المنهزم حقوق قانونية محمية؛ بل شاع في حروب أيام العرب استهداف غير المقاتلين والتمثيل بالقتلى واستباحة الأموال وإهانة الأسرى أو قتلهم دون ضابط أخلاقي عام.",
+          "وفي الوقت نفسه لم تكن الجزيرة العربية متجانسة دينياً؛ ففي مكة عاش مشركو قريش إلى جانب قلة من الحنفاء وبعض النصارى. وحين هاجر النبي ﷺ إلى المدينة المنورة، دخل مجتمعاً متعدد الأطياف يضم قبيلتي الأوس والخزرج وقبائل يهودية راسخة الاستقرار كبني قينقاع وبني النضير وبني قريظة وغيرها من البطون، ثم وفدت إليه لاحقاً وفود مسيحية كوفد نصارى نجران وسفراء من الحبشة وأطراف الشام.",
+          "وفي هذا السياق التاريخي شكّل هدي النبي ﷺ في معاملة غير المسلمين وأسرى الحرب تحولاً أخلاقياً وتشريعياً جذرياً؛ إذ لم يربط العدل والرحمة برابطة الدم أو المعاملة بالمثل في القسوة، بل أسّس كرامة الإنسان على أصل الخلقة، وفصل بوضوح قانوني بين المسالمين والمحاربين، وفرض ضوابط إنسانية صارمة حتى في أشد حالات القتال."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब और पड़ोसी बीज़ान्टिन व सासानी साम्राज्यों में नैतिक कर्तव्य अधिकतर रक्त-संबंध, क़बीले या शाही निष्ठा तक सीमित थे। औपचारिक क़बायली संरक्षण (जिवार) या संधि के बाहर किसी अजनबी या पराजित शत्रु के पास कोई प्रभावी क़ानूनी अधिकार नहीं था। 'अय्याम अल-अरब' के क़बायली युद्धों में निर्दोष नागरिकों की हत्या, शवों का अंग-भंग, मनमानी लूटपाट और युद्धबंदियों का अपमान या वध आम बात थी।",
+          "साथ ही सातवीं शताब्दी का अरब धार्मिक रूप से एकरूपी नहीं था। मक्का में बहुदेववादी क़ुरैश के साथ कुछ एकेश्वरवादी हनीफ़ और ईसाई व्यक्ति मौजूद थे। जब पैग़ंबर मुहम्मद ﷺ हिजरत करके मदीना (यस्रिब) पहुँचे, तो वहाँ एक बहुलतावादी समाज बसा हुआ था जिसमें औस और ख़ज़रज के अरब क़बीलों के साथ पुराने यहूदी क़बीले (बनू क़ैनुक़ा, बनू नज़ीर, बनू क़ुरैज़ा और अन्य छोटे कुटुंब) रहते थे, और बाद में नजरान के ईसाई प्रतिनिधिमंडल व हबशा तथा उत्तरी क्षेत्रों के दूत भी नियमित रूप से आए।",
+          "इस परिवेश में ग़ैर-मुस्लिमों और युद्धबंदियों के प्रति पैग़ंबर ﷺ का आचरण एक गहरे नैतिक और संवैधानिक परिवर्तन का प्रतीक था। क़बायली पक्षपात या क्रूर प्रतिशोध के बजाय इस्लाम ने मानव गरिमा को सृष्टि के मूल से जोड़ा, शांतिपूर्ण सह-अस्तित्व और सशस्त्र युद्ध के बीच स्पष्ट विधिक सीमा खींची और युद्ध की अवस्था में भी कठोर मानवीय मर्यादाएँ स्थापित कीं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Accounts of Madinah's pluralistic society, the Charter of Madinah, and delegations",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapters on pre-Islamic Arabian society and establishment of civic covenants in Madinah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Preceding Context: Makkan Persecution, Christian Sanctuary & the Charter of Madinah",
+        "ur": "2. پیشگی حالات: مکی آزمائشیں، حبشہ کی پناہ اور میثاقِ مدینہ",
+        "ar": "2. السياق الممهد: اضطهاد مكة ولجوء الحبشة وصحيفة المدينة",
+        "hi": "2. पूर्ववर्ती संदर्भ: मक्का का उत्पीड़न, हबशा में शरण और मदीना का संविधान"
+      },
+      "paragraphs": {
+        "en": [
+          "Even during the thirteen years of persecution in Makkah, the Prophet ﷺ never cultivated blanket hatred toward non-Muslims as human beings. When Quraysh intensified physical torture against vulnerable believers, he directed groups of Companions to migrate to Christian Abyssinia, praising its ruler, the Negus (an-Najashi), as a just king under whose governance no one was wronged. On his return from the painful ordeal at Ta'if, he lawfully accepted the traditional protection (jiwar) of a noble non-Muslim Quraysh chief, al-Mut'im ibn Adi—a favor he honored with lifelong gratitude even after the victory at Badr.",
+          "During the Hijrah to Madinah itself, the Prophet ﷺ entrusted his life and secret route through the desert to Abdullah ibn Urayqit, a skilled non-Muslim guide whose professional trustworthiness was proven. This single decision demonstrated that competence, integrity, and contractual trust could exist across religious boundaries.",
+          "Upon settling in Madinah, one of the Prophet's ﷺ earliest civic acts was establishing the Constitution of Madinah (Sahifat al-Madinah), recorded in Sirat Ibn Hisham. The document recognized the Jewish tribes of Madinah as a civic constituency alongside the believers, guaranteeing them religious freedom ('to the Jews their religion and to the Muslims their religion'), mutual defense against external aggression, and shared financial responsibility for civic defense—provided neither party betrayed the covenant."
+        ],
+        "ur": [
+          "مکہ مکرمہ میں تیرہ سالہ شدید مخالفت اور اذیتوں کے دوران بھی نبی اکرم ﷺ نے کبھی غیر مسلموں کے خلاف بحیثیت انسان اندھی نفرت پیدا نہیں کی۔ جب قریش نے کمزور مسلمانوں پر ظلم بڑھا دیا تو آپ ﷺ نے صحابہ کرامؓ کے قافلوں کو عیسائی مملکت حبشہ کی طرف ہجرت کی ہدایت فرمائی اور وہاں کے حکمران نجاشی کے عدل کی تعریف کی کہ اس کے ہاں کسی پر ظلم نہیں ہوتا۔ طائف کے تکلیف دہ سفر سے واپسی پر آپ ﷺ نے ایک معزز غیر مسلم سردار مطعم بن عدی کا جوار (پناہ) قبول فرمایا، اور غزوہ بدر کی فتح کے بعد بھی ان کے اس احسان کو قدردانی سے یاد فرمایا۔",
+          "خود ہجرتِ مدینہ کے نازک ترین موقع پر نبی اکرم ﷺ نے صحرا کے خفیہ راستوں کی رہنمائی کے لیے ایک غیر مسلم ماہر رہبر عبد اللہ بن اریقط کی خدمات حاصل کیں کیونکہ وہ اپنے پیشے میں امین اور قابلِ اعتماد تھے۔ یہ عمل واضح کرتا ہے کہ پیشہ ورانہ دیانت اور معاہدے کی پاسداری مذہبی اختلاف کے باوجود قابلِ قدر ہے۔",
+          "مدینہ منورہ میں قیام کے بعد آپ ﷺ کے ابتدائی شہری اقدامات میں سے ایک میثاقِ مدینہ (صحیفۃ المدینہ) تھا جسے ابن ہشام نے نقل کیا ہے۔ اس دستاویز میں مدینہ کے یہودی قبائل کو مسلمانوں کے ساتھ ایک شہری وحدت کا حصہ تسلیم کیا گیا، ان کی مذہبی آزادی کی ضمانت دی گئی ('یہود کے لیے ان کا دین اور مسلمانوں کے لیے ان کا دین')، اور بیرونی حملے کے خلاف باہمی دفاع و مالی شراکت کے اصول طے کیے گئے، بشرطیکہ کوئی فریق عہد شکنی نہ کرے۔"
+        ],
+        "ar": [
+          "حتى خلال ثلاث عشرة سنة من الأذى والاضطهاد في مكة، لم يغرس النبي ﷺ كراهية عمياء تجاه غير المسلمين بوصفهم بشراً. فعندما اشتد تعذيب قريش للمستضعفين، وجّه مجموعات من أصحابه إلى الهجرة إلى الحبشة النصرانية، وأثنى على ملكها النجاشي بأنه ملك عادل لا يُظلم عنده أحد. وعند عودته من رحلة الطائف المؤلمة، دخل مكة في جوار المطعم بن عدي وهو غير مسلم، وظل يحفظ له هذا الجميل حتى ذكره بالوفاء بعد انتصار بدر.",
+          "وفي رحلة الهجرة النبوية نفسها، ائتمن النبي ﷺ وأبو بكر الصديق رضي الله عنه دليلاً غير مسلم وهو عبد الله بن أريقط على أخطر سر وطريق صحراوي لما عُرف به من الأمانة والمهارة في المسالك؛ فكان ذلك درساً عملياً في احترام الكفاءة والأمانة التعاقدية عبر الاختلاف الديني.",
+          "ولما استقر ﷺ في المدينة، كان من أوائل أعماله المدنية إبرام صحيفة المدينة كما أوردها ابن هشام، حيث اعترفت الوثيقة بالقبائل اليهودية مكوناً مدنياً له حريته الدينية ('لليهود دينهم وللمسلمين دينهم') وحقوقه في الأمن والعدل والنصرة المتبادلة ضد العدوان الخارجي ما التزموا بشروط العهد ولم ينقضوه."
+        ],
+        "hi": [
+          "मक्का में तेरह वर्षों के गंभीर उत्पीड़न के दौरान भी पैग़ंबर ﷺ ने कभी ग़ैर-मुस्लिमों के प्रति मनुष्य होने के नाते अंधी घृणा नहीं फैलाई। जब क़ुरैश ने कमज़ोर विश्वासियों पर अत्याचार बढ़ाए, तो आपने सहाबा के जत्थों को ईसाई राज्य हबशा (एबीसीनिया) की ओर हिजरत करने का निर्देश दिया और वहाँ के शासक नजाशी की न्यायप्रियता की प्रशंसा की। ताइफ़ की पीड़ादायक यात्रा से लौटते समय आपने एक सम्मानित ग़ैर-मुस्लिम सरदार मुतइम इब्न अदी का पारंपरिक संरक्षण (जिवार) स्वीकार किया और बद्र की विजय के बाद भी उनके उस उपकार को कृतज्ञता के साथ याद रखा।",
+          "मदीना की हिजरत के सबसे संवेदनशील क्षण में भी पैग़ंबर ﷺ ने अपने जीवन और गोपनीय मरुस्थलीय मार्ग का दायित्व अब्दुल्लाह इब्न उरैक़ित नामक एक कुशल ग़ैर-मुस्लिम मार्गदर्शक को सौंपा, जिनकी ईमानदारी प्रमाणित थी। यह घटना दर्शाती है कि धार्मिक भिन्नता के बावजूद योग्यता और अनुबंधगत विश्वास का सम्मान किया जा सकता है।",
+          "मदीना पहुँचने पर आपके प्रारंभिक नागरिक कार्यों में मदीना का संविधान (सहीफ़त अल-मदीना) था, जिसे इब्न हिशाम ने दर्ज किया है। इस दस्तावेज़ ने मदीना के यहूदी क़बीलों को एक नागरिक समुदाय के रूप में मान्यता दी, उन्हें धार्मिक स्वतंत्रता ('यहूदियों के लिए उनका धर्म और मुसलमानों के लिए उनका धर्म') की गारंटी दी, तथा संधि का पालन करने की शर्त पर बाहरी आक्रमण के विरुद्ध साझा सुरक्षा स्थापित की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2263 (hiring Abdullah ibn Urayqit as guide during Hijrah) & Hadith 3139 (gratitude to al-Mut'im ibn Adi)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2263"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Text of the Charter of Madinah and the protection of al-Mut'im ibn Adi",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Chronological Account: Everyday Coexistence, Diplomatic Courtesy & Humane Captivity",
+        "ur": "3. ترتیب وار تفصیل: روزمرہ حسنِ سلوک، سفارتی تکریم اور قیدیوں کے ساتھ رحم دلی",
+        "ar": "3. السرد التاريخي: التعايش اليومي والأدب الدبلوماسي والرحمة بالأسرى",
+        "hi": "3. कालानुक्रमिक विवरण: दैनिक सह-अस्तित्व, कूटनीतिक शिष्टाचार और युद्धबंदियों के साथ मानवीयता"
+      },
+      "paragraphs": {
+        "en": [
+          "In daily Madinan life, the Prophet ﷺ practiced unhesitating kindness toward non-Muslim neighbors, relatives, and business partners. Sahih al-Bukhari (1356) narrates that a young Jewish boy used to assist the Prophet ﷺ; when the youth fell gravely ill, the Prophet ﷺ personally walked to his home to visit him and sat gently beside his head. On another occasion (Bukhari 2620), Asma bint Abi Bakr (RA) asked whether she should maintain kinship ties with her non-Muslim mother who had traveled to Madinah seeking her affection and help; the Prophet ﷺ promptly replied, 'Yes, maintain good ties with your mother.' In commerce, he traded transparently with Jewish merchants—indeed, at the time of his passing, his iron coat of mail was pawned with a Jewish neighbor in Madinah as security for household barley (Bukhari 2916), proving that peaceful economic trust continued throughout his life.",
+          "One of the most moving testimonies to his universal human dignity occurred when a Jewish funeral procession passed by him and his Companions. The Prophet ﷺ stood up in solemn respect. When someone remarked, 'O Messenger of Allah, it is the funeral of a Jew,' he responded with a timeless principle: 'Is it not a human soul?' (Alaysat nafsan? — Sahih al-Bukhari 1312, Sahih Muslim 961). He did not measure a human being's basic dignity by sect or faction.",
+          "The same principled humanity governed prisoners of war. After the Battle of Badr (2 AH), approximately seventy Quraysh fighters—men who had persecuted Muslims for over a decade and marched to wipe out Madinah—were brought back as captives. The Prophet ﷺ instructed the Companions to treat the prisoners well (istawsu bi-l-usara khayran). Classical Seerah records in Sirat Ibn Hisham and Al-Bidaya wa al-Nihaya report that several Companions gave their captives warm bread while eating only dry dates themselves in obedience to the Prophet's ﷺ directive. Moreover, captives who could not pay monetary ransom yet were literate were given an extraordinary path to freedom: each could earn release by teaching ten Madinan children to read and write.",
+          "Later, in 6 AH, Muslim horsemen captured Thumamah ibn Uthal, the powerful chieftain of Banu Hanifah from Yamamah, and tied him to a pillar of the Prophet's Mosque. For three consecutive days, the Prophet ﷺ passed by him, treated him courteously, ensured he was fed from his own household's food and milk, and asked calmly what he expected. On the third day, the Prophet ﷺ ordered his unconditional release—without ransom or coercion. Deeply moved by this unforced nobility, Thumamah walked to a nearby palm grove, bathed, returned to the mosque, and voluntarily declared his Islam (Sahih al-Bukhari 4372, Sahih Muslim 1764).",
+          "In 9 AH, when the sixty-member Christian delegation of Najran arrived in Madinah for theological and diplomatic dialogue, the Prophet ﷺ received them inside al-Masjid an-Nabawi. Classical reports in Sirat Ibn Hisham and Zad al-Ma'ad note that when their time of worship arrived, he permitted them to pray facing east inside the mosque, and concluded a formal security covenant protecting their churches, clergy, property, and religious autonomy."
+        ],
+        "ur": [
+          "مدینہ منورہ کی روزمرہ زندگی میں نبی اکرم ﷺ نے غیر مسلم پڑوسیوں، رشتہ داروں اور تاجروں کے ساتھ بلا تامل حسنِ سلوک فرمایا۔ صحیح بخاری (1356) میں مروی ہے کہ ایک یہودی لڑکا آپ ﷺ کی خدمت کیا کرتا تھا؛ جب وہ سخت بیمار ہو گیا تو آپ ﷺ بذاتِ خود اس کی عیادت کے لیے اس کے گھر تشریف لے گئے اور اس کے سرہانے بیٹھ گئے۔ ایک اور موقع پر (بخاری 2620) حضرت اسماء بنت ابی بکرؓ نے عرض کیا کہ ان کی غیر مسلم والدہ ان سے ملنے اور محبت کی طالب ہو کر آئی ہیں، کیا وہ ان سے صلہ رحمی کریں؟ آپ ﷺ نے فوراً فرمایا: 'ہاں، اپنی ماں سے صلہ رحمی کرو۔' کاروباری معاملات میں آپ ﷺ یہودی تاجروں سے شفاف لین دین فرماتے تھے؛ حتیٰ کہ آپ ﷺ کے وصال کے وقت آپ کی لوہے کی زرہ گھریلو جو کی قیمت کے عوض ایک یہودی پڑوسی کے پاس گروی رکھی تھی (بخاری 2916)، جو پُرامن معاشی اعتماد کا واضح ثبوت ہے۔",
+          "انسانی تکریم کا ایک نہایت رقت انگیز منظر اس وقت سامنے آیا جب آپ ﷺ اور صحابہؓ کے پاس سے ایک یہودی کا جنازہ گزرا۔ نبی اکرم ﷺ احترام میں کھڑے ہو گئے۔ جب عرض کیا گیا کہ یا رسول اللہ! یہ تو ایک یہودی کا جنازہ ہے، تو آپ ﷺ نے وہ آفاقی اصول بیان فرمایا: 'کیا وہ ایک انسانی جان نہیں ہے؟' (أَلَيْسَتْ نَفْسًا — صحیح بخاری 1312، صحیح مسلم 961)۔ آپ ﷺ نے بنیادی انسانی وقار کو گروہی تعصب سے بالاتر رکھا۔",
+          "یہی اصولی انسانیت جنگی قیدیوں کے معاملے میں بھی نافذ تھی۔ غزوہ بدر (2 ہجری) کے بعد قریش کے تقریباً ستر جنگجو قید ہو کر لائے گئے—یہ وہی لوگ تھے جنہوں نے تیرہ برس مسلمانوں کو ستایا اور مدینہ کو مٹانے کے لیے لشکر لے کر آئے تھے۔ اس کے باوجود آپ ﷺ نے صحابہؓ کو قیدیوں کے ساتھ اچھا سلوک کرنے کی وصیت فرمائی۔ سیرت ابن ہشام اور البدایہ والنہایہ کی روایات کے مطابق کئی صحابہؓ آپ ﷺ کے حکم کی تعمیل میں قیدیوں کو روٹی کھلاتے اور خود صرف کھجوروں پر گزارہ کرتے تھے۔ مزید برآں، جو قیدی فدیہ ادا کرنے کی استطاعت نہ رکھتے مگر پڑھنا لکھنا جانتے تھے، ان کی آزادی کے لیے یہ انقلابی راستہ رکھا گیا کہ ہر قیدی مدینہ کے دس بچوں کو لکھنا پڑھنا سکھا دے۔",
+          "بعد ازاں 6 ہجری میں مسلمان سواروں نے یمامہ کے طاقتور سردار ثمامہ بن اثال حنفی کو گرفتار کر کے مسجد نبوی کے ایک ستون سے باندھ دیا۔ تین روز تک نبی اکرم ﷺ ان کے پاس تشریف لاتے، شائستگی سے حال دریافت فرماتے، اپنے گھر کا کھانا اور دودھ بھجواتے، اور تیسرے دن بغیر کسی فدیے یا جبر کے انہیں غیر مشروط رہا کرنے کا حکم دے دیا۔ اس بے غرض شرافت سے متاثر ہو کر ثمامہؓ قریب کے نخلستان میں گئے، غسل کیا، مسجد میں واپس آئے اور اپنے اختیار سے اسلام قبول کر لیا (صحیح بخاری 4372، صحیح مسلم 1764)۔",
+          "9 ہجری میں جب نجران کے عیسائیوں کا ساٹھ رکنی وفد علمی و سفارتی مکالمے کے لیے مدینہ آیا تو نبی اکرم ﷺ نے مسجد نبوی میں ان کا استقبال فرمایا۔ سیرت ابن ہشام اور زاد المعاد کی تاریخی روایات میں مذکور ہے کہ جب ان کی عبادت کا وقت ہوا تو آپ ﷺ نے انہیں مسجد کے اندر مشرق کی سمت عبادت کرنے کی اجازت دی اور ان کے گرجا گھروں، مذہبی رہنماؤں، اموال اور دینی خودمختاری کے تحفظ کا باقاعدہ معاہدہ تحریر فرمایا۔"
+        ],
+        "ar": [
+          "في الحياة اليومية بالمدينة المنورة، مارس النبي ﷺ البر والإحسان دون تردد مع الجيران والأقارب والشركاء من غير المسلمين. فقد روى البخاري (1356) أن غلاماً يهودياً كان يخدم النبي ﷺ فمرض، فأتاه النبي ﷺ يعوده بنفسه وقعد عند رأسه برفق. وفي موقف آخر (البخاري 2620) سألت أسماء بنت أبي بكر رضي الله عنهما عن صلة أمها المشركة حين قدمت عليها راغبة في برها، فأجابها ﷺ فوراً: «نعم، صِلي أمك». وفي المعاملات الاقتصادية كان ﷺ يتعامل بثقة وشفافية مع التجار اليهود، حتى إنه تُوفي ودرعه مرهونة عند يهودي في المدينة مقابل ثلاثين صاعاً من شعير لأهله (البخاري 2916)، وهو برهان ساطع على استمرار الثقة المدنية السلمية طوال حياته.",
+          "ومن أبلغ الشواهد على تعظيمه ﷺ للكرامة الإنسانية ما رواه البخاري (1312) ومسلم (961) حين مرت به جنازة يهودي فقام لها وقاراً، فقيل له: إنها جنازة يهودي، فأرسى مبدأً خالداً بقوله: «أَلَيْسَتْ نَفْسًا؟»، فلم يختزل كرامة النفس البشرية في انتماء طائفي أو فئوي.",
+          "وانسحبت هذه الإنسانية المبدئية على أسرى الحرب؛ فبعد غزوة بدر (2 هـ) وقع نحو سبعين من مقاتلي قريش في الأسر، وهم الذين آذوا المسلمين طويلاً وزحفوا لاستئصال المدينة، ومع ذلك أوصى النبي ﷺ بهم خيراً. وتذكر سيرة ابن هشام والبداية والنهاية أن عدداً من الصحابة كانوا يؤثرون أسراهم بالخبز ويكتفون هم بالتمر امتثالاً لوصيته ﷺ. كما جعل فداء الأسرى المعسرين القادرين على الكتابة أن يُعلّم كل واحد منهم عشرة من صبيان المدينة القراءة والكتابة، محوّلاً الأسر إلى مشروع نهضوي للتعليم.",
+          "وفي السنة السادسة للهجرة أسرت سرية للمسلمين ثمامة بن أثال سيد بني حنيفة من اليمامة، فربطوه بسارية من سواري المسجد النبوي. وظل النبي ﷺ ثلاثة أيام يتفقده بلطف ويكرمه بطعام بيته ولبنه، ثم أمر في اليوم الثالث بإطلاق سراحه بلا فداء ولا إكراه. فهزّ هذا النبل قلب ثمامة، فانطلق إلى نخل قريب فاغتسل ثم عاد إلى المسجد وأعلن إسلامه طواعية (البخاري 4372، مسلم 1764).",
+          "وفي السنة التاسعة قدم وفد نصارى نجران في نحو ستين راكباً للحوار الديني والدبلوماسي، فاستقبلهم النبي ﷺ في المسجد النبوي. وتنقل سيرة ابن هشام وزاد المعاد أنه حين حان وقت صلاتهم أذن لهم أن يصلّوا فيه متجهين نحو المشرق، ثم كتب لهم عهد أمان يحمي كنائسهم ورهبانهم وأموالهم واستقلالهم الديني."
+        ],
+        "hi": [
+          "मदीना के दैनिक जीवन में पैग़ंबर ﷺ ने ग़ैर-मुस्लिम पड़ोसियों, रिश्तेदारों और व्यापारिक सहयोगियों के प्रति निःसंकोच सद्भाव प्रदर्शित किया। सहीह अल-बुख़ारी (1356) में वर्णित है कि एक यहूदी बालक पैग़ंबर ﷺ की सेवा किया करता था; जब वह गंभीर रूप से बीमार पड़ा तो आप ﷺ स्वयं उसके घर जाकर उसके सिरहाने बैठकर उसका हाल जानने गए। एक अन्य अवसर पर (बुख़ारी 2620) जब असमा बिन्त अबी बक्र (रज़ि.) ने पूछा कि क्या वे अपनी ग़ैर-मुस्लिम माता से मिलने और संबंध निभाने जाएं जो मदीना आई थीं, तो आपने तुरंत उत्तर दिया: 'हाँ, अपनी माता से अच्छा संबंध निभाओ।' व्यापार में भी आपने यहूदी व्यापारियों के साथ पारदर्शी लेन-देन किया—यहाँ तक कि आपके निधन के समय आपका लोहे का कवच घरेलू जौ के बदले एक यहूदी पड़ोसी के पास गिरवी रखा था (बुख़ारी 2916), जो शांतिपूर्ण आर्थिक विश्वास का प्रत्यक्ष प्रमाण है।",
+          "सार्वभौमिक मानव गरिमा का एक अत्यंत मार्मिक उदाहरण तब सामने आया जब आपके और सहाबा के सामने से एक यहूदी का जनाज़ा गुज़रा। पैग़ंबर ﷺ सम्मान में खड़े हो गए। जब किसी ने कहा कि यह तो एक यहूदी का जनाज़ा है, तो आपने शाश्वत सिद्धांत घोषित किया: 'क्या यह एक मानव आत्मा नहीं है?' (अलैसत नफ़्सन? — सहीह अल-बुख़ारी 1312, सहीह मुस्लिम 961)।",
+          "यही सिद्धांतबद्ध मानवीयता युद्धबंदियों पर भी लागू थी। बद्र के युद्ध (2 हिजरी) के बाद क़ुरैश के लगभग सत्तर योद्धा बंदी बनाकर लाए गए—वही लोग जिन्होंने एक दशक से अधिक समय तक मुसलमानों को सताया था। फिर भी पैग़ंबर ﷺ ने सहाबा को बंदियों के साथ अच्छा व्यवहार करने का आदेश दिया। सीरत इब्न हिशाम और अल-बिदायह वन-निहायह के विवरण बताते हैं कि कई सहाबा आपके आदेश का पालन करते हुए बंदियों को रोटी खिलाते और स्वयं केवल खजूर खाते थे। इसके अतिरिक्त, जो बंदी फिरौती देने में असमर्थ थे किंतु साक्षर थे, उन्हें मदीना के दस बच्चों को पढ़ना-लिखना सिखाकर स्वतंत्रता अर्जित करने का अद्भुत अवसर दिया गया।",
+          "बाद में 6 हिजरी में मुस्लिम घुड़सवारों ने यमामा के शक्तिशाली सरदार सुमामा इब्न उसाल को बंदी बनाकर मस्जिद-ए-नबवी के एक स्तंभ से बाँध दिया। तीन दिनों तक पैग़ंबर ﷺ उनसे शालीनता से बात करते रहे, अपने घर से भोजन और दूध भिजवाते रहे, और तीसरे दिन बिना किसी फिरौती या दबाव के उन्हें निःशर्त रिहा करने का आदेश दिया। इस निस्वार्थ उदारता से प्रभावित होकर सुमामा पास के खजूर के बाग़ में गए, स्नान किया, मस्जिद लौटे और स्वेच्छा से इस्लाम स्वीकार कर लिया (बुख़ारी 4372, मुस्लिम 1764)।",
+          "9 हिजरी में जब नजरान के ईसाइयों का साठ सदस्यीय प्रतिनिधिमंडल संवाद और कूटनीति के लिए मदीना आया, तो पैग़ंबर ﷺ ने मस्जिद-ए-नबवी में उनका स्वागत किया। सीरत इब्न हिशाम और ज़ाद अल-मआद के ऐतिहासिक विवरणों के अनुसार, उनकी प्रार्थना का समय होने पर आपने उन्हें मस्जिद के भीतर पूर्व दिशा की ओर प्रार्थना करने की अनुमति दी और उनके गिरजाघरों, धर्मगुरुओं, संपत्ति और धार्मिक स्वायत्तता की रक्षा के लिए एक औपचारिक सुरक्षा संधि संपन्न की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1312 (standing for Jewish funeral), Hadith 1356 (visiting sick Jewish boy), Hadith 2620 (Asma's mother), Hadith 2916 (armor pawned), Hadith 4372 (Thumamah ibn Uthal)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4372"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 961 (Jewish funeral) & Hadith 1764 (humane treatment and release of Thumamah ibn Uthal)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1764"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Section on the Najran delegation and prophetic rulings on treaties and captives",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Key Individuals & Communities in These Encounters",
+        "ur": "4. اہم شخصیات اور اقوام",
+        "ar": "4. أبرز الشخصيات والمجتمعات في هذه الوقائع",
+        "hi": "4. प्रमुख व्यक्तित्व और समुदाय"
+      },
+      "paragraphs": {
+        "en": [
+          "These verified episodes involve a remarkably diverse circle of individuals who interacted with the Prophet ﷺ across peace, diplomacy, family life, and armed conflict. Among non-Muslim allies and neighbors were al-Mut'im ibn Adi, the Quraysh chieftain who shielded the Prophet ﷺ after Ta'if; Abdullah ibn Urayqit, the trustworthy Hijrah guide; Qutaylah bint Abd al-Uzza, the non-Muslim mother of Asma bint Abi Bakr (RA); the young Jewish boy whose sickbed the Prophet ﷺ visited; and the unnamed Jewish neighbor in Madinah who held the Prophet's ﷺ armor in an ordinary commercial transaction.",
+          "Among captives and former adversaries transformed by ethical restraint were Thumamah ibn Uthal of Banu Hanifah, whose unconditional release won both his heart and vital grain trade for the Muslim community; Abu Aziz ibn Umayr (brother of Mus'ab ibn Umayr RA), who testified in classical Seerah reports that his Madinan captors fed him bread while they ate dates; and Abu al-As ibn al-Rabi', the Prophet's ﷺ non-Muslim son-in-law captured at Badr, whom the Prophet ﷺ praised for keeping his word and whose honor was respected before he later embraced Islam willingly.",
+          "Among religious delegations were the Christian leaders of Najran—including al-Aqib (their civic administrator), as-Sayyid (their political representative), and Abu Harithah ibn Alqamah (their bishop and scholar)—as well as Sahabah such as Jabir ibn Abdullah (RA), Anas ibn Malik (RA), Abdullah ibn Amr (RA), and Abdullah ibn Umar (RA), who preserved and transmitted the Prophet's ﷺ injunctions protecting covenanted non-Muslims and prohibiting harm to women, children, and non-combatants."
+        ],
+        "ur": [
+          "ان مستند واقعات میں مختلف طبقات اور مذاہب سے تعلق رکھنے والی شخصیات شامل ہیں جنہوں نے امن، سفارت، خاندانی تعلقات اور جنگ کے دوران نبی اکرم ﷺ کا اخلاق قریب سے دیکھا۔ غیر مسلم ہمسایوں اور حلیفوں میں مطعم بن عدی جنہوں نے طائف کے بعد پناہ دی، ہجرت کے امین رہبر عبد اللہ بن اریقط، حضرت اسماء بنت ابی بکرؓ کی غیر مسلم والدہ قتیلہ بنت عبد العزیٰ، وہ کمسن یہودی لڑکا جس کی آپ ﷺ نے عیادت فرمائی، اور مدینہ کا وہ یہودی پڑوسی شامل ہیں جس کے پاس آپ ﷺ کی زرہ بطور تجارتی رہن رکھی تھی۔",
+          "ان قیدیوں اور سابق مخالفین میں جو اخلاقی بلندی سے متاثر ہوئے، بنو حنیفہ کے سردار ثمامہ بن اثالؓ شامل ہیں جن کی غیر مشروط رہائی نے ان کا دل جیت لیا؛ مصعب بن عمیرؓ کے بھائی ابو عزیز بن عمیر جنہوں نے سیرت کی روایات میں گواہی دی کہ مدینہ کے انصار انہیں روٹی کھلاتے اور خود کھجوریں کھاتے؛ اور نبی اکرم ﷺ کے داماد ابو العاص بن الربیعؓ جو بدر میں قید ہوئے اور جن کی وعدہ وفائی کی آپ ﷺ نے تعریف فرمائی، یہاں تک کہ بعد میں وہ اپنے اختیار سے مسلمان ہو گئے۔",
+          "مذہبی وفود میں نجران کے عیسائی رہنما—عاقب (انتظامی سربراہ)، سید (سیاسی نمائندہ) اور ابو حارثہ بن علقمہ (مذہبی عالم و پادری)—شامل تھے؛ جبکہ صحابہ کرامؓ میں حضرت جابر بن عبد اللہؓ، انس بن مالکؓ، عبد اللہ بن عمروؓ اور عبد اللہ بن عمرؓ نمایاں ہیں جنہوں نے معاہد غیر مسلموں کے تحفظ اور عورتوں، بچوں و غیر محاربین کو نقصان نہ پہنچانے کے نبوی احکام محفوظ کر کے امت تک پہنچائے۔"
+        ],
+        "ar": [
+          "تضم هذه الوقائع الموثقة طيفاً واسعاً من الشخصيات التي عايشت هدي النبي ﷺ في السلم والدبلوماسية والحياة الأسرية والحرب. فمن الجيران والحلفاء غير المسلمين: المطعم بن عدي الذي أجار النبي ﷺ بعد الطائف، وعبد الله بن أريقط دليل الهجرة الأمين، وقتيلة بنت عبد العزى والدة أسماء بنت أبي بكر رضي الله عنهما، والغلام اليهودي الذي عاده النبي ﷺ في مرضه، والجار اليهودي بالمدينة الذي رُهنت عنده درع النبي ﷺ في معاملة تجارية عادية.",
+          "ومن الأسرى والخصوم الذين أثّرت فيهم المروءة النبوية: ثمامة بن أثال سيد بني حنيفة الذي أسلم طوعاً بعد إطلاق سراحه بلا مقابل، وأبو عزيز بن عمير أخو مصعب بن عمير الذي شهد في روايات السيرة أن الأنصار كانوا يخصونه بالخبز ويقتصرون على التمر، وأبو العاص بن الربيع صهر النبي ﷺ الذي أُسر في بدر فأثنى النبي ﷺ على صدقه ووفائه قبل أن يسلم لاحقاً باختياره.",
+          "ومن الوفود الدينية: زعماء نصارى نجران كالعاقب والسيد والأسقف أبي حارثة بن علقمة، إضافة إلى الصحابة الذين حفظوا هذه التشريعات الإنسانية وبلغوها، ومنهم جابر بن عبد الله وأنس بن مالك وعبد الله بن عمرو وعبد الله بن عمر رضي الله عنهم أجمعين."
+        ],
+        "hi": [
+          "इन प्रामाणिक घटनाओं में शांति, कूटनीति, पारिवारिक जीवन और युद्ध के दौरान पैग़ंबर ﷺ के संपर्क में आने वाले अनेक विविध व्यक्तित्व शामिल हैं। ग़ैर-मुस्लिम सहयोगियों और पड़ोसियों में ताइफ़ के बाद संरक्षण देने वाले सरदार मुतइम इब्न अदी, हिजरत के विश्वसनीय मार्गदर्शक अब्दुल्लाह इब्न उरैक़ित, असमा बिन्त अबी बक्र (रज़ि.) की ग़ैर-मुस्लिम माता क़ुतैला बिन्त अब्द अल-उज़्ज़ा, वह बीमार यहूदी बालक जिसकी आपने ख़बर ली, तथा मदीना का वह यहूदी पड़ोसी शामिल हैं जिसके पास सामान्य व्यापार में आपका कवच गिरवी रखा था।",
+          "नैतिक संयम से प्रभावित होने वाले युद्धबंदियों और पूर्व विरोधियों में बनू हनीफ़ा के सरदार सुमामा इब्न उसाल शामिल हैं जिनकी निःशर्त रिहाई ने उनका हृदय जीत लिया; मुसअब इब्न उमैर (रज़ि.) के भाई अबू अज़ीज़ इब्न उमैर जिन्होंने सीरत के विवरणों में साक्ष्य दिया कि अंसार उन्हें रोटी देते और स्वयं खजूर खाते थे; तथा बद्र में बंदी बनाए गए पैग़ंबर ﷺ के दामाद अबू अल-आस इब्न अर-रबीअ जिनकी वचनबद्धता की आपने प्रशंसा की और जिन्होंने बाद में स्वेच्छा से इस्लाम स्वीकार किया।",
+          "धार्मिक प्रतिनिधिमंडलों में नजरान के ईसाई नेता—अल-आक़िब, अस-सय्यिद और बिशप अबू हारिसा इब्न अलक़मा—प्रमुख थे, तथा जाबिर इब्न अब्दुल्लाह, अनस इब्न मालिक, अब्दुल्लाह इब्न अम्र और अब्दुल्लाह इब्न उमर (रज़ि.) जैसे सहाबा ने संधि-बद्ध ग़ैर-मुस्लिमों की सुरक्षा और महिलाओं व बच्चों की हत्या के निषेध संबंधी आदेशों को सुरक्षित रखा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3015 (Abdullah ibn Umar on forbidding killing women and children) & Hadith 3166 (Abdullah ibn Amr on protecting the mu'ahad)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3166"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Biographical accounts of Badr captives, Abu al-As ibn al-Rabi', and the Najran delegation",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Geographic & Social Context: From Madinah's Markets to Najran and Yamamah",
+        "ur": "5. جغرافیائی و سماجی تناظر: مدینہ کے بازاروں سے نجران اور یمامہ تک",
+        "ar": "5. السياق الجغرافي والاجتماعي: من أسواق المدينة إلى نجران واليمامة",
+        "hi": "5. भौगोलिक एवं सामाजिक संदर्भ: मदीना के बाज़ारों से नजरान और यमामा तक"
+      },
+      "paragraphs": {
+        "en": [
+          "The geographic arena of the Prophet's ﷺ engagement with non-Muslims stretched far beyond a single neighborhood. Within Madinah itself, Jewish quarters, Arab date orchards, public markets, and the courtyard of al-Masjid an-Nabawi formed an interconnected civic space where Muslims and non-Muslims met daily in trade, borrowing, neighborly visits, and legal arbitration. Because Madinah had no walled religious ghettos mandated by the Prophet ﷺ, everyday ethics were tested constantly in streets and marketplaces.",
+          "Al-Masjid an-Nabawi itself functioned not merely as a secluded ritual hall, but as the public heart of civic life, education, and diplomacy. It was inside this central space that Thumamah ibn Uthal observed the Prophet's ﷺ prayers, justice, and compassion firsthand before his release, and where the Christian delegation from Najran—a fertile, wealthy agricultural and trading center in southwestern Arabia (near the modern Saudi–Yemeni border)—was hosted with honor.",
+          "Meanwhile, the capture of Thumamah connected Madinah to Yamamah in central Arabia (the historic agricultural breadbasket of the Hijaz), while Badr lay on the western caravan corridor between Madinah and Makkah. By enforcing humane treatment of captives and sacred protection of treaties across these commercial and tribal arteries, the Prophet ﷺ reshaped the moral reputation of the Muslim polity across the entire Arabian Peninsula."
+        ],
+        "ur": [
+          "غیر مسلموں کے ساتھ نبی اکرم ﷺ کے معاملات کا جغرافیائی دائرہ کسی ایک محلے تک محدود نہ تھا۔ خود مدینہ منورہ کے اندر یہودی بستیاں، عربوں کے کھجور کے باغات، عمومی بازار اور مسجد نبوی کا صحن ایک مربوط شہری ماحول تشکیل دیتے تھے جہاں مسلمان اور غیر مسلم روزانہ تجارت، قرض، ہمسائیگی اور عدالتی معاملات میں ملتے تھے۔ مدینہ میں کوئی دیوار بند مذہبی گھیرا نہ تھا، اس لیے روزمرہ اخلاق کی آزمائش گلیوں اور بازاروں میں مسلسل ہوتی رہتی تھی۔",
+          "مسجد نبوی بذاتِ خود محض تنہائی کی عبادت گاہ نہیں بلکہ شہری زندگی، تعلیم اور سفارت کاری کا مرکز تھی۔ اسی مرکزی فضا میں ثمامہ بن اثالؓ نے رہائی سے قبل نبی اکرم ﷺ کی نماز، عدل اور رحمت کا براہِ راست مشاہدہ کیا، اور یہیں جنوب مغربی عرب کے خوشحال زرعی و تجارتی مرکز نجران سے آنے والے عیسائی وفد کی عزت و تکریم کے ساتھ میزبانی کی گئی۔",
+          "دوسری طرف ثمامہؓ کی گرفتاری نے مدینہ کو وسطی عرب کے زرخیز خطے یمامہ (جو حجاز کے لیے اناج کا بڑا ذریعہ تھا) سے جوڑا، جبکہ بدر مدینہ اور مکہ کے درمیان مغربی تجارتی شاہراہ پر واقع تھا۔ ان تجارتی اور قبائلی گزرگاہوں میں قیدیوں کے ساتھ رحم دلی اور معاہدوں کے تقدس کو نافذ کر کے نبی اکرم ﷺ نے پورے جزیرہ نمائے عرب میں اسلامی ریاست کی اخلاقی ساکھ کو بلند کر دیا۔"
+        ],
+        "ar": [
+          "لم يقتصر النطاق الجغرافي لتعامل النبي ﷺ مع غير المسلمين على حي واحد، بل امتد ليشمل الفضاء المدني الكامل للمدينة المنورة من أسواق وبساتين ومساكن متجاورة حيث التقى المسلمون واليهود يومياً في البيع والشراء والرهن والجوار والتقاضي. ولم يفرض النبي ﷺ عزلة جغرافية قسرية، مما جعل الأخلاق المدنية واقعاً يُختبر يومياً في الشوارع والأسواق.",
+          "أما المسجد النبوي فكان قلب الحياة العامة والتعليم والدبلوماسية؛ ففي رحابه شهد ثمامة بن أثال صلاة النبي ﷺ وعدله ورحمته عن قرب قبل إطلاق سراحه، وفيه استُقبل وفد نجران القادمون من ذلك المركز الزراعي والتجاري العريق في جنوب غرب الجزيرة العربية بكل وقار وحسن ضيافة.",
+          "كما ربطت قصة ثمامة المدينة بإقليم اليمامة في وسط الجزيرة وهو سلة الغذاء للحجاز، بينما وقعت بدر على طريق القوافل الغربي بين مكة والمدينة. وبهذا الالتزام الصارم بالرحمة مع الأسرى والوفاء بالعهود عبر شرايين الجزيرة كلها، أعاد النبي ﷺ تشكيل السمعة الأخلاقية للمجتمع المسلم في أرجاء شبه الجزيرة العربية."
+        ],
+        "hi": [
+          "ग़ैर-मुस्लिमों के साथ पैग़ंबर ﷺ के संवाद का भौगोलिक क्षेत्र किसी एक मोहल्ले तक सीमित नहीं था। स्वयं मदीना के भीतर यहूदी बस्तियाँ, खजूर के बाग़, सार्वजनिक बाज़ार और मस्जिद-ए-नबवी का प्रांगण एक आपस में जुड़ा नागरिक परिवेश बनाते थे, जहाँ मुसलमान और ग़ैर-मुस्लिम प्रतिदिन व्यापार, उधार, पड़ोस और न्यायिक मामलों में मिलते थे।",
+          "मस्जिद-ए-नबवी केवल एकांत उपासना स्थल नहीं, बल्कि नागरिक जीवन, शिक्षा और कूटनीति का केंद्र थी। इसी प्रांगण में सुमामा इब्न उसाल ने रिहाई से पहले पैग़ंबर ﷺ की प्रार्थना, न्याय और करुणा को प्रत्यक्ष देखा, और यहीं दक्षिण-पश्चिमी अरब के समृद्ध कृषि व व्यापारिक केंद्र नजरान से आए ईसाई प्रतिनिधिमंडल का सम्मानपूर्वक आतिथ्य किया गया।",
+          "वहीं सुमामा की घटना ने मदीना को मध्य अरब के अन्न-भंडार यमामा से जोड़ा, जबकि बद्र मदीना और मक्का के बीच पश्चिमी व्यापारिक मार्ग पर स्थित था। इन सभी मार्गों पर युद्धबंदियों के प्रति मानवीयता और संधियों की पवित्रता स्थापित करके पैग़ंबर ﷺ ने पूरे अरब प्रायद्वीप में मुस्लिम समाज की नैतिक छवि को नया रूप दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Geographical and diplomatic background of Yamamah, Najran, and Madinah's civic structure",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Primary Quranic Evidence: Righteousness, Justice, Freedom of Conscience & Feeding the Captive",
+        "ur": "6. قرآنی دلائل: احسان، عدل، آزادیِ ضمیر اور قیدی کو کھانا کھلانا",
+        "ar": "6. الأدلة القرآنية: البر والقسط وحرية الاعتقاد وإطعام الأسير",
+        "hi": "6. प्रमुख कुरआनी प्रमाण: भलाई, न्याय, अंतरात्मा की स्वतंत्रता और बंदी को भोजन कराना"
+      },
+      "paragraphs": {
+        "en": [
+          "The Quran lays down the foundational charter for Muslim–non-Muslim relations in Surah al-Mumtahanah (60:8), explicitly distinguishing peaceful non-Muslims from hostile combatants. The verse uses two elevated Arabic terms—birr (deep righteousness, kindness, and generosity—the very same word used for devotion to one's parents) and qist (scrupulous fairness and equity)—and affirms that Allah loves those who act with justice. Classical exegetes note that this verse was revealed in direct connection with Asma bint Abi Bakr's (RA) question about treating her non-Muslim mother generously, establishing a permanent moral rule for all peaceful non-Muslims.",
+          "Equally foundational is Surah al-Baqarah (2:256): 'There shall be no compulsion in religion; the right course has become distinct from the wrong.' This verse prohibits forced conversion and explains why the Prophet ﷺ released Thumamah ibn Uthal unconditionally and protected the churches of Najran. Faith in Islam is morally valid only when embraced freely by conviction, never through coercion or captivity.",
+          "With respect to prisoners of war, Surah al-Insan (76:8-9) praises the righteous who 'give food in spite of love for it to the needy, the orphan, and the captive,' declaring that they feed them purely for the countenance of Allah without expecting reward or gratitude. Placing the captive (asir) alongside the orphan and the destitute elevates the humane feeding and care of prisoners into an act of sincere devotion to God. Furthermore, Surah al-Ma'idah (5:8) warns believers never to let hatred of any people cause them to depart from justice."
+        ],
+        "ur": [
+          "قرآن کریم سورۃ الممتحنہ (60:8) میں مسلم و غیر مسلم تعلقات کا بنیادی منشور بیان فرماتا ہے اور پُرامن غیر مسلموں کو مسلح محاربین سے واضح طور پر الگ کرتا ہے۔ اس آیت میں دو نہایت بلند عربی اصطلاحات استعمال کی گئی ہیں: 'بِرّ' (گہری نیکی، احسان اور فراخ دلی—یہی لفظ والدین کے ساتھ حسنِ سلوک کے لیے آتا ہے) اور 'قِسْط' (مکمل عدل و انصاف)، اور فرمایا گیا کہ اللہ عدل کرنے والوں سے محبت فرماتا ہے۔ مفسرین بیان کرتے ہیں کہ یہ آیت حضرت اسماء بنت ابی بکرؓ کے اپنی غیر مسلم والدہ سے حسنِ سلوک کے واقعے سے مربوط ہے اور تمام پُرامن غیر مسلموں کے لیے دائمی اخلاقی اصول طے کرتی ہے۔",
+          "اسی طرح سورۃ البقرہ (2:256) کا بنیادی اصول ہے: 'دین میں کوئی جبر نہیں، بے شک ہدایت گمراہی سے واضح طور پر ممتاز ہو چکی ہے۔' یہ آیت جبری تبدیلیِ مذہب کی نفی کرتی ہے اور واضح کرتی ہے کہ نبی اکرم ﷺ نے ثمامہ بن اثالؓ کو غیر مشروط رہا کیوں کیا اور نجران کے گرجا گھروں کو تحفظ کیوں دیا؛ کیونکہ اسلام میں ایمان صرف آزادانہ قناعت سے معتبر ہوتا ہے۔",
+          "جنگی قیدیوں کے ضمن میں سورۃ الانسان (76:8-9) نیک بندوں کی یہ صفت بیان کرتی ہے کہ وہ 'اپنی خواہش اور محبت کے باوجود مسکین، یتیم اور قیدی کو کھانا کھلاتے ہیں' اور کہتے ہیں کہ ہم محض اللہ کی رضا کے لیے تمہیں کھلاتے ہیں، نہ بدلہ چاہتے ہیں نہ شکریہ۔ قیدی (اسیر) کو یتیم اور مسکین کے ساتھ ذکر کر کے اس کی خدمت کو خالص عبادت کا درجہ دیا گیا۔ مزید یہ کہ سورۃ المائدہ (5:8) تنبیہ کرتی ہے کہ کسی قوم کی دشمنی تمہیں عدل سے نہ ہٹا دے۔"
+        ],
+        "ar": [
+          "يضع القرآن الكريم الميثاق التأسيسي للعلاقة مع غير المسلمين في سورة الممتحنة (60:8)، مفرقاً بوضوح بين المسالمين والمحاربين؛ إذ يجمع بين لفظين ساميين هما «البر» وهو أوسع وجوه الإحسان واللطف—وهو اللفظ نفسه المستخدم في بر الوالدين—و«القسط» وهو العدل الدقيق، ويختم بتقرير محبة الله للمقسطين. ويذكر المفسرون ارتباط هذه الآية بقصة أسماء بنت أبي بكر رضي الله عنهما مع أمها، لتقرر قاعدة أخلاقية دائمة تجاه كل مسالم.",
+          "ويتكامل هذا الأصل مع قاعدة سورة البقرة (2:256): «لَا إِكْرَاهَ فِي الدِّينِ قَدْ تَبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ»، التي تمنع الإكراه على الاعتقاد، وتفسر لماذا أطلق النبي ﷺ ثمامة بن أثال دون ضغط، ولماذا أمّن نصارى نجران على كنائسهم؛ فالإيمان في الإسلام لا يصح إلا عن اختيار وقناعة حرة.",
+          "وفي شأن أسرى الحرب تمدح سورة الإنسان (76:8-9) الأبرار بقوله تعالى: «وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا»، ليضع القرآن الأسير في صف اليتيم والمسكين ويجعل إكرامه والإحسان إليه قربة خالصة لوجه الله. وتؤكد سورة المائدة (5:8) أن شنآن قوم لا يجوز أبداً أن يبرر الخروج عن العدل."
+        ],
+        "hi": [
+          "कुरआन सूरह अल-मुम्तहिनह (60:8) में मुसलमानों और ग़ैर-मुस्लिमों के संबंधों का मूल संविधान प्रस्तुत करता है और शांतिपूर्ण ग़ैर-मुस्लिमों को आक्रामक युद्धकारियों से स्पष्ट रूप से अलग करता है। इस आयत में दो उच्च अरबी शब्द—'बिर्र' (गहरी भलाई और उदारता—वही शब्द जो माता-पिता की सेवा के लिए प्रयुक्त होता है) और 'क़िस्त' (निष्पक्ष न्याय)—प्रयुक्त हुए हैं, और घोषित किया गया है कि अल्लाह न्याय करने वालों से प्रेम करता है।",
+          "समान रूप से आधारभूत सिद्धांत सूरह अल-बक़रह (2:256) में है: 'धर्म में कोई ज़बरदस्ती नहीं है; सत्यमार्ग पथभ्रष्टता से स्पष्ट हो चुका है।' यह आयत बलपूर्वक धर्मांतरण को निषिद्ध करती है और स्पष्ट करती है कि पैग़ंबर ﷺ ने सुमामा इब्न उसाल को निःशर्त रिहा क्यों किया और नजरान के गिरजाघरों की रक्षा क्यों की।",
+          "युद्धबंदियों के संदर्भ में सूरह अल-इन्सान (76:8-9) उन नेक लोगों की प्रशंसा करती है जो 'भोजन की चाहत रखते हुए भी निर्धन, अनाथ और बंदी को भोजन खिलाते हैं'—केवल ईश्वर की प्रसन्नता के लिए, बिना किसी प्रतिफल या धन्यवाद की अपेक्षा के। बंदी (असीर) को अनाथ और निर्धन के साथ रखकर युद्धबंदियों की मानवीय देखभाल को आध्यात्मिक कर्तव्य बना दिया गया। साथ ही सूरह अल-माइदह (5:8) चेतावनी देती है कि किसी समुदाय के प्रति शत्रुता भी कभी न्याय से विचलित होने का कारण न बने।"
+        ]
+      },
+      "arabicQuote": "لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ",
+      "quoteTranslation": {
+        "en": "Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes—from being righteous toward them and acting justly toward them. Indeed, Allah loves those who act justly. (Surah al-Mumtahanah 60:8)",
+        "ur": "اللہ تمہیں ان لوگوں سے منع نہیں کرتا جنہوں نے تم سے دین کے معاملے میں جنگ نہیں کی اور تمہیں تمہارے گھروں سے نہیں نکالا کہ تم ان کے ساتھ نیکی کرو اور ان کے ساتھ انصاف کا برتاؤ کرو؛ بے شک اللہ انصاف کرنے والوں کو پسند فرماتا ہے۔ (سورۃ الممتحنہ 60:8)",
+        "ar": "القرآن الكريم — سورة الممتحنة، الآية 8: تقرير مبدأ البر والقسط مع غير المحاربين من غير المسلمين.",
+        "hi": "अल्लाह तुम्हें उन लोगों से नहीं रोकता जिन्होंने तुमसे धर्म के विषय में युद्ध नहीं किया और न तुम्हें तुम्हारे घरों से निकाला, कि तुम उनके साथ भलाई करो और उनके प्रति न्याय बरतो। निःसंदेह अल्लाह न्याय करने वालों से प्रेम करता है। (सूरह अल-मुम्तहिनह 60:8)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Mumtahanah 60:8 (righteousness and justice toward peaceful non-Muslims)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/60/8"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Baqarah 2:256 (no compulsion in religion)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/2/256"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Insan 76:8-9 (feeding the needy, the orphan, and the captive)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/76/8-9"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Sacred Protection of Citizens, Non-Combatants & Human Souls",
+        "ur": "7. صحیح احادیث کے دلائل: معاہد شہریوں، غیر محاربین اور انسانی جان کا تقدس",
+        "ar": "7. الأدلة من الصحيحين: حرمة المعاهد وغير المقاتلين وكرامة النفس البشرية",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: संधि-बद्ध नागरिकों, असैनिकों और मानव जीवन की पवित्रता"
+      },
+      "paragraphs": {
+        "en": [
+          "The most forceful legal warning in the Sahih corpus protecting non-Muslim citizens under covenant (mu'ahad) is narrated by Abdullah ibn Amr (RA) in Sahih al-Bukhari (3166): the Prophet ﷺ declared, 'Whoever kills a person with whom there is a covenant (mu'ahad) will not smell the fragrance of Paradise, even though its fragrance can be perceived from a distance of forty years.' This severe prophetic sanction places the life and security of peaceful non-Muslim citizens under the highest spiritual and legal protection.",
+          "In armed conflict itself, the Prophet ﷺ established explicit rules of engagement protecting civilians. Abdullah ibn Umar (RA) narrated in Sahih al-Bukhari (3015) that when a slain woman was found during one of the Prophet's ﷺ campaigns, the Messenger of Allah ﷺ expressly forbade the killing of women and children. Related authentic reports in Sahih Muslim further preserve his instructions to military commanders not to act treacherously, not to mutilate bodies, and not to kill children.",
+          "Complementing these legal shields are the deeply personal Hadith of everyday humanity: standing in solemn stillness for a Jewish funeral with the words 'Is it not a human soul?' (Sahih al-Bukhari 1312; Sahih Muslim 961), visiting the sick Jewish youth in his home (Sahih al-Bukhari 1356), instructing Asma (RA) to honor her non-Muslim mother (Sahih al-Bukhari 2620), maintaining honest commerce by pawning his armor with a Jewish neighbor (Sahih al-Bukhari 2916), and freeing the captive chief Thumamah ibn Uthal with dignity and hospitality (Sahih al-Bukhari 4372; Sahih Muslim 1764)."
+        ],
+        "ur": [
+          "معاہد غیر مسلم شہریوں (معاہَد) کے تحفظ میں صحیح بخاری (3166) کی حدیثِ عبد اللہ بن عمروؓ نہایت سخت قانونی و اخروی تنبیہ پر مشتمل ہے: نبی اکرم ﷺ نے فرمایا: 'جس شخص نے کسی معاہد (غیر مسلم شہری) کو قتل کیا وہ جنت کی خوشبو بھی نہ سونگھے گا، حالانکہ اس کی خوشبو چالیس سال کی مسافت سے محسوس کی جا سکتی ہے۔' یہ سخت نبوی وعید پُرامن غیر مسلم شہریوں کی جان و سلامتی کو اعلیٰ ترین قانونی و روحانی تحفظ فراہم کرتی ہے۔",
+          "خود حالتِ جنگ میں بھی نبی اکرم ﷺ نے شہریوں کے تحفظ کے واضح ضابطے مقرر فرمائے۔ صحیح بخاری (3015) میں حضرت عبد اللہ بن عمرؓ سے روایت ہے کہ ایک غزوے میں ایک مقتول عورت دیکھی گئی تو رسول اللہ ﷺ نے عورتوں اور بچوں کو قتل کرنے سے سختی سے منع فرما دیا۔ صحیح مسلم کی متعلقہ احادیث میں لشکروں کے سپہ سالاروں کو خیانت نہ کرنے، عہد شکنی نہ کرنے، مثلہ (اعضاء کاٹنے) سے بچنے اور بچوں کو قتل نہ کرنے کی واضح ہدایات محفوظ ہیں۔",
+          "ان قانونی ضمانتوں کے ساتھ روزمرہ انسانیت کی صحیح احادیث بھی اس تصویر کو مکمل کرتی ہیں: یہودی کے جنازے کے لیے 'کیا وہ ایک انسانی جان نہیں؟' فرما کر کھڑے ہونا (بخاری 1312، مسلم 961)، بیمار یہودی لڑکے کی عیادت کے لیے جانا (بخاری 1356)، حضرت اسماءؓ کو اپنی غیر مسلم والدہ سے صلہ رحمی کا حکم دینا (بخاری 2620)، یہودی پڑوسی کے پاس زرہ گروی رکھ کر دیانت دارانہ تجارت کرنا (بخاری 2916)، اور قیدی سردار ثمامہ بن اثالؓ کو عزت و مہمان نوازی کے ساتھ آزاد کرنا (بخاری 4372، مسلم 1764)۔"
+        ],
+        "ar": [
+          "يُعد حديث عبد الله بن عمرو رضي الله عنهما في صحيح البخاري (3166) من أشد النصوص الشرعية صرامة في حماية غير المسلمين المعاهدين؛ إذ قال النبي ﷺ: «مَنْ قَتَلَ مُعَاهَدًا لَمْ يَرِحْ رَائِحَةَ الْجَنَّةِ، وَإِنَّ رِيحَهَا تُوجَدُ مِنْ مَسِيرَةِ أَرْبَعِينَ عَامًا»، فجعل دماء المسالمين من غير المسلمين في ذمة شرعية وقانونية مشددة.",
+          "وفي ميدان القتال نفسه وضع النبي ﷺ قواعد أخلاقية صارمة لحماية المدنيين؛ ففي صحيح البخاري (3015) عن عبد الله بن عمر رضي الله عنهما أنه لما وُجدت امرأة مقتولة في بعض مغازيه ﷺ، أنكر ذلك ونهى عن قتل النساء والصبيان، كما حفظ صحيح مسلم وصيته ﷺ لأمراء الجيوش بعدم الغدر أو التمثيل بالقتلى أو قتل الولدان.",
+          "وتتكامل هذه الضمانات الحقوقية مع أحاديث الإنسانية اليومية: كقيامه لجنازة اليهودي قائلاً «أليست نفساً؟» (البخاري 1312، مسلم 961)، وعيادته الغلام اليهودي المريض (البخاري 1356)، وأمره أسماء بصلة أمها (البخاري 2620)، ورهنه درعه عند جار يهودي في المدينة (البخاري 2916)، وإكرامه ثمامة بن أثال وإطلاقه حراً (البخاري 4372، مسلم 1764)."
+        ],
+        "hi": [
+          "संधि-बद्ध ग़ैर-मुस्लिम नागरिकों (मुआहद) की रक्षा के लिए सहीह अल-बुख़ारी (3166) में अब्दुल्लाह इब्न अम्र (रज़ि.) से वर्णित हदीस अत्यंत कठोर चेतावनी देती है: पैग़ंबर ﷺ ने फ़रमाया, 'जो व्यक्ति किसी संधि-बद्ध ग़ैर-मुस्लिम नागरिक की हत्या करेगा, वह जन्नत की सुगंध भी नहीं सूँघ पाएगा, जबकि उसकी सुगंध चालीस वर्ष की दूरी से अनुभव की जाती है।' यह आदेश शांतिपूर्ण ग़ैर-मुस्लिम नागरिकों के जीवन को सर्वोच्च नैतिक और क़ानूनी सुरक्षा प्रदान करता है।",
+          "सशस्त्र संघर्ष के दौरान भी पैग़ंबर ﷺ ने असैनिकों की रक्षा के स्पष्ट नियम स्थापित किए। सहीह अल-बुख़ारी (3015) में अब्दुल्लाह इब्न उमर (रज़ि.) ने वर्णन किया कि एक अभियान में एक मृत महिला मिलने पर अल्लाह के रसूल ﷺ ने महिलाओं और बच्चों की हत्या को स्पष्ट रूप से निषिद्ध कर दिया। सहीह मुस्लिम की संबंधित हदीसों में सैन्य नायकों को विश्वासघात न करने, शवों का अंग-भंग न करने और बच्चों को हानि न पहुँचाने के निर्देश सुरक्षित हैं।",
+          "इन विधिक प्रावधानों के साथ दैनिक मानवीयता की प्रामाणिक हदीसें जुड़ी हैं: यहूदी के जनाज़े पर 'क्या यह एक मानव आत्मा नहीं है?' कहकर खड़े होना (बुख़ारी 1312, मुस्लिम 961), बीमार यहूदी बालक से मिलने जाना (बुख़ारी 1356), असमा (रज़ि.) को अपनी ग़ैर-मुस्लिम माता से मधुर संबंध निभाने का आदेश देना (बुख़ारी 2620), यहूदी पड़ोसी के साथ ईमानदार व्यापार करना (बुख़ारी 2916), और बंदी सरदार सुमामा इब्न उसाल को सम्मानपूर्वक रिहा करना (बुख़ारी 4372, मुस्लिम 1764)।"
+        ]
+      },
+      "arabicQuote": "مَنْ قَتَلَ مُعَاهَدًا لَمْ يَرِحْ رَائِحَةَ الْجَنَّةِ، وَإِنَّ رِيحَهَا تُوجَدُ مِنْ مَسِيرَةِ أَرْبَعِينَ عَامًا — وَقَوْلُهُ ﷺ فِي جِنَازَةِ الْيَهُودِيِّ: أَلَيْسَتْ نَفْسًا؟",
+      "quoteTranslation": {
+        "en": "Whoever kills a covenanted non-Muslim citizen (mu'ahad) will not smell the fragrance of Paradise, though its fragrance is perceived from a distance of forty years (Sahih al-Bukhari 3166); and his words when standing for a Jewish funeral: 'Is it not a human soul?' (Sahih al-Bukhari 1312; Sahih Muslim 961).",
+        "ur": "جس نے کسی معاہد (غیر مسلم شہری) کو قتل کیا وہ جنت کی خوشبو بھی نہ سونگھے گا، حالانکہ اس کی خوشبو چالیس سال کی مسافت سے آتی ہے (صحیح بخاری 3166)؛ اور یہودی کے جنازے پر آپ ﷺ کا فرمان: 'کیا وہ ایک انسانی جان نہیں ہے؟' (صحیح بخاری 1312، صحیح مسلم 961)۔",
+        "ar": "صحيح البخاري (3166) في تحريم دم المعاهد، وصحيح البخاري (1312) ومسلم (961) في قيام النبي ﷺ لجنازة اليهودي.",
+        "hi": "जो किसी संधि-बद्ध ग़ैर-मुस्लिम नागरिक (मुआहद) की हत्या करेगा वह जन्नत की सुगंध नहीं पाएगा, जबकि उसकी सुगंध चालीस वर्ष की दूरी से आती है (सहीह अल-बुख़ारी 3166); और यहूदी के जनाज़े पर पैग़ंबर ﷺ का कथन: 'क्या यह एक मानव आत्मा नहीं है?' (सहीह अल-बुख़ारी 1312; सहीह मुस्लिम 961)।"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3166 (protection of the mu'ahad), Hadith 1312 (Jewish funeral), Hadith 3015 (forbidding killing women and children)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1312"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 961 (standing for a Jewish funeral procession)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:961"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1356 (visiting the sick Jewish boy), Hadith 2620 (honoring non-Muslim mother), Hadith 2916 (pawning armor)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1356"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Classical Scholarly Explanations: Distinguishing Belief from Civic Justice",
+        "ur": "8. علماء و شارحین کی تشریحات: عقیدے اور شہری عدل کے درمیان واضح توازن",
+        "ar": "8. شروح العلماء: التفريق بين التمايز العقدي والعدل المدني والإنساني",
+        "hi": "8. शास्त्रीय विद्वानों की व्याख्याएँ: आस्था और नागरिक न्याय के बीच संतुलन"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical jurists and commentators drew foundational principles from these prophetic texts. Ibn al-Qayyim in Zad al-Ma'ad systematically analyzed the Prophet's ﷺ dealings with delegations such as Najran and with captives such as Thumamah ibn Uthal, deriving legal norms on hospitality to non-Muslim guests, permitting non-Muslims to enter the mosque for legitimate civic or diplomatic purposes, upholding treaties without deceit, and exercising sovereign discretion in releasing captives gracefully when it serves justice and the public good.",
+          "In explaining the Hadith of standing for a Jewish funeral ('Alaysat nafsan?'), commentators such as Imam an-Nawawi and Ibn Hajar al-Asqalani highlighted that the Prophet ﷺ directed attention away from sectarian reaction toward awe of death and the shared sanctity of every soul created by Allah. Similarly, in commenting on Surah al-Mumtahanah (60:8) and the Hadith of Asma bint Abi Bakr (RA), scholars emphasized that theological disagreement never cancels duties of fairness, neighborliness, family kindness, or contractual honesty.",
+          "Imam Ibn Kathir in Al-Bidaya wa al-Nihaya and Safiur Rahman Mubarakpuri in Ar-Raheeq Al-Makhtum also underscored the transformative moral power of prophetic restraint in wartime. When the Prophet ﷺ transformed Badr's captive ransom into a literacy program for Madinan children and ordered captives fed generously, he proved that Islamic military ethics aimed to halt aggression and restore peace—not to degrade defeated human beings."
+        ],
+        "ur": [
+          "کلاسیکی فقہاء اور شارحین نے ان نبوی نصوص سے بنیادی قانونی و اخلاقی اصول مستنبط کیے۔ علامہ ابن قیم الجوزیہ نے زاد المعاد میں وفدِ نجران اور ثمامہ بن اثالؓ جیسے واقعات کا مفصل فقہی تجزیہ کیا اور یہ اصول اخذ کیے کہ جائز شہری یا سفارتی مصلحت کے تحت غیر مسلم مہمانوں کی تکریم اور مسجد میں آمد درست ہے، معاہدوں کی مکمل پاسداری فرض ہے، اور مصلحتِ عامہ و عدل کے تحت قیدیوں کو احسان کے طور پر رہا کرنا جائز و مستحسن ہے۔",
+          "یہودی کے جنازے کے لیے کھڑے ہونے والی حدیث ('أَلَيْسَتْ نَفْسًا') کی شرح میں امام نوویؒ اور حافظ ابن حجر عسقلانیؒ نے واضح کیا کہ نبی اکرم ﷺ نے لوگوں کی توجہ فرقہ وارانہ ردعمل سے ہٹا کر موت کی ہیبت اور اللہ کی تخلیق کردہ ہر انسانی جان کی مشترکہ تکریم کی طرف مبذول فرمائی۔ اسی طرح سورۃ الممتحنہ (60:8) اور حضرت اسماءؓ کی حدیث کی تشریح میں علماء نے تاکید کی کہ عقیدے کا اختلاف کبھی عدل، ہمسائیگی، خاندانی صلہ رحمی یا تجارتی دیانت کے فرائض کو ساقط نہیں کرتا۔",
+          "حافظ ابن کثیرؒ نے البدایہ والنہایہ میں اور مولانا صفی الرحمن مبارکپوریؒ نے الرحیق المختوم میں جنگ کے دوران نبوی ضبطِ نفس کی اخلاقی تاثیر کو نمایاں کیا۔ جب آپ ﷺ نے بدر کے قیدیوں کے فدیے کو مدینہ کے بچوں کی خواندگی کا ذریعہ بنایا اور قیدیوں کو عمدہ کھانا کھلانے کی تلقین فرمائی تو ثابت ہو گیا کہ اسلامی جنگی اخلاقیات کا مقصد جارحیت کو روکنا اور امن قائم کرنا ہے، نہ کہ مغلوب انسانوں کی تذلیل کرنا۔"
+        ],
+        "ar": [
+          "استنبط الفقهاء والمفسرون من هذه النصوص النبوية قواعد راسخة؛ ففي «زاد المعاد» حلّل ابن القيم هدي النبي ﷺ مع وفد نجران وثمامة بن أثال، فاستخلص منه جواز دخول غير المسلم المسجد لحاجة أو سفارة، وإكرام الوفود، ووجوب الوفاء الصارم بالعهود، وتخيير ولي الأمر في الأسرى بين المنّ والفداء بما يحقق العدل والمصلحة.",
+          "وفي شرح حديث القيام لجنازة اليهودي («أليست نفساً؟») أبرز الإمام النووي والحافظ ابن حجر أن النبي ﷺ صرف الأنظار عن التعصب إلى استشعار هيبة الموت وتكريم أصل النفس البشرية التي خلقها الله. كما أكد المفسرون في تفسير سورة الممتحنة (60:8) وحديث أسماء بنت أبي بكر أن اختلاف الدين لا يسقط أبداً واجبات القسط وحسن الجوار وصلة الرحم والأمانة في التجارة.",
+          "وأبرز ابن كثير في «البداية والنهاية» والمباركفوري في «الرحيق المختوم» الأثر الحضاري للأخلاق النبوية في زمن الحرب؛ إذ حوّل ﷺ فداء بعض أسرى بدر إلى مشروع لمحو الأمية وتعليم صبيان المدينة، وأوصى بإطعامهم وإكرامهم، مؤكداً أن القتال في الإسلام لرد العدوان وإقرار الأمن لا لإذلال الإنسان."
+        ],
+        "hi": [
+          "शास्त्रीय विधिवेत्ताओं और टीकाकारों ने इन नबवी प्रमाणों से आधारभूत सिद्धांत निकाले। इब्न अल-क़य्यिम ने 'ज़ाद अल-मआद' में नजरान के प्रतिनिधिमंडल और सुमामा इब्न उसाल की घटनाओं का गहन विश्लेषण करते हुए अतिथि-सत्कार, वैध नागरिक या कूटनीतिक उद्देश्य से मस्जिद में प्रवेश, संधियों के निष्ठापूर्वक पालन और न्याय व जनहित के अनुरूप युद्धबंदियों की उदार रिहाई के नियम स्पष्ट किए।",
+          "यहूदी के जनाज़े पर खड़े होने की हदीस ('अलैसत नफ़्सन?') की व्याख्या में इमाम नववी और इब्न हजर अल-असक़लानी ने रेखांकित किया कि पैग़ंबर ﷺ ने ध्यान संप्रदायगत प्रतिक्रिया से हटाकर मृत्यु के विस्मय और ईश्वर द्वारा रचित प्रत्येक मानव आत्मा की साझा गरिमा की ओर मोड़ा। इसी प्रकार सूरह अल-मुम्तहिनह (60:8) और असमा (रज़ि.) की हदीस की व्याख्या में विद्वानों ने स्पष्ट किया कि धार्मिक मतभेद कभी न्याय, पड़ोसी-धर्म, पारिवारिक कर्तव्य या व्यापारिक ईमानदारी को समाप्त नहीं करते।",
+          "इमाम इब्न कसीर ने 'अल-बिदायह वन-निहायह' में और सफ़ीउर रहमान मुबारकपूरी ने 'अर-रहीक़ अल-मख़्तूम' में युद्धकाल में नबवी संयम की नैतिक शक्ति को उजागर किया। बद्र के बंदियों की फिरौती को साक्षरता अभियान में बदलना और उन्हें उत्तम भोजन देना सिद्ध करता है कि इस्लामी युद्ध-नैतिकता का उद्देश्य आक्रमण को रोकना और शांति स्थापित करना था, न कि पराजित मनुष्यों का अपमान करना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Legal analysis of the Najran treaty, mosque diplomacy, and prophetic rulings on prisoners of war",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Historical and moral commentary on Badr captives and civic relations in Madinah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Evaluation of Historical Sources: Distinguishing Tier-1 Hadith from Classical Seerah Records",
+        "ur": "9. تاریخی مصادر کا تنقیدی جائزہ: درجہ اول احادیث اور کتبِ سیرت کا امتیاز",
+        "ar": "9. تقويم المصادر التاريخية: التمييز بين الصحيحين وروايات السيرة والمغازي",
+        "hi": "9. ऐतिहासिक स्रोतों का मूल्यांकन: प्रथम-श्रेणी हदीस और शास्त्रीय सीरत अभिलेखों में अंतर"
+      },
+      "paragraphs": {
+        "en": [
+          "Responsible scholarship distinguishes carefully between Tier-1 primary legal texts and Tier-2/3 historical chronicles. All core ethical mandates in this chapter—justice and kindness toward peaceful non-Muslims (Quran 60:8), freedom from religious compulsion (Quran 2:256), feeding the captive (Quran 76:8-9), standing for a Jewish funeral (Bukhari 1312; Muslim 961), visiting the sick Jewish youth (Bukhari 1356), honoring a non-Muslim mother (Bukhari 2620), commercial dealings with a Jewish neighbor (Bukhari 2916), prohibiting harm to women and children in war (Bukhari 3015), criminalizing the killing of a covenanted non-Muslim (Bukhari 3166), and releasing Thumamah ibn Uthal unconditionally (Bukhari 4372; Muslim 1764)—are anchored in Tier-1 sources of the highest authenticity.",
+          "Supporting narrative details—such as the exact clauses of the Charter of Madinah, the individual testimony of Abu Aziz ibn Umayr regarding bread and dates after Badr, the literacy-for-freedom arrangement for Badr captives (also reported in Musnad Ahmad and classical maghazi works), and the detailed itinerary and prayer of the Najran delegation inside the mosque—are preserved in classical Seerah and historiography works including Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+          "Where classical works differ in subsidiary wording or chain strength—such as certain late documents attributed to the Prophet ﷺ regarding monasteries outside the recognized Najran treaty corpus—rigorous historians avoid treating unverified late charters as equivalent to Sahih Hadith and rely instead on well-attested Quranic, Sahih, and early Seerah records."
+        ],
+        "ur": [
+          "ذمہ دارانہ تحقیق میں درجہ اول کے بنیادی نصوص اور درجہ دوم و سوم کی تاریخی کتب کے درمیان واضح امتیاز ضروری ہے۔ اس باب کے تمام بنیادی اخلاقی اصول—پُرامن غیر مسلموں سے احسان و عدل (قرآن 60:8)، دین میں جبر کی نفی (2:256)، قیدی کو کھانا کھلانا (76:8-9)، یہودی کے جنازے کے لیے کھڑے ہونا (بخاری 1312، مسلم 961)، بیمار یہودی لڑکے کی عیادت (بخاری 1356)، غیر مسلم والدہ سے صلہ رحمی (بخاری 2620)، یہودی پڑوسی کے ساتھ دیانت دارانہ تجارت (بخاری 2916)، جنگ میں عورتوں و بچوں کے قتل کی ممانعت (بخاری 3015)، معاہد کے قتل پر سخت وعید (بخاری 3166)، اور ثمامہ بن اثالؓ کی غیر مشروط رہائی (بخاری 4372، مسلم 1764)—اعلیٰ ترین سند کے ساتھ درجہ اول کے مصادر میں ثابت ہیں۔",
+          "ان کے ساتھ معاون تاریخی تفصیلات—مثلاً میثاقِ مدینہ کی شقیں، بدر کے قیدی ابو عزیز بن عمیر کا روٹی اور کھجوروں والا بیان، قیدیوں کے ذریعے مدینہ کے بچوں کو لکھنا پڑھنا سکھانے کا بندوبست (جو مسند احمد اور کتبِ مغازی میں بھی منقول ہے)، اور وفدِ نجران کی مسجد نبوی میں عبادت و گفتگو کی تفصیلات—سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم جیسے مستند تاریخی مصادر میں محفوظ ہیں۔",
+          "جہاں بعض متاخر دستاویزات کی سند کے بارے میں مؤرخین میں تحفظات پائے جاتے ہیں (مثلاً بعض خانقاہوں کی طرف منسوب متاخر عہدنامے جو معروف عہدِ نجران سے باہر ہیں)، وہاں محتاط محققین غیر مصدقہ متاخر تحریروں کو صحیح احادیث کے برابر قرار نہیں دیتے بلکہ قرآن، صحیحین اور ابتدائی مستند سیرت پر اعتماد کرتے ہیں۔"
+        ],
+        "ar": [
+          "يقتضي المنهج العلمي الرصين التمييز الواضح بين نصوص الطبقة الأولى (القرآن والصحيحان) وبين الروايات التاريخية في كتب السيرة. فجميع القواعد الأخلاقية المركزية في هذا الفصل—كالبر والقسط مع المسالمين (الممتحنة 60:8)، ونفي الإكراه (البقرة 2:256)، وإطعام الأسير (الإنسان 76:8-9)، والقيام لجنازة اليهودي (البخاري 1312، مسلم 961)، وعيادة الغلام اليهودي (البخاري 1356)، وصلة الأم غير المسلمة (البخاري 2620)، ورهن الدرع عند يهودي (البخاري 2916)، والنهي عن قتل النساء والصبيان (البخاري 3015)، وتغليظ قتل المعاهد (البخاري 3166)، وإطلاق ثمامة بن أثال (البخاري 4372، مسلم 1764)—كلها ثابتة بأعلى درجات الصحة.",
+          "أما التفاصيل التاريخية المساندة—كبنود صحيفة المدينة، وشهادة أبي عزيز بن عمير حول إطعام أسرى بدر، وفداء الأسرى بتعليم عشرة من صبيان المدينة (وهو مروي أيضاً في مسند أحمد وكتب المغازي)، وتفاصيل إقامة وفد نجران وصلاتهم في المسجد—فترد في المصادر الكلاسيكية المعتمدة كسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+          "وحيث تضعف أسانيد بعض الوثائق المتأخرة المنسوبة للعهد النبوي خارج نصوص عهد نجران المعروفة، فإن المؤرخين المحققين يتجنبون مساواتها بالصحيحين ويقتصرون على النصوص المحققة."
+        ],
+        "hi": [
+          "उत्तरदायी शोध प्रथम-श्रेणी के प्रामाणिक ग्रंथों और द्वितीय/तृतीय-श्रेणी के ऐतिहासिक वृत्तांतों के बीच स्पष्ट अंतर करता है। इस अध्याय के सभी केंद्रीय नैतिक सिद्धांत—शांतिपूर्ण ग़ैर-मुस्लिमों के प्रति भलाई और न्याय (कुरआन 60:8), धर्म में बल-प्रयोग का निषेध (2:256), बंदी को भोजन कराना (76:8-9), यहूदी के जनाज़े पर खड़ा होना (बुख़ारी 1312, मुस्लिम 961), बीमार यहूदी बालक की ख़बर लेना (बुख़ारी 1356), ग़ैर-मुस्लिम माता से संबंध निभाना (बुख़ारी 2620), यहूदी पड़ोसी के साथ व्यापार (बुख़ारी 2916), युद्ध में महिलाओं व बच्चों की हत्या पर रोक (बुख़ारी 3015), संधि-बद्ध नागरिक की हत्या पर कठोर चेतावनी (बुख़ारी 3166), और सुमामा इब्न उसाल की रिहाई (बुख़ारी 4372, मुस्लिम 1764)—सर्वोच्च प्रामाणिकता वाले प्रथम-श्रेणी स्रोतों में स्थापित हैं।",
+          "सहायक ऐतिहासिक विवरण—जैसे मदीना के संविधान के अनुच्छेद, बद्र के बंदी अबू अज़ीज़ का रोटी व खजूर वाला साक्ष्य, बद्र के बंदियों द्वारा दस बच्चों को पढ़ाने की व्यवस्था, तथा नजरान के प्रतिनिधिमंडल की मस्जिद में प्रार्थना—सीरत इब्न हिशाम, अल-बिदायह वन-निहायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में सुरक्षित हैं।",
+          "जहाँ बाद के कुछ अपुष्ट दस्तावेज़ों की प्रामाणिकता पर संदेह है, वहाँ गंभीर इतिहासकार उन्हें सहीह हदीसों के समतुल्य नहीं मानते और केवल सुप्रमाणित प्रारंभिक अभिलेखों पर निर्भर रहते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Funerals, Book of Gifts, Book of Jihad and Expeditions, Book of Jizyah and Covenants",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3015"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Early Seerah transmission of Badr captives and the Najran delegation",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical & Juristic Differences Explained Transparently",
+        "ur": "10. تاریخی و فقہی اختلافات کی دیانت دارانہ وضاحت",
+        "ar": "10. الاختلافات التاريخية والفقهية وبيانها بأمانة",
+        "hi": "10. ऐतिहासिक और विधिक मतभेदों का पारदर्शी स्पष्टीकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars recorded constructive juristic and historical discussions on three topics connected with this chapter. First, regarding standing for a passing funeral procession (including that of a non-Muslim): Imam al-Bukhari and Imam Muslim transmit both the Prophet's ﷺ standing for a Jewish funeral ('Is it not a human soul?') and later reports narrated from Ali ibn Abi Talib (RA) that the Prophet ﷺ stood and later sat. Consequently, jurists differed on whether standing remained recommended (mustahabb) or became optional/abrogated as a requirement, while agreeing unanimously that the Prophet's ﷺ statement 'Is it not a human soul?' permanently establishes basic human respect for all people in life and death.",
+          "Second, regarding the legal options for prisoners of war after Badr and later campaigns: Surah Muhammad (47:4) mentions either gracious release (mann) or ransom (fida'), and jurists debated whether an Islamic head of state retains additional wartime discretion in cases of grave war crimes or recurring armed treachery—noting that out of seventy Badr captives, two individuals with severe prior blood-guilt (an-Nadr ibn al-Harith and Uqbah ibn Abi Mu'ayt) were executed while the overwhelming majority were ransomed or released, and at Hunayn thousands of captives were freed without ransom.",
+          "Third, regarding the Christian delegation of Najran praying inside al-Masjid an-Nabawi: Ibn al-Qayyim in Zad al-Ma'ad noted that the report of their praying inside the mosque is transmitted through Ibn Ishaq from Muhammad ibn Ja'far ibn az-Zubayr (a mursal early historical report rather than a musnad Sahih Hadith), and jurists differed on whether that permission was an extraordinary diplomatic courtesy for visiting envoys or a general legal precedent. Presenting these distinctions transparently protects the reader from oversimplification."
+        ],
+        "ur": [
+          "کلاسیکی علماء نے اس باب سے متعلق تین موضوعات پر علمی اور فقہی مباحث دیانت داری سے محفوظ کیے ہیں۔ اول، گزرتے ہوئے جنازے (بشمول غیر مسلم کے جنازے) کے لیے کھڑے ہونے کے حکم کے بارے میں: صحیح بخاری و مسلم میں یہودی کے جنازے پر آپ ﷺ کے کھڑے ہونے ('کیا وہ ایک انسانی جان نہیں؟') کی روایت بھی موجود ہے اور حضرت علیؓ کی یہ روایت بھی کہ آپ ﷺ پہلے کھڑے ہوئے اور بعد میں بیٹھ گئے۔ چنانچہ فقہاء میں اختلاف ہوا کہ آیا کھڑا ہونا مستحب رہا یا وجوب منسوخ ہو کر اختیار رہ گیا، تاہم سب متفق ہیں کہ آپ ﷺ کا فرمان 'کیا وہ ایک انسانی جان نہیں؟' زندگی اور موت میں بنیادی انسانی احترام کا دائمی اصول قائم کرتا ہے۔",
+          "دوم، جنگی قیدیوں کے شرعی اختیارات کے بارے میں: سورۃ محمد (47:4) میں احسان کر کے رہائی (مَنّ) یا فدیے (فداء) کا ذکر ہے، اور فقہاء نے اس پر بحث کی کہ آیا سنگین جنگی جرائم یا مکرر عہد شکنی کی صورت میں حاکمِ وقت کے پاس دیگر اختیارات باقی رہتے ہیں یا نہیں—اور تاریخی طور پر واضح کیا کہ بدر کے ستر قیدیوں میں سے صرف دو افراد (نضر بن حارث اور عقبہ بن ابی معیط) کو ان کے سنگین سابقہ جرائم کی بنا پر سزا دی گئی جبکہ اکثریت کو فدیہ یا تعلیم کے بدلے رہا کیا گیا، اور غزوہ حنین کے ہزاروں قیدی بلا فدیہ آزاد کر دیے گئے۔",
+          "سوم، وفدِ نجران کے مسجد نبوی میں عبادت کرنے کے واقعے کے بارے میں: علامہ ابن قیمؒ نے زاد المعاد میں وضاحت کی کہ یہ روایت ابن اسحاق کے طریق سے محمد بن جعفر بن زبیر سے مرسلاً (تاریخی روایت کے طور پر) مروی ہے، نہ کہ صحیحین کی مسند حدیث کے طور پر؛ چنانچہ فقہاء میں بحث ہوئی کہ آیا یہ غیر معمولی سفارتی فراخ دلی تھی یا عمومی فقہی نظیر۔ ان علمی نکات کی صراحت قاری کو سطحی تعبیر سے محفوظ رکھتی ہے۔"
+        ],
+        "ar": [
+          "سجّل العلماء نقاشات فقهية وتاريخية ثرية حول ثلاث مسائل متصلة بهذا الباب. أولاً: حكم القيام للجنازة (بما فيها جنازة غير المسلم)؛ فقد روى الشيخان قيام النبي ﷺ لجنازة اليهودي («أليست نفساً؟»)، كما روى مسلم عن علي رضي الله عنه أنه ﷺ قام ثم قعد، فاختلف الفقهاء بين بقاء الاستحباب ونسخ الوجوب أو ترك القيام، مع إجماعهم على أن قوله ﷺ «أليست نفساً؟» يرسخ مبدأ احترام كرامة الإنسان.",
+          "ثانياً: خيارات ولي الأمر في أسرى الحرب؛ فقد ذكرت سورة محمد (47:4) المنّ والفداء، وتناقش الفقهاء في مدى بقاء خيارات أخرى في حق من ثبتت عليهم جرائم حرب جسيمة أو غدر متكرر، مشيرين إلى أن من بين سبعين أسيراً في بدر لم يُقتل إلا اثنان لسابقة جرائمهما (النضر بن الحارث وعقبة بن أبي معيط) بينما أُطلق سائر الأسرى بالفداء أو التعليم، وفي حنين أُطلق آلاف السبايا والأسرى منّاً بلا مقابل.",
+          "ثالثاً: مسألة صلاة وفد نجران في المسجد النبوي؛ فقد بيّن ابن القيم في زاد المعاد أن الرواية وردت عند ابن إسحاق عن محمد بن جعفر بن الزبير مرسلة في كتب السيرة لا في الصحيحين، واختلف الفقهاء في كونها إكراماً دبلوماسياً استثنائياً للوفود أم قاعدة عامة. وعرض هذا التفصيل بأمانة يصون الدارس من التبسيط المخل."
+        ],
+        "hi": [
+          "शास्त्रीय विद्वानों ने इस अध्याय से जुड़े तीन विषयों पर गंभीर विधिक और ऐतिहासिक चर्चाएँ दर्ज की हैं। प्रथम, गुज़रते हुए जनाज़े (ग़ैर-मुस्लिम के जनाज़े सहित) के सम्मान में खड़े होने के संबंध में: सहीह ग्रंथों में यहूदी के जनाज़े पर पैग़ंबर ﷺ के खड़े होने ('क्या यह एक मानव आत्मा नहीं है?') के साथ-साथ हज़रत अली (रज़ि.) से यह वर्णन भी मिलता है कि आप बाद में बैठ गए। अतः विधिवेत्ताओं में इस पर मतभेद हुआ कि खड़ा होना अनुशंसित रहा या ऐच्छिक हो गया, किंतु सभी एकमत हैं कि 'क्या यह एक मानव आत्मा नहीं है?' मानव गरिमा का स्थायी सिद्धांत स्थापित करता है।",
+          "द्वितीय, युद्धबंदियों के विधिक विकल्पों के विषय में: सूरह मुहम्मद (47:4) में उदार रिहाई (मन्न) या फिरौती (फ़िदा) का उल्लेख है, और विधिवेत्ताओं ने इस पर चर्चा की कि गंभीर युद्ध-अपराधों की स्थिति में शासक के पास अन्य विकल्प रहते हैं या नहीं—उल्लेख करते हुए कि बद्र के सत्तर बंदियों में केवल दो व्यक्तियों (नद्र इब्न अल-हारिस और उक़बा इब्न अबी मुऐत) को गंभीर पूर्व अपराधों के कारण दंडित किया गया, जबकि शेष अधिकांश को फिरौती या शिक्षण के बदले मुक्त किया गया और हुनैन में हज़ारों बंदियों को निःशुल्क रिहा किया गया।",
+          "तृतीय, मस्जिद-ए-नबवी में नजरान के प्रतिनिधिमंडल की प्रार्थना के विवरण पर: इब्न अल-क़य्यिम ने ज़ाद अल-मआद में स्पष्ट किया कि यह वृत्तांत इब्न इसहाक़ द्वारा मुरसल ऐतिहासिक रिपोर्ट के रूप में प्राप्त है, न कि सहीहैन की मुसनद हदीस के रूप में; अतः विधिवेत्ताओं में चर्चा हुई कि यह अतिथि दूतों के प्रति असाधारण कूटनीतिक शिष्टाचार था या सामान्य विधिक नज़ीर।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Funerals (Hadith 961 & 962 comparing standing and sitting for a funeral)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:961"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Scholarly discussion on the Najran delegation and legal options regarding captives",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences & Civilizational Impact",
+        "ur": "11. تاریخی نتائج اور تہذیبی اثرات",
+        "ar": "11. الآثار التاريخية والانعكاسات الحضارية",
+        "hi": "11. ऐतिहासिक परिणाम और सभ्यतागत प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ principled mercy toward non-Muslims and captives produced immediate historical breakthroughs that force could never have achieved. When Thumamah ibn Uthal embraced Islam freely after his dignified release, he became one of the firmest allies of Madinah in central Arabia, protecting the fledgling community's economic lifeline and later standing steadfastly against the apostasy rebellions in Yamamah. Similarly, many Badr captives and members of tribes like Hawazin (after Hunayn) returned home as witnesses to Muslim restraint, softening entrenched tribal hostility across Arabia.",
+          "Within Madinah, turning captive ransom into literacy instruction accelerated an entire generation of young Muslims learning reading and writing—including Zayd ibn Thabit (RA), who later became one of the foremost scribes of revelation and the lead scholar entrusted with compiling the written Quranic codex. Thus, an act of wartime humanity directly served the preservation of knowledge and scripture.",
+          "Over subsequent centuries, the prophetic guarantees for covenanted non-Muslims (mu'ahidun and ahl adh-dhimmah) and the rules prohibiting harm to non-combatants formed the backbone of classical Islamic international law (siyar), developed systematically by early jurists such as Muhammad ibn al-Hasan ash-Shaybani centuries before modern international humanitarian conventions."
+        ],
+        "ur": [
+          "غیر مسلموں اور جنگی قیدیوں کے ساتھ نبی اکرم ﷺ کے اصولی حسنِ سلوک نے ایسے فوری تاریخی نتائج پیدا کیے جو طاقت سے کبھی حاصل نہیں ہو سکتے تھے۔ جب ثمامہ بن اثالؓ نے باوقار رہائی کے بعد آزادانہ اسلام قبول کیا تو وہ وسطی عرب میں مدینہ کے مضبوط ترین حلیف بن گئے اور بعد میں فتنہ ارتداد کے دوران یمامہ میں ثابت قدم رہے۔ اسی طرح بدر کے متعدد قیدی اور غزوہ حنین کے بعد ہوازن کے افراد اپنے قبائل میں مسلمانوں کے اخلاق اور ضبطِ نفس کے گواہ بن کر لوٹے، جس سے پورے عرب میں دیرینہ عداوتیں کم ہوئیں۔",
+          "مدینہ منورہ کے اندر قیدیوں کے فدیے کو خواندگی کی مہم میں تبدیل کرنے سے نوجوان مسلمانوں کی ایک پوری نسل نے لکھنا پڑھنا سیکھا—جن میں حضرت زید بن ثابتؓ بھی شامل تھے جو بعد میں کاتبینِ وحی کے سرخیل اور قرآن مجید کی تدوین کے مرکزی امین بنے۔ یوں جنگی انسانیت کا ایک اقدام براہِ راست علم اور کتابِ الٰہی کے تحفظ کا ذریعہ بن گیا۔",
+          "بعد کی صدیوں میں معاہد غیر مسلم شہریوں کے تحفظ اور غیر محاربین کو نقصان نہ پہنچانے کے نبوی اصول کلاسیکی اسلامی بین الاقوامی قانون (السیر) کی بنیاد بنے، جسے امام محمد بن حسن الشیبانیؒ جیسے ائمہ نے جدید عالمی انسانی معاہدوں سے صدیوں پہلے منظم شکل دی۔"
+        ],
+        "ar": [
+          "أثمر الهدي النبوي القويم مع غير المسلمين والأسرى نتائج تاريخية عميقة لم تكن القوة وحدها لتصنعها؛ فحين أسلم ثمامة بن أثال حراً بعد إكرامه، صار ركيزة متينة للمسلمين في وسط الجزيرة وثبت على الإسلام أيام حروب الردة باليمامة. وكذلك عاد كثير من أسرى بدر وهوازن إلى قبائلهم شهوداً على مروءة المسلمين، مما بدّد كثيراً من العداء القبلي المتجذر.",
+          "وفي داخل المدينة، أدى ربط فداء الأسرى بتعليم القراءة والكتابة إلى نهضة تعليمية مبكرة لجيل من فتيان الأنصار، وكان من بينهم زيد بن ثابت رضي الله عنه الذي غدا لاحقاً من كبار كتبة الوحي ورئيس لجنة جمع القرآن؛ فخدمت الإنسانية في زمن الحرب حفظ العلم والكتاب الكريم بصورة مباشرة.",
+          "وعلى امتداد القرون اللاحقة شكّلت الضمانات النبوية لأهل العهد وقواعد حماية غير المقاتلين الأساس المتين لعلم السير والقانون الدولي الإسلامي الذي صاغه فقهاء مبكرون كالإمام محمد بن الحسن الشيباني قبل قرون طويلة من المواثيق الدولية الحديثة."
+        ],
+        "hi": [
+          "ग़ैर-मुस्लिमों और युद्धबंदियों के प्रति पैग़ंबर ﷺ की सिद्धांतबद्ध करुणा ने ऐसे तात्कालिक ऐतिहासिक परिणाम उत्पन्न किए जो बल-प्रयोग से कभी संभव न थे। जब सुमामा इब्न उसाल ने सम्मानपूर्वक रिहाई के बाद स्वेच्छा से इस्लाम स्वीकार किया, तो वे मध्य अरब में मदीना के सबसे दृढ़ सहयोगियों में से एक बने। इसी प्रकार बद्र और हुनैन के अनेक बंदी अपने क़बीलों में मुस्लिम संयम के प्रत्यक्ष साक्षी बनकर लौटे, जिससे वर्षों की शत्रुता कम हुई।",
+          "मदीना के भीतर बंदियों की फिरौती को साक्षरता शिक्षण में बदलने से युवा मुसलमानों की एक पूरी पीढ़ी ने पढ़ना-लिखना सीखा—जिनमें ज़ैद इब्न साबित (रज़ि.) भी शामिल थे, जो आगे चलकर वह्य के प्रमुख लेखक और कुरआन के संकलन के मुख्य विद्वान बने। इस प्रकार युद्धकालीन मानवीयता ने सीधे ज्ञान और धर्मग्रंथ के संरक्षण में योगदान दिया।",
+          "आगामी शताब्दियों में संधि-बद्ध ग़ैर-मुस्लिमों की सुरक्षा और असैनिकों को हानि न पहुँचाने के नबवी सिद्धांत शास्त्रीय इस्लामी अंतरराष्ट्रीय विधि (सियर) की आधारशिला बने, जिसे आधुनिक अंतरराष्ट्रीय मानवीय संधियों से सदियों पहले इमाम मुहम्मद इब्न अल-हसन अश-शैबानी जैसे विधिवेत्ताओं ने व्यवस्थित रूप दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Impact of Thumamah ibn Uthal's conversion and the Badr literacy ransom on Madinah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Long-term diplomatic and moral outcomes of prophetic restraint in war and peace",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Moral & Spiritual Lessons",
+        "ur": "12. دائمی اخلاقی اور روحانی اسباق",
+        "ar": "12. الدروس الأخلاقية والروحية الخالدة",
+        "hi": "12. शाश्वत नैतिक और आध्यात्मिक शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, human dignity is universal and non-negotiable. The Prophet's ﷺ question 'Is it not a human soul?' dismantles dehumanization at its root. A believer cannot claim faithfulness to the Sunnah while mocking, belittling, or denying basic courtesy to a fellow human being on account of religion, ethnicity, or social background.",
+          "Second, moral integrity must remain constant across peace and conflict. Many people speak of ethics when life is comfortable, yet abandon restraint when provoked or victorious. The Prophet ﷺ enforced strict rules protecting women, children, captives, and covenanted citizens precisely at moments of military power—proving that true strength is measured by self-restraint and fidelity to God's law.",
+          "Third, hearts are won by justice and unsolicited kindness, never by coercion. The contrast between a bound chieftain expecting execution and the Prophet ﷺ feeding him generously and setting him free explains why Thumamah ibn Uthal declared that the Prophet's ﷺ face had changed in a single morning from the most resented face on earth to the most beloved."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ انسانی تکریم آفاقی اور ناقابلِ سمجھوتہ ہے۔ نبی اکرم ﷺ کا سوال 'کیا وہ ایک انسانی جان نہیں؟' ہر قسم کی انسانیت سوز تذلیل کی جڑ کاٹ دیتا ہے۔ کوئی مومن سنتِ نبوی کی پیروی کا دعویٰ کرتے ہوئے کسی انسان کو اس کے مذہب، نسل یا پس منظر کی بنیاد پر تحقیر یا بدسلوکی کا نشانہ نہیں بنا سکتا۔",
+          "دوسرا سبق یہ ہے کہ اخلاقی استقامت امن اور جنگ دونوں حالتوں میں یکساں رہنی چاہیے۔ راحت کے اوقات میں اخلاق کی بات کرنا آسان ہے، لیکن اصل امتحان اشتعال اور غلبے کے لمحات میں ہوتا ہے۔ نبی اکرم ﷺ نے عسکری برتری کے موقع پر بھی عورتوں، بچوں، قیدیوں اور معاہد شہریوں کے تحفظ کے سخت اصول نافذ کر کے دکھایا کہ حقیقی طاقت ضبطِ نفس اور قانونِ الٰہی کی پابندی میں ہے۔",
+          "تیسرا سبق یہ ہے کہ دل عدل اور بے غرض احسان سے جیتے جاتے ہیں، جبر سے نہیں۔ قتل کے منتظر ایک قیدی سردار کو عزت سے کھانا کھلا کر غیر مشروط آزاد کر دینا ہی وہ اخلاقی کرشمہ تھا جس پر ثمامہ بن اثالؓ نے پکار کر کہا کہ ایک ہی صبح میں آپ ﷺ کا چہرہ ان کے نزدیک سب سے ناپسندیدہ چہرے سے سب سے محبوب چہرے میں بدل گیا۔"
+        ],
+        "ar": [
+          "أول الدروس أن الكرامة الإنسانية شاملة غير قابلة للمساومة؛ فسؤال النبي ﷺ «أليست نفساً؟» يقتلع جذور التجريد من الإنسانية، فلا يستقيم ادعاء اتباع السنة مع احتقار إنسان أو بخس حقه بسبب دينه أو أصله.",
+          "وثانيها أن الاستقامة الأخلاقية لا تتجزأ بين السلم والحرب؛ فكثيرون يتحدثون عن القيم في أوقات الرخاء، لكن الاختبار الحقيقي يقع عند القدرة والغلبة. وقد فرض النبي ﷺ حماية النساء والأطفال والأسرى والمعاهدين في لحظات القوة العسكرية، مؤكداً أن القوة الحقيقية هي ضبط النفس والانقياد لأمر الله.",
+          "وثالثها أن القلوب تُفتح بالعدل والإحسان الحر لا بالإكراه؛ فالفارق بين أسير ينتظر القتل ونبي يكرمه ويطلق سراحه بلا مقابل هو الذي جعل ثمامة بن أثال يعلن في صباح واحد أن وجه النبي ﷺ تحوّل من أبغض الوجوه إليه إلى أحبها."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि मानव गरिमा सार्वभौमिक और अटूट है। पैग़ंबर ﷺ का प्रश्न 'क्या यह एक मानव आत्मा नहीं है?' किसी भी मनुष्य के अमानवीकरण को जड़ से समाप्त कर देता है। कोई भी विश्वासी सुन्नत के अनुसरण का दावा करते हुए धर्म या पृष्ठभूमि के आधार पर किसी का अपमान या अन्याय नहीं कर सकता।",
+          "दूसरी शिक्षा यह है कि नैतिक अखंडता शांति और संघर्ष दोनों में स्थिर रहनी चाहिए। सुविधा के समय नैतिकता की बात करना सरल है, किंतु सच्ची परीक्षा शक्ति और विजय के क्षण में होती है। पैग़ंबर ﷺ ने सैन्य शक्ति के समय भी महिलाओं, बच्चों, बंदियों और संधि-बद्ध नागरिकों की रक्षा के कठोर नियम लागू किए।",
+          "तीसरी शिक्षा यह है कि हृदय न्याय और निस्वार्थ दया से जीते जाते हैं, बल-प्रयोग से नहीं। मृत्युदंड की आशंका में बँधे सरदार को आदरपूर्वक भोजन कराकर निःशर्त मुक्त कर देना ही वह नैतिक शक्ति थी जिसने एक ही सुबह में सुमामा के हृदय को घृणा से गहरे सम्मान और प्रेम में बदल दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4372 (Thumamah ibn Uthal's testimony after his unconditional release)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4372"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Practical Application in Today's Pluralistic World",
+        "ur": "13. آج کے تکثیری معاشرے میں عملی تطبیق",
+        "ar": "13. التطبيق العملي في عالمنا المعاصر المتعدد",
+        "hi": "13. आज की बहुलतावादी दुनिया में व्यावहारिक अनुप्रयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "For Muslims living in diverse societies—whether as majorities safeguarding minority citizens or as minorities building neighborly trust—this chapter provides an unmistakable daily blueprint. At work, in business, and in neighborhoods, following the Prophet ﷺ means honoring every contract, speaking with dignity, visiting sick colleagues or neighbors regardless of faith, and standing firmly against harassment, bigotry, or collective blame aimed at innocent people.",
+          "Within Muslim-majority countries, the Prophet's ﷺ grave warning regarding the covenanted citizen (mu'ahad) in Sahih al-Bukhari (3166) and his protection of Najran's places of worship place an unambiguous moral and civic duty upon communities and institutions to defend the life, property, worship spaces, and equal legal fairness of non-Muslim fellow citizens.",
+          "In digital spaces and times of geopolitical tension, prophetic ethics demand resisting dehumanizing rhetoric, refusing to celebrate the suffering of non-combatants anywhere, and remembering that Surah al-Ma'idah (5:8) and Surah al-Mumtahanah (60:8) call believers to justice and mercy even when emotions run high."
+        ],
+        "ur": [
+          "آج کے متنوع معاشروں میں بسنے والے مسلمانوں کے لیے—خواہ وہ اکثریت میں ہو کر اقلیتی شہریوں کے حقوق کے محافظ ہوں یا اقلیت میں رہ کر ہمسائیگی کا اعتماد قائم کر رہے ہوں—یہ باب ایک واضح عملی لائحہ عمل پیش کرتا ہے۔ کاروبار، ملازمت اور محلے میں سنتِ نبوی کی پیروی کا تقاضا ہے کہ ہر معاہدے کی پاسداری کی جائے، وقار سے گفتگو کی جائے، مذہب کی تفریق کے بغیر بیمار پڑوسیوں اور ساتھیوں کی عیادت کی جائے، اور بے گناہ لوگوں کے خلاف تعصب یا اجتماعی الزام تراشی کی مضبوطی سے مخالفت کی جائے۔",
+          "مسلم اکثریتی ممالک میں معاہد شہریوں کے تحفظ پر صحیح بخاری (3166) کی سخت نبوی تنبیہ اور نجران کی عبادت گاہوں کا تحفظ معاشروں اور اداروں پر یہ دوٹوک اخلاقی و شہری ذمہ داری عائد کرتا ہے کہ وہ غیر مسلم ہم وطنوں کی جان، مال، عبادت گاہوں اور مساوی قانونی انصاف کی حفاظت کریں۔",
+          "ڈیجیٹل دنیا اور عالمی کشیدگی کے اوقات میں نبوی اخلاقیات ہمیں سکھاتی ہیں کہ ہم انسانیت سوز زبان سے بچیں، کہیں بھی غیر محارب شہریوں کی تکلیف پر خوش نہ ہوں، اور یاد رکھیں کہ سورۃ المائدہ (5:8) اور سورۃ الممتحنہ (60:8) جذباتی ماحول میں بھی عدل اور رحم کا تقاضا کرتی ہیں۔"
+        ],
+        "ar": [
+          "يقدم هذا الفصل منهجاً عملياً واضحاً للمسلمين في عالمنا المتعدد، سواء كانوا أغلبية مسؤولة عن حماية حقوق مواطنيها من غير المسلمين أو أقلية تبني جسور الثقة وحسن الجوار. فاتباع النبي ﷺ في العمل والتجارة والحي يقتضي الوفاء بالعقود، ولطف الخطاب، وعيادة المريض من الجيران والزملاء دون تمييز، ورفض التحريض والتعميم الظالم ضد الأبرياء.",
+          "وفي البلدان ذات الأغلبية المسلمة، يضع حديث حماية المعاهد في صحيح البخاري (3166) وعهد نجران لحماية دور العبادة أمانة أخلاقية ومدنية صريحة لصون أرواح غير المسلمين وممتلكاتهم ودور عبادتهم ومساواتهم أمام القضاء.",
+          "وفي الفضاء الرقمي وأوقات التوترات السياسية، توجب الأخلاق النبوية رفض خطاب الكراهية والتجريد من الإنسانية، وعدم الشماتة بمعاناة المدنيين في أي مكان، واستحضار أمر القرآن الكريم بالقسط والبر حتى عند اشتداد الخلاف."
+        ],
+        "hi": [
+          "आज के विविधतापूर्ण समाजों में रहने वाले मुसलमानों के लिए—चाहे वे बहुसंख्यक होकर अल्पसंख्यक नागरिकों के अधिकारों की रक्षा कर रहे हों या अल्पसंख्यक होकर पड़ोसी विश्वास बना रहे हों—यह अध्याय स्पष्ट दैनिक मार्गदर्शिका प्रदान करता है। कार्यस्थल, व्यापार और पड़ोस में सुन्नत का अनुसरण करने का अर्थ है हर अनुबंध का सम्मान करना, शालीन संवाद रखना, धर्म के भेदभाव के बिना बीमार पड़ोसियों या सहकर्मियों का हाल जानना और निर्दोष लोगों के विरुद्ध पूर्वाग्रह या सामूहिक दोषारोपण का दृढ़ विरोध करना।",
+          "मुस्लिम-बहुल देशों में संधि-बद्ध नागरिकों (मुआहद) पर सहीह अल-बुख़ारी (3166) की गंभीर चेतावनी और नजरान के उपासना स्थलों की सुरक्षा समाज और संस्थानों पर स्पष्ट नैतिक व नागरिक कर्तव्य डालती है कि वे ग़ैर-मुस्लिम सह-नागरिकों के जीवन, संपत्ति, उपासना स्थलों और समान न्याय की रक्षा करें।",
+          "डिजिटल माध्यमों और भू-राजनीतिक तनाव के समय में नबवी नैतिकता हमें अमानवीय भाषा से बचने, कहीं भी निर्दोष नागरिकों की पीड़ा पर हर्ष न मनाने और तनाव के बीच भी न्याय व करुणा पर अडिग रहने की प्रेरणा देती है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Mumtahanah 60:8 (foundational standard of justice and kindness toward peaceful non-Muslims)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/60/8"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3166 (civic and spiritual protection of covenanted non-Muslims)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3166"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. Verified References & Further Reading",
+        "ur": "14. مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "14. المراجع الموثقة ومصادر التوسع",
+        "hi": "14. प्रमाणित संदर्भ एवं अतिरिक्त पठन"
+      },
+      "paragraphs": {
+        "en": [
+          "All primary textual proofs in this lesson may be inspected directly online through Quran.com (Surah al-Mumtahanah 60:8, Surah al-Baqarah 2:256, Surah al-Insan 76:8-9) and Sunnah.com (Sahih al-Bukhari 1312, 1356, 2263, 2620, 2916, 3015, 3166, 4372; Sahih Muslim 961, 1764).",
+          "For extended classical juristic and historical study of the Charter of Madinah, the Badr captives, Thumamah ibn Uthal, and the Christian delegation of Najran, consult the verified digital library, catalogue, and publisher records below for Sirat Ibn Hisham, Zad al-Ma'ad by Ibn al-Qayyim, Al-Bidaya wa al-Nihaya by Ibn Kathir, and Ar-Raheeq Al-Makhtum by Safiur Rahman Mubarakpuri."
+        ],
+        "ur": [
+          "اس سبق کے تمام بنیادی نصوص کا براہِ راست آن لائن مطالعہ Quran.com (سورۃ الممتحنہ 60:8، سورۃ البقرہ 2:256، سورۃ الانسان 76:8-9) اور Sunnah.com (صحیح بخاری 1312، 1356، 2263، 2620، 2916، 3015، 3166، 4372؛ صحیح مسلم 961، 1764) پر کیا جا سکتا ہے۔",
+          "میثاقِ مدینہ، اسیرانِ بدر، ثمامہ بن اثالؓ اور وفدِ نجران کے تفصیلی تاریخی و فقہی مطالعے کے لیے ذیل میں درج سیرت ابن ہشام، زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم کے مستند ڈیجیٹل لائبریری، کیٹلاگ اور پبلشر روابط سے رجوع کریں۔"
+        ],
+        "ar": [
+          "يمكن مراجعة جميع النصوص الأساسية في هذا الدرس مباشرة عبر موقع Quran.com (الممتحنة 60:8، البقرة 2:256، الإنسان 76:8-9) وموقع Sunnah.com (صحيح البخاري 1312، 1356، 2263، 2620، 2916، 3015، 3166، 4372؛ وصحيح مسلم 961، 1764).",
+          "وللتوسع في دراسة صحيفة المدينة وأسرى بدر وقصة ثمامة بن أثال ووفد نصارى نجران، يُرجع إلى سجلات المكتبات الرقمية والفهارس الموثقة أدناه لسيرة ابن هشام وزاد المعاد والبداية والنهاية والرحيق المختوم."
+        ],
+        "hi": [
+          "इस पाठ के सभी प्राथमिक पाठ्यांश सीधे Quran.com (सूरह अल-मुम्तहिनह 60:8, अल-बक़रह 2:256, अल-इन्सान 76:8-9) तथा Sunnah.com (सहीह अल-बुख़ारी 1312, 1356, 2263, 2620, 2916, 3015, 3166, 4372; सहीह मुस्लिम 961, 1764) पर ऑनलाइन देखे जा सकते हैं।",
+          "मदीना के संविधान, बद्र के बंदियों, सुमामा इब्न उसाल और नजरान के प्रतिनिधिमंडल के विस्तृत अध्ययन के लिए नीचे दिए गए सीरत इब्न हिशाम, ज़ाद अल-मआद, अल-बिदायह वन-निहायह और अर-रहीक़ अल-मख़्तूम के प्रमाणित संदर्भ देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Mumtahanah 60:8, Surah al-Baqarah 2:256, Surah al-Insan 76:8-9",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/60/8"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1312, 1356, 2620, 2916, 3015, 3166, 4372",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3166"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadiths 961 & 1764",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1764"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah al-Mumtahanah 60:8",
+      "author": "Divine Revelation",
+      "referenceDetail": "Foundational mandate of righteousness and equity toward peaceful non-Muslims",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/60/8"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Book of Jihad, Jizyah & Funerals",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Verified Hadiths 1312, 1356, 2620, 2916, 3015, 3166, and 4372",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3166"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Book of Jihad & Funerals",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Verified Hadiths 961 and 1764 (human dignity and release of Thumamah ibn Uthal)",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1764"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham (d. 218 AH)",
+      "referenceDetail": "Charter of Madinah, Badr captives, and the Najran delegation",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+      "referenceDetail": "Prophetic legal guidance on treaties, envoys, and prisoners of war",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir (d. 774 AH)",
+      "referenceDetail": "Historical record of Badr captives and Madinah's civic pacts",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Synthesis of prophetic diplomacy, treaties, and wartime ethics",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

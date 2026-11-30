@@ -11,6 +11,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.VerifiedUser
@@ -26,15 +27,13 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.compose.ui.graphics.Color
-import com.example.R
 import com.example.data.model.AppLanguage
+import com.example.data.prophets.ProphetAcademyStorage
 import com.example.data.prophets.ProphetCategory
 import com.example.data.prophets.ProphetRepository
 import com.example.data.prophets.ProphetStory
 import com.example.localization.AppLocalization
-import com.example.ui.components.Feature3DGoldAccent
-import com.example.ui.components.Feature3DScrimCard
+import com.example.ui.components.AppDirectionProvider
 import com.example.ui.components.Feature3DThumbnail
 import com.example.ui.components.NoorTopBar
 import com.example.ui.components.noorSelectableChipColors
@@ -44,19 +43,44 @@ import com.example.ui.theme.QuranNaskhFontFamily
 @Composable
 fun StoriesOfProphetsScreen(
     language: AppLanguage,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onOpenSeerah: (() -> Unit)? = null
 ) {
     val context = LocalContext.current
     val progress by ProphetRepository.progress.collectAsStateWithLifecycle()
+    val academyState by ProphetAcademyStorage.state.collectAsStateWithLifecycle()
 
     LaunchedEffect(Unit) {
         ProphetRepository.init(context)
+        ProphetAcademyStorage.init(context)
     }
 
     var selectedProphetId by remember { mutableStateOf<String?>(null) }
+    var openBookTarget by remember { mutableStateOf<Pair<String, Int>?>(null) }
+    var openReferenceTab by remember { mutableStateOf<Int?>(null) }
     var searchQuery by remember { mutableStateOf("") }
     var selectedCategory by rememberSaveable { mutableStateOf<ProphetCategory?>(null) }
     var bookmarkedOnly by rememberSaveable { mutableStateOf(false) }
+
+    openReferenceTab?.let { tabIdx ->
+        ProphetAcademyReferenceScreen(
+            language = language,
+            initialTab = tabIdx,
+            onBack = { openReferenceTab = null }
+        )
+        return
+    }
+
+    openBookTarget?.let { (bookProphetId, startPage) ->
+        ProphetBookReaderScreen(
+            prophetId = bookProphetId,
+            language = language,
+            initialPage = startPage,
+            onOpenSeerah = onOpenSeerah,
+            onBack = { openBookTarget = null }
+        )
+        return
+    }
 
     val openStory = remember(selectedProphetId) {
         ProphetRepository.getStoryById(selectedProphetId)
@@ -70,6 +94,12 @@ fun StoriesOfProphetsScreen(
             isBookmarked = progress.bookmarkedIds.contains(openStory.id),
             isQuizCompleted = progress.quizCompletedIds.contains(openStory.id),
             summaryMode = progress.summaryModeEnabled,
+            readBookPagesCount = academyState.readPagesCount(openStory.id),
+            onOpenBook = { pageNum ->
+                ProphetRepository.markOpened(context, openStory.id)
+                openBookTarget = openStory.id to pageNum
+            },
+            onOpenSeerah = onOpenSeerah,
             onToggleSummaryMode = { ProphetRepository.setSummaryMode(context, it) },
             onToggleRead = { ProphetRepository.toggleReadStatus(context, openStory.id) },
             onToggleBookmark = { ProphetRepository.toggleBookmark(context, openStory.id) },
@@ -105,33 +135,36 @@ fun StoriesOfProphetsScreen(
         ProphetRepository.getStoryById(progress.lastReadId)
     }
 
-    Scaffold(
-        topBar = {
-            NoorTopBar(
-                title = AppLocalization.get("stories_of_prophets", language),
-                language = language,
-                onBackClick = onBack
-            )
-        }
-    ) { innerPadding ->
-        LazyColumn(
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding)
-                .background(MaterialTheme.colorScheme.background)
-                .testTag("prophets_list_container")
-        ) {
-            // Reading Progress & Continue Reading Card
-            item {
-                Card(
-                    shape = RoundedCornerShape(16.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                    elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Column(modifier = Modifier.padding(14.dp)) {
+    val academyPagesRead = academyState.totalPagesReadAcrossAcademy()
+
+    AppDirectionProvider(language = language) {
+        Scaffold(
+            topBar = {
+                NoorTopBar(
+                    title = AppLocalization.get("stories_of_prophets", language),
+                    language = language,
+                    onBackClick = onBack
+                )
+            }
+        ) { innerPadding ->
+            LazyColumn(
+                contentPadding = PaddingValues(16.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(innerPadding)
+                    .background(MaterialTheme.colorScheme.background)
+                    .testTag("prophets_list_container")
+            ) {
+                // Compact Learning Academy Progress & References Header
+                item {
+                    Card(
+                        shape = RoundedCornerShape(16.dp),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+                        modifier = Modifier.fillMaxWidth().testTag("prophets_academy_banner")
+                    ) {
+                        Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.SpaceBetween,
@@ -153,29 +186,60 @@ fun StoriesOfProphetsScreen(
                                 modifier = Modifier.testTag("prophets_progress_count")
                             )
                         }
-                        Spacer(modifier = Modifier.height(8.dp))
-                        LinearProgressIndicator(
-                            progress = { completionFraction },
-                            modifier = Modifier.fillMaxWidth().height(7.dp).clip(RoundedCornerShape(4.dp))
-                        )
-                        if (lastReadStory != null) {
-                            Spacer(modifier = Modifier.height(10.dp))
-                            OutlinedButton(
-                                onClick = { selectedProphetId = lastReadStory.id },
-                                modifier = Modifier.fillMaxWidth().height(48.dp).testTag("prophets_resume_card")
+                            LinearProgressIndicator(
+                                progress = { completionFraction },
+                                modifier = Modifier.fillMaxWidth().height(6.dp).clip(RoundedCornerShape(4.dp))
+                            )
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                modifier = Modifier.fillMaxWidth()
                             ) {
-                                Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(18.dp))
-                                Spacer(modifier = Modifier.width(6.dp))
-                                Text(
-                                    text = "${AppLocalization.get("seerah_resume_last", language)}: ${lastReadStory.localizedName(language)}",
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
-                                )
+                                FilledTonalButton(
+                                    onClick = { openReferenceTab = 0 },
+                                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
+                                    modifier = Modifier.weight(1f).height(48.dp).testTag("prophets_open_refs_btn")
+                                ) {
+                                    Icon(Icons.Default.MenuBook, contentDescription = null, modifier = Modifier.size(16.dp))
+                                    Spacer(modifier = Modifier.width(4.dp))
+                                    Text(
+                                        text = ProphetAcademyStrings.referencesBtn(language),
+                                        style = MaterialTheme.typography.labelMedium,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
+                                OutlinedButton(
+                                    onClick = { openReferenceTab = 1 },
+                                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
+                                    modifier = Modifier.weight(1f).height(48.dp).testTag("prophets_open_evidence_btn")
+                                ) {
+                                    Icon(Icons.Default.VerifiedUser, contentDescription = null, modifier = Modifier.size(16.dp))
+                                    Spacer(modifier = Modifier.width(4.dp))
+                                    Text(
+                                        text = "${ProphetAcademyStrings.methodologyBtn(language)} • $academyPagesRead/500",
+                                        style = MaterialTheme.typography.labelMedium,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
+                            }
+                            if (lastReadStory != null) {
+                                OutlinedButton(
+                                    onClick = { selectedProphetId = lastReadStory.id },
+                                    modifier = Modifier.fillMaxWidth().height(48.dp).testTag("prophets_resume_card")
+                                ) {
+                                    Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text(
+                                        text = "${AppLocalization.get("seerah_resume_last", language)}: ${lastReadStory.localizedName(language)}",
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
                             }
                         }
                     }
                 }
-            }
 
             // Search Bar
             item {
@@ -276,9 +340,14 @@ fun StoriesOfProphetsScreen(
                         language = language,
                         isRead = progress.readIds.contains(story.id),
                         isBookmarked = progress.bookmarkedIds.contains(story.id),
+                        readBookPagesCount = academyState.readPagesCount(story.id),
                         onClick = {
                             ProphetRepository.markOpened(context, story.id)
                             selectedProphetId = story.id
+                        },
+                        onOpenBook = {
+                            ProphetRepository.markOpened(context, story.id)
+                            openBookTarget = story.id to academyState.lastPageFor(story.id)
                         },
                         onToggleBookmark = { ProphetRepository.toggleBookmark(context, story.id) }
                     )
@@ -286,6 +355,7 @@ fun StoriesOfProphetsScreen(
             }
 
             item { Spacer(modifier = Modifier.height(24.dp)) }
+        }
         }
     }
 }
@@ -296,7 +366,9 @@ private fun ProphetListCard(
     language: AppLanguage,
     isRead: Boolean,
     isBookmarked: Boolean,
+    readBookPagesCount: Int,
     onClick: () -> Unit,
+    onOpenBook: () -> Unit,
     onToggleBookmark: () -> Unit
 ) {
     val artworkRes = remember(story.id) {
@@ -386,9 +458,39 @@ private fun ProphetListCard(
                 text = story.summaryIntro[language] ?: story.summaryIntro[AppLanguage.ENGLISH].orEmpty(),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                maxLines = 3,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
+            Spacer(modifier = Modifier.height(8.dp))
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(
+                    text = ProphetAcademyStrings.t(
+                        language,
+                        "20-Page Book • $readBookPagesCount/20 read",
+                        "20 صفحات کی کتاب • $readBookPagesCount/20 پڑھے",
+                        "كتاب ٢٠ صفحة • $readBookPagesCount/20 مقروءة",
+                        "20-पृष्ठ पुस्तक • $readBookPagesCount/20 पढ़े"
+                    ),
+                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                    color = MaterialTheme.colorScheme.primary
+                )
+                FilledTonalButton(
+                    onClick = onOpenBook,
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
+                    modifier = Modifier.defaultMinSize(minHeight = 48.dp).testTag("prophets_open_book_card_${story.id}")
+                ) {
+                    Icon(Icons.Default.MenuBook, contentDescription = null, modifier = Modifier.size(16.dp))
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        text = ProphetAcademyStrings.t(language, "20-Page Book", "20 صفحات", "كتاب ٢٠ ص", "20-पृष्ठ बुक"),
+                        style = MaterialTheme.typography.labelMedium
+                    )
+                }
+            }
         }
     }
 }

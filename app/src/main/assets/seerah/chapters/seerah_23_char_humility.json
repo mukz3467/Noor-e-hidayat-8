@@ -1,0 +1,637 @@
+{
+  "articleId": "seerah_23_char_humility",
+  "estimatedPages": 14,
+  "readingTimeMinutes": 24,
+  "methodologyNote": {
+    "en": "This chapter explores the Prophet's ﷺ humility (Tawadu') and principled simplicity (Zuhd) across his personal habits, domestic life, and public leadership. Primary textual proof is taken from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah, supported by Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, Sirat Ibn Hisham, and Ar-Raheeq Al-Makhtum. Verified Sahih chains are explicitly distinguished from broader biographical accounts.",
+    "ur": "یہ باب نبی کریم ﷺ کی تواضع (عاجزی) اور باوقار سادگی (زہد) کا آپ کی ذاتی عادات، گھریلو زندگی اور عوامی قیادت کے تناظر میں گہرا مطالعہ پیش کرتا ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور امام ترمذی کی الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تاریخی سیاق کے لیے زاد المعاد، البدایہ والنہایہ، سیرت ابن ہشام اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يدرس هذا الفصل تواضع النبي ﷺ وزهده المتوازن في حياته الشخصية والمنزلية وقيادته العامة، بالاعتماد على القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية للترمذي، مع الاستئناس بكتب السيرة المعتمدة كزاد المعاد والبداية والنهاية وسيرة ابن هشام والرحيق المختوم.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ की विनम्रता (तवाज़ु) और सिद्धांत-निष्ठ सादगी (ज़ुहद) का उनके व्यक्तिगत जीवन, घरेलू आचरण और सार्वजनिक नेतृत्व के संदर्भ में विस्तृत अध्ययन प्रस्तुत करता है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह से लिए गए हैं, तथा ऐतिहासिक संदर्भ ज़ाद अल-मआद, अल-बिदाया वल-निहाया, सीरत इब्न हिशाम और अर-रहीक़ अल-मख़्तूम पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Status, Pomp, and Kingship in Late Antiquity",
+        "ur": "1. تاریخی پس منظر: قدیم دنیا اور عرب میں جاہ و جلال اور تکبر کا مزاج",
+        "ar": "1. الخلفية التاريخية: مظاهر الكبر والملكية في الجزيرة العربية والعالم القديم",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: प्राचीन विश्व और अरब में वैभव और अहंकार की संस्कृति"
+      },
+      "paragraphs": {
+        "en": [
+          "Across seventh-century Arabia and the neighboring Byzantine and Sassanid empires, authority was visibly performed through hierarchy, distance, and extravagance. Emperors sat behind silk curtains surrounded by armed guards, demanding prostration and ornate ceremonial titles. Even within Arabia, tribal chieftains asserted prestige through boastful genealogy (fakhr), ostentatious banquets, trailing garments of pride, and contempt for manual labor or humble companions.",
+          "When Muhammad ﷺ became the undisputed spiritual guide and political head of Madinah—and eventually of the entire Arabian Peninsula—every social expectation invited him to adopt royal trappings. Instead, he deliberately rejected the model of the 'prophet-king' in favor of being a 'prophet-servant' (abdan rasula). His humility was not the involuntary modesty of someone lacking wealth or power; it was a conscious, sustained choice exercised at the height of authority."
+        ],
+        "ur": [
+          "ساتویں صدی عیسوی کے عرب اور اس کے پڑوسی رومی و فارسی سلطنتوں میں اقتدار کا اظہار شان و شوکت، فاصلہ داری اور اسراف کے ذریعے کیا جاتا تھا۔ شہنشاہ ریشمی پردوں کے پیچھے مسلح پہرے داروں کے گھیرے میں بیٹھتے اور سجدۂ تعظیمی و پُرتکلف القاب کا مطالبہ کرتے تھے۔ خود عرب میں بھی قبائلی سردار نسبی تفاخر، نمود و نمائش کی دعوتوں، تکبر سے کپڑے گھسیٹنے اور محنت کش یا کمزور طبقے کو حقیر سمجھنے کے ذریعے اپنا رعب جماتے تھے۔",
+          "جب محمد ﷺ مدینہ اور بالآخر پورے جزیرۂ عرب کے مسلمہ روحانی پیشوا اور سربراہِ مملکت بنے تو تمام روایتی تقاضے شاہی جاہ و جلال اختیار کرنے کی دعوت دے رہے تھے۔ مگر آپ نے شعوری طور پر 'بادشاہ نبی' کے بجائے 'بندہ اور رسول' (عبداً رسولاً) بن کر رہنے کو پسند فرمایا۔ آپ کی عاجزی وسائل کی کمی کے باعث مجبوری کی سادگی نہ تھی، بلکہ مکمل اختیار و اقتدار کے عروج پر اختیار کیا گیا ایک مستقل اخلاقی انتخاب تھا۔"
+        ],
+        "ar": [
+          "سادت في القرن السابع الميلادي في الجزيرة العربية والإمبراطوريتين البيزنطية والساسانية ثقافة تُظهر السلطة عبر البذخ والحُجّاب والمراسم المبالغ فيها؛ إذ احتجب الملوك خلف الستائر والجيوش، وافتخر زعماء القبائل بالأنساب والأموال وإسبال الثياب وترفّعوا عن أعمال اليد ومجالسة الفقراء.",
+          "وحين صار محمد ﷺ القائد الروحي ورئيس الدولة في المدينة ثم في عموم الجزيرة العربية، لم يتخذ شيئاً من أبهة الملوك، بل اختار بوعي تام أن يكون عبداً رسولاً لا ملكاً نبياً. فلم يكن تواضعه ناتجاً عن عجز أو حرمان، بل كان خياراً إرادياً راسخاً في ذروة القدرة والتمكين."
+        ],
+        "hi": [
+          "सातवीं शताब्दी के अरब तथा पड़ोसी बीज़ान्टिन और सासानी साम्राज्यों में सत्ता का प्रदर्शन वैभव, आडंबर और आम लोगों से दूरी बनाकर किया जाता था। सम्राट रेशमी पर्दों के पीछे सशस्त्र पहरेदारों से घिरे रहते थे। अरब में भी क़बीलाई सरदार वंश-अहंकार, भव्य प्रदर्शन और श्रमजीवियों या निर्धनों के प्रति तिरस्कार के माध्यम से अपनी श्रेष्ठता जताते थे।",
+          "जब मुहम्मद ﷺ मदीना और अंततः पूरे अरब प्रायद्वीप के निर्विवाद आध्यात्मिक मार्गदर्शक और राज्य-प्रमुख बने, तब सभी पारंपरिक अपेक्षाएँ उन्हें राजसी ठाट-बाट अपनाने का अवसर दे रही थीं। किंतु उन्होंने सचेत रूप से 'राजा-पैग़म्बर' के बजाय 'अल्लाह का सेवक और रसूल' (अब्दन रसूला) बने रहने का मार्ग चुना। उनकी विनम्रता किसी विवशता का परिणाम नहीं थी, बल्कि सर्वोच्च सत्ता के शिखर पर लिया गया एक सचेत नैतिक निर्णय था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Portrait of the Prophet's simplicity and rejection of royal ostentation in Madinah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Foundations of Simplicity Before and During the Early Mission",
+        "ur": "2. سادگی و تواضع کی ابتدائی بنیادیں",
+        "ar": "2. الجذور المبكرة للتواضع والبساطة في سيرته ﷺ",
+        "hi": "2. सादगी और विनम्रता की आरंभिक नींव"
+      },
+      "paragraphs": {
+        "en": [
+          "Even during his marriage to the prosperous merchant Khadijah bint Khuwaylid (RA) in Makkah, the Prophet ﷺ never indulged in aristocratic vanity or social aloofness. He worked with his own hands, greeted children and travelers, tended sheep in his youth, and sat comfortably alongside freedmen such as Zayd ibn Harithah (RA) and oppressed believers such as Bilal (RA), Suhayb (RA), and Khabbab (RA). When affluent Quraysh leaders demanded that he dismiss poor believers from his gatherings as a precondition for listening to him, revelation firmly forbade him from turning away the sincere poor (Surah al-An'am 6:52; Surah al-Kahf 18:28).",
+          "This spiritual grounding prepared him for the later Madinan era when state revenues, treaty tributes, and spoils of war flowed into the public treasury (Bayt al-Mal). Rather than elevating his personal lifestyle as public resources expanded, he kept his mud-brick rooms, simple diet, and accessible daily schedule completely unchanged."
+        ],
+        "ur": [
+          "مکہ میں خوش حال تاجرہ حضرت خدیجہ بنت خویلد رضی اللہ عنہا سے نکاح کے دور میں بھی نبی کریم ﷺ نے کبھی امارت کا غرور یا سماجی ترفع اختیار نہ کیا۔ آپ اپنے ہاتھ سے کام کرتے، بچوں اور مسافروں کو سلام کرتے، اور حضرت زید بن حارثہ، حضرت بلال، حضرت صہیب اور حضرت خباب رضی اللہ عنہم جیسے کمزور اور آزاد کردہ صحابہ کے ساتھ بے تکلف بیٹھتے تھے۔ جب قریش کے متکبر سرداروں نے اپنی حاضری کے لیے غریب مومنوں کو مجلس سے اٹھانے کی شرط رکھی تو وحی الٰہی نے سختی سے اس کی ممانعت فرمائی (سورۃ الانعام 6:52؛ سورۃ الکہف 18:28)۔",
+          "اسی روحانی تربیت نے آپ کو مدنی دور کے لیے تیار کیا جب بیت المال میں فتوحات اور معاہدوں سے کثیر اموال آنے لگے۔ عوامی وسائل میں اضافے کے باوجود آپ نے اپنے کچے حجروں، سادہ خوراک اور عام لوگوں کے لیے کھلے معمولات میں کوئی تبدیلی نہ کی۔"
+        ],
+        "ar": [
+          "حتى أثناء زواجه من السيدة خديجة رضي الله عنها ذات المال والتجارة في مكة، لم يمل النبي ﷺ إلى الترف أو التعالي الطبقي، بل ظل قريباً من الفقراء والمستضعفين كزيد بن حارثة وبلال وصهيب وخباب رضي الله عنهم. ولما اشترط بعض سادة قريش إبعاد الفقراء عن مجلسه، نزل القرآن ناهياً عن طردهم ومؤكداً الصبر معهم (الأنعام 6:52؛ الكهف 18:28).",
+          "ومهد هذا التكوين الروحي للمرحلة المدنية حين تدفقت الأموال على بيت المال، فلم تتبدل بساطة حجراته الطينية ولا طعامه ولا سهولة الوصول إليه رغم اتساع سلطانه."
+        ],
+        "hi": [
+          "मक्का में समृद्ध व्यापारी हज़रत ख़दीजा (रज़ि.) से विवाह के समय भी पैग़म्बर ﷺ ने कभी वैभव या वर्ग-अहंकार नहीं अपनाया। वे अपने हाथ से कार्य करते और ज़ैद बिन हारिसा, बिलाल, सुहैब व ख़ब्बाब (रज़ि.) जैसे निर्धन और उत्पीड़ित साथियों के साथ सहजता से बैठते। जब क़ुरैश के धनी सरदारों ने अपनी उपस्थिति के लिए निर्धन विश्वासियों को सभा से हटाने की शर्त रखी, तो क़ुरआन ने स्पष्ट रूप से उन्हें दूर करने से मना कर दिया (सूरह अल-अनआम 6:52; सूरह अल-कहफ़ 18:28)।",
+          "इसी आध्यात्मिक आधार ने उन्हें मदीना के उस काल के लिए तैयार किया जब राज्य के कोष (बैतुल-माल) में पर्याप्त संसाधन आने लगे, फिर भी उनके मिट्टी के कच्चे कमरे, साधारण भोजन और सहज सुलभता में कोई परिवर्तन नहीं आया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Kahf 18:28 (Command to remain patiently alongside humble believers)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/18/28"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Living Portraits of Humility: Home Chores, the Palm Mat, and Entering Makkah",
+        "ur": "3. تواضع و سادگی کے زندہ نقوش: گھریلو کام، چٹائی کے نشان اور فتحِ مکہ کا منظر",
+        "ar": "3. صور حية من تواضعه ﷺ: خدمة الأهل والحصير ودخول مكة",
+        "hi": "3. विनम्रता के जीवंत उदाहरण: घरेलू कार्य, खजूर की चटाई और मक्का में प्रवेश"
+      },
+      "paragraphs": {
+        "en": [
+          "Inside his home, the Prophet ﷺ erased every boundary between spiritual majesty and everyday service. When Al-Aswad asked Aishah (RA) what the Prophet ﷺ did at home, Sahih al-Bukhari (676) preserves her direct reply: 'He used to serve his family (yakunu fi mihnati ahlihi), and when the time for prayer came, he would go out to pray.' Complementary authenticated reports in Ash-Shama'il al-Muhammadiyyah and Musnad Ahmad detail that he patched his own garments, mended his sandals, milked his goat, and served himself without waiting on servants.",
+          "In public life, his accessibility astonished both Arabs and visiting emissaries. In Sahih al-Bukhari (6072), Anas ibn Malik (RA) narrates that even a humble enslaved servant-girl from Madinah could take the Prophet ﷺ by the hand and lead him anywhere in the city until he resolved her need. He rode an unsaddled donkey with a companion seated behind him, sat on the bare ground among his companions so that strangers entering the mosque could not distinguish him by throne or elevated seat, visited the sick in the farthest alleys of Madinah, accepted invitations from enslaved workers to eat simple barley bread, and carried bricks during the building of the mosque and dug earth during the Battle of the Trench until dust covered his chest.",
+          "Perhaps the most iconic historical image of his humility occurred at two contrasting moments: privately in his chamber and publicly at the Conquest of Makkah (8 AH). Privately, when Umar ibn al-Khattab (RA) entered his room (Sahih al-Bukhari 4913; Sahih Muslim 1479), he wept upon seeing only a rough woven palm mat leaving red marks on the Prophet's ﷺ side, a leather cushion stuffed with palm fibers, and a handful of barley, contrasting it with the palaces of Caesar and Chosroes—to which the Prophet ﷺ serenely answered: 'Are you not pleased that they have this world and we have the Hereafter?' Publicly, when he rode victoriously into Makkah at the head of ten thousand troops, he bowed his head so low on his mount in gratitude to Allah that his beard nearly touched the saddle—the exact opposite of a conquering tyrant."
+        ],
+        "ur": [
+          "گھر کے اندر نبی کریم ﷺ نے روحانی عظمت اور روزمرہ خدمت کے درمیان کوئی رکاوٹ باقی نہ رکھی۔ جب اسود نے حضرت عائشہ رضی اللہ عنہا سے پوچھا کہ آپ ﷺ گھر میں کیا کرتے تھے تو صحیح البخاری (676) میں ان کا جواب محفوظ ہے: 'آپ اپنے گھر والوں کی خدمت میں مصروف رہتے (یکون فی مھنۃ أھلہ)، اور جب نماز کا وقت آتا تو نماز کے لیے تشریف لے جاتے۔' الشمائل المحمدیہ اور مسند احمد کی روایات کے مطابق آپ اپنے کپڑے خود پیوند لگاتے، جوتے خود مرمت فرماتے اور بکری کا دودھ خود دوہ لیتے تھے۔",
+          "عوامی زندگی میں آپ کی بے تکلفی اور رسائی عربوں اور غیر ملکی سفیروں کو حیران کر دیتی تھی۔ صحیح البخاری (6072) میں حضرت انس رضی اللہ عنہ بیان کرتے ہیں کہ مدینہ کی کوئی عام باندی بھی آپ کا ہاتھ پکڑ کر شہر میں جہاں چاہتی لے جاتی اور آپ اس کا کام پورا فرماتے۔ آپ گدھے پر بغیر زین کے سواری فرماتے اور پیچھے کسی صحابی کو بٹھا لیتے، مسجد میں صحابہ کے درمیان زمین پر بیٹھتے چنانچہ اجنبی شخص آپ کو الگ مسند سے پہچان نہ پاتا، مسجدِ نبوی کی تعمیر میں اینٹیں اٹھاتے اور غزوۂ خندق میں مٹی کھودتے یہاں تک کہ شکمِ مبارک خاک آلود ہو جاتا۔",
+          "آپ کی تواضع کے دو عظیم ترین تاریخی مناظر نجی حجرے اور فتحِ مکہ کے موقع پر نمایاں ہوئے۔ نجی طور پر جب حضرت عمر بن خطاب رضی اللہ عنہ آپ کے حجرے میں داخل ہوئے (صحیح البخاری 4913؛ صحیح مسلم 1479) تو کھجور کی چٹائی کے نشان آپ کے پہلوئے مبارک پر دیکھ کر رو پڑے اور قیصر و کسریٰ کے محلات کا ذکر کیا، جس پر آپ نے اطمینان سے فرمایا: 'عمر! کیا تم اس پر راضی نہیں کہ ان کے لیے دنیا ہو اور ہمارے لیے آخرت؟' اور عوامی سطح پر فتحِ مکہ (8 ہجری) کے دن دس ہزار کے لشکر کی قیادت کرتے ہوئے آپ نے اللہ کے حضور شکر اور عاجزی سے سرِ اقدس اس قدر جھکا رکھا تھا کہ داڑھی مبارک کجاوے کو چھونے کے قریب تھی۔"
+        ],
+        "ar": [
+          "في بيته ﷺ أزال كل حاجز بين الهيبة النبوية وخدمة الأهل. فعندما سُئلت عائشة رضي الله عنها عما كان النبي ﷺ يصنع في بيته أجابت في صحيح البخاري (676): كان يكون في مهنة أهله، فإذا حضرت الصلاة خرج إلى الصلاة. وتذكر الشمائل المحمدية ومسند أحمد أنه كان يخصف نعله ويرقع ثوبه ويحلب شاته ويخدم نفسه.",
+          "وفي الحياة العامة أدهشت سهولة الوصول إليه القاصي والداني؛ ففي صحيح البخاري (6072) عن أنس رضي الله عنه أن الأَمَة من إماء أهل المدينة كانت لتأخذ بيد رسول الله ﷺ فتنطلق به حيث شاءت في حاجتها. وكان يركب الحمار، ويجلس على الأرض مع أصحابه حتى لا يميزه الغريب بمجلس مرتفع، ويشارك بيديه في حمل اللبن لبناء المسجد وحفر الخندق حتى يغبرّ صدره الشريف.",
+          "وتبرز أعظم صورتين لتواضعه في مشهدين: الأول خاص حين دخل عليه عمر بن الخطاب رضي الله عنه (صحيح البخاري 4913؛ صحيح مسلم 1479) فرآه مضطجعاً على حصير قد أثّر في جنبه الشريف، فبكى عمر وذكر ما عليه كسرى وقيصر، فقال ﷺ: أما ترضى أن تكون لهم الدنيا ولنا الآخرة؟ والثاني عام يوم فتح مكة (8 هـ) حين دخلها منتصراً وهو مطأطئ رأسه تواضعاً لله حتى كادت لحيته تمسّ رحله."
+        ],
+        "hi": [
+          "अपने घर के भीतर पैग़म्बर ﷺ ने आध्यात्मिक महानता और दैनिक सेवा के बीच की हर दीवार मिटा दी थी। जब हज़रत आयशा (रज़ि.) से पूछा गया कि पैग़म्बर ﷺ घर में क्या करते थे, तो सहीह अल-बुख़ारी (676) में उनका उत्तर दर्ज है: 'वे अपने परिवार की सेवा में लगे रहते थे, और जब नमाज़ का समय होता तो नमाज़ के लिए निकल जाते।' अश-शमाइल अल-मुहम्मदिय्याह और मुसनद अहमद के विवरणों के अनुसार वे अपने कपड़े स्वयं सीते, चप्पल स्वयं ठीक करते और बकरी का दूध स्वयं निकालते थे।",
+          "सार्वजनिक जीवन में उनकी सहज उपलब्धता सबको चकित कर देती थी। सहीह अल-बुख़ारी (6072) में अनस (रज़ि.) बताते हैं कि मदीना की कोई सामान्य सेविका भी उनका हाथ पकड़कर अपनी ज़रूरत पूरी कराने के लिए शहर में जहाँ चाहती ले जाती। वे साधारण गधे की सवारी करते, साथियों के बीच ज़मीन पर ऐसे बैठते कि नवागंतुक उन्हें किसी ऊँचे आसन से अलग न पहचान पाता, मस्जिद के निर्माण में ईंटें ढोते और ख़ंदक़ की खुदाई में धूल से सन जाते थे।",
+          "उनकी विनम्रता के दो सबसे प्रसिद्ध दृश्य निजी कक्ष और मक्का विजय (8 हिजरी) के अवसर पर दिखाई देते हैं। निजी रूप से जब उमर बिन ख़त्ताब (रज़ि.) ने उनके कक्ष में प्रवेश किया (सहीह अल-बुख़ारी 4913; सहीह मुस्लिम 1479) तो खजूर की चटाई के निशान उनकी पसलियों पर देखकर रो पड़े और कैसर व किसरा के महलों की तुलना की, जिस पर पैग़म्बर ﷺ ने शांत भाव से कहा: 'क्या तुम इस बात से प्रसन्न नहीं कि उनके लिए यह दुनिया है और हमारे लिए आख़िरत?' और सार्वजनिक रूप से मक्का विजय के दिन दस हज़ार की सेना के साथ प्रवेश करते हुए उन्होंने ईश्वर के प्रति कृतज्ञता में अपना सिर इतना झुका रखा था कि उनकी दाढ़ी लगभग काठी को छूने लगी थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 676 (Serving his family at home), Hadith 6072 (Accessible to any servant-girl in Madinah), and Hadith 4913 (Palm mat marks and Umar's conversation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:676"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1479 (The Prophet's simple chamber and conversation with Umar ibn al-Khattab)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1479"
+        },
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's humility (Tawadu'), bedding, clothing, and daily meals",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. People Involved and Witnesses to Prophetic Simplicity",
+        "ur": "4. متعلقہ شخصیات اور نبوی سادگی کے چشم دید گواہ",
+        "ar": "4. الشخصيات المرتبطة والشهود على بساطته وتواضعه ﷺ",
+        "hi": "4. प्रमुख व्यक्तित्व और पैग़म्बरी सादगी के प्रत्यक्ष साक्षी"
+      },
+      "paragraphs": {
+        "en": [
+          "The most intimate testimonies come from members of the Prophet's ﷺ own household. Aishah bint Abi Bakr (RA) reported in Sahih al-Bukhari (6459 and 6454) that the household of Muhammad ﷺ never ate their fill of wheat bread for three consecutive days from the time he arrived in Madinah until he passed away, and that months would pass without a cooking fire being lit in his apartments, subsisting largely on dates and water (al-aswadan). Hafsah bint Umar (RA) similarly narrated in Ash-Shama'il al-Muhammadiyyah that his bed was merely a folded woolen cloak.",
+          "Outside the household, Umar ibn al-Khattab (RA) bore direct witness to the stark contrast between imperial courts and the Prophet's ﷺ modest room. Anas ibn Malik (RA)—who served him daily for ten years—testified that the Prophet ﷺ never ate at a raised aristocratic table (khiwan) nor from fine white sifted flour (Sahih al-Bukhari 5415), and that whenever he met children in the street, he greeted them warmly first. Even trembling strangers who approached him expecting a terrifying monarch were immediately put at ease—classic Hadith literature records him comforting a nervous visitor by reassuring him: 'Take it easy, for I am not a king; I am only the son of a woman of Quraysh who used to eat dried meat (qadid).'"
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی سادگی کی سب سے قریبی گواہیاں خود اہلِ بیت سے مروی ہیں۔ حضرت عائشہ صدیقہ رضی اللہ عنہا صحیح البخاری (6459 اور 6454) میں بیان فرماتی ہیں کہ مدینہ آمد سے وصال تک آلِ محمد ﷺ نے کبھی مسلسل تین دن گیہوں کی روٹی پیٹ بھر کر نہ کھائی، اور بعض اوقات دو دو ماہ گزر جاتے کہ حجروں میں چولہا نہ جلتا اور گزر اوقات صرف کھجور اور پانی (الاسودان) پر ہوتا۔ حضرت حفصہ رضی اللہ عنہا الشمائل المحمدیہ میں بیان کرتی ہیں کہ آپ کا بستر محض ایک تہہ کیا ہوا موٹا کپڑا ہوتا تھا۔",
+          "اہلِ بیت کے علاوہ حضرت عمر بن خطاب رضی اللہ عنہ آپ کے سادہ حجرے کے چشم دید گواہ بنے۔ دس برس تک خدمت کرنے والے حضرت انس بن مالک رضی اللہ عنہ (صحیح البخاری 5415) گواہی دیتے ہیں کہ آپ نے کبھی شاہانہ میز (خوان) پر یا چھنے ہوئے میدے کی روٹی نہ کھائی اور راستے میں بچوں کو خود پہل کر کے سلام فرمایا کرتے تھے۔ جب ایک نووارد شخص آپ کی ہیبت سے کانپنے لگا تو سنن ابن ماجہ کی معروف روایت میں آپ نے اسے تسلی دی: 'اطمینان رکھو، میں کوئی بادشاہ نہیں، میں تو قریش کی ایک ایسی خاتون کا بیٹا ہوں جو خشک گوشت (قدید) کھایا کرتی تھیں۔'"
+        ],
+        "ar": [
+          "تأتي أدق الشهادات من داخل بيته ﷺ؛ فقد روت عائشة رضي الله عنها في صحيح البخاري (6459 و6454) أن آل محمد ﷺ ما شبعوا من خبز بُرّ ثلاثة أيام متوالية منذ قدم المدينة حتى قُبض، وكان يمرّ الشهر والشهران لا يُوقد في أبياته نار، وإنما طعامهم الأسودان: التمر والماء. كما روت حفصة رضي الله عنها في الشمائل المحمدية أن فراشه كان مسحاً يُثنى ثنيتين.",
+          "ومن خارج البيت شهد عمر بن الخطاب رضي الله عنه بساطة غرفته، وشهد أنس بن مالك رضي الله عنه (صحيح البخاري 5415) أنه لم يأكل على خِوان قط ولا أكل خبزاً مرققاً، وكان يمر على الصبيان فيسلم عليهم. ولما أُرعد رجل من هيبته طمأنه بقوله المأثور في السنن: هوّن عليك فإني لست بملك، إنما أنا ابن امرأة من قريش كانت تأكل القديد."
+        ],
+        "hi": [
+          "सबसे निकटतम गवाहियाँ स्वयं पैग़म्बर ﷺ के परिवार से मिलती हैं। हज़रत आयशा (रज़ि.) ने सहीह अल-बुख़ारी (6459 और 6454) में बताया कि मदीना आने से लेकर देहांत तक मुहम्मद ﷺ के परिवार ने कभी लगातार तीन दिन तक गेहूँ की रोटी भरपेट नहीं खाई, और कई बार महीनों उनके घरों में चूल्हा नहीं जलता था तथा वे केवल खजूर और पानी पर गुज़ारा करते थे। हज़रत हफ़्सा (रज़ि.) ने अश-शमाइल अल-मुहम्मदिय्याह में बताया कि उनका बिस्तर केवल एक मुड़ा हुआ मोटा कपड़ा था।",
+          "परिवार से बाहर उमर (रज़ि.) उनके साधारण कक्ष के प्रत्यक्ष साक्षी थे। दस वर्ष तक सेवा करने वाले अनस बिन मालिक (रज़ि.) (सहीह अल-बुख़ारी 5415) ने गवाही दी कि उन्होंने कभी ऊँची शाही मेज़ (ख़िवान) पर भोजन नहीं किया और मार्ग में मिलने वाले बच्चों को भी स्वयं पहले सलाम करते थे। जब एक नवागंतुक उनसे मिलने पर घबराकर काँपने लगा, तो उन्होंने उसे शांत करते हुए कहा: 'निश्चिंत रहो, मैं कोई राजा नहीं हूँ; मैं तो क़ुरैश की एक ऐसी स्त्री का पुत्र हूँ जो सूखा मांस खाया करती थी।'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6459 & 6454 (Simple household sustenance) and Hadith 5415 (Never eating at an elevated aristocratic table)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6459"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5415 (Book of Food — simplicity of the Prophet's meals narrated by Anas ibn Malik)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5415"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Architecture of Simplicity: The Mud-Brick Chambers and Al-Masjid an-Nabawi",
+        "ur": "5. مقامات اور سادگی کا طرزِ تعمیر: کچے حجرے اور مسجدِ نبوی",
+        "ar": "5. الأماكن وعمارة البساطة: الحجرات الطينية والمسجد النبوي",
+        "hi": "5. स्थान और सादगी की वास्तुकला: मिट्टी के कक्ष और मस्जिद-ए-नबवी"
+      },
+      "paragraphs": {
+        "en": [
+          "The physical architecture surrounding the Prophet ﷺ in Madinah embodied his inward humility. Al-Masjid an-Nabawi was constructed from sun-dried mud bricks, palm trunks as pillars, and palm fronds as a roof—so low that a tall person could almost touch the rafters, and when rain fell, water dripped onto the earthen floor where the Prophet ﷺ prostrated with mud and water touching his forehead (Sahih al-Bukhari 813). Adjacent to the mosque stood the modest apartments (hujurat) of his wives, small rooms built of unbaked clay and palm branches with woven haircloth curtains.",
+          "Even when delegations arrived from Yemen, Najran, Oman, Bahrain, and northern Arabia in the Year of Delegations (9 AH), they met the leader of Arabia not in a marble citadel, but sitting calmly beside a palm pillar in that open courtyard. Visitors immediately recognized that his authority came from spiritual truth and moral character rather than architectural intimidation."
+        ],
+        "ur": [
+          "مدینہ میں نبی کریم ﷺ کے گرد موجود تعمیرات آپ کی باطنی عاجزی کا جیتا جاگتا آئینہ تھیں۔ مسجدِ نبوی کچی اینٹوں، کھجور کے تنوں کے ستونوں اور کھجور کی شاخوں کی چھت سے تعمیر کی گئی تھی۔ بارش کے وقت پانی کچے فرش پر ٹپکتا اور صحیح البخاری (813) کے مطابق آپ کی پیشانی اور ناک مبارک پر کیچڑ اور پانی کے نشان لگ جاتے۔ مسجد سے متصل ازواجِ مطہرات کے مختصر کچے حجرے تھے جن کے دروازوں پر بالوں کے بنے سادہ پردے لٹکے ہوتے تھے۔",
+          "یہاں تک کہ عام الوفود (9 ہجری) میں جب یمن، نجران، عمان، بحرین اور شمالی عرب سے بڑے بڑے وفود مدینہ آئے تو ان کی ملاقات جزیرۂ عرب کے قائد سے کسی سنگِ مرمر کے محل میں نہیں بلکہ اسی سادہ صحن میں کھجور کے ستون کے پاس ہوئی۔ آنے والے فوراً جان لیتے تھے کہ آپ کی عظمت شاہی رعب سے نہیں بلکہ سچائی اور کردار کی بلندی سے ہے۔"
+        ],
+        "ar": [
+          "جسّدت عمارة المدينة حول النبي ﷺ تواضعه الداخلي بأوضح صورة. فقد بُني المسجد النبوي من اللَّبِن وجذوع النخل وجريده، حتى كان المطر ينزل على أرضه الترابية فيسجد النبي ﷺ في الماء والطين (صحيح البخاري 813). وإلى جوار المسجد قامت حجرات أمهات المؤمنين الصغيرة المبنية من الطين وجريد النخل.",
+          "وحتى في عام الوفود (9 هـ) حين قدمت الوفود من اليمن ونجران وعُمان والبحرين، لم يستقبلهم في قصر مشيد بل في فناء المسجد البسيط، فأدرك الزائرون فوراً أن هيبته نابعة من صدق الرسالة ونبل الأخلاق لا من فخامة القصور."
+        ],
+        "hi": [
+          "मदीना में पैग़म्बर ﷺ के चारों ओर की वास्तुकला उनकी आंतरिक विनम्रता का जीवंत प्रतिबिंब थी। मस्जिद-ए-नबवी कच्ची ईंटों, खजूर के तनों के खंभों और खजूर की पत्तियों की छत से बनी थी; वर्षा होने पर पानी कच्चे फ़र्श पर टपकता और सहीह अल-बुख़ारी (813) के अनुसार सज्दे में उनके माथे पर मिट्टी और पानी के निशान लग जाते थे। मस्जिद से सटे हुए उनकी पत्नियों के छोटे मिट्टी के कक्ष (हुजरात) थे।",
+          "यहाँ तक कि प्रतिनिधिमंडलों के वर्ष (9 हिजरी) में जब यमन, नजरान, ओमान और बहरीन से दूत आए, तो अरब के प्रमुख से उनकी भेंट किसी संगमरमर के महल में नहीं बल्कि उसी खुले आँगन में खजूर के स्तंभ के पास हुई, जिससे वे तुरंत समझ गए कि उनका प्रभाव राजसी दबदबे से नहीं बल्कि नैतिक ऊँचाई से है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 813 (Prostrating in mud and water on the earthen floor of al-Masjid an-Nabawi)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:813"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Walking Gently on Earth and Rejecting Arrogance",
+        "ur": "6. قرآنی دلائل: زمین پر عاجزی سے چلنا اور تکبر کی نفی",
+        "ar": "6. الأدلة القرآنية: المشي هوناً على الأرض وذم الكبر",
+        "hi": "6. क़ुरआनी प्रमाण: पृथ्वी पर विनम्रता से चलना और अहंकार का निषेध"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran presents humility as the hallmark of the servants of the Most Merciful (Ibad ar-Rahman). Surah al-Furqan (25:63) opens their portrait with the words: 'And the servants of the Most Merciful are those who walk upon the earth easily and humbly (hawna), and when the ignorant address them harshly, they say words of peace.' Similarly, Surah ash-Shu'ara (26:215) directly instructs the Prophet ﷺ: 'And lower your wing [in humility and gentleness] to those who follow you of the believers.'",
+          "Conversely, the Quran condemns arrogance (kibr) as the root spiritual disease that destroyed earlier tyrants. Surah Luqman (31:18) teaches: 'And do not turn your cheek in contempt toward people and do not walk through the earth exultantly; indeed, Allah does not like everyone self-deluded and boastful,' echoed by Surah al-Isra (17:37): 'You will never tear the earth apart nor ever reach the mountains in height.' And Surah al-Qasas (28:83) promises the eternal abode of the Hereafter to 'those who do not desire exaltedness upon the earth or corruption.'"
+        ],
+        "ur": [
+          "قرآنِ مجید تواضع کو 'عباد الرحمن' یعنی رحمان کے خاص بندوں کی پہلی شناخت قرار دیتا ہے۔ سورۃ الفرقان (25:63) میں فرمایا گیا: 'اور رحمان کے بندے وہ ہیں جو زمین پر عاجزی و وقار (ہوناً) کے ساتھ چلتے ہیں اور جب جاہل ان سے الجھتے ہیں تو سلامتی کی بات کہہ دیتے ہیں۔' اسی طرح سورۃ الشعراء (26:215) میں نبی کریم ﷺ کو براہِ راست خطاب فرمایا گیا: 'اور جو مومن آپ کی پیروی کریں ان کے لیے اپنے بازوئے شفقت و تواضع جھکا دیجیے۔'",
+          "اس کے برعکس قرآن تکبر کو بنیادی روحانی مرض قرار دیتا ہے۔ سورۃ لقمان (31:18) میں نصیحت ہے: 'اور لوگوں سے تکبر کے ساتھ اپنا رخ نہ پھیر اور زمین پر اتراتا ہوا نہ چل، بے شک اللہ کسی اترانے والے اور فخر کرنے والے کو پسند نہیں کرتا'، اور سورۃ القصص (28:83) آخرت کا گھر ان لوگوں کے لیے مخصوص قرار دیتی ہے جو زمین میں بڑائی اور فساد نہیں چاہتے۔"
+        ],
+        "ar": [
+          "يفتتح القرآن الكريم وصف عباد الرحمن بخُلُق التواضع في سورة الفرقان (25:63): وعباد الرحمن الذين يمشون على الأرض هوناً وإذا خاطبهم الجاهلون قالوا سلاماً. ويوجه الأمر المباشر للنبي ﷺ في سورة الشعراء (26:215): واخفض جناحك لمن اتبعك من المؤمنين.",
+          "وفي المقابل يذم القرآن الكبر بوصفه آفة القلوب، كما في سورة لقمان (31:18): ولا تصعّر خدك للناس ولا تمشِ في الأرض مرحاً إن الله لا يحب كل مختال فخور، ويقرر في سورة القصص (28:83) أن الدار الآخرة للذين لا يريدون علواً في الأرض ولا فساداً."
+        ],
+        "hi": [
+          "क़ुरआन मजीद विनम्रता को 'इबादुर-रहमान' (परम दयालु के सच्चे सेवकों) की पहली पहचान बताता है। सूरह अल-फ़ुरक़ान (25:63) में कहा गया है: 'और रहमान के बंदे वे हैं जो धरती पर विनम्रता और शांति से चलते हैं, और जब अज्ञानी उनसे उलझते हैं तो वे शांति की बात कहते हैं।' इसी तरह सूरह अश-शुअरा (26:215) में पैग़म्बर ﷺ को आदेश है कि वे अपने अनुयायी विश्वासियों के लिए विनम्रता का आंचल झुकाए रखें।",
+          "इसके विपरीत, क़ुरआन अहंकार (किब्र) की कठोर निंदा करता है। सूरह लुक़मान (31:18) में शिक्षा है कि लोगों से घमंड में मुँह न फेरो और धरती पर इतराकर न चलो, क्योंकि अल्लाह किसी अहंकारी और शेखीबाज़ को पसंद नहीं करता, और सूरह अल-क़सस (28:83) आख़िरत का घर उन लोगों के लिए बताती है जो धरती पर बड़प्पन और फ़साद नहीं चाहते।"
+        ]
+      },
+      "arabicQuote": "وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا",
+      "quoteTranslation": {
+        "en": "And the servants of the Most Merciful are those who walk upon the earth humbly, and when the ignorant address them harshly, they say words of peace. (Surah al-Furqan 25:63)",
+        "ur": "اور رحمان کے بندے وہ ہیں جو زمین پر عاجزی کے ساتھ چلتے ہیں اور جب جاہل ان سے مخاطب ہوتے ہیں تو سلامتی کی بات کہتے ہیں۔ (سورۃ الفرقان 25:63)",
+        "ar": "سورة الفرقان (25:63): بيان السمة الأولى لعباد الرحمن وهي السكينة والتواضع والترفع عن مجاراة الجهل.",
+        "hi": "और रहमान के बंदे वे हैं जो धरती पर विनम्रता से चलते हैं, और जब अज्ञानी उनसे कटु बात करते हैं तो वे शांति की बात कहते हैं। (सूरह अल-फ़ुरक़ान 25:63)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Furqan 25:63, Surah Luqman 31:18, and Surah al-Qasas 28:83",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/25/63"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Guarding Against Exaggeration and Defining True Arrogance",
+        "ur": "7. مستند احادیث: غلو سے ممانعت، تواضع کی بلندی اور تکبر کی حقیقت",
+        "ar": "7. الأدلة من الحديث الصحيح: النهي عن الإطراء ورفع المتواضعين وتعريف الكبر",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: अतिशयोक्ति से बचाव और अहंकार की सही परिभाषा"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet ﷺ fiercely guarded against personality cult and religious exaggeration around his own person. In Sahih al-Bukhari (3445), Umar ibn al-Khattab (RA) reports his unambiguous command: 'Do not exaggerate in praising me (la tutruni) as the Christians exaggerated in praising the son of Maryam; indeed, I am only a servant (abd), so say: the servant of Allah and His Messenger (Abdullahi wa Rasuluhu).' Even his companions knew he disliked people rising in courtly ceremony for him as monarchs demanded.",
+          "Two complementary narrations in Sahih Muslim define the inner spiritual mechanics of humility and arrogance. In Sahih Muslim (2588), Abu Hurayrah (RA) narrates: 'Charity never decreases wealth, Allah only increases a forgiving servant in honor, and no one humbles himself for the sake of Allah except that Allah elevates him.' And in Sahih Muslim (91), Abdullah ibn Mas'ud (RA) relates that when a companion worried whether wearing clean, handsome clothes or good sandals counted as arrogance, the Prophet ﷺ clarified: 'Indeed, Allah is Beautiful and loves beauty. Arrogance (al-kibr) is rejecting the truth (batar al-haqq) and looking down on people (ghamt an-nas).'"
+        ],
+        "ur": [
+          "نبی کریم ﷺ نے اپنی ذات کے گرد شخصیت پرستی اور غلو کا راستہ پوری شدت سے بند فرمایا۔ صحیح البخاری (3445) میں حضرت عمر بن خطاب رضی اللہ عنہ روایت کرتے ہیں کہ آپ ﷺ نے فرمایا: 'میری تعریف میں اس طرح غلو نہ کرو (لا تطرونی) جیسے نصاریٰ نے ابنِ مریم کی تعریف میں غلو کیا؛ میں تو محض اللہ کا بندہ ہوں، پس مجھے اللہ کا بندہ اور اس کا رسول (عبداللہ ورسولہ) کہا کرو۔' صحابہ جانتے تھے کہ آپ بادشاہوں کی طرح تعظیمی کھڑے ہونے کو ناپسند فرماتے تھے۔",
+          "صحیح مسلم کی دو جامع روایات تواضع اور تکبر کی باطنی حقیقت واضح کرتی ہیں۔ صحیح مسلم (2588) میں حضرت ابوہریرہ رضی اللہ عنہ بیان کرتے ہیں: 'صدقہ مال کو کم نہیں کرتا، معاف کرنے سے اللہ بندے کی عزت بڑھاتا ہے، اور جو شخص اللہ کی خاطر تواضع اختیار کرتا ہے اللہ اسے بلندی عطا فرماتا ہے۔' اور صحیح مسلم (91) میں جب ایک صحابی نے اچھے کپڑے اور عمدہ جوتے پہننے کے بارے میں سوال کیا تو آپ نے واضح فرمایا: 'بے شک اللہ جمیل ہے اور جمال کو پسند فرماتا ہے؛ تکبر تو حق کا انکار کرنا (بطر الحق) اور لوگوں کو حقیر سمجھنا (غمط الناس) ہے۔'"
+        ],
+        "ar": [
+          "سدّ النبي ﷺ كل باب للغلو في شخصه الكريم. ففي صحيح البخاري (3445) عن عمر بن الخطاب رضي الله عنه أنه ﷺ قال: لا تُطروني كما أطرت النصارى ابن مريم، فإنما أنا عبده فقولوا عبد الله ورسوله. كما كره أن يقوم له الناس قيام التعظيم الملوكي.",
+          "وتحدد روايتان في صحيح مسلم حقيقة التواضع والكبر بدقة بالغة؛ ففي صحيح مسلم (2588): وما تواضع أحد لله إلا رفعه الله. وفي صحيح مسلم (91) حين سأله رجل عن حب الثوب الحسن والنعل الحسن، صحح المفهوم بقوله: إن الله جميل يحب الجمال، الكبر بطر الحق وغمط الناس—أي رد الحق واحتقار الناس."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ ने अपने व्यक्तित्व के इर्द-गिर्द अतिशयोक्ति और व्यक्ति-पूजा के हर द्वार को बंद किया। सहीह अल-बुख़ारी (3445) में उमर बिन ख़त्ताब (रज़ि.) से वर्णित है कि उन्होंने स्पष्ट आदेश दिया: 'मेरी प्रशंसा में वैसे अतिशयोक्ति मत करो जैसे ईसाइयों ने मरियम के पुत्र के विषय में की; मैं तो केवल अल्लाह का सेवक हूँ, अतः मुझे अल्लाह का सेवक और उसका रसूल कहो।'",
+          "सहीह मुस्लिम की दो प्रमुख हदीसें विनम्रता और अहंकार के आंतरिक अर्थ को स्पष्ट करती हैं। सहीह मुस्लिम (2588) के अनुसार: 'जो कोई अल्लाह के लिए विनम्रता अपनाता है, अल्लाह उसे ऊँचाई प्रदान करता है।' और सहीह मुस्लिम (91) में जब एक साथी ने पूछा कि क्या स्वच्छ व सुंदर वस्त्र पहनना अहंकार है, तो पैग़म्बर ﷺ ने स्पष्ट किया: 'अल्लाह सुंदर है और सुंदरता को पसंद करता है; अहंकार तो सत्य को ठुकराना (बतरुल-हक़) और लोगों को तुच्छ समझना (ग़म्तुन-नास) है।'"
+        ]
+      },
+      "arabicQuote": "لَا تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ، فَإِنَّمَا أَنَا عَبْدُهُ، فَقُولُوا: عَبْدُ اللَّهِ وَرَسُولُهُ",
+      "quoteTranslation": {
+        "en": "Do not exaggerate in praising me as the Christians praised the son of Maryam; I am only His servant, so say: the servant of Allah and His Messenger. (Sahih al-Bukhari 3445)",
+        "ur": "میری تعریف میں حد سے نہ بڑھو جیسے نصاریٰ نے ابنِ مریم کے بارے میں غلو کیا، میں تو محض اللہ کا بندہ ہوں، پس کہو: اللہ کا بندہ اور اس کا رسول۔ (صحیح البخاری 3445)",
+        "ar": "صحيح البخاري (3445) عن عمر بن الخطاب رضي الله عنه في النهي عن الغلو وتقرير مقام العبودية.",
+        "hi": "मेरी प्रशंसा में अतिशयोक्ति मत करो जैसे ईसाइयों ने मरियम के पुत्र के विषय में की; मैं केवल उसका सेवक हूँ, इसलिए कहो: अल्लाह का सेवक और उसका रसूल। (सहीह अल-बुख़ारी 3445)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3445 (Command against exaggerated praise; affirming servanthood)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3445"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2588 (Allah elevates the humble) and Hadith 91 (True definition of arrogance vs. clean appearance)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:91"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Dignified Simplicity Versus Self-Abasement or Neglect",
+        "ur": "8. علمی تشریحات: باوقار تواضع بمقابلہ کمتری یا بے اعتنائی",
+        "ar": "8. الشروح العلمية: الفرق بين التواضع الكريم وبين الذلة أو إهمال المظهر",
+        "hi": "8. विद्वानों की व्याख्या: गरिमामय विनम्रता बनाम हीनभावना या लापरवाही"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical commentators such as Imam Ibn al-Qayyim (in Zad al-Ma'ad) and Imam an-Nawawi highlight the extraordinary balance of prophetic humility. The Prophet's ﷺ simplicity never meant disheveled neglect, uncleanliness, or self-pity. Ash-Shama'il al-Muhammadiyyah documents that he loved pleasant fragrance, kept his beard and hair neatly groomed, used the siwak regularly, washed thoroughly before gatherings, and wore a fine Yemeni cloak (burdah) when receiving foreign delegations or leading Friday and Eid prayers.",
+          "Similarly, scholars explain that prophetic Zuhd (detachment from worldliness) is primarily a state of the heart rather than forced destitution: keeping worldly possessions in one's hand without letting them enslave one's heart. True Tawadu' preserves human dignity while dissolving ego—remaining completely willing to accept the truth even from a child or a subordinate, and never viewing oneself as intrinsically superior to any other human being."
+        ],
+        "ur": [
+          "امام ابن القیم (زاد المعاد) اور امام نووی جیسے محققین نبوی تواضع کے حیرت انگیز توازن کو واضح کرتے ہیں۔ آپ کی سادگی کا مطلب ہرگز پراگندہ حالی، گندگی یا احساسِ کمتری نہ تھا۔ الشمائل المحمدیہ میں ثابت ہے کہ آپ کو خوشبو بے حد محبوب تھی، بالوں اور داڑھی کو سلیقے سے رکھتے، مسواک کا اہتمام فرماتے، اور جمعہ، عیدین اور وفود سے ملاقات کے وقت عمدہ یمنی چادر (حبرہ) زیب تن فرماتے تھے۔",
+          "اسی طرح علما بتاتے ہیں کہ نبوی زہد بنیادی طور پر دل کی کیفیت ہے، یعنی دنیا ہاتھ میں ہو مگر دل میں گھر نہ کرے۔ حقیقی تواضع انسانی وقار کو قائم رکھتے ہوئے انا کو مٹا دیتی ہے: خواہ کوئی چھوٹا یا ماتحت حق بات کہے اسے کشادہ دلی سے قبول کر لینا اور کسی انسان کو اپنے سے کمتر نہ سمجھنا۔"
+        ],
+        "ar": [
+          "يبرز ابن القيم في زاد المعاد والإمام النووي التوازن الدقيق في التواضع النبوي؛ فلم تكن بساطته إهمالاً للنظافة ولا رثاثة متكلفة. وتثبت الشمائل المحمدية أنه كان يحب الطيب، ويتسوك، ويكرم شعره، ويلبس الحُلة الحسنة للجمعة والعيدين واستقبال الوفود.",
+          "كما يوضح العلماء أن الزهد الحقيقي خلوّ القلب من التعلق بالدنيا لا مجرد خلو اليد منها، وأن التواضع الكريم يصون عزة المسلم ويُذهب الكبر، فيُذعن صاحبه للحق ممن جاء به ولا يرى لنفسه فضلاً ذاتياً يحتقر به غيره."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम (ज़ाद अल-मआद) और इमाम नववी पैग़म्बरी विनम्रता के अद्भुत संतुलन को रेखांकित करते हैं। पैग़म्बर ﷺ की सादगी का अर्थ कभी अस्वच्छता या लापरवाही नहीं था। अश-शमाइल अल-मुहम्मदिय्याह प्रमाणित करती है कि उन्हें सुगंध प्रिय थी, वे मिस्वाक और स्वच्छता का ध्यान रखते थे, तथा जुमा, ईद व विदेशी प्रतिनिधिमंडलों के स्वागत के समय स्वच्छ यमनी चादर पहनते थे।",
+          "विद्वान स्पष्ट करते हैं कि सच्चा ज़ुहद (वैराग्य) हृदय की अवस्था है—संसार के संसाधन हाथ में हों, पर वे हृदय पर अधिकार न जमा सकें। सच्ची विनम्रता मानव गरिमा की रक्षा करते हुए अहंकार मिटाती है: किसी भी व्यक्ति से सत्य स्वीकार करने को तैयार रहना और स्वयं को दूसरों से श्रेष्ठ न समझना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Chapters on the Prophet's dress, grooming, detachment, and dignified humility",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's clothing, fragrance, cleanliness, and humility",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Authenticated Collections",
+        "ur": "9. متعلقہ تاریخی مآخذ اور مستند ذخائر",
+        "ar": "9. المصادر التاريخية والمجموعات الحديثية المعتمدة",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और प्रामाणिक संकलन"
+      },
+      "paragraphs": {
+        "en": [
+          "The factual foundation of this chapter rests on Tier-1 narrations in Sahih al-Bukhari (Hadiths 676, 813, 3445, 4913, 5415, 6072, 6454, 6459) and Sahih Muslim (Hadiths 91, 1479, 2588), narrated by direct eyewitnesses inside and outside the Prophet's ﷺ household—Aishah (RA), Umar ibn al-Khattab (RA), Anas ibn Malik (RA), Abdullah ibn Mas'ud (RA), and Abu Hurayrah (RA).",
+          "At Tier 2, Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah serves as the premier dedicated monograph on the Prophet's ﷺ physical habits, simple food, sandals, bedding, and unpretentious seating, while Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, Sirat Ibn Hisham, and Ar-Raheeq Al-Makhtum situate these qualities across the construction of the mosque, the Battle of the Trench, and the Conquest of Makkah."
+        ],
+        "ur": [
+          "اس باب کی علمی بنیاد صحیح البخاری (احادیث 676، 813، 3445، 4913، 5415، 6072، 6454، 6459) اور صحیح مسلم (احادیث 91، 1479، 2588) کی درجہ اوّل روایات پر استوار ہے جن کے راوی حضرت عائشہ، حضرت عمر، حضرت انس، حضرت عبداللہ بن مسعود اور حضرت ابوہریرہ رضی اللہ عنہم جیسے چشم دید گواہ ہیں۔",
+          "درجہ دوم میں امام ترمذی کی الشمائل المحمدیہ آپ کے لباس، خوراک، نعلین، بستر اور تواضع پر بنیادی کتاب کی حیثیت رکھتی ہے، جبکہ زاد المعاد، البدایہ والنہایہ، سیرت ابن ہشام اور الرحیق المختوم ان صفات کو تعمیرِ مسجد، خندق اور فتحِ مکہ کے تاریخی تناظر میں بیان کرتی ہیں۔"
+        ],
+        "ar": [
+          "تستند مادة هذا الفصل إلى نصوص الدرجة الأولى في صحيح البخاري (676، 813، 3445، 4913، 5415، 6072، 6454، 6459) وصحيح مسلم (91، 1479، 2588) عن شهود مباشرين كعائشة وعمر وأنس وابن مسعود وأبي هريرة رضي الله عنهم.",
+          "وتأتي الشمائل المحمدية للترمذي كمرجع متخصص رائد في لباسه وطعامه وفراشه وتواضعه، إلى جانب زاد المعاد والبداية والنهاية وسيرة ابن هشام والرحيق المختوم."
+        ],
+        "hi": [
+          "इस अध्याय का तथ्यात्मक आधार सहीह अल-बुख़ारी (हदीस 676, 813, 3445, 4913, 5415, 6072, 6454, 6459) और सहीह मुस्लिम (हदीस 91, 1479, 2588) के प्रथम-श्रेणी प्रमाणों पर टिका है, जिन्हें आयशा, उमर, अनस, इब्न मसऊद और अबू हुरैरा (रज़ि.) जैसे प्रत्यक्षदर्शियों ने वर्णित किया है।",
+          "द्वितीय श्रेणी में इमाम तिर्मिज़ी की अश-शमाइल अल-मुहम्मदिय्याह उनके वस्त्र, भोजन, बिस्तर और विनम्र आचरण का प्रमुख ग्रंथ है, जबकि ज़ाद अल-मआद, अल-बिदाया वल-निहाया, सीरत इब्न हिशाम और अर-रहीक़ अल-मख़्तूम इन्हें ऐतिहासिक क्रम में प्रस्तुत करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Chapters on the Prophet's simplicity, asceticism, and humble entry into Makkah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Nuances: Voluntary Simplicity Versus Involuntary Poverty",
+        "ur": "10. تاریخی باریکیاں: اختیاری زہد بمقابلہ مجبوری کا فقر",
+        "ar": "10. الفروق التاريخية: الزهد الاختياري في مقابل الفقر الاضطراري",
+        "hi": "10. ऐतिहासिक सूक्ष्मताएँ: स्वैच्छिक सादगी बनाम विवश निर्धनता"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars discuss an important historical nuance regarding the Prophet's ﷺ modest living standards in Madinah: did his household go hungry solely because resources were scarce, or out of voluntary generosity and detachment? Examining the full chronological record resolves the question clearly. During the early Madinan years before the opening of Khaybar (7 AH), economic scarcity was genuine across the young community. Yet even after Khaybar, Fadak, and the tributes of later years placed abundant resources at his disposal, the Prophet ﷺ immediately distributed wealth to the needy, travelers, and newly reconciled tribes—choosing to keep his own living quarters austere until the day he died, when his iron armor was still pawned with a Jewish neighbor for thirty sa' of barley for his family (Sahih al-Bukhari 2916).",
+          "Scholars also clarify that the Sunnah does not require every Muslim to live in bare-floor austerity; wealthy companions like Abu Bakr (RA), Uthman ibn Affan (RA), and Abd al-Rahman ibn Awf (RA) earned lawfully and financed the entire community while remaining humble in heart. The Prophet's ﷺ own choice represents the spiritual summit of detachment, while lawful enjoyment free of waste (israf) and arrogance remains fully permissible."
+        ],
+        "ur": [
+          "محققین ایک اہم تاریخی نکتے پر روشنی ڈالتے ہیں کہ مدینہ میں نبی کریم ﷺ کے گھرانے کی سادگی اور فاقہ کشی صرف وسائل کی کمی کے باعث تھی یا اختیاری زہد اور سخاوت کا نتیجہ؟ مکمل تاریخی تسلسل اس کا واضح جواب دیتا ہے: ابتدائی مدنی سالوں (فتح خیبر 7 ہجری سے قبل) میں واقعی معاشی تنگی تھی، مگر خیبر اور بعد کی فتوحات کے بعد جب وافر وسائل میسر آ گئے تب بھی آپ سب کچھ ناداروں اور حاجت مندوں میں تقسیم فرما دیتے اور خود سادگی ہی اختیار فرماتے رہے، حتیٰ کہ وصال کے وقت آپ کی زرہ ایک یہودی کے پاس تیس صاع جو کے عوض رہن رکھی تھی (صحیح البخاری 2916)۔",
+          "علما یہ بھی واضح کرتے ہیں کہ اسلام ہر مسلمان کو تنگ دستی پر مجبور نہیں کرتا؛ حضرت ابوبکر، حضرت عثمان اور حضرت عبدالرحمن بن عوف رضی اللہ عنہم جیسے صحابہ نے حلال دولت کما کر امت کی خدمت کی اور دل میں تواضع قائم رکھی۔ نبی کریم ﷺ کا طرزِ حیات اختیاری زہد کی معراج ہے، جبکہ اسراف اور تکبر سے پاک حلال نعمتوں کا شکر کے ساتھ استعمال شریعت میں مکمل جائز ہے۔"
+        ],
+        "ar": [
+          "يناقش العلماء مسألة دقيقة حول بساطة عيشه ﷺ في المدينة: هل كانت بسبب ضيق الموارد أم زُهداً اختيارياً؟ ويظهر من التسلسل التاريخي أن السنوات الأولى شهدت ضيقاً فعلياً، غير أنه بعد فتح خيبر (7 هـ) وتوافر الأموال آثر ﷺ توزيعها على الفقراء والمحتاجين وبقي على بساطته اختياراً حتى توفي ودرعه مرهونة عند يهودي في ثلاثين صاعاً من شعير لأهله (صحيح البخاري 2916).",
+          "ويوضح الفقهاء أن الإسلام لا يحرّم الغنى الحلال؛ فقد كان في كبار الصحابة أغنياء كأبي بكر وعثمان وعبد الرحمن بن عوف رضي الله عنهم مع تواضعهم وإنفاقهم، وإنما كان اختيار النبي ﷺ ذروة الزهد مع إباحة الطيبات بلا إسراف ولا خيلاء."
+        ],
+        "hi": [
+          "विद्वान एक महत्वपूर्ण ऐतिहासिक प्रश्न पर विचार करते हैं कि मदीना में पैग़म्बर ﷺ की सादगी संसाधनों की कमी के कारण थी या स्वैच्छिक त्याग के कारण? ऐतिहासिक क्रम स्पष्ट करता है कि ख़ैबर (7 हिजरी) से पूर्व आरंभिक वर्षों में वास्तविक आर्थिक तंगी थी, किंतु बाद में जब राज्य के पास पर्याप्त संसाधन आ गए तब भी वे सब कुछ ज़रूरतमंदों में बाँट देते और स्वयं सादगी से रहते रहे—यहाँ तक कि देहांत के समय उनका कवच परिवार के लिए तीस साअ जौ के बदले एक यहूदी पड़ोसी के पास गिरवी था (सहीह अल-बुख़ारी 2916)।",
+          "विद्वान यह भी स्पष्ट करते हैं कि इस्लाम वैध समृद्धि को वर्जित नहीं करता; अबू बक्र, उस्मान और अब्दुर-रहमान बिन औफ़ (रज़ि.) जैसे धनी साथियों ने ईमानदारी से धन अर्जित कर समाज की सेवा की और हृदय में विनम्रता बनाए रखी। अपव्यय (इसराफ़) और अहंकार से मुक्त वैध संसाधनों का उपयोग पूरी तरह वैध है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2916 (The Prophet's armor pawned for barley for his household at the time of his passing)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2916"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences and Leadership Legacy",
+        "ur": "11. تاریخی اثرات اور قیادت کی میراث",
+        "ar": "11. الآثار التاريخية وإرث القيادة المتواضعة",
+        "hi": "11. ऐतिहासिक परिणाम और विनम्र नेतृत्व की विरासत"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ radical humility democratized dignity across early Islamic society. Because the Messenger of Allah himself sat on the floor, served his family, carried bricks, and listened to enslaved women and poor Bedouins, aristocratic snobbery lost all religious legitimacy. Ordinary citizens gained direct moral access to leadership without intermediaries or bribes.",
+          "This model directly shaped the Rightly Guided Caliphs (al-Khulafa ar-Rashidun): Abu Bakr (RA) continued milking sheep for neighborhood girls after becoming Caliph; Umar ibn al-Khattab (RA) walked Madinah's streets at night carrying flour sacks on his own back for hungry widows and entered Jerusalem in patched garments; Uthman (RA) slept alone on a mosque mat; and Ali (RA) repaired his own sandals and stood as an equal litigant before a judge. Wherever Islamic leadership flourished morally, it drew directly from the Prophet's ﷺ blueprint of servant-leadership."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی مثالی تواضع نے ابتدائی اسلامی معاشرے میں انسانی وقار کو ہر طبقے کے لیے عام کر دیا۔ جب خود رسولِ اکرم ﷺ زمین پر بیٹھتے، گھریلو کام کرتے، اینٹیں اٹھاتے اور عام باندیوں و غریب اعرابیوں کی بات سنتے تھے تو طبقاتی غرور کا سارا مذہبی جواز ختم ہو گیا۔ عام شہریوں کو بغیر کسی سفارش اور رکاوٹ کے قیادت تک براہِ راست رسائی حاصل ہو گئی۔",
+          "اسی نمونے نے خلفائے راشدین کی تربیت کی: حضرت ابوبکر صدیق رضی اللہ عنہ خلافت کے بعد بھی محلے کی بچیوں کی بکریاں دوہتے رہے؛ حضرت عمر فاروق رضی اللہ عنہ راتوں کو مدینہ کی گلیوں میں بیواؤں کے لیے آٹے کی بوری خود پیٹھ پر اٹھا کر لے جاتے اور بیت المقدس پیوند لگے کپڑوں میں داخل ہوئے؛ حضرت عثمان رضی اللہ عنہ مسجد کی چٹائی پر سوتے؛ اور حضرت علی رضی اللہ عنہ اپنے جوتے خود گانٹھتے اور عدالت میں عام شہری کی طرح پیش ہوتے تھے۔"
+        ],
+        "ar": [
+          "رسّخ تواضع النبي ﷺ قيمة الكرامة الإنسانية والمساواة في المجتمع الإسلامي الأول؛ فحين كان الرسول القائد يجلس على الأرض ويخدم أهله ويحمل اللبن ويستمع للأَمَة والضعيف، فقد التكبر الطبقي كل شرعية، واطمأن عامة الناس إلى قرب القيادة وعدالتها.",
+          "وانعكس هذا المنهج مباشرة على الخلفاء الراشدين: فأبو بكر ظل يحلب للحي أغنامهم بعد الخلافة، وعمر حمل الدقيق على ظهره للفقراء ودخل القدس بثياب بسيطة، وعثمان كان ينام على حصير المسجد، وعلي خصف نعله ووقف خصماً متساوياً أمام القاضي. فنشأ نموذج تاريخي فريد للقيادة الخادمة."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की असाधारण विनम्रता ने आरंभिक इस्लामी समाज में प्रत्येक मनुष्य की गरिमा को समान रूप से प्रतिष्ठित किया। चूँकि स्वयं राज्य-प्रमुख ज़मीन पर बैठते, परिवार की सेवा करते, ईंटें ढोते और साधारण नागरिकों की बात सुनते थे, इसलिए वर्गीय अहंकार की सारी मान्यता समाप्त हो गई और आम लोगों को बिना किसी मध्यस्थ के नेतृत्व तक सीधी पहुँच मिली।",
+          "इसी आदर्श ने ख़ुलफ़ा-ए-राशिदीन को गढ़ा: अबू बक्र (रज़ि.) ख़लीफ़ा बनने के बाद भी पड़ोस की बकरियाँ दुहते रहे; उमर (रज़ि.) रातों को स्वयं पीठ पर आटे की बोरी उठाकर भूखे परिवारों तक पहुँचाते और साधारण वस्त्रों में यरूशलम पहुँचे; उस्मान (रज़ि.) मस्जिद की चटाई पर विश्राम करते; और अली (रज़ि.) अपनी चप्पल स्वयं ठीक करते तथा न्यायाधीश के समक्ष सामान्य नागरिक की तरह प्रस्तुत होते थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Continuity of prophetic simplicity under the Rightly Guided Caliphs",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from Prophetic Humility and Simplicity",
+        "ur": "12. نبوی تواضع و سادگی سے حاصل ہونے والے دائمی اسباق",
+        "ar": "12. الدروس المستفادة من التواضع والبساطة النبوية",
+        "hi": "12. पैग़म्बरी विनम्रता और सादगी से मिलने वाली स्थायी शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, greatness is measured by service, not status symbols. Serving one's own household, greeting children, and helping the vulnerable never diminish leadership; they elevate it in the sight of Allah and humanity. Second, arrogance is an internal sickness—rejecting truth when corrected and looking down on others—not merely wearing nice clothes; one can dress humbly while harboring spiritual pride, or dress cleanly while keeping a deeply humble heart.",
+          "Third, victory and success are the moments when humility matters most. Bowing his head at the Conquest of Makkah taught believers that achievement is a trust from Allah, never fuel for boasting. Fourth, refusing flattery and exaggeration protects both leaders and communities from spiritual corruption."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ حقیقی عظمت کا پیمانہ نمود و نمائش نہیں بلکہ خدمت ہے۔ گھر والوں کا ہاتھ بٹانا، بچوں کو سلام کرنا اور کمزوروں کے کام آنا قیادت کو گھٹاتا نہیں بلکہ اللہ اور مخلوق کی نظر میں بلند کرتا ہے۔ دوسرا سبق یہ ہے کہ تکبر اصل میں دل کی بیماری ہے—حق بات کو ٹھکرانا اور دوسروں کو حقیر جاننا—نہ کہ محض صاف ستھرا لباس پہننا۔",
+          "تیسرا سبق یہ ہے کہ کامیابی اور فتح کے لمحات تواضع کا سب سے بڑا امتحان ہوتے ہیں۔ فتحِ مکہ کے دن سر جھکا کر آپ نے سکھایا کہ کامیابی اللہ کی امانت ہے، فخر و غرور کا بہانہ نہیں۔ چوتھا سبق یہ ہے کہ خوشامد اور غلو سے بچنا قائد اور قوم دونوں کو اخلاقی زوال سے محفوظ رکھتا ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن العظمة الحقيقية تُقاس بالخدمة لا بالمظاهر، فخدمة الأهل وإفشاء السلام على الصغار وقضاء حاجات الضعفاء ترفع قدر القائد عند الله والناس. والدرس الثاني أن الكبر داء قلبي يتمثل في رد الحق واحتقار الخلق، لا في النظافة والجمال المباح.",
+          "والدرس الثالث أن لحظة النصر هي أعظم اختبار للتواضع، كما علمنا ﷺ يوم فتح مكة. والدرس الرابع أن رفض الإطراء والتملق يصون القادة والمجتمعات من الفساد الروحي."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि वास्तविक महानता दिखावे से नहीं, सेवा से मापी जाती है। परिवार की सहायता करना, बच्चों का अभिवादन करना और निर्बलों के काम आना नेतृत्व को घटाता नहीं बल्कि ऊँचा करता है। दूसरी शिक्षा यह है कि अहंकार एक आंतरिक रोग है—सत्य को नकारना और दूसरों को तुच्छ समझना—न कि स्वच्छ और शालीन वस्त्र पहनना।",
+          "तीसरी शिक्षा यह है कि विजय और सफलता के क्षण विनम्रता की सबसे बड़ी परीक्षा होते हैं; मक्का विजय पर झुका सिर सिखाता है कि उपलब्धि ईश्वर की अमानत है, घमंड का कारण नहीं। चौथी शिक्षा यह है कि चापलूसी और अतिशयोक्ति को अस्वीकार करना नेता और समाज दोनों को नैतिक पतन से बचाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2588 (Humility for Allah's sake brings true elevation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2588"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Fighting Consumerism, Ego, and Status Culture",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: دکھاوے، صارفیت اور انا کا علاج",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: مقاومة الاستهلاك والتباهي والأنانية",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: उपभोक्तावाद, अहंकार और दिखावे पर विजय"
+      },
+      "paragraphs": {
+        "en": [
+          "Modern social media and consumer culture constantly pressure Muslims toward status display—debt-funded luxury weddings, branded ostentation, self-promotional posts, and contempt for service workers. Living the Prophet's ﷺ Tawadu' today means treating cleaners, delivery riders, domestic helpers, and junior staff with warm greetings and genuine respect; sharing household chores at home regardless of career rank; and thanking anyone who politely points out our error instead of reacting defensively.",
+          "Practicing prophetic simplicity (Zuhd) also liberates families from financial anxiety: simplifying wedding ceremonies, avoiding wasteful shopping driven by social comparison, keeping possessions tidy and clean without excess, and redirecting saved resources toward charity, education, and community welfare. When a home values gratitude over display, peace enters immediately."
+        ],
+        "ur": [
+          "جدید سوشل میڈیا اور صارفیت کا دور مسلمانوں کو مسلسل دکھاوے کی دوڑ میں دھکیل رہا ہے—قرض لے کر پرتعیش شادیاں، برانڈز کی نمائش، خودستائی اور محنت کش طبقے سے بے رخی۔ آج نبوی تواضع پر عمل کا مطلب ہے کہ صفائی کرنے والے، ڈلیوری ورکرز، گھریلو ملازمین اور ماتحتوں سے خندہ پیشانی اور عزت سے پیش آیا جائے، عہدے سے قطع نظر گھر کے کاموں میں ہاتھ بٹایا جائے، اور کوئی غلطی کی نشاندہی کرے تو دفاعی غصے کے بجائے شکریہ ادا کیا جائے۔",
+          "نبوی سادگی خاندانوں کو مالی دباؤ سے بھی آزاد کرتی ہے: شادیوں کو سادہ بنانا، دوسروں کی دیکھا دیکھی فضول خرچی سے بچنا، صفائی و سلیقے کے ساتھ کفایت شعاری اپنانا اور بچت کو صدقہ، تعلیم اور فلاحِ عامہ پر خرچ کرنا۔ جس گھر میں دکھاوے کے بجائے شکر گزاری ہو وہاں حقیقی سکون اترتا ہے۔"
+        ],
+        "ar": [
+          "تفرض ثقافة الاستهلاك ومنصات التواصل المعاصرة ضغطاً مستمراً نحو التباهي بالكماليات والأعراس المكلفة واحتقار المهن البسيطة. وتطبيق التواضع النبوي اليوم يعني إكرام عمال النظافة والخدم والموظفين المبتدئين بإفشاء السلام والاحترام الصادق، والمشاركة في شؤون البيت مهما علا المنصب، وقبول النصيحة والتصحيح برحابة صدر.",
+          "كما تحرر البساطة النبوية الأسر من أعباء الديون والمقارنات المرهقة عبر تيسير الزواج، وتجنب الإسراف، والاعتناء بالنظافة والذوق دون ترف، وتوجيه الفائض نحو الصدقة والتعليم وخدمة المجتمع."
+        ],
+        "hi": [
+          "आधुनिक सोशल मीडिया और उपभोक्ता संस्कृति निरंतर दिखावे की होड़ बढ़ाती है—कर्ज़ लेकर भव्य विवाह, महँगे ब्रांडों का प्रदर्शन और श्रमजीवियों की उपेक्षा। आज पैग़म्बरी विनम्रता जीने का अर्थ है सफ़ाईकर्मियों, डिलीवरी कर्मियों, घरेलू सहायकों और कनिष्ठ सहकर्मियों से आत्मीय सम्मान से मिलना, अपने पद की परवाह किए बिना घरेलू कार्यों में हाथ बटाना और किसी के द्वारा गलती बताए जाने पर अहंकार के बजाय कृतज्ञता से उसे स्वीकार करना।",
+          "पैग़म्बरी सादगी परिवारों को आर्थिक तनाव से भी मुक्त करती है: विवाह समारोहों को सरल रखना, सामाजिक प्रतिस्पर्धा में फिजूलखर्ची से बचना, स्वच्छता व शालीनता के साथ संयमित जीवन जीना और बचाए गए संसाधनों को शिक्षा व जनकल्याण में लगाना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 676 (Sharing everyday household service regardless of public rank)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:676"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith references in this chapter are verifiable online at Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah. Historical accounts of the mosque's construction, the Year of Delegations, and the Conquest of Makkah are documented in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum. For classical Hadith commentary on the Chapters of Zuhd and Softening of the Hearts (Riqaq), readers may consult Fath al-Bari in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ میں براہِ راست دستیاب ہیں۔ مسجدِ نبوی کی تعمیر، عام الوفود اور فتحِ مکہ کی تاریخی تفصیلات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں دیکھی جا سکتی ہیں۔ کتاب الرقاق اور زہد کی مزید تشریح کے لیے فتح الباری کے مستند مطبوعہ نسخوں سے رجوع کیا جا سکتا ہے۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة في هذا الفصل موثقة ويمكن الرجوع إليها عبر Quran.com وSunnah.com في صحيح البخاري وصحيح مسلم والشمائل المحمدية، كما تتوافر السياقات التاريخية في سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، ولتفصيل شروح كتاب الرقاق والزهد يُرجع إلى فتح الباري في طبعاته المحققة."
+        ],
+        "hi": [
+          "इस अध्याय में प्रयुक्त सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह में सीधे सत्यापित की जा सकती हैं। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में संकलित हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Fath al-Bari bi-Sharh Sahih al-Bukhari",
+          "author": "Hafiz Ibn Hajar al-Asqalani",
+          "referenceDetail": "Commentary on Kitab ar-Riqaq (Heart-Softeners) and the Prophet's simplicity (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Furqan 25:63, Surah ash-Shu'ara 26:215, Surah Luqman 31:18, Surah al-Qasas 28:83",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/25/63"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 676, 813, 2916, 3445, 4913, 5415, 6072, 6454, and 6459 on humility and simplicity",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3445"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 91, 1479, and 2588 on humility, detachment, and true arrogance",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2588"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Chapters on the Prophet's humility, clothing, sandals, bedding, and simple living",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic lifestyle, dress, meals, and balanced detachment",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+      "author": "Abd al-Malik ibn Hisham",
+      "referenceDetail": "Building of al-Masjid an-Nabawi and the humble entry into Makkah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Historical account of the Prophet's asceticism and humble leadership",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Summary of the Prophet's noble humility and simplicity",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

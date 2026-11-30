@@ -1,0 +1,1138 @@
+{
+  "version": 1,
+  "categoryId": "tongue_sins",
+  "entries": [
+    {
+      "id": "lying_kadhib",
+      "arabicName": "الكذب",
+      "urduName": "جھوٹ بولنا",
+      "englishName": "Lying (Falsehood)",
+      "hindiName": "झूठ बोलना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "deception_speech",
+      "subcategoryLabel": { "ur": "دھوکہ دہی اور غلط بیانی", "en": "Deception & False Speech", "ar": "آفات الكذب والبهتان", "hi": "धोखा और असत्य वाणी" },
+      "definition": {
+        "ur": "جان بوجھ کر حقیقت کے خلاف خبر دینا خواہ سنجیدگی میں ہو یا مذاق میں۔",
+        "en": "Deliberately stating what is contrary to reality, whether in seriousness or as a joke.",
+        "ar": "الإخبار بخلاف الواقع عمداً في الجد أو الهزل.",
+        "hi": "जानबूझकर सच्चाई के विपरीत बात कहना, चाहे गंभीरता में हो या मज़ाक़ में।"
+      },
+      "explanation": {
+        "ur": "جھوٹ تمام برائیوں کی جڑ اور منافقت کی نمایاں علامات میں سے ہے۔ صحیحین (بخاری 6094، مسلم 2607) میں بیان ہے کہ جھوٹ فجور (گناہگاری) کی طرف لے جاتا ہے اور فجور جہنم کی طرف لے جاتا ہے، یہاں تک کہ بار بار جھوٹ بولنے والا اللہ کے ہاں کذاب لکھ دیا جاتا ہے۔",
+        "en": "Lying undermines trust and is a core sign of hypocrisy. In Sahih al-Bukhari (6094) and Sahih Muslim (2607), the Prophet ﷺ warned that falsehood leads to wickedness and wickedness leads to the Fire, until a habitual liar is recorded with Allah as a liar.",
+        "ar": "الكذب أصل كثير من الشرور ومن علامات النفاق، وفي الصحيحين أن الكذب يهدي إلى الفجور وإن الفجور يهدي إلى النار.",
+        "hi": "झूठ अनेक बुराइयों की जड़ है। सहीह बुख़ारी (6094) और मुस्लिम (2607) के अनुसार झूठ गुनाह की ओर और गुनाह जहन्नम की ओर ले जाता है।"
+      },
+      "examples": {
+        "ur": ["غلطی چھپانے یا فائدہ اٹھانے کے لیے جھوٹا بہانہ بنانا۔", "بچوں کو بہلانے یا لوگوں کو ہنسانے کے لیے جھوٹ بولنا۔", "بغیر تصدیق کے جھوٹی خبریں اور افواہیں پھیلانا۔"],
+        "en": ["Inventing excuses to hide mistakes or gain unfair advantage.", "Lying to entertain people or to coax children with false promises.", "Forwarding fabricated news and rumors without verification."],
+        "ar": ["اختلاق الأعذار الكاذبة لإخفاء الأخطاء.", "الكذب لإضحاك الناس أو خداع الأطفال.", "نشر الشائعات والأخبار المختلقة دون تثبت."],
+        "hi": ["ग़लती छिपाने के लिए झूठा बहाना बनाना।", "लोगों को हँसाने या बच्चों को बहलाने के लिए झूठ बोलना।", "बिना पुष्टि के झूठी अफ़वाहें फैलाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ جھوٹ ایمان کے تقاضوں کے منافی ہے، معاشرتی اعتماد کو تباہ کرتا ہے اور ظلم و دھوکہ کا دروازہ کھولتا ہے۔",
+        "en": "Because falsehood contradicts true faith, shatters human trust, and enables fraud and injustice.",
+        "ar": "لأنه ينافي صدق الإيمان ويهدم الثقة الاجتماعية ويفتح باب الظلم.",
+        "hi": "क्योंकि झूठ ईमान के विरुद्ध है, सामाजिक विश्वास तोड़ता है और अन्याय का रास्ता खोलता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (16:105) اور متفق علیہ حدیث (بخاری 6094، مسلم 2607)؛ شدید نقصان دہ یا مستقل جھوٹ کبیرہ گناہ ہے، خصوصاً اللہ و رسول پر جھوٹ سب سے سخت ہے۔",
+        "en": "Established by Quran (16:105), Bukhari (6094), and Muslim (2607). Habitual or harmful lying is a major sin, with lying against Allah or the Prophet ﷺ being the gravest form.",
+        "ar": "ثابت بالقرآن (16:105) والصحيحين؛ وهو من الكبائر إذا أضرّ بالناس أو تكرر، وأعظمه الكذب على الله ورسوله.",
+        "hi": "क़ुरआन (16:105) तथा बुख़ारी (6094) व मुस्लिम (2607) से प्रमाणित बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 16, "startAyah": 105, "endAyah": 105, "contextNote": { "ur": "جھوٹ وہی لوگ گھڑتے ہیں جو اللہ کی آیات پر ایمان نہیں رکھتے۔", "en": "Only those invent falsehood who do not believe in the verses of Allah.", "ar": "إنما يفتري الكذب الذين لا يؤمنون بآيات الله.", "hi": "झूठ वही गढ़ते हैं जो अल्लाह की आयतों पर ईमान नहीं रखते।" } }
+      ],
+      "hadithIds": ["bukhari_6094", "muslim_2607"],
+      "worldlyConsequences": {
+        "ur": "اعتبار کا خاتمہ، رشتوں میں دراڑ اور ذلت و رسوائی۔",
+        "en": "Loss of credibility, broken relationships, and social disgrace.",
+        "ar": "سقوط الثقة وفساد العلاقات والفضيحة.",
+        "hi": "भरोसे का अंत, रिश्तों में दरार और अपमान।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کے نزدیک 'کذاب' لکھے جانے اور جہنم کی وعید (بخاری 6094، مسلم 2607)۔",
+        "en": "Severe warning of being recorded with Allah as a liar and led toward the Fire (Bukhari 6094, Muslim 2607).",
+        "ar": "الوعيد بأن يُكتب عند الله كذاباً وأن يهدي الكذب إلى النار.",
+        "hi": "अल्लाह के यहाँ 'कज़्ज़ाब' (झूठा) लिखे जाने और जहन्नम की चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "کاروبار، عدالت اور خاندان کا نظام اعتماد پر قائم ہے؛ جھوٹ ان سب کی بنیاد ہلا دیتا ہے۔",
+        "en": "Erodes the foundation of family trust, honest commerce, and justice in society.",
+        "ar": "يهدم أساس الثقة في الأسرة والتجارة والقضاء.",
+        "hi": "परिवार, व्यापार और न्याय व्यवस्था की नींव भरोसे पर टिकी है; झूठ इसे ध्वस्त कर देता है।"
+      },
+      "preventionSteps": {
+        "ur": ["سچ بولنے کا پختہ عہد کریں خواہ فوری نقصان کا اندیشہ ہو۔", "خبر آگے پھیلانے سے پہلے مکمل تحقیق کریں۔", "مذاق میں بھی غلط بیانی سے گریز کریں۔"],
+        "en": ["Commit to truthfulness even when honesty feels uncomfortable.", "Verify every piece of news before sharing it.", "Avoid falsehood even in humor."],
+        "ar": ["التزام الصدق ولو خشي الضرر العاجل.", "التثبت من الأخبار قبل نقلها.", "ترك الكذب حتى في المزاح."],
+        "hi": ["कठिन परिस्थिति में भी सच बोलने का संकल्प लें।", "कोई भी ख़बर आगे बढ़ाने से पहले पुष्टि करें।", "मज़ाक़ में भी झूठ से बचें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ تعالیٰ سے سچی ندامت کے ساتھ توبہ کریں۔", "جن لوگوں کے سامنے جھوٹ بولا اور اس سے نقصان ہوا ہو، انہیں سچائی واضح کریں۔", "ہمیشہ سچائی کی پابندی کا عہد کریں۔"],
+        "en": ["Repent sincerely to Allah for past falsehoods.", "Correct the record for anyone harmed or misled by your lie.", "Adopt strict truthfulness in all words and deeds."],
+        "ar": ["التوبة النصوح إلى الله.", "تصحيح الحقيقة لمن أُضرّ بالكذب.", "الاستقامة على الصدق."],
+        "hi": ["सच्चे दिल से अल्लाह से तौबा करें।", "जिन लोगों को झूठ से नुक़सान पहुँचा हो, उन्हें सच्चाई बताएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر جھوٹ کی وجہ سے کسی کا مالی یا عزت کا نقصان ہوا ہو تو اس کی تلافی اور معافی ضروری ہے۔",
+        "en": "If your lie caused financial loss or reputational harm, restore the loss and clear the person's name.",
+        "ar": "إن ترتب على الكذب ضرر مالي أو معنوي وجب جبر الضرر وتبرئة المتضرر.",
+        "hi": "यदि झूठ से किसी की संपत्ति या सम्मान को हानि हुई हो तो उसकी भरपाई और माफ़ी अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء نے صرف تین شدید ضرورت کے مواقع (صلح کروانے، جنگ کی حکمتِ عملی، اور میاں بیوی کے درمیان محبت قائم رکھنے کے لیے نرم الفاظ) میں محدود رخصت ذکر کی ہے، عام حالات میں جھوٹ قطعی حرام ہے۔",
+        "en": "Jurists note narrow exceptions only for reconciling two disputing parties, military necessity, or affectionate diplomacy between spouses (preferring tactful wording over outright falsehood); otherwise lying is strictly forbidden.",
+        "ar": "رُخّص استثناءً في الإصلاح بين الناس والحرب وتطييب الخاطر بين الزوجين دون إبطال حق، والأصل التحريم القطعي.",
+        "hi": "विद्वानों ने केवल सुलह कराने और अत्यंत विशेष स्थितियों में सीमित छूट बताई है; सामान्यतः झूठ पूर्णतः हराम है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 16:105", "url": "https://quran.com/16/105" },
+        { "title": "Sahih al-Bukhari 6094", "url": "https://sunnah.com/bukhari:6094" },
+        { "title": "Sahih Muslim 2607", "url": "https://sunnah.com/muslim:2607" }
+      ],
+      "relatedSinIds": ["false_testimony", "false_oath_yameen_ghamoos", "fabricating_lies_on_prophet"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "backbiting_gheebah",
+      "arabicName": "الغيبة",
+      "urduName": "غیبت کرنا",
+      "englishName": "Backbiting (Gheebah)",
+      "hindiName": "ग़ीबत (पीठ पीछे बुराई करना)",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "honor_violations",
+      "subcategoryLabel": { "ur": "عزت و آبرو کی پامالی", "en": "Violations of Human Honor", "ar": "الاعتداء على الأعراض", "hi": "मान-सम्मान का हनन" },
+      "definition": {
+        "ur": "کسی شخص کی غیر موجودگی میں اس کی ایسی واقعی بات یا عیب بیان کرنا جسے وہ سن کر ناپسند کرے۔",
+        "en": "Mentioning something true about a person in their absence that they would dislike having said about them.",
+        "ar": "ذكرك أخاك بما يكره في غيبته وإن كان فيه حقيقة.",
+        "hi": "किसी व्यक्ति की अनुपस्थिति में उसकी ऐसी सच्ची कमी का ज़िक्र करना जिसे सुनना उसे नापसंद हो।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الحجرات 49:12) نے غیبت کو اپنے مردہ بھائی کا گوشت کھانے جیسا مکروہ و سنگین فعل قرار دیا ہے۔ صحیح مسلم (2589) میں نبی اکرم ﷺ نے وضاحت فرمائی کہ اگر وہ عیب اس میں موجود ہو تو یہی غیبت ہے، اور اگر نہ ہو تو بہتان ہے۔",
+        "en": "The Quran (49:12) compares backbiting to eating the flesh of one's dead brother. In Sahih Muslim (2589), the Prophet ﷺ clarified that if what you say about your brother is true, you have backbitten him; and if it is untrue, you have slandered him.",
+        "ar": "شبّه القرآن الغيبة بأكل لحم الأخ ميتاً (49:12)، وبيّن النبي ﷺ في صحيح مسلم (2589) أنها ذكر الأخ بما يكره وإن كان فيه.",
+        "hi": "क़ुरआन (49:12) में ग़ीबत को अपने मृत भाई का मांस खाने के समान बताया गया है, और मुस्लिम (2589) में इसकी स्पष्ट परिभाषा दी गई है।"
+      },
+      "examples": {
+        "ur": ["کسی کی شکل، لباس، خاندان یا عادت کا اس کی پیٹھ پیچھے مذاق یا تنقید کرنا۔", "نجی پیغامات یا واٹس ایپ گروپس میں لوگوں کے عیوب بیان کرنا۔", "غیبت کی مجلس میں خاموشی سے مزے لے کر سننا اور روکنا نہیں۔"],
+        "en": ["Criticizing someone's looks, clothes, family, or habits behind their back.", "Gossiping about people's faults in private chats or group messages.", "Sitting passively and enjoying backbiting without stopping it or leaving."],
+        "ar": ["ذمّ هيئة شخص أو خلقه أو أهله في غيبته.", "نشر عيوب الناس في المجموعات الخاصة.", "الاستماع للغيبة برضا دون إنكار أو مفارقة."],
+        "hi": ["किसी की आदत, रूप या परिवार की पीठ पीछे बुराई करना।", "ग्रुप चैट में लोगों की कमियाँ बताना।", "चुपचाप ग़ीबत सुनना और उसे न रोकना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ مسلمان کی عزت اسی طرح محترم ہے جیسے اس کی جان اور مال؛ غیبت دلوں میں نفرت اور معاشرتی فساد پھیلاتی ہے۔",
+        "en": "Because human honor is sacred alongside life and property; backbiting poisons hearts and tears communities apart.",
+        "ar": "لأن عرض المسلم محرّم كدمه وماله، والغيبة تفسد القلوب وتقطع الأواصر.",
+        "hi": "क्योंकि इंसान का सम्मान उसकी जान और माल की तरह पवित्र है; ग़ीबत समाज में ज़हर घोलती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (49:12) میں مردہ بھائی کا گوشت کھانے کی شدید تشبیہ اور صحیح مسلم (2589)؛ امام ذہبیؒ و جمہور علماء نے اسے کبیرہ گناہوں میں شمار کیا ہے۔",
+        "en": "Grounded in Quran (49:12) and Sahih Muslim (2589). Scholars such as Imam al-Dhahabi and the majority classify backbiting among major sins due to the severe Quranic warning.",
+        "ar": "منصوص على شناعتها في القرآن (49:12) ومسلم (2589)، وعدّها الذهبي وجمع من العلماء من الكبائر.",
+        "hi": "क़ुरआन (49:12) और सहीह मुस्लिम (2589) के आधार पर विद्वानों ने इसे कबीरा गुनाह माना है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 49, "startAyah": 12, "endAyah": 12, "contextNote": { "ur": "ایک دوسرے کی غیبت نہ کرو؛ کیا تم میں سے کوئی اپنے مردہ بھائی کا گوشت کھانا پسند کرے گا؟", "en": "Do not backbite one another; would any of you like to eat the flesh of his dead brother?", "ar": "ولا يغتب بعضكم بعضاً أيحب أحدكم أن يأكل لحم أخيه ميتاً فكرهتموه.", "hi": "एक-दूसरे की ग़ीबत न करो; क्या तुममें से कोई अपने मरे हुए भाई का मांस खाना पसंद करेगा?" } }
+      ],
+      "hadithIds": ["muslim_2589"],
+      "worldlyConsequences": {
+        "ur": "آپسی دشمنی، بداعتمادی اور غیبت کرنے والے کی اپنی عزت میں کمی۔",
+        "en": "Triggers hostility, broken trust, and makes others distrust the backbiter as well.",
+        "ar": "العداوة وانعدام الثقة وهتك ستر المغتاب.",
+        "hi": "आपसी दुश्मनी, अविश्वास और ग़ीबत करने वाले के प्रति भी लोगों का संदेह।"
+      },
+      "afterlifeWarnings": {
+        "ur": "غیبت کرنے والے کی نیکیاں مظلوم کو دے دی جاتی ہیں اور عذاب کی شدید وعید ہے (مسلم 2581، 49:12)۔",
+        "en": "On the Day of Judgment, one's good deeds are transferred to those whose honor was violated (Muslim 2581).",
+        "ar": "تؤخذ حسنات المغتاب يوم القيامة لمن اغتابه.",
+        "hi": "क़यामत के दिन ग़ीबत करने वाले की नेकियाँ पीड़ित को दे दी जाती हैं।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندانوں، دفاتر اور محلوں میں کشیدگی، بدگمانی اور انتشار پیدا ہوتا ہے۔",
+        "en": "Poisons families, workplaces, and neighborhoods with suspicion and division.",
+        "ar": "ينشر البغضاء والتفكك في الأسر وأماكن العمل.",
+        "hi": "परिवारों, दफ़्तरों और समाज में तनाव व बिखराव पैदा होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کسی غیر موجود شخص کا ذکر صرف خیر کے ساتھ کریں۔", "غیبت شروع ہو تو نرمی سے موضوع بدل دیں یا دفاع کریں۔", "اپنے عیبوں کی اصلاح پر توجہ مرکوز رکھیں۔"],
+        "en": ["Mention absent people only with goodness or remain silent.", "Gently change the topic or defend the absent person when gossip starts.", "Focus on correcting your own shortcomings instead of others'."],
+        "ar": ["عدم ذكر الغائب إلا بخير.", "الذبّ عن عرض الغائب أو تغيير الحديث.", "الانشغال بإصلاح عيوب النفس."],
+        "hi": ["अनुपस्थित व्यक्ति का ज़िक्र केवल भलाई से करें।", "ग़ीबत शुरू होते ही विषय बदल दें या विरोध करें।", "अपनी कमियाँ सुधारने पर ध्यान दें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ تعالیٰ سے سچی ندامت کے ساتھ استغفار کریں۔", "اگر اس شخص کو غیبت کا علم ہو گیا ہو تو اس سے معافی مانگیں۔", "اگر اسے خبر نہ ہوئی ہو اور بتانے سے مزید فتنہ ہو تو اس کے لیے دعا کریں اور جن محفلوں میں برائی کی تھی وہاں اس کی اچھائی بیان کریں۔"],
+        "en": ["Repent sincerely to Allah with deep remorse.", "If the person knows about it, ask for their forgiveness directly.", "If they do not know and telling them would cause greater harm, supplicate for them and praise their good qualities where you spoke ill."],
+        "ar": ["التوبة والاستغفار الصادق.", "الاستحلال منه إن بلغه الكلام.", "الدعاء له والثناء عليه في المجالس التي اغتيب فيها إن لم يعلم وخُشي الفتنة."],
+        "hi": ["अल्लाह से सच्ची तौबा करें।", "यदि उस व्यक्ति को पता चल गया हो तो माफ़ी माँगें।", "यदि पता न हो तो उसके लिए दुआ करें और उन्हीं लोगों के सामने उसकी भलाई बयान करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "حق العباد میں سے ہے؛ ممکن ہو تو معافی لیں، ورنہ اس کے حق میں کثرت سے دعا و استغفار اور اس کی عزت کا دفاع کریں۔",
+        "en": "Involves human rights: seek forgiveness if feasible without stirring new harm; otherwise supplicate generously for them and repair their reputation.",
+        "ar": "الاستحلال إن أمكن دون مفسدة أكبر، وإلا فالدعاء له وذكر محاسنه.",
+        "hi": "संभव हो तो माफ़ी माँगें, अन्यथा उसके लिए दुआ करें और उसके सम्मान की रक्षा करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "امام نوویؒ نے چھ شرعی ضرورت کے مواقع (مظلوم کی عدالت میں شکایت، برائی روکنے کے لیے تعاون، شرعی فتویٰ پوچھنا، کسی کو واضح دھوکے/ضرر سے خبردار کرنا، کھلم کھلا فاسق کا جرم بیان کرنا، اور محض تعارف کے لیے معروف لقب) بیان کیے ہیں جو ضرورت کی حد تک غیبت کے حکم سے مستثنیٰ ہیں۔",
+        "en": "Imam al-Nawawi summarized six strict necessity exceptions: complaining of injustice to an authority, seeking help to stop wrongdoing, asking a Mufti for a ruling, warning someone against real harm/fraud, identifying open public wrongdoing, or neutral identification—strictly limited to necessity.",
+        "ar": "بيّن النووي ستة مواضع تُستثنى للضرورة الشرعية بقدر الحاجة كالتظلم للقضاء والاستفتاء والتحذير من ضرر محقق.",
+        "hi": "इमाम नववी ने न्याय के लिए शिकायत, फ़तवा पूछने या किसी को स्पष्ट नुक़सान से बचाने जैसे छह सीमित अपवाद बताए हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 49:12", "url": "https://quran.com/49/12" },
+        { "title": "Sahih Muslim 2589", "url": "https://sunnah.com/muslim:2589" }
+      ],
+      "relatedSinIds": ["slander_buhtan", "tale_bearing_nameemah", "listening_to_sinful_speech"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "slander_buhtan",
+      "arabicName": "البهتان والافتراء",
+      "urduName": "بہتان اور جھوٹی تہمت لگانا",
+      "englishName": "Slander & False Accusation (Buhtan)",
+      "hindiName": "बुहतान (झूठा आरोप और बदनामी)",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "honor_violations",
+      "subcategoryLabel": { "ur": "عزت و آبرو کی پامالی", "en": "Violations of Human Honor", "ar": "الاعتداء على الأعراض", "hi": "मान-सम्मान का हनन" },
+      "definition": {
+        "ur": "کسی بے گناہ شخص کی طرف ایسا عیب، جرم یا بری بات منسوب کرنا جو اس میں حقیقتاً موجود نہ ہو۔",
+        "en": "Falsely attributing a fault, sin, or wrongdoing to an innocent person that they did not commit.",
+        "ar": "نسبة عيب أو ذنب إلى بريء لم يفعله.",
+        "hi": "किसी निर्दोष व्यक्ति पर ऐसा दोष या अपराध मढ़ना जो उसने नहीं किया है।"
+      },
+      "explanation": {
+        "ur": "بہتان غیبت سے بھی سنگین تر ہے کیونکہ اس میں جھوٹ، ظلم اور بے گناہ کی عزت پامال کرنا تینوں جمع ہو جاتے ہیں۔ قرآنِ مجید (4:112، 33:58) نے اسے 'صریح گناہ اور بہتان کا بوجھ' قرار دیا ہے اور صحیح مسلم (2589) میں اسے غیبت سے بڑھا ہوا جرم بتایا گیا ہے۔",
+        "en": "Slander (Buhtan) is even graver than backbiting because it combines lying, injustice, and character assassination. The Quran (4:112, 33:58) calls it a manifest sin and grave slander, and Sahih Muslim (2589) explicitly defines falsely attributing a fault as Buhtan.",
+        "ar": "البهتان أشد من الغيبة لأنه يجمع الكذب والظلم وهتك العرض، وقد وصفه القرآن بأنه إثم مبين (4:112، 33:58).",
+        "hi": "बुहतान ग़ीबत से भी बड़ा गुनाह है क्योंकि इसमें झूठ, ज़ुल्म और चरित्र हनन तीनों शामिल हैं (क़ुरआन 4:112, 33:58)।"
+      },
+      "examples": {
+        "ur": ["کسی بے گناہ پر چوری، خیانت یا بدکرداری کا جھوٹا الزام لگانا۔", "سوشل میڈیا پر کسی کے خلاف جعلی پوسٹ یا من گھڑت کہانی چلانا۔", "اپنی غلطی کا الزام کسی دوسرے بے قصور پر ڈال دینا۔"],
+        "en": ["Falsely accusing an innocent person of theft, corruption, or immorality.", "Spreading fabricated posts or edited rumors to destroy someone's reputation online.", "Blaming an innocent coworker or family member for one's own mistake."],
+        "ar": ["اتهام بريء بالسرقة أو الخيانة زوراً.", "نشر منشورات ملفقة لتشويه سمعة الناس.", "إلصاق خطئه ببريء."],
+        "hi": ["किसी निर्दोष पर चोरी या बेईमानी का झूठा आरोप लगाना।", "सोशल मीडिया पर किसी को बदनाम करने के लिए मनगढ़ंत बातें फैलाना।", "अपनी ग़लती का दोष किसी निर्दोष पर डालना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ بے گناہ انسان کی عزت، سکون اور مستقبل تباہ کر دیتا ہے اور شدید ظلم ہے۔",
+        "en": "Because it destroys an innocent person's dignity, peace, and livelihood through deliberate falsehood.",
+        "ar": "لأنه ظلم عظيم يدمر سمعة البريء وحياته بالكذب.",
+        "hi": "क्योंकि यह झूठ के ज़रिए निर्दोष व्यक्ति का सम्मान और जीवन बर्बाद कर देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:112، 33:58) اور صحیح مسلم (2589) کے مطابق یہ بالاتفاق کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin based on Quran (4:112, 33:58) and Sahih Muslim (2589).",
+        "ar": "كبيرة بالإجماع بنص القرآن (4:112، 33:58) وصحيح مسلم (2589).",
+        "hi": "क़ुरआन (4:112, 33:58) और सहीह मुस्लिम (2589) से सर्वसम्मति से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 112, "endAyah": 112, "contextNote": { "ur": "جو گناہ کر کے کسی بے گناہ پر تھوپ دے اس نے بہتان اور کھلے گناہ کا بوجھ اٹھایا۔", "en": "Whoever commits a sin and throws it onto an innocent person has burdened himself with slander and manifest sin.", "ar": "ومن يكسب خطيئة أو إثماً ثم يرم به بريئاً فقد احتمل بهتاناً وإثماً مبيناً.", "hi": "जो ख़ुद ग़लती करके निर्दोष पर मढ़ दे, उसने बड़ा बुहतान और खुला गुनाह उठाया।" } },
+        { "surahNumber": 33, "startAyah": 58, "endAyah": 58, "contextNote": { "ur": "بے قصور مومن مردوں اور عورتوں کو ایذا دینے والے بہتان اور صریح گناہ کا بوجھ اٹھاتے ہیں۔", "en": "Those who harm believing men and women undeservedly bear slander and manifest sin.", "ar": "والذين يؤذون المؤمنين والمؤمنات بغير ما اكتسبوا فقد احتملوا بهتاناً وإثماً مبيناً.", "hi": "बिना क़सूर मोमिनों को तकलीफ़ देने वाले बुहतान और खुले गुनाह का बोझ उठाते हैं।" } }
+      ],
+      "hadithIds": ["muslim_2589"],
+      "worldlyConsequences": {
+        "ur": "قانونی ہتکِ عزت کی کارروائی، معاشرے میں ذلت اور بے گناہ کی بددعا۔",
+        "en": "Legal defamation liability, loss of honor, and the supplication of the wronged.",
+        "ar": "المساءلة القضائية وسقوط العدالة ودعوة المظلوم.",
+        "hi": "क़ानूनी मानहानि की कार्यवाही, समाज में बदनामी और मज़लूम की बद्दुआ।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآن میں 'بہتان اور صریح گناہ' کے بھاری بوجھ اور آخرت میں قصاص کی شدید وعید ہے۔",
+        "en": "Severe Quranic warning of bearing the heavy burden of Buhtan and facing accountability before the wronged on Judgment Day.",
+        "ar": "تحمّل وزر البهتان والإثم المبين والقصاص يوم القيامة.",
+        "hi": "आख़िरत में बुहतान के भारी बोझ और क़िसास की कठोर चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندان برباد ہو جاتے ہیں، بے گناہ لوگ ذہنی صدمے کا شکار ہوتے ہیں اور معاشرے میں انصاف کا قتل ہوتا ہے۔",
+        "en": "Ruins families, inflicts severe emotional trauma on the innocent, and undermines public justice.",
+        "ar": "يدمر الأسر ويصيب الأبرياء بأذى نفسي واجتماعي بالغ.",
+        "hi": "परिवार टूट जाते हैं, निर्दोष मानसिक पीड़ा झेलते हैं और समाज से न्याय समाप्त होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["بغیر قطعی ثبوت کسی پر کوئی الزام نہ لگائیں۔", "افواہوں کو فوراً رد کریں اور حسنِ ظن رکھیں۔", "کسی کی عزت پر حملہ کرنے سے پہلے اللہ کے حضور جواب دہی یاد رکھیں۔"],
+        "en": ["Never accuse anyone without verified, conclusive proof.", "Refuse to repeat rumors and assume the best of people.", "Remember accountability before Allah before speaking about anyone's honor."],
+        "ar": ["عدم اتهام أحد إلا ببينة قاطعة.", "رد الشائعات وحسن الظن.", "استحضار الحساب أمام الله."],
+        "hi": ["पक्के प्रमाण के बिना किसी पर आरोप न लगाएँ।", "अफ़वाहों को तुरंत रोकें और अच्छा गुमान रखें।", "अल्लाह के सामने हिसाब को याद रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ تعالیٰ سے سچی توبہ اور ندامت کریں۔", "جن لوگوں کے سامنے جھوٹا الزام لگایا تھا، ان کے سامنے واضح طور پر اپنی تردید اور مظلوم کی براءت بیان کریں۔", "متاثرہ شخص سے دل سے معافی مانگیں۔"],
+        "en": ["Repent sincerely to Allah.", "Publicly retract the false accusation before everyone who heard or read it and clear the innocent person's name.", "Seek direct forgiveness from the wronged individual."],
+        "ar": ["التوبة النصوح إلى الله.", "تكذيب نفسه وتبرئة المظلوم أمام من سمع البهتان.", "طلب العفو من المظلوم."],
+        "hi": ["अल्लाह से सच्ची तौबा करें।", "जिनके सामने झूठा आरोप लगाया था, उनके सामने स्पष्ट खंडन कर निर्दोष की बरी होने की घोषणा करें।", "पीड़ित से क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "بہتان کی تلافی کے لیے مظلوم کی عزت کی کھلی بحالی، جھوٹی پوسٹس کا ازالہ، معافی اور اگر مالی نقصان ہوا ہو تو اس کا معاوضہ لازم ہے۔",
+        "en": "Restitution requires openly clearing the victim's reputation, deleting/retracting false posts, asking forgiveness, and compensating any financial loss caused.",
+        "ar": "يجب إعلان براءة المظلوم وإزالة المنشورات الكاذبة وطلب عفوه وتعويض ما أُتلف من حقوقه.",
+        "hi": "पीड़ित का सम्मान स्पष्ट रूप से बहाल करना, झूठी पोस्ट हटाना, माफ़ी माँगना और आर्थिक नुक़सान की भरपाई अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر بہتان پاکدامن شخص پر زنا کی تہمت (قذف) کی صورت میں ہو تو اس کی سزا و تفصیل الگ باب 'قذف' میں موجود ہے، اور شرعی سزا صرف مجاز عدالت ہی نافذ کر سکتی ہے۔",
+        "en": "When slander specifically accuses a chaste person of adultery (Qadhf), it carries distinct rulings covered under its own entry, with any legal penalties strictly restricted to legitimate courts.",
+        "ar": "إذا كان البهتان رمياً بالزنا فهو القذف وله أحكامه الخاصة في بابه، والحدود من اختصاص القضاء الشرعي فقط.",
+        "hi": "यदि झूठा आरोप ज़िना का हो तो वह 'क़ज़्फ़' कहलाता है, और क़ानूनी सज़ा केवल वैध अदालत ही दे सकती है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:112", "url": "https://quran.com/4/112" },
+        { "title": "Quran 33:58", "url": "https://quran.com/33/58" },
+        { "title": "Sahih Muslim 2589", "url": "https://sunnah.com/muslim:2589" }
+      ],
+      "relatedSinIds": ["backbiting_gheebah", "false_accusation_qadhf", "lying_kadhib"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "tale_bearing_nameemah",
+      "arabicName": "النميمة",
+      "urduName": "چغلی کھانا (فساد کے لیے باتیں ادھر ادھر لگانا)",
+      "englishName": "Tale-Bearing & Malicious Gossip (Nameemah)",
+      "hindiName": "चुग़ली करना (झगड़ा कराने के लिए बातें इधर-उधर लगाना)",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "honor_violations",
+      "subcategoryLabel": { "ur": "عزت و آبرو کی پامالی", "en": "Violations of Human Honor", "ar": "الاعتداء على الأعراض", "hi": "मान-सम्मान का हनन" },
+      "definition": {
+        "ur": "دو افراد یا گروہوں کے درمیان پھوٹ ڈالنے اور عداوت بھڑکانے کی نیت سے ایک کی بات دوسرے تک پہنچانا۔",
+        "en": "Carrying words from one person or group to another with the intent to stir up discord, resentment, or hostility.",
+        "ar": "نقل الكلام بين الناس على جهة الإفساد وإيقاع العداوة.",
+        "hi": "दो लोगों या समूहों के बीच फूट और दुश्मनी पैदा करने के लिए एक की बात दूसरे को लगाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (القلم 68:10-11) میں چغل خور کی شدید مذمت ہے اور متفق علیہ حدیث (بخاری 6056، مسلم 105) میں واضح وعید ہے کہ چغل خور جنت میں داخل نہیں ہوگا۔ یہ عذابِ قبر کے اسباب میں سے بھی بیان ہوئی ہے (بخاری 218)۔",
+        "en": "The Quran (68:10-11) condemns the habitual slanderer who goes about with malicious gossip, and Sahih al-Bukhari (6056) and Sahih Muslim (105) warn that the tale-bearer will not enter Paradise. Bukhari (218) also mentions it among causes of punishment in the grave.",
+        "ar": "ذمّ القرآن المشّاء بنميم (68:10-11)، وجاء في الصحيحين (البخاري 6056، مسلم 105): لا يدخل الجنة قتّات (نمّام).",
+        "hi": "क़ुरआन (68:10-11) और सहीह बुख़ारी (6056) व मुस्लिम (105) में चुग़ली करने वाले के लिए अत्यंत कठोर चेतावनी है।"
+      },
+      "examples": {
+        "ur": ["ایک رشتہ دار یا دوست کی نجی بات دوسرے کو بڑھا چڑھا کر سنانا تاکہ جھگڑا ہو۔", "میاں بیوی یا سسرالی رشتوں میں باتیں لگا کر نفرت پیدا کرنا۔", "دفتر میں ساتھیوں کے خلاف خفیہ شکایتیں اور اسکرین شاٹس پھیلا کر فساد کرانا۔"],
+        "en": ["Carrying someone's private remarks to another person to provoke anger.", "Stirring up conflict between spouses or in-laws by relaying remarks maliciously.", "Forwarding private chats or screenshots at work to create office hostility."],
+        "ar": ["نقل كلام قريب لآخر لإشعال الخصومة.", "الإفساد بين الزوجين والأهل بنقل الكلام.", "إرسال لقطات محادثات خاصة لإثارة الفتنة."],
+        "hi": ["झगड़ा कराने के लिए किसी की निजी बात दूसरे को सुनाना।", "पति-पत्नी या रिश्तेदारों में बातें लगाकर नफ़रत पैदा करना।", "दफ़्तर में चैट या स्क्रीनशॉट फैलाकर फूट डालना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ چغلی دلوں کو توڑتی ہے، گھروں کو اجاڑتی ہے اور خونی جھگڑوں تک کی آگ بھڑکا دیتی ہے۔",
+        "en": "Because tale-bearing shatters hearts, destroys families, and ignites bitter feuds.",
+        "ar": "لأنها تفرّق القلوب وتخرب البيوت وتشعل نار الفتنة.",
+        "hi": "क्योंकि चुग़ली दिलों को तोड़ती है, घरों को उजाड़ती है और दुश्मनी की आग भड़काती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (68:10-11) اور متفق علیہ حدیث (بخاری 6056، مسلم 105) کے صریح وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on Quran (68:10-11), Bukhari (6056), and Muslim (105).",
+        "ar": "كبيرة بالإجماع بنص القرآن (68:10-11) والصحيحين.",
+        "hi": "क़ुरआन (68:10-11) और सहीह बुख़ारी (6056) व मुस्लिम (105) से सर्वसम्मति से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 68, "startAyah": 10, "endAyah": 11, "contextNote": { "ur": "طعنہ زن اور چغلی لے کر پھرنے والے کی پیروی نہ کرو۔", "en": "Do not obey the defamer who goes about with malicious gossip.", "ar": "هماز مشاء بنميم.", "hi": "ताना मारने वाले और चुग़ली लेकर घूमने वाले की बात न मानो।" } }
+      ],
+      "hadithIds": ["bukhari_6056", "muslim_105"],
+      "worldlyConsequences": {
+        "ur": "چغل خور خود بھی لوگوں کے اعتماد سے گر جاتا ہے اور معاشرے میں فتنہ و عداوت پھیلتی ہے۔",
+        "en": "The tale-bearer loses everyone's trust and leaves trails of broken relationships.",
+        "ar": "سقوط الثقة بالنمّام وانتشار العداوات والفتن.",
+        "hi": "चुग़लख़ोर पर कोई भरोसा नहीं करता और समाज में झगड़े फैलते हैं।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جنت میں داخلے سے محرومی (یا عذاب کے بعد داخلہ) اور قبر میں عذاب کی سخت وعید (بخاری 6056، 218)۔",
+        "en": "Severe warning of being barred from Paradise and facing punishment in the grave (Bukhari 6056, 218).",
+        "ar": "الوعيد بعدم دخول الجنة (مع السابقين) وعذاب القبر.",
+        "hi": "जन्नत से वंचित होने और क़ब्र के अज़ाब की कड़ी चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بھائی چارے، ازدواجی زندگی اور معاشرتی امن کو سب سے زیادہ تباہ کرنے والا گناہ ہے۔",
+        "en": "One of the most destructive sins against brotherhood, marriages, and community peace.",
+        "ar": "من أشد الآفات تدميراً للأخوة والأسر والسلم الاجتماعي.",
+        "hi": "भाईचारे, वैवाहिक जीवन और सामाजिक शांति को सबसे अधिक नुक़सान पहुँचाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کسی کی ناگوار بات سن کر وہیں دفن کر دیں، آگے نہ پہنچائیں۔", "چغل خور کی بات پر یقین نہ کریں بلکہ اسے نصیحت کریں۔", "لوگوں کے درمیان صلح اور خیر کی باتیں پھیلائیں۔"],
+        "en": ["Bury negative remarks instead of carrying them forward.", "Refuse to believe a tale-bearer and gently advise them to stop.", "Carry only words that build harmony and reconciliation."],
+        "ar": ["كتمان الكلام المؤذي وعدم نقله.", "عدم تصديق النمّام ونصحه.", "نشر كلام الإصلاح والمودة."],
+        "hi": ["किसी की बुरी बात सुनकर आगे न बढ़ाएँ।", "चुग़लख़ोर पर विश्वास न करें और उसे रोकें।", "लोगों के बीच मेल-मिलाप की बातें करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["سچی ندامت کے ساتھ اللہ سے توبہ کریں۔", "جن افراد کے درمیان چغلی سے بگاڑ پیدا کیا ہو، ان کے درمیان صلح کروانے کی بھرپور کوشش کریں۔", "دونوں فریقوں سے معذرت کریں اور غلط فہمیاں دور کریں۔"],
+        "en": ["Repent sincerely to Allah.", "Work actively to reconcile the parties whose relationship you damaged.", "Apologize honestly and remove the misunderstandings you created."],
+        "ar": ["التوبة النصوح إلى الله.", "السعي الجاد في الإصلاح بين من أفسدت بينهم.", "الاعتذار وإزالة الشحناء."],
+        "hi": ["अल्लाह से सच्ची तौबा करें।", "जिनके बीच झगड़ा कराया हो, उनमें सुलह कराने का पूरा प्रयास करें।", "दोनों पक्षों से माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ فریقوں سے معافی مانگنا اور ان کے تعلقات بحال کرنے کی کوشش کرنا حق العباد کا تقاضا ہے۔",
+        "en": "Seeking forgiveness from those harmed and striving to restore their harmony fulfills their rights.",
+        "ar": "الاستحلال من المتضررين وبذل الجهد في إعادة الألفة بينهم.",
+        "hi": "प्रभावित लोगों से माफ़ी माँगना और उनके रिश्ते सुधारने का प्रयास करना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "کسی مظلوم کو یقینی جانی یا مالی خطرے سے بچانے کے لیے خبردار کرنا چغلی نہیں بلکہ خیرخواہی ہے، بشرطیکہ نیت صرف تحفظ ہو۔",
+        "en": "Warning someone of an imminent real danger or fraud solely to protect them is sincere counsel (Nasihah), not tale-bearing.",
+        "ar": "التحذير من ضرر محقق أو أذى متوقع بنية النصيحة لا يدخل في النميمة المحرّمة.",
+        "hi": "किसी को वास्तविक ख़तरे या धोखे से बचाने के लिए सावधान करना चुग़ली नहीं बल्कि भलाई है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 68:10-11", "url": "https://quran.com/68/10-11" },
+        { "title": "Sahih al-Bukhari 6056", "url": "https://sunnah.com/bukhari:6056" },
+        { "title": "Sahih Muslim 105", "url": "https://sunnah.com/muslim:105" }
+      ],
+      "relatedSinIds": ["backbiting_gheebah", "revealing_secrets", "neglecting_purity_urine"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "false_testimony",
+      "arabicName": "شهادة الزور",
+      "urduName": "جھوٹی گواہی دینا",
+      "englishName": "False Testimony (Perjury)",
+      "hindiName": "झूठी गवाही देना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "deception_speech",
+      "subcategoryLabel": { "ur": "دھوکہ دہی اور غلط بیانی", "en": "Deception & False Speech", "ar": "آفات الكذب والبهتان", "hi": "धोखा और असत्य वाणी" },
+      "definition": {
+        "ur": "عدالت، پنچایت یا کسی معاملے میں جان بوجھ کر جھوٹی شہادت دینا تاکہ باطل کو حق یا حق کو باطل ثابت کیا جائے۔",
+        "en": "Deliberately giving untruthful testimony in a court, dispute, or official matter to distort justice or strip someone of their rights.",
+        "ar": "تعمد الشهادة بالباطل في القضاء أو الخصومات لإبطال حق أو إثبات باطل.",
+        "hi": "अदालत या किसी विवाद में जानबूझकर झूठी गवाही देना ताकि अन्याय को जीत दिलाई जाए।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (22:30، 25:72) میں جھوٹی بات اور جھوٹی گواہی سے اجتناب کا تاکیدی حکم ہے۔ صحیح بخاری (5976، 2654) میں نبی کریم ﷺ نے شرک اور والدین کی نافرمانی کے بعد ٹیک چھوڑ کر بیٹھ گئے اور بار بار فرمایا: خبردار! جھوٹی بات اور جھوٹی گواہی (اکبر الکبائر میں سے ہے)۔",
+        "en": "The Quran (22:30, 25:72) commands shunning false testimony. In Sahih al-Bukhari (5976, 2654), after listing Shirk and disobedience to parents as the greatest major sins, the Prophet ﷺ sat upright and repeatedly emphasized: 'Beware of false speech and false testimony!'",
+        "ar": "قرن القرآن اجتناب قول الزور باجتناب الأوثان (22:30)، وكرّر النبي ﷺ التحذير منها في البخاري (5976، 2654) لشدة خطرها.",
+        "hi": "क़ुरआन (22:30, 25:72) और सहीह बुख़ारी (5976, 2654) में झूठी गवाही को सबसे बड़े कबीरा गुनाहों में गिना गया है।"
+      },
+      "examples": {
+        "ur": ["عدالت میں پیسے، رشتہ داری یا دباؤ کی وجہ سے جھوٹا بیان دینا۔", "جعلی دستاویزات، رسیدوں یا سفارش ناموں پر بطور گواہ دستخط کرنا۔", "کسی بے گناہ کو پھنسانے یا ظالم کو بچانے کے لیے غلط شہادت دینا۔"],
+        "en": ["Testifying falsely in court for money, kinship loyalty, or pressure.", "Signing forged contracts, certificates, or affidavits as a witness.", "Giving false witness to frame an innocent person or shield an oppressor."],
+        "ar": ["الإدلاء بشهادة كاذبة في المحكمة لمال أو قرابة.", "التوقيع كشاهد على وثائق مزوّرة.", "الشهادة زوراً لتجريم بريء أو تبرئة ظالم."],
+        "hi": ["अदालत में पैसे या रिश्तेदारी के कारण झूठा बयान देना।", "नक़ली दस्तावेज़ों पर गवाह के रूप में हस्ताक्षर करना।", "निर्दोष को फँसाने या ज़ालिम को बचाने के लिए झूठी गवाही देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ جھوٹی گواہی سے بے گناہ کی جان، مال یا عزت ضائع ہو جاتی ہے اور عدل کا پورا نظام برباد ہو جاتا ہے۔",
+        "en": "Because perjury destroys justice, strips innocent people of life, property, or freedom, and corrupts the legal order.",
+        "ar": "لأنها تضيّع الدماء والأموال والأعراض وتهدم ميزان العدل.",
+        "hi": "क्योंकि इससे निर्दोष की जान, माल और सम्मान नष्ट होता है तथा न्याय व्यवस्था ध्वस्त होती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (22:30، 25:72) اور صحیح بخاری (5976، 2654) میں صراحتاً 'اکبر الکبائر' (سب سے بڑے کبیرہ گناہوں) میں شمار۔",
+        "en": "Explicitly named among the very greatest major sins (Akbar al-Kaba'ir) in Sahih al-Bukhari (5976, 2654) and Quran (22:30, 25:72).",
+        "ar": "من أكبر الكبائر بنص الصحيح (البخاري 5976، 2654) والقرآن (22:30).",
+        "hi": "सहीह बुख़ारी (5976, 2654) और क़ुरआन (22:30) में सबसे बड़े कबीरा गुनाहों में शामिल।"
+      },
+      "quranReferences": [
+        { "surahNumber": 22, "startAyah": 30, "endAyah": 30, "contextNote": { "ur": "بتوں کی گندگی اور جھوٹی بات سے بچو۔", "en": "Shun the abomination of idols and shun false speech.", "ar": "فاجتنبوا الرجس من الأوثان واجتنبوا قول الزور.", "hi": "मूर्तियों की गंदगी और झूठी बात से बचो।" } },
+        { "surahNumber": 25, "startAyah": 72, "endAyah": 72, "contextNote": { "ur": "رحمان کے بندے جھوٹی گواہی میں شریک نہیں ہوتے۔", "en": "Those who do not bear witness to falsehood.", "ar": "والذين لا يشهدون الزور.", "hi": "रहमान के बंदे झूठी गवाही नहीं देते।" } }
+      ],
+      "hadithIds": ["bukhari_5976", "bukhari_2654"],
+      "worldlyConsequences": {
+        "ur": "مجاز عدالت کی طرف سے تعزیری سزا، اعتماد و گواہی کی اہلیت کا ساقط ہونا اور رسوائی۔",
+        "en": "Criminal perjury penalties enforced by legitimate courts, disqualification of credibility, and public disgrace.",
+        "ar": "العقوبة التعزيرية القضائية وردّ شهادته وسقوط عدالته.",
+        "hi": "वैध अदालत द्वारा दंड, विश्वसनीयता की समाप्ति और समाज में अपमान।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سب سے بڑے کبیرہ گناہوں میں شمار ہونے پر سخت عذاب اور مظلوم کے حقوق کا حساب۔",
+        "en": "Severe punishment in the Hereafter for committing one of the greatest major sins and bearing the harm inflicted on the innocent.",
+        "ar": "الوعيد الشديد لكونها من أكبر الكبائر وتحمّل وزر الظلم المترتب عليها.",
+        "hi": "सबसे बड़े गुनाहों में शामिल होने के कारण कठोर अज़ाब और पीड़ित के हक़ का हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "عدالتی نظام سے عوام کا اعتماد اٹھ جاتا ہے اور کمزور لوگ انصاف سے محروم ہو جاتے ہیں۔",
+        "en": "Destroys public confidence in courts and leaves vulnerable citizens defenseless.",
+        "ar": "يُفقد الناس الثقة في القضاء ويضيّع حقوق الضعفاء.",
+        "hi": "न्याय व्यवस्था से जनता का भरोसा उठ जाता है और कमज़ोर लोग अन्याय के शिकार होते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["صرف اسی بات کی گواہی دیں جسے خود دیکھا یا یقینی طور پر جانا ہو۔", "رشتہ داری یا لالچ کے دباؤ میں سچائی پر کوئی سمجھوتہ نہ کریں۔", "جعلی کاغذات پر کبھی بطور گواہ دستخط نہ کریں۔"],
+        "en": ["Testify only to what you personally witnessed or know with certainty.", "Never compromise truth for kinship, bribes, or social pressure.", "Refuse to witness or sign any document whose contents are untrue."],
+        "ar": ["عدم الشهادة إلا بما علمه يقيناً.", "رفض الضغوط والمحسوبية في الحق.", "الامتناع عن التوقيع على وثائق غير صحيحة."],
+        "hi": ["केवल उसी बात की गवाही दें जिसे स्वयं देखा या पक्का जाना हो।", "रिश्तेदारी या लालच के दबाव में सच से समझौता न करें।", "नक़ली काग़ज़ों पर कभी हस्ताक्षर न करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اللہ تعالیٰ سے سچی توبہ کریں۔", "عدالت یا متعلقہ فورم پر اپنی جھوٹی گواہی سے رجوع کر کے سچ بیان کریں۔", "مظلوم کو پہنچنے والے نقصان کی تلافی کریں اور اس سے معافی مانگیں۔"],
+        "en": ["Repent sincerely to Allah immediately.", "Retract the false testimony before the court or relevant authority and state the truth.", "Compensate the wronged party for losses caused and ask their forgiveness."],
+        "ar": ["التوبة النصوح إلى الله.", "الرجوع عن الشهادة أمام القاضي وبيان الحق.", "ضمان ما أُتلف على المظلوم وطلب عفوه."],
+        "hi": ["तुरंत अल्लाह से तौबा करें।", "अदालत में अपनी झूठी गवाही वापस लेकर सच बयान करें।", "पीड़ित के नुक़सान की भरपाई कर माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "گواہی سے رجوع، مظلوم کا حق واپس دلوانا اور اس کے نقصان کا تاوان ادا کرنا توبہ کی تکمیل کے لیے لازم ہے۔",
+        "en": "Completing repentance requires retracting the testimony, helping restore the victim's rights, and compensating damages caused.",
+        "ar": "تتم التوبة بالرجوع عن الشهادة وإعادة الحق وضمان الضرر الواقع.",
+        "hi": "तौबा पूरी करने के लिए गवाही वापस लेना, पीड़ित का हक़ दिलाना और नुक़सान की भरपाई आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء کے نزدیک جھوٹی گواہی ثابت ہونے پر قاضی گواہ کو تعزیری سزا اور تشہیر دے سکتا ہے؛ سزا کا نفاذ صرف قانونی عدالت کا اختیار ہے۔",
+        "en": "Jurists note that a judge may impose discretionary punishment (Ta'zir) for proven perjury; legal enforcement rests strictly with legitimate judicial authorities.",
+        "ar": "يعزّر القاضي شاهد الزور ويسقط قبول شهادته، والتنفيذ للقضاء الشرعي فقط.",
+        "hi": "न्यायाधीश झूठे गवाह को क़ानूनी दंड दे सकता है; इसका अधिकार केवल वैध अदालत को है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 22:30", "url": "https://quran.com/22/30" },
+        { "title": "Quran 25:72", "url": "https://quran.com/25/72" },
+        { "title": "Sahih al-Bukhari 5976", "url": "https://sunnah.com/bukhari:5976" },
+        { "title": "Sahih al-Bukhari 2654", "url": "https://sunnah.com/bukhari:2654" }
+      ],
+      "relatedSinIds": ["lying_kadhib", "false_oath_yameen_ghamoos", "withholding_true_testimony"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "abusive_language_sabb",
+      "arabicName": "السبّ والشتم والفحش في القول",
+      "urduName": "گالی دینا، بدزبانی اور فحش کلامی",
+      "englishName": "Abusive Language, Cursing & Profanity",
+      "hindiName": "गाली देना और अभद्र भाषा बोलना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "harsh_speech",
+      "subcategoryLabel": { "ur": "بدزبانی اور تمسخر", "en": "Abuse & Ridicule", "ar": "الفحش والسخرية", "hi": "अभद्रता और उपहास" },
+      "definition": {
+        "ur": "کسی انسان کو گالیاں دینا، لعن طعن کرنا یا شرم و حیا کے خلاف بے ہودہ اور فحش الفاظ بولنا۔",
+        "en": "Insulting people with swear words, unjust cursing, or obscene, shameless speech.",
+        "ar": "توجيه الألفاظ البذيئة والشتائم واللعن بغير حق والفحش في القول.",
+        "hi": "किसी को गालियाँ देना, अनुचित लानत करना या अश्लील व अभद्र शब्दों का प्रयोग करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (49:11) میں برے القاب و طعنہ زنی سے منع کیا گیا ہے، اور صحیح بخاری (48، 6042) میں مسلمان کو گالی دینا 'فسق' (کھلی نافرمانی) قرار دیا گیا ہے اور لعنت کرنے والے کو سخت وعید سنائی گئی ہے۔",
+        "en": "The Quran (49:11) forbids offensive name-calling, and Sahih al-Bukhari (48, 6042) declares abusing a Muslim to be Fusuq (defiant wrongdoing) while warning harshly against cursing believers.",
+        "ar": "في صحيح البخاري (48): سباب المسلم فسوق، وفيه (6042) التحذير الشديد من اللعن والرمي بالكفر.",
+        "hi": "सहीह बुख़ारी (48, 6042) में मुसलमान को गाली देने को 'फ़िस्क़' (खुली नाफ़रमानी) बताया गया है और लानत करने से रोका गया है।"
+      },
+      "examples": {
+        "ur": ["غصے، ڈرائیونگ یا کھیل کے دوران گالیاں دینا۔", "سوشل میڈیا کمنٹس میں لوگوں اور ان کے اہلِ خانہ پر بدزبانی کرنا۔", "معمولی بات پر لوگوں، جانوروں یا زمانے پر لعنت بھیجنا۔"],
+        "en": ["Swearing during anger, traffic disputes, or sports.", "Hurling insults and obscenities at people or their families in online comments.", "Habitually cursing people, children, or things out of frustration."],
+        "ar": ["الشتم عند الغضب أو في الطريق.", "السبّ في التعليقات على الإنترنت.", "كثرة اللعن في البيت والعمل."],
+        "hi": ["ग़ुस्से, सड़क या खेल में गालियाँ देना।", "सोशल मीडिया पर लोगों और उनके परिवार को अपशब्द कहना।", "बात-बात पर लानत भेजना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ بدزبانی حیا و ایمان کے منافی ہے، دلوں کو زخمی کرتی ہے اور جھگڑوں و تشدد کو بھڑکاتی ہے۔",
+        "en": "Because profanity violates modesty and faith, wounds dignity, and escalates conflicts into violence.",
+        "ar": "لأنه ينافي الحياء والإيمان ويؤذي القلوب ويجرّ إلى الخصومة والقتال.",
+        "hi": "क्योंकि अभद्र भाषा हया और ईमान के विरुद्ध है तथा झगड़े व हिंसा को बढ़ावा देती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (48) میں اسے 'فسق' اور (6042) میں لعن طعن پر سخت وعید ہے؛ خصوصاً والدین، نیک لوگوں یا بے قصور کو گالی و لعنت کبیرہ گناہ ہے۔",
+        "en": "Called Fusuq in Bukhari (48) with severe warning on cursing in Bukhari (6042). Habitual profanity, cursing, or abusing parents/innocent people is classified among major sins.",
+        "ar": "وصفه البخاري (48) بالفسوق، وشدّد في اللعن (6042)، ويشتد تحريمه في حق الوالدين والأبرياء.",
+        "hi": "सहीह बुख़ारी (48, 6042) में इसे फ़िस्क़ और गंभीर गुनाह बताया गया है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 49, "startAyah": 11, "endAyah": 11, "contextNote": { "ur": "ایک دوسرے کو طعنہ نہ دو اور نہ برے القاب سے پکارو۔", "en": "Do not insult one another and do not call each other by offensive nicknames.", "ar": "ولا تلمزوا أنفسكم ولا تنابزوا بالألقاب.", "hi": "एक-दूसरे पर ताना न मारो और न बुरे नामों से पुकारो।" } }
+      ],
+      "hadithIds": ["bukhari_48", "bukhari_6042"],
+      "worldlyConsequences": {
+        "ur": "اخلاقی وقار کا خاتمہ، دشمنی میں اضافہ اور خاندانی ماحول کی خرابی۔",
+        "en": "Destroys personal dignity, provokes retaliation, and corrupts family culture.",
+        "ar": "سقوط المروءة وتوليد العداوات وإفساد تربية الأبناء.",
+        "hi": "नैतिक सम्मान की हानि, दुश्मनी में वृद्धि और पारिवारिक वातावरण का बिगड़ना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "فسق و نافرمانی کا گناہ، ناحق لعنت کا اپنے اوپر لوٹ آنا اور آخرت میں نیکیوں کے ضیاع کا خطرہ۔",
+        "en": "Incurs the sin of Fusuq, risks unjust curses returning upon the speaker, and forfeits good deeds on Judgment Day.",
+        "ar": "وزر الفسوق ورجوع اللعنة على صاحبها إن لم يكن الآخر أهلاً لها.",
+        "hi": "फ़िस्क़ का गुनाह, अनुचित लानत का स्वयं पर लौटना और आख़िरत में नेकियों का नुक़सान।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بچے گالی سیکھتے ہیں، معاشرتی شائستگی ختم ہوتی ہے اور نفرت کا ماحول پھیلتا ہے۔",
+        "en": "Children imitate vulgarity, public civility collapses, and hostility spreads.",
+        "ar": "يتعلم الأطفال البذاءة وينتشر العنف اللفظي في المجتمع.",
+        "hi": "बच्चे गालियाँ सीखते हैं, सामाजिक शालीनता समाप्त होती है और कटुता बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["غصے کے وقت اعوذ باللہ پڑھیں اور خاموش ہو جائیں۔", "بدزبان دوستوں اور فحش مواد سے کنارہ کشی اختیار کریں۔", "زبان کو شائستہ الفاظ اور ذکرِ الٰہی کا عادی بنائیں۔"],
+        "en": ["Seek refuge in Allah and stay silent when anger flares.", "Distance yourself from foul-mouthed circles and vulgar media.", "Train the tongue with polite speech and remembrance of Allah."],
+        "ar": ["الاستعاذة بالله والصمت عند الغضب.", "اجتناب رفقة البذيئين والمحتوى الفاحش.", "تعويد اللسان على الكلام الطيب والذكر."],
+        "hi": ["ग़ुस्से में अऊज़ुबिल्लाह पढ़ें और चुप रहें।", "गाली-गलौज वाली संगत और सामग्री से दूर रहें।", "शालीन शब्दों और ज़िक्र की आदत डालें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے توبہ کریں اور بدزبانی ترک کرنے کا پختہ ارادہ کریں۔", "جسے گالی دی ہو اس سے معذرت کریں اور اس کی عزت بحال کریں۔"],
+        "en": ["Repent sincerely to Allah and resolve to eliminate profanity completely.", "Apologize directly to anyone you insulted."],
+        "ar": ["التوبة الصادقة وترك البذاءة.", "الاعتذار لمن شتمه والاستحلال منه."],
+        "hi": ["अल्लाह से सच्ची तौबा करें और जिसे गाली दी हो उससे माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ شخص سے معافی مانگنا اور اگر محفل میں بدزبانی کی تھی تو احترام کے ساتھ معذرت کرنا لازم ہے۔",
+        "en": "Apologizing sincerely to the insulted person—publicly if the insult was public—restores their dignity.",
+        "ar": "الاستحلال من المشتوم والاعتذار منه بصدق.",
+        "hi": "अपमानित व्यक्ति से सच्चे दिल से माफ़ी माँगें और उसका सम्मान बहाल करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر کوئی شخص گالی دے تو جواب میں گالی دینے کے بجائے صبر اور درگزر کرنا زیادہ افضل اور سنت کے قریب ہے۔",
+        "en": "When provoked by an insult, patience and dignified restraint are far superior to trading insults.",
+        "ar": "الصبر والإعراض عن الجاهلين أولى وأعظم أجراً من مقابلة السبّ بمثله.",
+        "hi": "गाली के जवाब में गाली देने के बजाय धैर्य और शालीनता दिखाना श्रेष्ठ है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 49:11", "url": "https://quran.com/49/11" },
+        { "title": "Sahih al-Bukhari 48", "url": "https://sunnah.com/bukhari:48" },
+        { "title": "Sahih al-Bukhari 6042", "url": "https://sunnah.com/bukhari:6042" }
+      ],
+      "relatedSinIds": ["harming_parents_indirectly", "mocking_ridiculing_people", "unnecessary_argumentation"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "mocking_ridiculing_people",
+      "arabicName": "السخرية والاستهزاء بالناس",
+      "urduName": "لوگوں کا مذاق اڑانا اور تمسخر کرنا",
+      "englishName": "Mocking & Ridiculing People",
+      "hindiName": "लोगों का मज़ाक़ उड़ाना और उपहास करना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "harsh_speech",
+      "subcategoryLabel": { "ur": "بدزبانی اور تمسخر", "en": "Abuse & Ridicule", "ar": "الفحش والسخرية", "hi": "अभद्रता और उपहास" },
+      "definition": {
+        "ur": "کسی انسان کی شکل، آواز، غربت، نسل، معذوری یا کمزوری کی نقل اتار کر یا طنز کر کے اس کی تحقیر کرنا۔",
+        "en": "Belittling, mimicking, or ridiculing someone's appearance, poverty, accent, disability, or background to humiliate or amuse others.",
+        "ar": "احتقار الناس وتقليدهم أو التهكم بهم لإضحاك الآخرين وإهانتهم.",
+        "hi": "किसी व्यक्ति के रूप, ग़रीबी, बोली, विकलांगता या कमज़ोरी का उपहास कर उसे नीचा दिखाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الحجرات 49:11) میں مردوں اور عورتوں دونوں کو ایک دوسرے کا مذاق اڑانے سے صراحتاً منع کیا گیا ہے کہ ممکن ہے جس کا مذاق اڑایا جائے وہ اللہ کے نزدیک مذاق اڑانے والے سے بہتر ہو۔ صحیح مسلم (2564) میں فرمایا گیا: کسی شخص کے برا ہونے کے لیے اتنا کافی ہے کہ وہ اپنے مسلمان بھائی کو حقیر سمجھے۔",
+        "en": "The Quran (49:11) explicitly forbids men and women from ridiculing one another, reminding them that the ridiculed may be better before Allah than the mocker. Sahih Muslim (2564) states it is enough evil for a person to look down upon their fellow Muslim.",
+        "ar": "نهى الله صراحة عن سخرية قوم من قوم أو نساء من نساء (49:11)، وفي صحيح مسلم (2564): بحسب امرئ من الشر أن يحقر أخاه المسلم.",
+        "hi": "क़ुरआन (49:11) में एक-दूसरे का मज़ाक़ उड़ाने से सख़्त मनाही है और मुस्लिम (2564) में किसी को तुच्छ समझना बड़ी बुराई बताया गया है।"
+      },
+      "examples": {
+        "ur": ["کسی کی جسمانی کمزوری، قد، رنگ یا لہجے کا مذاق بنانا۔", "سوشل میڈیا پر لوگوں کے میمز (Memes) بنا کر ان کی تضحیک کرنا۔", "غریب، کم پڑھے لکھے یا سادہ لوح افراد پر طنز کرنا۔"],
+        "en": ["Mocking someone's height, skin tone, speech impediment, or accent.", "Creating demeaning memes or viral clips to humiliate individuals online.", "Belittling poorer, less-educated, or socially quiet people."],
+        "ar": ["السخرية من الخلقة أو اللون أو اللهجة.", "صناعة مقاطع وصور ساخرة للتهكم بالناس.", "احتقار الفقراء والبسطاء."],
+        "hi": ["किसी के रंग, क़द, बोली या कमज़ोरी का मज़ाक़ उड़ाना।", "सोशल मीडिया पर अपमानजनक मीम्स बनाकर किसी की खिल्ली उड़ाना।", "ग़रीब या सीधे-सादे लोगों पर व्यंग्य करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ تکبر کی پیداوار ہے، اللہ کی تخلیق کی توہین ہے اور انسانی دل کو شدید زخمی کرتی ہے۔",
+        "en": "Because ridicule stems from arrogance, disrespects Allah's creation, and inflicts deep emotional wounds.",
+        "ar": "لأنها ناشئة عن الكبر وتؤذي القلوب وتنتقص من خلق الله.",
+        "hi": "क्योंकि यह अहंकार से जन्मती है, अल्लाह की रचना का अपमान है और लोगों को गहरा दुख पहुँचाती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (49:11، 104:1) اور صحیح مسلم (2564) میں سخت وعید؛ مستقل تمسخر اور تحقیرِ مسلم کو علماء سنگین و کبیرہ گناہ شمار کرتے ہیں۔",
+        "en": "Based on explicit Quranic prohibition and warning (49:11, 104:1) and Sahih Muslim (2564); demeaning and ridiculing believers is a grave sin.",
+        "ar": "منصوص على تحريمه وشدة وعيده في القرآن (49:11، 104:1) ومسلم (2564).",
+        "hi": "क़ुरआन (49:11, 104:1) और सहीह मुस्लिम (2564) के अनुसार यह गंभीर गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 49, "startAyah": 11, "endAyah": 11, "contextNote": { "ur": "کوئی قوم دوسری قوم کا مذاق نہ اڑائے، شاید وہ ان سے بہتر ہوں۔", "en": "Let not a people ridicule another people; perhaps they may be better than them.", "ar": "لا يسخر قوم من قوم عسى أن يكونوا خيراً منهم.", "hi": "कोई समूह दूसरे का मज़ाक़ न उड़ाए, संभव है वे उनसे बेहतर हों।" } },
+        { "surahNumber": 104, "startAyah": 1, "endAyah": 1, "contextNote": { "ur": "ہر طعنہ دینے اور عیب لگانے والے کے لیے تباہی ہے۔", "en": "Woe to every scorner and mocker.", "ar": "ويل لكل همزة لمزة.", "hi": "हर ताना मारने और मज़ाक़ उड़ाने वाले के लिए बर्बादी है।" } }
+      ],
+      "hadithIds": ["muslim_2564"],
+      "worldlyConsequences": {
+        "ur": "شدید ذہنی اذیت، بُلنگ (Bullying) کا فروغ اور کبھی خود اسی ابتلاء میں مبتلا ہونے کا خطرہ۔",
+        "en": "Causes severe psychological pain, fuels bullying, and alienates the mocker from sincere people.",
+        "ar": "أذى نفسي شديد للمستهزأ به وتفكك العلاقات.",
+        "hi": "गंभीर मानसिक पीड़ा, बुलिंग का बढ़ना और रिश्तों का टूटना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ الہمزہ (104:1) میں ہلاکت اور عذاب کی وعید، اور قیامت کے دن دل آزاری کا حساب۔",
+        "en": "Severe warning of woe (Wayl) in Surah al-Humazah (104:1) and accountability for humiliating others.",
+        "ar": "الوعيد بالويل في سورة الهمزة والمحاسبة على احتقار العباد.",
+        "hi": "सूरह अल-हुमज़ह (104:1) में बर्बादी की चेतावनी और आख़िरत में जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "اسکولوں، دفاتر اور سوشل میڈیا میں تضحیک کا کلچر نوجوانوں کے اعتماد کو توڑ دیتا ہے۔",
+        "en": "Creates toxic bullying cultures in schools, workplaces, and online spaces.",
+        "ar": "ينشر التنمر ويحطم ثقة الأفراد ويفسد المجتمع.",
+        "hi": "स्कूलों, कार्यस्थलों और ऑनलाइन मंचों पर बुलिंग की संस्कृति फैलती है।"
+      },
+      "preventionSteps": {
+        "ur": ["یاد رکھیں کہ اللہ کے نزدیک عزت کا معیار صرف تقویٰ ہے (49:13)۔", "کسی کے عیب یا شکل پر مبنی مذاق پر ہنسنے اور شیئر کرنے سے رک جائیں۔", "دوسروں کی عزتِ نفس کا ویسا ہی خیال رکھیں جیسا اپنے لیے پسند کرتے ہیں۔"],
+        "en": ["Remember that honor before Allah is measured solely by Taqwa (49:13).", "Refuse to laugh at or share demeaning jokes and memes.", "Guard others' dignity as carefully as your own."],
+        "ar": ["تذكر أن ميزان الكرامة عند الله هو التقوى.", "عدم الضحك على السخرية أو مشاركتها.", "احترام كرامة كل إنسان."],
+        "hi": ["याद रखें कि अल्लाह के यहाँ सम्मान का आधार केवल तक़वा है।", "अपमानजनक मज़ाक़ या मीम्स पर हँसने और शेयर करने से बचें।", "दूसरों के स्वाभिमान का सम्मान करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے معافی مانگیں اور دل سے تکبر نکالیں۔", "جس شخص کا مذاق اڑایا ہو اس سے سچے دل سے معذرت کریں۔", "اگر آن لائن کوئی تضحیک آمیز مواد ڈالا ہو تو فوراً حذف کریں۔"],
+        "en": ["Seek Allah's forgiveness and humble the heart.", "Apologize sincerely to the person you ridiculed.", "Delete any mocking posts, comments, or videos immediately."],
+        "ar": ["التوبة والاستغفار وإزالة الكبر.", "الاعتذار الصادق ممن سُخر منه.", "حذف أي محتوى ساخر نُشر ضده."],
+        "hi": ["अल्लाह से माफ़ी माँगें, पीड़ित से क्षमा माँगें और ऑनलाइन अपमानजनक पोस्ट तुरंत हटाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ شخص سے معافی اور اگر سب کے سامنے تضحیک کی تھی تو سب کے سامنے احترام و معذرت کا اظہار کریں۔",
+        "en": "Seek direct forgiveness and restore their honor openly if the mockery happened in public.",
+        "ar": "طلب المسامحة وإكرامه أمام من أُهين أمامهم.",
+        "hi": "पीड़ित से माफ़ी माँगें और यदि सबके सामने उपहास किया था तो सबके सामने सम्मान व्यक्त करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "لوگوں کا مذاق اڑانا گناہ ہے، جبکہ دین، قرآن یا سنت کا مذاق اڑانا اس سے کہیں زیادہ سنگین (عقیدے کے باب میں) ہے۔",
+        "en": "Mocking people is a serious moral sin, whereas mocking Allah, the Quran, or Islam belongs to the far graver creed category.",
+        "ar": "السخرية بالناس معصية عظيمة، أما الاستهزاء بالدين أو الآيات فأشد خطورة في باب العقيدة.",
+        "hi": "लोगों का मज़ाक़ उड़ाना बड़ा गुनाह है, जबकि धर्म या क़ुरआन का उपहास अक़ीदे के अध्याय में और भी गंभीर है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 49:11", "url": "https://quran.com/49/11" },
+        { "title": "Quran 104:1", "url": "https://quran.com/104/1" },
+        { "title": "Sahih Muslim 2564", "url": "https://sunnah.com/muslim:2564" }
+      ],
+      "relatedSinIds": ["fault_finding_defamation", "arrogance_kibr", "boasting_ancestry_racism"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "fault_finding_defamation",
+      "arabicName": "الهمز واللمز وتتبّع العورات",
+      "urduName": "عیب جوئی، طعنہ زنی اور خامیوں کی تلاش",
+      "englishName": "Fault-Finding, Taunting & Hunting People's Flaws",
+      "hindiName": "दोष ढूँढ़ना और ताना मारना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "harsh_speech",
+      "subcategoryLabel": { "ur": "بدزبانی اور تمسخر", "en": "Abuse & Ridicule", "ar": "الفحش والسخرية", "hi": "अभद्रता और उपहास" },
+      "definition": {
+        "ur": "لوگوں کے پوشیدہ عیب تلاش کرنا، اشاروں کنایوں سے طعنے دینا اور ماضی کی غلطیوں پر عار دلانا۔",
+        "en": "Actively searching for others' hidden flaws, making cutting insinuations, and shaming people for past mistakes.",
+        "ar": "البحث عن معايب الناس وتعييرهم بها بالقول أو الإشارة.",
+        "hi": "लोगों की छिपी कमियाँ खोजना, इशारों या शब्दों से ताने मारना और पुरानी ग़लतियों पर शर्मिंदा करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (سورۃ الہمزہ 104:1) میں ہر عیب جو اور طعنہ زن کے لیے سخت وعید ہے، اور صحیح بخاری (6042) میں کسی مومن کو بدنام کرنے اور فاسق یا کافر کا طعنہ دینے سے منع کیا گیا ہے۔ اسلام سترپوشی کی تعلیم دیتا ہے نہ کہ عیب اچھالنے کی۔",
+        "en": "Surah al-Humazah (104:1) pronounces woe upon every habitual fault-finder and taunter, and Sahih al-Bukhari (6042) warns against defaming believers with wicked labels. Islam teaches concealing faults rather than hunting them.",
+        "ar": "توعّد الله كل همزة لمزة بالويل (104:1)، وحذّر البخاري (6042) من رمي المسلم بالفسوق، والأصل في الإسلام ستر العورات.",
+        "hi": "सूरह अल-हुमज़ह (104:1) में हर दोष ढूँढ़ने और ताना मारने वाले के लिए चेतावनी है; इस्लाम दूसरों की कमियों पर पर्दा डालने की शिक्षा देता है।"
+      },
+      "examples": {
+        "ur": ["کسی کی توبہ کے بعد بھی اس کے پرانے گناہ کا طعنہ دینا۔", "آنکھ کے اشارے یا طنزیہ لہجے سے کسی کی کمزوری جتانا۔", "کسی کے ذاتی معاملات کھنگال کر اس میں خامیاں نکالنا۔"],
+        "en": ["Shaming someone for a past sin they have already repented from.", "Using eye-rolls, gestures, or sarcastic hints to put someone down.", "Scrutinizing someone's life just to expose shortcomings."],
+        "ar": ["تعيير التائب بذنبه القديم.", "الغمز بالعين أو الإشارة للانتقاص من الغير.", "التنقيب عن أخطاء الناس لفضحهم."],
+        "hi": ["तौबा के बाद भी किसी को पुराने गुनाह का ताना देना।", "इशारों या व्यंग्य से किसी को नीचा दिखाना।", "लोगों की ज़िंदगी में केवल कमियाँ तलाशना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ عیب جوئی دلوں میں کدورت پیدا کرتی ہے، انسان کو اپنے عیوب سے غافل کر دیتی ہے اور اللہ کی سترپوشی کی صفت کے خلاف ہے۔",
+        "en": "Because fault-finding breeds bitterness, blinds people to their own flaws, and contradicts the Islamic virtue of concealing faults.",
+        "ar": "لأنه يفسد القلوب ويُشغل المرء عن عيوب نفسه وينافي الستر.",
+        "hi": "क्योंकि दोष-दृष्टि कड़वाहट फैलाती है, इंसान को अपनी कमियों से अनजान बनाती है और पर्दापोशी के विरुद्ध है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (104:1) میں 'ویل' کی وعید اور بخاری (6042) کی ممانعت کی بنا پر عادتاً عیب جوئی اور رسوا کرنا سنگین و کبیرہ گناہ ہے۔",
+        "en": "Severe Quranic warning of 'Wayl' (104:1) and Bukhari (6042); habitual defamation and hunting believers' faults is classified as a major sin.",
+        "ar": "ورد فيه وعيد الويل (104:1)، وتتبّع عورات المسلمين وفضحهم من كبائر الذنوب.",
+        "hi": "क़ुरआन (104:1) की कठोर चेतावनी और बुख़ारी (6042) के आधार पर यह गंभीर गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 104, "startAyah": 1, "endAyah": 1, "contextNote": { "ur": "ہر طعنہ زن اور عیب جو کے لیے ہلاکت ہے۔", "en": "Woe to every scorner and fault-finder.", "ar": "ويل لكل همزة لمزة.", "hi": "हर ताना मारने और दोष खोजने वाले के लिए बर्बादी है।" } }
+      ],
+      "hadithIds": ["bukhari_6042"],
+      "worldlyConsequences": {
+        "ur": "جو دوسروں کے عیب تلاش کرتا ہے وہ خود تنہائی، نفرت اور اپنے عیب کھلنے کے خطرے سے دوچار ہوتا ہے۔",
+        "en": "Those who hunt others' flaws drive people away and risk having their own private faults exposed.",
+        "ar": "نفور الناس منه وتعرّضه لكشف عيوبه.",
+        "hi": "दूसरों की कमियाँ खोजने वाले से लोग दूर भागते हैं और स्वयं के दोष उजागर होने का ख़तरा रहता है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ الہمزہ میں سخت عذاب کی وعید اور دوسروں کی عزت پامال کرنے کا حساب۔",
+        "en": "Warning of punishment in Surah al-Humazah and accountability for humiliating others.",
+        "ar": "الوعيد بالعذاب في سورة الهمزة والمساءلة يوم القيامة.",
+        "hi": "सूरह अल-हुमज़ह में अज़ाब की चेतावनी और आख़िरत में जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندانوں اور معاشروں میں عدم تحفظ اور مستقل تنقید کا زہریلا ماحول پیدا ہوتا ہے۔",
+        "en": "Creates an atmosphere of insecurity, harsh criticism, and resentment in families and communities.",
+        "ar": "يُشيع التوتر وفقدان الأمان النفسي في الأسر.",
+        "hi": "परिवारों और समाज में असुरक्षा और निरंतर आलोचना का नकारात्मक माहौल बनता है।"
+      },
+      "preventionSteps": {
+        "ur": ["اپنے عیبوں کی فہرست پر نظر رکھیں اور دوسروں کی سترپوشی کریں۔", "اگر کسی کی اصلاح مقصود ہو تو تنہائی میں نرمی سے نصیحت کریں۔", "لوگوں کی خوبیوں اور اچھائیوں کو دیکھنے کی عادت ڈالیں۔"],
+        "en": ["Focus on reforming your own faults and conceal the faults of others.", "Offer genuine advice privately and gently when needed.", "Train yourself to notice and appreciate people's strengths."],
+        "ar": ["الانشغال بعيوب النفس وستر الناس.", "النصح سراً برفق عند الحاجة.", "النظر إلى محاسن الناس."],
+        "hi": ["अपनी कमियों पर ध्यान दें और दूसरों पर पर्दा डालें।", "सुधार आवश्यक हो तो अकेले में विनम्रता से समझाएँ।", "दूसरों के गुण देखने की आदत डालें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے استغفار کریں اور عیب جوئی کی عادت ترک کریں۔", "جن لوگوں کو طعنہ دیا یا شرمندہ کیا ہو، ان سے معافی مانگیں۔"],
+        "en": ["Repent to Allah and abandon fault-finding.", "Apologize sincerely to anyone you taunted or shamed."],
+        "ar": ["التوبة والاستغفار وترك تتبّع العورات.", "الاعتذار لمن عيّرته أو آذيته."],
+        "hi": ["अल्लाह से तौबा करें और जिन्हें ताना मारा हो उनसे क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ فرد سے معذرت اور جہاں اس کا عیب اچھالا تھا وہاں اس کی عزت بحال کرنا ضروری ہے۔",
+        "en": "Apologize to the person and repair their standing where you diminished them.",
+        "ar": "الاستحلال منه وجبر خاطره وإصلاح ما أفسدته من سمعته.",
+        "hi": "प्रभावित व्यक्ति से माफ़ी माँगें और उसकी प्रतिष्ठा बहाल करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "مخلصانہ نصیحت اور عیب جوئی میں واضح فرق ہے: نصیحت تنہائی میں خیرخواہی سے ہوتی ہے، جبکہ عیب جوئی تحقیر و رسوائی کے لیے۔",
+        "en": "Sincere advice (Nasihah) differs completely from fault-finding: Nasihah is private and compassionate, whereas fault-finding seeks to demean or expose.",
+        "ar": "الفرق بين النصيحة والتعيير أن النصيحة سرّاً برحمة، والتعيير فضح وتشمت.",
+        "hi": "सच्ची नसीहत अकेले में भलाई के लिए होती है, जबकि दोष-दृष्टि अपमानित करने के लिए होती है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 104:1", "url": "https://quran.com/104/1" },
+        { "title": "Sahih al-Bukhari 6042", "url": "https://sunnah.com/bukhari:6042" }
+      ],
+      "relatedSinIds": ["mocking_ridiculing_people", "spying_prying_tajassus", "backbiting_gheebah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "revealing_secrets",
+      "arabicName": "إفشاء الأسرار",
+      "urduName": "امانت کے راز افشا کرنا",
+      "englishName": "Betraying Confidences & Revealing Secrets",
+      "hindiName": "अमानत के राज़ उजागर करना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "trust_covenants_speech",
+      "subcategoryLabel": { "ur": "عہد اور امانتِ کلام", "en": "Trust & Covenants in Speech", "ar": "الأمانة والوفاء بالقول", "hi": "वाणी की अमानत और वादा" },
+      "definition": {
+        "ur": "کسی کی اعتماد کے ساتھ بتائی گئی نجی بات یا خفیہ راز کو بغیر اجازت دوسروں کے سامنے ظاہر کر دینا۔",
+        "en": "Disclosing private information or personal secrets entrusted to you in confidence without permission.",
+        "ar": "كشف ما استُؤمن عليه المرء من كلام خاص أو سرّ دون إذن صاحبه.",
+        "hi": "भरोसे में बताई गई किसी की निजी बात या राज़ को बिना अनुमति दूसरों के सामने खोल देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (17:34) میں عہد کی پاسداری کا حکم ہے اور راز کی حفاظت بھی عہد و امانت کا حصہ ہے۔ صحیح مسلم (1437) میں خصوصاً میاں بیوی کے نجی راز افشا کرنے کو قیامت کے دن اللہ کے نزدیک بدترین امانت شکنی قرار دیا گیا ہے۔",
+        "en": "The Quran (17:34) commands fulfilling every covenant and trust, which includes safeguarding confidences. Sahih Muslim (1437) highlights betraying private spousal confidences as among the worst betrayals of trust on the Day of Judgment.",
+        "ar": "حفظ السر من الوفاء بالعهد والأمانة (17:34)، وفي صحيح مسلم (1437) التحذير الشديد من إفشاء أسرار الزوجية باعتباره من أشر الناس منزلة يوم القيامة.",
+        "hi": "क़ुरआन (17:34) में वादे और अमानत की रक्षा का आदेश है, और मुस्लिम (1437) में निजी राज़ उजागर करने को बड़ी ख़यानत बताया गया है।"
+      },
+      "examples": {
+        "ur": ["دوست یا رشتہ دار کا ذاتی راز 'کسی کو نہ بتانا' کہہ کر آگے پھیلا دینا۔", "نجی پیغامات (Chats) کے اسکرین شاٹس اجازت کے بغیر شیئر کرنا۔", "گھر یا دفتر کی خفیہ معلومات دوسروں کو افشا کرنا۔"],
+        "en": ["Passing along a friend's personal secret while saying 'don't tell anyone.'", "Sharing screenshots of private messages without consent.", "Leaking confidential family or workplace information."],
+        "ar": ["نقل سر صديق مع قول: لا تخبر أحداً.", "مشاركة لقطات محادثات خاصة بغير إذن.", "تسريب أسرار الأسرة أو العمل."],
+        "hi": ["दोस्त का राज़ 'किसी को मत बताना' कहकर आगे फैला देना।", "निजी चैट के स्क्रीनशॉट बिना अनुमति शेयर करना।", "घर या दफ़्तर की गोपनीय जानकारी लीक करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ راز افشا کرنا امانت میں خیانت، دل آزاری اور بسا اوقات شدید خاندانی و مالی نقصان کا سبب بنتا ہے۔",
+        "en": "Because disclosing secrets is a betrayal of trust that causes deep hurt and often severe personal or family harm.",
+        "ar": "لأنه خيانة للأمانة وإيذاء لصاحب السر وقد يجرّ أضراراً جسيمة.",
+        "hi": "क्योंकि यह विश्वासघात है और इससे गहरी पीड़ा तथा पारिवारिक या आर्थिक हानि होती है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (17:34) اور صحیح مسلم (1437)؛ عام راز افشا کرنا گناہِ صغیرہ/حرام ہے، لیکن اگر اس سے شدید ضرر پہنچے یا میاں بیوی کے خاص نجی راز افشا کیے جائیں تو علماء اسے کبیرہ گناہ قرار دیتے ہیں۔",
+        "en": "Based on Quran (17:34) and Sahih Muslim (1437). Betraying ordinary confidences is a prohibited sin, escalating to a major sin when it involves intimate marital secrets or causes severe harm.",
+        "ar": "إفشاء السر محرم، ويكون كبيرة إذا ترتب عليه ضرر بالغ أو كان من أسرار الزوجية الخاصة (مسلم 1437).",
+        "hi": "क़ुरआन (17:34) और मुस्लिम (1437) के अनुसार सामान्य राज़ खोलना हराम है, और वैवाहिक राज़ या बड़ा नुक़सान होने पर कबीरा गुनाह बनता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 34, "endAyah": 34, "contextNote": { "ur": "عہد پورا کرو، بے شک عہد کے بارے میں سوال ہوگا۔", "en": "Fulfill every commitment; indeed the commitment will be questioned.", "ar": "وأوفوا بالعهد إن العهد كان مسؤولاً.", "hi": "वादे पूरे करो, निश्चय ही वादे के बारे में पूछा जाएगा।" } }
+      ],
+      "hadithIds": ["muslim_1437"],
+      "worldlyConsequences": {
+        "ur": "اعتماد کا مکمل خاتمہ، دوستی اور ازدواجی رشتوں کا ٹوٹنا۔",
+        "en": "Complete loss of trust and breakdown of friendships or marriages.",
+        "ar": "فقدان الثقة وتدمير العلاقات الزوجية والاجتماعية.",
+        "hi": "विश्वास की पूर्ण समाप्ति और रिश्तों का टूटना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "امانت شکنی اور عہد کی خلاف ورزی پر قیامت کے دن بازپرس اور بدترین مقام کی وعید (17:34، مسلم 1437)۔",
+        "en": "Accountability for broken trusts and severe warning for betraying intimate confidences (17:34, Muslim 1437).",
+        "ar": "المساءلة عن العهد والوعيد الشديد لخائن الأمانة (مسلم 1437).",
+        "hi": "अमानत में ख़यानत पर क़यामत के दिन कड़ी जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "لوگ ایک دوسرے پر اعتماد کرنا چھوڑ دیتے ہیں اور مشورے و ہمدردی کی فضا ختم ہو جاتی ہے۔",
+        "en": "Makes people afraid to confide or seek counsel, eroding emotional safety in communities.",
+        "ar": "يُفقد المجتمع الأمان النفسي والثقة المتبادلة.",
+        "hi": "लोग एक-दूसरे पर भरोसा करना छोड़ देते हैं और आपसी सुरक्षा की भावना घटती है।"
+      },
+      "preventionSteps": {
+        "ur": ["جو بات اعتماد میں بتائی جائے اسے اپنے دل میں محفوظ رکھیں۔", "کسی کے راز کو مذاق یا گپ شپ کا موضوع نہ بنائیں۔", "نجی پیغامات کو ہمیشہ نجی رکھیں۔"],
+        "en": ["Guard every confidence entrusted to you as a sacred trust.", "Never turn someone's secret into casual conversation.", "Treat private messages as strictly confidential."],
+        "ar": ["حفظ المجالس والأمانات.", "عدم جعل أسرار الناس مادة للحديث.", "صون الرسائل الخاصة."],
+        "hi": ["भरोसे में बताई बात को हमेशा सुरक्षित रखें।", "किसी के राज़ को गपशप का विषय न बनाएँ।", "निजी संदेशों को निजी ही रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی توبہ کریں اور آئندہ رازداری کا عہد کریں۔", "جن لوگوں کو راز بتایا ہو ان سے اسے آگے نہ پھیلانے کی درخواست کریں۔", "صاحبِ راز سے معافی مانگیں۔"],
+        "en": ["Repent sincerely to Allah and vow to protect confidences.", "Ask anyone you told not to spread the information further.", "Apologize to the person whose trust you broke."],
+        "ar": ["التوبة النصوح.", "الطلب ممن أُخبر بعدم نشر السر.", "الاعتذار لصاحب السر."],
+        "hi": ["अल्लाह से तौबा करें, जिन्हें राज़ बताया उनसे आगे न फैलाने को कहें और संबंधित व्यक्ति से क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "صاحبِ راز سے معافی مانگنا اور ممکنہ نقصان کو روکنا یا تلافی کرنا ضروری ہے۔",
+        "en": "Seek forgiveness from the affected person and take practical steps to contain and repair any harm.",
+        "ar": "الاستحلال من صاحب السر وتدارك ما يمكن من الضرر.",
+        "hi": "संबंधित व्यक्ति से माफ़ी माँगें और नुक़सान को रोकने व सुधारने का प्रयास करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر کوئی راز کسی بے گناہ پر ظلم، جرم یا سنگین خطرے کی سازش سے متعلق ہو تو اسے مجاز قانونی ادارے کو بتانا ضرر روکنے کے لیے جائز بلکہ بسا اوقات واجب ہوتا ہے۔",
+        "en": "Confidentiality never covers plots to commit murder, abuse, or serious harm; reporting imminent harm to legitimate authorities is permissible and often obligatory to protect the innocent.",
+        "ar": "لا يدخل في حفظ السر التستر على جريمة أو أذى محقق يهدد الأبرياء؛ فإبلاغ الجهات المختصة لدفع الضرر مشروع.",
+        "hi": "किसी निर्दोष के विरुद्ध अपराध या गंभीर ख़तरे की साज़िश को छिपाना अमानत नहीं है; वैध अधिकारियों को सूचित करना उचित है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:34", "url": "https://quran.com/17/34" },
+        { "title": "Sahih Muslim 1437", "url": "https://sunnah.com/muslim:1437" }
+      ],
+      "relatedSinIds": ["revealing_marital_intimacy", "breach_of_trust_khiyanah", "tale_bearing_nameemah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "breaking_promises",
+      "arabicName": "إخلاف الوعد",
+      "urduName": "وعدہ خلافی کرنا",
+      "englishName": "Breaking Promises",
+      "hindiName": "वादाख़िलाफ़ी करना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "trust_covenants_speech",
+      "subcategoryLabel": { "ur": "عہد اور امانتِ کلام", "en": "Trust & Covenants in Speech", "ar": "الأمانة والوفاء بالقول", "hi": "वाणी की अमानत और वादा" },
+      "definition": {
+        "ur": "جائز کام کا وعدہ کر کے بغیر کسی حقیقی عذر کے جان بوجھ کر اسے پورا نہ کرنا۔",
+        "en": "Making a lawful promise and deliberately failing to honor it without a genuine excuse or prior intention to fulfill it.",
+        "ar": "عدم الوفاء بما وعد به من أمر مشروع عمداً بغير عذر قاهر.",
+        "hi": "किसी जायज़ काम का वादा करके बिना किसी वास्तविक मजबूरी के जानबूझकर उसे न निभाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (17:34، 61:2-3) میں عہد پورا کرنے کا حکم ہے اور جو کام نہ کرو اس کی بات کہنے پر اللہ کی شدید ناراضی بیان کی گئی ہے۔ صحیحین (بخاری 33، مسلم 59) میں وعدہ خلافی کو منافق کی تین نمایاں علامتوں میں شمار کیا گیا ہے۔",
+        "en": "The Quran (17:34, 61:2-3) commands honoring commitments and states that saying what one does not do is greatly hateful to Allah. Sahih al-Bukhari (33) and Sahih Muslim (59) list breaking promises among the three classic signs of hypocrisy.",
+        "ar": "أمر الله بالوفاء بالعهد وذمّ قول ما لا يُفعل (61:2-3)، وعدّ الصحيحان (البخاري 33، مسلم 59) إخلاف الوعد من علامات المنافق.",
+        "hi": "क़ुरआन (17:34, 61:2-3) और सहीह बुख़ारी (33) व मुस्लिम (59) में वादाख़िलाफ़ी को मुनाफ़िक़ की निशानियों में गिना गया है।"
+      },
+      "examples": {
+        "ur": ["قرض واپسی، ملاقات یا کام کی تکمیل کا وقت دے کر بلا عذر مکر جانا۔", "دل میں پورا نہ کرنے کی نیت رکھ کر محض ٹالنے کے لیے وعدہ کرنا۔", "کاروباری یا ملازمت کے جائز معاہدوں کی شرائط توڑنا۔"],
+        "en": ["Giving a date to repay a debt, attend a meeting, or deliver work and casually breaking it.", "Promising just to brush someone off with no real intention of fulfilling it.", "Violating agreed terms of lawful business or employment commitments."],
+        "ar": ["الإخلاف في مواعيد سداد الديون أو العمل بلا عذر.", "الوعد بنية عدم الوفاء لمجرد التخلص.", "نكث شروط العقود المشروعة."],
+        "hi": ["क़र्ज़ लौटाने या काम पूरा करने का समय देकर बिना कारण मुकर जाना।", "टालने के लिए झूठा वादा करना।", "व्यापारिक समझौतों की शर्तें तोड़ना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ وعدہ خلافی عملی نفاق کی علامت ہے، دوسروں کا وقت اور مفاد ضائع کرتی ہے اور اعتماد ختم کرتی ہے۔",
+        "en": "Because breaking promises reflects practical hypocrisy, wastes others' time and resources, and erodes reliability.",
+        "ar": "لأنه من خصال النفاق العملي ويضر الناس ويهدم الثقة.",
+        "hi": "क्योंकि यह व्यावहारिक निफ़ाक़ की निशानी है और दूसरों का समय व भरोसा नष्ट करती है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (17:34، 61:2-3) اور صحیحین (بخاری 33، مسلم 59)؛ فقہاء کے نزدیک معاہدوں اور پختہ وعدوں کی قصداً خلاف ورزی حرام ہے، جبکہ بعض نفلی تبرعی وعدوں میں فقہاء کے مابین تفصیلی آراء ہیں (البتہ نیتِ خلف بالاتفاق گناہ ہے)۔",
+        "en": "Grounded in Quran (17:34, 61:2-3), Bukhari (33), and Muslim (59). Breaking binding agreements or promising with intent to deceive is unanimously sinful; scholars discuss nuance regarding purely voluntary favors when unexpected hardship arises.",
+        "ar": "نكث العهد والوعد بنية الإخلاف محرم بلا خلاف، وتفصيل الفقهاء في الوعد التبرعي عند العذر معروف، والوفاء واجب عند جمع كبير من العلماء.",
+        "hi": "क़ुरआन (61:2-3) और बुख़ारी (33) के अनुसार जानबूझकर वादा तोड़ना गुनाह है; स्वैच्छिक वादे में मजबूरी होने पर विद्वानों में विवरण मिलता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 34, "endAyah": 34, "contextNote": { "ur": "عہد پورا کرو، بے شک عہد کی بازپرس ہوگی۔", "en": "Fulfill every commitment; indeed the commitment will be questioned.", "ar": "وأوفوا بالعهد إن العهد كان مسؤولاً.", "hi": "वादा पूरा करो, निश्चय ही उसके बारे में पूछा जाएगा।" } },
+        { "surahNumber": 61, "startAyah": 2, "endAyah": 3, "contextNote": { "ur": "اللہ کے نزدیک یہ سخت ناراضی کی بات ہے کہ تم وہ کہو جو کرتے نہیں۔", "en": "Great is hatred in the sight of Allah that you say what you do not do.", "ar": "كبر مقتاً عند الله أن تقولوا ما لا تفعلون.", "hi": "अल्लाह के यहाँ यह बड़ी नाराज़गी की बात है कि तुम वह कहो जो करते नहीं।" } }
+      ],
+      "hadithIds": ["bukhari_33", "muslim_59"],
+      "worldlyConsequences": {
+        "ur": "ساکھ کی تباہی، کاروباری نقصان اور لوگوں کی بدگمانی۔",
+        "en": "Damaged reputation, lost opportunities, and strained personal and professional ties.",
+        "ar": "سقوط المصداقية وخسارة العلاقات والأعمال.",
+        "hi": "साख का नुक़सान, व्यापारिक हानि और लोगों का अविश्वास।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کی سخت ناراضی، عہد کی بازپرس اور نفاق کی صفت سے متصف ہونے کی وعید (61:3، بخاری 33)۔",
+        "en": "Incurs divine displeasure, questioning over broken commitments, and resemblance to hypocrites (61:3, Bukhari 33).",
+        "ar": "مقت الله والمساءلة عن العهد والاتصاف بخصلة من خصال النفاق.",
+        "hi": "अल्लाह की नाराज़गी, वादे का हिसाब और मुनाफ़िक़ की आदत अपनाने की चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرتی نظم و ضبط اور معاشی معاملات کمزور پڑتے ہیں اور وقت کی قدر ختم ہوتی ہے۔",
+        "en": "Weakens social punctuality, economic reliability, and mutual dependability.",
+        "ar": "يُفسد نظام التعاملات التجارية والاجتماعية.",
+        "hi": "सामाजिक अनुशासन और आर्थिक विश्वसनीयता कमज़ोर होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["اتنا ہی وعدہ کریں جتنا آپ واقعی پورا کر سکتے ہوں اور 'ان شاء اللہ' کہیں۔", "وعدے اور اوقات لکھ کر یاد رکھیں۔", "حقیقی مجبوری پیش آجائے تو پہلے سے معذرت اور اطلاع دیں۔"],
+        "en": ["Promise only what you realistically intend and can fulfill, saying 'In sha'Allah.'", "Write down commitments and deadlines so you do not forget.", "Notify and apologize in advance if a genuine unforeseen emergency occurs."],
+        "ar": ["عدم الوعد إلا بما يقدر عليه مع قول إن شاء الله.", "تدوين المواعيد والالتزامات.", "الاعتذار المسبق عند طروء عذر حقيقي."],
+        "hi": ["उतना ही वादा करें जितना निभा सकें और 'इंशाअल्लाह' कहें।", "वादे और समय लिखकर याद रखें।", "असली मजबूरी आने पर पहले से सूचित कर माफ़ी माँगें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["وعدہ خلافی پر اللہ سے استغفار کریں۔", "اگر ابھی وعدہ پورا کرنا ممکن ہو تو فوراً پورا کریں۔", "متاثرہ شخص سے معذرت کریں اور اگر کوئی نقصان ہوا ہو تو تلافی کریں۔"],
+        "en": ["Seek Allah's forgiveness for breaking your word.", "Fulfill the promise now if it is still possible.", "Apologize sincerely to the person affected and make up for any inconvenience or loss."],
+        "ar": ["الاستغفار والتوبة.", "الوفاء بالوعد إن بقي ممكناً.", "الاعتذار وجبر الضرر إن وقع."],
+        "hi": ["अल्लाह से माफ़ी माँगें, संभव हो तो वादा पूरा करें और प्रभावित व्यक्ति से क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ فریق سے معافی اور معاہدے یا مالی وعدے کی صورت میں حق کی ادائیگی لازم ہے۔",
+        "en": "Apologize and fulfill any contractual or financial obligation owed.",
+        "ar": "الاعتذار وأداء ما التزم به من حق أو عقد.",
+        "hi": "प्रभावित पक्ष से माफ़ी माँगें और किसी अनुबंध या आर्थिक दायित्व को पूरा करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر کوئی شخص سچی نیت سے وعدہ کرے لیکن غیر متوقع شرعی یا قاہری عذر کی وجہ سے پورا نہ کر سکے اور اطلاع دے دے تو وہ گناہگار نہیں ہوتا۔",
+        "en": "Someone who sincerely intended to keep a promise but was prevented by genuine unforeseen hardship and communicates respectfully is excused.",
+        "ar": "من عزم على الوفاء ثم حال دونه عذر قاهر واعتذر فلا إثم عليه.",
+        "hi": "जो सच्ची नीयत से वादा करे लेकिन अचानक वास्तविक मजबूरी के कारण न निभा पाए और सूचित कर दे, वह गुनहगार नहीं होता।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:34", "url": "https://quran.com/17/34" },
+        { "title": "Quran 61:2-3", "url": "https://quran.com/61/2-3" },
+        { "title": "Sahih al-Bukhari 33", "url": "https://sunnah.com/bukhari:33" },
+        { "title": "Sahih Muslim 59", "url": "https://sunnah.com/muslim:59" }
+      ],
+      "relatedSinIds": ["betraying_treaties_covenants", "breach_of_trust_khiyanah", "major_hypocrisy_nifaq"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "false_oath_yameen_ghamoos",
+      "arabicName": "اليمين الغموس",
+      "urduName": "جھوٹی قسم کھانا (یمینِ غموس)",
+      "englishName": "False Oath (Al-Yameen al-Ghamoos)",
+      "hindiName": "झूठी क़सम खाना (यमीन-ए-ग़मूस)",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "deception_speech",
+      "subcategoryLabel": { "ur": "دھوکہ دہی اور غلط بیانی", "en": "Deception & False Speech", "ar": "آفات الكذب والبهتان", "hi": "धोखा और असत्य वाणी" },
+      "definition": {
+        "ur": "ماضی یا حال کی کسی بات پر جان بوجھ کر اللہ کے نام کی جھوٹی قسم کھانا، خصوصاً کسی کا حق مارنے کے لیے۔",
+        "en": "Deliberately swearing a false oath in Allah's name about a past or present matter, especially to usurp someone's right.",
+        "ar": "الحلف بالله كاذباً عمداً على أمر ماضٍ أو حاضر، لا سيما لاقتطاع حق امرئ.",
+        "hi": "किसी बीती या वर्तमान बात पर जानबूझकर अल्लाह के नाम की झूठी क़सम खाना, विशेषकर किसी का हक़ मारने के लिए।"
+      },
+      "explanation": {
+        "ur": "اسے 'یمینِ غموس' اس لیے کہا جاتا ہے کہ یہ اپنے کھانے والے کو گناہ اور جہنم کی آگ میں ڈبو دیتی ہے۔ قرآن (3:77) میں اللہ کے عہد اور قسموں کے بدلے تھوڑی قیمت لینے والوں کے لیے سخت وعید ہے، اور بخاری (6675) و مسلم (138) میں اسے کبیرہ گناہوں میں شمار کیا گیا ہے۔",
+        "en": "Called 'al-Yameen al-Ghamoos' (the plunging oath) because it plunges its speaker into sin and the Fire. The Quran (3:77) issues a severe warning against selling Allah's oaths for a small price, and Bukhari (6675) and Muslim (138) rank it among major sins.",
+        "ar": "سُميت غموساً لأنها تغمس صاحبها في الإثم ثم في النار، وقد عدّها البخاري (6675) من الكبائر وشدّد فيها القرآن (3:77) ومسلم (138).",
+        "hi": "इसे 'यमीन-ए-ग़मूस' इसलिए कहते हैं क्योंकि यह इंसान को गुनाह और आग में डुबो देती है (क़ुरआन 3:77, बुख़ारी 6675, मुस्लिम 138)।"
+      },
+      "examples": {
+        "ur": ["قرض، امانت یا زمین سے مکر کر اللہ کی جھوٹی قسم کھا لینا۔", "عدالت میں کسی کا حق دبانے کے لیے جھوٹا حلف اٹھانا۔", "تجارت میں مال بیچنے کے لیے جھوٹی قسمیں کھانا۔"],
+        "en": ["Denying a debt, deposit, or land claim by swearing falsely by Allah.", "Taking a false oath in court to defeat a rightful claim.", "Swearing false oaths about cost or quality to sell merchandise."],
+        "ar": ["إنكار دين أو أمانة بالحلف الكاذب.", "الحلف زوراً في القضاء لأكل حقوق الناس.", "الحلف الكاذب لترويج السلع."],
+        "hi": ["क़र्ज़ या अमानत से मुकरकर अल्लाह की झूठी क़सम खाना।", "अदालत में झूठा हलफ़नामा देना।", "सामान बेचने के लिए झूठी क़समें खाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اس میں اللہ کے مقدس نام کی توہین و بے حرمتی کے ساتھ ساتھ جھوٹ اور ظلم بھی شامل ہے۔",
+        "en": "Because it disrespects Allah's sacred Name while committing deliberate deception and injustice.",
+        "ar": "لأنها استهانة باسم الله العظيم مع الكذب والظلم وأكل الحقوق.",
+        "hi": "क्योंकि इसमें अल्लाह के पवित्र नाम का अनादर, झूठ और अन्याय तीनों शामिल हैं।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (3:77) اور متفق علیہ حدیث (بخاری 6675، مسلم 138) میں صراحتاً کبیرہ گناہ قرار دیا گیا ہے۔",
+        "en": "Explicitly classified as a major sin in Quran (3:77), Sahih al-Bukhari (6675), and Sahih Muslim (138).",
+        "ar": "كبيرة بنص البخاري (6675) والقرآن (3:77) وصحيح مسلم (138).",
+        "hi": "क़ुरआन (3:77), बुख़ारी (6675) और मुस्लिम (138) में स्पष्ट रूप से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 3, "startAyah": 77, "endAyah": 77, "contextNote": { "ur": "اللہ کے عہد اور اپنی قسموں کے بدلے تھوڑی قیمت لینے والوں کے لیے آخرت میں کوئی حصہ نہیں۔", "en": "Those who exchange Allah's covenant and their oaths for a small price have no share in the Hereafter.", "ar": "إن الذين يشترون بعهد الله وأيمانهم ثمناً قليلاً أولئك لا خلاق لهم في الآخرة.", "hi": "जो अल्लाह के वादे और अपनी क़समों के बदले थोड़ा लाभ लेते हैं, उनके लिए आख़िरत में कोई हिस्सा नहीं।" } }
+      ],
+      "hadithIds": ["bukhari_6675", "muslim_138"],
+      "worldlyConsequences": {
+        "ur": "رزق اور مال سے برکت کا اٹھ جانا اور دل کا اندھا پن۔",
+        "en": "Strips blessings (Barakah) from wealth and hardens the heart.",
+        "ar": "محق البركة من المال والرزق وقسوة القلب.",
+        "hi": "धन और रोज़ी से बरकत समाप्त होना और दिल सख़्त होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآن (3:77) اور مسلم (138) میں اللہ کی رحمت سے دوری اور جہنم کی سخت ترین وعید ہے کہ حق مارنے پر جنت حرام ہونے کی تنبیہ آئی ہے۔",
+        "en": "Quran (3:77) and Muslim (138) warn of Allah's wrath, deprivation of His merciful gaze, and severe punishment in the Fire.",
+        "ar": "الوعيد بسخط الله وحرمان النظر إليه واستحقاق النار (3:77، مسلم 138).",
+        "hi": "क़ुरआन (3:77) और मुस्लिम (138) में अल्लाह की नाराज़गी और जहन्नम की कठोर चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "قسم کی حرمت ختم ہو جاتی ہے، عدالتیں گمراہ ہوتی ہیں اور مظلوموں کے حقوق پامال ہوتے ہیں۔",
+        "en": "Devalues sacred oaths, misleads courts, and deprives rightful owners of justice.",
+        "ar": "تذهب هيبة اليمين وتُضلل المحاكم وتُغتصب الحقوق.",
+        "hi": "क़सम की पवित्रता घटती है, अदालतें गुमराह होती हैं और निर्दोषों के अधिकार छिनते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["بات بات پر قسم کھانے کی عادت مکمل ترک کریں۔", "اللہ کے نام کی عظمت دل میں بٹھائیں۔", "معاملات تحریری اور شفاف رکھیں تاکہ قسم کی نوبت ہی نہ آئے۔"],
+        "en": ["Stop swearing oaths casually in everyday speech.", "Revere Allah's Name deeply.", "Document agreements clearly in writing to prevent disputes."],
+        "ar": ["ترك كثرة الحلف في الكلام.", "تعظيم اسم الله تعالى.", "توثيق المعاملات والديون بالكتابة."],
+        "hi": ["बात-बात पर क़सम खाने की आदत छोड़ें।", "अल्लाह के नाम का पूरा सम्मान करें।", "लेन-देन लिखित रूप में रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اللہ کے حضور سچی ندامت کے ساتھ توبہ کریں۔", "جھوٹی قسم سے جو حق دبایا ہو اسے فوراً مالک کو لوٹائیں اور معافی مانگیں۔", "فقہی مسلک کے مطابق احتیاطاً کفارۂ یمین کی ادائیگی پر بھی مستند مفتی سے رہنمائی لیں۔"],
+        "en": ["Repent immediately to Allah with deep remorse.", "Immediately return any right or property taken via the false oath and seek forgiveness.", "Consult a qualified scholar regarding whether expiation (Kaffarah) also applies alongside repentance."],
+        "ar": ["التوبة النصوح الفورية.", "ردّ الحقوق المغتصبة لأصحابها والاستحلال منهم.", "سؤال أهل العلم حول مسألة الكفارة مع التوبة."],
+        "hi": ["तुरंत सच्ची तौबा करें और झूठी क़सम से छीना गया हक़ मालिक को लौटाकर माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "جس شخص کا مال یا حق جھوٹی قسم سے مارا گیا ہو، اس کی مکمل واپسی اور معذرت کے بغیر توبہ ادھوری رہتی ہے۔",
+        "en": "Full return of any property or right usurped through the false oath is mandatory for complete repentance.",
+        "ar": "ردّ المال أو الحق المغتصب لصاحبه شرط أساسي لتمام التوبة.",
+        "hi": "झूठी क़सम से हड़पा गया धन या हक़ पूरी तरह लौटाना तौबा की पूर्ति के लिए अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "جمہور فقہاء (حنفیہ، مالکیہ، حنابلہ) کے نزدیک یمینِ غموس اتنا بڑا گناہ ہے کہ صرف کفارہ اس کے لیے کافی نہیں بلکہ سچی توبہ اور حق کی واپسی لازم ہے، جبکہ شافعیہ توبہ کے ساتھ کفارہ بھی واجب کرتے ہیں۔",
+        "en": "The majority (Hanafi, Maliki, Hanbali) hold that Yameen Ghamoos is too grave for expiation alone and requires sincere repentance and restitution, while the Shafi'i school requires Kaffarah in addition to repentance.",
+        "ar": "يرى الجمهور أنه لا كفارة فيها لعظمها بل تلزم التوبة ورد الحقوق، وأوجب الشافعية الكفارة مع التوبة.",
+        "hi": "अधिकांश विद्वान इसके लिए सच्ची तौबा और हक़ की वापसी को अनिवार्य मानते हैं, जबकि शाफ़िई मत में कफ़्फ़ारा भी आवश्यक है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 3:77", "url": "https://quran.com/3/77" },
+        { "title": "Sahih al-Bukhari 6675", "url": "https://sunnah.com/bukhari:6675" },
+        { "title": "Sahih Muslim 138", "url": "https://sunnah.com/muslim:138" }
+      ],
+      "relatedSinIds": ["false_swearing_to_sell_goods", "false_testimony", "swearing_by_other_than_allah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "speaking_without_knowledge_religion",
+      "arabicName": "القول على الله بغير علم",
+      "urduName": "دین اور اللہ کے بارے میں بغیر علم کے بات کرنا",
+      "englishName": "Speaking About Allah & Religion Without Knowledge",
+      "hindiName": "बिना ज्ञान के अल्लाह और धर्म के बारे में बोलना",
+      "categoryId": "tongue_sins",
+      "subcategoryId": "religious_speech",
+      "subcategoryLabel": { "ur": "دینی معاملات میں زبان کی ذمہ داری", "en": "Responsibility in Religious Speech", "ar": "المسؤولية في القول في الدين", "hi": "धार्मिक विषयों में वाणी का दायित्व" },
+      "definition": {
+        "ur": "قرآن و سنت اور معتبر فقہ کے صحیح علم کے بغیر اپنی رائے یا اندازے سے کسی چیز کو حلال یا حرام قرار دینا اور فتوے دینا۔",
+        "en": "Issuing religious verdicts, declaring things lawful or unlawful, or making claims about Allah without sound Islamic knowledge.",
+        "ar": "الإفتاء والتحليل والتحريم والحديث في شرع الله بالظن والهوى بغير علم صحيح.",
+        "hi": "क़ुरआन, सुन्नत और सही धार्मिक ज्ञान के बिना अपने अनुमान से किसी चीज़ को हलाल या हराम बताना और फ़तवे देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاعراف 7:33) میں اللہ نے فواحش، ظلم اور شرک کے بعد سب سے آخر میں اللہ کے ذمے بغیر علم بات کہنے کو حرام قرار دیا ہے، اور (17:36) میں بلا علم کسی بات کے پیچھے پڑنے سے منع فرمایا۔ صحیح بخاری (100) میں جاہل رہنماؤں کے بغیر علم فتویٰ دینے کو خود گمراہ ہونے اور دوسروں کو گمراہ کرنے کا سبب بتایا گیا ہے۔",
+        "en": "In Surah al-A'raf (7:33), Allah places speaking about Him without knowledge at the pinnacle of prohibitions alongside indecency, oppression, and Shirk, and forbids pursuing what one has no knowledge of (17:36). Bukhari (100) warns of ignorant leaders issuing verdicts without knowledge, going astray and leading others astray.",
+        "ar": "جعل الله القول عليه بغير علم في قمة المحرمات (7:33)، ونهى عن قفو ما لا علم به (17:36)، وحذّر البخاري (100) من الإفتاء بغير علم فيضلون ويضلون.",
+        "hi": "क़ुरआन (7:33, 17:36) और सहीह बुख़ारी (100) में बिना ज्ञान के धर्म पर बोलने और फ़तवा देने को स्वयं भटकने तथा दूसरों को भटकाने का कारण बताया गया है।"
+      },
+      "examples": {
+        "ur": ["معتبر علم کے بغیر سوشل میڈیا پر فتوے جاری کرنا اور حلال و حرام طے کرنا۔", "تحقیق کیے بغیر ضعیف یا من گھڑت روایات کو حدیث کہہ کر پھیلانا۔", "شرمندگی سے بچنے کے لیے 'مجھے معلوم نہیں' کہنے کے بجائے اندازے سے شرعی جواب دینا۔"],
+        "en": ["Issuing rulings of Halal and Haram on social media without scholarly qualification.", "Sharing unverified quotes or fabricated stories as authentic Hadith.", "Guessing religious answers instead of humbly saying 'I do not know.'"],
+        "ar": ["التصدر للفتوى على الإنترنت بغير تأهيل علمي.", "نشر أحاديث موضوعة أو أقوال مكذوبة دون تثبت.", "الإجابة في الدين بالتخمين استحياءً من قول: لا أعلم."],
+        "hi": ["बिना योग्यता सोशल मीडिया पर हलाल-हराम के फ़तवे देना।", "बिना जाँच किए मनगढ़ंत बातों को हदीस बताकर फैलाना।", "'मुझे नहीं पता' कहने के बजाय अनुमान से धार्मिक जवाब देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ اللہ کی شریعت میں تحریف، عوام کی گمراہی اور دینی معاملات میں جھوٹ بولنے کے مترادف ہے۔",
+        "en": "Because it distorts Allah's religion, misleads seekers, and amounts to speaking falsely in Allah's name.",
+        "ar": "لأنه تحريف للشرع وتضليل للناس وتقوّل على الله تعالى.",
+        "hi": "क्योंकि इससे धर्म में विकृति आती है और लोग गुमराह होते हैं।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (7:33، 17:36) اور صحیح بخاری (100) کی رو سے یہ بالاتفاق سنگین کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin based on Quran (7:33, 17:36) and Sahih al-Bukhari (100).",
+        "ar": "من أعظم الكبائر بنص القرآن (7:33، 17:36) وصحيح البخاري (100).",
+        "hi": "क़ुरआन (7:33, 17:36) और सहीह बुख़ारी (100) के अनुसार यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 7, "startAyah": 33, "endAyah": 33, "contextNote": { "ur": "میرے رب نے اللہ پر بغیر علم بات کہنے کو حرام قرار دیا ہے۔", "en": "My Lord has forbidden that you say about Allah that which you do not know.", "ar": "وأن تقولوا على الله ما لا تعلمون.", "hi": "मेरे रब ने अल्लाह के बारे में बिना ज्ञान बोलने को हराम किया है।" } },
+        { "surahNumber": 17, "startAyah": 36, "endAyah": 36, "contextNote": { "ur": "جس چیز کا تمہیں علم نہ ہو اس کے پیچھے نہ پڑو۔", "en": "Do not pursue that of which you have no knowledge.", "ar": "ولا تقف ما ليس لك به علم.", "hi": "जिस बात का तुम्हें ज्ञान न हो उसके पीछे न पड़ो।" } }
+      ],
+      "hadithIds": ["bukhari_100"],
+      "worldlyConsequences": {
+        "ur": "دینی انتشار، خاندانوں اور عبادات میں غلط مسائل کا رواج اور علماء کے علم سے بے اعتنائی۔",
+        "en": "Spreads religious confusion, faulty worship or family rulings, and disrespect for authentic scholarship.",
+        "ar": "انتشار الفتن والجهل وفساد عبادات الناس ومعاملاتهم.",
+        "hi": "धार्मिक भ्रम, ग़लत मसलों का प्रसार और प्रामाणिक ज्ञान की उपेक्षा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بغیر علم فتویٰ دے کر گمراہ کرنے والے پر اپنی خطا کے ساتھ گمراہ ہونے والوں کا وبال بھی پڑ سکتا ہے (بخاری 100)۔",
+        "en": "Those who mislead others with ignorant rulings carry a heavy burden on the Day of Judgment (Bukhari 100).",
+        "ar": "تحمّل وزر الضلال وإضلال الآخرين يوم القيامة.",
+        "hi": "बिना ज्ञान दूसरों को भटकाने वालों पर भारी बोझ होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "لوگ غلط شرعی فیصلوں (جیسے طلاق، وراثت یا تکفیر) میں مبتلا ہو کر شدید نقصان اٹھاتے ہیں۔",
+        "en": "Causes severe real-world harm in sensitive matters like marriage, divorce, inheritance, and accusations of disbelief.",
+        "ar": "يوقع الناس في أخطاء خطيرة في الطلاق والمواريث والتكفير.",
+        "hi": "तलाक़, विरासत और तकफ़ीर जैसे संवेदनशील मामलों में समाज को भारी क्षति होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["جس مسئلے کا یقینی علم نہ ہو اس پر بے جھجک کہیں: 'مجھے علم نہیں، مستند عالم سے پوچھیں۔'", "قرآن و حدیث کا حوالہ دینے سے پہلے اصل مستند مصادر سے تصدیق کریں۔", "معتبر علماء سے باقاعدہ دینی علم سیکھیں۔"],
+        "en": ["Say 'I do not know—please ask a qualified scholar' whenever uncertain.", "Verify every Quranic verse and Hadith citation from authentic sources before sharing.", "Study Islamic sciences methodically with qualified teachers."],
+        "ar": ["قول: لا أعلم فيما لا يتيقنه وإحالة السائل لأهل العلم.", "التحقق من النصوص قبل نشرها.", "طلب العلم من مصادره الموثوقة."],
+        "hi": ["निश्चित ज्ञान न होने पर निःसंकोच कहें 'मुझे नहीं पता, किसी योग्य आलिम से पूछें।'", "संदर्भ साझा करने से पहले प्रामाणिक स्रोतों से जाँच करें।", "सही स्रोतों से ज्ञान प्राप्त करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ تعالیٰ سے سچی ندامت اور توبہ کریں۔", "اگر کسی کو غلط مسئلہ بتایا ہو تو اس تک پہنچ کر فوراً درستگی کریں۔", "غلط دینی پوسٹ یا ویڈیو کو حذف کر کے صحیح وضاحت جاری کریں۔"],
+        "en": ["Repent sincerely to Allah.", "Contact anyone you gave a wrong ruling to and correct it immediately.", "Delete erroneous religious posts and publish a clear correction."],
+        "ar": ["التوبة النصوح إلى الله.", "تصحيح الفتوى الخطأ لمن سألك.", "حذف المنشورات الخاطئة وبيان الصواب."],
+        "hi": ["अल्लाह से तौबा करें, जिन्हें ग़लत मसला बताया हो उन्हें सुधारें और ग़लत पोस्ट हटाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "جن لوگوں تک غلط شرعی بات پہنچائی گئی ہو ان تک صحیح مسئلہ پہنچانا توبہ کا لازمی حصہ ہے۔",
+        "en": "Correcting the misinformation for everyone you misled is essential to completing repentance.",
+        "ar": "إيصال التصحيح لمن أخطأت في حقهم من تمام التوبة.",
+        "hi": "जिन लोगों तक ग़लत धार्मिक जानकारी पहुँची है, उन तक सही बात पहुँचाना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "صحابہ کرام اور ائمہ اربعہ جیسے جلیل القدر علماء بھی بکثرت 'لا ادری' (مجھے معلوم نہیں) فرمایا کرتے تھے، جو علمی دیانت کی علامت ہے۔",
+        "en": "Even great Companions and the four Imams frequently answered 'I do not know,' treating intellectual honesty as half of knowledge.",
+        "ar": "كان الصحابة والأئمة يكثرون من قول لا أدري ورعاً وأمانة علمية.",
+        "hi": "सहाबा और महान इमाम भी अक्सर 'ला अदरी' (मुझे नहीं पता) कह देते थे, जो सच्ची विद्वता की पहचान है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 7:33", "url": "https://quran.com/7/33" },
+        { "title": "Quran 17:36", "url": "https://quran.com/17/36" },
+        { "title": "Sahih al-Bukhari 100", "url": "https://sunnah.com/bukhari:100" }
+      ],
+      "relatedSinIds": ["fabricating_lies_on_prophet", "distorting_revelation_tafsir_opinion", "unjust_takfir_calling_kafir"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    }
+  ]
+}

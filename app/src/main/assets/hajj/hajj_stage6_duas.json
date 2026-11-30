@@ -1,0 +1,625 @@
+{
+  "duas": [
+    {
+      "id": "dua_01_leaving_home",
+      "orderIndex": 1,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "1. Leaving Home for the Sacred Journey",
+        "ur": "1۔ سفرِ حج و عمرہ کے لیے گھر سے نکلتے وقت کی دعا",
+        "ar": "١. الدعاء عند الخروج من المنزل للسفر",
+        "hi": "1. हज व उमराह यात्रा के लिए घर से निकलते समय की दुआ"
+      },
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "transliteration": "Bismillahi tawakkaltu 'alallah, la hawla wa la quwwata illa billah.",
+      "translationEn": "In the name of Allah, I place my trust in Allah; there is no power and no strength except through Allah.",
+      "translationUr": "اللہ کے نام سے، میں نے اللہ پر بھروسہ کیا؛ گناہ سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ ہی کی توفیق سے ہے۔",
+      "arabicExplanation": "ذكر نبوي ثابت يقال عند الخروج من البيت فيُكفى العبد ويُوقى ويُهدى بإذن الله.",
+      "translationHi": "अल्लाह के नाम से, मैंने अल्लाह पर भरोसा किया; कोई शक्ति और सामर्थ्य नहीं सिवाय अल्लाह की मदद के।",
+      "source": "Sunan Abi Dawud 5095; Jami' at-Tirmidhi 3426",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/abudawud:5095",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Authentic Prophetic supplication for stepping out of one's home in trust of Allah.",
+        "ur": "گھر سے نکلتے وقت توکل علی اللہ کی صحیح مسنون دعا۔",
+        "ar": "دعاء نبوي صحيح عند الخروج من المنزل.",
+        "hi": "घर से निकलते समय अल्लाह पर भरोसे की प्रामाणिक नबवी दुआ।"
+      }
+    },
+    {
+      "id": "dua_02_travelling",
+      "orderIndex": 2,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "2. Boarding Transport & Travelling (Dua al-Safar)",
+        "ur": "2۔ سواری پر بیٹھنے اور سفر کی مسنون دعا",
+        "ar": "٢. دعاء الركوب والسفر",
+        "hi": "2. सवारी पर बैठने व यात्रा की दुआ (दुआ-ए-सफ़र)"
+      },
+      "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ",
+      "transliteration": "Allahu Akbar (3x). Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila Rabbina lamunqalibun. Allahumma inna nas'aluka fi safarina hadhal-birra wat-taqwa, wa minal-'amali ma tarda. Allahumma hawwin 'alayna safarana hadha watwi 'anna bu'dah.",
+      "translationEn": "Allah is the Greatest (3x). Glory be to Him who has subjected this to us, and we could never have subdued it ourselves, and surely to our Lord we shall return (43:13–14). O Allah, we ask You on this journey for righteousness, piety, and deeds pleasing to You. O Allah, make this journey easy for us and shorten its distance.",
+      "translationUr": "اللہ سب سے بڑا ہے (تین بار)۔ پاک ہے وہ ذات جس نے اس سواری کو ہمارے تابع کر دیا حالانکہ ہم اسے قابو کرنے والے نہ تھے، اور بے شک ہم اپنے رب کی طرف لوٹنے والے ہیں۔ اے اللہ! ہم تجھ سے اس سفر میں نیکی، تقویٰ اور تیرے پسندیدہ عمل کا سوال کرتے ہیں؛ اس سفر کو ہم پر آسان فرما اور اس کی مسافت سمیٹ دے۔",
+      "arabicExplanation": "دعاء السفر الثابت في صحيح مسلم يجمع بين آية الزخرف (١٣-١٤) وسؤال البر والتقوى وتيسير السفر وحفظ الأهل.",
+      "translationHi": "अल्लाह सबसे बड़ा है (3 बार)। पाक है वह जिसने इसे हमारे वश में किया और हम अपने रब की ओर लौटने वाले हैं। हे अल्लाह! इस यात्रा में हम तुझसे नेकी, तक़वा और तेरी प्रसन्नता के कर्म माँगते हैं; यह यात्रा हमारे लिए आसान कर दे।",
+      "source": "Quran 43:13–14; Sahih Muslim 1342",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/muslim:1342a",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Combines Quran 43:13–14 with the authentic Prophetic travel supplication from Sahih Muslim.",
+        "ur": "قرآن 43:13-14 اور صحیح مسلم کی مستند دعائے سفر پر مشتمل۔",
+        "ar": "يجمع بين آية الزخرف ودعاء السفر الثابت في صحيح مسلم.",
+        "hi": "क़ुरआन 43:13–14 और सहीह मुस्लिम की प्रामाणिक यात्रा दुआ का संगम।"
+      }
+    },
+    {
+      "id": "dua_03_entering_ihram",
+      "orderIndex": 3,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "3. Entering Ihram at the Meeqat (Niyyah Utterance)",
+        "ur": "3۔ میقات پر احرام میں داخل ہونے کے کلمات (نیت)",
+        "ar": "٣. التلفظ بالنسك عند الإحرام من الميقات",
+        "hi": "3. मीक़ात पर इहराम में प्रवेश (नीयत के शब्द)"
+      },
+      "arabic": "لَبَّيْكَ اللَّهُمَّ عُمْرَةً  /  لَبَّيْكَ اللَّهُمَّ حَجًّا  /  لَبَّيْكَ اللَّهُمَّ عُمْرَةً وَحَجًّا",
+      "transliteration": "Labbayk Allahumma 'Umratan (for Umrah) / Labbayk Allahumma Hajjan (for Ifrad or Tamattu' Hajj) / Labbayk Allahumma 'Umratan wa Hajjan (for Qiran).",
+      "translationEn": "Here I am, O Allah, for Umrah / Here I am, O Allah, for Hajj / Here I am, O Allah, for Umrah and Hajj together.",
+      "translationUr": "حاضر ہوں اے اللہ عمرہ کے لیے / حاضر ہوں اے اللہ حج کے لیے / حاضر ہوں اے اللہ عمرہ اور حج دونوں کے لیے۔",
+      "arabicExplanation": "التلبية بالنسك المشروع بحسب نوعه (عمرة أو إفراد أو قران) كما ثبت في الصحيحين.",
+      "translationHi": "हाज़िर हूँ हे अल्लाह उमराह के लिए / हज के लिए / उमराह और हज दोनों के लिए।",
+      "source": "Sahih al-Bukhari 1562; Sahih Muslim 1218, 1251",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/muslim:1251a",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "If fearing genuine illness or obstruction, scholars allow adding the Prophetic stipulation (Ishtirat): 'Fa-in habasani habisun famahilli haythu habastani' (Bukhari 5089; Muslim 1207).",
+        "ur": "شدید بیماری یا رکاوٹ کے اندیشے میں مسنون اشتراط «فإن حبسني حابس فمحلي حيث حبستني» (بخاری 5089، مسلم 1207) کہنا بعض مسالک میں مشروع ہے۔",
+        "ar": "ولمن خاف عائقاً أو مرضاً أن يشترط بقوله: «فإن حبسني حابس فمحلي حيث حبستني» (البخاري ٥٠٨٩ ومسلم ١٢٠٧) مع مراعاة خلاف المذاهب في الاشتراط.",
+        "hi": "गंभीर बीमारी या बाधा की आशंका होने पर कुछ विद्वान हदीस (बुख़ारी 5089, मुस्लिम 1207) के अनुसार शर्त (इश्तिरात) जोड़ने की अनुमति देते हैं।"
+      }
+    },
+    {
+      "id": "dua_04_talbiyah",
+      "orderIndex": 4,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "4. Talbiyah (Proclamation Throughout Ihram)",
+        "ur": "4۔ تلبیہ (احرام کے دوران مسلسل ذکر)",
+        "ar": "٤. التلبية النبوية طوال الإحرام",
+        "hi": "4. तलबिया (इहराम की अवस्था में निरंतर पुकार)"
+      },
+      "arabic": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
+      "transliteration": "Labbayk Allahumma labbayk, labbayka la sharika laka labbayk, innal-hamda wan-ni'mata laka wal-mulk, la sharika lak.",
+      "translationEn": "Here I am at Your service, O Allah, here I am. Here I am, You have no partner, here I am. Verily all praise, grace, and sovereignty belong to You; You have no partner.",
+      "translationUr": "حاضر ہوں اے اللہ میں حاضر ہوں، تیرا کوئی شریک نہیں، میں حاضر ہوں۔ بے شک تمام تعریفیں، نعمتیں اور بادشاہی تیری ہی ہیں، تیرا کوئی شریک نہیں۔",
+      "arabicExplanation": "شعار التوحيد الأعظم في الحج والعمرة؛ يرفع الرجال أصواتهم بها وتُسرّ النساء بها.",
+      "translationHi": "हाज़िर हूँ हे अल्लाह मैं हाज़िर हूँ, तेरा कोई साझी नहीं। निश्चय ही समस्त प्रशंसा, कृपा और प्रभुत्व तेरा ही है, तेरा कोई साझी नहीं।",
+      "source": "Sahih al-Bukhari 1549; Sahih Muslim 1184",
+      "grading": "Sahih (Agreed Upon)",
+      "sourceUrl": "https://sunnah.com/bukhari:1549",
+      "linkedDuaDataId": "dua_hajj_talbiyah",
+      "scholarlyClarityNote": {
+        "en": "Recited from entering Ihram until starting Tawaf (in Umrah) or throwing the first pebble at Jamarat al-Aqabah on 10 Dhul-Hijjah (in Hajj).",
+        "ur": "عمرہ میں طواف شروع کرنے تک اور حج میں 10 ذوالحجہ کو جمرۂ عقبہ پر پہلی کنکری مارنے تک پڑھا جاتا ہے۔",
+        "ar": "تستمر في العمرة حتى الشروع في الطواف، وفي الحج حتى رمي جمرة العقبة يوم النحر.",
+        "hi": "उमराह में तवाफ़ शुरू करने तक और हज में 10 ज़िल-हिज्जा को बड़े जमरह की पहली कंकड़ी मारने तक पढ़ा जाता है।"
+      }
+    },
+    {
+      "id": "dua_05_entering_masjid_haram",
+      "orderIndex": 5,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "5. Entering Masjid al-Haram (Right Foot First)",
+        "ur": "5۔ مسجدِ حرام میں داخل ہونے کی مسنون دعا",
+        "ar": "٥. دعاء دخول المسجد الحرام",
+        "hi": "5. मस्जिद अल-हरम में प्रवेश की दुआ"
+      },
+      "arabic": "بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+      "transliteration": "Bismillahi was-salatu was-salamu 'ala Rasulillah, Allahumma-ftah li abwaba rahmatik.",
+      "translationEn": "In the name of Allah, and peace and blessings upon the Messenger of Allah. O Allah, open for me the gates of Your mercy.",
+      "translationUr": "اللہ کے نام سے، اور رسول اللہ ﷺ پر درود و سلام۔ اے اللہ! میرے لیے اپنی رحمت کے دروازے کھول دے۔",
+      "arabicExplanation": "الدعاء النبوي المأثور عند دخول المسجد الحرام وسائر المساجد، ويُسن تقديم الرجل اليمنى.",
+      "translationHi": "अल्लाह के नाम से और रसूलुल्लाह ﷺ पर सलाम। हे अल्लाह! मेरे लिए अपनी दया के द्वार खोल दे।",
+      "source": "Sahih Muslim 713; Sunan Abi Dawud 465",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/muslim:713a",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "This is the authentic Prophetic Masjid-entry supplication used for Masjid al-Haram and all mosques.",
+        "ur": "مسجدِ حرام اور تمام مساجد میں داخلے کی یہی صحیح مسنون دعا ہے۔",
+        "ar": "هذا هو الدعاء النبوي الصحيح الثابت عند دخول كل مسجد بما فيه المسجد الحرام.",
+        "hi": "मस्जिद अल-हरम सहित सभी मस्जिदों में प्रवेश की यही प्रामाणिक नबवी दुआ है।"
+      }
+    },
+    {
+      "id": "dua_06_seeing_kaabah",
+      "orderIndex": 6,
+      "category": "UNESTABLISHED_POPULAR_CLARIFICATION",
+      "occasion": {
+        "en": "6. Seeing the Ka'bah (Clarifying Authentic Practice vs. Unestablished Wording)",
+        "ur": "6۔ کعبۃ اللہ پر پہلی نظر (مستند عمل بمقابلہ غیر ثابت الفاظ کی وضاحت)",
+        "ar": "٦. عند رؤية الكعبة المشرفة (تمييز الثابت من غير الثابت)",
+        "hi": "6. काबा देखने पर दुआ (प्रामाणिक परंपरा बनाम अप्रमाणित शब्दों का अंतर)"
+      },
+      "arabic": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، فَحَيِّنَا رَبَّنَا بِالسَّلَامِ",
+      "transliteration": "Allahumma Antas-Salamu wa minkas-salam, fahayyina Rabbana bis-salam (reported from Umar ibn al-Khattab RA) — plus any sincere personal Dua.",
+      "translationEn": "O Allah, You are Peace and from You comes peace; so greet us, our Lord, with peace. (Scholarly note: No specific raised-chain wording from the Prophet ﷺ is authentically established exclusively for first seeing the Ka'bah; the statement above is authentically reported from Umar RA, and a pilgrim may supplicate freely with humility.)",
+      "translationUr": "اے اللہ! تو ہی سلامتی والا ہے اور تیری ہی طرف سے سلامتی ہے، پس اے ہمارے رب ہمیں سلامتی کے ساتھ زندہ رکھ۔ (علمی وضاحت: کعبہ پر پہلی نظر کے وقت نبی ﷺ سے کوئی مخصوص مرفوع دعا ثابت نہیں؛ مذکورہ کلمات حضرت عمرؓ سے مروی ہیں، اور اس موقع پر ہر جائز ذاتی دعا مانگنا مستحب ہے)۔",
+      "arabicExplanation": "تنبيه علمي: لم يثبت عن النبي ﷺ دعاء مرفوع خاص برؤية الكعبة (وحديث «اللهم زد هذا البيت تشريفاً» ضعيف الإسناد كما بيّن المحدثون)، وإنما ثبت أثر عمر رضي الله عنه المذكور، ويُشرع الدعاء بما شاء من خيري الدنيا والآخرة.",
+      "translationHi": "हे अल्लाह! तू ही शांति है और तुझी से शांति है, हमारे रब हमें शांति प्रदान कर। (विद्वत्तापूर्ण स्पष्टता: काबा पर पहली नज़र पड़ने की कोई विशेष मर्फ़ू नबवी दुआ प्रामाणिक रूप से सिद्ध नहीं है; उपर्युक्त कथन हज़रत उमर रज़ि. से वर्णित है और इस अवसर पर कोई भी सच्ची व्यक्तिगत दुआ करना उत्तम है।)",
+      "source": "Musannaf Ibn Abi Shaybah (Athar of Umar RA); Hadith scholars note 'Allahumma zid hadhal-bayta tashrifan' has a weak chain",
+      "grading": "Authentic Athar of Companion (Umar RA); Popular Marfu' wording graded Weak",
+      "sourceUrl": "https://dorar.net/",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Clarification: Popular 'Allahumma zid hadhal-bayta tashrifan...' is widely circulated in pilgrim booklets but graded weak as a Prophetic Hadith (though its meaning is good and permissible as a personal dua without attributing it to the Prophet ﷺ).",
+        "ur": "وضاحت: مشہور دعا «اللهم زد هذا البيت تشريفاً...» بطورِ مرفوع حدیث ضعیف ہے، تاہم اچھے مفہوم کے سبب بغیر نسبتِ نبوی کے بطورِ عام دعا پڑھی جا سکتی ہے۔",
+        "ar": "توضيح: صيغة «اللهم زد هذا البيت تشريفاً...» ضعيفة الرفع إلى النبي ﷺ، ويجوز الدعاء بمعناها كدعاء عام دون الجزم بنسبتها للنبي ﷺ.",
+        "hi": "स्पष्टीकरण: प्रचलित 'अल्लाहुम्मा ज़िद हाज़ल-बैता तशरीफ़न...' नबवी हदीस के रूप में कमज़ोर (ज़ईफ़) है, यद्यपि अच्छे अर्थ के कारण सामान्य व्यक्तिगत दुआ के रूप में पढ़ी जा सकती है।"
+      }
+    },
+    {
+      "id": "dua_07_tawaf_general_clarification",
+      "orderIndex": 7,
+      "category": "UNESTABLISHED_POPULAR_CLARIFICATION",
+      "occasion": {
+        "en": "7. During Tawaf — No Fabricated Fixed Dua Per Round",
+        "ur": "7۔ طواف کے دوران اذکار و دعائیں (ہر چکر کی مقررہ دعا کی حقیقت)",
+        "ar": "٧. الدعاء في الطواف (بيان عدم ثبوت دعاء خاص لكل شوط)",
+        "hi": "7. तवाफ़ के दौरान दुआ — हर चक्कर की कोई निर्धारित दुआ नहीं"
+      },
+      "arabic": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ",
+      "transliteration": "SubhanAllah, wal-hamdu lillah, wa la ilaha illAllah, wallahu Akbar — alongside Quran recitation and heartfelt personal supplications in any language.",
+      "translationEn": "Glory be to Allah, praise be to Allah, there is no deity worthy of worship except Allah, and Allah is the Greatest. IMPORTANT CLARIFICATION: Neither the Prophet ﷺ nor his Companions prescribed a separate fixed dua for Round 1, Round 2, through Round 7. Read Quran, authentic Dhikr, and heartfelt personal prayers.",
+      "translationUr": "اللہ پاک ہے، تمام تعریفیں اللہ کے لیے ہیں، اللہ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے۔ اہم وضاحت: نبی ﷺ اور صحابہ کرامؓ سے طواف کے ہر چکر (پہلے، دوسرے تا ساتویں) کے لیے کوئی الگ مقررہ دعا ثابت نہیں۔ طواف میں قرآنِ مجید، مسنون اذکار اور اپنی زبان میں دل کی دعائیں مانگیں۔",
+      "arabicExplanation": "لم يثبت في السنة تخصيص دعاء معين لكل شوط من أشواط الطواف السبعة، بل يذكر الله ويقرأ القرآن ويدعو بما شاء من خيري الدنيا والآخرة في كل شوط.",
+      "translationHi": "अल्लाह पवित्र है, सब प्रशंसा अल्लाह के लिए है, अल्लाह के सिवा कोई पूज्य नहीं और अल्लाह सबसे बड़ा है। महत्वपूर्ण स्पष्टीकरण: तवाफ़ के प्रत्येक चक्कर (1 से 7) के लिए कोई अलग निर्धारित दुआ सुन्नत से सिद्ध नहीं है; क़ुरआन, प्रामाणिक ज़िक्र और अपनी भाषा में दिल से दुआ करें।",
+      "source": "Consensus of Hadith & Fiqh scholars (Al-Majmu'; Al-Mughni; Ibn Taymiyyah)",
+      "grading": "Authentic General Dhikr (Sahih Muslim 2695); Round-specific booklets are unestablished",
+      "sourceUrl": "https://sunnah.com/muslim:2695",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Avoid reading loudly in unison from round-by-round Tawaf booklets that distract others and have no Sunnah origin.",
+        "ur": "چکر وار کتابچوں سے بلند آواز میں اجتماعی دعا پڑھنے سے بچیں جو سنت سے ثابت نہیں اور دوسروں کے خشوع میں خلل ڈالتی ہے۔",
+        "ar": "ينبغي تجنب التزام كتيبات أدعية الأشواط المحدثة أو رفع الصوت الجماعي المشوش على الطائفين.",
+        "hi": "चक्कर-वार पुस्तिकाओं से ऊँची आवाज़ में सामूहिक दुआ पढ़ने से बचें जो सुन्नत से सिद्ध नहीं और दूसरों को विचलित करती है।"
+      }
+    },
+    {
+      "id": "dua_08_hajar_aswad",
+      "orderIndex": 8,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "8. Starting Each Tawaf Round at Hajar al-Aswad (Istilam)",
+        "ur": "8۔ حجرِ اسود کے سامنے ہر چکر کے آغاز پر استلام و تکبیر",
+        "ar": "٨. التكبير عند استلام الحجر الأسود أو الإشارة إليه",
+        "hi": "8. हजर-ए-असवद पर हर चक्कर के आरंभ में तक्बीर (इस्तिलाम)"
+      },
+      "arabic": "بِسْمِ اللَّهِ، وَاللَّهُ أَكْبَرُ",
+      "transliteration": "Bismillahi wallahu Akbar (or 'Allahu Akbar' at each subsequent round).",
+      "translationEn": "In the name of Allah, and Allah is the Greatest.",
+      "translationUr": "اللہ کے نام سے، اور اللہ سب سے بڑا ہے۔",
+      "arabicExplanation": "ثبت في البخاري (١٦١٣) أن النبي ﷺ كان كلما أتى على الحجر الأسود أشار إليه وكبّر، وثبتت البسملة والتكبير عن ابن عمر رضي الله عنهما.",
+      "translationHi": "अल्लाह के नाम से और अल्लाह सबसे बड़ा है।",
+      "source": "Sahih al-Bukhari 1613 (Takbir); Sunan al-Kubra al-Bayhaqi (Ibn Umar: Bismillah wallahu Akbar)",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/bukhari:1613",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Pointing with the right hand from a distance without pushing or harming fellow pilgrims completely fulfills the Sunnah when crowded.",
+        "ur": "رش کی حالت میں کسی کو تکلیف دیے بغیر دور سے دائیں ہاتھ سے اشارہ کر کے تکبیر کہنا سنت کو پورا کر دیتا ہے۔",
+        "ar": "الإشارة باليد اليمنى من بعيد مع التكبير عند الزحام تحقق السنة كاملة دون إيذاء المسلمين.",
+        "hi": "भीड़ होने पर किसी को धक्का दिए बिना दूर से दाहिने हाथ से इशारा कर तक्बीर कहना सुन्नत को पूरा कर देता है।"
+      }
+    },
+    {
+      "id": "dua_09_rukn_yamani",
+      "orderIndex": 9,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "9. Passing the Yemeni Corner (Rukn al-Yamani)",
+        "ur": "9۔ رکنِ یمانی پر استلام کا طریقہ",
+        "ar": "٩. استلام الركن اليماني أثناء الطواف",
+        "hi": "9. रुक्ने-यमानी (यमनी कोने) से गुज़रते समय सुन्नत"
+      },
+      "arabic": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ (عِنْدَ مَسْحِهِ بِالْيَدِ دُونَ تَقْبِيلٍ أَوْ إِشَارَةٍ)",
+      "transliteration": "Touch Rukn al-Yamani with the right hand only if reachable without crowding; do NOT kiss it and do NOT point from afar if unreachable.",
+      "translationEn": "The Prophet ﷺ touched only the two Yemeni corners (Hajar al-Aswad and Rukn al-Yamani) without kissing Rukn al-Yamani. If unreachable due to crowds, simply continue walking while reciting Quran 2:201.",
+      "translationUr": "نبی ﷺ نے صرف دو یمانی ارکان (حجرِ اسود اور رکنِ یمانی) کا استلام فرمایا۔ اگر بِلا دھکم پیل ہاتھ لگ سکے تو دائیں ہاتھ سے چھو لیں (بوسہ نہ دیں)، اور رش ہو تو دور سے اشارہ کیے بغیر آگے بڑھتے ہوئے «ربنا آتنا...» پڑھیں۔",
+      "arabicExplanation": "عن ابن عمر رضي الله عنهما: لم أر النبي ﷺ يستلم من البيت إلا الركنين اليمانيين (البخاري ١٦٠٩)، ولا يُقبَّل الركن اليماني ولا يُشار إليه من بعيد في أصح قولي العلماء.",
+      "translationHi": "पैगंबर ﷺ ने केवल दो यमनी कोनों (हजर-ए-असवद और रुक्ने-यमानी) को छुआ। यदि भीड़ न हो तो रुक्ने-यमानी को दाहिने हाथ से छू लें (चूमें नहीं); दूर होने पर बिना इशारा किए आगे बढ़ें और क़ुरआन 2:201 पढ़ें।",
+      "source": "Sahih al-Bukhari 1609; Sahih Muslim 1267",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/bukhari:1609",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Clearly distinguishes Rukn al-Yamani (touch only if clear, never kiss) from Hajar al-Aswad (touch/kiss if clear, or point from afar).",
+        "ur": "رکنِ یمانی اور حجرِ اسود کے درمیان صحیح سنت کا فرق واضح کرتا ہے۔",
+        "ar": "يميز بدقة بين سنة الحجر الأسود وسنة الركن اليماني.",
+        "hi": "रुक्ने-यमानी और हजर-ए-असवद की सुन्नत के सटीक अंतर को स्पष्ट करता है।"
+      }
+    },
+    {
+      "id": "dua_10_between_rukn_hajar",
+      "orderIndex": 10,
+      "category": "QURANIC",
+      "occasion": {
+        "en": "10. Between Rukn al-Yamani & Hajar al-Aswad (Every Round)",
+        "ur": "10۔ رکنِ یمانی اور حجرِ اسود کے درمیان کی قرآنی و مسنون دعا",
+        "ar": "١٠. الدعاء بين الركن اليماني والحجر الأسود",
+        "hi": "10. रुक्ने-यमानी और हजर-ए-असवद के बीच (हर चक्कर में)"
+      },
+      "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "transliteration": "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina 'adhaban-nar.",
+      "translationEn": "Our Lord! Grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+      "translationUr": "اے ہمارے رب! ہمیں دنیا میں بھی بھلائی عطا فرما اور آخرت میں بھی بھلائی عطا فرما، اور ہمیں آگ کے عذاب سے بچا لے۔",
+      "arabicExplanation": "آية قرآنية كريمة (البقرة: ٢٠١) ثبت عن عبد الله بن السائب أنه سمع النبي ﷺ يقولها بين الركنين.",
+      "translationHi": "हे हमारे रब! हमें इस दुनिया में भी भलाई दे और आख़िरत में भी भलाई दे, तथा हमें आग के अज़ाब से बचा।",
+      "source": "Quran 2:201; Sunan Abi Dawud 1892",
+      "grading": "Quranic Verse & Hasan Hadith",
+      "sourceUrl": "https://quran.com/2/201",
+      "linkedDuaDataId": "dua_rabbana_atina_dunya",
+      "scholarlyClarityNote": {
+        "en": "The only specific Prophetic supplication established for a particular segment of every Tawaf circuit.",
+        "ur": "طواف کے ہر چکر کے اس خاص حصے کے لیے یہی واحد مخصوص مسنون دعا ثابت ہے۔",
+        "ar": "هو الدعاء الوحيد المخصوص بجزء معين من كل شوط في الطواف.",
+        "hi": "तवाफ़ के प्रत्येक चक्कर के इस हिस्से के लिए यही एकमात्र निर्धारित नबवी दुआ है।"
+      }
+    },
+    {
+      "id": "dua_11_maqam_ibrahim",
+      "orderIndex": 11,
+      "category": "QURANIC",
+      "occasion": {
+        "en": "11. Proceeding to Maqam Ibrahim After Tawaf",
+        "ur": "11۔ طواف کے بعد مقامِ ابراہیم کی طرف بڑھتے وقت",
+        "ar": "١١. التوجه إلى مقام إبراهيم بعد الطواف",
+        "hi": "11. तवाफ़ के बाद मक़ाम-ए-इब्राहीम की ओर जाते समय"
+      },
+      "arabic": "وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى",
+      "transliteration": "Wattakhidhu min Maqami Ibrahima musalla.",
+      "translationEn": "And take the Station of Ibrahim as a place of prayer.",
+      "translationUr": "اور مقامِ ابراہیم کو نماز کی جگہ بناؤ۔",
+      "arabicExplanation": "تلا النبي ﷺ هذه الآية (البقرة: ١٢٥) متوجهاً إلى مقام إبراهيم ثم صلى ركعتين قرأ فيهما بالكافرون والإخلاص (صحيح مسلم ١٢١٨).",
+      "translationHi": "और मक़ाम-ए-इब्राहीम को नमाज़ की जगह बनाओ।",
+      "source": "Quran 2:125; Sahih Muslim 1218",
+      "grading": "Quranic Verse & Sahih Hadith",
+      "sourceUrl": "https://quran.com/2/125",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Recite Surah Al-Kafirun (109) in the first rak'ah and Surah Al-Ikhlas (112) in the second; pray anywhere in Masjid al-Haram if behind Maqam Ibrahim is crowded.",
+        "ur": "پہلی رکعت میں سورۃ الکافرون اور دوسری میں سورۃ الاخلاص پڑھیں؛ رش ہو تو مسجدِ حرام میں کہیں بھی ادا کریں۔",
+        "ar": "يقرأ في الركعتين بالكافرون والإخلاص، وتصح في أي موضع بالمسجد الحرام دفعاً للزحام.",
+        "hi": "पहली रकात में अल-काफ़िरून व दूसरी में अल-इख़्लास पढ़ें; भीड़ होने पर मस्जिद में कहीं भी पढ़ें।"
+      }
+    },
+    {
+      "id": "dua_12_zamzam",
+      "orderIndex": 12,
+      "category": "PERMISSIBLE_PERSONAL",
+      "occasion": {
+        "en": "12. Drinking Zamzam Water",
+        "ur": "12۔ آبِ زمزم پیتے وقت کی دعا",
+        "ar": "١٢. الدعاء عند شرب ماء زمزم",
+        "hi": "12. ज़मज़म का पानी पीते समय की दुआ"
+      },
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا وَاسِعًا، وَشِفَاءً مِنْ كُلِّ دَاءٍ",
+      "transliteration": "Allahumma inni as'aluka 'ilman nafi'an, wa rizqan wasi'an, wa shifa'an min kulli da' (reported from Ibn Abbas RA; plus any heartfelt personal Dua).",
+      "translationEn": "O Allah, I ask You for beneficial knowledge, abundant lawful provision, and healing from every illness.",
+      "translationUr": "اے اللہ! میں تجھ سے نفع بخش علم، کشادہ رزق اور ہر بیماری سے شفا کا سوال کرتا ہوں۔",
+      "arabicExplanation": "صح في الحديث: «ماء زمزم لما شُرب له» (ابن ماجه ٣٠٦٢)، والدعاء المذكور مأثور عن ابن عباس رضي الله عنهما، ويدعو الشارب بما شاء من خير الدنيا والآخرة.",
+      "translationHi": "हे अल्लाह! मैं तुझसे लाभकारी ज्ञान, विस्तृत हलाल रोज़ी और हर बीमारी से शिफ़ा माँगता हूँ।",
+      "source": "Sunan Ibn Majah 3062 (Zamzam virtue); Athar of Ibn Abbas RA in Al-Daraqutni / Al-Hakim",
+      "grading": "Hasan virtue Hadith; Companion Athar & Permissible Personal Dua",
+      "sourceUrl": "https://sunnah.com/ibnmajah:3062",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Say Bismillah, drink in three breaths, praise Allah, and ask for any lawful worldly or spiritual good.",
+        "ur": "بسم اللہ پڑھ کر تین سانسوں میں پئیں، الحمد للہ کہیں اور دنیا و آخرت کی ہر جائز بھلائی مانگیں۔",
+        "ar": "يسمي الله ويشرب على ثلاث دفعات ويحمد الله ويدعو بما يشاء من الخير.",
+        "hi": "बिस्मिल्लाह पढ़कर तीन साँसों में पिएँ, अल्हम्दुलिल्लाह कहें और दिल से दुआ माँगें।"
+      }
+    },
+    {
+      "id": "dua_13_safa",
+      "orderIndex": 13,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "13. Approaching & Standing Upon Mount Safa",
+        "ur": "13۔ کوہِ صفا پر پہنچتے اور وقوف کرتے وقت ذکر و دعا",
+        "ar": "١٣. الذكر والدعاء عند الدنو من الصفا والوقوف عليه",
+        "hi": "13. सफ़ा पहाड़ी पर पहुँचने व ठहरने की दुआ"
+      },
+      "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ نَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ — اللَّهُ أَكْبَرُ (٣) لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+      "transliteration": "Innas-Safa wal-Marwata min sha'a'irillah (2:158 — recited once on first approach); Nabda'u bima bada'Allahu bih. Face Qiblah: Allahu Akbar (3x), La ilaha illAllahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir; La ilaha illAllahu wahdah, anjaza wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah — then make personal Dua, repeating 3 times.",
+      "translationEn": "Indeed Safa and Marwah are among the symbols of Allah... We begin with what Allah began with. Allah is the Greatest (3x). None has the right to be worshipped except Allah alone without partner; to Him belongs dominion and praise, and He is over all things capable; He fulfilled His promise, aided His servant, and defeated the confederates alone.",
+      "translationUr": "بے شک صفا اور مروہ اللہ کی نشانیوں میں سے ہیں... ہم اسی سے آغاز کرتے ہیں جس سے اللہ نے آغاز کیا۔ اللہ سب سے بڑا ہے (3 بار)۔ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اسی کی بادشاہی اور تعریف ہے، اس نے اپنا وعدہ سچا کیا، اپنے بندے کی مدد فرمائی اور تمام لشکروں کو تنہا شکست دی۔ (پھر ذاتی دعا کریں، یہ عمل تین بار دہرائیں)۔",
+      "arabicExplanation": "تُقرأ الآية عند أول صعود للصفا فقط، ثم يستقبل القبلة ويكبر ثلاثاً ويقول هذا الذكر ويدعو بينه ثلاث مرات (صحيح مسلم ١٢١٨).",
+      "translationHi": "निश्चय ही सफ़ा और मरवाह अल्लाह की निशानियों में से हैं... हम उसी से आरंभ करते हैं जिससे अल्लाह ने आरंभ किया। अल्लाह सबसे बड़ा है (3 बार)। अल्लाह के सिवा कोई पूज्य नहीं, उसने अपना वादा पूरा किया, अपने बंदे की सहायता की और अकेले ही दलों को परास्त किया।",
+      "source": "Quran 2:158; Sahih Muslim 1218",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/muslim:1218a",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Recite Quran 2:158 only once when first approaching Safa, not on every lap.",
+        "ur": "آیت «إن الصفا والمروة...» صرف پہلی مرتبہ صفا کے قریب آتے وقت پڑھنا سنت ہے۔",
+        "ar": "تُقرأ الآية مرة واحدة عند أول صعود للصفا فقط.",
+        "hi": "आयत 2:158 केवल पहली बार सफ़ा पर आते समय पढ़ना सुन्नत है।"
+      }
+    },
+    {
+      "id": "dua_14_marwah",
+      "orderIndex": 14,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "14. Standing Upon Mount Marwah",
+        "ur": "14۔ کوہِ مروہ پر قبلہ رخ ہو کر ذکر و دعا",
+        "ar": "١٤. الذكر والدعاء على المروة",
+        "hi": "14. मरवाह पहाड़ी पर ज़िक्र और दुआ"
+      },
+      "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+      "transliteration": "Repeat the exact same Qiblah-facing Takbir, Tahlil, and heartfelt personal Dua three times upon Mount Marwah (without repeating Quran 2:158).",
+      "translationEn": "Just as upon Safa: face the Ka'bah, raise the hands, pronounce Takbir and Tahlil, and supplicate sincerely three times.",
+      "translationUr": "جس طرح صفا پر کیا تھا، اسی طرح مروہ پر بھی قبلہ رخ ہو کر ہاتھ اٹھا کر تین مرتبہ یہی ذکر اور ذاتی دعا کریں (البتہ «إن الصفا...» دوبارہ نہیں پڑھیں گے)۔",
+      "arabicExplanation": "فعل النبي ﷺ على المروة كما فعل على الصفا (صحيح مسلم ١٢١٨) دون إعادة قراءة الآية.",
+      "translationHi": "सफ़ा की तरह ही मरवाह पर भी क़िब्ला की ओर मुँह कर यही तक्बीर, तहलील और व्यक्तिगत दुआ तीन बार करें।",
+      "source": "Sahih Muslim 1218",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/muslim:1218a",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Jabir (RA) explicitly reported: 'Then he did at Marwah just as he had done at Safa.'",
+        "ur": "حضرت جابرؓ نے صراحت فرمائی کہ آپ ﷺ نے مروہ پر بھی وہی عمل فرمایا جو صفا پر کیا تھا۔",
+        "ar": "قال جابر رضي الله عنه: «ففعل على المروة كما فعل على الصفا».",
+        "hi": "हज़रत जाबिर (रज़ि.) के अनुसार पैगंबर ﷺ ने मरवाह पर भी वैसा ही किया जैसा सफ़ा पर किया था।"
+      }
+    },
+    {
+      "id": "dua_15_sai_walking",
+      "orderIndex": 15,
+      "category": "PERMISSIBLE_PERSONAL",
+      "occasion": {
+        "en": "15. Walking Between Safa & Marwah During Sa'i",
+        "ur": "15۔ سعی کے دوران چلتے ہوئے ذکر و دعا",
+        "ar": "١٥. الذكر والدعاء أثناء المشي بين الصفا والمروة",
+        "hi": "15. सई के दौरान सफ़ा व मरवाह के बीच चलते समय"
+      },
+      "arabic": "رَبِّ اغْفِرْ وَارْحَمْ إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ",
+      "transliteration": "Rabbighfir warham innaka Antal-A'azzul-Akram (reported from Ibn Mas'ud & Ibn Umar RA; plus open personal Dua & Quran).",
+      "translationEn": "My Lord, forgive and have mercy; indeed You are the Most Mighty, the Most Noble. (There is no fixed Prophetic wording required for every Sa'i lap; engage in Dhikr, Quran, and sincere Dua.)",
+      "translationUr": "اے میرے رب! مغفرت فرما اور رحم فرما، بے شک تو ہی سب سے زیادہ غالب اور کرم والا ہے۔ (یہ کلمات صحابہ ابنِ مسعودؓ و ابنِ عمرؓ سے مروی ہیں؛ سعی میں کسی چکر کی الگ متعین دعا نہیں، ہر جائز ذکر و دعا کریں)۔",
+      "arabicExplanation": "أثر ثابت عن ابن مسعود وابن عمر رضي الله عنهم عند السعي، مع جواز أي ذكر ودعاء نافع طوال الأشواط السبعة.",
+      "translationHi": "हे मेरे रब! क्षमा कर और दया कर, निश्चय ही तू परम शक्तिशाली और परम उदार है। (यह कथन सहाबा से वर्णित है; सई में किसी भी भाषा में सच्ची दुआ व ज़िक्र करें।)",
+      "source": "Musannaf Ibn Abi Shaybah (Athar of Ibn Mas'ud & Ibn Umar RA)",
+      "grading": "Authentic Companion Athar & Permissible Personal Dua",
+      "sourceUrl": "https://dorar.net/",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Distinguished clearly as an authentic Companion practice (Mawquf) rather than a binding round-by-round Prophetic text.",
+        "ur": "واضح طور پر صحابہؓ کا مأثور ذکر ہے، ہر چکر کا لازمی مقررہ وظیفہ نہیں۔",
+        "ar": "أثر صحابي صحيح وليس دعاءً مرفوعاً محصوراً بشوط معين.",
+        "hi": "यह सहाबा का प्रामाणिक कथन है, प्रत्येक फेरे के लिए अनिवार्य निर्धारित पाठ नहीं।"
+      }
+    },
+    {
+      "id": "dua_16_arafat",
+      "orderIndex": 16,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "16. Day of Arafah (9 Dhul-Hijjah — Best Supplication)",
+        "ur": "16۔ یومِ عرفہ (9 ذوالحجہ) کی بہترین مسنون دعا",
+        "ar": "١٦. خير الدعاء يوم عرفة (٩ ذي الحجة)",
+        "hi": "16. अरफ़ात के दिन की सर्वश्रेष्ठ दुआ (9 ज़िल-हिज्जा)"
+      },
+      "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "La ilaha illAllahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir.",
+      "translationEn": "There is no deity worthy of worship except Allah alone, without partner; to Him belongs all dominion and all praise, and He is Omnipotent over everything.",
+      "translationUr": "اللہ کے سوا کوئی معبودِ برحق نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، اسی کی بادشاہی اور تمام تعریفیں ہیں، اور وہ ہر چیز پر قادر ہے۔",
+      "arabicExplanation": "قال ﷺ: «خير الدعاء دعاء يوم عرفة، وخير ما قلت أنا والنبيون من قبلي...» (الترمذي ٣٥٨٥)، ويستمر الحاج بالدعاء والتضرع حتى الغروب.",
+      "translationHi": "अल्लाह के सिवा कोई पूज्य नहीं, वह अकेला है उसका कोई साझी नहीं, उसी का साम्राज्य और प्रशंसा है और वह सब कुछ करने में सक्षम है।",
+      "source": "Jami' at-Tirmidhi 3585; Al-Muwatta 500",
+      "grading": "Hasan (Sound)",
+      "sourceUrl": "https://sunnah.com/tirmidhi:3585",
+      "linkedDuaDataId": "dua_arafah_best_supplication",
+      "scholarlyClarityNote": {
+        "en": "Devote the afternoon of Arafah until sunset to facing Qiblah, raising hands, repeating this Tahlil, seeking forgiveness, and praying for family and the entire Ummah.",
+        "ur": "عرفات کی دوپہر سے غروبِ آفتاب تک قبلہ رخ ہو کر ہاتھ اٹھا کر یہی تہلیل، توبہ و استغفار اور امت کے لیے خوب دعائیں کریں۔",
+        "ar": "يُستحب التفرغ للدعاء والتوبة واستقبال القبلة ورفع اليدين حتى غروب الشمس.",
+        "hi": "अरफ़ात की दोपहर से सूर्यास्त तक क़िब्ला की ओर मुँह कर हाथ उठाकर तहलील, तौबा और परिवार व उम्मत के लिए दुआ करें।"
+      }
+    },
+    {
+      "id": "dua_17_muzdalifah",
+      "orderIndex": 17,
+      "category": "QURANIC",
+      "occasion": {
+        "en": "17. Remembrance at Al-Mash'ar al-Haram in Muzdalifah",
+        "ur": "17۔ مزدلفہ (مشعر الحرام) میں فجر کے بعد ذکر و دعا",
+        "ar": "١٧. الذكر والدعاء عند المشعر الحرام بمزدلفة",
+        "hi": "17. मुज़दलिफ़ा (मशअर अल-हरम) में फ़ज्र के बाद ज़िक्र व दुआ"
+      },
+      "arabic": "فَإِذَا أَفَضْتُم مِّنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِندَ الْمَشْعَرِ الْحَرَامِ — اللَّهُ أَكْبَرُ، لَا إِلَٰهَ إِلَّا اللَّهُ، الْحَمْدُ لِلَّهِ",
+      "transliteration": "Faidha afadtum min 'Arafatin fadhkurullaha 'indal-Mash'aril-Haram (2:198) — Face Qiblah after Fajr praising Allah, saying Takbir, Tahlil, and supplicating until just before sunrise.",
+      "translationEn": "When you depart from Arafat, remember Allah at al-Mash'ar al-Haram (2:198). After praying early Fajr, stand facing Qiblah glorifying, praising, and supplicating to Allah until bright pre-sunrise light.",
+      "translationUr": "جب تم عرفات سے لوٹو تو مشعر الحرام کے پاس اللہ کو یاد کرو (2:198)۔ مزدلفہ میں اول وقت فجر پڑھ کر قبلہ رخ کھڑے ہو کر تکبیر، تہلیل، حمد اور دعا کرتے رہیں یہاں تک کہ اچھی طرح اجالا ہو جائے۔",
+      "arabicExplanation": "وقف النبي ﷺ بعد فجر يوم النحر عند المشعر الحرام فاستقبل القبلة فدعا الله وكبره وهلله ووحده حتى أسفر جداً (صحيح مسلم ١٢١٨).",
+      "translationHi": "जब तुम अरफ़ात से लौटो तो मशअर अल-हरम के पास अल्लाह का ज़िक्र करो (2:198)। फ़ज्र के बाद क़िब्ला की ओर मुँह कर सूर्योदय से ठीक पहले तक तक्बीर, तहलील और दुआ करें।",
+      "source": "Quran 2:198; Sahih Muslim 1218",
+      "grading": "Quranic Verse & Sahih Hadith",
+      "sourceUrl": "https://quran.com/2/198",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Anywhere within the boundaries of Muzdalifah is valid for this Fajr remembrance and Dua (Sahih Muslim 1218).",
+        "ur": "پورا مزدلفہ وقوف اور دعا کی جگہ ہے (صحیح مسلم 1218)۔",
+        "ar": "مزدلفة كلها موقف للدعاء والذكر بعد الفجر (مسلم ١٢١٨).",
+        "hi": "मुज़दलिफ़ा की पूरी सीमा में कहीं भी यह ज़िक्र व दुआ करना मान्य है (मुस्लिम 1218)।"
+      }
+    },
+    {
+      "id": "dua_18_mina_tashreeq",
+      "orderIndex": 18,
+      "category": "AUTHENTIC_GENERAL_DHIKR",
+      "occasion": {
+        "en": "18. Days of Mina & Ayyam al-Tashreeq (Takbirat & Quran 2:200–203)",
+        "ur": "18۔ منیٰ اور ایامِ تشریق کے تکبیرات و اذکار",
+        "ar": "١٨. التكبير والذكر في منى وأيام التشريق",
+        "hi": "18. मिना और अय्याम-ए-तशरीक़ की तक्बीरात व ज़िक्र"
+      },
+      "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، لَا إِلَٰهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ",
+      "transliteration": "Allahu Akbar, Allahu Akbar, la ilaha illAllah, wallahu Akbar, Allahu Akbar, wa lillahil-hamd.",
+      "translationEn": "Allah is the Greatest, Allah is the Greatest, there is no deity worthy of worship except Allah; Allah is the Greatest, Allah is the Greatest, and to Allah belongs all praise.",
+      "translationUr": "اللہ سب سے بڑا ہے، اللہ سب سے بڑا ہے، اللہ کے سوا کوئی معبود نہیں، اللہ سب سے بڑا ہے، اللہ سب سے بڑا ہے اور تمام تعریفیں اللہ ہی کے لیے ہیں۔",
+      "arabicExplanation": "من صيغ التكبير المأثورة عن الصحابة كابن مسعود رضي الله عنه في أيام التشريق امتثالاً لقوله تعالى ﴿وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ﴾ (البقرة: ٢٠٣).",
+      "translationHi": "अल्लाह सबसे बड़ा है, अल्लाह सबसे बड़ा है, अल्लाह के सिवा कोई पूज्य नहीं; अल्लाह सबसे बड़ा है और सब प्रशंसा अल्लाह के लिए है।",
+      "source": "Quran 2:203; Sahih Muslim 1141; Athar of Ibn Mas'ud RA (Ibn Abi Shaybah)",
+      "grading": "Quranic Command & Authentic Companion Takbir",
+      "sourceUrl": "https://quran.com/2/203",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "The Prophet ﷺ described Ayyam al-Tashreeq as days of eating, drinking, and abundant remembrance of Allah (Sahih Muslim 1141).",
+        "ur": "ایامِ تشریق کھانے پینے اور اللہ کے ذکر کے دن ہیں (صحیح مسلم 1141)۔",
+        "ar": "قال ﷺ: «أيام التشريق أيام أكل وشرب وذكر لله» (مسلم ١١٤١).",
+        "hi": "पैगंबर ﷺ ने अय्याम-ए-तशरीक़ को खाने-पीने और अल्लाह के ज़िक्र के दिन बताया (मुस्लिम 1141)।"
+      }
+    },
+    {
+      "id": "dua_19_rami",
+      "orderIndex": 19,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "19. Stoning the Jamarat (Rami) & Post-Rami Dua",
+        "ur": "19۔ رمیِ جمرات کی تکبیر اور جمرۂ صغریٰ و وسطیٰ کے بعد دعا",
+        "ar": "١٩. التكبير عند رمي كل حصاة والدعاء بعد الصغرى والوسطى",
+        "hi": "19. जमरह पर रमी की तक्बीर और छोटे व मध्यम जमरह के बाद दुआ"
+      },
+      "arabic": "اللَّهُ أَكْبَرُ (مَعَ كُلِّ حَصَاةٍ)",
+      "transliteration": "Allahu Akbar (said with each of the 7 pebbles). On Days 11–13, pause safely aside facing Qiblah after the Small & Middle Jamarat for long personal Dua; do NOT pause after the Large Jamarah.",
+      "translationEn": "Allah is the Greatest (with every pebble). Do not throw shoes, stones larger than chickpeas, or curse; Rami is an act of serene obedience and remembrance of Allah.",
+      "translationUr": "ہر کنکری مارتے وقت «اللہ اکبر» کہیں۔ 11 تا 13 ذوالحجہ کو جمرۂ صغریٰ اور وسطیٰ کے بعد ایک طرف قبلہ رخ ہو کر طویل دعا کرنا سنت ہے، جبکہ جمرۂ عقبہ کے بعد دعا کے لیے نہ ٹھہریں (بخاری 1753)۔",
+      "arabicExplanation": "ثبت في البخاري (١٧٥٣) أن النبي ﷺ كان يكبر مع كل حصاة، ويقف بعد الجمرة الأولى والثانية مستقبلاً القبلة رافعاً يديه يدعو طويلاً، ولا يقف عند جمرة العقبة.",
+      "translationHi": "प्रत्येक कंकड़ी मारते समय 'अल्लाहु अकबर' कहें। 11–13 ज़िल-हिज्जा को छोटे और मध्यम जमरह के बाद किनारे खड़े होकर क़िब्ला की ओर लंबी दुआ करें, पर बड़े जमरह के बाद न रुकें (बुख़ारी 1753)।",
+      "source": "Sahih al-Bukhari 1753; Sahih Muslim 1218",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/bukhari:1753",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Clarification: Popular phrases like 'Raghman lish-Shaytan' are not established from the Prophet ﷺ; 'Allahu Akbar' alone is the authentic Sunnah.",
+        "ur": "وضاحت: ہر کنکری پر صرف «اللہ اکبر» کہنا ہی صحیح سنت سے ثابت ہے۔",
+        "ar": "التكبير وحده عند كل حصاة هو السنة الثابتة عن النبي ﷺ.",
+        "hi": "स्पष्टता: प्रत्येक कंकड़ी के साथ केवल 'अल्लाहु अकबर' कहना ही प्रामाणिक सुन्नत है।"
+      }
+    },
+    {
+      "id": "dua_20_hady",
+      "orderIndex": 20,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "20. Offering Hady (Pilgrimage Sacrifice)",
+        "ur": "20۔ ہدی (قربانی) ذبح کرتے وقت کی دعا",
+        "ar": "٢٠. التسمية والتكبير عند ذبح الهدي",
+        "hi": "20. हदी (क़ुर्बानी) के समय की दुआ"
+      },
+      "arabic": "بِسْمِ اللَّهِ، وَاللَّهُ أَكْبَرُ، اللَّهُمَّ مِنْكَ وَلَكَ، اللَّهُمَّ تَقَبَّلْ مِنِّي",
+      "transliteration": "Bismillahi wallahu Akbar, Allahumma minka wa lak, Allahumma taqabbal minni.",
+      "translationEn": "In the name of Allah, and Allah is the Greatest. O Allah, [this blessing is] from You and for You; O Allah, accept it from me.",
+      "translationUr": "اللہ کے نام سے اور اللہ سب سے بڑا ہے۔ اے اللہ! یہ تیری ہی عطا ہے اور تیرے ہی لیے ہے؛ اے اللہ اسے مجھ سے قبول فرما۔",
+      "arabicExplanation": "ثبت التسمية والتكبير في الصحيحين (البخاري ٥٥٦٥ ومسلم ١٩٦٦) ودعاء القبول «اللهم تقبل...» في صحيح مسلم (١٩٦٧). ومن وكّل الجهات الرسمية كأضاحي نوى بقلبه ودعا بالقبول.",
+      "translationHi": "अल्लाह के नाम से और अल्लाह सबसे बड़ा है। हे अल्लाह! यह तुझी से है और तेरे ही लिए है; इसे मुझसे स्वीकार कर।",
+      "source": "Sahih al-Bukhari 5565; Sahih Muslim 1966, 1967",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/muslim:1967",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Most modern pilgrims authorize the official Adahi/bank sacrifice project; make sincere intention and pray for Allah's acceptance.",
+        "ur": "اگر سرکاری ادارے (اضاحی/بینک) کو وکیل بنایا ہو تو دل سے نیت کر کے قبولیت کی دعا کریں۔",
+        "ar": "عند التوكيل عبر مشروع الهدي والأضاحي الرسمي ينوي الحاج ويدعو بالقبول.",
+        "hi": "यदि आधिकारिक अदाही/बैंक प्रोजेक्ट के माध्यम से हदी करवा रहे हैं, तो सच्ची नीयत व स्वीकृति की दुआ करें।"
+      }
+    },
+    {
+      "id": "dua_21_masjid_nabawi",
+      "orderIndex": 21,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "21. Entering Masjid an-Nabawi in Madinah",
+        "ur": "21۔ مسجدِ نبوی ﷺ میں داخل ہونے کی دعا",
+        "ar": "٢١. دعاء دخول المسجد النبوي الشريف",
+        "hi": "21. मदीना में मस्जिद-ए-नबवी में प्रवेश की दुआ"
+      },
+      "arabic": "بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+      "transliteration": "Bismillahi was-salatu was-salamu 'ala Rasulillah, Allahumma-ftah li abwaba rahmatik.",
+      "translationEn": "In the name of Allah, and peace and blessings upon the Messenger of Allah. O Allah, open for me the gates of Your mercy. (Note: Visiting Madinah is a blessed Sunnah, NOT a pillar or condition of Hajj or Umrah.)",
+      "translationUr": "اللہ کے نام سے اور رسول اللہ ﷺ پر درود و سلام۔ اے اللہ میرے لیے اپنی رحمت کے دروازے کھول دے۔ (وضاحت: زیارتِ مدینہ عظیم فضیلت و سعادت ہے، مگر حج و عمرہ کے ارکان یا شرائط میں شامل نہیں)۔",
+      "arabicExplanation": "دعاء دخول المسجد الثابت (مسلم ٧١٣)، ثم يصلي تحية المسجد؛ وزيارة المسجد النبوي مستحبة مرغّب فيها لكنها ليست من أركان الحج ولا شرطاً لصحته.",
+      "translationHi": "अल्लाह के नाम से और रसूलुल्लाह ﷺ पर सलाम। हे अल्लाह! मेरे लिए अपनी दया के द्वार खोल दे। (स्पष्टता: मदीना की ज़ियारत अत्यंत पुण्यकारी सुन्नत है, किंतु हज या उमराह का अनिवार्य स्तंभ नहीं।)",
+      "source": "Sahih Muslim 713; Sahih al-Bukhari 1189 (Virtue of Masjid an-Nabawi)",
+      "grading": "Sahih (Authentic)",
+      "sourceUrl": "https://sunnah.com/bukhari:1189",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "One prayer in Masjid an-Nabawi is better than a thousand prayers elsewhere except Masjid al-Haram (Bukhari 1190).",
+        "ur": "مسجدِ نبوی میں ایک نماز مسجدِ حرام کے سوا دیگر مساجد کی ایک ہزار نمازوں سے افضل ہے (بخاری 1190)۔",
+        "ar": "صلاة في المسجد النبوي خير من ألف صلاة فيما سواه إلا المسجد الحرام (البخاري ١١٩٠).",
+        "hi": "मस्जिद-ए-नबवी में एक नमाज़ मस्जिद अल-हरम के अतिरिक्त अन्य मस्जिदों की एक हज़ार नमाज़ों से उत्तम है (बुख़ारी 1190)।"
+      }
+    },
+    {
+      "id": "dua_22_visiting_madinah_salam",
+      "orderIndex": 22,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "22. Offering Salam at the Sacred Chamber in Madinah",
+        "ur": "22۔ روضۂ اطہر اور صاحبینؓ پر درود و سلام",
+        "ar": "٢٢. السلام على النبي ﷺ وصاحبيه في المدينة المنورة",
+        "hi": "22. मदीना में पैगंबर ﷺ व उनके दोनों साथियों को सलाम"
+      },
+      "arabic": "السَّلَامُ عَلَيْكَ يَا رَسُولَ اللَّهِ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْكَ يَا أَبَا بَكْرٍ، السَّلَامُ عَلَيْكَ يَا عُمَرُ",
+      "transliteration": "As-salamu 'alayka ya RasulAllah wa rahmatullahi wa barakatuh; As-salamu 'alayka ya Aba Bakr; As-salamu 'alayka ya 'Umar.",
+      "translationEn": "Peace be upon you, O Messenger of Allah, and the mercy of Allah and His blessings. Peace be upon you, O Abu Bakr. Peace be upon you, O Umar.",
+      "translationUr": "اے اللہ کے رسول ﷺ! آپ پر سلامتی اور اللہ کی رحمت و برکات ہوں۔ اے ابوبکرؓ آپ پر سلامتی ہو۔ اے عمرؓ آپ پر سلامتی ہو۔",
+      "arabicExplanation": "السلام الثابت بأدب وخفض صوت (كما ثبت عن ابن عمر رضي الله عنهما في الموطأ)، ثم ينصرف ويستقبل القبلة إذا أراد الدعاء لله وحده.",
+      "translationHi": "ऐ अल्लाह के रसूल ﷺ आप पर शांति व अल्लाह की दया और बरकत हो। ऐ अबू बक्र (रज़ि.) आप पर शांति हो। ऐ उमर (रज़ि.) आप पर शांति हो।",
+      "source": "Al-Muwatta of Imam Malik (practice of Ibn Umar RA); Quran 49:2 (lowering voice)",
+      "grading": "Authentic Companion Practice",
+      "sourceUrl": "https://sunnah.com/malik/15",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Offer Salam calmly with a lowered voice (Quran 49:2); when making Dua to Allah, face the Qiblah.",
+        "ur": "نہایت ادب اور پست آواز میں سلام پیش کریں (قرآن 49:2)؛ اور اللہ سے دعا کرتے وقت قبلہ رخ ہوں۔",
+        "ar": "يُسلّم بأدب وخفض صوت امتثالاً لسورة الحجرات (٢)، ويدعو الله مستقبل القبلة.",
+        "hi": "शांत व धीमे स्वर में सलाम पेश करें (क़ुरआन 49:2); अल्लाह से दुआ करते समय क़िब्ला की ओर मुँह करें।"
+      }
+    },
+    {
+      "id": "dua_23_returning_home",
+      "orderIndex": 23,
+      "category": "AUTHENTIC_PROPHETIC",
+      "occasion": {
+        "en": "23. Returning Home from Hajj or Umrah",
+        "ur": "23۔ حج یا عمرہ سے وطن واپسی کی مسنون دعا",
+        "ar": "٢٣. الدعاء عند الرجوع من الحج أو العمرة إلى الأهل",
+        "hi": "23. हज या उमराह से घर लौटते समय की दुआ"
+      },
+      "arabic": "اللَّهُ أَكْبَرُ (٣) لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+      "transliteration": "Allahu Akbar (3x). La ilaha illAllahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir. Ayibuna, ta'ibuna, 'abiduna, li-Rabbina hamidun; sadaqAllahu wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah.",
+      "translationEn": "Allah is the Greatest (3x). None has the right to be worshipped except Allah alone... Returning, repenting, worshipping, and praising our Lord! Allah fulfilled His promise, aided His servant, and defeated the confederates alone.",
+      "translationUr": "اللہ سب سے بڑا ہے (3 بار)۔ اللہ کے سوا کوئی معبود نہیں... ہم لوٹنے والے، توبہ کرنے والے، عبادت کرنے والے اور اپنے رب کی حمد کرنے والے ہیں؛ اللہ نے اپنا وعدہ سچ کر دکھایا، اپنے بندے کی مدد فرمائی اور تمام لشکروں کو تنہا شکست دی۔",
+      "arabicExplanation": "الدعاء النبوي الثابت في صحيح البخاري (١٧٩٧) عند قفول النبي ﷺ من حج أو عمرة أو غزو، مصحوباً بسؤال القبول والثبات.",
+      "translationHi": "अल्लाह सबसे बड़ा है (3 बार)। अल्लाह के सिवा कोई पूज्य नहीं... हम लौटते हुए, तौबा करते हुए, इबादत करते हुए और अपने रब की प्रशंसा करते हुए लौट रहे हैं!",
+      "source": "Sahih al-Bukhari 1797; Sahih Muslim 1344",
+      "grading": "Sahih (Agreed Upon)",
+      "sourceUrl": "https://sunnah.com/bukhari:1797",
+      "linkedDuaDataId": "",
+      "scholarlyClarityNote": {
+        "en": "Recite upon departing and returning home, paired with Quran 2:127 ('Rabbana taqabbal minna...').",
+        "ur": "واپسی پر اس دعا کے ساتھ «ربنا تقبل منا...» (2:127) کے ذریعے قبولیتِ حج و عمرہ کی دعا کریں۔",
+        "ar": "يُقال عند القفول مع سؤال القبول ﴿رَبَّنَا تَقَبَّلْ مِنَّا﴾ (البقرة ١٢٧).",
+        "hi": "लौटते समय इस दुआ के साथ क़ुरआन 2:127 ('रब्बना तक़ब्बल मिन्ना...') पढ़कर स्वीकृति की प्रार्थना करें।"
+      }
+    }
+  ]
+}

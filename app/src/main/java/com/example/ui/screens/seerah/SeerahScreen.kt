@@ -1,6 +1,7 @@
 package com.example.ui.screens.seerah
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
@@ -12,11 +13,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
 import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.HistoryEdu
-import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Search
-import androidx.compose.material.icons.filled.VerifiedUser
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -28,23 +26,20 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.compose.foundation.BorderStroke
-import androidx.compose.ui.graphics.Color
-import com.example.R
 import com.example.data.model.AppLanguage
 import com.example.data.seerah.SeerahArticle
+import com.example.data.seerah.SeerahDeepContentLoader
 import com.example.data.seerah.SeerahEra
 import com.example.data.seerah.SeerahRepository
-import com.example.data.seerah.SourceCredibilityTier
 import com.example.localization.AppLocalization
 import com.example.ui.components.Feature3DEmeraldBase
 import com.example.ui.components.Feature3DGoldAccent
 import com.example.ui.components.Feature3DGoldBorder
-import com.example.ui.components.Feature3DScrimCard
 import com.example.ui.components.Feature3DThumbnail
 import com.example.ui.components.NoorTopBar
 import com.example.ui.components.noorSelectableChipColors
 import com.example.ui.screens.MoreFeaturesVisualThemeResolver
+import kotlinx.coroutines.delay
 
 @Composable
 fun SeerahScreen(
@@ -55,12 +50,36 @@ fun SeerahScreen(
     val progress by SeerahRepository.progress.collectAsStateWithLifecycle()
 
     var selectedArticleId by remember { mutableStateOf<String?>(null) }
+    var selectedBookId by remember { mutableStateOf<String?>(null) }
+    var selectedBookHighlightEra by remember { mutableStateOf<SeerahEra?>(null) }
+
     var searchQuery by remember { mutableStateOf("") }
     var selectedEra by rememberSaveable { mutableStateOf<SeerahEra?>(null) }
     var bookmarkedOnly by rememberSaveable { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
         SeerahRepository.init(context)
+    }
+
+    val openBook = remember(selectedBookId) {
+        SeerahRepository.getBookById(selectedBookId)
+    }
+
+    if (openBook != null) {
+        BackHandler {
+            selectedBookId = null
+            selectedBookHighlightEra = null
+        }
+        SeerahBookReaderScreen(
+            book = openBook,
+            language = language,
+            highlightEra = selectedBookHighlightEra,
+            onBack = {
+                selectedBookId = null
+                selectedBookHighlightEra = null
+            }
+        )
+        return
     }
 
     val openArticle = remember(selectedArticleId) {
@@ -76,23 +95,48 @@ fun SeerahScreen(
             language = language,
             isRead = progress.readArticleIds.contains(openArticle.id),
             isBookmarked = progress.bookmarkedArticleIds.contains(openArticle.id),
+            readerTextScale = progress.readerTextScale,
+            onChangeTextScale = { scale -> SeerahRepository.setReaderTextScale(context, scale) },
             onToggleRead = { SeerahRepository.toggleReadStatus(context, openArticle.id) },
             onToggleBookmark = { SeerahRepository.toggleBookmark(context, openArticle.id) },
             onNavigateToArticle = { nextId ->
                 SeerahRepository.markArticleOpened(context, nextId)
                 selectedArticleId = nextId
             },
-            onBack = { selectedArticleId = null }
+            onBack = { selectedArticleId = null },
+            onOpenReferenceBook = { bookId ->
+                selectedBookHighlightEra = openArticle.era
+                selectedBookId = bookId
+            }
         )
         return
     }
 
-    val filteredArticles = remember(searchQuery, selectedEra, bookmarkedOnly, progress.bookmarkedArticleIds, language) {
+    var deepSearchMatchedIds by remember { mutableStateOf<Set<String>>(emptySet()) }
+    LaunchedEffect(searchQuery) {
+        val trimmed = searchQuery.trim()
+        if (trimmed.length < 2) {
+            deepSearchMatchedIds = emptySet()
+        } else {
+            delay(180)
+            deepSearchMatchedIds = SeerahDeepContentLoader.searchArticleIdsInDeepContent(context, trimmed)
+        }
+    }
+
+    val filteredArticles = remember(
+        searchQuery,
+        deepSearchMatchedIds,
+        selectedEra,
+        bookmarkedOnly,
+        progress.bookmarkedArticleIds,
+        language
+    ) {
         SeerahRepository.searchArticles(
             query = searchQuery,
             eraFilter = selectedEra,
             bookmarkedOnly = bookmarkedOnly,
-            language = language
+            language = language,
+            extraMatchedIds = deepSearchMatchedIds
         )
     }
 
@@ -121,174 +165,174 @@ fun SeerahScreen(
                 .background(MaterialTheme.colorScheme.background)
                 .testTag("seerah_list_container")
         ) {
-            // Progress & Resume Last Read
-            item {
-                Card(
-                    shape = RoundedCornerShape(14.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                    elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("seerah_progress_card")
-                ) {
-                    Column(modifier = Modifier.padding(14.dp)) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Text(
-                                text = AppLocalization.get("seerah_progress_label", language),
-                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
-                            )
-                            Text(
-                                text = "$readCount / $totalCount",
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                color = MaterialTheme.colorScheme.primary,
-                                modifier = Modifier.testTag("seerah_progress_count")
-                            )
-                        }
-                        Spacer(modifier = Modifier.height(8.dp))
-                        LinearProgressIndicator(
-                            progress = { completionFraction },
+                    // Progress & Resume Last Read
+                    item {
+                        Card(
+                            shape = RoundedCornerShape(14.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                            elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .height(8.dp)
-                                .testTag("seerah_progress_bar")
-                        )
-
-                        if (lastReadArticle != null) {
-                            Spacer(modifier = Modifier.height(10.dp))
-                            FilledTonalButton(
-                                onClick = {
-                                    SeerahRepository.markArticleOpened(context, lastReadArticle.id)
-                                    selectedArticleId = lastReadArticle.id
-                                },
-                                shape = RoundedCornerShape(10.dp),
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .defaultMinSize(minHeight = 48.dp)
-                                    .testTag("seerah_resume_card")
-                            ) {
-                                Icon(Icons.Default.PlayArrow, contentDescription = null)
-                                Spacer(modifier = Modifier.width(6.dp))
-                                Text(
-                                    text = "${AppLocalization.get("seerah_resume_last", language)}: ${lastReadArticle.textFor(lastReadArticle.title, language)}",
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
+                                .testTag("seerah_progress_card")
+                        ) {
+                            Column(modifier = Modifier.padding(14.dp)) {
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.SpaceBetween,
+                                    modifier = Modifier.fillMaxWidth()
+                                ) {
+                                    Text(
+                                        text = AppLocalization.get("seerah_progress_label", language),
+                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
+                                    )
+                                    Text(
+                                        text = "$readCount / $totalCount",
+                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                        color = MaterialTheme.colorScheme.primary,
+                                        modifier = Modifier.testTag("seerah_progress_count")
+                                    )
+                                }
+                                Spacer(modifier = Modifier.height(8.dp))
+                                LinearProgressIndicator(
+                                    progress = { completionFraction },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(8.dp)
+                                        .testTag("seerah_progress_bar")
                                 )
+
+                                if (lastReadArticle != null) {
+                                    Spacer(modifier = Modifier.height(10.dp))
+                                    FilledTonalButton(
+                                        onClick = {
+                                            SeerahRepository.markArticleOpened(context, lastReadArticle.id)
+                                            selectedArticleId = lastReadArticle.id
+                                        },
+                                        shape = RoundedCornerShape(10.dp),
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .defaultMinSize(minHeight = 48.dp)
+                                            .testTag("seerah_resume_card")
+                                    ) {
+                                        Icon(Icons.Default.PlayArrow, contentDescription = null)
+                                        Spacer(modifier = Modifier.width(6.dp))
+                                        Text(
+                                            text = "${AppLocalization.get("seerah_resume_last", language)}: ${lastReadArticle.textFor(lastReadArticle.title, language)}",
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis
+                                        )
+                                    }
+                                }
                             }
                         }
                     }
-                }
-            }
 
-            // Search Field
-            item {
-                OutlinedTextField(
-                    value = searchQuery,
-                    onValueChange = { searchQuery = it },
-                    leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
-                    placeholder = { Text(AppLocalization.get("seerah_search_hint", language)) },
-                    singleLine = true,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("seerah_search_input")
-                )
-            }
-
-            // Era Selector + Bookmarks Filter
-            item {
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .horizontalScroll(rememberScrollState())
-                    ) {
-                        FilterChip(
-                            selected = selectedEra == null && !bookmarkedOnly,
-                            onClick = {
-                                selectedEra = null
-                                bookmarkedOnly = false
-                            },
-                            label = { Text(AppLocalization.get("seerah_all_eras", language)) },
-                            colors = noorSelectableChipColors(),
-                            modifier = Modifier.testTag("seerah_era_all")
+                    // Search Field
+                    item {
+                        OutlinedTextField(
+                            value = searchQuery,
+                            onValueChange = { searchQuery = it },
+                            leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+                            placeholder = { Text(AppLocalization.get("seerah_search_hint", language)) },
+                            singleLine = true,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("seerah_search_input")
                         )
-                        FilterChip(
-                            selected = bookmarkedOnly,
-                            onClick = { bookmarkedOnly = !bookmarkedOnly },
-                            leadingIcon = {
-                                Icon(
-                                    imageVector = if (bookmarkedOnly) Icons.Default.Bookmark else Icons.Default.BookmarkBorder,
-                                    contentDescription = null,
-                                    modifier = Modifier.size(16.dp)
+                    }
+
+                    // Era Selector + Bookmarks Filter
+                    item {
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .horizontalScroll(rememberScrollState())
+                            ) {
+                                FilterChip(
+                                    selected = selectedEra == null && !bookmarkedOnly,
+                                    onClick = {
+                                        selectedEra = null
+                                        bookmarkedOnly = false
+                                    },
+                                    label = { Text(AppLocalization.get("seerah_all_eras", language)) },
+                                    colors = noorSelectableChipColors(),
+                                    modifier = Modifier.testTag("seerah_era_all")
                                 )
-                            },
-                            label = { Text(AppLocalization.get("seerah_bookmarks_filter", language)) },
-                            colors = noorSelectableChipColors(),
-                            modifier = Modifier.testTag("seerah_filter_bookmarks")
-                        )
+                                FilterChip(
+                                    selected = bookmarkedOnly,
+                                    onClick = { bookmarkedOnly = !bookmarkedOnly },
+                                    leadingIcon = {
+                                        Icon(
+                                            imageVector = if (bookmarkedOnly) Icons.Default.Bookmark else Icons.Default.BookmarkBorder,
+                                            contentDescription = null,
+                                            modifier = Modifier.size(16.dp)
+                                        )
+                                    },
+                                    label = { Text(AppLocalization.get("seerah_bookmarks_filter", language)) },
+                                    colors = noorSelectableChipColors(),
+                                    modifier = Modifier.testTag("seerah_filter_bookmarks")
+                                )
+                            }
+
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .horizontalScroll(rememberScrollState())
+                            ) {
+                                SeerahEra.entries.forEach { era ->
+                                    FilterChip(
+                                        selected = selectedEra == era,
+                                        onClick = { selectedEra = if (selectedEra == era) null else era },
+                                        label = { Text("${era.orderNumber}. ${era.title(language)}") },
+                                        colors = noorSelectableChipColors(),
+                                        modifier = Modifier.testTag("seerah_era_${era.id}")
+                                    )
+                                }
+                            }
+                        }
                     }
 
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .horizontalScroll(rememberScrollState())
-                    ) {
-                        SeerahEra.entries.forEach { era ->
-                            FilterChip(
-                                selected = selectedEra == era,
-                                onClick = { selectedEra = if (selectedEra == era) null else era },
-                                label = { Text("${era.orderNumber}. ${era.title(language)}") },
-                                colors = noorSelectableChipColors(),
-                                modifier = Modifier.testTag("seerah_era_${era.id}")
+                    if (filteredArticles.isEmpty()) {
+                        item {
+                            Card(
+                                shape = RoundedCornerShape(14.dp),
+                                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Column(modifier = Modifier.padding(16.dp)) {
+                                    Text(
+                                        text = AppLocalization.get("seerah_empty_title", language),
+                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
+                                    )
+                                    Spacer(modifier = Modifier.height(4.dp))
+                                    Text(
+                                        text = AppLocalization.get("seerah_empty_desc", language),
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                            }
+                        }
+                    } else {
+                        items(filteredArticles, key = { it.id }) { article ->
+                            SeerahArticleCard(
+                                article = article,
+                                language = language,
+                                isRead = progress.readArticleIds.contains(article.id),
+                                isBookmarked = progress.bookmarkedArticleIds.contains(article.id),
+                                onClick = {
+                                    SeerahRepository.markArticleOpened(context, article.id)
+                                    selectedArticleId = article.id
+                                },
+                                onToggleBookmark = {
+                                    SeerahRepository.toggleBookmark(context, article.id)
+                                }
                             )
                         }
                     }
-                }
-            }
-
-            if (filteredArticles.isEmpty()) {
-                item {
-                    Card(
-                        shape = RoundedCornerShape(14.dp),
-                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Column(modifier = Modifier.padding(16.dp)) {
-                            Text(
-                                text = AppLocalization.get("seerah_empty_title", language),
-                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
-                            )
-                            Spacer(modifier = Modifier.height(4.dp))
-                            Text(
-                                text = AppLocalization.get("seerah_empty_desc", language),
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                    }
-                }
-            } else {
-                items(filteredArticles, key = { it.id }) { article ->
-                    SeerahArticleCard(
-                        article = article,
-                        language = language,
-                        isRead = progress.readArticleIds.contains(article.id),
-                        isBookmarked = progress.bookmarkedArticleIds.contains(article.id),
-                        onClick = {
-                            SeerahRepository.markArticleOpened(context, article.id)
-                            selectedArticleId = article.id
-                        },
-                        onToggleBookmark = {
-                            SeerahRepository.toggleBookmark(context, article.id)
-                        }
-                    )
-                }
-            }
         }
     }
 }

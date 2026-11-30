@@ -1,0 +1,1134 @@
+{
+  "version": 1,
+  "categoryId": "senses_body_sins",
+  "entries": [
+    {
+      "id": "unlawful_gaze_badnigahi",
+      "arabicName": "إطلاق البصر إلى المحرّمات",
+      "urduName": "بدنگاہی (نامحرم اور حرام مناظر پر نظر ڈالنا)",
+      "englishName": "Unlawful Gaze (Failing to Lower the Gaze)",
+      "hindiName": "बदनिगाही (ग़ैर-महरम या हराम दृश्य देखना)",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "sins_of_sight",
+      "subcategoryLabel": { "ur": "نظر اور حیا کے گناہ", "en": "Sins of Sight & Modesty", "ar": "ذنوب البصر والحياء", "hi": "दृष्टि और हया के गुनाह" },
+      "definition": {
+        "ur": "بغیر کسی شرعی عذر کے جان بوجھ کر نامحرم یا ستر و حرام مناظر کو شہوت یا بلاضرورت دیکھتے رہنا۔",
+        "en": "Intentionally looking at non-mahram individuals with desire or staring at uncovered awrah and unlawful sights.",
+        "ar": "تعمّد النظر إلى العورات أو الأجانب بشهوة وعدم غضّ البصر المأمور به.",
+        "hi": "बिना किसी वैध कारण के जानबूझकर ग़ैर-महरम या हराम दृश्यों को घूरते रहना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النور 24:30-31) میں مومن مردوں اور عورتوں دونوں کو اپنی نگاہیں نیچی رکھنے کا حکم دیا گیا ہے، اور صحیح مسلم (2159) میں اچانک پڑنے والی پہلی نظر کو معاف کرتے ہوئے فوراً نظر پھیر لینے کی ہدایت ہے، جبکہ بخاری (6243) میں آنکھ کی خیانت و زنا کو ناجائز نظر قرار دیا گیا ہے۔",
+        "en": "The Quran (24:30-31) commands both believing men and believing women to lower their gaze. Sahih Muslim (2159) instructs turning away immediately from an accidental glance, while Bukhari (6243) warns that the gaze is the eye's share of unlawful desire.",
+        "ar": "أمر الله المؤمنين والمؤمنات بغضّ الأبصار (24:30-31)، وفي مسلم (2159) الأمر بصرف البصر عن نظرة الفجاءة، وفي البخاري (6243): العينان زناهما النظر.",
+        "hi": "क़ुरआन (24:30-31) में मोमिन पुरुषों और स्त्रियों को निगाहें नीची रखने का आदेश है और मुस्लिम (2159) में अचानक पड़ी नज़र तुरंत हटाने की हिदायत है।"
+      },
+      "examples": {
+        "ur": ["بازار، سڑک یا دفتر میں نامحرم کو گھورتے رہنا۔", "پہلی غیر ارادی نظر پڑنے کے بعد دوبارہ جان بوجھ کر دیکھنا۔", "موبائل یا اسکرین پر نامحرم کی بے پردہ تصاویر دیکھنا۔"],
+        "en": ["Staring at passersby in streets, markets, or workplaces.", "Deliberately taking a second look after an accidental glance.", "Scrolling through immodest images or profiles on phones."],
+        "ar": ["إدامة النظر للأجانب في الطرقات والأسواق.", "إتباع النظرة الأولى بنظرة مقصودة.", "تصفح الصور غير المحتشمة في الهواتف."],
+        "hi": ["बाज़ार या सड़क पर किसी को घूरते रहना।", "अचानक नज़र पड़ने के बाद जानबूझकर दोबारा देखना।", "मोबाइल पर अश्लील या अभद्र तस्वीरें देखना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ بدنگاہی دل کی پاکیزگی ختم کرتی ہے، شہوت اور فحاشی کا دروازہ کھولتی ہے اور ازدواجی محبت کو متاثر کرتی ہے۔",
+        "en": "Because an unrestrained gaze corrupts heart purity, serves as the first step toward Zina, and weakens marital contentment.",
+        "ar": "لأنه يفسد القلب ويفتح باب الفاحشة ويُضعف السكينة الأسرية.",
+        "hi": "क्योंकि बदनिगाही दिल की पवित्रता नष्ट करती है, ज़िना का रास्ता खोलती है और वैवाहिक प्रेम घटाती है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "قرآن (24:30-31) اور بخاری (6243) و مسلم (2159)؛ ایک بار کی نظر صغیرہ ہے، لیکن اس پر اصرار اور عریانی/فحاشی دیکھنے کی مستقل عادت سنگین گناہ بن جاتی ہے۔",
+        "en": "Prohibited by Quran (24:30-31), Bukhari (6243), and Muslim (2159). An isolated lapse is a minor sin, while habitual indulgence or viewing explicit indecency becomes grave.",
+        "ar": "النظر المحرم من الصغائر عند عدم الإصرار، فإن تكرر وأُصرّ عليه أو كان إلى فواحش عظم إثمه.",
+        "hi": "क़ुरआन (24:30-31) और मुस्लिम (2159) से प्रमाणित; एक बार की चूक छोटा गुनाह है, पर लगातार आदत गंभीर हो जाती है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 30, "endAyah": 31, "contextNote": { "ur": "مومن مردوں اور عورتوں کو حکم ہے کہ اپنی نگاہیں نیچی رکھیں اور شرمگاہوں کی حفاظت کریں۔", "en": "Believing men and women are commanded to lower their gaze and guard their modesty.", "ar": "قل للمؤمنين يغضوا من أبصارهم ... وقل للمؤمنات يغضضن من أبصارهن.", "hi": "मोमिन पुरुषों और स्त्रियों को अपनी निगाहें नीची रखने और शील की रक्षा करने का आदेश है।" } }
+      ],
+      "hadithIds": ["bukhari_6243", "muslim_2159"],
+      "worldlyConsequences": {
+        "ur": "دل کی بے چینی، عبادت میں خشوع کی کمی اور حلال رشتے سے بے رغبتی۔",
+        "en": "Inner restlessness, loss of focus in prayer, and diminished satisfaction in lawful marriage.",
+        "ar": "شتات القلب وذهاب الخشوع في الصلاة.",
+        "hi": "दिल की बेचैनी, नमाज़ में एकाग्रता की कमी और वैवाहिक असंतोष।"
+      },
+      "afterlifeWarnings": {
+        "ur": "آنکھوں کی خیانت اللہ کے علم میں ہے (40:19) اور قیامت کے دن بینائی کے استعمال کا حساب ہوگا (17:36)۔",
+        "en": "Allah knows the stealthy glance of the eyes, and sight will be questioned on Judgment Day (17:36).",
+        "ar": "السؤال عن البصر يوم القيامة (17:36) ومحاسبة العين على خيانتها.",
+        "hi": "क़यामत के दिन आँखों के उपयोग का हिसाब देना होगा (17:36)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "عوامی مقامات پر خواتین اور خاندان عدم تحفظ محسوس کرتے ہیں اور حیا کا ماحول مجروح ہوتا ہے۔",
+        "en": "Creates discomfort and insecurity in public spaces and erodes communal modesty.",
+        "ar": "يُفقد الأمان والحياء في الأماكن العامة.",
+        "hi": "सार्वजनिक स्थानों पर असुरक्षा बढ़ती है और समाज में हया का वातावरण बिगड़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["اچانک نظر پڑتے ہی فوراً نگاہ پھیر لیں اور استغفار پڑھیں۔", "سوشل میڈیا فیڈز سے فحش و بے پردہ اکاؤنٹس ہٹا دیں۔", "نکاح، روزے اور اللہ کے دیکھنے کے استحضار سے نفس کو قابو میں رکھیں۔"],
+        "en": ["Turn away immediately after any accidental glance and say Astaghfirullah.", "Clean up social media feeds and unfollow immodest content.", "Remember Allah is always watching and seek lawful marriage or fasting for self-restraint."],
+        "ar": ["صرف البصر فوراً عند النظرة الأولى.", "تطهير الهاتف ووسائل التواصل.", "استحضار مراقبة الله والصوم عند الحاجة."],
+        "hi": ["अचानक नज़र पड़ते ही तुरंत हटा लें और इस्तिग़फ़ार करें।", "सोशल मीडिया से अभद्र खाते हटा दें।", "अल्लाह की निगरानी को याद रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["بدنگاہی پر ندامت کے ساتھ استغفار کریں۔", "جن ماحول یا ایپس میں یہ گناہ ہوتا ہے ان سے دوری اختیار کریں۔"],
+        "en": ["Repent sincerely with remorse.", "Remove triggers, apps, or habits that lead to unlawful gazing."],
+        "ar": ["الندم والاستغفار الصادق.", "الابتعاد عن مواطن الفتنة ومثيراتها."],
+        "hi": ["पछतावे के साथ तौबा करें और उन ऐप्स या स्थानों से दूर रहें जो इस गुनाह की ओर ले जाते हैं।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کے حق سے متعلق ہے؛ سچی توبہ اور نگاہ کی حفاظت کافی ہے، البتہ کسی کو گھور کر ہراساں کیا ہو تو فورا رک کر اصلاح کریں۔",
+        "en": "Repent sincerely and guard your sight; if you made someone feel harassed, cease immediately.",
+        "ar": "التوبة الصادقة وغض البصر؛ وترك أي مضايقة فوراً.",
+        "hi": "सच्ची तौबा करें और निगाह की हिफ़ाज़त करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "ضروری شرعی معاملات (جیسے طبی علاج، عدالتی گواہی، یا نکاح کے پیغام کے وقت شرعی حدود میں ایک نظر) ضرورت کی حد تک مستثنیٰ ہیں۔",
+        "en": "Legitimate necessities—such as medical examination, judicial identification, or a respectful glance for marriage proposal—are permitted strictly within Islamic limits.",
+        "ar": "يُستثنى النظر للحاجة الشرعية كالعلاج والشهادة والخطبة بقدر الحاجة وضوابطها.",
+        "hi": "चिकित्सा, गवाही या विवाह प्रस्ताव जैसी वैध आवश्यकताओं में शरई सीमा के भीतर देखना अपवाद है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:30-31", "url": "https://quran.com/24/30-31" },
+        { "title": "Sahih al-Bukhari 6243", "url": "https://sunnah.com/bukhari:6243" },
+        { "title": "Sahih Muslim 2159", "url": "https://sunnah.com/muslim:2159" }
+      ],
+      "relatedSinIds": ["viewing_prohibited_imagery", "approaches_to_zina_khalwah", "immodest_display_tabarruj"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "viewing_prohibited_imagery",
+      "arabicName": "مشاهدة المحرّمات والمناظر الفاحشة",
+      "urduName": "حرام اور فحش مناظر و ویڈیوز دیکھنا",
+      "englishName": "Viewing Prohibited & Explicit Indecent Content",
+      "hindiName": "हराम और अश्लील चित्र व वीडियो देखना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "sins_of_sight",
+      "subcategoryLabel": { "ur": "نظر اور حیا کے گناہ", "en": "Sins of Sight & Modesty", "ar": "ذنوب البصر والحياء", "hi": "दृष्टि और हया के गुनाह" },
+      "definition": {
+        "ur": "انٹرنیٹ، موبائل، ٹی وی یا کسی بھی ذریعے سے عریانی، بے حیائی اور فحش تصاویر یا ویڈیوز دیکھنا۔",
+        "en": "Consuming explicit, nude, or pornographic images, videos, or media on phones, screens, or print.",
+        "ar": "النظر إلى العورات والمشاهد الإباحية والفاحشة عبر الشاشات أو غيرها.",
+        "hi": "मोबाइल, इंटरनेट या किसी भी माध्यम से अश्लील और नग्न चित्र या वीडियो देखना।"
+      },
+      "explanation": {
+        "ur": "قرآن (24:30-31) میں نگاہ کی حفاظت کا قطعی حکم ہے اور (17:36) میں واضح کیا گیا کہ کان، آنکھ اور دل سب کے بارے میں سوال ہوگا۔ صحیح مسلم (2657) میں آنکھ کی ناجائز نظر اور دل کی حرام تمنا کی تنبیہ کی گئی ہے۔ جدید ذرائع (اسکرین) پر عریانی دیکھنا بدنگاہی کی شدید ترین اور تباہ کن شکل ہے۔",
+        "en": "The Quran commands lowering the gaze (24:30-31) and states that hearing, sight, and heart will all be questioned (17:36). Sahih Muslim (2657) warns about the eye's unlawful gaze. Viewing explicit indecency on modern screens falls squarely under the prohibition of gazing at unlawful awrah and indecency.",
+        "ar": "يدخل النظر إلى المشاهد الإباحية في أشد صور إطلاق البصر المحرم بنص القرآن (24:30-31، 17:36) ومسلم (2657).",
+        "hi": "क़ुरआन (24:30-31, 17:36) और मुस्लिम (2657) के अनुसार अश्लील व नग्न दृश्य देखना निगाह के सबसे गंभीर गुनाहों में आता है।"
+      },
+      "examples": {
+        "ur": ["تنہائی میں موبائل یا کمپیوٹر پر فحش ویڈیوز یا تصاویر دیکھنا۔", "بے حیائی پر مبنی فلمیں، ریلز یا ویب سائٹس کا مستقل استعمال۔", "خلوت میں اللہ کے دیکھنے کو بھول کر حرام مواد کی لت میں پڑنا۔"],
+        "en": ["Watching explicit videos or images privately on a phone or computer.", "Regularly consuming sexually explicit films, reels, or websites.", "Forgetting Allah's watchfulness in solitude and falling into compulsive viewing."],
+        "ar": ["مشاهدة المقاطع والصور الإباحية في الخلوة.", "متابعة الأفلام والمحتوى الفاحش.", "الإدمان على النظر المحرم عبر الشاشات."],
+        "hi": ["अकेले में मोबाइल या कंप्यूटर पर अश्लील वीडियो देखना।", "अभद्र फ़िल्में या रील्स देखने की आदत।", "एकांत में अल्लाह की निगरानी भूलकर हराम सामग्री की लत लगाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ ستر دیکھنے کی حرمت کی کھلی خلاف ورزی، ذہن و دل کی گندگی، حیا کے خاتمے اور ازدواجی و روحانی تباہی کا سبب ہے۔",
+        "en": "Because it violates the sanctity of awrah, pollutes the mind and heart, destroys modesty, and severely damages marriage and spirituality.",
+        "ar": "لما فيه من النظر إلى العورات المغلظة وإفساد الفطرة وتدمير الحياء والأسرة.",
+        "hi": "क्योंकि यह शील की मर्यादा तोड़ता है, मन-मस्तिष्क को प्रदूषित करता है और वैवाहिक व आध्यात्मिक जीवन को बर्बाद करता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (24:30-31، 17:36) اور صحیح مسلم (2657)؛ تمام معتبر معاصر علماء اسے بالاتفاق حرام قرار دیتے ہیں، اور اس کی لت و اصرار کو کبیرہ گناہ کے درجے میں رکھتے ہیں۔",
+        "en": "Unanimously forbidden based on Quran (24:30-31, 17:36) and Muslim (2657). Contemporary scholars warn that habitual viewing of explicit pornography escalates through persistence into a major sin.",
+        "ar": "محرم بالإجماع، ويُلحق الإدمان والإصرار عليه بكبائر الذنوب لشدة مفسدته.",
+        "hi": "क़ुरआन (24:30-31, 17:36) के अनुसार यह सर्वसम्मति से हराम है, और इसकी लत बड़ा गुनाह बन जाती है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 30, "endAyah": 31, "contextNote": { "ur": "نگاہیں نیچی رکھنے اور پاکدامنی کی حفاظت کا حکم۔", "en": "Command to lower the gaze and guard chastity.", "ar": "الأمر بغض البصر وحفظ الفرج.", "hi": "निगाहें नीची रखने और पवित्रता की रक्षा का आदेश।" } },
+        { "surahNumber": 17, "startAyah": 36, "endAyah": 36, "contextNote": { "ur": "کان، آنکھ اور دل سب کی بازپرس ہوگی۔", "en": "Hearing, sight, and heart will all be questioned.", "ar": "إن السمع والبصر والفؤاد كل أولئك كان عنه مسؤولاً.", "hi": "कान, आँख और दिल सभी से सवाल होगा।" } }
+      ],
+      "hadithIds": ["muslim_2657"],
+      "worldlyConsequences": {
+        "ur": "شدید ذہنی لت، توجہ و حافظے کی کمزوری، احساسِ شرمندگی اور ازدواجی زندگی میں بگاڑ۔",
+        "en": "Compulsive addiction, poor focus, shame, anxiety, and severe harm to marital intimacy and trust.",
+        "ar": "الإدمان النفسي وضعف التركيز وفساد الحياة الزوجية.",
+        "hi": "मानसिक लत, एकाग्रता में कमी, आत्मग्लानि और वैवाहिक जीवन में दरार।"
+      },
+      "afterlifeWarnings": {
+        "ur": "خلوت کے گناہ نیکیوں کے ضیاع کا خطرہ پیدا کرتے ہیں اور قیامت کے دن آنکھیں خود گواہی دیں گی (17:36)۔",
+        "en": "Secret sins endanger spiritual light, and one's own eyes will testify on the Day of Judgment (17:36).",
+        "ar": "ذنوب الخلوات خطر عظيم، وستشهد الأعين يوم القيامة بما نظرت إليه.",
+        "hi": "एकांत के गुनाह गंभीर ख़तरा हैं और क़यामत के दिन आँखें स्वयं गवाही देंगी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "نوجوانوں کی صلاحیتیں مفلوج ہوتی ہیں، فحاشی کی صنعت کو فروغ ملتا ہے اور خواتین و بچوں کے استحصال کو تقویت پہنچتی ہے۔",
+        "en": "Drains youth potential, funds exploitative industries, and degrades respect for human dignity.",
+        "ar": "يُهدر طاقات الشباب ويدعم صناعة الفاحشة واستغلال البشر.",
+        "hi": "युवाओं की क्षमता नष्ट होती है और शोषणकारी अश्लील उद्योग को बढ़ावा मिलता है।"
+      },
+      "preventionSteps": {
+        "ur": ["موبائل اور انٹرنیٹ پر مضبوط فلٹرز (DNS/Parental Controls) لگائیں۔", "رات کو تنہائی میں بستر پر فون ساتھ نہ رکھیں۔", "تلاوتِ قرآن، ورزش، مفید مشاغل اور اللہ کے دیکھنے کے احساس کو مضبوط کریں۔"],
+        "en": ["Enable strict content blockers and DNS filters on all devices.", "Keep phones out of the bedroom and avoid late-night digital solitude.", "Fill free time with Quran, exercise, worship, and meaningful goals."],
+        "ar": ["تفعيل حجب المواقع الضارة في الأجهزة.", "عدم اصطحاب الهاتف في الخلوة ليلاً.", "إشغال الوقت بالقرآن والرياضة والعمل النافع."],
+        "hi": ["मोबाइल में सुरक्षित फ़िल्टर लगाएँ।", "रात को एकांत में बिस्तर पर फ़ोन न रखें।", "तिलावत, व्यायाम और उपयोगी कार्यों में समय लगाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً تمام محفوظ فحش مواد، لنکس اور اکاؤنٹس حذف کریں۔", "سچی ندامت سے اللہ کے حضور توبہ کریں اور دو رکعت نمازِ توبہ پڑھیں۔", "اگر بار بار پھسلن ہو تو مایوس نہ ہوں، دوبارہ توبہ کریں اور سخت حفاظتی رکاوٹیں بڑھائیں۔"],
+        "en": ["Immediately delete all saved explicit files, bookmarks, and accounts.", "Repent sincerely to Allah and pray two units of Salat al-Tawbah.", "Never despair if recovery takes struggle—renew repentance and strengthen practical blockers."],
+        "ar": ["حذف كل المواد والحسابات المحرمة فوراً.", "التوبة النصوح وصلاة ركعتين.", "عدم اليأس وتجديد التوبة مع تقوية سبل الوقاية."],
+        "hi": ["तुरंत सभी अश्लील फ़ाइलें और खाते हटाएँ, सच्ची तौबा करें और निराश हुए बिना सुधार जारी रखें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر یہ مواد دوسروں کو بھیجا یا شیئر کیا ہو تو اسے حذف کرنا اور ان سے بھی تلف کرنے کی گزارش کرنا ضروری ہے؛ ورنہ خالص توبہ و ترک کافی ہے۔",
+        "en": "If you ever shared such material with others, delete it and urge them to remove it; otherwise sincere repentance and stopping suffice.",
+        "ar": "إن شاركه مع غيره وجب حذفه ونصحهم بإزالته، وإلا كفت التوبة والترك التام.",
+        "hi": "यदि दूसरों को भेजा हो तो उसे हटाएँ और उन्हें भी हटाने को कहें; अन्यथा सच्ची तौबा पर्याप्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "کسی کی کمزوری یا لت کی بنا پر اسے مایوس نہ کریں؛ اللہ کی رحمت وسیع ہے اور مستقل کوشش، دعا اور عملی فلٹرز سے مکمل نجات ممکن ہے۔",
+        "en": "Anyone struggling with this habit should never despair of Allah's mercy; sincere repentance combined with firm digital boundaries and counseling brings full recovery.",
+        "ar": "لا يجوز اليأس من رحمة الله؛ فبالتوبة الصادقة والوسائل العملية يمكن التحرر الكامل بإذن الله.",
+        "hi": "इस लत से जूझ रहे व्यक्ति को निराश नहीं होना चाहिए; सच्ची तौबा और व्यावहारिक सावधानी से पूर्ण मुक्ति संभव है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:30-31", "url": "https://quran.com/24/30-31" },
+        { "title": "Quran 17:36", "url": "https://quran.com/17/36" },
+        { "title": "Sahih Muslim 2657", "url": "https://sunnah.com/muslim:2657" }
+      ],
+      "relatedSinIds": ["unlawful_gaze_badnigahi", "spreading_indecency_fahisha", "approaches_to_zina_khalwah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "spreading_indecency_fahisha",
+      "arabicName": "إشاعة الفاحشة في الذين آمنوا",
+      "urduName": "معاشرے میں فحاشی اور بے حیائی پھیلانا",
+      "englishName": "Spreading Indecency & Immorality (Fahisha)",
+      "hindiName": "समाज में अश्लीलता और बेहयाई फैलाना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "sins_of_sight",
+      "subcategoryLabel": { "ur": "نظر اور حیا کے گناہ", "en": "Sins of Sight & Modesty", "ar": "ذنوب البصر والحياء", "hi": "दृष्टि और हया के गुनाह" },
+      "definition": {
+        "ur": "فحش ویڈیوز، بے حیائی کے قصے، گندے لطیفے یا اخلاقی تباہی والے مواد کو لوگوں میں نشر کرنا، فارورڈ کرنا یا فروغ دینا۔",
+        "en": "Publishing, forwarding, promoting, or normalizing indecent content, immoral stories, or shamelessness in society.",
+        "ar": "نشر الفواحش والأخبار القبيحة والمحتوى الماجن وترويجه بين الناس.",
+        "hi": "अश्लील वीडियो, अभद्र सामग्री या अनैतिक बातों को लोगों में फैलाना, शेयर करना या बढ़ावा देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النور 24:19) میں واضح وعید ہے کہ جو لوگ ایمان والوں میں بے حیائی پھیلنے کو پسند کرتے ہیں ان کے لیے دنیا اور آخرت میں دردناک عذاب ہے۔ صحیح مسلم (2674) میں فرمایا گیا کہ جو کسی گمراہی یا برائی کی دعوت دے اسے اپنے گناہ کے ساتھ اس کی پیروی کرنے والوں کے برابر گناہ کا بوجھ ملے گا۔",
+        "en": "The Quran (24:19) warns that those who love to see immorality spread among believers face a painful punishment in this world and the Hereafter. Sahih Muslim (2674) adds that whoever calls others to misguidance carries a sin equivalent to those who follow it without reducing theirs.",
+        "ar": "قال تعالى: إن الذين يحبون أن تشيع الفاحشة في الذين آمنوا لهم عذاب أليم في الدنيا والآخرة (24:19)، وفي مسلم (2674) من دعا إلى ضلالة كان عليه من الإثم مثل آثام من تبعه.",
+        "hi": "क़ुरआन (24:19) में अश्लीलता फैलाने वालों के लिए दुनिया और आख़िरत में दर्दनाक अज़ाब की चेतावनी है, और मुस्लिम (2674) में बुराई फैलाने वालों पर अनुसरण करने वालों के बराबर गुनाह का बोझ बताया गया है।"
+      },
+      "examples": {
+        "ur": ["واٹس ایپ گروپس یا سوشل میڈیا پر فحش کلپس، اسکینڈلز یا نجی ویڈیوز شیئر کرنا۔", "ویوز اور کمائی کے لیے بے حیائی پر مبنی کانٹینٹ بنانا۔", "کسی کے گناہ کی پردہ پوشی کرنے کے بجائے اسے وائرل کرنا۔"],
+        "en": ["Forwarding explicit clips, leaked private videos, or scandals in chats or online.", "Creating indecent content for views, followers, or ad revenue.", "Making someone's private moral lapse go viral instead of concealing it."],
+        "ar": ["نشر المقاطع المخلة والفضائح عبر التطبيقات.", "إنتاج محتوى فاحش طلباً للشهرة أو المال.", "فضح عثرات الناس بدلاً من سترها."],
+        "hi": ["व्हाट्सऐप या सोशल मीडिया पर अश्लील क्लिप या निजी वीडियो शेयर करना।", "कमाई व व्यूज़ के लिए अभद्र सामग्री बनाना।", "किसी की ग़लती पर पर्दा डालने के बजाय उसे वायरल करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ 'گناہِ جاریہ' (مسلسل چلتا رہنے والا وبال) بنتا ہے اور پوری نسل کے اخلاق و حیا کو تباہ کر دیتا ہے۔",
+        "en": "Because it becomes an ongoing sin (Sayyi'ah Jariyah) that corrupts entire communities and younger generations.",
+        "ar": "لأنه يتحول إلى سيئة جارية ويهدم أخلاق الأمة وحياءها.",
+        "hi": "क्योंकि यह लगातार चलने वाला गुनाह बन जाता है और पूरी पीढ़ी के नैतिक मूल्यों को नष्ट कर देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (24:19) میں دنیا و آخرت کے دردناک عذاب کی صریح وعید اور صحیح مسلم (2674) کی رو سے بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin given the explicit punishment in Quran (24:19) and ongoing-sin warning in Sahih Muslim (2674).",
+        "ar": "كبيرة بالإجماع بنص القرآن (24:19) وصحيح مسلم (2674).",
+        "hi": "क़ुरआन (24:19) और सहीह मुस्लिम (2674) के अनुसार सर्वसम्मति से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 19, "endAyah": 19, "contextNote": { "ur": "جو لوگ مومنوں میں بے حیائی پھیلنے کو پسند کرتے ہیں ان کے لیے دنیا و آخرت میں دردناک عذاب ہے۔", "en": "Those who like immorality to spread among the believers will have a painful punishment in this world and the Hereafter.", "ar": "إن الذين يحبون أن تشيع الفاحشة في الذين آمنوا لهم عذاب أليم في الدنيا والآخرة.", "hi": "जो मोमिनों में अश्लीलता फैलना पसंद करते हैं, उनके लिए दुनिया और आख़िरत में दर्दनाक अज़ाब है।" } }
+      ],
+      "hadithIds": ["muslim_2674"],
+      "worldlyConsequences": {
+        "ur": "بے حیائی کا عام ہونا، خاندانوں کی تباہی، قانونی جرائم (سائبر کرائم) اور رسوائی۔",
+        "en": "Breakdown of family morality, legal cybercrime prosecution, and social disgrace.",
+        "ar": "فساد الأخلاق وتفكك الأسر والمساءلة القانونية والفضيحة.",
+        "hi": "अश्लीलता का प्रसार, परिवारों का टूटना और साइबर अपराध के तहत क़ानूनी कार्यवाही।"
+      },
+      "afterlifeWarnings": {
+        "ur": "دنیا و آخرت میں دردناک عذاب اور ہر اس شخص کے گناہ کے برابر بوجھ جو اس مواد سے گمراہ ہو (24:19، مسلم 2674)۔",
+        "en": "Painful punishment in both worlds plus an ongoing burden for everyone corrupted by what was published (24:19, Muslim 2674).",
+        "ar": "عذاب أليم في الدنيا والآخرة وتحمّل أوزار من فُتن بما نشر.",
+        "hi": "दुनिया व आख़िरत में दर्दनाक अज़ाब और उससे गुमराह होने वालों के बराबर गुनाह का बोझ।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بچوں اور نوجوانوں کی معصومیت متاثر ہوتی ہے اور حیا و عزت کا معاشرتی ڈھانچہ کمزور ہوتا ہے۔",
+        "en": "Corrupts the innocence of youth and erodes the moral fabric of society.",
+        "ar": "يُفسد فطرة الناشئة ويهدم منظومة الحياء المجتمعي.",
+        "hi": "बच्चों व युवाओं पर गहरा दुष्प्रभाव पड़ता है और सामाजिक शील नष्ट होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کوئی بھی نازیبا کلپ یا اسکینڈل آئے تو آگے بھیجنے کے بجائے فوراً ڈیلیٹ کریں۔", "سوشل میڈیا پر صرف پاکیزہ، مفید اور حلال مواد شائع کریں۔", "کسی کی نجی کمزوری پر پردہ ڈالیں۔"],
+        "en": ["Delete any indecent clip or leaked scandal immediately—never forward it.", "Publish only clean, beneficial, and lawful content online.", "Protect others' privacy and conceal faults."],
+        "ar": ["حذف أي مقطع فاحش فوراً وعدم إعادة إرساله.", "نشر المحتوى الطيب النافع فقط.", "ستر الناس وصيانة الأعراض."],
+        "hi": ["किसी भी अभद्र क्लिप को आगे न बढ़ाकर तुरंत डिलीट करें।", "केवल स्वच्छ और उपयोगी सामग्री साझा करें।", "दूसरों की निजता का सम्मान करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً تمام فحش پوسٹس، چینلز اور ویڈیوز کو انٹرنیٹ سے ہٹائیں۔", "اللہ سے سچی توبہ کریں اور اگر اس سے حرام کمائی ہوئی ہو تو اسے ترک کر کے خیر میں صرف کریں (بغیر ثواب کی نیت کے تخلصاً)۔", "جن افراد کو نقصان پہنچا ہو ان سے معافی مانگیں۔"],
+        "en": ["Immediately delete every indecent post, video, page, or channel under your control.", "Repent sincerely to Allah and rid yourself of any unlawful earnings made from it.", "Seek forgiveness from anyone whose privacy or honor was harmed."],
+        "ar": ["إزالة كل المنشورات والمقاطع المحرمة فوراً.", "التوبة النصوح والتخلص من أي كسب حرام منها.", "الاعتذار لمن تضرر عرضه."],
+        "hi": ["तुरंत सभी अश्लील पोस्ट व चैनल हटाएँ, सच्ची तौबा करें और पीड़ितों से माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "نشر شدہ فحش مواد کا ہر ممکن ازالہ، متاثرہ افراد سے معذرت، اور اس کی جگہ خیر و پاکیزگی پھیلانا ضروری ہے۔",
+        "en": "Take down all published content within your power, apologize to victims, and actively promote goodness instead.",
+        "ar": "محو ما أمكن من المنشورات المحرمة والاعتذار للمتضررين ونشر الخير بدلاً منها.",
+        "hi": "प्रकाशित सामग्री को हर संभव स्थान से हटाएँ, पीड़ितों से क्षमा माँगें और अब केवल भलाई फैलाएँ।"
+      },
+      "scholarlyNotes": {
+        "ur": "دینی تعلیم یا قانونی شواہد کو متعلقہ مجاز اداروں کے سامنے شائستہ انداز میں پیش کرنا فحاشی پھیلانا نہیں، البتہ عام عوام میں بے حیائی کے مناظر نشر کرنا ہرگز جائز نہیں۔",
+        "en": "Submitting evidence confidentially to a legitimate court or offering dignified Islamic education is not spreading indecency, whereas broadcasting scandals or explicit visuals publicly is strictly prohibited.",
+        "ar": "تقديم البينة للقضاء المختص بسرية أو التعليم الشرعي المنضبط ليس من إشاعة الفاحشة، بخلاف النشر العلني للفضائح.",
+        "hi": "वैध अदालत में गोपनीय प्रमाण देना या शालीन शिक्षा देना अश्लीलता फैलाना नहीं है, जबकि सार्वजनिक प्रसारण सख़्त हराम है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:19", "url": "https://quran.com/24/19" },
+        { "title": "Sahih Muslim 2674", "url": "https://sunnah.com/muslim:2674" }
+      ],
+      "relatedSinIds": ["viewing_prohibited_imagery", "pimping_facilitating_immorality", "slander_buhtan"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "spying_prying_tajassus",
+      "arabicName": "التجسس والتدخل في خصوصيات الناس",
+      "urduName": "تجسس اور دوسروں کی نجی زندگی میں ٹوہ لگانا",
+      "englishName": "Spying & Invading People's Privacy (Tajassus)",
+      "hindiName": "जासूसी करना और दूसरों के निजी जीवन में ताक-झाँक करना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "privacy_violations",
+      "subcategoryLabel": { "ur": "نجی زندگی اور پردہ داری کی خلاف ورزی", "en": "Violations of Privacy & Sanctity", "ar": "انتهاك الخصوصية وحرمة البيوت", "hi": "निजता का उल्लंघन" },
+      "definition": {
+        "ur": "بغیر اجازت دوسروں کے پوشیدہ عیب، نجی معاملات، گھروں، فون یا پیغامات کی ٹوہ لگانا اور جھانکنا۔",
+        "en": "Snoopingly investigating people's private lives, peeking into homes, or checking their phones and messages without consent.",
+        "ar": "تتبّع عورات الناس وأخبارهم الخاصة والتلصص على بيوتهم وهواتفهم بغير حق.",
+        "hi": "बिना अनुमति दूसरों की निजी ज़िंदगी, घरों, फ़ोन या संदेशों में ताक-झाँक और जासूसी करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الحجرات 49:12) میں صریح حکم ہے: 'اور ٹوہ نہ لگاؤ (ولا تجسسوا)'۔ صحیح بخاری (6064) میں تجسس اور تحسس دونوں سے منع فرمایا گیا اور بخاری (6241) میں کسی کے گھر میں بلا اجازت جھانکنے پر سخت ممانعت وارد ہوئی ہے۔",
+        "en": "The Quran (49:12) commands clearly: 'And do not spy.' Sahih al-Bukhari (6064) forbids prying and snooping, while Bukhari (6241) strongly condemns peeking into someone's private home without permission.",
+        "ar": "نهى الله صراحة بقوله: ولا تجسسوا (49:12)، وحذّر البخاري (6064) من التحسس والتجسس، وشدّد (6241) في حرمة الاطلاع على بيوت الناس بغير إذن.",
+        "hi": "क़ुरआन (49:12) में स्पष्ट आदेश है कि जासूसी न करो, और सहीह बुख़ारी (6064, 6241) में घरों व निजी मामलों में ताक-झाँक से सख़्त मनाही है।"
+      },
+      "examples": {
+        "ur": ["اجازت کے بغیر کسی کا موبائل، واٹس ایپ، ای میل یا ذاتی ڈائری چیک کرنا۔", "کھڑکی، دروازے یا کیمرے کے ذریعے پڑوسیوں کے گھروں میں جھانکنا۔", "خفیہ طور پر لوگوں کے نجی معاملات کی جاسوسی کر کے افشا کرنا۔"],
+        "en": ["Unlocking or reading someone's phone, chats, emails, or diary without permission.", "Peeking into neighbors' windows or filming private spaces secretly.", "Hiring or acting as a snoop to uncover private faults of ordinary people."],
+        "ar": ["تفتيش هاتف غيره أو رسائله بغير إذن.", "الاطلاع على بيوت الجيران من النوافذ.", "تتبع أسرار الناس وخصوصياتهم."],
+        "hi": ["बिना अनुमति किसी का मोबाइल, चैट या डायरी पढ़ना।", "खिड़की या कैमरे से पड़ोसी के घर में झाँकना।", "लोगों के निजी राज़ जानने के लिए जासूसी करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اسلام ہر انسان کے گھر اور نجی زندگی کو محترم و محفوظ قرار دیتا ہے؛ تجسس بدگمانی، رسوائی اور فساد پھیلاتا ہے۔",
+        "en": "Because Islam sanctifies personal privacy and home dignity; spying breeds suspicion, humiliation, and social conflict.",
+        "ar": "لأن الإسلام صان حرمة البيوت والخصوصيات، والتجسس يفسد القلوب ويهتك الأستار.",
+        "hi": "क्योंकि इस्लाम हर इंसान की निजता का सम्मान करता है; जासूसी से संदेह और फसाद फैलता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (49:12) اور بخاری (6064، 6241) کی صریح ممانعت؛ لوگوں کے گھروں اور نجی عیوب کی جاسوسی اور ہتکِ عزت کبیرہ گناہوں میں شمار ہوتی ہے۔",
+        "en": "Explicitly forbidden by Quran (49:12) and Bukhari (6064, 6241); invasive spying to expose private lives is classified among major sins.",
+        "ar": "منصوص على تحريمه في القرآن (49:12) والبخاري (6064، 6241)، وهو من الكبائر لانتهاك الأعراض والخصوصيات.",
+        "hi": "क़ुरआन (49:12) और बुख़ारी (6064, 6241) के अनुसार निजता भंग कर जासूसी करना बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 49, "startAyah": 12, "endAyah": 12, "contextNote": { "ur": "اور ایک دوسرے کی ٹوہ (تجسس) نہ لگاؤ۔", "en": "And do not spy on one another.", "ar": "ولا تجسسوا.", "hi": "और एक-दूसरे की जासूसी न करो।" } }
+      ],
+      "hadithIds": ["bukhari_6064", "bukhari_6241"],
+      "worldlyConsequences": {
+        "ur": "خاندانی اعتماد کی تباہی، پرائیویسی قوانین کی خلاف ورزی اور ذہنی بے سکونی۔",
+        "en": "Destroys family trust, risks legal privacy prosecution, and creates constant paranoia.",
+        "ar": "انعدام الثقة الأسرية والمساءلة القانونية والهمّ النفسي.",
+        "hi": "पारिवारिक विश्वास का टूटना, क़ानूनी कार्यवाही और मानसिक बेचैनी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآنی ممانعت کی خلاف ورزی اور دوسروں کی ستر دری پر آخرت میں سخت بازپرس ہے۔",
+        "en": "Violating Allah's clear prohibition on spying and violating privacy brings grave accountability.",
+        "ar": "الإثم بمخالفة النهي القرآني وهتك ستر المسلمين.",
+        "hi": "क़ुरआनी आदेश के उल्लंघन और दूसरों की निजता भंग करने का आख़िरत में कड़ा हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھروں میں سکون اور تحفظ کا احساس ختم ہوتا ہے اور رشتے شک کی بنیاد پر ٹوٹ جاتے ہیں۔",
+        "en": "Eliminates the sense of safety at home and destroys relationships through paranoia.",
+        "ar": "يُفقد البيوت سكينتها ويفكك العلاقات بالشك.",
+        "hi": "घरों में सुरक्षा की भावना समाप्त होती है और शक से रिश्ते टूटते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["کسی کے فون، خط یا نجی سامان کو بلا اجازت ہاتھ نہ لگائیں۔", "پڑوسیوں کے گھروں کی طرف جھانکنے سے بچیں اور پردہ داری کا خیال رکھیں۔", "ظاہر پر فیصلہ کریں اور پوشیدہ معاملات اللہ کے سپرد کر دیں۔"],
+        "en": ["Never touch or inspect another person's phone, mail, or private belongings without consent.", "Respect neighbors' visual privacy at all times.", "Judge by what is apparent and leave hidden matters to Allah."],
+        "ar": ["عدم فتح هاتف أو رسائل أحد بلا إذن.", "غض الطرف عن نوافذ وبيوت الجيران.", "الأخذ بالظاهر وترك السرائر لله."],
+        "hi": ["बिना अनुमति किसी के फ़ोन या निजी सामान को न छुएँ।", "पड़ोसियों की निजता का पूरा ध्यान रखें।", "छिपी बातों को अल्लाह पर छोड़ दें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["تجسس اور بدگمانی پر اللہ سے توبہ کریں۔", "جو نجی معلومات یا تصاویر غیر قانونی طور پر حاصل کی ہوں انہیں فوراً ضائع کریں اور کسی کو نہ بتائیں۔", "اگر صاحبِ معاملہ کو علم ہو گیا ہو تو معافی مانگیں۔"],
+        "en": ["Repent sincerely to Allah.", "Immediately delete any private information or photos obtained without consent and never disclose them.", "Apologize to the person if they are aware of the intrusion."],
+        "ar": ["التوبة النصوح.", "إتلاف أي معلومات خاصة جُمعت بالتجسس وعدم نشرها.", "الاعتذار لصاحبها إن علم."],
+        "hi": ["सच्ची तौबा करें, अनुचित तरीके से प्राप्त निजी जानकारी तुरंत नष्ट करें और यदि सामने वाले को पता हो तो माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "حاصل شدہ نجی معلومات کی مکمل پردہ پوشی و تلفی، اور اگر کسی کا نقصان یا بدنامی کی ہو تو معذرت و تلافی لازم ہے۔",
+        "en": "Destroy any illicitly gathered material, guard the person's privacy, and repair any reputational harm caused.",
+        "ar": "ستر ما اطّلع عليه وإتلافه، والاستحلال وجبر الضرر إن أفشاه.",
+        "hi": "जुटाई गई निजी सामग्री नष्ट करें, पर्दापोशी करें और किसी नुक़सान की स्थिति में माफ़ी व भरपाई करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "والدین کی جانب سے نابالغ بچوں کو انٹرنیٹ کے خطرات سے بچانے کے لیے ذمہ دارانہ نگرانی، یا ریاستی عدالتی اجازت سے جرم کی روک تھام تجسسِ حرام سے الگ معاملہ ہے؛ نیز نجی افراد کو ازخود سزا دینے کا کوئی حق نہیں۔",
+        "en": "Responsible parental safeguarding of minor children online and lawful judicial crime prevention are distinct from sinful spying; private citizens never have authority to enforce punishments.",
+        "ar": "رعاية الوالدين التربوية لصغارهم لحمايتهم من المخاطر أو التحقيق القضائي الرسمي لحماية الأمن يختلف عن التجسس المحرم.",
+        "hi": "माता-पिता द्वारा नाबालिग बच्चों की सुरक्षा-निगरानी या वैध क़ानूनी जाँच हराम जासूसी से अलग है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 49:12", "url": "https://quran.com/49/12" },
+        { "title": "Sahih al-Bukhari 6064", "url": "https://sunnah.com/bukhari:6064" },
+        { "title": "Sahih al-Bukhari 6241", "url": "https://sunnah.com/bukhari:6241" }
+      ],
+      "relatedSinIds": ["eavesdropping_listening_secrets", "entering_homes_without_permission", "evil_suspicion_su_al_zann"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "eavesdropping_listening_secrets",
+      "arabicName": "التسمّع لحديث قوم وهم كارهون",
+      "urduName": "چھپ کر لوگوں کی نجی باتیں سننا (کان لگانا)",
+      "englishName": "Eavesdropping on Private Conversations",
+      "hindiName": "छिपकर लोगों की निजी बातें सुनना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "privacy_violations",
+      "subcategoryLabel": { "ur": "نجی زندگی اور پردہ داری کی خلاف ورزی", "en": "Violations of Privacy & Sanctity", "ar": "انتهاك الخصوصية وحرمة البيوت", "hi": "निजता का उल्लंघन" },
+      "definition": {
+        "ur": "ایسے لوگوں کی نجی گفتگو چھپ کر سننا یا ریکارڈ کرنا جو نہیں چاہتے کہ کوئی ان کی بات سنے۔",
+        "en": "Secretly listening to or recording private conversations of people who do not want you to hear them.",
+        "ar": "استراق السمع لحديث أناس يتحدثون سراً وهم يكرهون أن يسمعهم أحد.",
+        "hi": "उन लोगों की निजी बातचीत छिपकर सुनना या रिकॉर्ड करना जो नहीं चाहते कि कोई उन्हें सुने।"
+      },
+      "explanation": {
+        "ur": "قرآن (49:12) میں تجسس سے روکا گیا ہے، اور صحیح بخاری (7042) میں رسول اللہ ﷺ نے شدید وعید سنائی کہ جو شخص ایسے لوگوں کی بات کان لگا کر سنے جو اسے ناپسند کرتے ہوں، قیامت کے دن اس کے کانوں میں پگھلا ہوا سیسہ ڈالا جائے گا۔",
+        "en": "Forbidden under the Quranic ban on spying (49:12) and specifically warned against in Sahih al-Bukhari (7042): whoever eavesdrops on people's conversation when they dislike it will have molten lead poured into his ears on the Day of Resurrection.",
+        "ar": "في صحيح البخاري (7042): من استمع إلى حديث قوم وهم له كارهون، صُبّ في أذنه الآنُك (الرصاص المذاب) يوم القيامة.",
+        "hi": "सहीह बुख़ारी (7042) में कड़ी चेतावनी है कि जो लोग दूसरों की निजी बातें छिपकर सुनते हैं जिन्हें वे सुनाना नहीं चाहते, क़यामत के दिन उनके कानों में पिघला हुआ सीसा डाला जाएगा।"
+      },
+      "examples": {
+        "ur": ["دروازے یا دیوار کے پیچھے کھڑے ہو کر گھر یا دفتر کی نجی بات سننا۔", "خفیہ آڈیو ریکارڈر یا فون کال ریکارڈنگ لگا کر لوگوں کی نجی گفتگو سننا۔", "جان بوجھ کر سونے کا بہانہ کر کے دوسروں کی رازداری کی بات سننا۔"],
+        "en": ["Standing behind a door or wall to listen to a private family or office conversation.", "Secretly recording audio of private discussions without consent.", "Pretending to be asleep or distracted in order to overhear confidential talk."],
+        "ar": ["الوقوف خلف الأبواب لاستراق السمع.", "التسجيل الصوتي السري لحديث الناس بغير إذن.", "التظاهر بالنوم لسماع الأسرار."],
+        "hi": ["दरवाज़े या दीवार के पीछे छिपकर किसी की निजी बात सुनना।", "बिना अनुमति निजी बातचीत रिकॉर्ड करना।", "सोने का बहाना बनाकर दूसरों की गुप्त बातें सुनना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ نجی آزادی کی پامالی، خیانت، اور اکثر غیبت و چغلی کا ذریعہ بنتی ہے اور اس پر حدیث میں خاص عذاب کی وعید ہے۔",
+        "en": "Because it violates personal dignity and trust, fuels gossip, and carries an explicit severe punishment in authentic Hadith.",
+        "ar": "لأنه انتهاك للخصوصية وذريعة للنميمة وورد فيه وعيد شديد في الصحيح.",
+        "hi": "क्योंकि यह निजता का हनन है, चुग़ली को बढ़ावा देता है और सहीह हदीस में इस पर कठोर अज़ाब की चेतावनी है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (7042) میں قیامت کے دن کانوں میں پگھلا سیسہ ڈالے جانے کی صریح وعید کی بنا پر علماء نے اسے کبیرہ گناہوں میں شمار کیا ہے۔",
+        "en": "Classified as a major sin by scholars because Sahih al-Bukhari (7042) attaches an explicit Hereafter punishment to it.",
+        "ar": "عدّه العلماء من الكبائر لورود الوعيد الخاص فيه في البخاري (7042).",
+        "hi": "सहीह बुख़ारी (7042) में विशेष अज़ाब की चेतावनी के कारण विद्वानों ने इसे कबीरा गुनाह माना है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 49, "startAyah": 12, "endAyah": 12, "contextNote": { "ur": "تجسس اور ٹوہ لگانے سے قطعی ممانعت۔", "en": "Clear prohibition of spying and prying.", "ar": "ولا تجسسوا.", "hi": "जासूसी और ताक-झाँक से स्पष्ट मनाही।" } }
+      ],
+      "hadithIds": ["bukhari_7042"],
+      "worldlyConsequences": {
+        "ur": "رسوائی، رشتوں کا ٹوٹنا اور ذاتی پرائیویسی کی خلاف ورزی کے قانونی نتائج۔",
+        "en": "Disgrace if discovered, shattered trust, and potential legal liability for illegal wiretapping/recording.",
+        "ar": "الفضيحة وسقوط الثقة والمساءلة القانونية.",
+        "hi": "पकड़े जाने पर अपमान, भरोसा टूटना और अवैध रिकॉर्डिंग पर क़ानूनी कार्यवाही।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن کانوں میں پگھلا ہوا سیسہ ڈالے جانے کی سخت نبوی وعید (بخاری 7042)۔",
+        "en": "Molten lead poured into the ears on the Day of Resurrection (Sahih al-Bukhari 7042).",
+        "ar": "صبّ الآنك (الرصاص المذاب) في الأذنين يوم القيامة (البخاري 7042).",
+        "hi": "क़यामत के दिन कानों में पिघला सीसा डाले जाने की कठोर चेतावनी (बुख़ारी 7042)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "لوگ اپنے گھروں اور دفاتر میں بھی کھل کر بات کرنے سے خوفزدہ ہو جاتے ہیں۔",
+        "en": "Creates fear and distrust so people cannot speak safely even in private spaces.",
+        "ar": "يزرع الخوف وانعدام الأمان في البيوت والمجتمع.",
+        "hi": "लोग अपने घरों और कार्यस्थलों में भी खुलकर बात करने से डरने लगते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["جہاں لوگ سرگوشی یا نجی بات کر رہے ہوں وہاں سے احترام کے ساتھ دور ہٹ جائیں۔", "اگر غیر ارادی طور پر کوئی بات کان میں پڑ جائے تو فوراً توجہ ہٹا لیں اور کسی سے ذکر نہ کریں۔", "کبھی خفیہ ریکارڈنگ نہ کریں۔"],
+        "en": ["Step away respectfully whenever people are having a private conversation.", "If you accidentally overhear something, leave immediately and keep it completely confidential.", "Never secretly record private talks."],
+        "ar": ["الابتعاد بأدب عمّن يتحدثون سراً.", "غض السمع والكتمان إن سمع شيئاً دون قصد.", "اجتناب التسجيل السري."],
+        "hi": ["जहाँ लोग निजी बात कर रहे हों वहाँ से सम्मानपूर्वक हट जाएँ।", "अनजाने में कुछ सुन लें तो आगे किसी को न बताएँ।", "कभी गुप्त रिकॉर्डिंग न करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی ندامت کے ساتھ توبہ کریں۔", "کوئی خفیہ ریکارڈنگ ہو تو فوراً حذف کریں اور سنی ہوئی بات کو مکمل طور پر راز میں دفن کر دیں۔"],
+        "en": ["Repent sincerely to Allah.", "Delete any secret recordings immediately and never repeat what was overheard."],
+        "ar": ["التوبة النصوح.", "حذف أي تسجيل سري وكتمان ما سُمع تماماً."],
+        "hi": ["सच्ची तौबा करें, कोई भी गुप्त रिकॉर्डिंग तुरंत हटाएँ और सुनी हुई बात किसी को न बताएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "سنی ہوئی بات کی مکمل پردہ پوشی کریں؛ اگر کسی کو آگے بتا کر نقصان پہنچایا ہو تو معذرت اور ازالہ لازم ہے۔",
+        "en": "Conceal what was overheard completely; if you repeated it and caused harm, apologize and make amends.",
+        "ar": "كتمان ما سمعه، والاعتذار وجبر الضرر إن أفشاه.",
+        "hi": "सुनी बात पर पूरा पर्दा डालें; यदि किसी को बताकर नुक़सान किया हो तो माफ़ी माँगें और सुधार करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر کوئی آواز بلند ہو کر غیر ارادی طور پر کان میں آ جائے تو گناہ نہیں؛ گناہ جان بوجھ کر کان لگانا اور چھپ کر سننا ہے۔",
+        "en": "Inadvertently overhearing loud speech without intending to listen is not sinful; the sin is deliberate eavesdropping.",
+        "ar": "لا إثم في السماع العارض غير المقصود، وإنما الإثم في تعمّد استراق السمع.",
+        "hi": "अनजाने में ऊँची आवाज़ कान में पड़ना गुनाह नहीं है; जानबूझकर छिपकर सुनना गुनाह है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 49:12", "url": "https://quran.com/49/12" },
+        { "title": "Sahih al-Bukhari 7042", "url": "https://sunnah.com/bukhari:7042" }
+      ],
+      "relatedSinIds": ["spying_prying_tajassus", "revealing_secrets", "entering_homes_without_permission"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "listening_to_sinful_speech",
+      "arabicName": "الاستماع المقصود للغيبة والمنكرات",
+      "urduName": "غیبت، فحش اور گناہ کی باتیں شوق سے سننا",
+      "englishName": "Willingly Listening to Backbiting, Mockery & Sinful Speech",
+      "hindiName": "ग़ीबत, अश्लील और गुनाह की बातें शौक़ से सुनना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "sins_of_hearing",
+      "subcategoryLabel": { "ur": "سماعت (کان) کے گناہ", "en": "Sins of Hearing", "ar": "ذنوب السمع", "hi": "श्रवण (कान) के गुनाह" },
+      "definition": {
+        "ur": "جان بوجھ کر اور رضا مندی سے غیبت، گالی گلوچ، فحش کلامی یا دین کی توہین والی مجالس و مواد کو سننا اور ان سے لطف اٹھانا۔",
+        "en": "Willingly listening to and enjoying backbiting, profanity, obscenity, or mockery of religion without objecting or leaving.",
+        "ar": "الإصغاء برضا إلى الغيبة والفحش والاستهزاء بالدين دون إنكار أو مفارقة المجلس.",
+        "hi": "जानबूझकर और आनंद लेकर ग़ीबत, गाली-गलौज, अश्लील बातें या धर्म का उपहास सुनना और उन्हें न रोकना।"
+      },
+      "explanation": {
+        "ur": "قرآن (17:36) میں اعلان ہے کہ سماعت (کان) کے بارے میں قیامت کے دن سوال ہوگا، اور (4:140) میں حکم ہے کہ جہاں اللہ کی آیات کا انکار یا مذاق ہو وہاں مت بیٹھو ورنہ تم بھی انہی جیسے ہو جاؤ گے۔ فقہاء نے واضح کیا ہے کہ جو شخص غیبت سن کر نہ روکے اور نہ مجلس چھوڑے وہ گناہ میں شریک ہو جاتا ہے۔",
+        "en": "The Quran (17:36) reminds us that hearing will be held accountable, and (4:140) forbids sitting willingly in gatherings where Allah's revelations are mocked. Jurists agree that passively enjoying backbiting without objecting or leaving makes the listener a partner in the sin.",
+        "ar": "قال تعالى: إن السمع والبصر والفؤاد كل أولئك كان عنه مسؤولاً (17:36)، ونهى عن الجلوس في مجالس الاستهزاء بآيات الله (4:140)، والمستمع للغيبة برضا شريك في الإثم.",
+        "hi": "क़ुरआन (17:36, 4:140) में कानों के हिसाब और बुराई की महफ़िलों से उठ जाने का आदेश है; ग़ीबत को आनंद लेकर सुनना भी गुनाह में भागीदारी है।"
+      },
+      "examples": {
+        "ur": ["کسی کی غیبت یا چغلی کو دلچسپی سے سننا اور مزید کریدنا۔", "فحش کلامی، گالیوں اور بے حیائی پر مبنی آڈیو یا پوڈکاسٹ سننا۔", "ایسی محفل میں خاموشی سے بیٹھے رہنا جہاں دین یا نیک لوگوں کا مذاق اڑایا جائے۔"],
+        "en": ["Listening eagerly to gossip and asking follow-up questions to hear more.", "Listening to vulgar, obscene audio, songs, or podcasts filled with profanity.", "Sitting silently in a gathering where religion or innocent people are mocked."],
+        "ar": ["الإصغاء للغيبة واستزادة المتحدث.", "سماع المحتوى الصوتي الفاحش والبذيء.", "الجلوس برضا في مجالس السخرية بالدين."],
+        "hi": ["ग़ीबत और चुग़ली को रुचि लेकर सुनना।", "गालियों व अश्लीलता से भरे ऑडियो सुनना।", "जहाँ धर्म या लोगों का उपहास हो, वहाँ चुपचाप बैठे रहना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ سننے والا بولنے والے کی حوصلہ افزائی کرتا ہے اور حرام کلام دل کے نور و خشوع کو زنگ آلود کر دیتا ہے۔",
+        "en": "Because an eager audience encourages the speaker in sin, and sinful speech dulls the heart's spiritual light.",
+        "ar": "لأن المستمع يُشجّع المتكلم على الإثم، والسمع المحرم يُقسي القلب.",
+        "hi": "क्योंकि श्रोता बोलने वाले का उत्साह बढ़ाता है और हराम बातें दिल के नूर को कम करती हैं।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (17:36، 4:140) اور مسلم (2589) کے اصولِ غیبت کی روشنی میں؛ سننے کا حکم سنے جانے والے کلام کے درجے پر منحصر ہے—دین کے تمسخر یا غیبت پر رضا مندی کبیرہ تک جا سکتی ہے، جبکہ ہلکے لغو میں صغیرہ/مکروہ ہے۔",
+        "en": "Grounded in Quran (17:36, 4:140) and Muslim (2589). The sin's gravity mirrors what is listened to—ranging from minor when idle to major when approving mockery of religion or backbiting.",
+        "ar": "يأخذ السمع المقصود حكم ما يُستمع إليه؛ فإن كان استهزاء بالدين أو غيبة اشتد إثمه.",
+        "hi": "क़ुरआन (17:36, 4:140) के अनुसार सुनने के गुनाह का स्तर सुनी जाने वाली बात की गंभीरता पर निर्भर करता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 36, "endAyah": 36, "contextNote": { "ur": "کان، آنکھ اور دل سب سے بازپرس ہوگی۔", "en": "Indeed, hearing, sight, and heart—all of those will be questioned.", "ar": "إن السمع والبصر والفؤاد كل أولئك كان عنه مسؤولاً.", "hi": "कान, आँख और दिल सभी के बारे में पूछा जाएगा।" } },
+        { "surahNumber": 4, "startAyah": 140, "endAyah": 140, "contextNote": { "ur": "جہاں اللہ کی آیات کا مذاق اڑایا جائے وہاں مت بیٹھو یہاں تک کہ وہ دوسری بات میں لگ جائیں۔", "en": "Do not sit with them when Allah's verses are mocked until they enter into another conversation.", "ar": "فلا تقعدوا معهم حتى يخوضوا في حديث غيره.", "hi": "जब अल्लाह की आयतों का उपहास हो तो उनके साथ न बैठो जब तक वे दूसरी बात न करने लगें।" } }
+      ],
+      "hadithIds": ["muslim_2589"],
+      "worldlyConsequences": {
+        "ur": "دل میں بدگمانی و کدورت پیدا ہونا، قرآن سننے کا ذوق ختم ہونا اور وقت کا ضیاع۔",
+        "en": "Plants suspicion and resentment in the heart, kills love for Quran recitation, and wastes time.",
+        "ar": "تلوث القلب بسوء الظن وضعف الأنس بسماع القرآن.",
+        "hi": "दिल में बदगुमानी पैदा होना, क़ुरआन सुनने की रुचि घटना और समय की बर्बादी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن سماعت کی بازپرس اور گناہ کی مجلس میں رضا مندی سے بیٹھنے والوں کے ساتھ شمار کیے جانے کا خطرہ (4:140)۔",
+        "en": "Accountability for how hearing was used and risk of sharing the guilt of those mocking truth (4:140).",
+        "ar": "المساءلة عن السمع وخطر المشاركة في إثم مجلس المنكر.",
+        "hi": "क़यामत के दिन कानों का हिसाब और गुनाह की महफ़िल में भागीदारी का ख़तरा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "اگر سننے والے گناہ کی بات سننا بند کر دیں تو غیبت اور فحش کلامی خود بخود دم توڑ دے؛ سننے سے برائی پھیلتی ہے۔",
+        "en": "Gossip and vulgarity thrive only because people listen; passive audiences sustain social immorality.",
+        "ar": "انتشار الغيبة والفحش يعتمد على وجود مستمعين، وبإعراضهم يموت المنكر.",
+        "hi": "सुनने वालों के कारण ही ग़ीबत और अश्लीलता फलती-फूलती है; विरोध करने से बुराई रुकती है।"
+      },
+      "preventionSteps": {
+        "ur": ["غیبت یا گناہ کی بات شروع ہوتے ہی نرمی سے ٹوک دیں یا موضوع بدل دیں۔", "اگر روکنا ممکن نہ ہو تو وقار کے ساتھ اٹھ کر چلے جائیں۔", "کانوں کو تلاوتِ قرآن، مفید دروس اور پاکیزہ گفتگو کا عادی بنائیں۔"],
+        "en": ["Gently interrupt gossip or steer the conversation elsewhere.", "Excuse yourself calmly if the gathering insists on sinful talk.", "Feed your ears with Quran recitation and beneficial knowledge."],
+        "ar": ["تغيير الموضوع أو الدفاع عن الغائب.", "مفارقة المجلس إن لم يمكن الإنكار.", "إشغال السمع بالقرآن والعلم النافع."],
+        "hi": ["ग़ीबत शुरू होते ही विनम्रता से रोकें या विषय बदलें।", "रोकना संभव न हो तो उठकर चले जाएँ।", "कानों को क़ुरआन व ज्ञान सुनने की आदत डालें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["غیبت و فحش سننے پر اللہ سے استغفار کریں۔", "جن کی غیبت سنی ہو ان کے بارے میں حسنِ ظن رکھیں اور ان کے لیے خیر کی دعا کریں۔"],
+        "en": ["Seek Allah's forgiveness for listening to sinful speech.", "Maintain good thoughts and pray for anyone you heard backbitten."],
+        "ar": ["الاستغفار والتوبة.", "حسن الظن بمن سمع غيبته والدعاء له."],
+        "hi": ["अल्लाह से माफ़ी माँगें और जिनकी ग़ीबत सुनी हो उनके प्रति अच्छा गुमान रखकर दुआ करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر غیبت پر خاموش رہ کر اس کی تصدیق کی ہو تو اللہ سے توبہ اور متاثرہ شخص کے حق میں خیر کی دعا و دفاع کریں۔",
+        "en": "Repent to Allah, never repeat what you heard, and defend the person's honor when mentioned.",
+        "ar": "التوبة وعدم نقل ما سمع والدفاع عن عرض أخيه.",
+        "hi": "अल्लाह से तौबा करें, सुनी बुराई आगे न बढ़ाएँ और उस व्यक्ति के सम्मान की रक्षा करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر کسی عوامی مقام پر مجبوری سے ناگوار آواز کان میں پڑے اور دل اس سے بیزار ہو تو وہ 'سماعِ غیر اختیاری' ہے جس پر گناہ نہیں؛ گناہ 'استماع' (جان بوجھ کر شوق سے سننے) پر ہے۔",
+        "en": "Jurists distinguish involuntary hearing (Sama'—hearing background noise you cannot control while disliking it, which carries no sin) from deliberate listening (Istima'—tuning in willingly).",
+        "ar": "يفرّق الفقهاء بين السماع غير المقصود (لا إثم فيه) والاستماع المقصود برضا (هو المحرّم).",
+        "hi": "विद्वान अनैच्छिक रूप से कान में पड़ने वाली आवाज़ (कोई गुनाह नहीं) और जानबूझकर ध्यान से सुनने (गुनाह) में अंतर करते हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:36", "url": "https://quran.com/17/36" },
+        { "title": "Quran 4:140", "url": "https://quran.com/4/140" },
+        { "title": "Sahih Muslim 2589", "url": "https://sunnah.com/muslim:2589" }
+      ],
+      "relatedSinIds": ["backbiting_gheebah", "mocking_religion_verses", "viewing_prohibited_imagery"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "physical_assault_harm",
+      "arabicName": "الاعتداء الجسدي وإيذاء الناس",
+      "urduName": "جسمانی تشدد، مار پیٹ اور کسی کو تکلیف پہنچانا",
+      "englishName": "Physical Assault & Unlawful Bodily Harm",
+      "hindiName": "शारीरिक हिंसा, मारपीट और किसी को चोट पहुँचाना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "bodily_harm",
+      "subcategoryLabel": { "ur": "جسمانی زیادتی اور ایذا رسانی", "en": "Bodily Harm & Violence", "ar": "الاعتداء الجسدي والإيذاء", "hi": "शारीरिक हिंसा और कष्ट देना" },
+      "definition": {
+        "ur": "بغیر کسی شرعی و قانونی حق کے کسی انسان کو مارنا، زخمی کرنا، تشدد کرنا یا جسمانی اذیت پہنچانا۔",
+        "en": "Striking, injuring, abusing, or inflicting unlawful physical pain upon any human being.",
+        "ar": "ضرب إنسان أو جرحه أو تعذيبه أو إيقاع الأذى الجسدي به بغير حق.",
+        "hi": "बिना किसी वैध कारण के किसी व्यक्ति को मारना, घायल करना या शारीरिक पीड़ा पहुँचाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (33:58) میں بے قصور مومنوں کو ایذا دینے پر صریح گناہ کا اعلان ہے اور (5:45) میں انسانی اعضاء کی حرمت و عدالتی قصاص کا قانون بیان کیا گیا ہے۔ صحیح بخاری (10) میں کامل مسلمان وہ ہے جس کی زبان اور ہاتھ سے دوسرے محفوظ رہیں، اور مسلم (2564) میں ہر مسلمان کا خون، مال اور عزت حرام قرار دی گئی ہے۔ قانونی قصاص یا سزا صرف مجاز عدالت کا اختیار ہے، کسی فرد کو ذاتی انتقام کا حق نہیں۔",
+        "en": "The Quran (33:58) condemns harming innocent believers and affirms bodily sanctity and judicial accountability (5:45). Bukhari (10) defines the true Muslim as one from whose tongue and hand people are safe, and Muslim (2564) declares every Muslim's blood, wealth, and honor inviolable. Legal redress or Qisas is strictly the jurisdiction of legitimate courts—never private vigilantism.",
+        "ar": "حرّم الله إيذاء الأبرياء (33:58) وصان حرمة الأبدان (5:45)، وفي البخاري (10): المسلم من سلم المسلمون من لسانه ويده، وفي مسلم (2564): كل المسلم على المسلم حرام دمه وماله وعرضه. واستيفاء القصاص للقضاء فقط.",
+        "hi": "क़ुरआन (33:58, 5:45) और बुख़ारी (10) व मुस्लिम (2564) के अनुसार किसी भी इंसान को नाहक़ शारीरिक चोट पहुँचाना सख़्त हराम है। क़ानूनी न्याय केवल वैध अदालत का अधिकार है।"
+      },
+      "examples": {
+        "ur": ["غھریلو تشدد: بیوی، بچوں، والدین یا بزرگوں پر ہاتھ اٹھانا۔", "گلی، سڑک یا جھگڑے میں کسی کو مارنا یا زخمی کرنا۔", "ملازمین، طلبہ یا کمزور افراد پر جسمانی ظلم و تشدد کرنا۔"],
+        "en": ["Domestic violence against a spouse, children, parents, or elders.", "Beating or injuring someone in street fights or road rage.", "Physically abusing employees, students, or vulnerable people."],
+        "ar": ["العنف الأسري ضد الزوجة أو الأطفال.", "الضرب والجرح في المشاجرات.", "الاعتداء الجسدي على العمال أو الضعفاء."],
+        "hi": ["पत्नी, बच्चों या बुजुर्गों के साथ घरेलू हिंसा।", "सड़क या झगड़े में किसी को मारना या घायल करना।", "कर्मचारियों या कमज़ोरों पर शारीरिक अत्याचार।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ انسانی جسم اللہ کی امانت اور مکرم ہے؛ ناحق تشدد کھلا ظلم، خوف و ہراس اور معاشرے میں انارکی پھیلاتا ہے۔",
+        "en": "Because human life and body are sacred trusts from Allah; unlawful violence is blatant oppression that spreads fear and lawlessness.",
+        "ar": "لأن بدن الإنسان معصوم ومكرّم، والاعتداء عليه ظلم عظيم وإفساد في الأرض.",
+        "hi": "क्योंकि मानव शरीर पवित्र है; अन्यायपूर्ण हिंसा खुला ज़ुल्म है और समाज में भय फैलाती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (33:58، 5:45) اور متفق علیہ احادیث (بخاری 10، مسلم 2564) کی رو سے ناحق جسمانی تشدد و ایذا رسانی بالاتفاق کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin based on Quran (33:58, 5:45), Bukhari (10), and Muslim (2564).",
+        "ar": "من كبائر الذنوب بنص القرآن (33:58، 5:45) والصحيحين.",
+        "hi": "क़ुरआन (33:58, 5:45) और सहीह बुख़ारी (10) व मुस्लिम (2564) से सर्वसम्मति से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 33, "startAyah": 58, "endAyah": 58, "contextNote": { "ur": "بے قصور مومنوں کو اذیت دینے والے صریح گناہ کا بوجھ اٹھاتے ہیں۔", "en": "Those who harm believers undeservedly bear manifest sin.", "ar": "والذين يؤذون المؤمنين والمؤمنات بغير ما اكتسبوا.", "hi": "निर्दोष मोमिनों को कष्ट देने वाले खुले गुनाह का बोझ उठाते हैं।" } },
+        { "surahNumber": 5, "startAyah": 45, "endAyah": 45, "contextNote": { "ur": "انسانی جان اور اعضاء کی حرمت اور عدالتی انصاف کا قانون۔", "en": "Sanctity of human life and limbs and lawful judicial justice.", "ar": "حفظ النفوس والأعضاء والقصاص القضائي العادل.", "hi": "मानव जीवन व अंगों की पवित्रता और न्यायपूर्ण क़ानूनी व्यवस्था।" } }
+      ],
+      "hadithIds": ["bukhari_10", "muslim_2564"],
+      "worldlyConsequences": {
+        "ur": "مجاز عدالت کے ذریعے فوجداری سزا، قصاص یا دیت (ارْش)، اور خاندانوں کی بربادی۔",
+        "en": "Criminal prosecution, court-ordered compensation or penalties, and destruction of family peace.",
+        "ar": "المساءلة القضائية والقصاص أو الأرش وتفكك الأسرة.",
+        "hi": "वैध अदालत द्वारा आपराधिक दंड, हर्जाना और पारिवारिक बर्बादी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "مظلوم کی بددعا اور قیامت کے دن جسمانی ظلم کا بدلہ نیکیوں کی صورت میں چکانے کی سخت وعید (مسلم 2581)۔",
+        "en": "The supplication of the oppressed and settlement of every blow with one's good deeds on Judgment Day (Muslim 2581).",
+        "ar": "دعوة المظلوم والقصاص بالحسنات والسيئات يوم القيامة (مسلم 2581).",
+        "hi": "मज़लूम की बद्दुआ और क़यामत के दिन अपनी नेकियों से हर चोट का हिसाब चुकाना।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بچوں اور متاثرین میں دائمی نفسیاتی صدمہ پیدا ہوتا ہے اور معاشرے میں امن و قانون کمزور ہوتا ہے۔",
+        "en": "Leaves lasting physical and psychological trauma and undermines public safety and rule of law.",
+        "ar": "يُورث صدمات نفسية وجسدية عميقة ويُزعزع الأمن الاجتماعي.",
+        "hi": "पीड़ितों को गहरा शारीरिक व मानसिक आघात पहुँचता है और सामाजिक सुरक्षा कमज़ोर होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["غصے پر قابو پانے کی نبوی تدابیر (اعوذ باللہ، بیٹھ جانا، وضو) اختیار کریں۔", "تنازعات کو گفتگو، صلح یا قانونی راستے سے حل کریں۔", "نبی کریم ﷺ کی سیرت یاد رکھیں کہ آپ ﷺ نے کبھی کسی عورت یا خادم پر ہاتھ نہیں اٹھایا۔"],
+        "en": ["Practice Prophetic anger management: seek refuge in Allah, sit down, step away, make Wudu.", "Resolve conflicts through dialogue, mediation, or lawful channels.", "Remember the Prophet ﷺ never struck a wife, child, or servant."],
+        "ar": ["ضبط الغضب بالاستعاذة والوضوء وتغيير الحال.", "حل النزاعات بالحوار أو القضاء.", "الاقتداء بالنبي ﷺ الذي ما ضرب بيده امرأة ولا خادماً قط."],
+        "hi": ["ग़ुस्से पर काबू पाने के लिए अऊज़ुबिल्लाह पढ़ें, बैठ जाएँ या वुज़ू करें।", "विवाद बातचीत या क़ानूनी रास्ते से सुलझाएँ।", "याद रखें कि नबी ﷺ ने कभी किसी स्त्री या सेवक पर हाथ नहीं उठाया।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً تشدد ترک کر کے اللہ سے سچی توبہ کریں۔", "متاثرہ شخص سے عاجزی کے ساتھ معافی مانگیں اور علاج و نقصان کا پورا معاوضہ ادا کریں۔", "اگر معاملہ عدالتی ہو تو قانون و انصاف کے تقاضے پورے کریں۔"],
+        "en": ["Stop all violence immediately and repent sincerely to Allah.", "Apologize humbly to the victim and pay all medical costs and rightful compensation.", "Submit respectfully to lawful legal accountability if applicable."],
+        "ar": ["الإقلاع الفوري والتوبة النصوح.", "طلب العفو من المعتدى عليه وتحمل نفقات العلاج والتعويض.", "الامتثال للعدالة القضائية."],
+        "hi": ["तुरंत हिंसा छोड़कर तौबा करें, पीड़ित से माफ़ी माँगें और इलाज व नुक़सान की पूरी भरपाई करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "مظلوم سے معافی، علاج اور جسمانی نقصان کا شرعی و قانونی معاوضہ (ارش/دیت) ادا کرنا توبہ کی تکمیل کے لیے لازم ہے۔",
+        "en": "Obtaining the victim's pardon and paying medical expenses and lawful compensation are required alongside repentance.",
+        "ar": "الاستحلال من المجني عليه وأداء التعويض الشرعي (الأرش) أو الدية إن ترتب ضرر.",
+        "hi": "पीड़ित से माफ़ी माँगना और इलाज व नुक़सान का पूरा हर्जाना देना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "مناسب اور متناسب حقِ دفاع (جب جان پر براہِ راست حملہ ہو اور بھاگنا یا مدد لینا ممکن نہ ہو) الگ شرعی اصول ہے؛ ناحق تشدد یا ذاتی انتقام ہر حال میں حرام ہے۔",
+        "en": "Proportionate self-defense against an imminent unlawful attack is distinct from aggression; unlawful assault and vigilante retaliation are strictly forbidden.",
+        "ar": "الدفاع المشروع المتناسب عن النفس عند الاعتداء الحالّ يختلف عن العدوان والانتقام الشخصي المحرم.",
+        "hi": "तत्काल हमले में सीमित आत्मरक्षा अलग विषय है; नाहक़ हिंसा और निजी बदला हर हाल में हराम है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 33:58", "url": "https://quran.com/33/58" },
+        { "title": "Quran 5:45", "url": "https://quran.com/5/45" },
+        { "title": "Sahih al-Bukhari 10", "url": "https://sunnah.com/bukhari:10" },
+        { "title": "Sahih Muslim 2564", "url": "https://sunnah.com/muslim:2564" }
+      ],
+      "relatedSinIds": ["unlawful_killing", "intimidating_pointing_weapon", "general_oppression_zulm"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "harming_people_pathways",
+      "arabicName": "إيذاء الناس في الطرقات والمرافق العامة",
+      "urduName": "راستوں اور عوامی مقامات پر تکلیف اور گندگی پھیلانا",
+      "englishName": "Obstructing Pathways & Harming People in Public Spaces",
+      "hindiName": "रास्तों में बाधा डालना और सार्वजनिक स्थानों पर कष्ट देना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "bodily_harm",
+      "subcategoryLabel": { "ur": "جسمانی زیادتی اور ایذا رسانی", "en": "Bodily Harm & Violence", "ar": "الاعتداء الجسدي والإيذاء", "hi": "शारीरिक हिंसा और कष्ट देना" },
+      "definition": {
+        "ur": "عام گزرگاہوں، سڑکوں اور سایہ دار جگہوں پر رکاوٹ ڈالنا، گندگی پھینکنا، ناجائز قبضہ کرنا یا مسافروں کو اذیت دینا۔",
+        "en": "Blocking roads, littering or fouling public pathways and shaded rest areas, encroaching on streets, or endangering pedestrians and drivers.",
+        "ar": "وضع الأذى أو القاذورات في طرق الناس وظلهم أو تضييق الممرات وإزعاج المارة.",
+        "hi": "सार्वजनिक रास्तों और छायादार स्थानों पर गंदगी फैलाना, अतिक्रमण करना या राहगीरों को कष्ट पहुँचाना।"
+      },
+      "explanation": {
+        "ur": "قرآن (33:58) میں مومنوں کو ناحق تکلیف دینے کی حرمت ہے، صحیح بخاری (2465) میں راستے کے حقوق (نگاہ نیچی رکھنا، تکلیف دور کرنا، سلام کا جواب دینا) بیان ہوئے، اور صحیح مسلم (2618) میں راستے سے تکلیف دہ چیز ہٹانے پر مغفرت جبکہ راستوں اور سائے کی جگہوں پر گندگی پھیلانے پر سخت مذمت وارد ہے۔",
+        "en": "The Quran (33:58) forbids causing undeserved harm to believers. Sahih al-Bukhari (2465) defines the rights of the road—including refraining from harm—while Sahih Muslim (2618) illustrates how removing harm from a pathway wins Allah's forgiveness, underscoring the sin of placing hazards there.",
+        "ar": "في البخاري (2465) الأمر بإعطاء الطريق حقه ومنه كفّ الأذى، وفي مسلم (2618) فضل إزالة الأذى عن الطريق ومقابله إثم وضعه وتلويث طرق الناس.",
+        "hi": "सहीह बुख़ारी (2465) में रास्ते के हक़ अदा करने और कष्ट न देने का आदेश है, और मुस्लिम (2618) में रास्ते से काँटा हटाने पर मग़फ़िरत की बात है।"
+      },
+      "examples": {
+        "ur": ["سڑک یا گلی میں کوڑا کرکٹ، شیشہ یا گندا پانی پھینکنا۔", "گاڑی یا دکان کا سامان رکھ کر پیدل چلنے والوں کا راستہ بند کرنا۔", "غفلت اور تیز رفتاری سے ڈرائیونگ کر کے لوگوں کی جان خطرے میں ڈالنا۔"],
+        "en": ["Dumping garbage, broken glass, or wastewater onto streets and sidewalks.", "Parking vehicles or piling shop goods to block pedestrian walkways and neighbors' gates.", "Reckless speeding or honking that endangers road users."],
+        "ar": ["إلقاء القمامة والمخلفات في الشوارع.", "إغلاق الأرصفة ومداخل الناس بالسيارات أو البضائع.", "القيادة المتهورة وتعريض الناس للخطر."],
+        "hi": ["सड़क या गली में कूड़ा-कचरा या गंदा पानी फेंकना।", "गाड़ी या सामान रखकर पैदल रास्ता व दरवाज़ा बंद करना।", "लापरवाह ड्राइविंग से दूसरों की जान ख़तरे में डालना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ عوامی راستے سب کا مشترکہ حق ہیں؛ ان میں رکاوٹ یا گندگی لوگوں کی حفاظت، صحت اور وقار کو نقصان پہنچاتی ہے۔",
+        "en": "Because public roads are a shared communal right; fouling or obstructing them endangers public health, safety, and ease.",
+        "ar": "لأن الطرق حق مشترك للجميع، وإفسادها إيذاء للعباد وتعدٍّ على الحق العام.",
+        "hi": "क्योंकि सार्वजनिक रास्ते सबका साझा अधिकार हैं; उनमें गंदगी या रुकावट डालना लोगों के स्वास्थ्य और सुरक्षा के विरुद्ध है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (33:58)، بخاری (2465) اور مسلم (2618)؛ معمولی رکاوٹ صغیرہ گناہ ہے، لیکن راستے میں نجاست پھیلانا یا حادثے اور جانی نقصان کا سبب بننے والی رکاوٹ سنگین و کبیرہ گناہ بن جاتی ہے۔",
+        "en": "Based on Quran (33:58), Bukhari (2465), and Muslim (2618). Minor obstruction is a minor sin, while fouling pathways with filth or creating life-threatening hazards becomes a grave sin.",
+        "ar": "محرم بنص الشرع، وتتراوح خطورته بين الصغيرة والكبيرة بحسب حجم الأذى والخطر على الأرواح.",
+        "hi": "क़ुरआन (33:58) और बुख़ारी (2465) के आधार पर यह गुनाह है, और जानलेवा ख़तरा पैदा करने पर गंभीर हो जाता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 33, "startAyah": 58, "endAyah": 58, "contextNote": { "ur": "بے قصور لوگوں کو ناحق تکلیف دینا کھلا گناہ ہے۔", "en": "Harming innocent believers undeservedly is a manifest sin.", "ar": "والذين يؤذون المؤمنين والمؤمنات بغير ما اكتسبوا.", "hi": "बिना क़सूर लोगों को कष्ट पहुँचाना खुला गुनाह है।" } }
+      ],
+      "hadithIds": ["muslim_2618", "bukhari_2465"],
+      "worldlyConsequences": {
+        "ur": "حادثات، بیماریاں، پڑوسیوں سے جھگڑے اور بلدیاتی و ٹریفک جرمانے۔",
+        "en": "Accidents, spread of disease, neighborhood disputes, and civic fines.",
+        "ar": "الحوادث والأمراض والنزاعات والغرامات المرورية.",
+        "hi": "दुर्घटनाएँ, बीमारियाँ, पड़ोसियों से झगड़े और क़ानूनी जुर्माना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "لوگوں کو راستوں میں اذیت دینے پر بددعاؤں اور آخرت کی بازپرس کا خطرہ۔",
+        "en": "Accountability before Allah for every passerby harmed or endangered.",
+        "ar": "المساءلة يوم القيامة عن كل من تضرر أو تأذى في الطريق.",
+        "hi": "रास्ते में कष्ट पाने वाले हर व्यक्ति के हक़ का आख़िरत में हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "شہروں کی صفائی، ٹریفک نظم اور معاشرتی تہذیب بری طرح متاثر ہوتی ہے۔",
+        "en": "Degrades civic cleanliness, urban mobility, and communal harmony.",
+        "ar": "يشوّه مظهر المدن ويعطل مصالح الناس ويسيء لصورة المجتمع.",
+        "hi": "शहरों की स्वच्छता, यातायात व्यवस्था और नागरिक सभ्यता बिगड़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["کوڑا صرف مقررہ ڈبے میں ڈالیں اور راستوں سے تکلیف دہ چیزیں ہٹائیں۔", "گاڑی ہمیشہ صحیح پارکنگ میں کھڑی کریں اور ٹریفک قوانین کی پابندی کریں۔", "دکان یا گھر کی حدود سڑک تک نہ بڑھائیں۔"],
+        "en": ["Dispose of trash strictly in bins and remove hazards from paths.", "Park responsibly and obey traffic safety laws.", "Never encroach onto sidewalks or public roads."],
+        "ar": ["وضع القمامة في الأماكن المخصصة وإماطة الأذى.", "الالتزام بقواعد المرور والوقوف النظامي.", "عدم التعدي على الأرصفة والطرق."],
+        "hi": ["कूड़ा केवल कूड़ेदान में डालें और रास्ते से बाधा हटाएँ।", "यातायात नियमों का पालन करें और सही जगह पार्किंग करें।", "सड़क या फुटपाथ पर अतिक्रमण न करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اپنی رکھی ہوئی رکاوٹ، تجاوز یا گندگی کو صاف کریں۔", "اللہ سے توبہ کریں اور اگر کسی کو نقصان پہنچا ہو تو معذرت و تلافی کریں۔"],
+        "en": ["Immediately remove the obstruction, encroachment, or waste you placed.", "Repent to Allah and compensate anyone injured or damaged by it."],
+        "ar": ["إزالة الأذى والتعدي فوراً.", "التوبة وتعويض من تضرر."],
+        "hi": ["तुरंत बाधा या गंदगी हटाएँ, अल्लाह से तौबा करें और किसी को नुक़सान हुआ हो तो भरपाई करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "رکاوٹ ہٹانا، عوامی جگہ کی صفائی، اور اگر کسی شخص یا گاڑی کو نقصان ہوا ہو تو معاوضہ ادا کرنا لازم ہے۔",
+        "en": "Clear the pathway and compensate any person or property harmed by the hazard.",
+        "ar": "إزالة التعدي وضمان ما تلف بسبب الأذى.",
+        "hi": "रास्ता साफ़ करना और यदि किसी व्यक्ति या वाहन को क्षति हुई हो तो उसकी भरपाई करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "راستے سے کانٹا یا پتھر ہٹانا ایمان کی شاخ اور صدقہ ہے؛ اس کے برعکس راستے کو نقصان دہ بنانا واضح معصیت ہے۔",
+        "en": "Removing harm from the road is a branch of faith and charity; placing harm upon it is the exact opposite.",
+        "ar": "إماطة الأذى عن الطريق شعبة من الإيمان، ووضع الأذى فيه معصية ظاهرة.",
+        "hi": "रास्ते से तकलीफ़देह चीज़ हटाना ईमान की शाखा है, और उसमें बाधा डालना स्पष्ट गुनाह है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 33:58", "url": "https://quran.com/33/58" },
+        { "title": "Sahih Muslim 2618", "url": "https://sunnah.com/muslim:2618" },
+        { "title": "Sahih al-Bukhari 2465", "url": "https://sunnah.com/bukhari:2465" }
+      ],
+      "relatedSinIds": ["harming_neighbors", "destroying_environment_crops", "physical_assault_harm"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "intimidating_pointing_weapon",
+      "arabicName": "ترويع المسلم والإشارة بالسلاح",
+      "urduName": "ہتھیار تاننا اور کسی کو ڈرانا دھمکانا",
+      "englishName": "Pointing a Weapon & Intimidating People",
+      "hindiName": "हथियार तानना और किसी को डराना-धमकाना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "bodily_harm",
+      "subcategoryLabel": { "ur": "جسمانی زیادتی اور ایذا رسانی", "en": "Bodily Harm & Violence", "ar": "الاعتداء الجسدي والإيذاء", "hi": "शारीरिक हिंसा और कष्ट देना" },
+      "definition": {
+        "ur": "مذاق میں یا سنجیدگی میں کسی انسان کی طرف ہتھیار (بندوق، چاقو وغیرہ) تاننا یا خوفزدہ کرنا۔",
+        "en": "Pointing a weapon (gun, knife, sharp iron) at another person—even in jest—or terrifying and intimidating innocent people.",
+        "ar": "الإشارة بحديدة أو سلاح نحو إنسان ولو مازحاً، أو ترويعه وتخويفه بغير حق.",
+        "hi": "मज़ाक़ या गंभीरता में किसी की ओर हथियार (बंदूक, चाकू आदि) तानना या लोगों को डराना-धमकाना।"
+      },
+      "explanation": {
+        "ur": "متفق علیہ حدیث (بخاری 7072، مسلم 2616) میں رسول اللہ ﷺ نے سختی سے منع فرمایا کہ تم میں سے کوئی اپنے بھائی کی طرف ہتھیار سے اشارہ نہ کرے کیونکہ وہ نہیں جانتا کہ شاید شیطان اس کے ہاتھ سے اسے چھڑا کر چلا دے اور وہ جہنم کے گڑھے میں جا گرے۔ صحیح مسلم میں مذاقاً بھی ہتھیار تاننے پر فرشتوں کی لعنت کی وعید ہے۔",
+        "en": "In Sahih al-Bukhari (7072) and Sahih Muslim (2616), the Prophet ﷺ strictly forbade pointing any weapon at another person, warning that Shaytan may cause the hand to slip and plunge the offender into a pit of Fire—even if done toward one's own full brother in jest.",
+        "ar": "في الصحيحين (البخاري 7072، مسلم 2616): لا يشير أحدكم على أخيه بالسلاح فإنه لا يدري لعل الشيطان ينزع في يده فيقع في حفرة من النار، وفي مسلم تلعنه الملائكة ولو كان أخاه لأبيه وأمه.",
+        "hi": "सहीह बुख़ारी (7072) और मुस्लिम (2616) में किसी की ओर मज़ाक़ में भी हथियार तानने से सख़्त मना किया गया है क्योंकि अचानक हादसा हो सकता है और इस पर फ़रिश्तों की लानत की चेतावनी है।"
+      },
+      "examples": {
+        "ur": ["مذاق میں کھلونا نہ ہونے کے باوجود اصلی بندوق، چاقو یا تیز دھار آلہ کسی پر تاننا۔", "جھگڑے میں اسلحے کی نمائش یا ہوائی فائرنگ کر کے لوگوں کو خوفزدہ کرنا۔", "کسی کو ڈرا کر چپ کرانے یا مال ہتھیانے کے لیے دھمکیاں دینا۔"],
+        "en": ["Pointing a real firearm or knife at a friend as a prank.", "Brandishing weapons or firing celebratory shots that terrify and endanger people.", "Threatening or intimidating someone to silence or coerce them."],
+        "ar": ["تصويب سلاح أو سكين نحو صديق على سبيل المزاح.", "إشهار السلاح أو إطلاق النار العشوائي لترويع الناس.", "تهديد الآخرين لإخافتهم أو ابتزازهم."],
+        "hi": ["मज़ाक़ में किसी पर असली बंदूक या चाकू तानना।", "हथियार लहराकर या हवाई फ़ायरिंग कर लोगों को डराना।", "किसी को डराने-धमकाने के लिए हिंसा की धमकी देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ انسانی جان کو سنگین خطرے میں ڈالتا ہے، شدید ذہنی خوف پیدا کرتا ہے اور اس پر فرشتوں کی لعنت کی وعید ہے۔",
+        "en": "Because it recklessly endangers human life, inflicts severe terror, and invokes the curse of the angels.",
+        "ar": "لتعريض الأرواح للخطر المحقق وترويع الآمنين ولعن الملائكة لفاعله.",
+        "hi": "क्योंकि यह मानव जीवन को ख़तरे में डालता है, भय फैलाता है और इस पर फ़रिश्तों की लानत की चेतावनी है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (7072) اور صحیح مسلم (2616) میں فرشتوں کی لعنت اور جہنم کے گڑھے کی وعید کی بنا پر کبیرہ گناہ۔",
+        "en": "Classified as a major sin due to the curse of the angels and Fire warning in Sahih al-Bukhari (7072) and Sahih Muslim (2616).",
+        "ar": "كبيرة لورود اللعن والوعيد بالنار في الصحيحين (البخاري 7072، مسلم 2616).",
+        "hi": "सहीह बुख़ारी (7072) और मुस्लिम (2616) की कठोर चेतावनी के कारण बड़ा गुनाह।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_7072", "muslim_2616"],
+      "worldlyConsequences": {
+        "ur": "غیر ارادی قتل کے المناک حادثات، جیل اور قانونی سزائیں اور خاندانوں کی تباہی۔",
+        "en": "Tragic accidental shootings or stabbings, criminal arrest, and ruined lives.",
+        "ar": "حوادث القتل الخطأ المأساوية والسجن والمساءلة القانونية.",
+        "hi": "दुखद दुर्घटनाएँ, क़ानूनी गिरफ़्तारी और परिवारों की बर्बादी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جب تک ہتھیار نیچے نہ کر لے فرشتے اس پر لعنت کرتے ہیں، اور حادثاتی قتل کی صورت میں شدید وبال ہے (مسلم 2616)۔",
+        "en": "Angels curse the one who points a weapon until he puts it down, and he risks plunging into the Fire (Muslim 2616).",
+        "ar": "لعن الملائكة حتى يضعه وخطر الوقوع في حفرة من النار (مسلم 2616).",
+        "hi": "जब तक हथियार न हटा ले फ़रिश्ते लानत करते हैं और जहन्नम की चेतावनी है (मुस्लिम 2616)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں اسلحہ کلچر، خوف و ہراس اور بے گناہ اموات میں اضافہ ہوتا ہے۔",
+        "en": "Normalizes reckless gun/weapon culture, public fear, and preventable tragedies.",
+        "ar": "ينشر الخوف وثقافة السلاح العبثي ويحصد أرواح الأبرياء.",
+        "hi": "समाज में हथियार संस्कृति, भय और निर्दोष लोगों की अकाल मौतें बढ़ती हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["اسلحے اور تیز دھار آلات کو کبھی مذاق یا نمائش کے لیے استعمال نہ کریں۔", "ہوائی فائرنگ جیسے جان لیوا عمل سے مکمل اجتناب کریں۔", "خطرناک آلات بچوں کی پہنچ سے دور محفوظ رکھیں۔"],
+        "en": ["Never joke with, display, or point firearms or blades at anyone.", "Completely reject celebratory gunfire and weapon brandishing.", "Keep all dangerous tools safely locked away from children."],
+        "ar": ["عدم المزاح بالأسلحة أو الآلات الحادة مطلقاً.", "ترك إطلاق النار العشوائي في المناسبات.", "حفظ الأدوات الخطرة بعيداً عن متناول الأطفال."],
+        "hi": ["हथियारों या तेज़ औज़ारों से कभी मज़ाक़ न करें।", "हवाई फ़ायरिंग पूरी तरह बंद करें।", "ख़तरनाक वस्तुएँ बच्चों की पहुँच से दूर रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً ہتھیار نیچے رکھیں اور اللہ سے سچی توبہ کریں۔", "جس شخص کو ڈرایا یا دھمکایا ہو اس سے معافی مانگیں اور اطمینان دلائیں۔"],
+        "en": ["Put the weapon away immediately and repent sincerely to Allah.", "Apologize to anyone frightened or threatened and ensure their peace of mind."],
+        "ar": ["ترك الترويع والتوبة النصوح.", "الاعتذار لمن روّعته وتأمينه."],
+        "hi": ["तुरंत तौबा करें और जिस व्यक्ति को डराया-धमकाया हो उससे क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ شخص سے معذرت، اور اگر کسی کو جسمانی یا نفسیاتی نقصان پہنچا ہو تو شرعی و قانونی تلافی لازم ہے۔",
+        "en": "Apologize sincerely, and provide full medical/legal restitution if any injury or damage occurred.",
+        "ar": "الاعتذار للمروَّع، وضمان أي ضرر جسدي أو مالي وقع.",
+        "hi": "पीड़ित से माफ़ी माँगें और किसी भी चोट या क्षति की पूरी भरपाई करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "قرآن میں اس خاص جزئیے کی الگ مستقیم آیت کے بجائے یہ حکم متفق علیہ احادیث (بخاری 7072، مسلم 2616) سے قطعی طور پر ثابت ہے۔ قانون کا نفاذ صرف ریاستی اداروں کا اختیار ہے۔",
+        "en": "This specific prohibition is decisively established by agreed-upon Hadith (Bukhari 7072, Muslim 2616). Public security and lawful arms enforcement belong strictly to legitimate state authorities.",
+        "ar": "الدليل من الصحيحين (البخاري 7072، مسلم 2616)، وحفظ الأمن واستخدام القوة القانونية من اختصاص الجهات الرسمية فقط.",
+        "hi": "यह स्पष्ट आदेश सहीह बुख़ारी (7072) और मुस्लिम (2616) से प्रमाणित है। क़ानूनी बल-प्रयोग केवल वैध राज्य का अधिकार है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 7072", "url": "https://sunnah.com/bukhari:7072" },
+        { "title": "Sahih Muslim 2616", "url": "https://sunnah.com/muslim:2616" }
+      ],
+      "relatedSinIds": ["physical_assault_harm", "unlawful_killing", "highway_robbery_hirabah"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "tattooing_altering_creation",
+      "arabicName": "الوشم وتغيير خلق الله لغير ضرورة",
+      "urduName": "جسم پر مستقل ٹیٹو (گودنا) اور بلا ضرورت تخلیقِ الٰہی بدلنا",
+      "englishName": "Permanent Tattooing & Unnecessary Alteration of Allah's Creation",
+      "hindiName": "स्थायी टैटू (गोदना) और अनावश्यक रूप से अल्लाह की रचना बदलना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "bodily_integrity",
+      "subcategoryLabel": { "ur": "جسم کی حرمت اور فطری ساخت", "en": "Bodily Integrity & Modesty", "ar": "حرمة الجسد والفطرة", "hi": "शरीर की पवित्रता और मर्यादा" },
+      "definition": {
+        "ur": "محض زینت یا فیشن کے لیے جلد میں سوئی سے مستقل رنگ بھرنا (ٹیٹو) یا کسی طبی عیب و ضرورت کے بغیر اللہ کی فطری تخلیق میں مستقل تبدیلی کرنا۔",
+        "en": "Getting permanent tattoos pierced into the skin or undergoing unnecessary permanent cosmetic alterations of Allah's natural creation solely for vanity.",
+        "ar": "غرز الجلد بالإبر وحشوه بالصبغ الدائم (الوشم) أو تغيير خلق الله الدائم طلباً للحسن دون حاجة علاجية.",
+        "hi": "बिना किसी चिकित्सीय आवश्यकता के केवल दिखावे के लिए स्थायी टैटू बनवाना या शरीर की प्राकृतिक बनावट में स्थायी बदलाव करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:119) میں شیطان کے اس وسوسے کا ذکر ہے کہ وہ لوگوں کو اللہ کی تخلیق بدلنے کا حکم دے گا۔ متفق علیہ حدیث (بخاری 5931، مسلم 2125) میں گودنے والی اور گدوانے والی، اور خوبصورتی کے لیے دانت باریک کر کے اللہ کی تخلیق بدلنے والیوں پر لعنت کی وعید آئی ہے۔ اہم وضاحت: پیدائشی عیب، حادثے کے زخم یا حقیقی بیماری کا علاج اور اصلاحی سرجری بالکل جائز ہے۔",
+        "en": "The Quran (4:119) quotes Shaytan's vow to command people to alter Allah's creation. Sahih al-Bukhari (5931) and Sahih Muslim (2125) report the curse upon those who perform or receive permanent tattoos and unnecessary cosmetic alterations changing Allah's creation. Crucial clarification: medical treatment and reconstructive surgery to repair congenital defects, burns, or injuries are completely permissible.",
+        "ar": "ذكر القرآن أمر الشيطان بتغيير خلق الله (4:119)، وفي الصحيحين (البخاري 5931، مسلم 2125) لعن الله الواشمات والمستوشمات المغيرات لخلق الله. أما العمليات العلاجية لإزالة تشوه خلقي أو أثر حادث فجائزة.",
+        "hi": "क़ुरआन (4:119) और सहीह बुख़ारी (5931) व मुस्लिम (2125) में स्थायी टैटू और अनावश्यक शारीरिक बदलाव से मना किया गया है। जन्मजात दोष या दुर्घटना के इलाज की सर्जरी पूरी तरह जायज़ है।"
+      },
+      "examples": {
+        "ur": ["فیشن یا شوق کے لیے جسم پر مستقل ٹیٹو بنوانا یا کسی کے جسم پر بنانا۔", "کسی طبی ضرورت یا عیب کے بغیر محض فیشن کے لیے چہرے یا جسم کی مستقل کاسمیٹک سرجری کرانا۔", "دانتوں کو محض خوبصورتی کے لیے رگڑ کر مصنوعی فاصلہ بنانا۔"],
+        "en": ["Getting or applying permanent skin tattoos for fashion.", "Undergoing permanent cosmetic surgery solely for vanity without medical defect or injury.", "Filing healthy teeth purely for cosmetic fashion."],
+        "ar": ["عمل الوشم الدائم على الجلد للتزيّن.", "عمليات التجميل الدائمة بغير عيب أو ضرورة طبية.", "برد الأسنان السليمة للتجمل."],
+        "hi": ["फ़ैशन के लिए शरीर पर स्थायी टैटू बनवाना।", "बिना किसी दोष या बीमारी के केवल दिखावे के लिए स्थायी कॉस्मेटिक सर्जरी कराना।", "स्वस्थ दाँतों को केवल फ़ैशन के लिए घिसवाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ انسانی جسم اللہ کی امانت ہے، مستقل ٹیٹو میں تکلیف اور اللہ کی فطری تخلیق پر عدم رضا شامل ہے، اور حدیث میں لعنت کی وعید آئی ہے۔",
+        "en": "Because the body is Allah's trust, permanent tattooing inflicts needless harm and dissatisfaction with Allah's design, and carries a curse in Sahih Hadith.",
+        "ar": "لأن الجسد أمانة من الله وفيه تعذيب وتغيير للخلقة وورود اللعن في الصحيحين.",
+        "hi": "क्योंकि शरीर अल्लाह की अमानत है, इसमें व्यर्थ पीड़ा व रचना से असंतोष है और सहीह हदीस में लानत की चेतावनी है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:119) اور صحیحین (بخاری 5931، مسلم 2125) میں لعنت کی صریح وعید کی بنا پر کبیرہ گناہ شمار ہوتا ہے۔",
+        "en": "Classified as a major sin by scholars because Sahih al-Bukhari (5931) and Sahih Muslim (2125) cite a curse (La'nah) alongside Quran (4:119).",
+        "ar": "من الكبائر لورود اللعن الصريح في الصحيحين (البخاري 5931، مسلم 2125).",
+        "hi": "सहीह बुख़ारी (5931) और मुस्लिम (2125) में स्पष्ट लानत की चेतावनी के कारण बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 119, "endAyah": 119, "contextNote": { "ur": "شیطان نے کہا: میں انہیں ضرور حکم دوں گا کہ وہ اللہ کی تخلیق کو بدلیں۔", "en": "Shaytan vowed: I will command them so they will change the creation of Allah.", "ar": "ولآمرنهم فليغيرن خلق الله.", "hi": "शैतान ने कहा कि मैं उन्हें आदेश दूँगा तो वे अल्लाह की रचना को बदल डालेंगे।" } }
+      ],
+      "hadithIds": ["bukhari_5931", "muslim_2125"],
+      "worldlyConsequences": {
+        "ur": "جلدی انفیکشن، خون کی بیماریوں کا خطرہ، بعد میں شدید پچھتاوا اور ہٹانے میں تکلیف و اخراجات۔",
+        "en": "Skin infections, bloodborne health risks, later regret, and painful or costly removal.",
+        "ar": "مخاطر صحية والتهابات جلدية وندم لاحق وصعوبة الإزالة.",
+        "hi": "त्वचा संक्रमण, स्वास्थ्य जोखिम, बाद में पछतावा और हटाने में दर्द व ख़र्च।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیح بخاری (5931) اور مسلم (2125) میں اللہ کی رحمت سے دوری (لعنت) کی سخت وعید ہے۔",
+        "en": "Severe warning of invoking Allah's curse (Bukhari 5931, Muslim 2125) if unrepented.",
+        "ar": "الوعيد باللعن والطرد من الرحمة لمن لم يتب.",
+        "hi": "बिना तौबा अल्लाह की रहमत से दूरी (लानत) की कठोर चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "فطری خوبصورتی پر عدم اطمینان، احساسِ کمتری اور غیر اسلامی فیشن کی اندھی تقلید بڑھتی ہے۔",
+        "en": "Fuels body insecurity, dissatisfaction with natural features, and unhealthy beauty pressures.",
+        "ar": "يُرسّخ عدم الرضا بخلقة الله ويزيد ضغوط التجميل غير الصحي.",
+        "hi": "प्राकृतिक रूप के प्रति असंतोष और अस्वस्थ सौंदर्य दबाव बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["اللہ کی عطا کردہ فطری صورت پر شکر اور قناعت رکھیں۔", "عارضی جائز زینت (جیسے مہندی) پر اکتفا کریں۔", "کسی بھی کاسمیٹک عمل سے پہلے مستند عالم سے شرعی حکم پوچھ لیں۔"],
+        "en": ["Be grateful and content with the natural appearance Allah blessed you with.", "Stick to temporary lawful adornment such as henna.", "Consult a qualified scholar before any permanent cosmetic procedure."],
+        "ar": ["الرضا بخلقة الله وشكره.", "الاقتصار على الزينة المؤقتة المباحة كالحناء.", "استشارة أهل العلم قبل أي إجراء تجميلي دائم."],
+        "hi": ["अल्लाह के दिए प्राकृतिक रूप पर संतोष और शुक्र रखें।", "मेहँदी जैसे अस्थायी जायज़ शृंगार तक सीमित रहें।", "किसी स्थायी प्रक्रिया से पहले आलिम से पूछें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اگر ماضی میں لاعلمی یا غلطی سے ٹیٹو بنوا لیا ہو تو سچی توبہ کریں؛ اللہ توبہ قبول فرماتا ہے۔", "اگر جدید محفوظ لیزر سے بغیر شدید نقصان کے ہٹانا ممکن ہو تو ہٹوائیں، اور اگر ہٹانے میں شدید ضرر یا عجز ہو تو فقہاء کے نزدیک توبہ کافی ہے اور وضو و نماز درست ہیں۔"],
+        "en": ["If done in the past or before practicing/converting, repent sincerely—Allah accepts Tawbah.", "Remove it only if medically safe without severe harm; jurists clarify that if removal causes harm or hardship, sincere repentance suffices and Wudu and prayers remain completely valid."],
+        "ar": ["التوبة الصادقة؛ وإزالته إن أمكن بلا ضرر جسيم، وإن شقّت الإزالة أو أضرت كفت التوبة والوضوء والصلاة صحيحة.", "عدم اليأس أو التنفير."],
+        "hi": ["पहले बनवा लिया हो तो सच्ची तौबा करें; बिना गंभीर नुक़सान के हटाना संभव हो तो हटाएँ, अन्यथा तौबा पर्याप्त है और वुज़ू व नमाज़ सही हैं।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ اور اپنے جسم کے حق سے متعلق ہے؛ سچی توبہ اور آئندہ اجتناب کافی ہے۔ اگر بطور پیشہ ٹیٹو بناتے ہوں تو اس حرام پیشے کو ترک کریں۔",
+        "en": "Sincere repentance suffices; if one worked as a tattoo artist, leave that unlawful trade for halal income.",
+        "ar": "تكفي التوبة، ومن امتهن الوشم المحرم فعليه ترك هذه المهنة والانتقال لكسب حلال.",
+        "hi": "सच्ची तौबा पर्याप्त है; यदि कोई टैटू बनाने का पेशा करता हो तो उसे छोड़कर हलाल रोज़गार अपनाए।"
+      },
+      "scholarlyNotes": {
+        "ur": "عارضی مہندی یا جلد کی سطح پر بنائے جانے والے وہ رنگ جو مستقل نہ ہوں (اور وضو میں پانی نہ روکیں) اس وعید میں شامل نہیں۔ اسی طرح پیدائشی عیب، جلے ہوئے نشانات یا خراب دانتوں کا علاج (جیسے بریسز) جائز ہے۔",
+        "en": "Temporary henna is permissible. Likewise, corrective medical procedures—such as orthodontics/braces for crooked teeth, burn reconstruction, or fixing congenital deformities—are entirely lawful.",
+        "ar": "الحناء المؤقتة جائزة، وكذلك تقويم الأسنان المعيبة وعلاج التشوهات والحروق جائز باتفاق الفقهاء المعاصرين.",
+        "hi": "मेहँदी, टेढ़े दाँतों का इलाज (ब्रेसेस) और जलने या जन्मजात दोष का उपचार पूरी तरह जायज़ है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:119", "url": "https://quran.com/4/119" },
+        { "title": "Sahih al-Bukhari 5931", "url": "https://sunnah.com/bukhari:5931" },
+        { "title": "Sahih Muslim 2125", "url": "https://sunnah.com/muslim:2125" }
+      ],
+      "relatedSinIds": ["imitating_opposite_gender", "immodest_display_tabarruj", "unlawful_gaze_badnigahi"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "immodest_display_tabarruj",
+      "arabicName": "التبرّج وكشف العورة أمام الأجانب",
+      "urduName": "بے پردگی، ستر پوشی کی خلاف ورزی اور نمائشِ زینت (تبرّج)",
+      "englishName": "Immodest Display & Exposing Awrah (Tabarruj)",
+      "hindiName": "बेपर्दगी और सतर की मर्यादा का उल्लंघन (तबर्रुज)",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "bodily_integrity",
+      "subcategoryLabel": { "ur": "جسم کی حرمت اور فطری ساخت", "en": "Bodily Integrity & Modesty", "ar": "حرمة الجسد والفطرة", "hi": "शरीर की पवित्रता और मर्यादा" },
+      "definition": {
+        "ur": "نامحرموں کے سامنے شرعی ستر و حجاب کے تقاضوں کو ترک کرنا یا تنگ و باریک لباس پہن کر زینت کی نمائش کرنا (مردوں اور عورتوں دونوں کے لیے اپنے اپنے شرعی ستر کی حفاظت لازم ہے)۔",
+        "en": "Neglecting prescribed Islamic modesty and covering (Awrah) in front of non-mahrams, or wearing revealing/tight clothing that displays what Islam commands to cover (obligatory for both men and women according to their respective guidelines).",
+        "ar": "ترك الستر الشرعي وإظهار العورة أو الزينة المحرمة أمام الأجانب بلباس كاشف أو ضيق للرجال والنساء كلٌّ بحسبه.",
+        "hi": "ग़ैर-महरम के सामने शरई सतर और शालीन पहनावे की अनदेखी करना या तंग व पारदर्शी कपड़ों से प्रदर्शन करना (यह मर्यादा पुरुषों और स्त्रियों दोनों पर अपने स्तर के अनुसार लागू है)।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (24:31، 33:59) میں پاکدامنی، حیا اور باوقار لباس کی تعلیم دی گئی ہے، اور صحیح مسلم (2128) میں ایسے تنگ یا باریک لباس پر سخت وعید ہے جو پہننے کے باوجود جسم کو نمایاں کرے۔ حیا اور ستر پوشی مرد اور عورت دونوں پر فرض ہے؛ تاہم دوسروں کو نصیحت صرف نرمی، حکمت اور احترام سے ہونی چاہیے، جبر یا توہین ہرگز جائز نہیں۔",
+        "en": "The Quran (24:31, 33:59) prescribes dignified modest dress for protection and honor, and Sahih Muslim (2128) warns sternly against clothing so sheer or tight that one is 'clothed yet naked.' Both men and women must guard their Awrah, and reminders to others must always be offered with kindness and respect—never harassment or shaming.",
+        "ar": "أمر القرآن بالستر والحياء (24:31، 33:59)، وحذّر مسلم (2128) من اللباس الكاشف أو الواصف للعورة (كاسيات عاريات). والستر واجب على الرجال والنساء كلّ بحسبه، مع التناصح بالرفق والحكمة.",
+        "hi": "क़ुरआन (24:31, 33:59) और सहीह मुस्लिम (2128) में शालीन पहनावे और सतर की रक्षा का आदेश है। यह मर्यादा स्त्री-पुरुष दोनों के लिए है और नसीहत हमेशा विनम्रता से दी जानी चाहिए।"
+      },
+      "examples": {
+        "ur": ["نامحرموں کے سامنے باریک، چست یا ستر کھولنے والا لباس پہننا۔", "مردوں کا ران یا ناف سے گھٹنے تک ستر عوامی مقامات پر کھلا رکھنا۔", "سوشل میڈیا پر نمائش کے لیے غیر محتشم تصاویر و ویڈیوز شائع کرنا۔"],
+        "en": ["Wearing sheer, revealing, or body-exposing outfits in public or before non-mahrams.", "Men exposing their Awrah (between navel and knees) in public or sports.", "Posting immodest photos or videos publicly for attention."],
+        "ar": ["لبس الثياب الشفافة أو الكاشفة للعورة أمام الأجانب.", "كشف الرجل لعورته (ما بين السرة والركبة) أمام الناس.", "نشر صور غير محتشمة على وسائل التواصل."],
+        "hi": ["सार्वजनिक स्थानों या ग़ैर-महरम के सामने पारदर्शी या अभद्र कपड़े पहनना।", "पुरुषों द्वारा नाभि से घुटनों तक का सतर खुला रखना।", "दिखावे के लिए सोशल मीडिया पर अभद्र तस्वीरें डालना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ حیا ایمان کا جزو ہے اور باوقار ستر پوشی انسان کی عزت کی حفاظت اور معاشرتی فتنہ و بے حیائی سے بچاؤ کا ذریعہ ہے۔",
+        "en": "Because modesty (Haya) is a branch of faith, and dignified covering protects personal honor and curbs moral temptation in society.",
+        "ar": "لأن الحياء من الإيمان، والستر صيانة للكرامة ووقاية للمجتمع من الفتنة.",
+        "hi": "क्योंकि हया ईमान का हिस्सा है और शालीन पहनावा मान-सम्मान की रक्षा करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (24:31، 33:59) اور صحیح مسلم (2128) میں جنت کی خوشبو سے محرومی کی سخت وعید کی بنا پر عریانی و شدید بے پردگی کبیرہ گناہوں میں شمار ہوتی ہے۔",
+        "en": "Grounded in Quran (24:31, 33:59) and the severe warning in Sahih Muslim (2128); deliberate exposure of Awrah and severe Tabarruj are classified as major sins.",
+        "ar": "ثابت التحريم والوعيد الشديد في القرآن (24:31، 33:59) وصحيح مسلم (2128).",
+        "hi": "क़ुरआन (24:31, 33:59) और सहीह मुस्लिम (2128) की कड़ी चेतावनी के अनुसार यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 31, "endAyah": 31, "contextNote": { "ur": "اپنی زینت ظاہر نہ کریں سوائے اس کے جو ازخود ظاہر ہو، اور اپنے دوپٹے سینوں پر ڈالے رکھیں۔", "en": "Command to guard modesty, draw coverings over the chest, and not display adornment unlawfully.", "ar": "ولا يبدين زينتهن إلا ما ظهر منها وليضربن بخمرهن على جيوبهن.", "hi": "अपना शृंगार प्रकट न करें और अपनी ओढ़नियाँ सीने पर डाले रखें।" } },
+        { "surahNumber": 33, "startAyah": 59, "endAyah": 59, "contextNote": { "ur": "باوقار چادر اوڑھنے کا حکم تاکہ پہچانی جائیں اور ایذا نہ دی جائیں۔", "en": "Command to draw outer garments for dignity and protection from harm.", "ar": "يدنين عليهن من جلابيبهن ذلك أدنى أن يعرفن فلا يؤذين.", "hi": "गरिमा और सुरक्षा के लिए शालीन चादर ओढ़ने का आदेश।" } }
+      ],
+      "hadithIds": ["muslim_2128"],
+      "worldlyConsequences": {
+        "ur": "حیا کی حس کمزور پڑنا، معاشرتی فتنہ اور ذاتی وقار کو نقصان۔",
+        "en": "Weakening of modesty, heightened temptation, and exposure to unwanted attention.",
+        "ar": "ضعف الحياء وانتشار الفتنة.",
+        "hi": "हया की भावना कम होना और सामाजिक फ़ितना बढ़ना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیح مسلم (2128) میں لباس پہن کر بھی عریاں نظر آنے والوں پر جنت سے دوری کی شدید وعید ہے۔",
+        "en": "Sahih Muslim (2128) warns sternly that those who dress immodestly while attracting unlawful attention risk deprivation of Paradise.",
+        "ar": "الوعيد الشديد في مسلم (2128) بحرمان دخول الجنة أو وجدان ريحها.",
+        "hi": "सहीह मुस्लिम (2128) में अभद्र पहनावे पर जन्नत से दूरी की कठोर चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں شہوت پرستی اور ازدواجی عدم اطمینان بڑھتا ہے؛ البتہ کسی عورت کے لباس کی وجہ سے ہراسانی کرنے والے مجرم کا جرم ہرگز معاف نہیں ہوتا۔",
+        "en": "Normalizes immodesty in public life; however, Islam holds every individual responsible for their own gaze and never excuses harassment regardless of what anyone wears.",
+        "ar": "يُضعف جوّ العفة العام، مع التأكيد أن ذلك لا يبرر أبداً أي تحرش أو إطلاق بصر من الآخرين.",
+        "hi": "समाज में शील घटता है; तथापि किसी के पहनावे के आधार पर छेड़छाड़ या बदनिगाही को कभी उचित नहीं ठहराया जा सकता।"
+      },
+      "preventionSteps": {
+        "ur": ["کھلا، باوقار اور غیر شفاف لباس منتخب کریں جو شرعی ستر پورا کرے۔", "اپنی عوامی تصاویر و پروفائلز میں حیا کا خیال رکھیں۔", "حیا اور استقامت کے لیے اللہ سے دعا کریں۔"],
+        "en": ["Choose comfortable, opaque, dignified clothing that fulfills Islamic covering.", "Maintain modesty in public photos and social media profiles.", "Supplicate for steadfastness and love of modesty."],
+        "ar": ["اختيار لباس ساتر فضفاض غير شفاف.", "مراعاة الحشمة في الصور والمنصات.", "الدعاء بالثبات على الستر والحياء."],
+        "hi": ["शालीन, ढीले और अपारदर्शी कपड़े चुनें।", "सोशल मीडिया तस्वीरों में मर्यादा रखें।", "हया और दृढ़ता के लिए दुआ करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ کے حضور توبہ کریں اور آہستہ آہستہ یا فوراً باوقار ستر پوشی اختیار کریں۔", "انٹرنیٹ پر موجود پرانی غیر محتشم تصاویر حذف کر دیں۔"],
+        "en": ["Repent sincerely to Allah and adopt dignified modest attire.", "Remove older immodest photos or videos posted online."],
+        "ar": ["التوبة النصوح والالتزام باللباس الشرعي.", "حذف الصور غير المحتشمة المنشورة."],
+        "hi": ["अल्लाह से तौबा करें, शालीन पहनावा अपनाएँ और पुरानी अभद्र तस्वीरें ऑनलाइन से हटा दें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کے حق سے متعلق ہے؛ توبہ، لباس کی اصلاح اور عوامی غیر محتشم تصاویر کا ازالہ کافی ہے۔",
+        "en": "Repent sincerely, reform your dress, and delete public immodest images.",
+        "ar": "التوبة وإصلاح اللباس وإزالة الصور المكشوفة.",
+        "hi": "तौबा करें, पहनावा सुधारें और सार्वजनिक अभद्र तस्वीरें हटाएँ।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء کے مابین عورت کے چہرے اور ہتھیلیوں کے پردے (نقاب بمقابلہ حجاب) میں معروف معتبر فقہی اختلاف ہے، جبکہ باقی جسم کے ستر اور غیر شفاف و باوقار لباس پر سب کا اتفاق ہے۔",
+        "en": "Recognized schools of jurisprudence differ respectfully on whether covering the face and hands (Niqab) is obligatory or recommended, while unanimously agreeing on covering the rest of the body with opaque, loose clothing.",
+        "ar": "يوجد خلاف فقهي معتبر في حكم تغطية الوجه والكفين، مع إجماع الفقهاء على وجوب ستر سائر البدن بلباس ساتر غير شفاف ولا ضيق.",
+        "hi": "चेहरे व हथेलियों (नक़ाब) के विषय में विद्वानों में मान्य फ़िक़ही मतभेद है, जबकि शेष शरीर के शालीन सतर पर सभी एकमत हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:31", "url": "https://quran.com/24/31" },
+        { "title": "Quran 33:59", "url": "https://quran.com/33/59" },
+        { "title": "Sahih Muslim 2128", "url": "https://sunnah.com/muslim:2128" }
+      ],
+      "relatedSinIds": ["unlawful_gaze_badnigahi", "approaches_to_zina_khalwah", "sexual_harassment_molestation"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "entering_homes_without_permission",
+      "arabicName": "دخول البيوت بغير استئذان",
+      "urduName": "اجازت اور سلام کے بغیر دوسروں کے گھروں میں داخل ہونا",
+      "englishName": "Entering Homes Without Permission (Isti'dhan)",
+      "hindiName": "अनुमति और सलाम के बिना दूसरों के घरों में प्रवेश करना",
+      "categoryId": "senses_body_sins",
+      "subcategoryId": "privacy_violations",
+      "subcategoryLabel": { "ur": "نجی زندگی اور پردہ داری کی خلاف ورزی", "en": "Violations of Privacy & Sanctity", "ar": "انتهاك الخصوصية وحرمة البيوت", "hi": "निजता का उल्लंघन" },
+      "definition": {
+        "ur": "گھر والوں سے اجازت لیے اور سلام کیے بغیر کسی کے مکان یا نجی کمرے میں داخل ہو جانا، یا انکار کے باوجود اصرار کرنا۔",
+        "en": "Entering someone's home or private room without asking permission and offering Salam, or refusing to leave when politely turned away.",
+        "ar": "الدخول إلى مساكن الناس أو غرفهم الخاصة دون استئذان وسلام، أو عدم الانصراف عند عدم الإذن.",
+        "hi": "घर वालों की अनुमति और सलाम के बिना किसी के घर या निजी कमरे में घुस जाना, या मना करने पर भी न लौटना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النور 24:27-28) میں صریح حکم ہے کہ اپنے گھروں کے سوا دوسرے گھروں میں اجازت اور سلام کے بغیر داخل نہ ہو، اور اگر کہا جائے 'لوٹ جاؤ' تو خوش دلی سے لوٹ جاؤ۔ صحیح بخاری (6241) اور مسلم (2156) میں فرمایا گیا کہ استئذان (اجازت طلبی) نگاہ کی حفاظت کے لیے مقرر کیا گیا ہے اور تین بار اجازت نہ ملنے پر لوٹ جانا سنت ہے۔",
+        "en": "The Quran (24:27-28) commands not entering any home other than your own without seeking permission and greeting its inhabitants, and returning willingly if told 'go back.' Bukhari (6241) and Muslim (2156) clarify that permission is mandated to guard visual privacy and that one should leave after three unanswered knocks/requests.",
+        "ar": "أمر الله بالاستئذان والسلام قبل دخول البيوت والرجوع إن قيل ارجعوا (24:27-28)، وبيّن الصحيحان أن الاستئذان جُعل لأجل البصر (البخاري 6241، مسلم 2156).",
+        "hi": "क़ुरआन (24:27-28) में अनुमति और सलाम के बिना किसी के घर में प्रवेश न करने का स्पष्ट आदेश है, और बुख़ारी (6241) व मुस्लिम (2156) में इसे निगाह व निजता की सुरक्षा बताया गया है।"
+      },
+      "examples": {
+        "ur": ["دروازہ کھلا دیکھ کر دستک اور اجازت کے بغیر اندر چلے جانا۔", "رشتہ دار یا پڑوسی ہونے کے ناطے بغیر اطلاع گھر کے اندرونی حصوں میں گھس جانا۔", "دروازے پر کھڑے ہو کر اندر جھانکنا یا جواب نہ ملنے پر بار بار گھنٹی بجاتے رہنا۔"],
+        "en": ["Walking straight inside because a door happens to be unlocked or open.", "Barging into private living quarters merely because one is a relative or neighbor.", "Peeking through the doorway or relentlessly ringing the bell after three tries."],
+        "ar": ["الدخول لمجرد أن الباب مفتوح دون استئذان.", "اقتحام البيوت بحجة القرابة أو الجوار.", "النظر داخل البيت أثناء طرق الباب."],
+        "hi": ["दरवाज़ा खुला देखकर बिना दस्तक अंदर चले जाना।", "रिश्तेदार या पड़ोसी होने के नाते बिना अनुमति भीतर घुस जाना।", "दस्तक देते समय दरवाज़े के भीतर झाँकना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ گھر انسان کے آرام، ستر اور خاندانی پردہ داری کی جگہ ہے؛ بلا اجازت داخل ہونا اہلِ خانہ کو شرمندگی اور بے پردگی میں مبتلا کر دیتا ہے۔",
+        "en": "Because the home is a sanctuary of rest and modesty; unannounced entry violates family privacy and causes distress.",
+        "ar": "لأن البيت سكن وحرم للعورات؛ فالدخول بغتة يهتك الستر ويحرج الأهل.",
+        "hi": "क्योंकि घर आराम और पारिवारिक निजता का स्थान है; बिना अनुमति प्रवेश से घर वालों को असुविधा व शर्मिंदगी होती है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "قرآن (24:27-28) اور صحیحین (بخاری 6241، مسلم 2156) سے اس کی حرمت قطعی طور پر ثابت ہے؛ یہ صغیرہ گناہ ہے اور اگر نیت تجسس، چوری یا بدکاری ہو تو کبیرہ بن جاتا ہے۔",
+        "en": "Explicitly forbidden by Quran (24:27-28), Bukhari (6241), and Muslim (2156); a minor sin on its own, becoming major if combined with spying, theft, or malicious intent.",
+        "ar": "محرم بنص القرآن (24:27-28) والصحيحين، وهو صغيرة ما لم يقترن بقصد فاسد أو انتهاك عرض.",
+        "hi": "क़ुरआन (24:27-28) और सहीह बुख़ारी (6241) व मुस्लिम (2156) से प्रमाणित गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 27, "endAyah": 28, "contextNote": { "ur": "دوسروں کے گھروں میں اجازت اور سلام کے بغیر داخل نہ ہو، اور لوٹ جانے کو کہا جائے تو لوٹ جاؤ۔", "en": "Do not enter houses other than your own until you ascertain welcome and greet their inhabitants; if told to go back, then go back.", "ar": "لا تدخلوا بيوتاً غير بيوتكم حتى تستأنسوا وتسلموا على أهلها.", "hi": "दूसरों के घरों में अनुमति और सलाम के बिना प्रवेश न करो, और लौटने को कहा जाए तो लौट जाओ।" } }
+      ],
+      "hadithIds": ["bukhari_6241", "muslim_2156"],
+      "worldlyConsequences": {
+        "ur": "اہلِ خانہ کی ناراضی، رشتوں میں تلخی اور غیر قانونی مداخلت (Trespassing) کے مسائل۔",
+        "en": "Upsets hosts, strains family relations, and may constitute illegal trespassing.",
+        "ar": "إحراج أهل البيت والنفرة والمساءلة القانونية.",
+        "hi": "मेज़बानों की नाराज़गी, रिश्तों में कड़वाहट और क़ानूनी समस्याएँ।"
+      },
+      "afterlifeWarnings": {
+        "ur": "واضح قرآنی حکم کی مخالفت اور لوگوں کی پردہ داری پامال کرنے کا گناہ۔",
+        "en": "Accountability for violating an explicit Quranic command and intruding on others' privacy.",
+        "ar": "الإثم بمخالفة الأمر القرآني وهتك حرمة المساكن.",
+        "hi": "स्पष्ट क़ुरआनी आदेश के उल्लंघन और निजता भंग करने का गुनाह।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھریلو تحفظ اور اسلامی آدابِ معاشرت کمزور پڑتے ہیں۔",
+        "en": "Erodes household security and respectful social boundaries.",
+        "ar": "يُضعف حرمة البيوت والآداب الاجتماعية.",
+        "hi": "घरेलू सुरक्षा और सामाजिक शिष्टाचार की सीमाएँ कमज़ोर होती हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["کسی کے گھر جانے سے پہلے فون پر اطلاع دیں۔", "دروازے کے عین سامنے کھڑے ہونے کے بجائے ایک طرف ہو کر سلام اور اجازت طلب کریں۔", "تین مرتبہ جواب نہ ملے تو خوش دلی سے واپس لوٹ آئیں۔"],
+        "en": ["Call or message ahead before visiting someone's home.", "Stand to the side of the door—not facing straight inside—greet, and ask permission.", "Return cheerfully if there is no answer after three knocks."],
+        "ar": ["الإبلاغ المسبق قبل الزيارة.", "الوقوف يمين الباب أو يساره لا قبالة الداخل.", "الانصراف بطيب نفس إذا لم يؤذن بعد ثلاث."],
+        "hi": ["किसी के घर जाने से पहले फ़ोन कर लें।", "दरवाज़े के ठीक सामने नहीं बल्कि एक ओर खड़े होकर सलाम व अनुमति माँगें।", "तीन बार जवाब न मिले तो प्रसन्नता से लौट आएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے استغفار کریں اور گھر والوں سے معذرت کر لیں۔", "اپنے گھر کے اندر بھی والدین اور بالغ افراد کے کمروں میں دستک کی عادت ڈالیں۔"],
+        "en": ["Seek forgiveness from Allah and apologize politely to the household.", "Practice knocking even inside your own home before entering private bedrooms."],
+        "ar": ["الاستغفار والاعتذار لأهل البيت.", "الالتزام بالاستئذان حتى داخل غرف الأسرة."],
+        "hi": ["अल्लाह से माफ़ी माँगें, घर वालों से क्षमा माँगें और अपने घर के कमरों में भी दस्तक देने की आदत डालें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "گھر والوں سے معذرت اور اگر غیر ارادی طور پر کچھ دیکھ لیا ہو تو مکمل پردہ پوشی لازم ہے۔",
+        "en": "Apologize to the family and completely conceal anything inadvertently seen.",
+        "ar": "الاعتذار لأهل البيت وستر ما قد يقع عليه البصر.",
+        "hi": "घर वालों से माफ़ी माँगें और अनजाने में कुछ दिख गया हो तो उस पर पूरा पर्दा डालें।"
+      },
+      "scholarlyNotes": {
+        "ur": "آگ لگنے، ڈوبنے یا کسی ہنگامی جان بچانے کی صورت میں مدد کے لیے داخل ہونا ضرورتاً مستثنیٰ ہے۔ نیز عمومی تجارتی مقامات (دکانیں، مساجد) اس حکم سے الگ ہیں (24:29)۔",
+        "en": "Emergency rescue (such as fire or medical distress) and open public spaces like shops or mosques (24:29) are naturally exempt from private-home permission rules.",
+        "ar": "يُستثنى حالات الإنقاذ الطارئ والأماكن العامة غير المسكونة كالمتاجر والمساجد (24:29).",
+        "hi": "आग या जान बचाने की आपात स्थिति और दुकानों व मस्जिदों जैसे सार्वजनिक स्थान (24:29) इस नियम से अलग हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:27-28", "url": "https://quran.com/24/27-28" },
+        { "title": "Sahih al-Bukhari 6241", "url": "https://sunnah.com/bukhari:6241" },
+        { "title": "Sahih Muslim 2156", "url": "https://sunnah.com/muslim:2156" }
+      ],
+      "relatedSinIds": ["spying_prying_tajassus", "eavesdropping_listening_secrets", "unlawful_gaze_badnigahi"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    }
+  ]
+}

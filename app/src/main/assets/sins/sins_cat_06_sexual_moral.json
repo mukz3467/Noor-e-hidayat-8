@@ -1,0 +1,1122 @@
+{
+  "version": 1,
+  "categoryId": "sexual_moral_sins",
+  "entries": [
+    {
+      "id": "approaches_to_zina_khalwah",
+      "arabicName": "دواعي الزنا والخلوة المحرّمة",
+      "urduName": "زنا کے اسباب، نامحرم سے خلوت اور ناجائز تعلقات",
+      "englishName": "Approaches to Zina & Unlawful Seclusion (Khalwah)",
+      "hindiName": "ज़िना के कारण, ग़ैर-महरम से एकांत और अनुचित संबंध",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "chastity_safeguards",
+      "subcategoryLabel": { "ur": "پاکدامنی کی حفاظت اور حدود", "en": "Safeguards of Chastity & Modesty", "ar": "صيانة العفة وسدّ ذرائع الفاحشة", "hi": "पवित्रता और मर्यादा की रक्षा" },
+      "definition": {
+        "ur": "نکاح کے بغیر نامحرم کے ساتھ تنہائی (خلوت)، عشقیہ گفتگو، ناجائز رابطوں اور زنا کی طرف لے جانے والے مقدمات میں پڑنا۔",
+        "en": "Being in private seclusion (Khalwah) with a non-mahram or engaging in romantic flirting, illicit messaging, or physical intimacy outside marriage.",
+        "ar": "الخلوة بالأجنبي أو المخالطة والاتصالات العاطفية المحرمة المفضية إلى الفاحشة.",
+        "hi": "निकाह के बिना ग़ैर-महरम के साथ एकांत में मिलना, अनुचित प्रेम-संवाद या ज़िना की ओर ले जाने वाले व्यवहार।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاسراء 17:32) میں صرف زنا سے نہیں بلکہ 'زنا کے قریب بھی نہ جاؤ' کہہ کر اس کے تمام راستے بند کیے گئے ہیں۔ صحیح بخاری (5233) اور مسلم (1341) میں نامحرم مرد و عورت کی تنہائی (خلوت) سے صراحتاً منع کیا گیا ہے۔ اسلام باوقار نکاح کو آسان بنانے اور نکاح سے پہلے بے تکلفی و ناجائز تعلقات سے بچنے کی تعلیم دیتا ہے۔",
+        "en": "The Quran (17:32) forbids not merely Zina itself, but even approaching it—closing the pathways leading to immorality. Sahih al-Bukhari (5233) and Sahih Muslim (1341) explicitly forbid private seclusion between unrelated men and women. Islam honors lawful marriage while guarding chastity beforehand.",
+        "ar": "قال تعالى: ولا تقربوا الزنا (17:32) سداً للذرائع، ونهى الصحيحان عن الخلوة بالأجنبية (البخاري 5233، مسلم 1341).",
+        "hi": "क़ुरआन (17:32) में केवल ज़िना से ही नहीं बल्कि उसके क़रीब जाने से भी रोका गया है, और बुख़ारी (5233) व मुस्लिम (1341) में ग़ैर-महरम के साथ एकांत से स्पष्ट मनाही है।"
+      },
+      "examples": {
+        "ur": ["نکاح کے بغیر نامحرم سے نجی عشقیہ ملاقاتیں یا بند کمرے میں تنہائی۔", "رات گئے نامحرم کے ساتھ فحش یا رومانی پیغام رسانی اور کالز۔", "منگنی کو نکاح سمجھ کر بے پردگی اور خلوت اختیار کرنا۔"],
+        "en": ["Private dates or seclusion in closed spaces with an unrelated person outside marriage.", "Late-night romantic or suggestive texting and calls with non-mahrams.", "Treating engagement before the actual Nikah contract as permission for intimacy."],
+        "ar": ["المواعدة والخلوة بالأجنبي دون عقد شرعي.", "المحادثات العاطفية والغزل عبر الهاتف والإنترنت.", "التساهل بين المخطوبين قبل عقد النكاح."],
+        "hi": ["निकाह के बिना ग़ैर-महरम से एकांत मुलाक़ातें।", "रात को ग़ैर-महरम से अनुचित संदेश व बातचीत।", "सगाई को निकाह मानकर मर्यादा तोड़ना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ اسباب انسان کو آہستہ آہستہ کبیرہ گناہِ زنا، دل کی خرابی، بلیک میلنگ اور خاندانی بدنامی تک پہنچا دیتے ہیں۔",
+        "en": "Because these steps gradually pull people into Zina, emotional harm, exploitation, and family heartbreak.",
+        "ar": "لأنها ذرائع مفضية إلى الفاحشة الكبرى وإفساد القلوب والأسر.",
+        "hi": "क्योंकि ये कदम धीरे-धीरे बड़े गुनाह ज़िना, मानसिक पीड़ा और पारिवारिक संकट की ओर ले जाते हैं।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (17:32) اور صحیحین (بخاری 5233، مسلم 1341) کی رو سے یہ قطعی حرام ہے؛ اکیلا مقدمہ صغیرہ درجے میں شمار ہوتا ہے لیکن اصرار یا لمس و بے حیائی کے ساتھ سنگین گناہ بن جاتا ہے۔",
+        "en": "Decisively forbidden by Quran (17:32), Bukhari (5233), and Muslim (1341). Individual steps are minor sins compared to Zina itself, but persistence or unlawful physical contact escalates their gravity.",
+        "ar": "محرم قطعاً (17:32، البخاري 5233)، وهو من الصغائر مقارنة بالزنا نفسه ويشتد إثمه بالتكرار والمباشرة.",
+        "hi": "क़ुरआन (17:32) और सहीह बुख़ारी (5233) से यह निश्चित रूप से हराम है और बार-बार दोहराने पर अत्यंत गंभीर हो जाता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 32, "endAyah": 32, "contextNote": { "ur": "زنا کے قریب بھی نہ جاؤ، بے شک وہ بے حیائی اور برا راستہ ہے۔", "en": "Do not even approach unlawful sexual intercourse; indeed it is ever an immorality and an evil way.", "ar": "ولا تقربوا الزنا إنه كان فاحشة وساء سبيلاً.", "hi": "ज़िना के क़रीब भी न जाओ, निश्चय ही वह बेहयाई और बुरा रास्ता है।" } }
+      ],
+      "hadithIds": ["bukhari_5233", "muslim_1341"],
+      "worldlyConsequences": {
+        "ur": "ذہنی الجھن، جذباتی استحصال، بلیک میلنگ کا خطرہ اور مستقبل کی ازدواجی زندگی میں بداعتمادی۔",
+        "en": "Emotional heartbreak, risk of manipulation or blackmail, and mistrust in future marriage.",
+        "ar": "الاضطراب العاطفي وخطر الابتزاز وإفساد السكينة الزوجية مستقبلاً.",
+        "hi": "मानसिक अशांति, भावनात्मक शोषण, ब्लैकमेलिंग का ख़तरा और भावी वैवाहिक जीवन में अविश्वास।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآنی ممانعت کی خلاف ورزی اور اعضاء کی نافرمانی پر آخرت میں بازپرس ہوگی۔",
+        "en": "Violating Allah's clear boundary and misusing one's limbs brings accountability in the Hereafter.",
+        "ar": "مخالفة النهي القرآني والمحاسبة على تعدي حدود الله.",
+        "hi": "क़ुरआनी सीमा का उल्लंघन आख़िरत में जवाबदेही का कारण है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندانی اعتماد مجروح ہوتا ہے، حیا کم ہوتی ہے اور نکاح کی برکت متاثر ہوتی ہے۔",
+        "en": "Erodes family trust, lowers social modesty, and undermines the sanctity of marriage.",
+        "ar": "يُضعف الثقة الأسرية ويُذهب بركة النكاح.",
+        "hi": "पारिवारिक विश्वास कमज़ोर होता है और विवाह की पवित्रता प्रभावित होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["ضرورت کے پیشہ ورانہ یا تعلیمی رابطے کو باوقار، کھلے اور محدود دائرے میں رکھیں۔", "نکاح کو سادہ اور بروقت بنائیں اور غیر ضروری تنہائی سے بچیں۔", "سوشل میڈیا پر نجی گفتگو کی واضح شرعی حدود مقرر کریں۔"],
+        "en": ["Keep necessary academic or workplace interactions professional, transparent, and in open settings.", "Facilitate timely, simple marriage and avoid unnecessary private seclusion.", "Set strict ethical boundaries for online direct messaging."],
+        "ar": ["ضبط التواصل المهني والدراسي بحدود الوقار والعلن.", "تيسير الزواج الحلال وتجنب الخلوة.", "وضع ضوابط صارمة للمراسلات الخاصة."],
+        "hi": ["शैक्षणिक व कार्यस्थल के संवाद को शालीन और खुले वातावरण में सीमित रखें।", "समय पर सरल निकाह को बढ़ावा दें।", "निजी संदेशों में स्पष्ट नैतिक सीमा रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً ناجائز رابطہ منقطع کریں اور تمام نامناسب چیٹس و تصاویر حذف کر دیں۔", "سچی ندامت سے اللہ سے معافی مانگیں؛ اگر جائز نکاح کا ارادہ ہو تو خاندان کے ذریعے حلال راستہ اختیار کریں۔"],
+        "en": ["End the illicit contact immediately and delete inappropriate messages or media.", "Repent sincerely to Allah; if marriage is desired, pursue it honorably through families."],
+        "ar": ["قطع العلاقة المحرمة فوراً وحذف المحادثات.", "التوبة النصوح وسلوك طريق الزواج الشرعي إن رغب في الارتباط."],
+        "hi": ["अनुचित संपर्क तुरंत समाप्त करें, सच्ची तौबा करें और विवाह की इच्छा हो तो परिवार के माध्यम से हलाल रास्ता अपनाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کی حد کی خلاف ورزی ہے؛ فوری ترک اور سچی توبہ کافی ہے، البتہ کسی کو دھوکہ دیا یا کوئی امانت لی ہو تو اسے لوٹا دیں۔",
+        "en": "Immediate cessation and repentance suffice; return any property or undo any deception if someone was wronged.",
+        "ar": "الترك والتوبة النصوح، وردّ أي حق أو أمانة إن وُجدت.",
+        "hi": "तुरंत संबंध तोड़कर तौबा करें; यदि कोई अमानत या धोखा हुआ हो तो उसकी भरपाई करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "پیشہ ورانہ، طبی یا تعلیمی ضرورت کے تحت کھلے ماحول میں باوقار گفتگو خلوتِ حرام میں شامل نہیں، بشرطیکہ شرعی آداب ملحوظ رہیں۔",
+        "en": "Dignified communication in open, public, or professional settings for legitimate work, study, or medical needs is not unlawful Khalwah.",
+        "ar": "التعامل الجاد المحترم في الأماكن المفتوحة لحاجة العمل أو العلاج أو التعليم لا يدخل في الخلوة المحرمة.",
+        "hi": "खुले व शालीन वातावरण में कार्य, शिक्षा या इलाज के लिए आवश्यक संवाद हराम एकांत नहीं है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:32", "url": "https://quran.com/17/32" },
+        { "title": "Sahih al-Bukhari 5233", "url": "https://sunnah.com/bukhari:5233" },
+        { "title": "Sahih Muslim 1341", "url": "https://sunnah.com/muslim:1341" }
+      ],
+      "relatedSinIds": ["zina_adultery", "unlawful_gaze_badnigahi", "betrayal_marital_trust"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "false_accusation_qadhf",
+      "arabicName": "قذف المحصنات الغافلات",
+      "urduName": "پاکدامن پر زنا کی جھوٹی تہمت لگانا (قذف)",
+      "englishName": "False Accusation of Adultery (Qadhf)",
+      "hindiName": "पाकदामन व्यक्ति पर ज़िना का झूठा आरोप लगाना (क़ज़्फ़)",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "honor_chastity_crimes",
+      "subcategoryLabel": { "ur": "عزت و پاکدامنی کے خلاف سنگین جرائم", "en": "Grave Offenses Against Chastity & Honor", "ar": "جرائم هتك الأعراض", "hi": "शील और सम्मान के विरुद्ध गंभीर अपराध" },
+      "definition": {
+        "ur": "کسی پاکدامن عورت یا مرد پر شرعی گواہوں کے بغیر زنا یا بدکاری کی تہمت لگانا۔",
+        "en": "Accusing a chaste woman or man of adultery or sexual immorality without the strict Quranic standard of proof.",
+        "ar": "رمي العفيف أو العفيفة بالزنا أو نفي النسب بغير بينة شرعية.",
+        "hi": "किसी पवित्र स्त्री या पुरुष पर बिना शरई प्रमाण के ज़िना या बदचलनी का झूठा आरोप लगाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النور 24:4، 24:23) میں پاکدامن لوگوں پر تہمت لگانے والوں کو دنیا و آخرت میں لعنت اور فاسق قرار دیا گیا ہے، اور صحیح بخاری (2766) میں اسے 'سات ہلاک کرنے والے کبیرہ گناہوں' (السبع الموبقات) میں شمار کیا گیا ہے۔ شرعی حدِ قذف (80 کوڑے) کا نفاذ صرف مجاز شرعی عدالت کا اختیار ہے، کسی فرد یا ہجوم کو ہرگز اجازت نہیں۔",
+        "en": "The Quran (24:4, 24:23) curses those who falsely accuse chaste believers in this world and the Hereafter, and Sahih al-Bukhari (2766) ranks Qadhf among the Seven Destructive Major Sins. Any prescribed judicial punishment (Hadd al-Qadhf) may be administered exclusively by a legitimate court—never by private individuals.",
+        "ar": "لعن الله قاذفي المحصنات في الدنيا والآخرة (24:4، 24:23)، وعدّه البخاري (2766) من السبع الموبقات. وإقامة حد القذف من اختصاص القضاء الشرعي حصراً.",
+        "hi": "क़ुरआन (24:4, 24:23) और सहीह बुख़ारी (2766) में इसे सात विनाशकारी बड़े गुनाहों में गिना गया है। क़ानूनी दंड का अधिकार केवल वैध अदालत को है।"
+      },
+      "examples": {
+        "ur": ["غصے، جھگڑے یا رنجش میں کسی کے کردار پر زنا یا فاحشہ ہونے کا الزام لگانا۔", "سوشل میڈیا پر کسی عورت یا مرد کی کردار کشی اور جھوٹے اسکینڈلز پھیلانا۔", "کسی کے بچے کے نسب پر بغیر ثبوت طعنہ زنی کرنا۔"],
+        "en": ["Calling someone an adulterer or immoral during an argument or family dispute.", "Spreading unverified character assassination or sexual rumors online.", "Casting baseless doubt on someone's parentage or legitimacy."],
+        "ar": ["الرمي بالزنا أو الفاحشة عند الخصومة.", "نشر شائعات الطعن في الأعراض عبر الإنترنت.", "الطعن في أنساب الناس بغير حق."],
+        "hi": ["झगड़े या नाराज़गी में किसी के चरित्र पर ज़िना का आरोप लगाना।", "सोशल मीडिया पर किसी के चरित्र हनन की अफ़वाह फैलाना।", "किसी के वंश पर निराधार संदेह उठाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ پاکدامنی کی تہمت انسان کی عزت، خاندان اور زندگی تباہ کر دیتی ہے اور بعض اوقات خونی دشمنیوں تک کا سبب بن جاتی ہے۔",
+        "en": "Because false moral accusations shatter innocent lives, destroy families, and can trigger tragic retaliation.",
+        "ar": "لأنها تدمّر الأعراض والأسر وتُشيع الفاحشة وتؤدي للفتن.",
+        "hi": "क्योंकि चरित्र पर झूठा आरोप निर्दोष लोगों का जीवन और परिवार नष्ट कर देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (24:4، 24:23) اور صحیح بخاری (2766) میں 'السبع الموبقات' (سات ہلاک کن کبیرہ گناہوں) میں صریح ذکر۔",
+        "en": "Explicitly listed among the Seven Destructive Sins in Bukhari (2766) with Quranic Hadd and curse (24:4, 24:23).",
+        "ar": "من السبع الموبقات بالإجماع بنص القرآن (24:4، 24:23) والبخاري (2766).",
+        "hi": "क़ुरआन (24:4, 24:23) और सहीह बुख़ारी (2766) में सात सबसे बड़े विनाशकारी गुनाहों में शामिल।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 4, "endAyah": 4, "contextNote": { "ur": "پاکدامن عورتوں پر تہمت لگانے والوں کے لیے شرعی عدالتی سزا اور گواہی کے رد ہونے کا حکم۔", "en": "Prescribed judicial accountability and rejection of testimony for those who accuse chaste women without four witnesses.", "ar": "والذين يرمون المحصنات ثم لم يأتوا بأربعة شهداء.", "hi": "पाकदामन स्त्रियों पर बिना चार गवाहों के आरोप लगाने वालों पर क़ानूनी दंड और गवाही अस्वीकार होने का आदेश।" } },
+        { "surahNumber": 24, "startAyah": 23, "endAyah": 23, "contextNote": { "ur": "بے خبر پاکدامن مومن عورتوں پر تہمت لگانے والے دنیا و آخرت میں ملعون ہیں۔", "en": "Those who falsely accuse chaste, unaware believing women are cursed in this world and the Hereafter.", "ar": "إن الذين يرمون المحصنات الغافلات المؤمنات لعنوا في الدنيا والآخرة.", "hi": "निर्दोष पाकदामन स्त्रियों पर झूठा आरोप लगाने वाले दुनिया व आख़िरत में धिक्कारे गए हैं।" } }
+      ],
+      "hadithIds": ["bukhari_2766"],
+      "worldlyConsequences": {
+        "ur": "مجاز عدالت میں حدِ قذف یا ہتکِ عزت کی سزا، گواہی کا غیر معتبر ہونا اور معاشرتی ذلت۔",
+        "en": "Judicial penalty for defamation/Qadhf in legitimate courts, loss of legal credibility, and disgrace.",
+        "ar": "حدّ القذف قضائياً وردّ الشهادة والوصف بالفسق.",
+        "hi": "वैध अदालत में मानहानि व क़ज़्फ़ की सज़ा, गवाही की अयोग्यता और अपमान।"
+      },
+      "afterlifeWarnings": {
+        "ur": "دنیا و آخرت میں لعنت اور عذابِ عظیم کی سخت قرآنی وعید (24:23)۔",
+        "en": "Curse in both worlds and a tremendous punishment in the Hereafter unless repented (24:23).",
+        "ar": "اللعنة في الدنيا والآخرة والعذاب العظيم لمن لم يتب (24:23).",
+        "hi": "दुनिया और आख़िरत में लानत और महान अज़ाब की चेतावनी (24:23)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بے گناہ خواتین اور مردوں کی زندگیاں تباہ ہوتی ہیں، شادیاں ٹوٹتی ہیں اور خاندان بدنام ہوتے ہیں۔",
+        "en": "Ruins innocent lives, breaks marriages, and inflicts generational trauma on families.",
+        "ar": "يهدم البيوت ويدمّر سمعة الأبرياء ويمزق المجتمع.",
+        "hi": "निर्दोषों के जीवन व विवाह टूटते हैं और परिवारों को भारी सामाजिक पीड़ा झेलनी पड़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["کسی کے کردار کے بارے میں زبان بند رکھیں اور بغیر شرعی ثبوت ایک لفظ نہ کہیں۔", "غصے میں کبھی کردار کشی والے الفاظ استعمال نہ کریں۔", "دوسروں کے بارے میں آنے والی افواہوں کی فوراً تردید کریں۔"],
+        "en": ["Guard your tongue completely regarding anyone's chastity and honor.", "Never use character-defaming slurs even in extreme anger.", "Immediately shut down moral rumors about others."],
+        "ar": ["صون اللسان تماماً عن الخوض في الأعراض.", "تجنب ألفاظ القذف حتى في الغضب.", "ردّ الشائعات فوراً."],
+        "hi": ["किसी के चरित्र के बारे में बिना प्रमाण एक शब्द भी न बोलें।", "ग़ुस्से में भी अपमानजनक आरोप न लगाएँ।", "चरित्र संबंधी अफ़वाहों को तुरंत रोकें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ تعالیٰ سے سچی ندامت اور توبہ کریں (24:5 میں توبہ و اصلاح کا دروازہ کھلا ہے)۔", "کھلے عام اپنی جھوٹی بات کی تردید کر کے متاثرہ شخص کی پاکدامنی کا اعلان کریں۔", "مظلوم سے عاجزی کے ساتھ معافی مانگیں۔"],
+        "en": ["Repent sincerely to Allah (Quran 24:5 opens the door to those who repent and reform).", "Openly retract the false claim before everyone who heard it and affirm the person's innocence.", "Seek direct forgiveness from the wronged individual."],
+        "ar": ["التوبة والإصلاح (24:5).", "تكذيب نفسه علناً وإعلان براءة المقذوف.", "طلب العفو من المظلوم."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, सबके सामने अपने झूठे आरोप का खंडन करें और पीड़ित से क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ فرد کی عزت کی کھلی بحالی اور اس سے معافی طلب کرنا (اور عدالتی دعویٰ ہو تو قانون کے سامنے حق تسلیم کرنا) لازم ہے۔",
+        "en": "Publicly clearing the victim's honor and obtaining their pardon are essential to completing repentance.",
+        "ar": "إعلان براءة المقذوف والاستحلال منه شرط أساسي في حق الآدمي.",
+        "hi": "पीड़ित के सम्मान को सार्वजनिक रूप से बहाल करना और उसकी माफ़ी पाना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگرچہ آیت میں 'محصنات' (پاکدامن عورتوں) کا ذکر بطور غالب صورت آیا ہے، لیکن بالاتفاق پاکدامن مرد پر تہمت لگانے کا بھی یہی سنگین حکم ہے۔",
+        "en": "Although Quran 24:4 specifically mentions chaste women, scholars unanimously agree that falsely accusing a chaste man carries the exact same prohibition and gravity.",
+        "ar": "أجمع الفقهاء أن قذف الرجل المحصن له نفس حكم قذف المرأة المحصنة.",
+        "hi": "विद्वानों की सर्वसम्मति से पाकदामन पुरुष पर झूठे आरोप का भी यही गंभीर हुक्म है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:4", "url": "https://quran.com/24/4" },
+        { "title": "Quran 24:23", "url": "https://quran.com/24/23" },
+        { "title": "Sahih al-Bukhari 2766", "url": "https://sunnah.com/bukhari:2766" }
+      ],
+      "relatedSinIds": ["slander_buhtan", "zina_adultery", "spreading_indecency_fahisha"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "sexual_harassment_molestation",
+      "arabicName": "التحرّش والاعتداء على كرامة الآخرين",
+      "urduName": "جنسی ہراسانی، چھیڑ چھاڑ اور بے حیائی سے ایذا دینا",
+      "englishName": "Sexual Harassment & Unwanted Molestation",
+      "hindiName": "यौन उत्पीड़न और छेड़छाड़ करना",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "honor_chastity_crimes",
+      "subcategoryLabel": { "ur": "عزت و پاکدامنی کے خلاف سنگین جرائم", "en": "Grave Offenses Against Chastity & Honor", "ar": "جرائم هتك الأعراض", "hi": "शील और सम्मान के विरुद्ध गंभीर अपराध" },
+      "definition": {
+        "ur": "کسی عورت، بچے یا مرد کو راستے، کام کی جگہ، گھر یا آن لائن نازیبا اشاروں، فقروں، پیغامات یا ناجائز لمس کے ذریعے ہراساں کرنا۔",
+        "en": "Subjecting any woman, child, or man to unwanted sexual remarks, stalking, inappropriate messages, gestures, or non-consensual touching.",
+        "ar": "ملاحقة النساء أو الأطفال أو غيرهم بألفاظ أو إشارات أو لمس محرم بقصد الأذى والفتنة.",
+        "hi": "किसी स्त्री, बच्चे या पुरुष को सड़क, कार्यस्थल, घर या ऑनलाइन अश्लील टिप्पणियों, इशारों या अनुचित स्पर्श से प्रताड़ित करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (33:58-59) میں مومنوں اور خاص طور پر خواتین کو ایذا دینے کو کھلا گناہ قرار دیا گیا ہے، اور صحیح مسلم (2564) میں ہر انسان کی جان، مال اور عزت کو حرام و محترم بتایا گیا ہے۔ ہراسانی ایک سنگین اخلاقی و قانونی جرم ہے جس میں صرف ہراساں کرنے والا ہی قصوروار ہوتا ہے؛ متاثرہ شخص کو موردِ الزام ٹھہرانا ظلم ہے۔",
+        "en": "The Quran (33:58-59) condemns harming innocent believers and emphasizes protecting women from molestation, while Sahih Muslim (2564) declares every person's honor inviolable. Harassment is a grave moral sin and crime where fault lies strictly with the perpetrator—never with the victim.",
+        "ar": "حرّم القرآن إيذاء المؤمنين والمؤمنات (33:58-59)، وأكّد مسلم (2564) حرمة الأعراض. والتحرش جريمة شرعية وقانونية تقع مسؤوليتها الكاملة على المعتدي وحده.",
+        "hi": "क़ुरआन (33:58-59) और मुस्लिम (2564) में किसी को भी प्रताड़ित करने और सम्मान भंग करने को सख़्त हराम बताया गया है। उत्पीड़न का पूरा दोष केवल अपराधी का होता है।"
+      },
+      "examples": {
+        "ur": ["راستے، بازار یا ٹرانسپورٹ میں خواتین پر آوازیں کسنا، پیچھا کرنا یا جان بوجھ کر چھونا۔", "دفتر یا تعلیمی ادارے میں عہدے کا ناجائز فائدہ اٹھا کر ہراساں کرنا۔", "سوشل میڈیا یا فون پر نازیبا پیغامات اور غیر مطلوب تصاویر بھیجنا۔"],
+        "en": ["Catcalling, stalking, or deliberately brushing against women in streets or transit.", "Abusing authority at work or school to pressure or harass subordinates or students.", "Sending unsolicited obscene messages or images online."],
+        "ar": ["المعاكسة والملاحقة واللمس المتعمد في الأماكن العامة.", "استغلال النفوذ في العمل أو الدراسة للتحرش.", "إرسال رسائل أو صور مخلة عبر الإنترنت."],
+        "hi": ["सड़क या परिवहन में फब्तियाँ कसना, पीछा करना या जानबूझकर छूना।", "दफ़्तर या संस्थान में पद का दुरुपयोग कर उत्पीड़न करना।", "ऑनलाइन अश्लील संदेश या तस्वीरें भेजना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ ظلم، حیا سوزی، خوف و ہراس اور کمزور کی عزت پر براہِ راست حملہ ہے اور حقوق العباد کی سنگین پامالی ہے۔",
+        "en": "Because it is blatant oppression, strips victims of safety and dignity, and severely violates human rights.",
+        "ar": "لأنه عدوان وظلم وهتك للأعراض وترويع للآمنين.",
+        "hi": "क्योंकि यह खुला अन्याय है, पीड़ितों से सुरक्षा छीनता है और मानवाधिकारों का गंभीर उल्लंघन है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (33:58-59) اور صحیح مسلم (2564)؛ ہراسانی اور عفت پر دست درازی ظلمِ عظیم اور کبیرہ گناہوں میں شمار ہوتی ہے۔",
+        "en": "Major sin based on Quran (33:58-59), Sahih Muslim (2564), and universal scholarly consensus on protecting honor and safety.",
+        "ar": "من كبائر الذنوب لجمعه بين الظلم وهتك العرض وإيذاء الأبرياء (33:58، مسلم 2564).",
+        "hi": "क़ुरआन (33:58-59) और सहीह मुस्लिम (2564) के आधार पर यह गंभीर कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 33, "startAyah": 58, "endAyah": 59, "contextNote": { "ur": "بے قصور مومن مردوں اور عورتوں کو ایذا دینے کی سخت حرمت اور خواتین کی حفاظت کا حکم۔", "en": "Severe condemnation of harming innocent believers and mandate to protect women from harm.", "ar": "تحريم إيذاء المؤمنين والمؤمنات وصيانة النساء من الأذى.", "hi": "निर्दोष मोमिन पुरुषों और स्त्रियों को कष्ट देने की कठोर मनाही और सुरक्षा का आदेश।" } }
+      ],
+      "hadithIds": ["muslim_2564"],
+      "worldlyConsequences": {
+        "ur": "قانونی گرفتاری، قید و جرمانہ، ملازمت سے برطرفی اور معاشرتی رسوائی۔",
+        "en": "Criminal arrest, imprisonment, termination from employment, and lasting disgrace.",
+        "ar": "العقوبة القضائية والسجن وفقدان العمل والفضيحة.",
+        "hi": "क़ानूनी गिरफ़्तारी, कारावास, नौकरी से बर्खास्तगी और सामाजिक बदनामी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "مظلوم کی بددعا، اللہ کی ناراضی اور قیامت کے دن عزت پامال کرنے کا سخت قصاص۔",
+        "en": "Severe reckoning on Judgment Day where victims reclaim justice from oppressors.",
+        "ar": "دعوة المظلوم والمحاسبة الشديدة يوم القيامة.",
+        "hi": "मज़लूम की बद्दुआ और क़यामत के दिन कठोर हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خواتین اور بچے تعلیم، روزگار اور عوامی مقامات پر خوف محسوس کرتے ہیں اور معاشرہ غیر محفوظ بن جاتا ہے۔",
+        "en": "Makes public life, education, and workplaces unsafe for women and children and causes lasting trauma.",
+        "ar": "يحرم النساء والأطفال من الأمان في الدراسة والعمل والطرقات.",
+        "hi": "महिलाओं और बच्चों के लिए शिक्षा, कार्यस्थल व सार्वजनिक स्थान असुरक्षित हो जाते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["اپنی نگاہ نیچی رکھیں اور ہر عورت و بچے کی عزت کو اپنی ماں، بہن اور بیٹی کی عزت جیسا محترم جانیں۔", "گھروں میں بچوں اور لڑکوں کو احترام اور حدود کی مضبوط تربیت دیں۔", "ہراسانی دیکھیں تو مظلوم کی مدد کریں اور مجاز قانونی اداروں کو مطلع کریں۔"],
+        "en": ["Lower your gaze and honor every woman and child as sacredly as your own family.", "Raise boys and girls from childhood to respect dignity and boundaries.", "Support victims and report harassment to legitimate authorities."],
+        "ar": ["غض البصر واحترام أعراض الناس كأعراض أهلك.", "تربية الأبناء على المروءة والحياء.", "نصرة المظلوم وإبلاغ الجهات المختصة."],
+        "hi": ["निगाह नीची रखें और हर स्त्री व बच्चे का अपने परिवार जैसा सम्मान करें।", "बच्चों को मर्यादा व सम्मान की शिक्षा दें।", "उत्पीड़न होने पर पीड़ित की सहायता करें और वैध अधिकारियों को सूचित करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً ہراسانی اور پیچھا کرنا مکمل بند کریں اور اللہ سے سچی توبہ کریں۔", "اگر کسی متاثرہ فرد کو مزید اذیت دیے بغیر معافی یا قانونی تلافی ممکن ہو تو ذمہ داری قبول کریں؛ بصورتِ دیگر رابطہ مکمل منقطع رکھیں اور ان کے لیے خیر کی دعا کریں۔"],
+        "en": ["Cease all contact immediately and repent sincerely to Allah.", "Accept lawful accountability if pursued; do NOT keep contacting a victim under the guise of apologizing if it causes further distress."],
+        "ar": ["الكف الفوري وقطع كل ملاحقة والتوبة النصوح.", "الامتثال للمساءلة القانونية وعدم مضايقة الضحية مجدداً بحجة الاعتذار."],
+        "hi": ["तुरंत हर प्रकार का संपर्क बंद कर सच्ची तौबा करें और क़ानूनी जवाबदेही स्वीकार करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "فوری روک تھام، اگر کوئی نجی تصویر یا ڈیٹا ہو تو مکمل تلفی، اور مجاز عدالت یا فریقِ متاثرہ کے طے کردہ حق و تلافی کی ادائیگی۔",
+        "en": "Immediate cessation, permanent deletion of any illicit photos/data, and compliance with any lawful compensation or legal judgment.",
+        "ar": "إتلاف أي صور أو بيانات أُخذت بغير حق والامتثال لما يقرره القضاء من تعويض وعقوبة.",
+        "hi": "अवैध रूप से ली गई किसी भी तस्वीर या डेटा को नष्ट करना और वैध न्यायिक निर्णय का पालन करना।"
+      },
+      "scholarlyNotes": {
+        "ur": "شرعی و قانونی سزا (تعزیر) صرف مجاز عدالت و پولیس کے ذریعے نافذ کی جائے؛ کسی بھی فرد کو تشدد یا ہجوم کی کارروائی کا اختیار نہیں۔",
+        "en": "Criminal sanctions and discretionary penalties (Ta'zir) must be enforced strictly through legitimate police and courts—never mob justice.",
+        "ar": "تطبيق العقوبات التعزيرية من اختصاص القضاء والجهات الأمنية الرسمية فقط.",
+        "hi": "दंड का अधिकार केवल वैध पुलिस व अदालत को है; निजी या भीड़ की हिंसा वर्जित है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 33:58-59", "url": "https://quran.com/33/58-59" },
+        { "title": "Sahih Muslim 2564", "url": "https://sunnah.com/muslim:2564" }
+      ],
+      "relatedSinIds": ["sexual_exploitation_coercion", "unlawful_gaze_badnigahi", "physical_assault_harm"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "sexual_exploitation_coercion",
+      "arabicName": "الإكراه على الفاحشة والاستغلال الجنسي",
+      "urduName": "جنسی استحصال، جبر اور زبردستی بدکاری پر مجبور کرنا",
+      "englishName": "Sexual Exploitation, Coercion & Assault",
+      "hindiName": "यौन शोषण, ज़बरदस्ती और उत्पीड़न",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "honor_chastity_crimes",
+      "subcategoryLabel": { "ur": "عزت و پاکدامنی کے خلاف سنگین جرائم", "en": "Grave Offenses Against Chastity & Honor", "ar": "جرائم هتك الأعراض", "hi": "शील और सम्मान के विरुद्ध गंभीर अपराध" },
+      "definition": {
+        "ur": "کسی کمزور، مجبور، بچے، ملازم یا کسی بھی انسان کو طاقت، دھمکی، بلیک میلنگ یا لالچ کے ذریعے ناجائز جنسی عمل یا استحصال پر مجبور کرنا۔",
+        "en": "Forcing, coercing, blackmailing, or exploiting any person—especially children or the vulnerable—into unlawful sexual acts.",
+        "ar": "إجبار أي إنسان أو استغلال ضعفه أو حاجته أو ابتزازه لإيقاعه في الفاحشة.",
+        "hi": "बल, धमकी, ब्लैकमेल या मजबूरी का फ़ायदा उठाकर किसी व्यक्ति (विशेषकर बच्चों या कमज़ोरों) का यौन शोषण करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النور 24:33) نے بدکاری پر مجبور کرنے سے سخت ممانعت فرمائی اور واضح کیا کہ جس پر جبر کیا جائے اس پر کوئی گناہ نہیں بلکہ اللہ اس کے لیے بخشنے والا مہربان ہے۔ صحیح بخاری (2237) میں بدکاری کی کمائی کو حرام اور خبیث قرار دیا گیا ہے۔ جبر و استحصال (بشمول عصمت دری اور بچوں کا استحصال) اسلام میں سنگین ترین جرائم میں سے ہے جس کی سزا مجاز عدالت دیتی ہے۔",
+        "en": "The Quran (24:33) explicitly prohibits coercing anyone into immorality and assures victims of coercion that Allah is Forgiving and Merciful to them (they bear zero sin). Sahih al-Bukhari (2237) condemns earnings from sexual exploitation. Sexual assault, trafficking, and child abuse are among the gravest crimes, punishable strictly through legitimate judicial authority.",
+        "ar": "نهى الله صراحة عن الإكراه على البغاء ورفع الإثم عن المكرَه (24:33)، وحرّم البخاري (2237) كسب الفاحشة. والاغتصاب واستغلال الأطفال من أشنع الجرائم وتُحال للقضاء المختص.",
+        "hi": "क़ुरआन (24:33) में किसी को अनैतिकता के लिए मजबूर करने की कठोर मनाही है और स्पष्ट किया गया है कि पीड़ित पर कोई गुनाह नहीं। बलात्कार और बाल शोषण जघन्य अपराध हैं जिनकी सज़ा वैध अदालत देती है।"
+      },
+      "examples": {
+        "ur": ["کسی کمزور، مزدور یا محتاج کی مجبوری کا فائدہ اٹھا کر ناجائز مطالبہ کرنا۔", "تصاویر یا ویڈیوز کے ذریعے بلیک میل کر کے جنسی استحصال کرنا۔", "بچوں یا کم عمر افراد کا کسی بھی قسم کا استحصال یا انسانی اسمگلنگ۔"],
+        "en": ["Exploiting poverty, job dependency, or vulnerability to coerce sexual favors.", "Using private photos or blackmail to force compliance.", "Any form of child exploitation, assault, or human trafficking."],
+        "ar": ["استغلال الحاجة المادية أو الوظيفية للضغط غير الأخلاقي.", "الابتزاز بالصور والمقاطع الخاصة.", "استغلال الأطفال أو الاتجار بالبشر."],
+        "hi": ["ग़रीबी या नौकरी की मजबूरी का लाभ उठाकर यौन शोषण करना।", "तस्वीरों या वीडियो से ब्लैकमेल करना।", "बाल शोषण या मानव तस्करी।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ فاحشہ، ظلمِ شدید، عزت و امانت کی تباہی اور کمزور ترین مخلوق پر بدترین درندگی کا مجموعہ ہے۔",
+        "en": "Because it combines immorality, violent oppression, violation of dignity, and cruelty against the vulnerable.",
+        "ar": "لجمعه بين الفاحشة والعدوان الغاشم وهتك كرامة الضعفاء.",
+        "hi": "क्योंकि इसमें अनैतिकता, क्रूर अन्याय और कमज़ोरों की गरिमा का घोर हनन शामिल है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (24:33) اور بخاری (2237) کی رو سے یہ بالاتفاق سنگین ترین کبیرہ گناہوں اور فوجداری جرائم میں سے ہے۔",
+        "en": "Unanimously among the gravest major sins and crimes based on Quran (24:33) and Bukhari (2237).",
+        "ar": "من أغلظ الكبائر والجرائم بالإجماع (24:33، البخاري 2237).",
+        "hi": "क़ुरआन (24:33) और बुख़ारी (2237) के अनुसार यह सबसे गंभीर कबीरा गुनाह और अपराध है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 33, "endAyah": 33, "contextNote": { "ur": "بدکاری پر مجبور کرنے کی سخت حرمت اور مجبور کیے جانے والے پر گناہ نہ ہونے کی بشارت۔", "en": "Strict prohibition of coercing anyone into immorality and assurance of Allah's mercy to the coerced victim.", "ar": "ولا تكرهوا فتياتكم على البغاء ... ومن يكرههن فإن الله من بعد إكراههن غفور رحيم.", "hi": "किसी को अनैतिकता पर मजबूर न करो; जिस पर ज़बरदस्ती की जाए उस पर कोई गुनाह नहीं।" } }
+      ],
+      "hadithIds": ["bukhari_2237"],
+      "worldlyConsequences": {
+        "ur": "مجاز عدالت کی طرف سے سخت ترین فوجداری سزا اور دائمی ذلت و رسوائی۔",
+        "en": "Severe criminal prosecution and imprisonment by legitimate courts and enduring disgrace.",
+        "ar": "أشد العقوبات القضائية والشرعية والفضيحة في الدنيا.",
+        "hi": "वैध अदालत द्वारा कठोरतम आपराधिक दंड और समाज में स्थायी अपमान।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کا سخت غضب، مظلوم کی بددعا اور آخرت میں عظیم عذاب کی وعید۔",
+        "en": "Severe wrath of Allah and grave accountability for both immorality and violent oppression.",
+        "ar": "شديد غضب الله وعذابه لجمع الفاحشة والظلم.",
+        "hi": "अल्लाह का कठोर क्रोध और आख़िरत में गंभीर अज़ाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "متاثرین کی ذہنی و جسمانی صحت کو گہرا صدمہ پہنچتا ہے اور معاشرے کا امن و اخلاق تباہ ہوتا ہے۔",
+        "en": "Inflicts devastating lifelong trauma on survivors and shatters community safety.",
+        "ar": "يُدمّر حياة الضحايا نفسياً وجسدياً ويهدم أمن المجتمع.",
+        "hi": "पीड़ितों को गहरा आजीवन आघात लगता है और समाज की सुरक्षा टूटती है।"
+      },
+      "preventionSteps": {
+        "ur": ["بچوں اور کمزور افراد کی حفاظت و تربیت پر خصوصی توجہ دیں۔", "استحصال یا بلیک میلنگ کی صورت میں خاموش رہنے کے بجائے فوراً پولیس اور تحفظِ اطفال/خواتین کے قانونی اداروں سے رجوع کریں۔", "متاثرین کے ساتھ ہمدردی، تحفظ اور انصاف کا رویہ رکھیں۔"],
+        "en": ["Actively safeguard children and vulnerable individuals with clear safety awareness.", "Report exploitation, abuse, or blackmail immediately to law enforcement and protective agencies.", "Stand firmly with survivors with compassion, confidentiality, and support."],
+        "ar": ["حماية الأطفال والضعفاء وتوعيتهم.", "الإبلاغ الفوري للجهات القانونية عن أي استغلال أو ابتزاز.", "مساندة الضحايا وحفظ كرامتهم."],
+        "hi": ["बच्चों व कमज़ोरों की सुरक्षा पर विशेष ध्यान दें।", "शोषण या ब्लैकमेलिंग होने पर तुरंत पुलिस और क़ानूनी संस्थानों को सूचित करें।", "पीड़ितों के साथ सहानुभूति और न्याय का व्यवहार रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً جرم و استحصال بند کریں، اللہ کے حضور شدید ندامت سے توبہ کریں اور قانونی انصاف کا سامنا کریں۔", "ہر بلیک میلنگ مواد تلف کریں اور حرام کمائی ترک کریں۔"],
+        "en": ["Stop immediately, repent deeply to Allah, destroy all blackmail materials, and submit to lawful justice.", "Never approach or re-traumatize survivors."],
+        "ar": ["الكف الفوري والتوبة النصوح وإتلاف كل مواد الابتزاز.", "الامتثال للقضاء الشرعي والعدالة."],
+        "hi": ["तुरंत अपराध रोकें, सच्ची तौबा करें, ब्लैकमेल सामग्री नष्ट करें और क़ानूनी न्याय का सामना करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "قانونی و عدالتی ذمہ داری قبول کرنا، حرام مال سے براءت، اور عدالت کے مقرر کردہ تمام حقوق و معاوضے کی ادائیگی۔",
+        "en": "Full legal accountability, relinquishing all illicit gains, and fulfilling court-ordered restitution to victims.",
+        "ar": "الامتثال لحكم القضاء وأداء كل الحقوق والتعويضات المقررة للضحية.",
+        "hi": "क़ानूनी जवाबदेही स्वीकार करना, अवैध कमाई छोड़ना और अदालत द्वारा तय मुआवज़ा अदा करना।"
+      },
+      "scholarlyNotes": {
+        "ur": "اسلامی شریعت میں جبر کا شکار ہونے والے شخص (مکرَہ) پر نہ کوئی گناہ ہے اور نہ کوئی حد؛ وہ مظلوم ہے اور مکمل عزت، طبی امداد اور انصاف کا حقدار ہے۔",
+        "en": "In Islamic law, a survivor of coercion or assault bears zero sin and zero punishment; they are fully honorable, wronged victims deserving care, protection, and justice.",
+        "ar": "المُكرَه في الشريعة الإسلامية لا إثم عليه ولا حدّ، بل هو مظلوم يستحق الحماية والإنصاف والرعاية.",
+        "hi": "इस्लामी शरीअत में ज़बरदस्ती के शिकार व्यक्ति पर कोई गुनाह या सज़ा नहीं होती; वह पूर्ण सम्मान, देखभाल और न्याय का अधिकारी है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:33", "url": "https://quran.com/24/33" },
+        { "title": "Sahih al-Bukhari 2237", "url": "https://sunnah.com/bukhari:2237" }
+      ],
+      "relatedSinIds": ["zina_adultery", "pimping_facilitating_immorality", "sexual_harassment_molestation"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "betrayal_marital_trust",
+      "arabicName": "خيانة الأمانة الزوجية",
+      "urduName": "ازدواجی اعتماد اور وفاداری میں خیانت کرنا",
+      "englishName": "Betrayal of Marital Trust & Infidelity",
+      "hindiName": "वैवाहिक विश्वास और वफ़ादारी में ख़यानत करना",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "marital_ethics",
+      "subcategoryLabel": { "ur": "ازدواجی امانت اور خاندانی تقدس", "en": "Marital Fidelity & Ethics", "ar": "الأمانة الزوجية وحرمة الأسرة", "hi": "वैवाहिक निष्ठा और मर्यादा" },
+      "definition": {
+        "ur": "شریکِ حیات کے ساتھ کیے گئے میثاقِ غلیظ (نکاح کے عہد) کی خلاف ورزی کرتے ہوئے باہر ناجائز جذباتی یا جسمانی تعلقات رکھنا یا خفیہ خیانت کرنا۔",
+        "en": "Violating the sacred covenant of marriage through secret romantic relationships, emotional affairs, or unfaithfulness outside marriage.",
+        "ar": "نقض الميثاق الغليظ بين الزوجين بإقامة علاقات محرمة عاطفية أو غيرها أو الغدر بالأمانة الزوجية.",
+        "hi": "विवाह के पवित्र बंधन को तोड़कर बाहर गुप्त प्रेम-संबंध, भावनात्मक या शारीरिक विश्वासघात करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:34) میں نیک شریکِ حیات کی صفت غیب میں اللہ کی حفاظت کے ساتھ امانت کی حفاظت بتائی گئی ہے، اور (66:10) میں ازدواجی خیانت کی سنگینی کی طرف اشارہ ہے (یاد رہے کہ آیت 66:10 میں انبیاء کی ان بیویوں کی خیانت دین و راز کی خیانت تھی، فحاشی نہیں)۔ صحیح مسلم (1437) میں ازدواجی امانت کی عظمت کو واضح کیا گیا ہے۔",
+        "en": "The Quran (4:34) praises guarding trust in the spouse's absence and (66:10) highlights the gravity of spousal betrayal (note: scholars clarify the betrayal in 66:10 was in religion and secrets, never immorality). Sahih Muslim (1437) affirms the immense sanctity of marital trust.",
+        "ar": "مدح القرآن الحافظين للأمانة الزوجية في الغيب (4:34)، وأكد مسلم (1437) عظم الأمانة بين الزوجين (والمراد بخيانة امرأتي نوح ولوط في 66:10 خيانة الدين والأسرار لا الفاحشة).",
+        "hi": "क़ुरआन (4:34) और सहीह मुस्लिम (1437) में वैवाहिक अमानत और वफ़ादारी की महानता बताई गई है; विवाह के बाहर गुप्त संबंध रखना गंभीर विश्वासघात है।"
+      },
+      "examples": {
+        "ur": ["شادی شدہ ہوتے ہوئے نامحرموں سے خفیہ عشقیہ چیٹ یا ملاقاتیں رکھنا۔", "شریکِ حیات سے جھوٹ بول کر باہر ناجائز تعلقات قائم کرنا۔", "ازدواجی وفاداری کے بجائے گھر کی عزت اور امانت کو داؤ پر لگانا۔"],
+        "en": ["Maintaining secret romantic chats or meetings with non-mahrams while married.", "Deceiving one's spouse to carry on hidden emotional or physical affairs.", "Betraying marital loyalty and endangering the family's peace and dignity."],
+        "ar": ["إقامة محادثات غرامية سرية مع أجانب أثناء الزواج.", "الكذب على الزوج أو الزوجة لإخفاء علاقة محرمة.", "تضييع الأمانة والوفاء الزوجي."],
+        "hi": ["विवाहित होते हुए ग़ैर-महरम से गुप्त प्रेम-संवाद या मुलाक़ातें करना।", "जीवनसाथी से झूठ बोलकर बाहर अनुचित संबंध रखना।", "वैवाहिक वफ़ादारी और घर की गरिमा को ठेस पहुँचाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ نکاح کو قرآن نے 'میثاقِ غلیظ' (مضبوط عہد) کہا ہے؛ اس میں خیانت دلوں کو توڑتی ہے، بچوں کا مستقبل متاثر کرتی ہے اور زنا کا دروازہ کھولتی ہے۔",
+        "en": "Because the Quran calls marriage a solemn covenant; betrayal shatters trust, traumatizes children, and leads toward adultery.",
+        "ar": "لأن الزواج ميثاق غليظ، وخيانته تدمّر الأسرة وتؤذي الأولاد وتجرّ إلى الفاحشة.",
+        "hi": "क्योंकि विवाह एक पवित्र अनुबंध है; इसमें विश्वासघात परिवार को तोड़ता है और बच्चों के भविष्य को प्रभावित करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:34، 66:10) اور صحیح مسلم (1437)؛ شادی شدہ شخص کی جانب سے ناجائز تعلقات اور ازدواجی خیانت کبیرہ گناہ (اور زنا تک پہنچے تو سنگین ترین کبیرہ) ہے۔",
+        "en": "Classified as a major sin based on Quran (4:34, 66:10) and Muslim (1437), and among the gravest sins if it reaches adultery.",
+        "ar": "من كبائر الذنوب لجمعه بين نقض الميثاق والخيانة ومقدمات الفاحشة.",
+        "hi": "क़ुरआन (4:34, 66:10) और सहीह मुस्लिम (1437) के आधार पर यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 34, "endAyah": 34, "contextNote": { "ur": "غیب میں اللہ کی حفاظت کے ساتھ ازدواجی امانت کی حفاظت نیک لوگوں کی صفت ہے۔", "en": "Guarding in the unseen what Allah has commanded to guard is the mark of righteousness.", "ar": "حافظات للغيب بما حفظ الله.", "hi": "अनुपस्थिति में अल्लाह की निगरानी में अमानत की रक्षा करना नेक लोगों की पहचान है।" } },
+        { "surahNumber": 66, "startAyah": 10, "endAyah": 10, "contextNote": { "ur": "ازدواجی وفاداری اور عہد میں خیانت کی سنگینی کا بیان۔", "en": "Warning illustrating the gravity of betraying trust within marriage.", "ar": "بيان خطورة الخيانة داخل رابطة الزوجية.", "hi": "वैवाहिक संबंध में विश्वासघात की गंभीरता का उदाहरण।" } }
+      ],
+      "hadithIds": ["muslim_1437"],
+      "worldlyConsequences": {
+        "ur": "گھر کی بربادی، طلاق، ذہنی اذیت اور اولاد کے اعتماد کا ٹوٹنا۔",
+        "en": "Divorce, severe emotional devastation, and broken trust for children and extended families.",
+        "ar": "انهيار الأسرة والطلاق وأذى الأولاد والندم الشديد.",
+        "hi": "परिवार का टूटना, तलाक़, मानसिक पीड़ा और बच्चों के विश्वास की हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "امانت شکنی اور میثاقِ نکاح کی خیانت پر قیامت کے دن سخت حساب اور رسوائی کی وعید ہے۔",
+        "en": "Severe accountability before Allah for breaking a sacred trust and harming one's spouse.",
+        "ar": "حساب شديد يوم القيامة على خيانة الميثاق والغدر.",
+        "hi": "पवित्र अनुबंध तोड़ने और विश्वासघात पर आख़िरत में कठोर जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندانی نظام کی بنیاد ہل جاتی ہے اور معاشرے میں بے وفائی و بدگمانی بڑھتی ہے۔",
+        "en": "Undermines the stability of the family unit and spreads cynicism about marriage.",
+        "ar": "يُزعزع استقرار الأسرة وينشر الشك وعدم الأمان في المجتمع.",
+        "hi": "परिवार व्यवस्था की नींव हिलती है और समाज में अविश्वास बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["میاں بیوی آپس میں محبت، وقت اور کھلی گفتگو کو مضبوط رکھیں۔", "نامحرموں سے نجی اور غیر ضروری رابطوں کا دروازہ مکمل بند رکھیں۔", "اللہ کے خوف اور ازدواجی وفاداری کو ہر لمحہ مقدم رکھیں۔"],
+        "en": ["Nurture affection, honest communication, and quality time within marriage.", "Keep firm boundaries against private or emotional chats with non-mahrams.", "Guard loyalty out of reverence for Allah whether alone or together."],
+        "ar": ["تقوية المودة والحوار بين الزوجين.", "إغلاق أبواب التواصل الخاص مع الأجانب.", "مراقبة الله في السر والعلن."],
+        "hi": ["पति-पत्नी आपसी प्रेम और संवाद मज़बूत रखें।", "ग़ैर-महरम से अनावश्यक निजी संपर्क पूरी तरह बंद रखें।", "अल्लाह की निगरानी और वफ़ादारी को सर्वोपरि रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً ہر ناجائز تعلق اور رابطہ ہمیشہ کے لیے منقطع کریں۔", "اللہ تعالیٰ سے سچی ندامت اور توبہ کریں۔", "شریکِ حیات کے ساتھ اخلاص، وفاداری اور حسنِ سلوک کی تجدید کریں (اور پوشیدہ گناہ کی پردہ پوشی و حکمت کے بارے میں مستند عالم سے مشورہ کریں)۔"],
+        "en": ["Cut off the illicit relationship completely and permanently right away.", "Repent sincerely to Allah with deep remorse.", "Renew complete loyalty and care toward your spouse, seeking wise scholarly guidance on whether disclosure helps or harms."],
+        "ar": ["قطع العلاقة المحرمة نهائياً فوراً.", "التوبة النصوح الصادقة.", "توطيد الوفاء وحسن العشرة والستر عند عدم وجود ضرر مستمر."],
+        "hi": ["तुरंत अनुचित संबंध सदा के लिए समाप्त करें, सच्ची तौबा करें और जीवनसाथी के प्रति पूर्ण निष्ठा व सद्व्यवहार अपनाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "فوری ترک، شریکِ حیات کے حقوق کی مکمل ادائیگی، اور اگر کوئی مالی حق ضائع کیا ہو تو اس کی واپسی لازم ہے۔",
+        "en": "Immediately stop the betrayal, fulfill all spousal rights faithfully, and restore any financial or property right violated.",
+        "ar": "القطع الفوري وأداء حقوق الزوجية كاملة ورد أي مال أُخذ بغير حق.",
+        "hi": "तुरंत विश्वासघात रोकें, जीवनसाथी के सभी अधिकार अदा करें और कोई आर्थिक नुक़सान किया हो तो भरपाई करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "مفسرین (جیسے ابن کثیرؒ) نے بالاتفاق واضح کیا ہے کہ سورہ تحریم (66:10) میں حضرت نوحؑ اور حضرت لوطؑ کی بیویوں کی خیانت کفر اور قوم کو خفیہ اطلاع دینے کی تھی، کسی نبی کی بیوی نے کبھی بدکاری نہیں کی۔",
+        "en": "Quran commentators unanimously clarify that the betrayal of the wives of Nuh and Lut in 66:10 was disbelief and leaking information—no prophet's wife ever committed sexual immorality.",
+        "ar": "أجمع المفسرون أن خيانة امرأتي نوح ولوط في (66:10) كانت في الدين وإفشاء الأسرار لا في العرض.",
+        "hi": "मुफ़स्सिरों की सर्वसम्मति है कि आयत 66:10 में विश्वासघात धर्म व राज़ से संबंधित था, चरित्र से नहीं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:34", "url": "https://quran.com/4/34" },
+        { "title": "Quran 66:10", "url": "https://quran.com/66/10" },
+        { "title": "Sahih Muslim 1437", "url": "https://sunnah.com/muslim:1437" }
+      ],
+      "relatedSinIds": ["zina_adultery", "approaches_to_zina_khalwah", "revealing_marital_intimacy"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "revealing_marital_intimacy",
+      "arabicName": "إفشاء أسرار الفراش والعلاقة الزوجية",
+      "urduName": "میاں بیوی کے نجی اور خلوت کے راز دوسروں کو بیان کرنا",
+      "englishName": "Disclosing Private Marital Intimacy Secrets",
+      "hindiName": "पति-पत्नी के निजी और एकांत के राज़ दूसरों को बताना",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "marital_ethics",
+      "subcategoryLabel": { "ur": "ازدواجی امانت اور خاندانی تقدس", "en": "Marital Fidelity & Ethics", "ar": "الأمانة الزوجية وحرمة الأسرة", "hi": "वैवाहिक निष्ठा और मर्यादा" },
+      "definition": {
+        "ur": "شوہر یا بیوی کا اپنے نجی ازدواجی تعلقات اور خلوت کی تفصیلات دوستوں، رشتہ داروں یا سوشل میڈیا پر بیان کرنا۔",
+        "en": "A husband or wife describing private bedroom matters or intimate marital details to friends, relatives, or online audiences.",
+        "ar": "تحدّث أحد الزوجين للناس بما يجري بينهما من أسرار الفراش والخصوصية الزوجية.",
+        "hi": "पति या पत्नी द्वारा अपने निजी वैवाहिक और एकांत के विवरण दोस्तों, रिश्तेदारों या सोशल मीडिया पर बताना।"
+      },
+      "explanation": {
+        "ur": "صحیح مسلم (1437) میں رسول اللہ ﷺ نے نہایت سخت الفاظ میں فرمایا کہ قیامت کے دن اللہ کے نزدیک مرتبے کے لحاظ سے بدترین شخص وہ ہوگا جو اپنی بیوی کے پاس جائے اور وہ اس کے پاس آئے، پھر وہ اس کا راز لوگوں میں پھیلا دے۔ یہ حکم شوہر اور بیوی دونوں کے لیے یکساں ہے۔",
+        "en": "In Sahih Muslim (1437), the Prophet ﷺ stated that among the worst people in rank before Allah on the Day of Resurrection is the spouse who shares intimate marital privacy and then spreads those secrets to others. This applies equally to both husbands and wives.",
+        "ar": "في صحيح مسلم (1437): إن من أشر الناس عند الله منزلة يوم القيامة الرجل يفضي إلى امرأته وتفضي إليه ثم ينشر سرها، والحكم شامل للزوجين.",
+        "hi": "सहीह मुस्लिम (1437) में नबी ﷺ ने अपने जीवनसाथी के निजी राज़ लोगों में फैलाने वाले को क़यामत के दिन सबसे बुरे दर्जे के लोगों में बताया है।"
+      },
+      "examples": {
+        "ur": ["دوستوں یا سہیلیوں کی محفل میں ازدواجی خلوت کی باتیں یا مذاق بیان کرنا۔", "شریکِ حیات کے جسمانی یا نجی عیوب لوگوں کے سامنے اچھالنا۔", "طلاق یا جھگڑے کے بعد نجی تصاویر یا نجی راز دوسروں کو دکھانا۔"],
+        "en": ["Boasting or joking with friends about private bedroom details.", "Exposing a spouse's intimate physical details or private vulnerabilities to others.", "Sharing private spousal secrets or media during a dispute or after divorce."],
+        "ar": ["التحدث في مجالس الأصدقاء بتفاصيل العلاقة الخاصة.", "ذكر عيوب الزوج أو الزوجة الخاصة للناس.", "كشف الأسرار الزوجية عند الخصومة أو الطلاق."],
+        "hi": ["दोस्तों या सहेलियों में निजी वैवाहिक विवरण सुनाना।", "जीवनसाथी की निजी कमियाँ लोगों को बताना।", "झगड़े या तलाक़ के बाद निजी राज़ या तस्वीरें उजागर करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ شدید بے حیائی، ازدواجی امانت میں بدترین خیانت اور شریکِ حیات کی عزت کی پامالی ہے۔",
+        "en": "Because it violates deep modesty, commits a severe betrayal of marital trust, and humiliates one's spouse.",
+        "ar": "لأنه ينافي الحياء والمروءة ويُعدّ خيانة عظيمة للأمانة الزوجية.",
+        "hi": "क्योंकि यह हया के विरुद्ध है, वैवाहिक विश्वासघात है और जीवनसाथी के सम्मान का अपमान है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح مسلم (1437) میں قیامت کے دن اللہ کے نزدیک 'بدترین لوگوں میں شمار' کی سخت وعید کی بنا پر کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin due to the severe warning in Sahih Muslim (1437) calling the offender among the worst in rank before Allah.",
+        "ar": "من الكبائر لورود الوعيد الشديد في صحيح مسلم (1437).",
+        "hi": "सहीह मुस्लिम (1437) की कठोर चेतावनी के आधार पर यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["muslim_1437"],
+      "worldlyConsequences": {
+        "ur": "میاں بیوی کے درمیان شدید بداعتمادی، شرمندگی، وقار کا خاتمہ اور طلاق کا خطرہ۔",
+        "en": "Shatters marital trust, causes deep humiliation, and frequently leads to divorce.",
+        "ar": "ذهاب الثقة والحياء بين الزوجين وتصدع الحياة الأسرية.",
+        "hi": "पति-पत्नी में गहरा अविश्वास, शर्मिंदगी और तलाक़ का ख़तरा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن اللہ کے نزدیک بدترین مقام کی نبوی وعید (مسلم 1437)۔",
+        "en": "Warning of holding one of the worst positions before Allah on the Day of Judgment (Muslim 1437).",
+        "ar": "الوعيد بأن يكون من أشر الناس منزلة عند الله يوم القيامة (مسلم 1437).",
+        "hi": "क़यामत के दिन अल्लाह के यहाँ सबसे बुरे दर्जे की चेतावनी (मुस्लिम 1437)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھروں کی حرمت ختم ہوتی ہے اور معاشرے میں بے حیائی و فحش گوئی پھیلتی ہے۔",
+        "en": "Destroys the sanctity of homes and spreads shamelessness in social conversations.",
+        "ar": "يهدم حرمة البيوت وينشر الفحش في المجالس.",
+        "hi": "घरों की मर्यादा समाप्त होती है और समाज में अभद्र चर्चा फैलती है।"
+      },
+      "preventionSteps": {
+        "ur": ["میاں بیوی کے نجی معاملات کو ہمیشہ ایک مقدس راز سمجھیں۔", "دوستوں کی ایسی محفلوں کو روکیں جہاں ازدواجی نجی باتیں کی جائیں۔", "شریکِ حیات کو ایک دوسرے کا 'لباس' (پردہ پوش) سمجھیں۔"],
+        "en": ["Treat marital privacy as a sacred, inviolable trust.", "Refuse to participate in locker-room or friend-group talk about intimacy.", "Honor the Quranic image of spouses being protective garments for one another."],
+        "ar": ["حفظ أسرار الزوجية كأمانة مقدسة.", "الامتناع عن مجالس التحدث في الخصوصيات.", "العمل بمبدأ الستر المتبادل بين الزوجين."],
+        "hi": ["वैवाहिक निजता को पवित्र अमानत मानें।", "ऐसी महफ़िलों से दूर रहें जहाँ निजी बातें की जाएँ।", "एक-दूसरे के सम्मान के रक्षक बनें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی توبہ کریں اور آئندہ مکمل رازداری کا عہد کریں۔", "جن لوگوں کو کوئی بات بتائی ہو انہیں آگے بیان کرنے سے سختی سے منع کریں، اور اگر شریکِ حیات کو علم ہو گیا ہو تو معافی مانگیں۔"],
+        "en": ["Repent sincerely to Allah and vow strict discretion going forward.", "Ask anyone you told never to repeat it, and apologize sincerely if your spouse knows."],
+        "ar": ["التوبة النصوح والالتزام بالكتمان.", "توصية من سمع بالكتمان والاعتذار للزوج إن علم."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, जिन्हें बताया उन्हें आगे न कहने की ताकीद करें और जीवनसाथी से क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "آئندہ مکمل پردہ پوشی، کسی نجی پیغام یا تصویر کو فوری حذف کرنا، اور شریکِ حیات کی عزت بحال کرنا۔",
+        "en": "Delete any improperly shared texts/media immediately, guard privacy strictly, and seek your spouse's forgiveness if hurt.",
+        "ar": "حذف أي محتوى خاص نُشر والاستحلال من الزوج إن بلغه الأمر.",
+        "hi": "यदि कोई निजी सामग्री साझा की गई हो तो तुरंत हटाएँ और जीवनसाथी का सम्मान बहाल करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "مستند طبیب سے علاج، مفتی سے شرعی مسئلہ پوچھنا، یا عدالت میں ضروری قانونی حق بیان کرنا صرف ضرورت کی حد تک اور شائستہ الفاظ میں مستثنیٰ ہے۔",
+        "en": "Speaking discreetly and strictly as needed to a qualified physician for medical care, a scholar for a religious ruling, or a judge in a legal dispute is permitted by necessity.",
+        "ar": "يُستثنى بقدر الحاجة وبألفاظ مهذبة: الاستفتاء الشرعي، والعلاج الطبي، والتقاضي عند الضرورة.",
+        "hi": "इलाज के लिए डॉक्टर, मसले के लिए आलिम या न्याय के लिए अदालत में सीमित व शालीन जानकारी देना अपवाद है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih Muslim 1437", "url": "https://sunnah.com/muslim:1437" }
+      ],
+      "relatedSinIds": ["revealing_secrets", "betrayal_marital_trust", "violating_wifes_rights"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "same_sex_prohibited_acts",
+      "arabicName": "عمل قوم لوط (الفاحشة الشاذة)",
+      "urduName": "ہم جنس پرستی کے حرام افعال (عملِ قومِ لوط)",
+      "englishName": "Prohibited Same-Sex Sexual Acts",
+      "hindiName": "समलैंगिक हराम कृत्य (क़ौम-ए-लूत का अमल)",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "major_moral_prohibitions",
+      "subcategoryLabel": { "ur": "قطعی اخلاقی و جنسی محرمات", "en": "Definitive Moral Prohibitions", "ar": "المحرمات الأخلاقية القطعية", "hi": "निश्चित नैतिक निषेध" },
+      "definition": {
+        "ur": "فطرتِ انسانی اور نکاحِ شرعی کے خلاف ہم جنس افراد کے مابین ناجائز جنسی عمل کا ارتکاب۔",
+        "en": "Engaging in same-sex sexual intercourse, which is explicitly prohibited in Islamic jurisprudence outside lawful marriage between a man and a woman.",
+        "ar": "ارتكاب الفاحشة الجنسية بين أفراد من الجنس الواحد مخالفةً للفطرة والشرع.",
+        "hi": "इस्लामी शरीअत और मानव प्रकृति के विरुद्ध समान लिंग के व्यक्तियों के बीच अवैध यौन कृत्य करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاعراف 7:80-81، الشعراء 26:165-166) میں قومِ لوط کے اس عمل کو صریح فاحشہ اور حد سے تجاوز قرار دیا گیا ہے، اور تمام اسلامی فقہی مکاتبِ فکر اس عمل کی قطعی حرمت پر متفق ہیں۔ اہم شرعی و اخلاقی وضاحت: (1) غیر اختیاری قلبی میلان یا آزمائش (جس پر عمل نہ کیا جائے) گناہ نہیں بلکہ صبر پر اجر ہے؛ گناہ حرام عمل کے ارتکاب پر ہے۔ (2) کسی فرد کو قانون ہاتھ میں لے کر سزا، تشدد یا تضحیک کرنے کی ہرگز اجازت نہیں؛ قانونی معاملات صرف مجاز عدالت کا دائرہ ہیں۔",
+        "en": "The Quran (7:80-81, 26:165-166) explicitly condemns the sexual acts of the people of Lut as an immorality and transgression, and all classical Islamic schools unanimously agree on the prohibition of the act. Two vital points of Islamic ethics: (1) Unchosen internal feelings or struggles that are NOT acted upon carry no sin, and exercising patience is rewarded; sin pertains to committing the prohibited act. (2) Vigilantism, violence, or bullying against any individual is strictly prohibited; legal matters belong solely to legitimate judicial authorities.",
+        "ar": "حرّم القرآن عمل قوم لوط ووصفه بالفاحشة والعدوان (7:80-81، 26:165-166) بإجماع المذاهب الإسلامية. مع التنبيه أن الميل غير المقصود دون فعل لا إثم فيه ويؤجر صاحبه على المجاهدة، ولا يجوز للأفراد الاعتداء أو تطبيق العقوبات بأنفسهم.",
+        "hi": "क़ुरआन (7:80-81, 26:165-166) में इस कृत्य की स्पष्ट मनाही है। महत्वपूर्ण स्पष्टीकरण: अनैच्छिक आंतरिक भावना पर अमल न करने से कोई गुनाह नहीं होता, और किसी भी व्यक्ति के साथ निजी हिंसा या अपमान पूर्णतः वर्जित है।"
+      },
+      "examples": {
+        "ur": ["ہم جنس افراد کے مابین ناجائز جسمانی تعلق قائم کرنا۔", "اس حرام عمل کی ترویج یا فحش دعوت دینا۔", "کم عمر بچوں یا کمزور افراد کا استحصال کرنا (جو مزید دوہرا سنگین جرم ہے)۔"],
+        "en": ["Engaging in prohibited same-sex sexual relations.", "Promoting or facilitating unlawful sexual conduct.", "Exploiting minors or vulnerable persons (which compounds immorality with severe abuse)."],
+        "ar": ["ممارسة الفاحشة بين أفراد من جنس واحد.", "ترويج الفاحشة والدعوة إليها.", "استغلال الصغار والضعفاء وهو جريمة مضاعفة."],
+        "hi": ["समान लिंग के बीच हराम यौन संबंध बनाना।", "अनैतिकता का प्रचार या प्रोत्साहन करना।", "बच्चों या कमज़ोरों का शोषण करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ اللہ کے مقرر کردہ فطری نظامِ نکاح و نسل کی خلاف ورزی، صریح قرآنی ممانعت اور شدید اخلاقی و جسمانی نقصانات کا باعث ہے۔",
+        "en": "Because it violates Allah's design for lawful marriage and family lineage, contradicts clear Quranic revelation, and causes moral and health harms.",
+        "ar": "لمخالفته الفطرة والشرع القطعي ونظام الأسرة والنسل.",
+        "hi": "क्योंकि यह स्पष्ट क़ुरआनी आदेश और विवाह व परिवार की प्राकृतिक व्यवस्था के विरुद्ध है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (7:80-81، 26:165-166) اور امت کے اجماع سے یہ عمل کبیرہ گناہوں میں شامل ہے؛ واضح رہے کہ اس باب میں سزا کی تفصیل میں فقہاء کے مابین اجتہادی اختلاف ہے اور نفاذ صرف مجاز شرعی عدالت کا اختیار ہے۔",
+        "en": "Unanimously classified as a major sin by Quran (7:80-81, 26:165-166) and scholarly consensus. Jurists differ on specific judicial penalties, which are strictly restricted to legitimate courts.",
+        "ar": "من الكبائر بالإجماع بنص القرآن (7:80-81، 26:165-166)، وتطبيق أي عقوبة محصور في القضاء الشرعي المختص فقط.",
+        "hi": "क़ुरआन (7:80-81, 26:165-166) और सर्वसम्मति से यह बड़ा गुनाह है; क़ानूनी प्रक्रिया केवल वैध अदालत का विषय है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 7, "startAyah": 80, "endAyah": 81, "contextNote": { "ur": "حضرت لوطؑ کی اپنی قوم کو فاحشہ اور حد سے بڑھنے پر تنبیہ۔", "en": "Prophet Lut's warning to his people against committing immorality and transgressing.", "ar": "أتأتون الفاحشة ما سبقكم بها من أحد من العالمين.", "hi": "हज़रत लूत (अ.) की अपनी क़ौम को अनैतिकता और सीमा लाँघने पर चेतावनी।" } },
+        { "surahNumber": 26, "startAyah": 165, "endAyah": 166, "contextNote": { "ur": "اللہ کے بنائے ہوئے فطری ازواج کو چھوڑ کر حد سے تجاوز کرنے کی مذمت۔", "en": "Condemnation of abandoning lawful spouses and transgressing divine bounds.", "ar": "بل أنتم قوم عادون.", "hi": "वैध जीवनसाथी छोड़कर सीमा लाँघने की निंदा।" } }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "روحانی بے سکونی، سنگین متعدی بیماریوں کا خطرہ اور خاندانی نظام کی کمزوری۔",
+        "en": "Spiritual distress, heightened health risks, and weakening of traditional family structures.",
+        "ar": "مخاطر صحية واضطراب نفسي وروحي وتفكك أسري.",
+        "hi": "आध्यात्मिक अशांति, स्वास्थ्य जोखिम और पारिवारिक व्यवस्था की कमज़ोरी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "توبہ کے بغیر اس کبیرہ گناہ پر اصرار اللہ کی سخت ناراضی اور عذاب کی وعید رکھتا ہے؛ تاہم موت سے پہلے سچی توبہ قبول ہوتی ہے (39:53)۔",
+        "en": "Persisting in this major sin without repentance carries severe warning before Allah, though sincere repentance before death is always open (39:53).",
+        "ar": "الوعيد الشديد لمن أصرّ عليه دون توبة، وباب التوبة مفتوح لكل تائب صادق (39:53).",
+        "hi": "बिना तौबा इस पर अड़े रहने पर कठोर चेतावनी है, जबकि जीवन में सच्ची तौबा का दरवाज़ा हमेशा खुला है (39:53)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "نسلِ انسانی کے فطری تسلسل اور خاندانی استحکام پر گہرا منفی اثر پڑتا ہے۔",
+        "en": "Disrupts the natural continuity of family lineage and moral norms.",
+        "ar": "يُخلّ بالفطرة وبناء الأسرة واستمرار النسل.",
+        "hi": "पारिवारिक स्थिरता और सामाजिक नैतिक मूल्यों पर नकारात्मक प्रभाव पड़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["بدنگاہی، فحش مواد اور غلط صحبت سے مکمل دوری اختیار کریں۔", "اگر کسی کو غیر اختیاری آزمائش درپیش ہو تو صبر، دعا، روزے اور بااعتماد علمی و نفسیاتی رہنمائی سے مدد لیں۔", "حیا، نماز اور نیک ماحول کو مضبوط کریں۔"],
+        "en": ["Avoid explicit media, immodest spaces, and harmful influences.", "Anyone experiencing unchosen struggles should seek patience, prayer, fasting, and compassionate, confidential guidance.", "Strengthen Salah, modesty, and righteous companionship."],
+        "ar": ["الابتعاد عن المثيرات المحرمة ورفقة السوء.", "المجاهدة والصبر والدعاء وطلب المشورة الأمينة عند الابتلاء بالميل.", "المحافظة على الصلاة والحياء."],
+        "hi": ["अश्लील सामग्री और बुरी संगत से दूर रहें।", "यदि किसी को आंतरिक संघर्ष हो तो धैर्य, दुआ और विश्वसनीय मार्गदर्शन लें।", "नमाज़ और हया मज़बूत करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً حرام عمل ترک کریں اور اللہ کی وسیع رحمت (39:53) سے امید رکھتے ہوئے سچی توبہ کریں۔", "گناہ کے ماحول اور رابطوں کو بدل دیں اور اپنے گناہ پر پردہ رکھیں۔"],
+        "en": ["Stop the act immediately and turn to Allah's vast mercy (39:53) in sincere repentance.", "Change environments and triggers, and keep past repented sins private between you and Allah."],
+        "ar": ["الإقلاع الفوري والتوبة النصوح مع حسن الظن برحمة الله (39:53).", "تغيير البيئة والستر على النفس."],
+        "hi": ["तुरंत यह कृत्य छोड़ें, अल्लाह की असीम रहमत (39:53) की उम्मीद के साथ सच्ची तौबा करें और माहौल बदलें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر باہمی رضامندی سے ہوا ہو تو خالص توبہ و ترک کافی ہے؛ اگر کسی پر جبر یا کسی کم عمر کا استحصال ہوا ہو تو یہ سنگین حق العباد و قانونی جرم ہے جس کا عدالتی انصاف لازم ہے۔",
+        "en": "If consensual, sincere repentance and cessation suffice; if coercion or abuse of a minor occurred, full legal accountability and restitution apply.",
+        "ar": "إن لم يقع إكراه كفت التوبة والترك، أما الإكراه أو استغلال القُصّر فجريمة عدوان تستوجب المساءلة القضائية.",
+        "hi": "यदि किसी पर ज़बरदस्ती या किसी नाबालिग का शोषण हुआ हो तो पूर्ण क़ानूनी जवाबदेही आवश्यक है; अन्यथा सच्ची तौबा और पूर्ण त्याग पर्याप्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اس باب میں بخاری و مسلم کی الگ مستقیم روایت کے بجائے قطعی قرآنی آیات (7:80-81، 26:165-166) پر اعتماد کیا گیا ہے۔ کسی بھی گناہگار پر تکفیر یا تشدد جائز نہیں، بلکہ حکمت سے دعوتِ توبہ دینا اسلامی اصول ہے۔",
+        "en": "This entry relies directly on decisive Quranic texts (7:80-81, 26:165-166). Passing Takfir or committing violence against individuals is strictly forbidden; Islam calls to repentance with wisdom.",
+        "ar": "اعتُمد هنا على النصوص القرآنية القطعية (7:80-81، 26:165-166). ولا يجوز تكفير مرتكب المعصية أو الاعتداء عليه، بل النصح بالحكمة.",
+        "hi": "यहाँ सीधे क़ुरआन की आयतों (7:80-81, 26:165-166) को आधार बनाया गया है। किसी पर तकफ़ीर या हिंसा करना वर्जित है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 7:80-81", "url": "https://quran.com/7/80-81" },
+        { "title": "Quran 26:165-166", "url": "https://quran.com/26/165-166" }
+      ],
+      "relatedSinIds": ["zina_adultery", "sexual_exploitation_coercion", "imitating_opposite_gender"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": false, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "unlawful_marital_intercourse_periods",
+      "arabicName": "الوطء في الحيض والنفاس أو غير الموضع المشروع",
+      "urduName": "حیض و نفاس کی حالت میں یا غیر فطری راستے سے ازدواجی تعلق",
+      "englishName": "Prohibited Marital Intimacy (During Menstruation or Unnatural Means)",
+      "hindiName": "मासिक धर्म (हैज़) या अप्राकृतिक तरीके से वैवाहिक संबंध",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "marital_ethics",
+      "subcategoryLabel": { "ur": "ازدواجی امانت اور خاندانی تقدس", "en": "Marital Fidelity & Ethics", "ar": "الأمانة الزوجية وحرمة الأسرة", "hi": "वैवाहिक निष्ठा और मर्यादा" },
+      "definition": {
+        "ur": "بیوی کے حیض (ماہواری) یا نفاس کے ایام میں، یا فطری شرعی طریقے سے ہٹ کر ناجائز طریقے سے ہمبستری کرنا۔",
+        "en": "Engaging in marital intercourse during menstruation (Hayd) or postpartum bleeding (Nifas), or through unnatural means outside what the Quran permits.",
+        "ar": "إتيان الزوجة في زمن الحيض أو النفاس أو في غير الموضع الذي أمر الله به.",
+        "hi": "पत्नी के मासिक धर्म (हैज़), निफ़ास की अवस्था में या क़ुरआन द्वारा अनुमत प्राकृतिक मार्ग से हटकर संबंध बनाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:222-223) میں حیض کو اذیت قرار دے کر ان ایام میں ہمبستری سے دور رہنے اور پاکی (غسل) کے بعد صرف اللہ کے مقرر کردہ فطری راستے سے قریب آنے کا حکم دیا گیا ہے۔ صحیح مسلم (302) میں واضح فرمایا گیا کہ حیض کے دوران صرف ہمبستری ممنوع ہے، باقی محبت، ساتھ کھانا پینا اور عام قربت بالکل جائز ہے تاکہ خواتین کو عزت اور راحت ملے۔",
+        "en": "The Quran (2:222-223) describes menstruation as a state of physical hardship/harm and commands abstaining from intercourse until purification, approaching only in the natural manner Allah ordained. Sahih Muslim (302) clarifies that only intercourse is prohibited—normal affection, sharing meals, and companionship remain completely lawful and honoring to the wife.",
+        "ar": "أمر القرآن باعتزال النساء في المحيض حتى يطهرن وإتيانهن من حيث أمر الله (2:222-223)، وبيّن مسلم (302) أن الممنوع هو الجماع فقط مع جواز سائر المخالطة والمودة إكراماً للمرأة.",
+        "hi": "क़ुरआन (2:222-223) में मासिक धर्म के दौरान सहवास से रुकने और शुद्ध होने के बाद ही प्राकृतिक तरीके से क़रीब आने का आदेश है। मुस्लिम (302) स्पष्ट करता है कि केवल सहवास मना है, सामान्य स्नेह व साथ रहना पूर्णतः जायज़ है।"
+      },
+      "examples": {
+        "ur": ["ماہواری یا نفاس کے خون بند ہونے اور غسل سے پہلے ہمبستری کرنا۔", "بیوی کی تکلیف و ممانعت کے باوجود حیض میں زبردستی کرنا۔", "اللہ کے مقرر کردہ فطری راستے کو چھوڑ کر غیر فطری عمل کا ارتکاب۔"],
+        "en": ["Having intercourse before menstruation/postpartum bleeding ends and purification occurs.", "Pressuring a wife during her period despite pain and clear prohibition.", "Engaging in unnatural intercourse contrary to Quran 2:223."],
+        "ar": ["الجماع قبل انقطاع دم الحيض أو النفاس والطهر.", "إكراه الزوجة أثناء الحيض.", "مخالفة الفطرة بإتيان غير الموضع المشروع."],
+        "hi": ["मासिक धर्म समाप्त होने और पाकी से पहले सहवास करना।", "कष्ट के बावजूद पत्नी पर दबाव डालना।", "क़ुरआन 2:223 के विरुद्ध अप्राकृतिक तरीका अपनाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ صریح قرآنی ممانعت کی خلاف ورزی، بیوی کے لیے جسمانی و طبی اذیت اور فطرت و طہارت کے منافی ہے۔",
+        "en": "Because it violates a clear Quranic command, causes physical harm and discomfort to the wife, and goes against purity and human nature.",
+        "ar": "لمخالفة النص القرآني الصريح ولما فيه من أذى طبي وجسدي ومخالفة للفطرة والطهارة.",
+        "hi": "क्योंकि यह स्पष्ट क़ुरआनी आदेश के विरुद्ध है, पत्नी के लिए शारीरिक कष्ट व अस्वच्छता का कारण बनता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:222-223) اور صحیح مسلم (302)؛ جان بوجھ کر حیض میں یا غیر فطری طریقے سے عمل کرنا جمہور علماء کے نزدیک کبیرہ گناہ ہے۔",
+        "en": "Based on Quran (2:222-223) and Sahih Muslim (302); knowingly committing intercourse during menstruation or via unnatural means is classified as a major sin by the majority of scholars.",
+        "ar": "محرّم قطعاً بالقرآن (2:222-223) ومسلم (302)، ويعدّه الجمهور من الكبائر مع العلم والعمد.",
+        "hi": "क़ुरआन (2:222-223) और सहीह मुस्लिम (302) के अनुसार जानबूझकर ऐसा करना बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 222, "endAyah": 223, "contextNote": { "ur": "حیض کی حالت میں ہمبستری سے دور رہو یہاں تک کہ پاک ہو جائیں، پھر اللہ کے مقرر کردہ راستے سے آؤ۔", "en": "Keep away from wives in menstruation until they are pure, then come to them from where Allah has ordained.", "ar": "فاعتزلوا النساء في المحيض ولا تقربوهن حتى يطهرن فإذا تطهرن فأتوهن من حيث أمركم الله.", "hi": "मासिक धर्म में सहवास से दूर रहो जब तक वे पाक न हो जाएँ, फिर अल्लाह के बताए मार्ग से आओ।" } }
+      ],
+      "hadithIds": ["muslim_302"],
+      "worldlyConsequences": {
+        "ur": "طبی انفیکشن اور تکلیف، ازدواجی احترام میں کمی اور روحانی ناپاکی کا احساس۔",
+        "en": "Medical infections and pain, erosion of marital respect, and spiritual guilt.",
+        "ar": "أضرار صحية والتهابات ونفور زوجي.",
+        "hi": "स्वास्थ्य संक्रमण, दर्द और वैवाहिक सम्मान में कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "واضح قرآنی حد توڑنے پر گناہ اور اللہ کی ناراضی کا خطرہ۔",
+        "en": "Crossing an explicit boundary set by Allah in the Quran brings serious accountability.",
+        "ar": "الإثم العظيم بمخالفة حدّ الله الصريح في القرآن.",
+        "hi": "स्पष्ट क़ुरआनी सीमा तोड़ने पर अल्लाह की नाराज़गी का ख़तरा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "ازدواجی زندگی میں رحمت و مودت کے بجائے تکلیف اور بے احترامی پیدا ہوتی ہے۔",
+        "en": "Replaces marital mercy and care with discomfort and disrespect.",
+        "ar": "يُضعف المودة والرحمة والاحترام داخل الأسرة.",
+        "hi": "वैवाहिक जीवन में प्रेम और सम्मान के बजाय कष्ट पैदा होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["نکاح سے پہلے اور بعد میں طہارت و ازدواجی آداب کا مستند شرعی علم سیکھیں۔", "حیض کے ایام میں بیوی کی صحت، راحت اور جذباتی دل جوئی کا خاص خیال رکھیں۔", "صبر اور حیا کو ازدواجی زندگی کا اصول بنائیں۔"],
+        "en": ["Learn authentic Islamic rulings on marital purity and etiquette.", "Show extra care, patience, and kindness toward a wife during menstruation.", "Make mutual respect and obedience to Allah the foundation of intimacy."],
+        "ar": ["تعلم أحكام الطهارة والمعاشرة الشرعية.", "مراعاة صحة الزوجة ونفسيتها أثناء الحيض.", "الالتزام بالصبر وحدود الله."],
+        "hi": ["वैवाहिक पाकीज़गी और शिष्टाचार का सही धार्मिक ज्ञान सीखें।", "मासिक धर्म के दिनों में पत्नी के स्वास्थ्य और आराम का विशेष ध्यान रखें।", "संयम और पारस्परिक सम्मान अपनाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی ندامت کے ساتھ توبہ کریں اور آئندہ مکمل اجتناب کا عہد کریں۔", "فقہاء کی رائے کے مطابق احتیاطاً کچھ صدقہ (جیسے ایک یا آدھے دینار کی قیمت) دینا مستحب/احتیاطی کفارہ ہے، اور شریکِ حیات سے معذرت کریں۔"],
+        "en": ["Repent sincerely to Allah and resolve never to repeat it.", "Giving voluntary charity alongside repentance is recommended by many jurists (and required in Hanbali fiqh), along with apologizing if the spouse was pressured."],
+        "ar": ["التوبة النصوح والعزم على عدم العود.", "التصدق استحباباً أو وجوباً (عند الحنابلة) والاعتذار للزوجة إن أُكرهت."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, कुछ सदक़ा देना बेहतर है और यदि दबाव डाला गया हो तो जीवनसाथी से क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "سچی توبہ، مستحب/احتیاطی صدقہ، اور اگر شریکِ حیات کو مجبور کیا یا تکلیف دی ہو تو دل سے معافی مانگنا۔",
+        "en": "Sincere repentance, giving charity, and seeking the spouse's forgiveness if pressured or hurt.",
+        "ar": "التوبة الصادقة والصدقة والاستحلال من الزوجة إن أُوذيت.",
+        "hi": "सच्ची तौबा, सदक़ा और जीवनसाथी से क्षमा याचना।"
+      },
+      "scholarlyNotes": {
+        "ur": "حیض میں ہمبستری کے کفارے (دینار یا نصف دینار) کی روایت پر محدثین میں بحث ہے؛ حنابلہ اسے واجب جبکہ جمہور (حنفیہ، مالکیہ، شافعیہ) سچی توبہ کو لازم اور صدقے کو مستحب کہتے ہیں۔ نیز اس فعل سے نکاح نہیں ٹوٹتا۔",
+        "en": "Jurists agree this sin does NOT annul the marriage. Hanbalis require a monetary charity expiation, while Hanafi, Maliki, and Shafi'i schools require sincere repentance and recommend charity.",
+        "ar": "اتفق الفقهاء أن هذا الفعل لا يُبطل النكاح؛ وأوجب الحنابلة الكفارة ورأى الجمهور التوبة واستحباب الصدقة.",
+        "hi": "विद्वान एकमत हैं कि इससे निकाह नहीं टूटता; सच्ची तौबा अनिवार्य और सदक़ा देना अनुशंसित है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:222-223", "url": "https://quran.com/2/222-223" },
+        { "title": "Sahih Muslim 302", "url": "https://sunnah.com/muslim:302" }
+      ],
+      "relatedSinIds": ["violating_wifes_rights", "neglecting_purity_urine", "zina_adultery"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "pimping_facilitating_immorality",
+      "arabicName": "القوادة والإعانة على الفاحشة",
+      "urduName": "بدکاری کی دلالی، فحاشی کا کاروبار اور اس میں تعاون کرنا",
+      "englishName": "Facilitating Immorality, Pimping & Prostitution Earnings",
+      "hindiName": "अनैतिकता की दलाली और बेहयाई को बढ़ावा देना",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "major_moral_prohibitions",
+      "subcategoryLabel": { "ur": "قطعی اخلاقی و جنسی محرمات", "en": "Definitive Moral Prohibitions", "ar": "المحرمات الأخلاقية القطعية", "hi": "निश्चित नैतिक निषेध" },
+      "definition": {
+        "ur": "فحاشی اور زنا کے لیے جگہ، رابطہ، اشتہار یا سہولت فراہم کرنا، یا بدکاری کے ذریعے پیسے کمانا۔",
+        "en": "Arranging, housing, profiting from, or facilitating prostitution, illicit encounters, or commercial immorality.",
+        "ar": "التوسط في الفاحشة أو توفير المكان والوسائل لها أو التكسّب من البغاء.",
+        "hi": "वेश्यावृत्ति या अनैतिक कार्यों के लिए स्थान, संपर्क या सुविधा उपलब्ध कराना अथवा इससे कमाई करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (المائدہ 5:2) میں گناہ اور زیادتی کے کاموں میں تعاون سے قطعی ممانعت ہے اور (النور 24:33) میں دنیوی فائدے کے لیے بدکاری کرانے کو حرام قرار دیا گیا ہے۔ صحیح بخاری (2237) میں بدکاری کی اجرت (مہر البغی) کو صراحتاً حرام اور خبیث کمائی فرمایا گیا ہے۔",
+        "en": "The Quran forbids cooperating in sin and transgression (5:2) and condemns exploiting people for worldly gain through immorality (24:33). Sahih al-Bukhari (2237) explicitly prohibits all earnings derived from prostitution.",
+        "ar": "نهى القرآن عن التعاون على الإثم والعدوان (5:2) وعن ابتغاء عرض الحياة الدنيا بالبغاء (24:33)، وحرّم البخاري (2237) مهر البغي وكسب الفاحشة.",
+        "hi": "क़ुरआन (5:2, 24:33) में गुनाह में सहयोग और अनैतिकता से धन कमाने की कठोर मनाही है, और बुख़ारी (2237) में ऐसी कमाई को हराम बताया गया है।"
+      },
+      "examples": {
+        "ur": ["جانتے بوجھتے فحاشی کے اڈوں یا ناجائز تعلقات کے لیے مکان یا کمرہ کرائے پر دینا۔", "آن لائن یا آف لائن بدکاری کی دلالی اور تشہیر کر کے کمیشن لینا۔", "فحش ویب سائٹس یا استحصال پر مبنی کاروبار چلانا۔"],
+        "en": ["Knowingly renting rooms or properties to host prostitution or illicit acts.", "Acting as a broker or taking commission to arrange unlawful encounters.", "Operating explicit websites or businesses profiting from sexual exploitation."],
+        "ar": ["تأجير المساكن مع العلم باستعمالها في الفاحشة.", "الوساطة وأخذ العمولة في العلاقات المحرمة.", "إدارة منصات أو أعمال تروّج للفاحشة."],
+        "hi": ["जानबूझकर अनैतिक कार्यों के लिए मकान या कमरा किराए पर देना।", "दलाल बनकर कमीशन लेना।", "अश्लील वेबसाइट या शोषणकारी व्यवसाय चलाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ گناہِ کبیرہ کی اشاعت، انسانی وقار کی تجارت اور معاشرے کی اخلاقی جڑیں کاٹنے والا جرم ہے۔",
+        "en": "Because it commercializes human dignity, spreads major sin, and corrodes society's moral foundations.",
+        "ar": "لأنه إشاعة للكبائر ومتاجرة بكرامة الإنسان وإفساد للمجتمع.",
+        "hi": "क्योंकि यह मानव गरिमा का व्यापार करता है, बड़े गुनाह फैलाता है और समाज के नैतिक आधार को नष्ट करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (24:33، 5:2) اور صحیح بخاری (2237) کی رو سے یہ بالاتفاق سنگین کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin based on Quran (24:33, 5:2) and Sahih al-Bukhari (2237).",
+        "ar": "من أغلظ الكبائر بالإجماع (24:33، 5:2، البخاري 2237).",
+        "hi": "क़ुरआन (24:33, 5:2) और बुख़ारी (2237) के अनुसार यह सर्वसम्मति से बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 33, "endAyah": 33, "contextNote": { "ur": "دنیوی سامان کی خاطر بدکاری کروانے کی سخت ممانعت۔", "en": "Strict prohibition of pushing anyone into immorality seeking worldly gain.", "ar": "لتبتغوا عرض الحياة الدنيا.", "hi": "सांसारिक लाभ के लिए अनैतिकता कराने की कठोर मनाही।" } },
+        { "surahNumber": 5, "startAyah": 2, "endAyah": 2, "contextNote": { "ur": "گناہ اور زیادتی کے کاموں میں ہرگز تعاون نہ کرو۔", "en": "Do not cooperate in sin and aggression.", "ar": "ولا تعاونوا على الإثم والعدوان.", "hi": "गुनाह और ज़ुल्म के कामों में सहयोग न करो।" } }
+      ],
+      "hadithIds": ["bukhari_2237"],
+      "worldlyConsequences": {
+        "ur": "حرام کمائی سے برکت کا خاتمہ، سنگین فوجداری مقدمات اور معاشرتی ذلت۔",
+        "en": "Devoid of blessing, severe criminal prosecution, and lasting social shame.",
+        "ar": "محق البركة والعقوبات القانونية والعار في الدنيا.",
+        "hi": "कमाई से बरकत का उठना, गंभीर आपराधिक मुक़दमे और सामाजिक कलंक।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بدکاری پھیلانے اور اس کی کمائی کھانے پر سخت عذاب اور دعاؤں کی قبولیت سے محرومی کا خطرہ (مسلم 1015)۔",
+        "en": "Severe punishment for spreading immorality and consuming unlawful wealth, endangering acceptance of supplications (Muslim 1015).",
+        "ar": "الوعيد الشديد بنشر الفاحشة وأكل السحت ومنع إجابة الدعاء.",
+        "hi": "अनैतिकता फैलाने व हराम कमाई पर कठोर अज़ाब और दुआ क़बूल न होने का ख़तरा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "انسانی اسمگلنگ، خاندانی بربادی اور اخلاقی جرائم کا منظم نیٹ ورک پروان چڑھتا ہے۔",
+        "en": "Fuels human trafficking, organized crime, and destruction of families.",
+        "ar": "يغذّي شبكات الاتجار بالبشر والجريمة المنظمة وتدمير الأسر.",
+        "hi": "मानव तस्करी, संगठित अपराध और परिवारों का विनाश बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["مکان، دکان یا پلیٹ فارم کرائے پر دیتے وقت حلال استعمال کی شرط رکھیں۔", "صرف پاک اور حلال روزی کمائیں خواہ قلیل ہو۔", "فحاشی کے کسی بھی اشتہار یا کاروبار سے مکمل بائیکاٹ کریں۔"],
+        "en": ["Ensure properties, platforms, or services you rent out are used only for lawful purposes.", "Earn exclusively halal livelihood, however modest.", "Refuse any job, commission, or ad deal tied to immorality."],
+        "ar": ["اشتراط الاستخدام الحلال عند تأجير العقارات.", "الاقتصار على الكسب الحلال الطيب.", "رفض أي عمل أو دعاية تعين على الفاحشة."],
+        "hi": ["संपत्ति या सेवा किराए पर देते समय वैध उपयोग की शर्त रखें।", "केवल हलाल रोज़ी कमाएँ।", "अनैतिकता से जुड़े किसी भी व्यवसाय या प्रचार से दूर रहें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً یہ حرام سرگرمی اور کاروبار مکمل بند کریں۔", "اللہ سے سچی توبہ کریں اور اس ذرائع سے حاصل شدہ موجودہ حرام مال سے جان چھڑائیں (محتاجوں یا فلاحی کاموں میں بغیر ثواب کی نیت کے نکال دیں)۔", "حلال روزگار اختیار کریں۔"],
+        "en": ["Shut down the unlawful activity immediately and permanently.", "Repent sincerely to Allah and dispose of remaining illicit proceeds to charity/public benefit without expecting reward (purely to cleanse yourself).", "Transition to lawful earnings."],
+        "ar": ["إغلاق النشاط المحرم فوراً والتوبة النصوح.", "التخلص من الكسب الحرام الباقي بصرفه في مصالح الفقراء تخلصاً لا تقرباً.", "الانتقال إلى رزق حلال."],
+        "hi": ["तुरंत यह हराम कारोबार बंद कर सच्ची तौबा करें, बची हुई अवैध कमाई से छुटकारा पाएँ और हलाल रोज़गार अपनाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "کاروبار کا فوری خاتمہ، حرام کمائی سے تخلص، اور اگر کسی کا استحصال کیا ہو تو قانونی انصاف اور تلافی کی ادائیگی۔",
+        "en": "Immediate termination, disposing of unlawful earnings, and full legal restitution to anyone exploited.",
+        "ar": "ترك النشاط والتخلص من المال الحرام وتعويض من تعرض للاستغلال.",
+        "hi": "व्यवसाय बंद करना, अवैध कमाई छोड़ना और किसी भी शोषित व्यक्ति को क़ानूनी न्याय व भरपाई देना।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر مالکِ مکان نے کسی کو عام رہائش کے لیے مکان کرایہ پر دیا اور کرایہ دار نے اس کے علم کے بغیر اندر گناہ کیا تو مالک گناہگار نہیں، البتہ علم ہونے پر اسے روکنا اور کرایہ داری ختم کرنا لازم ہے۔",
+        "en": "A landlord who leases a home in good faith is not guilty of a tenant's hidden sins; however, upon learning of illicit commercial activity, they must refuse to facilitate it and end the lease lawfully.",
+        "ar": "لا يأثم المؤجر إذا لم يعلم بسوء استخدام المستأجر، لكن متى علم وجب عليه عدم الإقرار وإنهاء العقد نظامياً.",
+        "hi": "यदि मकान मालिक को किराएदार के ग़लत काम की जानकारी न हो तो वह दोषी नहीं; पर पता चलने पर उसे क़ानूनी रूप से रोकना अनिवार्य है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:33", "url": "https://quran.com/24/33" },
+        { "title": "Quran 5:2", "url": "https://quran.com/5/2" },
+        { "title": "Sahih al-Bukhari 2237", "url": "https://sunnah.com/bukhari:2237" }
+      ],
+      "relatedSinIds": ["sexual_exploitation_coercion", "spreading_indecency_fahisha", "unlawful_earnings_haram_income"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "imitating_opposite_gender",
+      "arabicName": "تشبّه الرجال بالنساء والنساء بالرجال",
+      "urduName": "مردوں کا عورتوں اور عورتوں کا مردوں کی مشابہت اختیار کرنا",
+      "englishName": "Deliberately Imitating the Opposite Gender",
+      "hindiName": "पुरुषों का स्त्रियों और स्त्रियों का पुरुषों की नक़ल करना",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "chastity_safeguards",
+      "subcategoryLabel": { "ur": "پاکدامنی کی حفاظت اور حدود", "en": "Safeguards of Chastity & Modesty", "ar": "صيانة العفة وسدّ ذرائع الفاحشة", "hi": "पवित्रता और मर्यादा की रक्षा" },
+      "definition": {
+        "ur": "جان بوجھ کر لباس، بناؤ سنگھار، چال ڈھال یا اندازِ گفتگو میں مخالف جنس کی مخصوص شناخت اور وضع قطع اختیار کرنا۔",
+        "en": "Intentionally adopting the distinctive clothing, adornments, mannerisms, or identity markers specific to the opposite gender.",
+        "ar": "تعمّد تقليد الجنس الآخر في لباسه الخاص أو زينته أو هيئته وحركاته.",
+        "hi": "जानबूझकर पहनावे, शृंगार, चाल-ढाल या व्यवहार में विपरीत लिंग की विशिष्ट पहचान अपनाना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (5885) میں حضرت ابنِ عباسؓ سے روایت ہے کہ رسول اللہ ﷺ نے عورتوں کی مشابہت اختیار کرنے والے مردوں اور مردوں کی مشابہت اختیار کرنے والی عورتوں پر لعنت فرمائی۔ اہم علمی وضاحت: یہ وعید 'جان بوجھ کر نقل (تکلّف)' کرنے پر ہے؛ جس کی آواز، چال یا طبی حالت پیدائشی طور پر ایسی ہو (بغیر بناوٹ کے) اس پر کوئی ملامت یا لعنت نہیں، بلکہ اس کے ساتھ احترام اور ہمدردی کا سلوک لازم ہے۔",
+        "en": "In Sahih al-Bukhari (5885), Ibn Abbas reported that the Prophet ﷺ cursed men who imitate women and women who imitate men. Crucial scholarly distinction: classical commentators (such as Ibn Hajar) clarify this applies strictly to deliberate, affected imitation—not to unchosen congenital traits, voice tone, or medical conditions, which deserve full dignity and compassion.",
+        "ar": "في صحيح البخاري (5885) لعن النبي ﷺ المتشبهين من الرجال بالنساء والمتشبهات من النساء بالرجال. وبيّن الشراح كابن حجر أن الذم خاص بالمتكلف المتعمد، لا من كانت خلقته الأصلية كذلك دون تصنّع.",
+        "hi": "सहीह बुख़ारी (5885) में जानबूझकर विपरीत लिंग की नक़ल करने से सख़्त मनाही है। विद्वान स्पष्ट करते हैं कि यह केवल जानबूझकर बनावटी नक़ल पर लागू है, जन्मजात या चिकित्सीय स्थिति पर नहीं।"
+      },
+      "examples": {
+        "ur": ["مردوں کا جان بوجھ کر زنانہ لباس، زیور یا بناؤ سنگھار پہن کر نمائش کرنا۔", "عورتوں کا مردانہ مخصوص لباس اور اندازِ گفتگو قصداً اپنانا۔", "سوشل میڈیا پر تفریح یا ویوز کے لیے مخالف جنس کا روپ دھار کر بے حیائی پھیلانا۔"],
+        "en": ["Men deliberately wearing distinctly women's attire, makeup, or jewelry.", "Women intentionally adopting distinctly masculine dress and mannerisms.", "Cross-dressing online or in performances for views or entertainment."],
+        "ar": ["لبس الرجال ثياب النساء وزينتهن الخاصة عمداً.", "تقمّص النساء هيئة الرجال ولباسهم الخاص.", "التشبه بالجنس الآخر في المقاطع الترفيهية طلباً للشهرة."],
+        "hi": ["पुरुषों द्वारा जानबूझकर स्त्रियों के विशेष वस्त्र या शृंगार पहनना।", "स्त्रियों द्वारा पुरुषों का विशिष्ट वेश और अंदाज़ अपनाना।", "मनोरंजन या व्यूज़ के लिए विपरीत लिंग का रूप धारण करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اللہ تعالیٰ نے مرد اور عورت دونوں کو الگ فطری حکمت اور وقار کے ساتھ پیدا فرمایا ہے؛ قصداً مشابہت فطرت کی تبدیلی اور حدیث میں لعنت کی وعید کا سبب ہے۔",
+        "en": "Because Allah created men and women with distinct wisdom and dignity; intentional imitation alters natural identity and incurs the warning in Sahih Hadith.",
+        "ar": "لأنه تغيير للفطرة التي فطر الله الناس عليها وورد فيه اللعن الصريح في البخاري (5885).",
+        "hi": "क्योंकि अल्लाह ने पुरुष और स्त्री को अलग प्राकृतिक भूमिका व गरिमा दी है और सहीह बुख़ारी (5885) में इस पर लानत की चेतावनी है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (5885) میں لعنت کی صریح وعید کی بنا پر علماء نے جان بوجھ کر مخالف جنس کی مشابہت کو کبیرہ گناہوں میں شمار کیا ہے۔",
+        "en": "Classified as a major sin by scholars due to the explicit curse (La'nah) in Sahih al-Bukhari (5885).",
+        "ar": "عدّه العلماء من الكبائر لورود اللعن فيه في صحيح البخاري (5885).",
+        "hi": "सहीह बुख़ारी (5885) में स्पष्ट लानत के कारण विद्वानों ने इसे कबीरा गुनाह माना है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_5885"],
+      "worldlyConsequences": {
+        "ur": "فطری شناخت میں الجھن، وقار کی کمی اور خاندانی و معاشرتی انتشار۔",
+        "en": "Identity confusion, loss of dignity, and tension within family and community.",
+        "ar": "اضطراب الهوية الفطرية وضعف المروءة والوقار.",
+        "hi": "प्राकृतिक पहचान में भ्रम, गरिमा की हानि और पारिवारिक तनाव।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیح بخاری (5885) میں اللہ کی رحمت سے دوری (لعنت) کی سخت وعید اگر توبہ نہ کی جائے۔",
+        "en": "Severe warning of divine curse (Bukhari 5885) if persisted in without repentance.",
+        "ar": "الوعيد باللعن في البخاري (5885) لمن تعمّد ذلك دون توبة.",
+        "hi": "बिना तौबा बुख़ारी (5885) में अल्लाह की रहमत से दूरी की चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بچوں کی فطری تربیت متاثر ہوتی ہے اور معاشرے میں حیا اور فطری حدود دھندلی پڑتی ہیں۔",
+        "en": "Blurs natural moral boundaries and confuses upbringing for younger generations.",
+        "ar": "يُشوش الفطرة السليمة ويؤثر على تربية الأجيال.",
+        "hi": "बच्चों की प्राकृतिक परवरिश और समाज की नैतिक सीमाएँ प्रभावित होती हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["اپنے عرف اور شریعت کے مطابق باوقار لباس اور انداز اختیار کریں۔", "بچوں کو شروع سے ان کی فطری شناخت کے مطابق باوقار تربیت دیں۔", "کسی بھی فطری یا طبی آزمائش والے شخص کا مذاق نہ اڑائیں بلکہ عزت و نرمی سے پیش آئیں۔"],
+        "en": ["Wear dignified attire appropriate to your gender within Islamic and cultural norms.", "Nurture healthy, respectful identity in children from a young age.", "Never mock or harass anyone; uphold dignity and kindness toward all people."],
+        "ar": ["الالتزام باللباس اللائق وفق الشرع والعرف المنضبط.", "التربية السليمة للأبناء على الفطرة.", "اجتناب السخرية أو إيذاء أي إنسان."],
+        "hi": ["शरीअत और शालीन संस्कृति के अनुसार अपने लिंग के उपयुक्त वस्त्र पहनें।", "बच्चों को स्वस्थ परवरिश दें।", "किसी का उपहास या उत्पीड़न कभी न करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["قصداً مشابہت ترک کر کے اللہ سے سچی توبہ کریں۔", "باوقار شرعی لباس اور فطری انداز اختیار کریں۔"],
+        "en": ["Abandon intentional imitation and repent sincerely to Allah.", "Adopt dignified attire and conduct aligned with Islamic guidance."],
+        "ar": ["ترك التشبه المقصود والتوبة النصوح.", "الالتزام باللباس والسلوك الموافق للفطرة."],
+        "hi": ["जानबूझकर की गई नक़ल छोड़कर सच्ची तौबा करें और शालीन वेशभूषा अपनाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کے حق سے متعلق ہے؛ فوری ترک اور سچی توبہ کافی ہے (اگر آن لائن ایسی ویڈیوز ڈالی ہوں تو حذف کر دیں)۔",
+        "en": "Sincere repentance and stopping suffice; delete any public content promoting such imitation.",
+        "ar": "التوبة الصادقة والترك، وحذف أي محتوى منشور يشجع على ذلك.",
+        "hi": "सच्ची तौबा और त्याग पर्याप्त है; यदि ऐसा कोई ऑनलाइन कंटेंट डाला हो तो हटा दें।"
+      },
+      "scholarlyNotes": {
+        "ur": "لباس کے معاملے میں ہر علاقے کے جائز عرف کا لحاظ ہوتا ہے؛ جو لباس کسی معاشرے میں مرد و عورت دونوں میں مشترک (اور ساتر) ہو وہ مشابہت میں شامل نہیں، ممانعت صرف مخالف جنس کی مخصوص وضع قطع اپنانے کی ہے۔",
+        "en": "Jurists note that clothing norms depend partly on lawful local custom (Urf); prohibition targets adopting attire or traits specifically distinctive to the opposite sex in one's society.",
+        "ar": "يرجع تحديد اختصاص اللباس في كل بلد للعرف المنضبط بالشرع؛ فالمحرّم هو ارتداء ما يختص بالجنس الآخر عرفاً.",
+        "hi": "पहनावे के मामले में स्थानीय शालीन परंपरा का भी ध्यान रखा जाता है; मनाही विपरीत लिंग की विशिष्ट वेशभूषा अपनाने की है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 5885", "url": "https://sunnah.com/bukhari:5885" }
+      ],
+      "relatedSinIds": ["tattooing_altering_creation", "immodest_display_tabarruj", "same_sex_prohibited_acts"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "proposing_over_others_proposal",
+      "arabicName": "الخطبة على خطبة أخيه المسلم",
+      "urduName": "کسی مسلمان کے طے شدہ رشتے (منگنی) پر اپنا پیغامِ نکاح بھیجنا",
+      "englishName": "Proposing Marriage Over Another's Accepted Proposal",
+      "hindiName": "किसी के तय रिश्ते (मँगनी) पर अपना विवाह प्रस्ताव भेजना",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "marital_ethics",
+      "subcategoryLabel": { "ur": "ازدواجی امانت اور خاندانی تقدس", "en": "Marital Fidelity & Ethics", "ar": "الأمانة الزوجية وحرمة الأسرة", "hi": "वैवाहिक निष्ठा और मर्यादा" },
+      "definition": {
+        "ur": "جب دو خاندانوں کے درمیان رشتہ (منگنی/پیغامِ نکاح) باہمی رضامندی سے طے پا چکا ہو تو جانتے بوجھتے درمیان میں اپنا رشتہ بھیج کر پہلے رشتے کو توڑوانا۔",
+        "en": "Knowingly sending a marriage proposal to someone whose proposal with another believer has already been accepted, before the first party withdraws or gives permission.",
+        "ar": "أن يخطب الرجل امرأة قد رُكن فيها لخاطب قبله ورُضي به، قبل أن يترك الأول أو يأذن له.",
+        "hi": "जब किसी का रिश्ता आपसी सहमति से तय हो चुका हो, तब जानबूझकर बीच में अपना प्रस्ताव भेजकर पहले रिश्ते को तुड़वाना।"
+      },
+      "explanation": {
+        "ur": "متفق علیہ حدیث (بخاری 5142، مسلم 1412) میں رسول اللہ ﷺ نے واضح منع فرمایا کہ کوئی شخص اپنے بھائی کے پیغامِ نکاح پر اپنا پیغام نہ بھیجے یہاں تک کہ پہلا شخص خود چھوڑ دے یا اسے اجازت دے دے۔ البتہ جب تک پہلے رشتے کا فیصلہ نہ ہوا ہو اور خاندان محض غور و مشورہ کر رہا ہو تو اس پر فقہاء نے تفصیلی رہنمائی بیان کی ہے۔",
+        "en": "In Sahih al-Bukhari (5142) and Sahih Muslim (1412), the Prophet ﷺ explicitly forbade proposing over a fellow Muslim's proposal until the first suitor withdraws or grants permission. This protects family dignity and prevents bitter rivalries.",
+        "ar": "في الصحيحين (البخاري 5142، مسلم 1412): ولا يخطب الرجل على خطبة أخيه حتى ينكح أو يترك. وذلك صيانة للمودة ومنعاً للشحناء بين الأسر.",
+        "hi": "सहीह बुख़ारी (5142) और मुस्लिम (1412) में किसी के तय रिश्ते पर अपना प्रस्ताव भेजने से स्पष्ट मना किया गया है जब तक पहला पक्ष ख़ुद न छोड़ दे या अनुमति न दे।"
+      },
+      "examples": {
+        "ur": ["کسی لڑکی کی منگنی طے ہونے کے بعد دولت یا اثرورسوخ دکھا کر اس کے گھر والوں کو پہلے رشتے سے توڑنا۔", "پہلے منگیتر کی غیبت کر کے رشتہ تڑوانا اور خود پیغام بھیجنا۔", "جانتے بوجھتے کسی کے طے شدہ رشتے میں مداخلت کرنا۔"],
+        "en": ["Using wealth or status to lure a family into breaking an already accepted engagement.", "Badmouthing the fiancé to sabotage an engagement and step in yourself.", "Knowingly interfering in an accepted betrothal without consent."],
+        "ar": ["إغراء أهل المخطوبة بالمال لفسخ الخطبة الأولى.", "تشويه سمعة الخاطب الأول لإفساد الخطبة.", "التدخل العمدي في خطبة متفق عليها."],
+        "hi": ["सगाई तय होने के बाद पैसे या प्रभाव से पहला रिश्ता तुड़वाकर अपना रिश्ता भेजना।", "पहले मँगेतर की बुराई करके रिश्ता तोड़वाना।", "जानबूझकर तय रिश्ते में दखल देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ مسلمان بھائی کے حق پر ڈاکہ، دلی اذیت، خاندانوں میں شدید دشمنی اور عہد شکنی کا سبب ہے۔",
+        "en": "Because it infringes on a fellow believer's right, causes deep hurt, and ignites bitter hostility between families.",
+        "ar": "لأنه اعتداء على حق المسلم وإيذاء له وإيقاع للعداوة بين الأسر.",
+        "hi": "क्योंकि यह दूसरे के अधिकार का हनन है, गहरा दुख पहुँचाता है और परिवारों में दुश्मनी पैदा करता है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (5142) اور صحیح مسلم (1412) کی صریح ممانعت سے یہ بالاتفاق حرام ہے (صغیرہ گناہ، اور جھوٹ/غیبت یا شدید ظلم شامل ہو تو مزید سنگین)۔",
+        "en": "Unanimously prohibited based on Sahih al-Bukhari (5142) and Sahih Muslim (1412); classified as a sin whose gravity increases if combined with slander or deceit.",
+        "ar": "محرم بإجماع الفقهاء بنص الصحيحين (البخاري 5142، مسلم 1412).",
+        "hi": "सहीह बुख़ारी (5142) और मुस्लिम (1412) के अनुसार यह सर्वसम्मति से हराम है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_5142", "muslim_1412"],
+      "worldlyConsequences": {
+        "ur": "خاندانوں کے درمیان مستقل دشمنی، رشتے سے برکت کی کمی اور بداعتمادی۔",
+        "en": "Triggers lasting family enmity and undermines trust and blessing in the marriage.",
+        "ar": "العداوة الشديدة بين العائلات وذهاب البركة.",
+        "hi": "परिवारों में स्थायी दुश्मनी और रिश्ते में बरकत की कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صریح نبوی ممانعت کی خلاف ورزی اور مسلمان کو ناحق تکلیف دینے کا گناہ۔",
+        "en": "Accountability for violating an explicit Prophetic prohibition and harming a fellow believer.",
+        "ar": "الإثم بمخالفة النهي النبوي وإيذاء المسلم.",
+        "hi": "स्पष्ट नबवी मनाही के उल्लंघन और किसी को कष्ट देने का गुनाह।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "رشتوں کے معاملات میں اخلاقی قدریں اور وعدے کی پاسداری کمزور ہوتی ہے اور مادہ پرستی بڑھتی ہے۔",
+        "en": "Erodes trust, honor, and ethical standards in marriage negotiations.",
+        "ar": "يُفسد أخلاق المصاهرة ويُشيع المادية والغدر.",
+        "hi": "विवाह संबंधी बातचीत में नैतिकता और वचनबद्धता कमज़ोर होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["رشتہ بھیجنے سے پہلے معلوم کریں کہ کہیں پہلے سے منگنی طے تو نہیں۔", "اگر طے ہو چکا ہو تو عزت کے ساتھ پیچھے ہٹ جائیں اور ان کے لیے دعا کریں۔", "کسی کے رشتے کو توڑنے میں کبھی واسطہ نہ بنیں۔"],
+        "en": ["Verify before proposing that no prior proposal has already been accepted.", "Step back gracefully and pray for their happiness if they are already engaged.", "Never act as a go-between to break up an accepted engagement."],
+        "ar": ["التأكد قبل الخطبة من عدم وجود خطبة مقبولة.", "الانسحاب بكرامة والدعاء لهما بالبركة.", "عدم التوسط في إفساد خطبة قائمة."],
+        "hi": ["प्रस्ताव भेजने से पहले पता करें कि रिश्ता पहले से तय तो नहीं है।", "तय होने पर सम्मानपूर्वक पीछे हटकर उनके लिए दुआ करें।", "कभी किसी का तय रिश्ता तुड़वाने में माध्यम न बनें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اگر ابھی نکاح نہ ہوا ہو تو فوراً پیچھے ہٹ جائیں اور اللہ سے توبہ کریں۔", "متاثرہ شخص سے معافی مانگیں۔ اگر نکاح ہو چکا ہو تو جمہور فقہاء کے نزدیک نکاح درست رہتا ہے، البتہ گناہ پر سچی توبہ اور پہلے شخص سے معذرت لازم ہے۔"],
+        "en": ["Withdraw immediately if marriage has not occurred and repent to Allah.", "Apologize to the wronged suitor. If the marriage already took place, the majority of jurists hold the Nikah valid while requiring sincere repentance and apology."],
+        "ar": ["العدول فوراً إن لم يُعقد النكاح والتوبة والاستحلال من الخاطب الأول؛ وإن عُقد فالنكاح صحيح عند الجمهور مع الإثم ووجوب التوبة.", "طلب المسامحة من المتضرر."],
+        "hi": ["यदि निकाह न हुआ हो तो तुरंत पीछे हटकर तौबा करें; निकाह हो जाने पर अधिकांश विद्वानों के अनुसार निकाह सही रहता है, पर तौबा और पहले पक्ष से क्षमा आवश्यक है।"]
+      },
+      "restitutionGuidance": {
+        "ur": "پہلے پیغام بھیجنے والے سے معذرت اور اگر رشتہ توڑنے کے لیے جھوٹ بولا ہو تو اس کی تردید لازم ہے۔",
+        "en": "Apologize sincerely to the first suitor and retract any falsehoods spoken about him.",
+        "ar": "الاعتذار للخاطب الأول وتصحيح أي كلام مسيء قيل في حقه.",
+        "hi": "पहले पक्ष से क्षमा माँगें और यदि कोई झूठी बात कही हो तो उसका खंडन करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر پہلے پیغام کو مسترد کر دیا گیا ہو، یا لڑکی کے گھر والوں نے ابھی رضامندی ظاہر نہ کی ہو بلکہ متعدد رشتوں میں سے انتخاب کر رہے ہوں، تو جمہور کے نزدیک دوسرا پیغام بھیجنا اس ممانعت میں نہیں آتا۔",
+        "en": "If the first proposal was declined, or the family has not yet agreed and is openly considering options, scholars note proposing is not covered by this prohibition.",
+        "ar": "إذا رُدّ الخاطب الأول أو لم يُركن إليه بعد، فلا يدخل التقدم للخطبة في النهي عند الجمهور.",
+        "hi": "यदि पहला प्रस्ताव अस्वीकार हो चुका हो या अभी सहमति न बनी हो, तो यह मनाही लागू नहीं होती।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 5142", "url": "https://sunnah.com/bukhari:5142" },
+        { "title": "Sahih Muslim 1412", "url": "https://sunnah.com/muslim:1412" }
+      ],
+      "relatedSinIds": ["breaking_promises", "backbiting_gheebah", "tahlil_sham_marriage"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "tahlil_sham_marriage",
+      "arabicName": "نكاح التحليل الصوري (الحلالة المشروطة)",
+      "urduName": "منصوبہ بند جعلی حلالہ (نکاحِ تحلیل)",
+      "englishName": "Pre-Arranged Sham Marriage for Remarriage (Tahlil)",
+      "hindiName": "पूर्व-नियोजित नक़ली हलाला (निकाह-ए-तहलील)",
+      "categoryId": "sexual_moral_sins",
+      "subcategoryId": "marital_ethics",
+      "subcategoryLabel": { "ur": "ازدواجی امانت اور خاندانی تقدس", "en": "Marital Fidelity & Ethics", "ar": "الأمانة الزوجية وحرمة الأسرة", "hi": "वैवाहिक निष्ठा और मर्यादा" },
+      "definition": {
+        "ur": "تین طلاق کے بعد عورت کو پہلے شوہر کے لیے حلال کرنے کی شرط یا طے شدہ منصوبے کے ساتھ کسی دوسرے شخص سے محض دکھاوے کا عارضی نکاح کرنا تاکہ وہ فوراً طلاق دے دے۔",
+        "en": "Arranging a pre-planned temporary sham marriage after an irrevocable triple divorce solely so the second husband immediately divorces her to make her lawful for the first husband.",
+        "ar": "تزويج المطلقة ثلاثاً لرجل بشرط أو اتفاق مسبق أن يطلقها ليحلّها لزوجها الأول.",
+        "hi": "तीन तलाक़ के बाद महिला को पहले पति के लिए हलाल करने की शर्त या पूर्व-योजना से किसी दूसरे पुरुष से दिखावटी अस्थायी निकाह कराना ताकि वह तुरंत तलाक़ दे दे।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:230) نے تین طلاق کے بعد صرف حقیقی، مستقل اور قدرتی دوسرے نکاح (جس کے بعد اتفاقاً طلاق یا وفات ہو جائے) کا ذکر کیا ہے۔ جامع الترمذی (1120، صحیح) میں نبی کریم ﷺ نے منصوبہ بند جعلی حلالہ کرنے والے (محلِّل) اور جس کے لیے حلالہ کرایا جائے (محلَّل لہ) دونوں پر لعنت فرمائی ہے۔ تمام مسالک اس منصوبہ بند حلالے کے گناہ و حرام ہونے پر متفق ہیں۔",
+        "en": "The Quran (2:230) speaks strictly of a genuine, sincere second marriage entered into for life—never a staged scheme. In Jami at-Tirmidhi (1120, Sahih), the Prophet ﷺ cursed both the man who performs a pre-arranged Tahlil marriage and the former husband for whom it is done. All schools of jurisprudence agree that pre-arranged sham Halalah is strictly prohibited and sinful.",
+        "ar": "اشترط القرآن زواجاً حقيقياً رغبةً ودواماً (2:230)، ولعن النبي ﷺ في الترمذي (1120 - صحيح) المحلِّل والمحلَّل له، والكل متفق على تحريم نكاح التحليل وإثمه.",
+        "hi": "क़ुरआन (2:230) केवल सच्चे, स्थायी दूसरे विवाह की बात करता है। जामी अत-तिर्मिज़ी (1120, सहीह) में पूर्व-नियोजित नक़ली हलाला करने और कराने वाले दोनों पर लानत बताई गई है।"
+      },
+      "examples": {
+        "ur": ["پیسے دے کر یا معاہدہ کر کے کسی شخص سے ایک رات کا جعلی نکاح اور صبح طلاق طے کرنا۔", "طلاق کی شرعی حدود سے بچنے کے لیے جعلی 'حلالہ سینٹرز' یا ایجنٹوں کی خدمات لینا۔", "شرط لگا کر نکاح کرنا کہ وہ عورت کو پہلے شوہر کے لیے حلال کرے گا۔"],
+        "en": ["Paying or contracting a man for a one-night staged marriage with pre-agreed divorce.", "Using sham 'Halalah brokers' or agencies to bypass divorce rulings.", "Stipulating in a marriage contract that the husband must divorce her to return her to her ex-husband."],
+        "ar": ["استئجار رجل لعقد زواج صوري ليلة واحدة ثم الطلاق.", "الاستعانة بسماسرة التحليل الصوري.", "اشتراط الطلاق في العقد لإحلالها للأول."],
+        "hi": ["पैसे या समझौते से एक रात का नक़ली निकाह और सुबह तलाक़ तय करना।", "नक़ली हलाला दलालों की मदद लेना।", "शर्त लगाकर अस्थायी निकाह करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ اللہ کی آیات اور نکاح کے مقدس بندھن کے ساتھ کھلواڑ، عورت کی شدید تذلیل و استحصال اور صریح نبوی لعنت کا موجب ہے۔",
+        "en": "Because it mocks Allah's laws, treats marriage as a sham, severely humiliates and exploits women, and incurs an explicit Prophetic curse.",
+        "ar": "لأنه تلاعب بأحكام الله وميثاق النكاح وإهانة للمرأة وورد فيه اللعن الصريح.",
+        "hi": "क्योंकि यह अल्लाह के आदेशों और निकाह की पवित्रता का मज़ाक़ है, महिला का घोर अपमान है और इस पर नबवी लानत है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:230) اور جامع الترمذی (1120، صحیح) میں لعنت کی صریح وعید کی بنا پر منصوبہ بند حلالہ بالاتفاق کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin based on the explicit curse in Jami at-Tirmidhi (1120, Sahih) and violation of Quran (2:230).",
+        "ar": "كبيرة بالإجماع لورود اللعن الصريح في الحديث الصحيح (الترمذي 1120).",
+        "hi": "जामी अत-तिर्मिज़ी (1120, सहीह) में स्पष्ट लानत के कारण यह सर्वसम्मति से बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 230, "endAyah": 230, "contextNote": { "ur": "تین طلاق کے بعد جب تک عورت کسی اور شوہر سے حقیقی نکاح نہ کر لے، پہلے شوہر کے لیے حلال نہیں۔", "en": "After a third divorce she is not lawful to the former husband until she genuinely marries another husband.", "ar": "فإن طلقها فلا تحل له من بعد حتى تنكح زوجاً غيره.", "hi": "तीन तलाक़ के बाद जब तक वह किसी दूसरे पति से सच्चा विवाह न कर ले, पहले पति के लिए हलाल नहीं।" } }
+      ],
+      "hadithIds": ["tirmidhi_1120"],
+      "worldlyConsequences": {
+        "ur": "عورت کا شدید جذباتی و اخلاقی استحصال، جمہور فقہاء کے نزدیک نکاح کا باطل رہنا اور خاندان کی تباہی۔",
+        "en": "Severe emotional abuse of women, invalidity of the sham marriage according to the majority of jurists, and spiritual ruin.",
+        "ar": "إهانة المرأة وبطلان العقد عند جمهور الفقهاء وفساد المعاشرة.",
+        "hi": "महिला का गंभीर भावनात्मक शोषण और अधिकांश विद्वानों के अनुसार इस नक़ली निकाह का अमान्य होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جعلی حلالہ کرنے اور کرانے والے دونوں پر اللہ اور اس کے رسول ﷺ کی لعنت (ترمذی 1120)۔",
+        "en": "Curse upon both the man who performs the sham marriage and the ex-husband who arranges it (Tirmidhi 1120).",
+        "ar": "لعن المحلِّل والمحلَّل له في الحديث الصحيح (الترمذي 1120).",
+        "hi": "नक़ली हलाला करने और कराने वाले दोनों पर लानत (तिर्मिज़ी 1120)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "طلاق کو مذاق بنا دینے کا رواج بڑھتا ہے اور خواتین ظلم و بے عزتی کا شکار ہوتی ہیں۔",
+        "en": "Trivializes divorce while exposing women to coercion, exploitation, and indignity.",
+        "ar": "يشجع التهور بالطلاق ويُعرّض النساء للظلم والابتزاز.",
+        "hi": "तलाक़ के प्रति लापरवाही बढ़ती है और महिलाएँ शोषण व अपमान का शिकार होती हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["غصے میں طلاق کے الفاظ بولنے سے سخت احتیاط کریں اور طلاق کے شرعی طریقے کو سمجھیں۔", "طلاق کا مسئلہ پیش آئے تو حیلوں کے بجائے مستند مفتی یا دارالافتاء سے شرعی تحقیق کروائیں۔", "جعلی حلالے کے کسی بھی منصوبے یا مشورے کو سختی سے مسترد کریں۔"],
+        "en": ["Exercise utmost restraint and never utter divorce recklessly in anger.", "Consult a qualified, trustworthy Mufti whenever a divorce issue arises—never resort to tricks.", "Completely reject any proposal for a pre-arranged sham marriage."],
+        "ar": ["ضبط اللسان عند الغضب وعدم التسرع في الطلاق.", "الرجوع لأهل العلم الموثوقين عند وقوع الطلاق دون تحايل.", "رفض نكاح التحليل رفضاً قاطعاً."],
+        "hi": ["ग़ुस्से में कभी तलाक़ के शब्द न बोलें और सही शरई नियम समझें।", "विवाद होने पर चालाकी के बजाय योग्य आलिम से मार्गदर्शन लें।", "नक़ली हलाले के किसी भी सुझाव को सख़्ती से ठुकराएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اس حرام حیلے سے باز آئیں اور اللہ سے سچی توبہ کریں۔", "مستقبل کے شرعی حکم اور ازدواجی حیثیت کی درستگی کے لیے فوری طور پر معتبر مفتی سے رجوع کریں۔"],
+        "en": ["Immediately cease any sham arrangement and repent sincerely to Allah.", "Consult a qualified jurist immediately to rectify marital status according to authentic Islamic law."],
+        "ar": ["الإقلاع الفوري والتوبة النصوح.", "عرض الحالة على مفتٍ معتمد لتصحيح الوضع الشرعي."],
+        "hi": ["तुरंत इस हराम योजना को छोड़कर सच्ची तौबा करें और सही शरई स्थिति के लिए योग्य मुफ़्ती से परामर्श लें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "سچی توبہ، اگر حلالے کے نام پر کوئی رقم لی ہو تو حرام کمائی سے تخلص، اور متاثرہ عورت سے معذرت و اس کے مکمل حقوق کا تحفظ۔",
+        "en": "Sincere repentance, rejecting any payment taken for the sham act, and honoring the woman's full dignity and rights.",
+        "ar": "التوبة الصادقة وترك أي أجر محرم وجبر خاطر المرأة وحفظ حقوقها.",
+        "hi": "सच्ची तौबा, ली गई किसी भी अवैध राशि का त्याग और महिला के पूर्ण सम्मान व अधिकारों की रक्षा।"
+      },
+      "scholarlyNotes": {
+        "ur": "جمہور فقہاء (مالکیہ، شافعیہ، حنابلہ) کے نزدیک مشروط نکاحِ تحلیل سرے سے باطل ہے اور اس سے عورت پہلے شوہر کے لیے حلال نہیں ہوتی؛ حنفیہ کے نزدیک بھی یہ مکروہِ تحریمی، حرام اور لعنت کا موجب ہے (اور شرطِ تحلیل فاسد ہے)۔",
+        "en": "The majority (Maliki, Shafi'i, Hanbali) rule a pre-arranged Tahlil marriage completely void so she does NOT become lawful to her ex-husband; the Hanafi school likewise declares arranging it strictly sinful and cursed.",
+        "ar": "يبطل جمهور الفقهاء نكاح التحليل أصلاً ولا تحل به للأول، ويتفق الحنفية على تحريمه وإثمه ولعن فاعله.",
+        "hi": "मालिकी, शाफ़िई और हंबली मतों में यह निकाह पूरी तरह अमान्य है; हनफ़ी मत भी इसे सख़्त हराम और लानत का कारण मानता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:230", "url": "https://quran.com/2/230" },
+        { "title": "Jami at-Tirmidhi 1120 (Sahih)", "url": "https://sunnah.com/tirmidhi:1120" }
+      ],
+      "relatedSinIds": ["betrayal_marital_trust", "violating_wifes_rights", "proposing_over_others_proposal"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    }
+  ]
+}

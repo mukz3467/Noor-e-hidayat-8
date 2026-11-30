@@ -1,0 +1,1129 @@
+{
+  "version": 1,
+  "categoryId": "major_sins",
+  "entries": [
+    {
+      "id": "shirk_akbar",
+      "arabicName": "الشرك الأكبر بالله",
+      "urduName": "شرکِ اکبر (اللہ کے ساتھ شریک ٹھہرانا)",
+      "englishName": "Major Shirk (Associating Partners with Allah)",
+      "hindiName": "शिर्क-ए-अकबर (अल्लाह का साझी ठहराना)",
+      "categoryId": "major_sins",
+      "subcategoryId": "tawhid_violations",
+      "subcategoryLabel": { "ur": "توحید کے منافی عظیم گناہ", "en": "Violations of Pure Monotheism", "ar": "نواقض التوحيد", "hi": "तौहीद के विरुद्ध" },
+      "definition": {
+        "ur": "اللہ تعالیٰ کی ذات، صفات یا عبادت میں کسی مخلوق کو شریک ٹھہرانا اور غیر اللہ کو پکارنا یا سجدہ کرنا۔",
+        "en": "Associating any partner, rival, or equal with Allah in His Lordship, divinity, attributes, or exclusive right to worship.",
+        "ar": "جعل شريك أو ندٍّ لله تعالى في ربوبيته أو ألوهيته أو أسمائه وصفاته.",
+        "hi": "अल्लाह की ज़ात, सिफ़ात या इबादत में किसी अन्य को साझी ठहराना।"
+      },
+      "explanation": {
+        "ur": "شرکِ اکبر اسلام میں سب سے بڑا اور سنگین ترین گناہ ہے۔ عبادت کی تمام اقسام مثلاً دعا، سجدہ، نذر اور ذبح صرف اللہ کے لیے خاص ہیں۔ تاہم شرعی اصول کے مطابق کسی متعین شخص پر تکفیر کا حکم لگانا عام افراد کا کام نہیں بلکہ مستند علمی و شرعی شرائط سے مشروط ہے۔",
+        "en": "Major Shirk is the single gravest sin in Islam because all acts of worship—such as supplication, prostration, vows, and sacrifice—belong exclusively to Allah. While the act itself is clearly prohibited, applying a ruling of disbelief to a specific individual is governed by strict scholarly conditions and never left to personal judgment.",
+        "ar": "الشرك الأكبر أعظم الذنوب على الإطلاق، فالدعاء والذبح والنذر والسجود حق خالص لله وحده، مع التأكيد على أن الحكم على معيّن له ضوابط شرعية دقيقة.",
+        "hi": "शिर्क-ए-अकबर इस्लाम में सबसे बड़ा गुनाह है क्योंकि दुआ, सजदा और इबादत केवल अल्लाह का हक़ है।"
+      },
+      "examples": {
+        "ur": ["حاجت روائی کے لیے غیر اللہ کو مشکل کشا سمجھ کر پکارنا۔", "مزارات، بتوں یا کسی مخلوق کے سامنے سجدہ تعظیمی یا عبادت کرنا۔", "غیر اللہ کے نام پر نذر ماننا یا جانور ذبح کرنا۔"],
+        "en": ["Supplicating to idols, graves, or created beings for relief that only Allah can grant.", "Prostrating in worship or reverence to other than Allah.", "Making sacred vows or ritual sacrifices in the name of other than Allah."],
+        "ar": ["دعاء غير الله في كشف الكربات.", "السجود لغير الله تعظيماً أو عبادة.", "الذبح أو النذر لغير الله."],
+        "hi": ["ग़ैर-अल्लाह से दुआ माँगना।", "अल्लाह के सिवा किसी अन्य को सजदा करना।", "ग़ैर-अल्लाह के नाम पर मन्नत या क़ुर्बानी करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ تمام کائنات کا خالق، مالک اور رازق صرف اللہ ہے؛ کسی مخلوق کو اس کے برابر ٹھہرانا سب سے بڑا ظلم ہے (لقمان 31:13)۔",
+        "en": "Because Allah alone created, sustains, and governs all existence; giving His exclusive right of worship to creation is the greatest injustice (31:13).",
+        "ar": "لأن الله وحده الخالق الرازق المستحق للعبادة، فصرفها لغيره ظلم عظيم.",
+        "hi": "क्योंकि पूरी सृष्टि का रचयिता केवल अल्लाह है; उसकी इबादत में किसी को साझी बनाना सबसे बड़ा ज़ुल्म है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:48، 31:13) اور متفق علیہ حدیث (بخاری 2766، 5976) میں تمام کبیرہ گناہوں میں اول درجہ۔",
+        "en": "Explicitly named the greatest major sin in Quran (4:48, 31:13) and agreed-upon Hadith (Bukhari 2766, 5976).",
+        "ar": "أكبر الكبائر بنص القرآن (4:48) والحديث المتفق عليه (البخاري 2766).",
+        "hi": "क़ुरआन (4:48) और सहीह बुख़ारी (2766) में सबसे बड़ा कबीरा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 48, "endAyah": 48, "contextNote": { "ur": "توبہ کے بغیر شرک معاف نہیں ہوتا۔", "en": "Allah does not forgive Shirk if died upon without repentance.", "ar": "إن الله لا يغفر أن يشرك به لمن مات عليه دون توبة.", "hi": "बिना तौबा के शिर्क माफ़ नहीं होता।" } },
+        { "surahNumber": 31, "startAyah": 13, "endAyah": 13, "contextNote": { "ur": "بے شک شرک بہت بڑا ظلم ہے۔", "en": "Indeed, associating partners with Allah is a tremendous injustice.", "ar": "إن الشرك لظلم عظيم.", "hi": "बेशक शिर्क बहुत बड़ा ज़ुल्म है।" } }
+      ],
+      "hadithIds": ["bukhari_2766", "bukhari_5976"],
+      "worldlyConsequences": {
+        "ur": "دل کا اضطراب، توہم پرستی کی غلامی اور روحانی بے سکونی۔ قانونی معاملات صرف مجاز شرعی و ریاستی عدالت کا دائرہ ہیں۔",
+        "en": "Spiritual enslavement to superstition and inner anxiety. Any legal matters belong exclusively to legitimate judicial authority.",
+        "ar": "العبودية للخرافات واضطراب القلب؛ والأحكام القضائية من اختصاص القضاء الشرعي فقط.",
+        "hi": "अंधविश्वास और मानसिक अशांति। क़ानूनी विषय केवल वैध न्यायपालिका के अधीन हैं।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اگر کوئی شخص توبہ کیے بغیر شرکِ اکبر پر مر جائے تو قرآن (4:48، 5:72) میں مغفرت سے محرومی اور جہنم کی شدید وعید ہے۔",
+        "en": "Dying upon major Shirk without repentance carries the Quranic warning of forfeiture of forgiveness and Paradise (4:48, 5:72).",
+        "ar": "الوعيد الشديد بحرمان المغفرة والجنة لمن مات عليه دون توبة.",
+        "hi": "बिना तौबा शिर्क पर मृत्यु होने पर मग़फ़िरत से वंचित होने की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "انسان کی فطری عزتِ نفس مجروح ہوتی ہے اور معاشرے میں توہم پرستی و استحصال پھیلتا ہے۔",
+        "en": "Diminishes human dignity before creation and spreads superstition and spiritual exploitation in society.",
+        "ar": "يُذل كرامة الإنسان وينشر الخرافة واستغلال الناس.",
+        "hi": "इंसान का स्वाभिमान घटता है और समाज में अंधविश्वास फैलता है।"
+      },
+      "preventionSteps": {
+        "ur": ["قرآنِ مجید سے خالص توحید کا علم حاصل کریں۔", "ہر حاجت میں براہِ راست اللہ سے دعا کی عادت ڈالیں۔", "توہم پرستانہ رسوم اور جعلی عاملوں سے دور رہیں۔"],
+        "en": ["Study pure monotheism (Tawhid) directly from the Quran and Sunnah.", "Turn directly to Allah in every need through sincere Du'a.", "Avoid superstitious rituals and self-proclaimed spiritualists."],
+        "ar": ["تعلم التوحيد الصحيح من القرآن والسنة.", "دعاء الله مباشرة في كل حاجة.", "الابتعاد عن الخرافات والدجالين."],
+        "hi": ["क़ुरआन व सुन्नत से तौहीद का सही ज्ञान प्राप्त करें।", "हर ज़रूरत में सीधे अल्लाह से दुआ करें।", "अंधविश्वास से दूर रहें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["خالص توبہ کر کے کلمہ شہادت کی تجدید کریں۔", "شرکیہ عقائد، تعویذات اور رسوم کو مکمل طور پر ترک کریں۔", "توحید پر استقامت کے لیے قرآن و نماز کی پابندی کریں۔"],
+        "en": ["Repent sincerely to Allah alone and renew the testimony of faith (Shahadah).", "Discard all polytheistic practices, charms, and beliefs immediately.", "Strengthen Tawhid through consistent Salah and Quran study."],
+        "ar": ["التوبة الخالصة وتجديد الشهادة.", "ترك كل المظاهر الشركية فوراً.", "الاستقامة على التوحيد والصلاة."],
+        "hi": ["सच्चे दिल से तौबा करें और शहादा दोहराएँ।", "सभी शिर्क वाली प्रथाओं को तुरंत छोड़ें।", "नमाज़ और क़ुरआन से ईमान मज़बूत करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ خالصتاً اللہ کا حق ہے؛ سچی توبہ (39:53) سے شرک بھی زندگی میں معاف ہو جاتا ہے۔ اگر کسی کو شرک کی دعوت دی ہو تو اسے حق بیان کریں۔",
+        "en": "This is Allah's right; sincere repentance during life erases even Shirk (39:53). If you misled others, clarify the truth to them.",
+        "ar": "حق خالص لله يمحوه التوبة الصادقة في الحياة، مع بيان الحق لمن أضله.",
+        "hi": "यह अल्लाह का हक़ है; जीवन में सच्ची तौबा से शिर्क भी माफ़ हो जाता है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علماء شرکِ اکبر (جو ایمان کے منافی ہے) اور شرکِ اصغر (جیسے خفیہ ریاکاری) میں فرق کرتے ہیں، اور کسی متعین فرد کی تکفیر سے احتیاط کی تلقین کرتے ہیں۔",
+        "en": "Scholars distinguish Major Shirk from Minor Shirk (such as subtle showing off) and strictly warn against reckless Takfir of specific individuals.",
+        "ar": "يفرق العلماء بين الشرك الأكبر والأصغر كالرياء اليسير، ويحذرون من تكفير المعين دون ضوابط.",
+        "hi": "विद्वान शिर्क-ए-अकबर और शिर्क-ए-असग़र (दिखावा) में अंतर करते हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:48", "url": "https://quran.com/4/48" },
+        { "title": "Sahih al-Bukhari 2766", "url": "https://sunnah.com/bukhari:2766" }
+      ],
+      "relatedSinIds": ["magic_sorcery", "showing_off_riya", "visiting_fortune_tellers"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "unlawful_killing",
+      "arabicName": "قتل النفس بغير حق",
+      "urduName": "ناحق قتل (انسانی جان لینا)",
+      "englishName": "Unlawful Killing (Murder)",
+      "hindiName": "नाहक़ क़त्ल (अवैध हत्या)",
+      "categoryId": "major_sins",
+      "subcategoryId": "sanctity_of_life",
+      "subcategoryLabel": { "ur": "انسانی جان کی حرمت", "en": "Sanctity of Human Life", "ar": "حرمة الدماء", "hi": "मानव जीवन की पवित्रता" },
+      "definition": {
+        "ur": "کسی بے گناہ انسان کو بلا حقِ شرعی و قانونی جان بوجھ کر قتل کرنا۔",
+        "en": "Intentionally taking the life of an innocent human being without legitimate legal right.",
+        "ar": "إزهاق روح إنسان معصوم الدم عمداً بغير حق شرعي.",
+        "hi": "किसी निर्दोष इंसान की जानबूझकर अवैध हत्या करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (المائدہ 5:32) میں ایک بے گناہ انسان کے قتل کو گویا پوری انسانیت کے قتل کے برابر قرار دیا گیا ہے۔ کسی فرد کو قانون ہاتھ میں لے کر کسی کو قتل کرنے کا کوئی اختیار نہیں؛ قصاص و انصاف صرف مجاز عدالت کا کام ہے۔",
+        "en": "The Quran (5:32) equates killing a single innocent soul to killing all of humanity. Private individuals never possess authority to execute vigilante justice; judicial accountability belongs solely to legitimate courts.",
+        "ar": "جعل القرآن قتل نفس واحدة بغير حق كقتل الناس جميعاً، ولا يجوز للأفراد استيفاء القصاص بأنفسهم بل هو للقضاء فقط.",
+        "hi": "क़ुरआन (5:32) एक निर्दोष की हत्या को पूरी मानवता की हत्या के समान बताता है। किसी व्यक्ति को क़ानून हाथ में लेने का अधिकार नहीं है।"
+      },
+      "examples": {
+        "ur": ["ذاتی دشمنی، غیرت یا جھگڑے میں کسی کو قتل کرنا۔", "ڈکیتی یا مالی لالچ میں جان لینا۔", "دہشت گردی یا ہجومی تشدد میں بے گناہوں کا خون بہانا۔"],
+        "en": ["Killing out of personal vendetta, rage, or honor violence.", "Taking life during robbery or financial disputes.", "Terrorism, mob violence, or indiscriminate bloodshed."],
+        "ar": ["القتل ثأراً أو غضباً.", "القتل أثناء السرقة والعدوان.", "قتل الأبرياء في الفتن والعنف."],
+        "hi": ["दुश्मनी या क्रोध में हत्या।", "लूटपाट के दौरान जान लेना।", "हिंसा या भीड़तंत्र में निर्दोषों का ख़ून बहाना।"]
+      },
+      "whyProhibited": {
+        "ur": "انسانی جان اللہ کی امانت اور شریعت کے پانچ بنیادی مقاصد (حفظِ نفس) میں سے ہے۔",
+        "en": "Human life is sacred and its preservation (Hifz al-Nafs) is one of the five supreme objectives of Islamic law.",
+        "ar": "حفظ النفس من الضرورات الخمس التي جاءت الشريعة بصيانتها.",
+        "hi": "मानव जीवन की रक्षा इस्लामी शरीअत के पाँच प्रमुख उद्देश्यों में से है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:93) اور صحیح بخاری (2766، 6864) میں شرک کے بعد سنگین ترین کبیرہ گناہ۔",
+        "en": "Second only to Shirk in severity per Quran (4:93) and Sahih al-Bukhari (2766, 6864).",
+        "ar": "من أعظم الكبائر بعد الشرك بنص سورة النساء (93) والصحيحين.",
+        "hi": "शिर्क के बाद सबसे गंभीर कबीरा गुनाह (क़ुरआन 4:93, बुख़ारी 2766)।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 93, "endAyah": 93, "contextNote": { "ur": "مومن کے جان بوجھ کر قتل پر جہنم، غضبِ الٰہی اور لعنت کی شدید وعید۔", "en": "Severe warning of Hell, Allah's wrath, and curse for intentional murder of a believer.", "ar": "وعيد شديد على قتل المؤمن متعمداً.", "hi": "जानबूझकर हत्या पर कठोर चेतावनी।" } },
+        { "surahNumber": 5, "startAyah": 32, "endAyah": 32, "contextNote": { "ur": "ایک بے گناہ کا قتل پوری انسانیت کے قتل کے مترادف ہے۔", "en": "Killing one innocent person is as if killing all humanity.", "ar": "من قتل نفساً بغير نفس فكأنما قتل الناس جميعاً.", "hi": "एक निर्दोष की हत्या पूरी मानवता की हत्या के बराबर है।" } }
+      ],
+      "hadithIds": ["bukhari_2766", "bukhari_6864"],
+      "worldlyConsequences": {
+        "ur": "مجاز شرعی و ریاستی عدالت میں قصاص، دیت یا قانونی سزا؛ کسی فرد یا خاندان کو خود بدلہ لینے کی اجازت نہیں۔",
+        "en": "Subject strictly to legitimate court jurisdiction (Qisas, Diyah, or pardon by heirs under judicial oversight)—never private retaliation.",
+        "ar": "القصاص أو الدية عبر القضاء الشرعي المختص فقط، ويحرم أخذ الثأر الفردي.",
+        "hi": "केवल वैध न्यायालय के माध्यम से क़ानूनी दंड; व्यक्तिगत बदला लेना वर्जित है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن لوگوں کے درمیان سب سے پہلے خون کے مقدمات کا فیصلہ ہوگا (بخاری 6864)۔",
+        "en": "The very first cases adjudicated between people on Resurrection Day will be bloodshed (Bukhari 6864).",
+        "ar": "أول ما يُقضى بين الناس يوم القيامة في الدماء.",
+        "hi": "क़ियामत के दिन सबसे पहला फ़ैसला ख़ून के मामलों का होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندان اجڑ جاتے ہیں، یتیم بچے بے سہارا ہوتے ہیں اور معاشرے میں خوف و بدامنی پھیلتی ہے۔",
+        "en": "Shatters families, leaves orphans traumatized, and destabilizes social peace and security.",
+        "ar": "يدمر الأسر وييتم الأطفال وينشر الخوف والفتن في المجتمع.",
+        "hi": "परिवार उजड़ जाते हैं और समाज में भय व अशांति फैलती है।"
+      },
+      "preventionSteps": {
+        "ur": ["غصے پر قابو پائیں اور مسنون علاج (تعوذ، بیٹھنا، وضو) اختیار کریں۔", "تنازعات کو صلح یا عدالت کے ذریعے حل کریں۔", "ناجائز اسلحہ اور اشتعال انگیز صحبت سے دور رہیں۔"],
+        "en": ["Control anger using prophetic remedies (seeking refuge, sitting down, making Wudu).", "Resolve all disputes peacefully through mediation or lawful courts.", "Stay away from illegal weapons and violent circles."],
+        "ar": ["كظم الغيظ وضبط النفس.", "حل النزاعات بالصلح أو القضاء.", "تجنب حمل السلاح في الفتن."],
+        "hi": ["क्रोध पर नियंत्रण रखें।", "विवादों को शांतिपूर्वक या अदालत से सुलझाएँ।", "अवैध हथियारों से दूर रहें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ کے حضور انتہائی ندامت کے ساتھ سچی توبہ کریں۔", "قانونی انصاف کا سامنا کریں اور مقتول کے ورثاء کا شرعی حق (دیت یا معافی) ادا کریں۔", "باقی زندگی انسانیت کی خدمت اور نیک اعمال میں گزاریں۔"],
+        "en": ["Turn to Allah with profound remorse and sincere repentance.", "Submit to lawful justice and fulfill the rights of the victim's heirs (restitution/Diyah or pardon).", "Dedicate the remainder of life to sincere righteousness."],
+        "ar": ["التوبة النصوح إلى الله.", "تمكين أولياء المقتول من حقهم عبر القضاء.", "الإكثار من الصالحات."],
+        "hi": ["अल्लाह से सच्ची तौबा करें।", "क़ानूनी न्याय और पीड़ित परिवार के हक़ अदा करें।", "शेष जीवन नेक कर्मों में बिताएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "قاتل پر تین حقوق متعلق ہوتے ہیں: اللہ کا حق (توبہ سے)، ورثاء کا حق (عدالتی تصفیہ/دیت/معافی سے)، اور مقتول کا حق (جس کے لیے اللہ کی رحمت سے عفو کی امید رکھی جاتی ہے)۔",
+        "en": "Involves Allah's right (repentance), the heirs' right (court-supervised restitution or pardon), and the victim's right (entrusted to Allah's mercy upon genuine Tawbah).",
+        "ar": "يتعلق به حق الله وحق الورثة وحق المقتول، وجمهور العلماء على قبول توبة القاتل مع أداء حقوق الورثة.",
+        "hi": "इसमें अल्लाह का हक़, वारिसों का हक़ (न्यायालय के माध्यम से) और मृतक का हक़ शामिल है।"
+      },
+      "scholarlyNotes": {
+        "ur": "جمہور اہلِ سنت (بشمول امام نوویؒ اور ابن کثیرؒ) کے نزدیک سچی توبہ سے قاتل کی توبہ بھی اللہ کے ہاں قبول ہو سکتی ہے (25:68-70)، جبکہ ابن عباسؓ کا مشہور قول تنبیہ و سختی پر محمول ہے۔",
+        "en": "The majority of Sunni scholars hold that even a murderer's sincere repentance is accepted by Allah (25:68–70, 39:53), while heirs' legal rights remain intact.",
+        "ar": "جمهور العلماء على قبول توبة القاتل العمد لعموم آيات التوبة (25:68-70) مع بقاء حق المقتول وورثته.",
+        "hi": "अधिकांश विद्वानों के अनुसार सच्ची तौबा करने पर अल्लाह क़ातिल की तौबा भी क़बूल कर सकता है, पर क़ानूनी हक़ बाक़ी रहते हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:93", "url": "https://quran.com/4/93" },
+        { "title": "Sahih al-Bukhari 6864", "url": "https://sunnah.com/bukhari:6864" }
+      ],
+      "relatedSinIds": ["suicide_self_harm", "persecuting_peaceful_minorities", "physical_assault_harm"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "magic_sorcery",
+      "arabicName": "السحر وتعاطيه",
+      "urduName": "جادو، سحر اور کالا علم",
+      "englishName": "Magic and Sorcery (Sihr)",
+      "hindiName": "जादू-टोना और सिहर",
+      "categoryId": "major_sins",
+      "subcategoryId": "tawhid_violations",
+      "subcategoryLabel": { "ur": "عقیدہ و حفاظتِ معاشرہ", "en": "Creed & Spiritual Harm", "ar": "نواقض التوحيد", "hi": "अक़ीदा व समाज की सुरक्षा" },
+      "definition": {
+        "ur": "شیطانی عملیات، منتر یا خفیہ فریب کے ذریعے لوگوں کو نقصان پہنچانا، میاں بیوی میں جدائی ڈالنا یا غیبی تصرف کا دعویٰ کرنا۔",
+        "en": "Practicing, learning, or commissioning sorcery and occult rituals to harm people, separate spouses, or invoke devils.",
+        "ar": "عزائم ورقى وعقد تؤثر في الأبدان والقلوب بالاستعانة بالشياطين لإيذاء الناس أو التفريق بينهم.",
+        "hi": "शैतानी तंत्र-मंत्र या जादू के ज़रिए लोगों को नुक़सान पहुँचाना या पति-पत्नी में दरार डालना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرۃ 2:102) میں جادو کو کفر و فتنہ اور ہلاکت قرار دیا گیا ہے، اور صحیح بخاری (2766) میں اسے سات ہلاک کرنے والے گناہوں میں شرک کے فوراً بعد شمار کیا گیا ہے۔ جادو کروانے والا اور کرنے والا دونوں شدید گناہگار ہیں۔",
+        "en": "Surah Al-Baqarah (2:102) condemns sorcery as a destructive trial tied to disbelief, and Sahih al-Bukhari (2766) lists it immediately after Shirk among the seven destructive sins. Both practicing magic and hiring a sorcerer are strictly forbidden.",
+        "ar": "قرن النبي ﷺ السحر بالشرك في السبع الموبقات، وحرّم تعلمه وتعليمه والذهاب إلى السحرة.",
+        "hi": "क़ुरआन (2:102) और सहीह बुख़ारी (2766) में जादू को सात बर्बाद करने वाले गुनाहों में शिर्क के तुरंत बाद गिनाया गया है।"
+      },
+      "examples": {
+        "ur": ["میاں بیوی یا رشتہ داروں میں نفرت ڈالنے کے لیے جادو کروانا۔", "جعلی عاملوں سے کالے علم کے تعویذ یا عملیات خریدنا۔", "حسد کی بنا پر کسی کے کاروبار یا صحت کے خلاف سفلی عمل کرنا۔"],
+        "en": ["Hiring a sorcerer to break up a marriage or cause illness.", "Purchasing occult talismans or dark rituals from charlatans.", "Learning or teaching black magic manuals."],
+        "ar": ["السحر للتفريق بين الزوجين.", "إتيان السحرة لطلب الضرر للآخرين.", "تعلم كتب السحر والشعوذة."],
+        "hi": ["पति-पत्नी में अलगाव के लिए जादू करवाना।", "ढोंगी तांत्रिकों से काला जादू करवाना।", "ईर्ष्या से किसी के विरुद्ध तंत्र-मंत्र करना।"]
+      },
+      "whyProhibited": {
+        "ur": "جادو توحید کو برباد کرتا ہے، شیاطین سے مدد لینے پر مشتمل ہوتا ہے اور بے گناہ خاندانوں کو اذیت دیتا ہے۔",
+        "en": "Sorcery corrupts monotheism through reliance on devils and inflicts malicious harm on innocent families.",
+        "ar": "لما فيه من الاستعانة بالشياطين وإلحاق الضرر والفساد بالأسر.",
+        "hi": "यह तौहीद को नष्ट करता है और निर्दोष परिवारों को कष्ट पहुँचाता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:102) اور صحیح بخاری (2766) میں سات ہلاک کرنے والے کبیرہ گناہوں میں شامل۔",
+        "en": "Explicitly enumerated among the seven destructive major sins (Quran 2:102; Bukhari 2766).",
+        "ar": "من السبع الموبقات بنص الصحيحين وسورة البقرة (102).",
+        "hi": "क़ुरआन (2:102) और सहीह बुख़ारी (2766) में सात प्रमुख कबीरा गुनाहों में शामिल।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 102, "endAyah": 102, "contextNote": { "ur": "جادو سیکھنے اور پھیلانے پر آخرت میں حصہ نہ ہونے کی وعید۔", "en": "Warns that those who purchase sorcery have no share of good in the Hereafter.", "ar": "بيان خطورة السحر وأنه لا خلاق لصاحبه في الآخرة.", "hi": "जादू सीखने वालों का आख़िरत में कोई हिस्सा न होने की चेतावनी।" } }
+      ],
+      "hadithIds": ["bukhari_2766"],
+      "worldlyConsequences": {
+        "ur": "ایمان کی بربادی، مالی استحصال، خاندانی نفرتیں اور ذہنی سکون کا خاتمہ۔ قانونی سزائیں صرف مجاز عدالت کا اختیار ہیں۔",
+        "en": "Destruction of faith, financial exploitation by fraudsters, and deep family mistrust. Legal enforcement belongs strictly to courts.",
+        "ar": "فساد الدين وهدم البيوت؛ وتطبيق العقوبات من اختصاص القضاء فقط.",
+        "hi": "ईमान और परिवार की बर्बादी; क़ानूनी दंड केवल अदालत के अधिकार में है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآن کے مطابق جادو کا خریدار آخرت میں کسی بھلائی کا حقدار نہ ہوگا (2:102)۔",
+        "en": "Quran 2:102 warns that one who trades faith for sorcery has no share in the Hereafter.",
+        "ar": "ما له في الآخرة من خلاق إن لم يتب.",
+        "hi": "बिना तौबा आख़िरत में कोई भलाई का हिस्सा न होने की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں خوف، بدگمانی اور توہم پرستی کو فروغ دیتا ہے اور جعلی عاملوں کا کاروبار چمکاتا ہے۔",
+        "en": "Spreads paranoia, suspicion, and superstition across communities and empowers predatory charlatans.",
+        "ar": "ينشر الخوف والشك والتفكك الأسري في المجتمع.",
+        "hi": "समाज में भय, शक और अंधविश्वास फैलता है।"
+      },
+      "preventionSteps": {
+        "ur": ["صبح و شام معوذتین (سورۃ الفلق، الناس) اور آیۃ الکرسی کی پابندی کریں۔", "کسی بھی پریشانی میں صرف اللہ سے دعا اور مسنون رقیہ شرعیہ کریں۔", "جادو کا توڑ جادو سے نہ کروائیں۔"],
+        "en": ["Recite Ayat al-Kursi and the last three Surahs morning and evening.", "Use only authentic Quranic Ruqyah and legitimate medical care.", "Never seek a sorcerer even to undo suspected magic."],
+        "ar": ["المواظبة على أذكار الصباح والمساء والمعوذتين.", "الرقية الشرعية بالقرآن والدعاء فقط.", "عدم حل السحر بالسحر."],
+        "hi": ["सुबह-शाम आयतुल-कुर्सी और मुअव्विज़तैन पढ़ें।", "केवल क़ुरआनी रुक़या और सही चिकित्सा लें।", "जादू काटने के लिए भी जादूगर के पास न जाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["جادو کے تمام سامان، کتب اور تعویذات ضائع کر کے سچی توبہ کریں۔", "اگر کسی پر عمل کروایا ہو تو اسے ختم کروائیں اور اس کے لیے خیر کی دعا کریں۔", "توحید اور نماز کی پابندی اختیار کریں۔"],
+        "en": ["Destroy all occult items/books and make sincere Tawbah with renewed Shahadah.", "Undo any harm arranged against others and pray for their well-being.", "Establish consistent worship and reliance on Allah alone."],
+        "ar": ["إتلاف أدوات السحر والتوبة الصادقة.", "إبطال الأذى عن المتضررين والدعاء لهم.", "الاستقامة على التوحيد."],
+        "hi": ["जादू की सभी वस्तुएँ नष्ट कर सच्ची तौबा करें।", "जिसे नुक़सान पहुँचाने की कोशिश की उसके लिए दुआ करें।", "तौहीद और नमाज़ पर क़ायम रहें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "جادو کے ذریعے کمایا گیا مال حرام ہے؛ اسے حقداروں کو لوٹائیں یا پاک ہونے کی نیت سے محتاجوں میں نکال دیں۔",
+        "en": "Any income earned through sorcery is unlawful and must be returned or purged without expecting reward.",
+        "ar": "كسب السحر حرام يجب التخلص منه ورد ما أُخذ بغير حق.",
+        "hi": "जादू से कमाया धन हराम है; उसे लौटा दें या पाक होने की नियत से निकाल दें।"
+      },
+      "scholarlyNotes": {
+        "ur": "قرآن کے مطابق جادو بھی اللہ کے اذن کے بغیر کسی کو نقصان نہیں پہنچا سکتا (2:102)؛ ہر بیماری کو بلا دلیل جادو سمجھنا بھی وہم ہے۔",
+        "en": "Quran 2:102 affirms sorcerers cannot harm anyone except by Allah's permission; scholars also warn against attributing ordinary medical or psychological issues to magic.",
+        "ar": "لا يضر الساحر أحداً إلا بإذن الله (2:102)، وينبه العلماء إلى عدم إرجاع كل مرض عضوي أو نفسي إلى السحر.",
+        "hi": "क़ुरआन (2:102) स्पष्ट करता है कि अल्लाह की अनुमति के बिना कोई जादू नुक़सान नहीं पहुँचा सकता।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:102", "url": "https://quran.com/2/102" },
+        { "title": "Sahih al-Bukhari 2766", "url": "https://sunnah.com/bukhari:2766" }
+      ],
+      "relatedSinIds": ["shirk_akbar", "visiting_fortune_tellers", "wearing_amulets_shirk_charms"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "abandoning_salah",
+      "arabicName": "ترك الصلاة المفروضة عمداً",
+      "urduName": "جان بوجھ کر فرض نماز ترک کرنا",
+      "englishName": "Deliberately Abandoning Obligatory Prayer (Salah)",
+      "hindiName": "जानबूझकर फ़र्ज़ नमाज़ छोड़ना",
+      "categoryId": "major_sins",
+      "subcategoryId": "pillars_of_islam",
+      "subcategoryLabel": { "ur": "ارکانِ اسلام کی پامالی", "en": "Neglect of Islamic Pillars", "ar": "أركان الإسلام", "hi": "इस्लाम के स्तंभ" },
+      "definition": {
+        "ur": "بلا عذرِ شرعی پانچ وقت کی فرض نمازوں کو جان بوجھ کر چھوڑ دینا یا ان کے مقررہ وقت سے نکال دینا۔",
+        "en": "Intentionally omitting any of the five obligatory daily prayers or deliberately letting their prescribed time expire without valid excuse.",
+        "ar": "ترك الصلوات الخمس المفروضة أو إخراجها عن وقتها عمداً بغير عذر شرعي.",
+        "hi": "बिना वैध कारण पाँचों वक़्त की फ़र्ज़ नमाज़ जानबूझकर छोड़ देना।"
+      },
+      "explanation": {
+        "ur": "نماز کلمہ توحید کے بعد اسلام کا سب سے اہم رکن ہے۔ تمام مذاہبِ فقہ کے اتفاق سے جان بوجھ کر ایک فرض نماز چھوڑنا بھی سنگین ترین کبیرہ گناہوں میں سے ہے (امام ذہبیؒ، الکبائر)۔",
+        "en": "Salah is the foremost pillar of Islam after the Shahadah. By consensus of all schools of jurisprudence, intentionally abandoning even a single obligatory prayer is among the gravest major sins.",
+        "ar": "الصلاة عمود الدين وأعظم أركانه بعد الشهادتين، وتركها عمداً من أعظم الكبائر بإجماع الأمة.",
+        "hi": "नमाज़ तौहीद के बाद इस्लाम का सबसे प्रमुख स्तंभ है। इसे जानबूझकर छोड़ना सर्वसम्मति से सबसे बड़े कबीरा गुनाहों में है।"
+      },
+      "examples": {
+        "ur": ["سستی یا نیند کی وجہ سے فجر یا دیگر نمازیں قضا کر دینا۔", "کاروبار، کھیل یا موبائل کی مصروفیت میں نماز کا وقت گزار دینا۔", "صرف جمعہ یا عید پڑھنا اور روزانہ کی فرض نمازیں ترک کرنا۔"],
+        "en": ["Habitually sleeping through Fajr without setting alarms or effort.", "Skipping prayers due to work, gaming, or entertainment.", "Praying only on Fridays or Eid while abandoning daily prayers."],
+        "ar": ["ترك الفجر تكاسلاً عن الاستيقاظ.", "تضييع الصلاة بسبب العمل أو اللهو.", "الاقتصار على الجمعة وترك الصلوات اليومية."],
+        "hi": ["आलस्य से फ़ज्र या अन्य नमाज़ें छोड़ना।", "काम या मनोरंजन में नमाज़ का समय निकाल देना।", "केवल जुमा पढ़ना और दैनिक नमाज़ें छोड़ना।"]
+      },
+      "whyProhibited": {
+        "ur": "نماز بندے اور رب کے درمیان براہِ راست تعلق ہے؛ اسے توڑنا ایمان کو کمزور کر کے ہر برائی کا دروازہ کھول دیتا ہے۔",
+        "en": "Salah is the daily lifeline connecting the servant to Allah; severing it weakens faith and leaves the heart vulnerable to every sin.",
+        "ar": "الصلاة صلة العبد بربه وتنهى عن الفحشاء والمنكر، وتضييعها يقطع هذا الحبل المتين.",
+        "hi": "नमाज़ बंदे और अल्लाह के बीच सीधा संबंध है; इसे छोड़ने से ईमान कमज़ोर होता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (19:59، 74:42-43) اور صحیح مسلم (82) میں شدید ترین وعید۔",
+        "en": "Explicitly warned against in Quran (19:59, 74:42–43) and Sahih Muslim (82).",
+        "ar": "بنص القرآن (19:59) وصحيح مسلم (82).",
+        "hi": "क़ुरआन (19:59, 74:42-43) और सहीह मुस्लिम (82) में सख़्त चेतावनी।"
+      },
+      "quranReferences": [
+        { "surahNumber": 19, "startAyah": 59, "endAyah": 59, "contextNote": { "ur": "نماز ضائع کرنے والوں کے لیے سخت انجام کی وعید۔", "en": "Severe warning for those who neglected prayer and followed desires.", "ar": "وعيد شديد لمن أضاع الصلاة واتبع الشهوات.", "hi": "नमाज़ बर्बाद करने वालों पर कठोर चेतावनी।" } },
+        { "surahNumber": 74, "startAyah": 42, "endAyah": 43, "contextNote": { "ur": "دوزخیوں کا پہلا اعتراف: ہم نماز پڑھنے والوں میں سے نہ تھے۔", "en": "The first reason cited by dwellers of Hell: 'We were not of those who prayed.'", "ar": "أول سبب ذكره أهل سقر أنهم لم يكونوا من المصلين.", "hi": "जहन्नम वालों का पहला कारण: हम नमाज़ पढ़ने वालों में न थे।" } }
+      ],
+      "hadithIds": ["muslim_82", "muslim_233"],
+      "worldlyConsequences": {
+        "ur": "زندگی سے برکت اور دل کے سکون کا ختم ہو جانا، اور دیگر گناہوں کی طرف میلان بڑھنا۔",
+        "en": "Loss of inner peace, spiritual emptiness, and weakened resistance to temptation.",
+        "ar": "نزع البركة والسكينة وقسوة القلب.",
+        "hi": "जीवन की बरकत और मानसिक शांति का कम होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت میں سب سے پہلے نماز کا حساب ہوگا، اور تارکِ نماز کے لیے قرآن و سنت میں شدید عذاب کی وعید ہے۔",
+        "en": "Salah is the first deed accounted for on Resurrection Day, and willful neglect carries grave punishment.",
+        "ar": "أول ما يُحاسب عليه العبد يوم القيامة الصلاة، وتاركها على خطر عظيم.",
+        "hi": "क़ियामत के दिन सबसे पहले नमाज़ का हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "والدین کی بے نمازی سے بچے بھی دینی تربیت سے محروم ہو جاتے ہیں اور گھر سے روحانی ماحول ختم ہو جاتا ہے۔",
+        "en": "Parents neglecting prayer deprives children of living spiritual role models and empties the home of remembrance.",
+        "ar": "يؤدي إلى ضياع النشء وغياب الجو الإيماني في البيت.",
+        "hi": "माता-पिता द्वारा नमाज़ छोड़ने से बच्चों की धार्मिक परवरिश प्रभावित होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["اذان اور اوقاتِ نماز کے الرٹس فعال رکھیں۔", "کام اور سفر کے شیڈول نماز کے گرد ترتیب دیں۔", "باجماعت نماز اور نیک دوستوں کی صحبت اختیار کریں۔"],
+        "en": ["Enable reliable Adhan reminders and sleep early enough for Fajr.", "Plan work and daily tasks around the five prayer windows.", "Pray in congregation whenever possible."],
+        "ar": ["ضبط المنبه لأوقات الصلاة خاصة الفجر.", "ترتيب مواعيد اليوم حول الصلوات الخمس.", "المحافظة على صلاة الجماعة."],
+        "hi": ["अज़ान अलार्म लगाएँ और समय पर सोएँ।", "दिनचर्या नमाज़ के समय के अनुसार तय करें।", "जमात से नमाज़ पढ़ने की आदत डालें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوری طور پر سچی توبہ کریں اور آج ہی سے پانچوں نمازوں کی پابندی شروع کر دیں۔", "فوت شدہ نمازوں کی قضا کے لیے منظم ترتیب بنائیں۔", "اللہ سے نماز میں استقامت کی دعا (رب اجعلنی مقیم الصلاۃ) مانگیں۔"],
+        "en": ["Repent sincerely and resume all five daily prayers immediately.", "Follow a steady plan to make up missed prayers per scholarly guidance.", "Recite Prophet Ibrahim's Du'a (14:40) for steadfastness in prayer."],
+        "ar": ["التوبة الفورية والبدء بالمحافظة على الصلوات الخمس.", "وضع خطة لقضاء ما فات وفق مذهب الجمهور.", "الدعاء بالثبات على الصلاة."],
+        "hi": ["तुरंत सच्ची तौबा करें और आज से ही पाँचों नमाज़ें शुरू करें।", "छूटी नमाज़ों की क़ज़ा की योजना बनाएँ।", "नमाज़ पर क़ायम रहने की दुआ करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کا حق ہے؛ جمہور ائمہ اربعہ کے نزدیک فوت شدہ نمازوں کی قضا واجب ہے، اور بعض اہلِ علم سچی توبہ و کثرتِ نوافل کو کافی کہتے ہیں۔",
+        "en": "The four Sunni schools require making up missed prayers systematically alongside Tawbah; another scholarly view emphasizes sincere repentance and abundant voluntary prayers.",
+        "ar": "جمهور المذاهب الأربعة على وجوب قضاء الفوائت مع التوبة، وذهب بعض العلماء إلى الاكتفاء بالتوبة النصوح وكثرة النوافل.",
+        "hi": "चारों प्रमुख फ़िक़ही मसलकों के अनुसार तौबा के साथ छूटी नमाज़ों की क़ज़ा ज़रूरी है।"
+      },
+      "scholarlyNotes": {
+        "ur": "سستی سے نماز ترک کرنے کے حکم میں فقہاء کا اختلاف ہے: جمہور (حنفی، مالکی، شافعی) اسے فاسق و شدید گناہگار کہتے ہیں جبکہ امام احمدؒ کے مشہور قول میں مکمل ترک کفر کے درجے میں ہے۔ کسی فرد پر حکم لگانا علماء کا کام ہے۔",
+        "en": "Jurists differ on the legal classification of one who abandons prayer out of laziness (not denial): the majority (Hanafi, Maliki, Shafi'i) classify them as a grave sinner still within Islam, while a famous Hanbali view treats total abandonment as major disbelief. Both agree it is among the gravest sins.",
+        "ar": "اتفق العلماء على كفر جاحد وجوبها، واختلفوا في تاركها تكاسلاً بين كونه فاسقاً مرتكباً لأعظم الكبائر (الجمهور) أو كافراً (رواية عن أحمد).",
+        "hi": "विद्वान इस पर एकमत हैं कि आलस्य से नमाज़ छोड़ना सबसे बड़े कबीरा गुनाहों में है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 19:59", "url": "https://quran.com/19/59" },
+        { "title": "Sahih Muslim 82", "url": "https://sunnah.com/muslim:82" }
+      ],
+      "relatedSinIds": ["missing_jumuah_without_excuse", "rushing_salah_no_tumaninah", "delaying_salah_without_missing"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "refusing_zakat",
+      "arabicName": "منع الزكاة المفروضة",
+      "urduName": "فرض زکوٰۃ ادا نہ کرنا",
+      "englishName": "Refusing to Pay Obligatory Zakat",
+      "hindiName": "फ़र्ज़ ज़कात अदा न करना",
+      "categoryId": "major_sins",
+      "subcategoryId": "pillars_of_islam",
+      "subcategoryLabel": { "ur": "مالی عبادت و حقِ فقراء", "en": "Obligatory Financial Pillar", "ar": "أركان الإسلام", "hi": "फ़र्ज़ माली इबादत" },
+      "definition": {
+        "ur": "نصاب کا مالک ہونے اور سال گزرنے کے باوجود فرض زکوٰۃ روک لینا یا جان بوجھ کر کم ادا کرنا۔",
+        "en": "Withholding or intentionally underpaying obligatory Zakat when possessing wealth at or above Nisab for a full lunar year.",
+        "ar": "الامتناع عن إخراج الزكاة الواجبة أو التهاون فيها مع ملك النصاب وحولان الحول.",
+        "hi": "निसाब का मालिक होने और एक वर्ष पूरा होने के बावजूद फ़र्ज़ ज़कात न देना।"
+      },
+      "explanation": {
+        "ur": "زکوٰۃ اسلام کا تیسرا رکن اور فقراء کا شرعی حق ہے، احسان نہیں۔ اسے روکنا اللہ کی نافرمانی اور محتاجوں کا حق مارنا ہے۔",
+        "en": "Zakat is the third pillar of Islam and a mandated right of the poor inside surplus wealth—not optional generosity. Withholding it violates both Allah's command and the rights of the needy.",
+        "ar": "الزكاة ركن من أركان الإسلام وحق معلوم للسائل والمحروم، ومنعها ظلم للفقراء ومخالفة صريحة.",
+        "hi": "ज़कात इस्लाम का तीसरा स्तंभ और ग़रीबों का तयशुदा हक़ है।"
+      },
+      "examples": {
+        "ur": ["سونا، نقدی یا تجارتی مال پر سال گزرنے کے باوجود زکوٰۃ نہ نکالنا۔", "زکوٰۃ سے بچنے کے لیے سال پورا ہونے سے پہلے حیلہ کر کے مال چھپانا۔", "اندازے سے کم رقم دے کر اصل حساب نہ کرنا۔"],
+        "en": ["Holding gold, cash, or business inventory above Nisab for years without paying 2.5%.", "Using artificial loopholes just before the Zakat due date to evade payment.", "Giving token charity while ignoring the actual calculated obligation."],
+        "ar": ["إمساك زكاة الذهب والنقود وعروض التجارة.", "التحايل لإسقاط الزكاة قبل تمام الحول.", "الاكتفاء بصدقات يسيرة دون حساب دقيق."],
+        "hi": ["सोने, नक़दी या व्यापारिक माल पर ज़कात न निकालना।", "ज़कात से बचने के लिए बहाने बनाना।", "सही हिसाब किए बिना कम राशि देना।"]
+      },
+      "whyProhibited": {
+        "ur": "زکوٰۃ مال کو پاک کرتی ہے، غربت کم کرتی ہے اور دولت کو چند ہاتھوں میں سمٹنے سے روکتی ہے۔",
+        "en": "Zakat purifies wealth, relieves poverty, and prevents wealth from stagnating among the rich alone.",
+        "ar": "الزكاة تطهر المال وتواسي الفقراء وتحفظ التوازن الاجتماعي.",
+        "hi": "ज़कात धन को पाक करती है और समाज में ग़रीबों का सहारा बनती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (9:34-35، 3:180) اور صحیح بخاری (1403) میں سخت ترین عذاب کی وعید۔",
+        "en": "Explicitly warned with severe torment in Quran (9:34–35, 3:180) and Sahih al-Bukhari (1403).",
+        "ar": "ثابتة بنص القرآن (9:34-35) وصحيح البخاري (1403).",
+        "hi": "क़ुरआन (9:34-35) और सहीह बुख़ारी (1403) में कठोर चेतावनी।"
+      },
+      "quranReferences": [
+        { "surahNumber": 9, "startAyah": 34, "endAyah": 35, "contextNote": { "ur": "سونا چاندی جمع کر کے زکوٰۃ نہ دینے والوں کے لیے دردناک عذاب کی وعید۔", "en": "Severe warning for those who hoard gold and silver without spending their due Zakat.", "ar": "وعيد شديد لمانعي زكاة الذهب والفضة.", "hi": "ज़कात न देने वालों के लिए दर्दनाक अज़ाब की चेतावनी।" } },
+        { "surahNumber": 3, "startAyah": 180, "endAyah": 180, "contextNote": { "ur": "بخل کیا گیا مال قیامت میں گلے کا طوق بنے گا۔", "en": "Wealth hoarded in stinginess will be collared around their necks on Resurrection Day.", "ar": "سيطوقون ما بخلوا به يوم القيامة.", "hi": "रोका गया माल क़ियामत में गले का तौक़ बनेगा।" } }
+      ],
+      "hadithIds": ["bukhari_1403"],
+      "worldlyConsequences": {
+        "ur": "مال سے برکت کا اٹھ جانا، بخل کا غلبہ اور معاشرتی ناہمواری کا بڑھنا۔",
+        "en": "Loss of Barakah in wealth, hardening of the heart, and widening economic inequality.",
+        "ar": "محق البركة وانتشار الفقر والطبقية.",
+        "hi": "धन की बरकत समाप्त होना और सामाजिक असमानता बढ़ना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "زکوٰۃ نہ دیا ہوا مال قیامت کے دن جہنم کی آگ میں تپایا جائے گا اور زہریلے سانپ کی شکل میں مسلط کیا جائے گا (9:35، بخاری 1403)۔",
+        "en": "Hoarded wealth without Zakat will be heated in Hellfire and represented as a venomous serpent on Resurrection Day (9:35; Bukhari 1403).",
+        "ar": "يكوى بها جباههم وجنوبهم وظهورهم ويُمثل المال شجاعاً أقرع.",
+        "hi": "ज़कात न दिया माल क़ियामत में ज़हरीले साँप के रूप में सामने आएगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "غریب خاندان بھوک اور قرض میں پھنس جاتے ہیں اور معاشرے میں حسد و جرائم بڑھتے ہیں۔",
+        "en": "Leaves vulnerable families in distress and fuels resentment and crime in society.",
+        "ar": "يعمق الفقر ويضعف التكافل الاجتماعي.",
+        "hi": "ग़रीब परिवार संकट में पड़ते हैं और समाज में असंतोष बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["ہر سال ہجری تاریخ مقرر کر کے درست حساب سے زکوٰۃ ادا کریں۔", "ایپ کے زکوٰۃ کیلکولیٹر سے سونا، نقدی اور تجارتی اثاثے شمار کریں۔", "مستحق رشتہ داروں اور فقراء کو ترجیح دیں۔"],
+        "en": ["Fix an annual Hijri Zakat anniversary and audit all zakatable assets accurately.", "Use a reliable Zakat calculator for gold, savings, and business inventory.", "Distribute promptly to eligible needy recipients."],
+        "ar": ["تحديد تاريخ هجري سنوي لحساب الزكاة بدقة.", "إخراج الزكاة للمستحقين فور وجوبها.", "تعويد النفس على الإنفاق والصدقة."],
+        "hi": ["हर वर्ष तय हिजरी तारीख़ को सही हिसाब से ज़कात निकालें।", "सोने, नक़दी और व्यापारिक माल का पूरा हिसाब करें।", "पात्र ज़रूरतमंदों तक समय पर पहुँचाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی توبہ کریں۔", "گزشتہ تمام برسوں کی واجب زکوٰۃ کا تخمینہ لگا کر ادا کریں۔", "آئندہ ہر سال پابندی سے ادائیگی کا عہد کریں۔"],
+        "en": ["Repent sincerely to Allah.", "Calculate and pay all unpaid Zakat from previous years.", "Commit to accurate, punctual annual payment going forward."],
+        "ar": ["التوبة النصوح.", "حساب وإخراج جميع الزكوات المتأخرة عن السنوات الماضية.", "الالتزام بأدائها سنوياً."],
+        "hi": ["सच्ची तौबा करें।", "पिछले सभी वर्षों की बकाया ज़कात अदा करें।", "आगे हर साल समय पर अदा करने का संकल्प लें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "گزشتہ برسوں کی زکوٰۃ توبہ سے معاف نہیں ہوتی بلکہ مستحقین کو ادا کرنا فرض ہے؛ اگر رقم بڑی ہو تو جلد از جلد اقساط میں ادا کر کے ذمہ فارغ کریں۔",
+        "en": "Past unpaid Zakat is a debt owed to eligible recipients and is not waived by verbal repentance; pay it immediately or in rapid scheduled installments.",
+        "ar": "الزكاة المتأخرة دين في الذمة لا يسقط بالتوبة بل يجب إخراجها لمستحقيها فوراً.",
+        "hi": "पिछले वर्षों की बकाया ज़कात माफ़ नहीं होती; उसे पात्र लोगों को अदा करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "زکوٰۃ کی فرضیت کا انکار کفر ہے، جبکہ بخل کی وجہ سے نہ دینا کبیرہ گناہ ہے۔ زیورات اور سرمایہ کاری کی تفصیلات میں فقہی آراء کے لیے معتبر مفتی سے رجوع کیا جا سکتا ہے۔",
+        "en": "Denying Zakat's obligation contradicts Islam, while withholding it out of stinginess is a major sin. Consult qualified jurists on nuanced assets like personal jewelry or stocks.",
+        "ar": "جحود وجوبها كفر، ومنعها بخلاً من أعظم الكبائر؛ وتُراعى المذاهب المعتبرة في تفصيل زكاة الحلي والأسهم.",
+        "hi": "कंजूसी से ज़कात रोकना बड़ा कबीरा गुनाह है; गहनों व निवेश के विवरण हेतु योग्य आलिम से सलाह लें।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 9:34-35", "url": "https://quran.com/9/34-35" },
+        { "title": "Sahih al-Bukhari 1403", "url": "https://sunnah.com/bukhari:1403" }
+      ],
+      "relatedSinIds": ["miserliness_bukhl", "consuming_charity_unjustly", "abandoning_salah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "breaking_ramadan_fast",
+      "arabicName": "الإفطار في رمضان عمداً بغير عذر",
+      "urduName": "بلا عذر رمضان کا روزہ چھوڑنا یا توڑنا",
+      "englishName": "Breaking or Skipping the Ramadan Fast Without Valid Excuse",
+      "hindiName": "बिना वैध कारण रमज़ान का रोज़ा तोड़ना या छोड़ना",
+      "categoryId": "major_sins",
+      "subcategoryId": "pillars_of_islam",
+      "subcategoryLabel": { "ur": "ارکانِ اسلام کی پامالی", "en": "Neglect of Islamic Pillars", "ar": "أركان الإسلام", "hi": "इस्लाम के स्तंभ" },
+      "definition": {
+        "ur": "بیماری، سفر یا کسی شرعی عذر کے بغیر رمضان المبارک کا فرض روزہ جان بوجھ کر نہ رکھنا یا دن میں توڑ دینا۔",
+        "en": "Deliberately omitting or invalidating an obligatory fast of Ramadan without valid legal excuse such as illness, travel, or menstruation.",
+        "ar": "ترك صيام يوم من رمضان أو إفساده في نهاره عمداً دون عذر شرعي كالمرض أو السفر.",
+        "hi": "बीमारी या यात्रा जैसे वैध कारण के बिना रमज़ान का फ़र्ज़ रोज़ा जानबूझकर छोड़ना या तोड़ना।"
+      },
+      "explanation": {
+        "ur": "رمضان کے روزے ہر عاقل، بالغ اور صحت مند مسلمان پر فرض ہیں۔ شریعت نے مریض، مسافر، حاملہ/مرضعہ اور حائضہ کو آسانی و رخصت دی ہے، لیکن بلا عذر روزہ توڑنا کبیرہ گناہ ہے (امام ذہبیؒ، الکبائر)۔",
+        "en": "Fasting Ramadan is an explicit pillar of Islam. While Islam grants merciful exemptions for illness, travel, pregnancy, nursing, and menstruation, violating the fast deliberately without excuse is a major sin.",
+        "ar": "صيام رمضان ركن واجب مع يسر الشريعة في رخص المريض والمسافر، أما تعمد الفطر بلا عذر فمن الكبائر.",
+        "hi": "रमज़ान का रोज़ा फ़र्ज़ है। शरीअत ने बीमार और मुसाफ़िर को छूट दी है, पर बिना कारण रोज़ा तोड़ना कबीरा गुनाह है।"
+      },
+      "examples": {
+        "ur": ["صرف گرمی یا بھوک کے خوف سے صحت مند ہوتے ہوئے روزہ نہ رکھنا۔", "دن میں جان بوجھ کر کھا پی کر یا ہمبستری سے روزہ توڑ دینا۔", "سگریٹ نوشی یا تمباکو سے روزہ فاسد کر لینا۔"],
+        "en": ["Skipping Ramadan fasts solely due to mild discomfort while healthy.", "Deliberately eating, drinking, or engaging in marital intimacy during daylight.", "Breaking the fast intentionally by smoking."],
+        "ar": ["ترك الصيام مع القدرة والصحة.", "الأكل أو الشرب أو الجماع عمداً في نهار رمضان.", "إفساد الصوم بالتدخين عمداً."],
+        "hi": ["स्वस्थ होते हुए भी रोज़ा न रखना।", "दिन में जानबूझकर खाना-पीना या धूम्रपान करना।", "बिना मजबूरी रोज़ा तोड़ देना।"]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ کے صریح فرض (2:183-185) اور ماہِ رمضان کی حرمت کی کھلی خلاف ورزی ہے۔",
+        "en": "It directly violates Allah's clear obligation (2:183–185) and disrespects the sanctity of Ramadan.",
+        "ar": "لمخالفة فرض صريح وانتهاك حرمة شهر رمضان المبارك.",
+        "hi": "यह अल्लाह के स्पष्ट आदेश और रमज़ान की पवित्रता का उल्लंघन है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:183-185)، صحیح بخاری (1936) اور اجماعِ فقہاء (الکبائر للذہبی) سے کبیرہ گناہ ثابت ہے۔",
+        "en": "Established as a major sin by Quran (2:183–185), Sahih al-Bukhari (1936), and scholarly consensus.",
+        "ar": "ثبت بالقرآن (2:183-185) وصحيح البخاري (1936) وإجماع أهل العلم.",
+        "hi": "क़ुरआन (2:183-185) और सहीह बुख़ारी (1936) से कबीरा गुनाह साबित है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 183, "endAyah": 185, "contextNote": { "ur": "رمضان کے روزوں کی فرضیت اور مریض و مسافر کے لیے شرعی رخصت۔", "en": "Obligation of Ramadan fasting alongside clear exemptions for the ill and travelers.", "ar": "فرضية صيام رمضان وبيان رخصة المريض والمسافر.", "hi": "रमज़ान के रोज़े की फ़र्ज़ियत और बीमार व मुसाफ़िर के लिए छूट।" } }
+      ],
+      "hadithIds": ["bukhari_1936"],
+      "worldlyConsequences": {
+        "ur": "روحانی تقویٰ سے محرومی اور کفارہ و قضا کا بھاری بوجھ۔",
+        "en": "Deprivation of Ramadan's spiritual purification and the heavy duty of Qada and Kaffarah.",
+        "ar": "الحرمان من بركة رمضان ولزوم القضاء والكفارة.",
+        "hi": "रमज़ान की बरकत से वंचित होना और क़ज़ा व कफ़्फ़ारे की ज़िम्मेदारी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "رمضان کا ایک دن بلا عذر ضائع کرنا آخرت میں سنگین جوابدہی اور عذاب کا موجب ہے۔",
+        "en": "Violating Ramadan carries grave accountability in the Hereafter without sincere repentance.",
+        "ar": "وعيد شديد على منتهك حرمة صيام رمضان بغير عذر.",
+        "hi": "बिना कारण रमज़ान का रोज़ा तोड़ने पर आख़िरत में सख़्त जवाबदेही है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھر اور معاشرے میں رمضان کی روحانی فضا متاثر ہوتی ہے اور بچوں پر منفی اثر پڑتا ہے۔",
+        "en": "Weakens the family's spiritual atmosphere and sets a poor example for children.",
+        "ar": "يضعف تعظيم شعائر الله في الأسرة والمجتمع.",
+        "hi": "परिवार के धार्मिक माहौल और बच्चों पर नकारात्मक असर पड़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["سحری کا اہتمام کریں اور دن کے اوقات میں مشقت کا توازن رکھیں۔", "روزے کی حالت میں بھوک یا غصے کے وقت ذکر و تلاوت میں مصروف رہیں۔", "طبی عذر ہو تو مستند مسلمان ڈاکٹر اور عالم سے مشورہ لیں۔"],
+        "en": ["Eat a nourishing Suhoor and pace heavy work prudently.", "Fill fasting hours with Quran and remembrance.", "If genuinely ill, consult a qualified physician and scholar rather than guessing."],
+        "ar": ["الحرص على السحور.", "شغل نهار رمضان بالقرآن والذكر.", "استشارة الطبيب والعالم عند وجود مرض."],
+        "hi": ["सहरी का नियमित पालन करें।", "दिन में क़ुरआन व ज़िक्र में व्यस्त रहें।", "वास्तविक बीमारी में डॉक्टर व आलिम से सलाह लें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["سچے دل سے توبہ و ندامت کریں۔", "چھوٹے ہوئے تمام روزوں کی قضا رکھیں۔", "اگر کفارہ لازم ہو تو مستند عالم سے تفصیل معلوم کر کے ادا کریں۔"],
+        "en": ["Repent sincerely with genuine remorse.", "Make up (Qada) every missed day diligently.", "Fulfill prescribed Kaffarah where applicable per scholarly guidance."],
+        "ar": ["التوبة النصوح.", "قضاء الأيام الفائتة.", "أداء الكفارة الواجبة في حال الجماع عمداً."],
+        "hi": ["दिल से सच्ची तौबा करें।", "सभी छूटे हुए रोज़ों की क़ज़ा रखें।", "लागू होने पर कफ़्फ़ारा अदा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کا حق ہے؛ ہمبستری سے روزہ توڑنے پر باتفاقِ فقہاء قضا اور بڑا کفارہ (ساٹھ مسلسل روزے یا ساٹھ مسکینوں کو کھانا) لازم ہے۔",
+        "en": "By consensus, breaking the fast intentionally via intercourse requires Qada plus major Kaffarah (60 consecutive fasts or feeding 60 needy persons).",
+        "ar": "يجب القضاء مع الكفارة المغلظة في الجماع عمداً بالإجماع.",
+        "hi": "जानबूझकर संभोग से रोज़ा तोड़ने पर क़ज़ा और बड़ा कफ़्फ़ारा सर्वसम्मति से अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "جان بوجھ کر کھانے پینے سے روزہ توڑنے پر حنفی و مالکی فقہاء قضا کے ساتھ کفارہ کے بھی قائل ہیں، جبکہ شافعی و حنبلی فقہاء توبہ و قضا لازم قرار دیتے ہیں۔",
+        "en": "For deliberately breaking the fast by eating/drinking, Hanafi and Maliki jurists require both Qada and Kaffarah, while Shafi'i and Hanbali jurists require sincere repentance and Qada.",
+        "ar": "في الأكل والشرب عمداً يوجب الحنفية والمالكية القضاء والكفارة، بينما يوجب الشافعية والحنابلة القضاء والتوبة النصوح.",
+        "hi": "जानबूझकर खाने-पीने से रोज़ा तोड़ने पर हनफ़ी-मालिकी क़ज़ा व कफ़्फ़ारा दोनों, जबकि शाफ़ई-हंबली क़ज़ा व तौबा ज़रूरी मानते हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:183-185", "url": "https://quran.com/2/183-185" },
+        { "title": "Sahih al-Bukhari 1936", "url": "https://sunnah.com/bukhari:1936" }
+      ],
+      "relatedSinIds": ["abandoning_salah", "fasting_prohibited_days", "neglecting_hajj_when_able"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "disobedience_parents",
+      "arabicName": "عقوق الوالدين",
+      "urduName": "والدین کی نافرمانی اور ایذا رسانی (عقوقِ والدین)",
+      "englishName": "Disobedience and Mistreatment of Parents (Uquq al-Walidayn)",
+      "hindiName": "माता-पिता की नाफ़रमानी और उन्हें कष्ट देना",
+      "categoryId": "major_sins",
+      "subcategoryId": "family_pillars",
+      "subcategoryLabel": { "ur": "والدین کے عظیم حقوق", "en": "Sacred Rights of Parents", "ar": "حقوق الوالدين", "hi": "माता-पिता के हक़" },
+      "definition": {
+        "ur": "جائز امور میں والدین کی نافرمانی کرنا، ان سے بدتمیزی یا جھڑک کر بات کرنا، یا بڑھاپے میں ان کی خدمت و کفالت سے غفلت برتنا۔",
+        "en": "Disobeying parents in lawful matters, speaking harshly or disrespectfully to them (even saying 'Uff'), or neglecting their care and dignity.",
+        "ar": "إيذاء الوالدين قولاً أو فعلاً، أو مخالفتهما في المعروف، أو التقصير في برهما وخدمتهما.",
+        "hi": "जायज़ बातों में माता-पिता की अवज्ञा करना, उनसे कठोर बोलना या उनकी सेवा में लापरवाही करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید میں متعدد مقامات پر اللہ کی توحید کے فوراً بعد والدین سے حسنِ سلوک کا حکم دیا گیا ہے (الاسراء 17:23)۔ والدین کے سامنے 'اُف' تک کہنے اور آواز بلند کرنے سے منع کیا گیا ہے۔ البتہ اگر والدین کسی گناہ یا شرک کا حکم دیں تو اس حکم کی اطاعت نہیں ہوگی، مگر پھر بھی ادب اور نرمی برقرار رکھنا واجب ہے (لقمان 31:15)۔",
+        "en": "Throughout the Quran, kindness to parents is paired directly after worshipping Allah alone (17:23). Even a sigh of irritation ('Uff') is forbidden. If parents ever command sin or Shirk, one must not obey the sin, yet must still accompany them in worldly life with courtesy and respect (31:15).",
+        "ar": "قرن الله بر الوالدين بتوحيده، ونهى عن أدنى درجات الأذى كالتأفف، وإذا أمرا بمعصية فلا طاعة لهما فيها مع بقاء المصاحبة بالمعروف.",
+        "hi": "क़ुरआन में तौहीद के तुरंत बाद माता-पिता से अच्छे व्यवहार का हुक्म है (17:23)। उन्हें 'उफ़' तक कहना मना है।"
+      },
+      "examples": {
+        "ur": ["والدین پر چیخنا، آنکھیں دکھانا یا جھڑک کر جواب دینا۔", "بڑھاپے میں انہیں تنہا چھوڑ دینا یا ان کے اخراجات سے جی چرانا۔", "والدین کو دوسروں کے سامنے شرمندہ یا حقیر کرنا۔"],
+        "en": ["Shouting at, rolling eyes at, or speaking harshly to parents.", "Abandoning elderly parents emotionally or financially.", "Humiliating parents in front of others or ignoring their calls."],
+        "ar": ["رفع الصوت على الوالدين أو نهرهما.", "إهمال رعايتهما ونفقتهما عند الكبر.", "التضجر من طلباتهما المشروعة."],
+        "hi": ["माता-पिता पर चिल्लाना या झिड़कना।", "बुढ़ापे में उन्हें अकेला छोड़ देना या ख़र्च न उठाना।", "दूसरों के सामने उनका अपमान करना।"]
+      },
+      "whyProhibited": {
+        "ur": "والدین انسان کے وجود، پرورش اور بے شمار قربانیوں کا ذریعہ ہیں؛ ان کی ناقدری شدید ناشکری اور ظلم ہے۔",
+        "en": "Parents are the means of one's existence and countless sacrifices; mistreating them is profound ingratitude and betrayal.",
+        "ar": "لأن الوالدين سبب الوجود والتربية والتضحية، وعقوقهما من أشد الجحود والظلم.",
+        "hi": "माता-पिता पालन-पोषण और अनगिनत त्याग का माध्यम हैं; उनका अनादर घोर कृतघ्नता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (5976، 6871) میں شرک کے فوراً بعد سب سے بڑا کبیرہ گناہ۔",
+        "en": "Listed immediately after Shirk among the greatest major sins in Sahih al-Bukhari (5976, 6871).",
+        "ar": "ثاني أكبر الكبائر بعد الشرك بنص الصحيحين (البخاري 5976).",
+        "hi": "सहीह बुख़ारी (5976, 6871) में शिर्क के तुरंत बाद सबसे बड़ा कबीरा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 23, "endAyah": 24, "contextNote": { "ur": "توحید کے بعد والدین سے احسان، اُف تک نہ کہنے اور ان کے لیے دعا کا حکم۔", "en": "Pairs worship of Allah with excellence toward parents, forbidding even 'Uff' and commanding humility and prayer for them.", "ar": "الأمر بالإحسان للوالدين والنهي عن التأفف وخفض جناح الذل لهما.", "hi": "तौहीद के साथ माता-पिता से एहसान और विनम्रता का आदेश।" } }
+      ],
+      "hadithIds": ["bukhari_5976", "bukhari_6871"],
+      "worldlyConsequences": {
+        "ur": "رزق اور زندگی سے برکت کا خاتمہ اور دنیا میں اپنی اولاد سے ویسی ہی ناقدری کا خطرہ۔",
+        "en": "Loss of blessing in life and livelihood, and emotional estrangement within one's own family.",
+        "ar": "ذهاب البركة وضيق الصدر ومخافة عقوق الأبناء في المستقبل.",
+        "hi": "जीवन की बरकत घटना और भविष्य में अपनी संतान से भी वही व्यवहार मिलने का ख़तरा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "والدین کا نافرمان اللہ کی ناراضگی اور آخرت کے شدید عذاب کی وعید کا مستحق ہے۔",
+        "en": "Disobeying parents incurs Allah's displeasure and grave warning of punishment in the Hereafter.",
+        "ar": "استحقاق سخط الله والوعيد الشديد في الآخرة.",
+        "hi": "माता-पिता की नाफ़रमानी अल्लाह की नाराज़गी और आख़िरत के अज़ाब का कारण है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندانی نظام ٹوٹ پھوٹ کا شکار ہوتا ہے اور بزرگ تنہائی و بے بسی کا شکار ہو جاتے ہیں۔",
+        "en": "Erodes intergenerational family bonds and leaves elders isolated and neglected.",
+        "ar": "يفكك الروابط الأسرية ويؤدي إلى إهمال كبار السن.",
+        "hi": "पारिवारिक ढाँचा टूटता है और बुज़ुर्ग अकेलेपन का शिकार होते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["والدین سے بات کرتے وقت لہجہ نیچا اور نرم رکھیں۔", "روزانہ ان کی خیریت پوچھیں اور خدمت کو سعادت سمجھیں۔", "ان کے لیے رب ارحمہما کما ربیانی صغیرا کی دعا کا معمول بنائیں۔"],
+        "en": ["Keep your tone gentle and respectful even when disagreeing.", "Check on them regularly and treat serving them as a gateway to Paradise.", "Pray daily for them using Quran 17:24."],
+        "ar": ["خفض الصوت واللين في الخطاب معهما.", "تفقدهما وخدمتهما باحتساب الأجر.", "الدعاء لهما بآية الإسراء (24)."],
+        "hi": ["माता-पिता से हमेशा विनम्र स्वर में बात करें।", "नियमित उनका हालचाल लें और सेवा करें।", "उनके लिए प्रतिदिन दुआ करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی توبہ کریں اور فوراً والدین سے عاجزی کے ساتھ معافی مانگیں۔", "ان کی خدمت، مالی معاونت اور دلجوئی سے ماضی کی تلافی کریں۔", "اگر والدین وفات پا چکے ہوں تو ان کے لیے دعا، استغفار، صدقہ جاریہ اور ان کے رشتہ داروں سے صلہ رحمی کریں۔"],
+        "en": ["Repent sincerely to Allah and humbly ask your parents for forgiveness.", "Serve them attentively and meet their emotional and material needs.", "If they have passed away, pray for them abundantly, give charity on their behalf, and honor their relatives and friends."],
+        "ar": ["التوبة إلى الله وطلب الرضا والعفو من الوالدين.", "مضاعفة البر والخدمة والنفقة.", "بعد وفاتهما: الدعاء لهما والصدقة وصلة أرحامهما."],
+        "hi": ["अल्लाह से तौबा करें और माता-पिता से विनम्रता से माफ़ी माँगें।", "उनकी सेवा और देखभाल बढ़ाएँ।", "यदि वे इस दुनिया में न हों तो उनके लिए दुआ, सदक़ा और उनके रिश्तेदारों से अच्छा व्यवहार करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "والدین کی زندگی میں ان کا راضی کرنا اور ان کے مالی و جذباتی حقوق ادا کرنا توبہ کا لازمی حصہ ہے۔",
+        "en": "Seeking their pardon and fulfilling their care and financial support is integral to sincere repentance.",
+        "ar": "استرضاؤهما والقيام بحقوقهما من تمام التوبة.",
+        "hi": "उनके जीवित रहते उन्हें राज़ी करना और उनकी देखभाल करना तौबा का आवश्यक हिस्सा है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علماء واضح کرتے ہیں کہ والدین کی اطاعت صرف جائز امور میں ہے؛ کسی گناہ یا ظلم (جیسے بیوی یا کسی اور پر ناحق ظلم) میں اطاعت جائز نہیں، البتہ ادب اور خیرخواہی ہر حال میں باقی رہتی ہے۔",
+        "en": "Scholars clarify that obedience to parents is strictly in lawful matters—never in committing sin or oppressing a spouse—while courtesy and kindness remain obligatory at all times.",
+        "ar": "الطاعة في المعروف فقط، فلا طاعة في معصية أو ظلم للزوجة أو غيرها، مع بقاء الأدب والبر.",
+        "hi": "माता-पिता की आज्ञापालन केवल जायज़ बातों में है; किसी गुनाह या अन्याय में नहीं, किंतु सम्मान हमेशा बनाए रखना है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:23-24", "url": "https://quran.com/17/23-24" },
+        { "title": "Sahih al-Bukhari 5976", "url": "https://sunnah.com/bukhari:5976" }
+      ],
+      "relatedSinIds": ["harming_parents_indirectly", "severing_family_ties", "neglecting_childrens_rights"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "zina_adultery",
+      "arabicName": "الزنا",
+      "urduName": "زنا (ناجائز جنسی تعلق)",
+      "englishName": "Zina (Unlawful Sexual Intercourse / Adultery & Fornication)",
+      "hindiName": "ज़िना (अवैध यौन संबंध / व्यभिचार)",
+      "categoryId": "major_sins",
+      "subcategoryId": "chastity_and_lineage",
+      "subcategoryLabel": { "ur": "عفت و نسب کا تحفظ", "en": "Protection of Chastity & Lineage", "ar": "حفظ العرض والنسب", "hi": "शील और वंश की रक्षा" },
+      "definition": {
+        "ur": "شرعی نکاح کے بغیر مرد و عورت کے درمیان ناجائز جنسی تعلق قائم کرنا۔",
+        "en": "Engaging in sexual intercourse outside a lawful Islamic marriage contract.",
+        "ar": "وطء محرم بين رجل وامرأة بغير عقد نكاح شرعي صحيح.",
+        "hi": "वैध विवाह (निकाह) के बिना स्थापित किया गया अवैध यौन संबंध।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاسراء 17:32) میں نہ صرف زنا بلکہ اس کے قریب جانے سے بھی منع فرمایا گیا ہے۔ اسلام نکاح کو آسان بناتا ہے اور عفت، خاندانی تقدس اور نسب کی حفاظت کو بنیادی مقصد قرار دیتا ہے۔",
+        "en": "Surah Al-Isra (17:32) forbids not only Zina itself but even approaching pathways that lead to it. Islam protects chastity, family stability, and lineage while encouraging lawful, dignified marriage.",
+        "ar": "نهى الله عن مجرد الاقتراب من الزنا ومقدماته حمايةً للأعراض والأنساب والأسرة.",
+        "hi": "क़ुरआन (17:32) न केवल ज़िना बल्कि उसके क़रीब जाने वाले रास्तों से भी मना करता है।"
+      },
+      "examples": {
+        "ur": ["نکاح سے پہلے ناجائز جسمانی تعلقات قائم کرنا۔", "شادی شدہ ہونے کے باوجود غیر محرم سے ناجائز تعلق (ازدواجی خیانت)۔", "جنسی بے راہ روی اور بدکاری کے اڈوں میں شریک ہونا۔"],
+        "en": ["Premarital unlawful sexual relationships.", "Extramarital affairs violating a marriage covenant.", "Engaging in commercial immorality or prostitution."],
+        "ar": ["العلاقات المحرمة قبل الزواج.", "الخيانة الزوجية بالوقوع في الفاحشة.", "ارتياد أماكن الفجور."],
+        "hi": ["विवाह से पहले अवैध संबंध।", "विवाह के बाहर अनैतिक संबंध।", "वेश्यावृत्ति या अनैतिक आचरण।"]
+      },
+      "whyProhibited": {
+        "ur": "زنا نسب کو خلط ملط کرتا ہے، خاندان تباہ کرتا ہے، جسمانی و نفسیاتی امراض پھیلاتا ہے اور عفت و اعتماد ختم کر دیتا ہے۔",
+        "en": "It corrupts lineage, destroys marriages and families, spreads disease and emotional trauma, and undermines human dignity.",
+        "ar": "لأنه يفسد الأنساب ويهدم الأسر وينشر الأمراض ويهتك الأعراض.",
+        "hi": "यह वंश को दूषित करता है, परिवार तोड़ता है और बीमारियाँ व नैतिक पतन फैलाता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (17:32، 25:68-69) اور صحیح بخاری (6810) و مسلم (86) میں عظیم کبیرہ گناہ۔",
+        "en": "Explicitly classified among the gravest major sins in Quran (17:32, 25:68–69) and Sahihayn (Bukhari 6810; Muslim 86).",
+        "ar": "من أكبر الكبائر بنص القرآن (25:68) والصحيحين (البخاري 6810).",
+        "hi": "क़ुरआन (17:32, 25:68-69) और सहीह बुख़ारी (6810) में प्रमुख कबीरा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 32, "endAyah": 32, "contextNote": { "ur": "زنا کے قریب بھی نہ جاؤ، بے شک یہ بے حیائی اور برا راستہ ہے۔", "en": "Do not even approach Zina; indeed, it is an immorality and an evil way.", "ar": "النهي عن الاقتراب من الزنا ومقدماته.", "hi": "ज़िना के क़रीब भी न जाओ, यह बेहद बेशर्मी और बुरा रास्ता है।" } },
+        { "surahNumber": 25, "startAyah": 68, "endAyah": 69, "contextNote": { "ur": "شرک اور قتل کے ساتھ زنا پر دوگنے عذاب کی وعید، اور آیت 70 میں سچی توبہ پر مغفرت۔", "en": "Severe warning paired with Shirk and murder, followed by hope of forgiveness upon sincere repentance (25:70).", "ar": "قرن الزنا بالشرك والقتل مع فتح باب التوبة في الآية التالية.", "hi": "कठोर चेतावनी के साथ अगली आयत में सच्ची तौबा पर माफ़ी की आशा।" } }
+      ],
+      "hadithIds": ["bukhari_6810", "muslim_86"],
+      "worldlyConsequences": {
+        "ur": "ایمان کا نور کمزور ہونا، خاندان کی تباہی اور امراض کا خطرہ۔ شرعی حدود کا نفاذ صرف مجاز شرعی عدالت کا اختیار ہے، افراد کو قانون ہاتھ میں لینے کی اجازت نہیں۔",
+        "en": "Erosion of faith, family breakdown, and health risks. Prescribed legal punishments belong solely to legitimate judicial courts under strict evidentiary standards—never individuals.",
+        "ar": "ضعف الإيمان وتفكك الأسرة؛ وإقامة الحدود من اختصاص القضاء الشرعي فقط بضوابطه الدقيقة.",
+        "hi": "ईमान और परिवार का नुक़सान। क़ानूनी दंड केवल वैध न्यायालय का अधिकार है, व्यक्तियों का नहीं।"
+      },
+      "afterlifeWarnings": {
+        "ur": "توبہ کے بغیر آخرت میں سخت رسوائی اور دوگنے عذاب کی وعید (الفرقان 25:69)۔",
+        "en": "Without repentance, carries severe warning of multiplied torment and humiliation in the Hereafter (25:69).",
+        "ar": "الوعيد بمضاعفة العذاب والخلود فيه مهاناً لمن لم يتب.",
+        "hi": "बिना तौबा आख़िरत में कठोर अज़ाब की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "ازدواجی اعتماد برباد ہوتا ہے، بچے غیر محفوظ ماحول میں پلتے ہیں اور معاشرے میں بے حیائی عام ہوتی ہے۔",
+        "en": "Destroys marital trust, harms children's stability, and spreads moral decay in society.",
+        "ar": "يهدم الثقة الزوجية ويضيع الأبناء ويفسد أخلاق المجتمع.",
+        "hi": "वैवाहिक विश्वास टूटता है और समाज में नैतिक पतन बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["بدنگاہی، خلوت اور ناجائز چیٹنگ سے مکمل اجتناب کریں۔", "استطاعت ہونے پر جلد از جلد سادہ شرعی نکاح کریں، ورنہ روزے رکھیں۔", "شرم و حیا اور تقویٰ والا ماحول اختیار کریں۔"],
+        "en": ["Guard your gaze and cut off unlawful private chats and seclusion.", "Pursue lawful marriage when able, or practice fasting to discipline desires.", "Avoid immodest media and maintain God-conscious company."],
+        "ar": ["غض البصر وتجنب الخلوة والمحادثات المحرمة.", "المبادرة إلى الزواج أو الصوم للوقاية.", "حفظ النفس عن المحتوى الفاحش."],
+        "hi": ["निगाह की हिफ़ाज़त करें और अवैध एकांत व चैटिंग से बचें।", "सक्षम होने पर वैध विवाह करें या रोज़ा रखें।", "अश्लील सामग्री से दूर रहें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["ناجائز تعلق کو اسی لمحے مکمل ختم کر کے تمام رابطے منقطع کریں۔", "اللہ کے حضور تنہائی میں سچی توبہ کریں اور اپنے گناہ پر پردہ رکھیں (لوگوں کے سامنے بیان نہ کریں)۔", "نیک اعمال، نماز اور استغفار کی کثرت کریں (الفرقان 25:70)۔"],
+        "en": ["Sever all unlawful contact immediately and permanently.", "Repent privately and sincerely to Allah without exposing your past sin publicly.", "Follow repentance with consistent prayer, charity, and righteous deeds (25:70)."],
+        "ar": ["قطع العلاقة المحرمة فوراً وبلا رجعة.", "التوبة النصوح سراً والستر بستر الله.", "الإكثار من العمل الصالح (25:70)."],
+        "hi": ["अवैध संबंध और सभी संपर्क तुरंत समाप्त करें।", "अकेले में केवल अल्लाह से सच्ची तौबा करें और गुनाह का प्रचार न करें।", "नेक अमल और नमाज़ की पाबंदी करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی کے ساتھ زبردستی یا استحصال ہوا ہو تو یہ سنگین ظلم ہے جس میں قانونی انصاف اور تلافی لازم ہے؛ بصورتِ دیگر خالص توبہ اور اللہ کی پردہ پوشی پر قائم رہنا ہے۔",
+        "en": "If coercion or exploitation occurred, full legal accountability applies; otherwise, sincere private Tawbah and permanent cessation suffice without exposing oneself.",
+        "ar": "إن كان فيه اعتداء أو إكراه فله حق قضائي؛ وإلا فالتوبة النصوح بين العبد وربه مع الستر.",
+        "hi": "यदि ज़बरदस्ती हुई हो तो क़ानूनी जवाबदेही है; अन्यथा सच्ची गुप्त तौबा और पूर्ण त्याग ज़रूरी है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اسلام میں عفت کی حفاظت کے لیے چار عینی گواہوں کی انتہائی سخت شرط رکھی گئی ہے تاکہ کسی پر بلا ثبوت الزام نہ لگے، اور توبہ کا دروازہ ہمیشہ کھلا ہے۔",
+        "en": "Islamic law places an exceptionally high evidentiary bar (four eyewitnesses before a court) to protect honor from false rumors while keeping the door of private repentance wide open.",
+        "ar": "شددت الشريعة شروط الإثبات القضائي بأربعة شهود صيانةً للأعراض، وأبقت باب التوبة مفتوحاً للتائبين.",
+        "hi": "शरीअत ने झूठे आरोपों से सम्मान की रक्षा हेतु अत्यंत कठोर न्यायिक शर्तें रखी हैं और तौबा का दरवाज़ा खुला रखा है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:32", "url": "https://quran.com/17/32" },
+        { "title": "Sahih al-Bukhari 6810", "url": "https://sunnah.com/bukhari:6810" }
+      ],
+      "relatedSinIds": ["approaches_to_zina_khalwah", "false_accusation_qadhf", "unlawful_gaze_badnigahi"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "riba_usury",
+      "arabicName": "أكل الربا والتعامل به",
+      "urduName": "سود (ربا) لینا، دینا یا اس میں معاونت کرنا",
+      "englishName": "Riba (Usury and Interest-Based Transactions)",
+      "hindiName": "सूद (ब्याज / रिबा) लेना या देना",
+      "categoryId": "major_sins",
+      "subcategoryId": "financial_pillars",
+      "subcategoryLabel": { "ur": "مالی حرمت و معاشی عدل", "en": "Economic Justice & Prohibited Wealth", "ar": "المحرمات المالية الكبرى", "hi": "आर्थिक न्याय व हराम कमाई" },
+      "definition": {
+        "ur": "قرض پر مشروط اضافی رقم (سود) لینا یا دینا، یا ہم جنس اموالِ ربویہ کے تبادلے میں ناجائز زیادتی کرنا۔",
+        "en": "Charging or paying predetermined interest on loans, or engaging in unequal/deferred prohibited exchanges of ribawi commodities.",
+        "ar": "الزيادة المشروطة على رأس المال في القرض أو التفاضل المحرم في الأموال الربوية.",
+        "hi": "क़र्ज़ पर तय अतिरिक्त राशि (ब्याज) लेना या देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید میں واحد مالی گناہ جس پر اللہ اور اس کے رسول ﷺ کی طرف سے اعلانِ جنگ فرمایا گیا ہے وہ سود ہے (البقرۃ 2:279)۔ صحیح مسلم (1598) میں سود کھانے، کھلانے، لکھنے اور گواہی دینے سب پر لعنت آئی ہے۔",
+        "en": "Riba is the only financial sin against which the Quran declares war from Allah and His Messenger (2:279). Sahih Muslim (1598) extends condemnation to taking, paying, drafting, and witnessing interest contracts.",
+        "ar": "الربا الذنب المالي الوحيد الذي أُعلن فيه الحرب من الله ورسوله، ولُعن آكله وموكله وكاتبه وشاهداه.",
+        "hi": "सूद एकमात्र आर्थिक गुनाह है जिसके विरुद्ध क़ुरआन (2:279) में अल्लाह और उसके रसूल की ओर से सख़्त ऐलान है।"
+      },
+      "examples": {
+        "ur": ["سودی قرض لے کر یا دے کر ماہانہ/سالانہ سود وصول یا ادا کرنا۔", "کریڈٹ کارڈ پر تاخیر سے ادائیگی کر کے سود ادا کرنا۔", "سودی سیونگ اکاؤنٹس یا بانڈز سے یقینی سود کمانا۔"],
+        "en": ["Lending or borrowing money with predetermined interest rates.", "Carrying revolving interest balances on credit cards.", "Earning fixed interest from conventional interest-bearing accounts or bonds."],
+        "ar": ["القروض الربوية بفائدة مشروطة.", "فوائد بطاقات الائتمان المتأخرة.", "الودائع البنكية ذات الفائدة الثابتة."],
+        "hi": ["ब्याज पर क़र्ज़ लेना या देना।", "क्रेडिट कार्ड पर ब्याज देना।", "ब्याज वाले खातों से सुनिश्चित ब्याज कमाना।"]
+      },
+      "whyProhibited": {
+        "ur": "سود محنت اور شراکت کے بغیر کمزور مقروض کا استحصال کرتا ہے اور معاشرے میں قرضوں کا جال و معاشی ظلم پھیلاتا ہے۔",
+        "en": "Riba exploits borrowers without sharing risk or labor, concentrating wealth unfairly and trapping families in perpetual debt.",
+        "ar": "لأنه ظلم واستغلال للمحتاج وكسب بلا جهد ولا مخاطرة تجارية حقيقية.",
+        "hi": "ब्याज बिना श्रम व साझेदारी के ज़रूरतमंदों का शोषण करता है और क़र्ज़ का जाल फैलाता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:275-279) اور صحیح بخاری (2766) و مسلم (1598) میں سات ہلاک کرنے والے کبیرہ گناہوں میں شامل۔",
+        "en": "Explicitly among the seven destructive major sins (Quran 2:275–279; Bukhari 2766; Muslim 1598).",
+        "ar": "من السبع الموبقات بنص القرآن (2:275-279) والصحيحين.",
+        "hi": "क़ुरआन (2:275-279) और सहीह मुस्लिम (1598) में सात प्रमुख कबीरा गुनाहों में शामिल।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 275, "endAyah": 275, "contextNote": { "ur": "اللہ نے تجارت کو حلال اور سود کو حرام قرار دیا ہے۔", "en": "Allah has permitted lawful trade and forbidden Riba.", "ar": "أحل الله البيع وحرم الربا.", "hi": "अल्लाह ने व्यापार को हलाल और सूद को हराम क़रार दिया है।" } },
+        { "surahNumber": 2, "startAyah": 278, "endAyah": 279, "contextNote": { "ur": "سود نہ چھوڑنے پر اللہ اور رسول ﷺ کی طرف سے جنگ کا اعلان۔", "en": "Command to give up remaining Riba or be informed of war from Allah and His Messenger.", "ar": "الأمر بترك ما بقي من الربا وتهديد المصر بحرب من الله ورسوله.", "hi": "सूद न छोड़ने पर अल्लाह और उसके रसूल की ओर से गंभीर चेतावनी।" } }
+      ],
+      "hadithIds": ["muslim_1598", "bukhari_2766"],
+      "worldlyConsequences": {
+        "ur": "مال کی برکت مٹ جانا (2:276)، ذہنی دباؤ اور قرض کے بوجھ میں پھنسنا۔",
+        "en": "Allah destroys the blessing of Riba (2:276), leaving households burdened by anxiety and debt.",
+        "ar": "يمحق الله الربا وينزع بركة المال.",
+        "hi": "धन की बरकत मिट जाती है और क़र्ज़ का तनाव बढ़ता है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سود خور قیامت کے دن حواس باختہ اٹھیں گے اور توبہ نہ کرنے پر جہنم کی شدید وعید ہے (2:275)۔",
+        "en": "Consumers of Riba face humiliation on Resurrection Day and grave Hellfire warning if unrepentant (2:275).",
+        "ar": "لا يقومون إلا كما يقوم الذي يتخبطه الشيطان من المس.",
+        "hi": "बिना तौबा क़ियामत के दिन घोर अपमान और अज़ाब की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "امیر مزید امیر اور غریب قرض کے بوجھ تلے دب کر دیوالیہ ہو جاتا ہے؛ معیشت میں مہنگائی و بے چینی پھیلتی ہے۔",
+        "en": "Deepens the wealth gap, bankrupts struggling families, and destabilizes communities through debt crises.",
+        "ar": "يوسع الفجوة بين الأغنياء والفقراء ويدمر الاستقرار الاقتصادي.",
+        "hi": "अमीर-ग़रीब की खाई बढ़ती है और परिवार क़र्ज़ के बोझ तले दबते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["بلا سود بینک اکاؤنٹس اور شرعی متبادل (مضاربہ، مرابحہ) اختیار کریں۔", "قناعت کے ساتھ اپنی آمدنی میں گزارا کریں اور غیر ضروری قرضوں سے بچیں۔", "کسی کاروباری معاہدے پر دستخط سے پہلے شرعی پہلو چیک کریں۔"],
+        "en": ["Use non-interest accounts and verified Sharia-compliant financing alternatives.", "Live within your means and avoid unnecessary debt.", "Review contracts carefully before signing to ensure zero interest clauses."],
+        "ar": ["استخدام الحسابات غير الربوية والبدائل الشرعية.", "القناعة وتجنب القروض الاستهلاكية.", "مراجعة العقود المالية قبل التوقيع."],
+        "hi": ["ब्याज-मुक्त खाते और शरीअत-अनुकूल विकल्प अपनाएँ।", "अपनी आय में संतोष रखें और अनावश्यक क़र्ज़ से बचें।", "अनुबंध पर हस्ताक्षर से पहले शर्तें जाँचें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["سچے دل سے توبہ کریں اور سودی معاہدے جلد از جلد ختم کریں۔", "اگر کسی کو سودی قرض دیا ہو تو صرف اصل رقم واپس لیں اور سود معاف کر دیں (2:279)۔", "پہلے سے جمع شدہ سود کو ثواب کی نیت کے بغیر محتاجوں میں نکال کر مال پاک کریں۔"],
+        "en": ["Repent sincerely and exit interest contracts as quickly as possible.", "If you are a lender, collect only your principal and waive all interest (2:279).", "Purge previously accumulated interest by giving it to the needy strictly to cleanse your wealth."],
+        "ar": ["التوبة الفورية وإنهاء المعاملات الربوية.", "الالتزام بأخذ رأس المال فقط للمقرض (2:279).", "التخلص من الفوائد المحرمة السابقة في وجوه الخير."],
+        "hi": ["सच्ची तौबा करें और ब्याज वाले सौदे जल्द बंद करें।", "क़र्ज़ देने वाले केवल मूलधन लें और ब्याज छोड़ दें।", "पहले से आए ब्याज को पाक होने की नियत से ज़रूरतमंदों में निकाल दें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی متعین مقروض سے سود وصول کیا ہو تو اسے واپس لوٹانا واجب ہے؛ بینک سے ملنے والا سود محتاجوں میں نکال دیا جائے۔",
+        "en": "Interest collected from an identifiable individual should be refunded to them; institutional interest is purged to the poor without intending charity reward.",
+        "ar": "ما أُخذ من شخص معين يُرد إليه، وفوائد البنوك يُتخلص منها للفقراء دون نية ثواب الصدقة.",
+        "hi": "किसी व्यक्ति से लिया ब्याज उसे लौटाएँ, और बैंक से मिला ब्याज पाक होने की नियत से ज़रूरतमंदों को दे दें।"
+      },
+      "scholarlyNotes": {
+        "ur": "تمام مکاتبِ فکر سود کی حرمت پر متفق ہیں۔ انتہائی اضطرار یا موجودہ مالی مصنوعات کے تفصیلی احکام کے لیے مستند فقہ اکیڈمی یا مفتی سے رجوع ضروری ہے۔",
+        "en": "All schools agree unanimously on the prohibition of Riba. For complex contemporary financial products or extreme hardship cases, consult recognized Fiqh councils or qualified muftis.",
+        "ar": "تحريم الربا مجمع عليه بين جميع المذاهب، ويُرجع للمجامع الفقهية في النوازل المصرفية المعاصرة.",
+        "hi": "सूद की मनाही पर सभी मसलक एकमत हैं; आधुनिक वित्तीय मामलों में योग्य मुफ़्ती से सलाह लें।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:275-279", "url": "https://quran.com/2/275-279" },
+        { "title": "Sahih Muslim 1598", "url": "https://sunnah.com/muslim:1598" }
+      ],
+      "relatedSinIds": ["unlawful_earnings_haram_income", "bribery_rishwah", "willful_debt_default"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "consuming_orphan_wealth",
+      "arabicName": "أكل مال اليتيم ظلماً",
+      "urduName": "یتیم کا مال ناحق کھانا",
+      "englishName": "Consuming an Orphan's Wealth Unjustly",
+      "hindiName": "अनाथ (यतीम) का माल नाहक़ खाना",
+      "categoryId": "major_sins",
+      "subcategoryId": "protecting_vulnerable",
+      "subcategoryLabel": { "ur": "کمزوروں کے مالی حقوق", "en": "Financial Rights of the Vulnerable", "ar": "حقوق اليتامى", "hi": "कमज़ोरों के माली हक़" },
+      "definition": {
+        "ur": "یتیم بچے کی وراثت، جائیداد یا امانت پر ناحق قبضہ کرنا، خرد برد کرنا یا اپنے ذاتی مفاد میں خرچ کرنا۔",
+        "en": "Misappropriating, embezzling, or unjustly consuming the inheritance, property, or trust funds belonging to an orphan.",
+        "ar": "الاستيلاء على مال اليتيم أو التصرف فيه بغير حق أو تبديل جيده برديئه.",
+        "hi": "अनाथ बच्चे की विरासत, संपत्ति या अमानत को नाहक़ हड़पना या निजी उपयोग में खर्च करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:10) میں یتیم کا مال ظلم سے کھانے کو اپنے پیٹ میں آگ بھرنے سے تشبیہ دی گئی ہے، اور صحیح بخاری (2766) میں اسے سات ہلاک کرنے والے گناہوں میں شمار کیا گیا ہے۔ البتہ فقیر سرپرست کے لیے معروف طریقے سے مناسب اجرت کی گنجائش قرآن (4:6) میں بیان ہوئی ہے۔",
+        "en": "Surah An-Nisa (4:10) declares that those who consume an orphan's wealth unjustly only consume fire into their bellies, and Sahih al-Bukhari (2766) lists it among the seven destructive sins. A poor guardian may only take fair, modest compensation for real stewardship as permitted by Quran 4:6.",
+        "ar": "وصف القرآن أكل مال اليتيم ظلماً بأكل النار في البطون، وهو من السبع الموبقات في الصحيحين.",
+        "hi": "क़ुरआन (4:10) के अनुसार यतीम का माल नाहक़ खाने वाले अपने पेट में आग भरते हैं।"
+      },
+      "examples": {
+        "ur": ["بھائی یا رشتہ دار کے انتقال کے بعد اس کے یتیم بچوں کی زمین یا مکان پر قبضہ کرنا۔", "یتیم کے لیے آنے والے صدقات و عطیات خود استعمال کر لینا۔", "یتیم کے بالغ ہونے پر اس کی امانت واپس نہ کرنا یا جعلی حساب دکھانا۔"],
+        "en": ["Seizing land or inheritance left for orphaned nieces or nephews.", "Diverting donations meant for orphans for personal spending.", "Failing to hand over an orphan's assets upon maturity or falsifying records."],
+        "ar": ["الاستيلاء على ميراث أبناء الأخ المتوفى.", "أخذ التبرعات المخصصة للأيتام.", "المماطلة في تسليم مال اليتيم عند رشده."],
+        "hi": ["मृत रिश्तेदार के अनाथ बच्चों की ज़मीन या विरासत हड़पना।", "अनाथों के लिए आए दान को ख़ुद इस्तेमाल करना।", "वयस्क होने पर अनाथ की संपत्ति न लौटाना।"]
+      },
+      "whyProhibited": {
+        "ur": "یتیم بے سہارا ہوتا ہے اور اپنا دفاع نہیں کر سکتا؛ اس کا حق مارنا کمزور ترین طبقے پر سنگین ترین ظلم ہے۔",
+        "en": "Orphans cannot defend their own financial interests; exploiting their vulnerability is a grave betrayal of trust.",
+        "ar": "لضعف اليتيم وعجزه عن الدفاع عن حقه، فالتعدي عليه خيانة لأمانة عظيمة.",
+        "hi": "अनाथ अपना बचाव नहीं कर सकते; उनका हक़ मारना घोर अन्याय और विश्वासघात है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:10، 6:152) اور صحیح بخاری (2766) میں سات ہلاک کرنے والے کبیرہ گناہوں میں شامل۔",
+        "en": "Explicitly listed among the seven destructive major sins (Quran 4:10, 6:152; Bukhari 2766).",
+        "ar": "من السبع الموبقات بنص القرآن (4:10) وصحيح البخاري (2766).",
+        "hi": "क़ुरआन (4:10) और सहीह बुख़ारी (2766) में सात प्रमुख कबीरा गुनाहों में शामिल।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 10, "endAyah": 10, "contextNote": { "ur": "یتیم کا مال ظلم سے کھانے والے اپنے پیٹ میں آگ بھرتے ہیں۔", "en": "Those who unjustly consume orphans' wealth only consume fire into their bellies.", "ar": "إنما يأكلون في بطونهم ناراً وسيصلون سعيراً.", "hi": "यतीम का माल नाहक़ खाने वाले अपने पेट में आग भरते हैं।" } },
+        { "surahNumber": 6, "startAyah": 152, "endAyah": 152, "contextNote": { "ur": "یتیم کے مال کے قریب نہ جاؤ مگر بہترین اصلاحی طریقے سے۔", "en": "Do not approach the orphan's wealth except in the best manner that improves it.", "ar": "ولا تقربوا مال اليتيم إلا بالتي هي أحسن.", "hi": "यतीम के माल के क़रीब केवल उसकी भलाई के लिए जाओ।" } }
+      ],
+      "hadithIds": ["bukhari_2766"],
+      "worldlyConsequences": {
+        "ur": "گھر اور مال سے برکت کا خاتمہ، خاندانی دشمنیاں اور قانونی گرفت۔",
+        "en": "Loss of Barakah, bitter family rifts, and legal liability.",
+        "ar": "محق البركة والعداوات الأسرية والمساءلة القانونية.",
+        "hi": "बरकत का नष्ट होना, पारिवारिक शत्रुता और क़ानूनी कार्रवाई।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآن کے مطابق ظالم سرپرست عنقریب بھڑکتی آگ میں داخل ہوگا (النساء 4:10)۔",
+        "en": "Quran 4:10 warns that the unjust consumer will burn in a blazing Fire.",
+        "ar": "سيصلون سعيراً يوم القيامة إن لم يتوبوا ويردوا الحقوق.",
+        "hi": "क़ुरआन (4:10) में भड़कती आग की सख़्त चेतावनी दी गई है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "یتیم بچے تعلیم اور مستقبل سے محروم ہو جاتے ہیں اور معاشرے میں بے اعتمادی پھیلتی ہے۔",
+        "en": "Deprives orphaned children of education and security, breeding lifelong trauma and social mistrust.",
+        "ar": "يضيع مستقبل الأيتام ويهدم الثقة بين الأقارب.",
+        "hi": "अनाथ बच्चों का भविष्य और शिक्षा बर्बाद हो जाती है।"
+      },
+      "preventionSteps": {
+        "ur": ["یتیم کے مال کا الگ شفاف حساب کتاب اور گواہ رکھیں (4:6)۔", "یتیم کا مال اپنے مال میں بلا ضرورت مخلوط نہ کریں۔", "یتیم کی کفالت کو جنت میں نبی ﷺ کی رفاقت کا ذریعہ سمجھیں (بخاری 5304)۔"],
+        "en": ["Maintain separate, documented accounts and witnesses for all orphan assets (4:6).", "Keep orphan property distinct from personal finances.", "View orphan stewardship as an honor leading to closeness to the Prophet ﷺ (Bukhari 5304)."],
+        "ar": ["فصل مال اليتيم وتوثيقه بالشهود (4:6).", "استثمار ماله بما ينفعه بأمانة.", "استحضار أجر كفالة اليتيم."],
+        "hi": ["अनाथ की संपत्ति का अलग व पारदर्शी हिसाब रखें।", "अपनी निजी संपत्ति से उसे अलग रखें।", "अनाथ की देखभाल को महान नेकी समझें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی توبہ کریں۔", "یتیم کا پورا مال، جائیداد اور اس کا جائز منافع فوراً واپس لوٹائیں۔", "یتیم سے معافی مانگیں اور اس کی خیر خواہی کریں۔"],
+        "en": ["Repent sincerely to Allah.", "Return every penny of the misappropriated wealth and property immediately.", "Seek the orphan's forgiveness and support their well-being."],
+        "ar": ["التوبة النصوح.", "رد كامل مال اليتيم ومستحقاته فوراً.", "الاعتذار منه والإحسان إليه."],
+        "hi": ["अल्लाह से सच्ची तौबा करें।", "अनाथ का पूरा धन व संपत्ति तुरंत लौटाएँ।", "उससे माफ़ी माँगें और उसकी भलाई करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "پوری رقم یا جائیداد گواہوں کی موجودگی میں یتیم (یا اس کے امین سرپرست) کے سپرد کرنا توبہ کی لازمی شرط ہے۔",
+        "en": "Full restitution of the asset or its fair value before witnesses to the orphan (or a trustworthy guardian) is mandatory for valid repentance.",
+        "ar": "رد كامل الحق إلى اليتيم أو وصيّه الأمين شرط أساسي لصحة التوبة.",
+        "hi": "गवाहों की मौजूदगी में पूरी संपत्ति या उसका मूल्य लौटाना तौबा की अनिवार्य शर्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "قرآن (4:6) میں مالدار سرپرست کو یتیم کے مال سے مکمل پرہیز کرنے اور فقیر سرپرست کو محض ضرورت و معروف کے مطابق اجرت لینے کی وضاحت ہے۔",
+        "en": "Quran 4:6 instructs wealthy guardians to abstain entirely from the orphan's funds, while permitting a poor guardian only reasonable sustenance commensurate with stewardship.",
+        "ar": "فصّل القرآن في آية النساء (6) بين الوصي الغني فيستعفف والفقير فيأكل بالمعروف.",
+        "hi": "क़ुरआन (4:6) के अनुसार संपन्न संरक्षक को अनाथ के माल से पूरी तरह बचना चाहिए।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:10", "url": "https://quran.com/4/10" },
+        { "title": "Sahih al-Bukhari 2766", "url": "https://sunnah.com/bukhari:2766" }
+      ],
+      "relatedSinIds": ["mistreating_orphans_weak", "unjust_inheritance_denial", "breach_of_trust_khiyanah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "fleeing_battlefield",
+      "arabicName": "التولي يوم الزحف",
+      "urduName": "میدانِ جہاد سے فرار (شرعی حالات میں)",
+      "englishName": "Deserting the Battlefield (Under Relevant Legal Conditions)",
+      "hindiName": "युद्ध के मैदान से भागना (शरई परिस्थितियों में)",
+      "categoryId": "major_sins",
+      "subcategoryId": "collective_defense",
+      "subcategoryLabel": { "ur": "اجتماعی دفاع و امانت", "en": "Collective Defense & Duty", "ar": "الواجبات الجماعية", "hi": "सामूहिक रक्षा कर्तव्य" },
+      "definition": {
+        "ur": "مجاز اسلامی ریاست کے دفاعی معرکے میں شرعی شرائط کے تحت صفِ مقابلہ سے بزدلی کے باعث پیٹھ پھیر کر بھاگ جانا۔",
+        "en": "Deserting a legitimate state-authorized defensive battlefield out of cowardice when the specific Quranic conditions apply (excluding tactical repositioning or joining another unit).",
+        "ar": "الفرار من صف القتال المشروع دفاعاً عن الأمة في الحالات المنصوص عليها شرعاً، ما لم يكن متحرفاً لقتال أو متحيزاً إلى فئة.",
+        "hi": "वैध रक्षात्मक युद्ध में कायरता से पीठ दिखाकर भाग जाना (रणनीतिक पुनर्गठन को छोड़कर)।"
+      },
+      "explanation": {
+        "ur": "سورۃ الانفال (8:15-16) میں جائز دفاعی جنگ سے فرار کو غضبِ الٰہی کا باعث قرار دیا گیا ہے، سوائے جنگی حکمتِ عملی (تحرف للقتال) یا دوسری جماعت سے ملنے کے۔ واضح رہے کہ عسکری دفاع صرف مجاز ریاست کا اختیار ہے، کسی نجی گروہ یا فرد کو تشدد کا حق نہیں۔",
+        "en": "Surah Al-Anfal (8:15–16) warns gravely against deserting a legitimate battlefront except for tactical maneuvering or regrouping with another unit. Islamic jurisprudence firmly affirms that military defense belongs solely to lawful state authority—never private individuals or vigilante factions.",
+        "ar": "بينت سورة الأنفال (15-16) حرمة الفرار مع استثناء التحرف للقتال أو التحيز إلى فئة؛ والقتال المشروع منوط بولي الأمر والسلطة الشرعية فقط.",
+        "hi": "सूरह अल-अनफ़ाल (8:15-16) में वैध रक्षात्मक युद्ध से भागने की मनाही है, जबकि सैन्य रक्षा केवल वैध राज्य का अधिकार है।"
+      },
+      "examples": {
+        "ur": ["ریاستی دفاعی ذمہ داری کے دوران ساتھیوں کو خطرے میں چھوڑ کر فرار ہونا۔", "بے بنیاد افواہیں پھیلا کر دفاعی حوصلے پست کرنا۔"],
+        "en": ["Abandoning comrades on a lawful defensive front during combat.", "Spreading panic or deserting sworn national defense duties in crisis."],
+        "ar": ["ترك الثغور والفرار وقت الالتحام بغير خطة عسكرية.", "خذلان الصفوف وبث الرعب."],
+        "hi": ["रक्षा कर्तव्य के समय साथियों को संकट में छोड़कर भागना।", "संकट के समय घबराहट फैलाना।"]
+      },
+      "whyProhibited": {
+        "ur": "فرار سے ساتھیوں کی جانیں خطرے میں پڑتی ہیں، اجتماعی تحفظ ٹوٹتا ہے اور عام شہریوں کو نقصان پہنچتا ہے۔",
+        "en": "Desertion endangers comrades, collapses collective defense, and exposes innocent civilians to harm.",
+        "ar": "لأنه يكسر الصفوف ويعرّض الأرواح والأوطان للهلاك.",
+        "hi": "इससे साथियों और निर्दोष नागरिकों की सुरक्षा ख़तरे में पड़ जाती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (8:15-16) اور صحیح بخاری (2766) میں سات ہلاک کرنے والے کبیرہ گناہوں میں شامل۔",
+        "en": "Explicitly counted among the seven destructive major sins (Quran 8:15–16; Bukhari 2766).",
+        "ar": "من السبع الموبقات بنص سورة الأنفال (16) وصحيح البخاري (2766).",
+        "hi": "क़ुरआन (8:15-16) और सहीह बुख़ारी (2766) में सात प्रमुख कबीरा गुनाहों में शामिल।"
+      },
+      "quranReferences": [
+        { "surahNumber": 8, "startAyah": 15, "endAyah": 16, "contextNote": { "ur": "میدانِ مقابلہ سے فرار کی ممانعت اور جنگی حکمتِ عملی کا استثناء۔", "en": "Prohibits turning backs in battle while explicitly exempting tactical repositioning or regrouping.", "ar": "النهي عن التولي يوم الزحف مع استثناء التحرف والتحيز.", "hi": "युद्ध से भागने की मनाही और रणनीतिक पुनर्गठन की छूट।" } }
+      ],
+      "hadithIds": ["bukhari_2766"],
+      "worldlyConsequences": {
+        "ur": "اجتماعی شکست کا خطرہ، ذلت اور قانونی عسکری جوابدہی (مجاز اداروں کے تحت)۔",
+        "en": "Risk of collective defeat, disgrace, and accountability under lawful military courts.",
+        "ar": "الهزيمة وضياع الأمن والمساءلة النظامية.",
+        "hi": "सामूहिक क्षति और वैध सैन्य क़ानूनी जवाबदेही।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ الانفال (8:16) میں اللہ کے غضب اور جہنم کے ٹھکانے کی وعید ہے۔",
+        "en": "Quran 8:16 warns of incurring Allah's wrath and Hellfire if unrepentant.",
+        "ar": "فقد باء بغضب من الله ومأواه جهنم.",
+        "hi": "क़ुरआन (8:16) में अल्लाह के क्रोध और जहन्नम की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرتی سلامتی، امانت اور باہمی اعتماد کو شدید دھچکا لگتا ہے۔",
+        "en": "Shatters collective security, civic trust, and protection of vulnerable citizens.",
+        "ar": "يهدد أمن المجتمع بأسره ويكسر الثقة.",
+        "hi": "समाज की सुरक्षा और आपसी विश्वास को गंभीर क्षति पहुँचती है।"
+      },
+      "preventionSteps": {
+        "ur": ["صبر، استقامت اور اللہ پر توکل کی تربیت پیدا کریں۔", "اپنی عوامی اور دفاعی ذمہ داریوں کو امانت سمجھ کر نبھائیں۔"],
+        "en": ["Cultivate courage, steadfastness, and trust in Allah.", "Honor sworn public and defensive duties faithfully."],
+        "ar": ["الاستعانة بالله والصبر والثبات.", "أداء الأمانة والمسؤولية بإخلاص."],
+        "hi": ["धैर्य, साहस और अल्लाह पर भरोसा रखें।", "अपनी सार्वजनिक व रक्षा ज़िम्मेदारियाँ ईमानदारी से निभाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ کے حضور ندامت کے ساتھ سچی توبہ کریں۔", "اپنی ذمہ داری کی اصلاح اور تلافی کریں۔", "ثابت قدمی اور نیک اعمال اختیار کریں۔"],
+        "en": ["Turn to Allah in sincere remorse and repentance.", "Correct one's lapse responsibly under lawful authority.", "Commit to steadfastness and service."],
+        "ar": ["التوبة النصوح والندم.", "العودة لأداء الواجب والالتزام بالنظام.", "الإكثار من الصالحات."],
+        "hi": ["सच्चे दिल से तौबा करें।", "अपनी ज़िम्मेदारी ईमानदारी से निभाएँ।", "नेक कर्मों पर क़ायम रहें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اجتماعی ذمہ داری میں کوتاہی پر مجاز ادارے کے سامنے جوابدہی اور سچی توبہ لازم ہے۔",
+        "en": "Accountability before lawful authority alongside sincere repentance to Allah.",
+        "ar": "التوبة إلى الله والامتثال للمساءلة النظامية العادلة.",
+        "hi": "अल्लाह से तौबा के साथ वैध संस्थागत जवाबदेही।"
+      },
+      "scholarlyNotes": {
+        "ur": "سورۃ الانفال (8:66) میں طاقت کے تناسب (دوگنا سے زیادہ دشمن ہونے) کی صورت میں رخصت اور فقہی تفصیلات بیان ہوئی ہیں۔",
+        "en": "Quran 8:66 notes the proportional force threshold (more than double the opposing force) alongside tactical exceptions recognized by classical jurists.",
+        "ar": "نصت آية الأنفال (66) على ضابط التكافؤ العددي مع جواز الانسحاب التكتيكي.",
+        "hi": "क़ुरआन (8:66) में बल के अनुपात और रणनीतिक परिस्थितियों के नियम स्पष्ट हैं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 8:15-16", "url": "https://quran.com/8/15-16" },
+        { "title": "Sahih al-Bukhari 2766", "url": "https://sunnah.com/bukhari:2766" }
+      ],
+      "relatedSinIds": ["betraying_treaties_covenants", "unlawful_killing", "abuse_of_authority_governance"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "suicide_self_harm",
+      "arabicName": "الانتحار وإهلاك النفس",
+      "urduName": "خودکشی (اپنی جان خود لینا)",
+      "englishName": "Suicide and Intentional Self-Destruction",
+      "hindiName": "आत्महत्या (ख़ुद की जान लेना)",
+      "categoryId": "major_sins",
+      "subcategoryId": "sanctity_of_life",
+      "subcategoryLabel": { "ur": "انسانی جان کی امانت", "en": "Sanctity of One's Own Life", "ar": "حفظ النفس", "hi": "स्वयं के जीवन की रक्षा" },
+      "definition": {
+        "ur": "مایوسی، غم یا پریشانی کے باعث جان بوجھ کر اپنی زندگی ختم کرنا۔",
+        "en": "Intentionally ending one's own life due to despair, distress, or hardship.",
+        "ar": "إزهاق الإنسان روحه عمداً بآلة أو سم أو أي وسيلة أخرى.",
+        "hi": "निराशा या कष्ट के कारण जानबूझकर अपना जीवन समाप्त करना।"
+      },
+      "explanation": {
+        "ur": "انسان کی جان اس کی ذاتی ملکیت نہیں بلکہ اللہ کی امانت ہے۔ قرآن (النساء 4:29) میں خود کو ہلاک کرنے سے صریح ممانعت ہے اور اللہ کی رحمت کی یاد دہانی ہے۔ اہم: اگر کوئی شخص شدید ڈپریشن یا خودکشی کے خیالات سے گزر رہا ہو تو اسے فوراً خاندان، ڈاکٹر یا ہیلپ لائن سے مدد لینی چاہیے؛ بیماری کی حالت میں علاج کروانا سنت اور دینی ذمہ داری ہے۔",
+        "en": "Human life is a sacred trust from Allah, not personal property to discard. Quran 4:29 explicitly forbids killing oneself and immediately reminds believers that Allah is ever Merciful. Compassionate note: anyone experiencing severe depression or suicidal thoughts must seek immediate medical, psychological, and family support—seeking mental health care is fully encouraged in Islam.",
+        "ar": "النفس أمانة من الله لا يملك الإنسان إتلافها، ونهى القرآن صراحة عن قتل النفس وذكّر برحمة الله؛ ومراجعة الأطباء والمختصين عند الاكتئاب واجب ورعاية مشروعة.",
+        "hi": "जीवन अल्लाह की अमानत है। क़ुरआन (4:29) आत्महत्या से स्पष्ट मना करता है। यदि कोई अवसाद या निराशा में हो, तो तुरंत परिवार और चिकित्सक से मदद लेना इस्लाम में प्रोत्साहित है।"
+      },
+      "examples": {
+        "ur": ["قرض، ناکامی یا گھریلو پریشانی سے تنگ آ کر اپنی جان لینا۔", "زہر کھا کر یا خطرناک طریقے سے خود کو ہلاک کرنا۔"],
+        "en": ["Ending one's life over debt, grief, or personal crises.", "Deliberate self-destruction through lethal substances or means."],
+        "ar": ["إنهاء الحياة بسبب الديون أو الأزمات النفسية.", "تعمد تناول السم أو إيذاء النفس المؤدي للموت."],
+        "hi": ["क़र्ज़ या मानसिक तनाव से तंग आकर जीवन समाप्त करना।", "ज़हर या किसी घातक साधन से स्वयं को नुक़सान पहुँचाना।"]
+      },
+      "whyProhibited": {
+        "ur": "اپنی جان اللہ کی امانت ہے اور آزمائش پر صبر و مدد طلب کرنا ایمان کا تقاضا ہے؛ خودکشی مایوسی اور امانت میں خیانت ہے۔",
+        "en": "Life is Allah's sacred trust; hardship calls for patience, community support, and treatment—never self-destruction.",
+        "ar": "لأن الروح ملك لله وأمانة عند العبد، والانتحار قنوط من رحمة الله واعتداء على النفس.",
+        "hi": "जीवन अल्लाह की अमानत है; कठिनाई में धैर्य और सहायता लेना आवश्यक है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:29-30) اور صحیح بخاری (5778) و مسلم (109) میں سنگین کبیرہ گناہ۔",
+        "en": "Explicitly established as a major sin in Quran (4:29–30) and Sahihayn (Bukhari 5778; Muslim 109).",
+        "ar": "من أعظم الكبائر بنص القرآن (4:29) والصحيحين (البخاري 5778).",
+        "hi": "क़ुरआन (4:29-30) और सहीह बुख़ारी (5778) में बड़ा कबीरा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 29, "endAyah": 30, "contextNote": { "ur": "اپنے آپ کو ہلاک نہ کرو، بے شک اللہ تم پر نہایت مہربان ہے۔", "en": "Do not kill yourselves; indeed, Allah is ever Merciful to you.", "ar": "ولا تقتلوا أنفسكم إن الله كان بكم رحيماً.", "hi": "स्वयं को हलाक न करो; बेशक अल्लाह तुम पर बेहद मेहरबान है।" } }
+      ],
+      "hadithIds": ["bukhari_5778", "muslim_109"],
+      "worldlyConsequences": {
+        "ur": "پیچھے رہ جانے والے خاندان کے لیے عمر بھر کا صدمہ اور ناقابلِ تلافی نقصان۔",
+        "en": "Irreversible devastation and lifelong grief for family and loved ones.",
+        "ar": "فاجعة مؤلمة للأهل وضياع الحياة الدنيا.",
+        "hi": "परिवार के लिए अपूरणीय क्षति और गहरा आघात।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین میں خودکشی کرنے والے کے لیے شدید اخروی عذاب کی وعید ہے؛ تاہم کسی متعین فرد کا حتمی انجام اللہ کے علم و رحمت کے سپرد ہے۔",
+        "en": "Sahihayn warn of severe afterlife torment; yet Sunni theology never declares a specific deceased Muslim outside Islam or presumes their final judgment, leaving them to Allah's justice and mercy.",
+        "ar": "وعيد شديد في الصحيحين؛ ومع ذلك لا يُكفَّر المنتحر عند أهل السنة ويُصلى عليه ويُدعى له وأمره إلى الله.",
+        "hi": "सहीहैन में कठोर चेतावनी है, किंतु किसी विशेष व्यक्ति का अंतिम फ़ैसला केवल अल्लाह के हाथ में है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندان شدید نفسیاتی صدمے میں مبتلا ہو جاتا ہے اور معاشرے میں ذہنی صحت کی مدد کی ضرورت بڑھ جاتی ہے۔",
+        "en": "Leaves deep trauma on families and highlights the community's duty to care for those struggling with mental health.",
+        "ar": "يخلف صدمة نفسية عميقة في الأسرة ويؤكد واجب المجتمع في رعاية المحتاجين نفسياً.",
+        "hi": "परिवार को गहरा मानसिक आघात लगता है; समाज को मानसिक स्वास्थ्य सहायता देनी चाहिए।"
+      },
+      "preventionSteps": {
+        "ur": ["شدید غم یا مایوسی کے وقت کسی ہمدرد رشتہ دار، ڈاکٹر یا کونسلر سے فوراً بات کریں۔", "ذہنی دباؤ کو شرم نہ سمجھیں؛ طبی علاج اور دعا دونوں اختیار کریں۔", "سورۃ الشرح اور اللہ کی رحمت کی آیات پڑھیں: ہر تنگی کے ساتھ آسانی ہے۔"],
+        "en": ["Reach out immediately to trusted family, a doctor, or a crisis helpline during despair.", "Treat depression and mental illness with professional medical care alongside Du'a.", "Remember Allah's promise (94:5-6): truly with hardship comes ease."],
+        "ar": ["طلب المساعدة الطبية والنفسية والاجتماعية فوراً عند الشدة.", "الجمع بين العلاج الطبي والذكر والدعاء.", "تذكر وعد الله بأن مع العسر يسراً."],
+        "hi": ["निराशा होने पर तुरंत परिवार, डॉक्टर या हेल्पलाइन से बात करें।", "अवसाद का इलाज कराना पूरी तरह जायज़ व ज़रूरी है।", "याद रखें: हर कठिनाई के साथ आसानी है।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اگر خودکشی کی کوشش یا ارادہ کیا ہو تو فوراً اللہ سے توبہ اور شکر ادا کریں کہ زندگی باقی ہے۔", "فوری طبی اور نفسیاتی علاج شروع کریں۔", "مایوسی کے اسباب (تنہائی، قرض وغیرہ) میں اہلِ خانہ و دوستوں کی مدد لیں۔"],
+        "en": ["If you attempted or contemplated self-harm, thank Allah for preserving your life and repent sincerely.", "Begin professional mental health and medical support immediately.", "Share your burden with caring family or community support."],
+        "ar": ["التوبة الفورية وحمد الله على النجاة.", "المبادرة إلى العلاج النفسي والطبي.", "مشاركة الأهل والثقات لطلب الدعم."],
+        "hi": ["यदि ऐसा विचार या प्रयास किया हो तो तुरंत तौबा करें और जीवन बचे रहने पर शुक्र अदा करें।", "तुरंत चिकित्सकीय व मानसिक परामर्श लें।", "अकेले न रहें, परिवार से सहायता लें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اپنی جان و صحت کی حفاظت اور علاج کا اہتمام اللہ کی امانت کا حق ادا کرنا ہے۔",
+        "en": "Protecting your body and pursuing proper medical care fulfills your stewardship of Allah's trust.",
+        "ar": "العناية بالنفس والعلاج أداء لحق أمانة الله.",
+        "hi": "अपने स्वास्थ्य और जीवन की देखभाल करना अल्लाह की अमानत का हक़ अदा करना है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہلِ سنت کے جمہور علماء (امام نوویؒ، ابن حجرؒ) کے مطابق خودکشی کبیرہ گناہ ہے مگر کفر نہیں؛ فوت ہونے والے مسلمان کی نمازِ جنازہ پڑھی جائے گی اور اس کے لیے مغفرت کی دعا کی جائے گی۔ نیز شدید ذہنی مرض سے عقل زائل ہو جانے کی صورت میں شرعی تکلیف ساقط ہو جاتی ہے۔",
+        "en": "Majority Sunni scholars (al-Nawawi, Ibn Hajar) affirm that suicide is a major sin—not disbelief—so funeral prayers and prayers for mercy are offered for the deceased Muslim. Moreover, severe mental incapacity removes moral culpability.",
+        "ar": "عند جمهور أهل السنة الانتحار كبيرة وليس كفراً، فيُصلى على المسلم المنتحر ويُدعى له بالرحمة، والمريض النفسي الفاقد للأهلية غير مكلف.",
+        "hi": "विद्वानों के अनुसार आत्महत्या बड़ा गुनाह है पर कुफ़्र नहीं; मृत मुस्लिम के लिए जनाज़ा और मग़फ़िरत की दुआ की जाती है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:29-30", "url": "https://quran.com/4/29-30" },
+        { "title": "Sahih al-Bukhari 5778", "url": "https://sunnah.com/bukhari:5778" }
+      ],
+      "relatedSinIds": ["unlawful_killing", "despair_of_allah_mercy", "physical_assault_harm"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    }
+  ]
+}

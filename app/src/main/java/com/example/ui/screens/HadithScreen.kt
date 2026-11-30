@@ -1242,13 +1242,24 @@ fun HadithCard(
             if (language != AppLanguage.ARABIC && appSettings.showInlineTranslation) {
                 Spacer(modifier = Modifier.height(4.dp))
                 if (resolvedTranslation.isAvailable && !resolvedTranslation.text.isNullOrBlank()) {
+                    val isUrduTrans = language == AppLanguage.URDU ||
+                        com.example.ui.theme.containsUrduScript(resolvedTranslation.text)
                     Text(
                         text = resolvedTranslation.text,
-                        style = MaterialTheme.typography.bodyMedium.copy(
-                            fontSize = resolvedTransSize.sp,
-                            lineHeight = (resolvedTransSize * 1.38f).sp,
-                            textDirection = if (language == AppLanguage.URDU) TextDirection.Rtl else TextDirection.Ltr
-                        ),
+                        style = if (isUrduTrans) {
+                            com.example.ui.theme.urduTextStyle(
+                                base = MaterialTheme.typography.bodyMedium,
+                                fontSizeSp = resolvedTransSize,
+                                lineHeightMultiplier = 2.12f,
+                                forceRtl = true
+                            )
+                        } else {
+                            MaterialTheme.typography.bodyMedium.copy(
+                                fontSize = resolvedTransSize.sp,
+                                lineHeight = (resolvedTransSize * 1.38f).sp,
+                                textDirection = TextDirection.Ltr
+                            )
+                        },
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier
                             .fillMaxWidth()

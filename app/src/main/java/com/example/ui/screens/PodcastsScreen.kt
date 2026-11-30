@@ -99,7 +99,11 @@ private val PODCAST_QUICK_KEYWORDS: List<String> = listOf(
 @Composable
 fun PodcastsScreen(
     language: AppLanguage,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    embeddedInLectures: Boolean = false,
+    initialPodcastLanguage: PodcastLanguage? = null,
+    initialScholarProfile: PodcastScholarProfile? = null,
+    initialLibraryTab: PodcastLibraryTab? = null
 ) {
     val context = LocalContext.current
     val viewModel = remember(context) { PodcastsViewModel(context.applicationContext) }
@@ -109,6 +113,21 @@ fun PodcastsScreen(
     var showInfoDialog by remember { mutableStateOf(false) }
     var seeAllSheetTitle by remember { mutableStateOf<String?>(null) }
     var seeAllSheetProfiles by remember { mutableStateOf<List<PodcastScholarProfile>>(emptyList()) }
+
+    LaunchedEffect(initialPodcastLanguage, initialScholarProfile, initialLibraryTab) {
+        when {
+            initialScholarProfile != null -> {
+                viewModel.selectLanguage(initialScholarProfile.language)
+                viewModel.openScholarProfile(initialScholarProfile)
+            }
+            initialLibraryTab != null && initialLibraryTab != PodcastLibraryTab.LANGUAGE_LIBRARY -> {
+                viewModel.selectLibraryTab(initialLibraryTab)
+            }
+            initialPodcastLanguage != null -> {
+                viewModel.selectLanguage(initialPodcastLanguage)
+            }
+        }
+    }
 
     DisposableEffect(viewModel) {
         viewModel.startForegroundRefreshTicker()
@@ -279,6 +298,19 @@ fun PodcastsScreen(
                             .fillMaxWidth()
                             .testTag("podcast_language_tabs_row")
                     ) {
+                        if (embeddedInLectures) {
+                            item(key = "pod_back_to_lectures_tab") {
+                                OttPillTab(
+                                    label = if (language == AppLanguage.URDU) "← دروس و بیانات" else "← Lectures",
+                                    selected = false,
+                                    onClick = {
+                                        viewModel.closePlayer()
+                                        onBack()
+                                    },
+                                    testTag = "pod_switch_to_lectures_tab"
+                                )
+                            }
+                        }
                         items(PodcastLanguage.entries, key = { it.id }) { podLang ->
                             val isSelected = state.libraryTab == PodcastLibraryTab.LANGUAGE_LIBRARY &&
                                 state.selectedLanguage == podLang
@@ -1004,7 +1036,7 @@ fun PodcastsScreen(
     }
 }
 
-private fun PodcastScholarProfile.toOttPodcastSuggestion(includeTestTag: Boolean): OttChannelSuggestion {
+internal fun PodcastScholarProfile.toOttPodcastSuggestion(includeTestTag: Boolean): OttChannelSuggestion {
     val primaryCid = sources.firstOrNull()?.channelId
     val primaryHandle = sources.firstOrNull()?.handle.orEmpty()
     val cachedThumb = OttThumbnailMemoryCache.get(primaryCid, id)
@@ -1298,12 +1330,18 @@ private fun OttVerifiedPodcastVideoCard(
             }
             Spacer(modifier = Modifier.width(12.dp))
             Column(modifier = Modifier.weight(1f)) {
+                val activeLang = com.example.ui.theme.LocalAppSettings.current.language
                 Text(
                     text = video.title,
+                    style = com.example.ui.theme.adaptiveUrduTextStyle(
+                        text = video.title,
+                        base = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                        activeLanguage = activeLang,
+                        fontSizeSp = 13f,
+                        nonUrduLineHeightSp = 17f,
+                        urduLineHeightMultiplier = 1.98f
+                    ),
                     color = OttPalette.TextPrimary,
-                    fontSize = 13.sp,
-                    lineHeight = 17.sp,
-                    fontWeight = FontWeight.Bold,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -1316,11 +1354,17 @@ private fun OttVerifiedPodcastVideoCard(
                         modifier = Modifier.size(12.dp)
                     )
                     Spacer(modifier = Modifier.width(4.dp))
+                    val scholarLabel = video.scholarName.ifBlank { video.channelName }
                     Text(
-                        text = video.scholarName.ifBlank { video.channelName },
+                        text = scholarLabel,
+                        style = com.example.ui.theme.adaptiveUrduTextStyle(
+                            text = scholarLabel,
+                            base = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                            activeLanguage = activeLang,
+                            fontSizeSp = 11f,
+                            urduLineHeightMultiplier = 1.9f
+                        ),
                         color = OttPalette.AccentGold,
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.SemiBold,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )

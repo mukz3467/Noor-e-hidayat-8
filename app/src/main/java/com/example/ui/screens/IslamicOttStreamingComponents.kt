@@ -500,14 +500,21 @@ internal fun OttPillTab(
             .sizeIn(minHeight = 40.dp)
             .testTag(testTag)
     ) {
+        val activeLang = com.example.ui.theme.LocalAppSettings.current.language
         Box(
             contentAlignment = Alignment.Center,
             modifier = Modifier.padding(horizontal = 18.dp, vertical = 8.dp)
         ) {
             Text(
                 text = label,
-                style = MaterialTheme.typography.labelLarge,
-                fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.Medium,
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = label,
+                    base = MaterialTheme.typography.labelLarge.copy(
+                        fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.Medium
+                    ),
+                    activeLanguage = activeLang,
+                    urduLineHeightMultiplier = 1.92f
+                ),
                 color = if (selected) OttPalette.PillActiveFg else OttPalette.PillInactiveFg,
                 maxLines = 1
             )
@@ -659,21 +666,33 @@ internal fun OttHeroPosterCarousel(
                         .align(Alignment.BottomCenter)
                         .padding(horizontal = 16.dp, vertical = 18.dp)
                 ) {
+                    val activeLang = com.example.ui.theme.LocalAppSettings.current.language
+                    val isUrduHeroTitle = activeLang == com.example.data.model.AppLanguage.URDU ||
+                        com.example.ui.theme.containsUrduScript(item.title)
                     Text(
                         text = item.title,
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.ExtraBold,
+                        style = com.example.ui.theme.adaptiveUrduTextStyle(
+                            text = item.title,
+                            base = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.ExtraBold,
+                                letterSpacing = if (isUrduHeroTitle) 0.sp else 0.3.sp
+                            ),
+                            activeLanguage = activeLang
+                        ),
                         color = OttPalette.TextPrimary,
                         textAlign = TextAlign.Center,
                         maxLines = 2,
-                        overflow = TextOverflow.Ellipsis,
-                        letterSpacing = 0.3.sp
+                        overflow = TextOverflow.Ellipsis
                     )
                     if (item.subtitle.isNotBlank()) {
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
                             text = item.subtitle,
-                            style = MaterialTheme.typography.labelMedium,
+                            style = com.example.ui.theme.adaptiveUrduTextStyle(
+                                text = item.subtitle,
+                                base = MaterialTheme.typography.labelMedium,
+                                activeLanguage = activeLang
+                            ),
                             color = OttPalette.AccentGold,
                             textAlign = TextAlign.Center,
                             maxLines = 1,
@@ -794,12 +813,20 @@ internal fun OttSectionHeader(
             )
             .then(if (seeAllTag != null) Modifier.testTag(seeAllTag) else Modifier)
     ) {
+        val activeLang = com.example.ui.theme.LocalAppSettings.current.language
+        val isUrduHeader = activeLang == com.example.data.model.AppLanguage.URDU ||
+            com.example.ui.theme.containsUrduScript(title)
         Text(
-            text = title.uppercase(),
-            style = MaterialTheme.typography.titleSmall,
-            fontWeight = FontWeight.ExtraBold,
+            text = if (isUrduHeader) title else title.uppercase(),
+            style = com.example.ui.theme.adaptiveUrduTextStyle(
+                text = title,
+                base = MaterialTheme.typography.titleSmall.copy(
+                    fontWeight = FontWeight.ExtraBold,
+                    letterSpacing = if (isUrduHeader) 0.sp else 0.8.sp
+                ),
+                activeLanguage = activeLang
+            ),
             color = OttPalette.TextPrimary,
-            letterSpacing = 0.8.sp,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f)
@@ -958,21 +985,32 @@ internal fun OttVideoPosterCard(
                 .fillMaxWidth()
                 .padding(10.dp)
         ) {
+            val activeLang = com.example.ui.theme.LocalAppSettings.current.language
             Text(
                 text = title,
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = title,
+                    base = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                    activeLanguage = activeLang,
+                    fontSizeSp = 12f,
+                    nonUrduLineHeightSp = 15f,
+                    urduLineHeightMultiplier = 1.95f
+                ),
                 color = OttPalette.TextPrimary,
-                fontSize = 12.sp,
-                lineHeight = 15.sp,
-                fontWeight = FontWeight.Bold,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
             Spacer(modifier = Modifier.height(3.dp))
             Text(
                 text = scholarName,
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = scholarName,
+                    base = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                    activeLanguage = activeLang,
+                    fontSizeSp = 10f,
+                    urduLineHeightMultiplier = 1.9f
+                ),
                 color = OttPalette.AccentGold,
-                fontSize = 10.sp,
-                fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )
@@ -1027,6 +1065,9 @@ internal fun OttSeriesPosterCard(
                 )
         )
 
+        val activeLang = com.example.ui.theme.LocalAppSettings.current.language
+        val isUrduBadge = activeLang == com.example.data.model.AppLanguage.URDU ||
+            com.example.ui.theme.containsUrduScript(badgeLabel)
         Surface(
             shape = RoundedCornerShape(6.dp),
             color = if (isSelected) OttPalette.AccentGold else Color(0xBB0A1410),
@@ -1036,10 +1077,17 @@ internal fun OttSeriesPosterCard(
         ) {
             Text(
                 text = badgeLabel,
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = badgeLabel,
+                    base = MaterialTheme.typography.labelSmall.copy(
+                        fontWeight = FontWeight.ExtraBold,
+                        letterSpacing = if (isUrduBadge) 0.sp else 0.5.sp
+                    ),
+                    activeLanguage = activeLang,
+                    fontSizeSp = 9f,
+                    urduLineHeightMultiplier = 1.85f
+                ),
                 color = if (isSelected) OttPalette.PillActiveFg else OttPalette.AccentGold,
-                fontSize = 9.sp,
-                fontWeight = FontWeight.ExtraBold,
-                letterSpacing = 0.5.sp,
                 modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
             )
         }
@@ -1052,10 +1100,15 @@ internal fun OttSeriesPosterCard(
         ) {
             Text(
                 text = title,
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = title,
+                    base = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    activeLanguage = activeLang,
+                    fontSizeSp = 13f,
+                    nonUrduLineHeightSp = 16f,
+                    urduLineHeightMultiplier = 1.95f
+                ),
                 color = OttPalette.TextPrimary,
-                fontSize = 13.sp,
-                lineHeight = 16.sp,
-                fontWeight = FontWeight.ExtraBold,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
@@ -1063,8 +1116,14 @@ internal fun OttSeriesPosterCard(
                 Spacer(modifier = Modifier.height(3.dp))
                 Text(
                     text = subtitle,
+                    style = com.example.ui.theme.adaptiveUrduTextStyle(
+                        text = subtitle,
+                        base = MaterialTheme.typography.labelSmall,
+                        activeLanguage = activeLang,
+                        fontSizeSp = 10f,
+                        urduLineHeightMultiplier = 1.9f
+                    ),
                     color = OttPalette.TextSecondary,
-                    fontSize = 10.sp,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -1201,6 +1260,8 @@ internal fun OttScholarPosterCard(
         }
 
         // Bottom Name & Handle
+        val activeLang = com.example.ui.theme.LocalAppSettings.current.language
+        val channelTitleDisplay = channel.titleNative.ifBlank { channel.titleEn }
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
             modifier = Modifier
@@ -1209,20 +1270,32 @@ internal fun OttScholarPosterCard(
                 .padding(horizontal = 8.dp, vertical = 10.dp)
         ) {
             Text(
-                text = channel.titleNative.ifBlank { channel.titleEn },
+                text = channelTitleDisplay,
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = channelTitleDisplay,
+                    base = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    activeLanguage = activeLang,
+                    fontSizeSp = 12f,
+                    nonUrduLineHeightSp = 15f,
+                    urduLineHeightMultiplier = 1.95f
+                ),
                 color = OttPalette.TextPrimary,
-                fontSize = 12.sp,
-                lineHeight = 15.sp,
-                fontWeight = FontWeight.ExtraBold,
                 textAlign = TextAlign.Center,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
             Spacer(modifier = Modifier.height(2.dp))
+            val channelBadgeDisplay = channel.badgeLabel.ifBlank { channel.handle }
             Text(
-                text = channel.badgeLabel.ifBlank { channel.handle },
+                text = channelBadgeDisplay,
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = channelBadgeDisplay,
+                    base = MaterialTheme.typography.labelSmall,
+                    activeLanguage = activeLang,
+                    fontSizeSp = 10f,
+                    urduLineHeightMultiplier = 1.9f
+                ),
                 color = OttPalette.TextSecondary,
-                fontSize = 10.sp,
                 textAlign = TextAlign.Center,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
@@ -1393,19 +1466,31 @@ internal fun OttKeywordsBottomSheet(
                                     verticalArrangement = Arrangement.Center,
                                     modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp)
                                 ) {
+                                    val kwActiveLang = com.example.ui.theme.LocalAppSettings.current.language
                                     Text(
                                         text = kw.label,
+                                        style = com.example.ui.theme.adaptiveUrduTextStyle(
+                                            text = kw.label,
+                                            base = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                            activeLanguage = kwActiveLang,
+                                            fontSizeSp = 13f,
+                                            urduLineHeightMultiplier = 1.92f
+                                        ),
                                         color = if (kw.isSelected) OttPalette.PillActiveFg else OttPalette.TextPrimary,
-                                        fontSize = 13.sp,
-                                        fontWeight = FontWeight.Bold,
                                         maxLines = 1,
                                         overflow = TextOverflow.Ellipsis
                                     )
                                     if (kw.subtitle.isNotBlank()) {
                                         Text(
                                             text = kw.subtitle,
+                                            style = com.example.ui.theme.adaptiveUrduTextStyle(
+                                                text = kw.subtitle,
+                                                base = MaterialTheme.typography.labelSmall,
+                                                activeLanguage = kwActiveLang,
+                                                fontSizeSp = 10f,
+                                                urduLineHeightMultiplier = 1.9f
+                                            ),
                                             color = if (kw.isSelected) Color(0xFF284035) else OttPalette.TextSecondary,
-                                            fontSize = 10.sp,
                                             maxLines = 1,
                                             overflow = TextOverflow.Ellipsis
                                         )
@@ -1449,15 +1534,21 @@ internal fun OttKeywordsBottomSheet(
                                     .weight(1f)
                                     .sizeIn(minHeight = 40.dp)
                             ) {
+                                val kwQuickLang = com.example.ui.theme.LocalAppSettings.current.language
                                 Box(
                                     contentAlignment = Alignment.Center,
                                     modifier = Modifier.padding(horizontal = 8.dp, vertical = 8.dp)
                                 ) {
                                     Text(
                                         text = term,
+                                        style = com.example.ui.theme.adaptiveUrduTextStyle(
+                                            text = term,
+                                            base = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                                            activeLanguage = kwQuickLang,
+                                            fontSizeSp = 11f,
+                                            urduLineHeightMultiplier = 1.92f
+                                        ),
                                         color = OttPalette.TextPrimary,
-                                        fontSize = 11.sp,
-                                        fontWeight = FontWeight.SemiBold,
                                         maxLines = 1,
                                         overflow = TextOverflow.Ellipsis
                                     )

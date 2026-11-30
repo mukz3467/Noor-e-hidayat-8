@@ -999,7 +999,11 @@ internal fun AboutProvenanceSectionContent(
                     "• Hijri Calendar: Regional Ruet-e-Hilal / Umm Al-Qura / Astronomical conventions\n" +
                     "• Live Broadcasts: Saudi Quran TV (Makkah) & Saudi Sunnah TV (Madinah)"
             },
-            style = MaterialTheme.typography.bodySmall.copy(lineHeight = 20.sp),
+            style = if (language == AppLanguage.URDU) {
+                MaterialTheme.typography.bodySmall
+            } else {
+                MaterialTheme.typography.bodySmall.copy(lineHeight = 20.sp)
+            },
             color = Settings3DTextSecondary,
             modifier = Modifier.padding(12.dp)
         )

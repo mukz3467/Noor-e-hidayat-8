@@ -395,7 +395,9 @@ class SettingsAndThemeSystemTest {
         }
         composeRule.waitForIdle()
 
-        val expectedUrl = "https://play.google.com/store/apps/details?id=${appContext.packageName}"
+        val expectedUrl = com.example.ui.screens.APP_DOWNLOAD_PAGE_URL
+        assertFalse("Must not use unpublished Play Store URL", expectedUrl.contains("play.google.com"))
+        assertTrue("Must point to GitHub Releases download page", expectedUrl.contains("github.com"))
 
         composeRule.onNodeWithTag("settings_share_app_card").assertIsDisplayed()
         composeRule.onNodeWithTag("settings_copy_link_btn").performScrollTo().performClick()
@@ -417,6 +419,8 @@ class SettingsAndThemeSystemTest {
         assertEquals(Intent.ACTION_SEND, targetIntent?.action)
         assertEquals("text/plain", targetIntent?.type)
         val sharedText = targetIntent?.getStringExtra(Intent.EXTRA_TEXT).orEmpty()
-        assertTrue("Shared text must include app link", sharedText.contains(expectedUrl))
+        assertTrue("Shared text must include app download link", sharedText.contains(expectedUrl))
+
+        composeRule.onNodeWithTag("settings_share_apk_btn").performScrollTo().assertIsDisplayed()
     }
 }

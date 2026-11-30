@@ -1,0 +1,689 @@
+{
+  "articleId": "seerah_13_battle_khaybar",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter on the Expedition of Khaybar (Muharram 7 AH / May 628 CE) draws primarily on Surah al-Fath (48:18–20) and Tier-1 eyewitness narrations in Sahih al-Bukhari (Kitab al-Maghazi, Chapter on Ghazwat Khaybar, Hadiths 4196–4240) and Sahih Muslim (Kitab al-Jihad wa's-Siyar & Kitab Fada'il as-Sahabah). Fortress topography, chronological sequencing, and juristic rulings are verified through Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+    "ur": "غزوہ خیبر (محرم ۷ ہجری / مئی ۶۲۸ء) پر یہ تحقیقی باب بنیادی طور پر سورۃ الفتح (۴۸: ۱۸–۲۰) اور صحیح بخاری (کتاب المغازی، باب غزوۃ خیبر ۴۱۹۶–۴۲۴۰) و صحیح مسلم کی مستند روایات پر مبنی ہے۔ قلعوں کے جغرافیے، زمانی ترتیب اور فقہی احکام کی توثیق کے لیے سیرت ابن ہشام، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم) اور الرحیق المختوم (صفی الرحمن مبارکپوری) سے استفادہ کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول غزوة خيبر (المحرم سنة ٧ هـ / مايو ٦٢٨م) أساساً إلى سورة الفتح (٤٨: ١٨-٢٠) والروايات الصحيحة في صحيح البخاري (كتاب المغازي، باب غزوة خيبر) وصحيح مسلم، مع توثيق الترتيب الجغرافي للحصون والأحكام الفقهية من سيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري.",
+    "hi": "ख़ैबर अभियान (मुहर्रम 7 हिजरी / मई 628 ई.) पर यह शोध-आधारित अध्याय मुख्य रूप से सूरह अल-फ़तह (48:18–20) और सहीह अल-बुखारी (किताब अल-मग़ाज़ी, बाब गज़वत ख़ैबर) तथा सहीह मुस्लिम की प्रामाणिक हदीसों पर आधारित है। क़िलों की भौगोलिक संरचना और वैधानिक नियमों के लिए सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से तुलनात्मक संदर्भ लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Neutralizing the Northern Center of Conspiracy",
+        "ur": "تاریخی پس منظر: شمال میں سازشوں کے مرکز کا خاتمہ",
+        "ar": "الخلفية التاريخية: تحييد مركز التآمر الشمالي في خيبر",
+        "hi": "ऐतिहासिक पृष्ठभूमि: उत्तर में षड्यंत्र के केंद्र का निराकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Following the Treaty of al-Hudaybiyyah in Dhul-Qa'dah 6 AH, the Islamic state in Madinah secured a ten-year truce along its southern Makkan frontier. Yet a severe strategic threat remained entrenched roughly 150 to 160 kilometers north of Madinah in the lush, heavily fortified oasis of Khaybar. After Banu an-Nadir had been expelled from Madinah in 4 AH for plotting to assassinate the Prophet ﷺ, their leaders settled in Khaybar and turned its formidable chain of hilltop fortresses into the premier base of anti-Muslim military diplomacy.",
+          "It was from Khaybar that Banu an-Nadir chiefs had orchestrated the ten-thousand-man coalition of the Battle of the Trench (5 AH), subsidizing the nomadic Ghatafan tribes with half of Khaybar's date harvest to march on Madinah. Even after the confederates retreated, Khaybar's leadership continued negotiating with Ghatafan and nearby Bedouin clans to mount renewed raids against Madinah's northern approaches.",
+          "Now that Quraysh was bound by the Hudaybiyyah peace accord and could not assist Khaybar, the Prophet ﷺ moved swiftly in Muharram 7 AH to neutralize this persistent threat once and for all—fulfilling the explicit divine promise revealed weeks earlier in Surah al-Fath (48:18–20) of 'an imminent conquest' and 'abundant spoils' reserved specifically for the steadfast Companions of al-Hudaybiyyah."
+        ],
+        "ur": [
+          "ذوالقعدہ ۶ ہجری میں صلح حدیبیہ کے بعد مدینہ کی اسلامی ریاست کو جنوب (مکہ) کی سمت سے دس سالہ امن حاصل ہو چکا تھا۔ تاہم مدینہ سے تقریباً ڈیڑھ سو تا ایک سو ساٹھ کلومیٹر شمال میں سرسبز اور مضبوط قلعوں والی وادی خیبر بدستور ایک سنگین عسکری خطرے کا مرکز بنی ہوئی تھی۔ ۴ ہجری میں مدینہ سے جلاوطنی کے بعد بنو نضیر کے رہنما خیبر میں جا بسے تھے اور انہوں نے اس کے پہاڑی قلعوں کو مدینہ کے خلاف سازشوں کا سب سے بڑا اڈا بنا رکھا تھا۔",
+          "یہیں سے بنو نضیر کے سرداروں نے غزوہ احزاب (۵ ہجری) کا دس ہزار نفوس پر مشتمل اتحادی لشکر تیار کیا تھا اور قبائلِ غطفان کو خیبر کی نصف پیداوار کے عوض مدینہ پر چڑھائی کے لیے آمادہ کیا تھا۔ خندق کی پسپائی کے بعد بھی خیبر کے رہنما غطفان اور قریبی بدوی قبائل سے مسلسل رابطے میں تھے تاکہ مدینہ پر نیا حملہ کیا جا سکے۔",
+          "اب چونکہ قریش صلح حدیبیہ کے پابند ہو چکے تھے اور خیبر کی مدد نہیں کر سکتے تھے، نبی اکرم ﷺ نے محرم ۷ ہجری میں اس مستقل خطرے کے خاتمے کے لیے برق رفتاری سے پیش قدمی فرمائی—جو سورۃ الفتح (۴۸: ۱۸–۲۰) میں اہلِ حدیبیہ سے کیے گئے 'قریبی فتح' اور 'کثیر غنائم' کے وعدے کی عملی تکمیل تھی۔"
+        ],
+        "ar": [
+          "بعد إبرام صلح الحديبية في ذي القعدة سنة ٦ هـ، أمّنت الدولة الإسلامية في المدينة جبهتها الجنوبية مع قريش لمدة عشر سنوات. غير أن تهديداً استراتيجياً خطيراً ظل جاثماً على بعد نحو ١٥٠-١٦٠ كيلومتراً شمال المدينة في واحة خيبر الغنية وحصونها المنيعة؛ فبعد إجلاء بني النضير من المدينة سنة ٤ هـ لتآمرهم على اغتيال النبي ﷺ، استقر زعماؤهم في خيبر وحولوها إلى مركز رئيسي للتحريض العسكري ضد المدينة.",
+          "ومن خيبر انطلقت حملة تأليف الأحزاب سنة ٥ هـ وبذل نصف ثمارها لقبائل غطفان، واستمرت قيادتها بعد الخندق في مساعيها لاستقطاب الأعراب للإغارة على المدينة. ومع تحييد قريش بموجب صلح الحديبية، تحرك النبي ﷺ بحزم في المحرم سنة ٧ هـ لحسم هذا التهديد الدائم، تحقيقاً لوعد الله لأصحاب بيعة الرضوان في سورة الفتح (٤٨: ١٨-٢٠) بـ'الفتح القريب' و'المغانم الكثيرة'."
+        ],
+        "hi": [
+          "ज़ुल-क़ादा 6 हिजरी में हुदैबिया की संधि के बाद मदीना को दक्षिण (मक्का) की ओर से दस वर्ष की शांति मिल गई थी। किंतु मदीना से लगभग 150–160 किलोमीटर उत्तर में समृद्ध और सुदृढ़ क़िलों वाले ख़ैबर क्षेत्र में एक गंभीर रणनीतिक ख़तरा बना हुआ था। 4 हिजरी में मदीना से निष्कासन के बाद बनू नज़ीर के नेता ख़ैबर में बस गए थे और उन्होंने इसे मुस्लिम समुदाय के विरुद्ध सैन्य षड्यंत्रों का केंद्र बना दिया था।",
+          "यहीं से उन्होंने गज़वा-ए-अहज़ाब (5 हिजरी) का दस हज़ार सैनिकों का गठबंधन खड़ा किया था और ग़तफ़ान क़बीलों को ख़ैबर की आधी उपज का लालच दिया था। खंदक़ के बाद भी वे मदीना पर नए आक्रमण की तैयारी में थे। चूँकि अब क़ुरैश हुदैबिया संधि से बँधे थे, नबी ﷺ ने मुहर्रम 7 हिजरी में इस स्थायी ख़तरे को समाप्त करने के लिए तेज़ी से कूच किया—जो सूरह अल-फ़तह (48:18–20) के 'निकटवर्ती विजय' के वादे की पूर्ति थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fath (48:18–20): Divine promise of an imminent conquest (Khaybar) for those who pledged at Hudaybiyyah",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/18-20"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapter on Ghazwat Khaybar: Strategic background following the Treaty of Hudaybiyyah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Mobilization, Surprise March, and Isolating Ghatafan",
+        "ur": "فوجی تیاری، اچانک پیش قدمی اور غطفان کو الگ تھلگ کرنا",
+        "ar": "التعبئة والمسير المباغت وعزل قبائل غطفان",
+        "hi": "सैन्य तैयारी, आकस्मिक कूच और ग़तफ़ान को अलग-थलग करना"
+      },
+      "paragraphs": {
+        "en": [
+          "True to the Quranic directive in Surah al-Fath (48:15), the Prophet ﷺ announced that only those sincere believers who had marched to al-Hudaybiyyah would accompany him to Khaybar—excluding opportunistic tribesmen who had stayed behind at Hudaybiyyah fearing defeat but now wanted to join for spoils. Roughly 1,400 dedicated Companions—including about 200 horsemen and a courageous contingent of around twenty Muslim women led by Umm Salamah (RA) to nurse the wounded and prepare provisions—marched northward in strict operational secrecy.",
+          "Knowing that Khaybar relied on an immediate military alliance with the four-thousand-strong Ghatafan tribes to its east, the Prophet ﷺ executed a brilliant flanking maneuver. Marching by night and positioning his force along the valley of ar-Raji' directly between Khaybar and Ghatafan, he cut off the reinforcement corridor. When a Ghatafan relief force set out to assist Khaybar, they heard rumors of movement behind them threatening their own families and flocks, panicked, and turned back home—leaving Khaybar's fortresses completely isolated.",
+          "Arriving silently outside Khaybar under cover of night, the Prophet ﷺ halted and waited until dawn—observing his ethical rule never to launch a surprise attack before hearing whether the dawn call to prayer (Adhan) was raised (Sahih al-Bukhari 610, 4197). At sunrise, Khaybar's farmers emerged carrying spades and baskets, spotted the disciplined Muslim force, and fled back inside their gates crying, 'Muhammad and the army!' The Prophet ﷺ proclaimed: 'Allahu Akbar! Khaybar has fallen! Whenever we descend upon the courtyard of a hostile people, evil is the morning of those who were warned' (Sahih al-Bukhari 4197)."
+        ],
+        "ur": [
+          "سورۃ الفتح (۴۸: ۱۵) کے قرآنی حکم کے مطابق نبی اکرم ﷺ نے اعلان فرمایا کہ خیبر کی مہم میں صرف وہی مخلص صحابہؓ شریک ہوں گے جو حدیبیہ میں ساتھ تھے، اور وہ موقع پرست اعرابی شامل نہیں ہوں گے جو حدیبیہ کے وقت خوف سے پیچھے رہ گئے تھے مگر اب غنیمت کی لالچ میں ساتھ چلنا چاہتے تھے۔ تقریباً چودہ سو جاں نثار صحابہؓ—جن میں دو سو کے قریب گھڑسوار اور زخمیوں کی مرہم پٹی و خوراک کے لیے ام المومنین حضرت ام سلمہؓ سمیت تقریباً بیس صحابیات شامل تھیں—مکمل رازداری کے ساتھ شمال کی طرف روانہ ہوئے۔",
+          "یہ جانتے ہوئے کہ خیبر کو مشرق میں مقیم چار ہزار غطفانی جنگجوؤں کی فوری کمک پر بھروسہ ہے، نبی اکرم ﷺ نے شاندار عسکری چال چلی۔ راتوں رات پیش قدمی کر کے آپ ﷺ نے خیبر اور غطفان کے عین درمیان وادیِ رجیع میں پڑاؤ ڈالا اور کمک کا راستہ کاٹ دیا۔ غطفان کا لشکر مدد کے لیے نکلا تو پیچھے اپنے اہل و عیال پر حملے کی آواز سن کر گھبرا کر واپس لوٹ گیا، اور یوں خیبر کے قلعے تنہا رہ گئے۔",
+          "رات کے اندھیرے میں خیبر کے قریب پہنچ کر آپ ﷺ نے صبح تک انتظار فرمایا—کیونکہ آپ ﷺ کا اخلاقی اصول تھا کہ فجر کی اذان سنے بغیر کبھی شب خون نہ مارتے (صحیح بخاری ۶۱۰، ۴۱۹۷)۔ طلوعِ آفتاب پر خیبر کے کسان بیلچے اور ٹوکریاں اٹھائے نکلے اور منظم لشکر دیکھ کر قلعوں کی طرف بھاگے۔ نبی اکرم ﷺ نے تکبیر بلند کرتے ہوئے فرمایا: 'اللہ اکبر! خیبر تباہ ہوا! جب ہم کسی دشمن قوم کے میدان میں اترتے ہیں تو تنبیہ کیے گئے لوگوں کی صبح بری ہو جاتی ہے' (صحیح بخاری ۴۱۹۷)۔"
+        ],
+        "ar": [
+          "تنفيذاً لأمر القرآن في سورة الفتح (٤٨: ١٥)، أعلن النبي ﷺ ألا يخرج إلى خيبر إلا من شهد الحديبية، مستبعداً المتخلفين الذين طمعوا في المغانم دون التضحية. فخرج قرابة ألف وأربعمائة صحابي—بينهم نحو مائتي فارس وعشرون امرأة من الصحابيات بقيادة أم سلمة رضي الله عنها لمداواة الجرحى وإعداد الطعام—في سرية تامة.",
+          "ولأن خيبر كانت تعتمد على تحالفها العسكري مع قبائل غطفان شرقها، بادر النبي ﷺ بخطة بارعة؛ إذ نزل في وادي الرجيع الفاصل بين خيبر وغطفان ليقطع خط الإمداد، فاضطربت غطفان وعادت إلى ديارها خوفاً على أهليها، وبقيت حصون خيبر معزولة تماماً.",
+          "ووصل النبي ﷺ مشارف خيبر ليلاً، لكنه التزم بهديه النبوي ألا يغير ليلاً حتى يصبح وينظر إن كان يُؤذَّن فيها للصلاة (صحيح البخاري ٦١٠، ٤١٩٧). وعند الصباح خرج العمال بمساحيهم ومكاتلهم فرأوا الجيش فهربوا إلى حصونهم، فكبّر النبي ﷺ قائلاً: 'الله أكبر خربت خيبر، إنا إذا نزلنا بساحة قوم فساء صباح المنذرين' (صحيح البخاري ٤١٩٧)."
+        ],
+        "hi": [
+          "सूरह अल-फ़तह (48:15) के निर्देशानुसार नबी ﷺ ने घोषणा की कि ख़ैबर अभियान में केवल वही सच्चे साथी शामिल होंगे जो हुदैबिया में साथ थे। लगभग 1,400 समर्पित सहाबा—जिनमें लगभग 200 घुड़सवार और घायलों की सेवा के लिए हज़रत उम्मे सलमा (रज़ि.) सहित करीब बीस महिलाएँ थीं—पूर्ण गोपनीयता के साथ उत्तर की ओर रवाना हुए।",
+          "यह जानते हुए कि ख़ैबर अपने पूर्व में स्थित ग़तफ़ान क़बीलों की सहायता पर निर्भर था, नबी ﷺ ने रातोंरात कूच कर ख़ैबर और ग़तफ़ान के बीच रजीअ घाटी में पड़ाव डाला और उनकी सहायता का मार्ग काट दिया। ग़तफ़ान के योद्धा अपने परिवारों की सुरक्षा की चिंता में वापस लौट गए और ख़ैबर पूरी तरह अलग-थलग पड़ गया।",
+          "रात में ख़ैबर के बाहर पहुँचकर भी नबी ﷺ ने भोर तक प्रतीक्षा की, क्योंकि उनका नैतिक नियम था कि सुबह की अज़ान सुने बिना कभी आक्रमण नहीं करते थे (सहीह अल-बुखारी 4197)। सूर्योदय पर ख़ैबर के किसान फावड़े-टोकरी लिए निकले और मुस्लिम सेना को देखकर क़िलों के भीतर भाग गए। नबी ﷺ ने कहा, 'अल्लाहु अकबर, ख़ैबर का पतन हुआ!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadith 4197): Dawn arrival at Khaybar and the Prophet's ethic of waiting until Fajr",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4197"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Chronological Account: The Fortresses, Ali's Banner, Ja'far's Return, and the Peace Accord",
+        "ur": "واقعات کا زمانی تسلسل: قلعوں کی فتح، حضرت علی کا علم، حضرت جعفر کی آمد اور زرعی معاہدہ",
+        "ar": "السرد الزمني: فتح الحصون وراية علي وقدوم جعفر واتفاق المزارعة",
+        "hi": "कालानुक्रमिक विवरण: क़िलों की विजय, हज़रत अली का ध्वज, जाफ़र का आगमन और कृषि समझौता"
+      },
+      "paragraphs": {
+        "en": [
+          "Khaybar was not a single town but an interlocking complex of eight major stone fortresses clustered into three defensive zones: an-Natat (containing the forts of Na'im, as-Sa'b ibn Mu'adh, and Qal'at az-Zubayr), ash-Shiqq (containing Ubayy and Nizar), and the heavily walled rear citadel of al-Katibah (containing al-Qamus, al-Watih, and as-Sulalim). Rather than storming all forts simultaneously, the Prophet ﷺ besieged and reduced them systematically one by one.",
+          "The opening battle at Fort Na'im proved fierce—Mahmud ibn Maslamah (RA) was martyred when a millstone was dropped from the ramparts—before the fort fell, followed by Fort as-Sa'b ibn Mu'adh (captured under the leadership of al-Hubab ibn al-Mundhir, yielding crucial food stores and siege equipment that relieved the hungry Muslim army) and Qal'at az-Zubayr after its hidden water conduit was cut. The forts of ash-Shiqq soon capitulated as defenders fell back to the strongest fortress of all: al-Qamus, commanded by the redoubtable warrior Marhab.",
+          "For several days al-Qamus resisted assaults even under senior Commanders Abu Bakr (RA) and Umar (RA), while the Prophet ﷺ himself suffered from severe migraine. One evening, the Prophet ﷺ made his immortal declaration preserved in both Sahih al-Bukhari (4210) and Sahih Muslim (2406): 'Tomorrow I shall certainly give the banner to a man at whose hands Allah will grant victory—a man who loves Allah and His Messenger, and whom Allah and His Messenger love.' Every Companion spent the night hoping to be chosen. At dawn, the Prophet ﷺ asked, 'Where is Ali ibn Abi Talib?' Told that Ali suffered from painful eye inflammation (ramad), the Prophet ﷺ summoned him, applied his blessed saliva to Ali's eyes, and prayed for him—healing him instantly so completely it was as if he had never felt pain. Handing Ali the banner, the Prophet ﷺ instructed him to approach calmly, invite the defenders to Islam first—declaring, 'By Allah, if Allah guides a single man through you, that is better for you than red camels!'—and fight only if attacked. In single combat before the gate, Ali slew Marhab and stormed the fortress.",
+          "Soon the remaining two fortresses of al-Katibah—al-Watih and as-Sulalim—opened negotiations and surrendered on terms guaranteeing the safety of their lives, families, and movable property, and requesting permission to remain in Khaybar as tenant farmers cultivating the date orchards in exchange for half the annual harvest (a sharecropping accord known as Musaqah). The Prophet ﷺ graciously accepted this humane economic arrangement. Around this same time, the Prophet ﷺ freed and married Safiyyah bint Huyayy (RA), making her emancipation her dowry and honoring her as a Mother of the Believers—an alliance that dignified her status and softened regional tensions.",
+          "Two unforgettable events marked the closing days at Khaybar. First, a grieving woman named Zaynab bint al-Harith presented the Prophet ﷺ with a roasted lamb laced with lethal poison; after taking a single morsel, the Prophet ﷺ sensed the treachery and spat it out, warning his Companions—though Bishr ibn al-Bara' (RA) died from swallowing it, and years later the Prophet ﷺ would remark in his final illness that he still felt the lingering pain of that Khaybar morsel (Sahih al-Bukhari 4428). Second, amidst the rejoicing of victory, a ship arrived from Abyssinia carrying Ja'far ibn Abi Talib (RA), Abu Musa al-Ash'ari (RA), and the last returning Ethiopian Muhajirun; embracing his cousin warmly, the Prophet ﷺ exclaimed: 'I do not know which brings me greater joy: the conquest of Khaybar, or the arrival of Ja'far!'"
+        ],
+        "ur": [
+          "خیبر کوئی ایک شہر نہیں بلکہ تین دفاعی حصوں میں منقسم آٹھ مضبوط پتھریلے قلعوں کا سلسلہ تھا: النطاۃ (ناعم، صعب بن معاذ، قلعہ زبیر)، الشق (ابی، نزار)، اور الکتیبہ (قموص، وطیح، سلالم)۔ بیک وقت سب پر حملہ کرنے کے بجائے نبی اکرم ﷺ نے حکمتِ عملی سے ایک ایک کر کے قلعوں کا محاصرہ کیا۔",
+          "قلعہ ناعم پر سخت معرکہ ہوا جس میں حضرت محمود بن مسلمہؓ فصیل سے چکی کا پاٹ گرنے سے شہید ہوئے، پھر یہ قلعہ فتح ہوا۔ اس کے بعد حضرت حباب بن منذرؓ کی قیادت میں قلعہ صعب بن معاذ فتح ہوا جہاں سے بھوکے لشکر کو وافر غلہ اور منجنیق وغیرہ ملے، اور خفیہ پانی کی نالی بند ہونے پر قلعہ زبیر بھی سر ہو گیا۔ الشق کے قلعوں کے بعد دشمن سب سے مضبوط قلعہ 'قموص' میں سمٹ آیا جس کا محافظ مشہور پہلوان مرحب تھا۔",
+          "کئی دن تک قموص کی فتح موخر رہی اور خود نبی اکرم ﷺ شدید دردِ شقیقہ میں مبتلا تھے۔ ایک شام آپ ﷺ نے صحیح بخاری (۴۲۱۰) اور صحیح مسلم (۲۴۰۶) کا وہ تاریخی اعلان فرمایا: 'کل میں جھنڈا ایسے شخص کو دوں گا جس کے ہاتھ پر اللہ فتح عطا فرمائے گا، وہ اللہ اور اس کے رسول سے محبت کرتا ہے اور اللہ اور اس کا رسول اس سے محبت کرتے ہیں۔' ہر صحابی رات بھر اسی آرزو میں رہا۔ صبح آپ ﷺ نے پوچھا: 'علی بن ابی طالب کہاں ہیں؟' عرض کیا گیا کہ ان کی آنکھیں شدید دکھتی ہیں۔ آپ ﷺ نے انہیں بلایا، ان کی آنکھوں میں اپنا لعابِ دہن لگا کر دعا فرمائی تو وہ فوراً ایسے شفا یاب ہو گئے گویا کبھی تکلیف ہوئی ہی نہ تھی۔ جھنڈا تھماتے ہوئے آپ ﷺ نے ہدایت فرمائی کہ پہلے اطمینان سے اسلام کی دعوت دیں—اور فرمایا: 'اللہ کی قسم! اگر تمہارے ذریعے ایک شخص بھی ہدایت پا جائے تو یہ تمہارے لیے سرخ اونٹوں سے بہتر ہے!'—اور حملہ ہونے پر ہی لڑیں۔ میدان میں حضرت علیؓ نے مرحب کو شکست دی اور قلعہ فتح کر لیا۔",
+          "اس کے بعد بقیہ دو قلعوں وطیح اور سلالم نے جان و مال اور اہل و عیال کے تحفظ کی شرط پر صلح کر لی اور درخواست کی کہ انہیں خیبر کے باغات کی کاشتکاری پر برقرار رکھا جائے اور نصف پیداوار اسلامی حکومت کو دی جائے۔ نبی اکرم ﷺ نے یہ انسان دوست زرعی معاہدہ (مساقاۃ) منظور فرما لیا۔ اسی موقع پر آپ ﷺ نے حضرت صفیہ بنت حییؓ کو آزاد فرما کر آزادی ہی کو ان کا مہر مقرر کرتے ہوئے ان سے نکاح فرمایا اور انہیں ام المومنین کا بلند مرتبہ عطا کیا۔",
+          "خیبر کے آخری ایام میں دو ناقابلِ فراموش واقعات پیش آئے۔ اول، زینب بنت الحارث نے نبی اکرم ﷺ کو زہر آلود بھنی ہوئی بکری کا گوشت پیش کیا؛ آپ ﷺ نے ایک لقمہ منہ میں رکھتے ہی زہر محسوس کر کے اگل دیا اور صحابہؓ کو خبردار کیا، تاہم حضرت بشر بن البراءؓ وہ لقمہ نگل جانے سے شہید ہو گئے، اور سالوں بعد مرضِ وفات میں بھی آپ ﷺ نے اس زہر کے اثر کا ذکر فرمایا (صحیح بخاری ۴۴۲۸)۔ دوم، اسی اثنا میں حبشہ سے حضرت جعفر بن ابی طالبؓ اور حضرت ابو موسیٰ اشعریؓ سمیت باقی ماندہ مہاجرین واپس آ پہنچے؛ آپ ﷺ نے اپنے چچا زاد کو گلے لگاتے ہوئے فرمایا: 'مجھے سمجھ نہیں آتا کہ خیبر کی فتح کی زیادہ خوشی مناؤں یا جعفر کی آمد کی!'"
+        ],
+        "ar": [
+          "لم تكن خيبر مدينة واحدة بل منظومة مترابطة من ثمانية حصون حجرية كبرى موزعة على ثلاث مناطق: النطاة (ناعم والصعب بن معاذ وقلعة الزبير)، والشق (أبي ونزار)، والكتيبة (القموص والوطيح والسلالم). فحاصرها النبي ﷺ بالتدريج حصناً بعد حصن بحكمة عسكرية بالغة.",
+          "وشهد حصن ناعم قتالاً شرساً استشهد فيه محمود بن مسلمة رضي الله عنه، ثم فُتح، وتلاه حصن الصعب بن معاذ بقيادة الحباب بن المنذر حيث وجد المسلمون مؤناً وفيرة، ثم قلعة الزبير بعد قطع الماء عنها، فحصون الشق، حتى انحصر المدافعون في أمنع حصونهم وهو القموص بقيادة مرحب.",
+          "واستعصى القموص أياماً، فأعلن النبي ﷺ في المساء قوله الخالد في الصحيحين (البخاري ٤٢١٠ ومسلم ٢٤٠٦): 'لأعطين الراية غداً رجلاً يفتح الله على يديه، يحب الله ورسوله ويحبه الله ورسوله'. وفي الصباح سأل عن علي بن أبي طالب رضي الله عنه، فجيء به أرمد العينين، فبصق النبي ﷺ في عينيه ودعا له فبرئ فوراً كأن لم يكن به وجع. وأوصاه أن يمشي على رسله ويدعوهم إلى الإسلام قائلاً: 'فوالله لأن يهدي الله بك رجلاً واحداً خير لك من أن يكون لك حمر النعم'. فبرز له مرحب فقتله علي وفتح الله الحصن على يديه.",
+          "وعقب ذلك صالح أهل الوطيح والسلالم على حقن الدماء وبقائهم في الأرض يزرعونها بشطر ما يخرج منها من ثمر وزرع (اتفاق المساقاة)، فقبل النبي ﷺ ذلك. وفي تلك الفترة أعتق النبي ﷺ صفية بنت حيي رضي الله عنها وجعل عتقها صداقها وتزوجها فشرفت بأمومة المؤمنين.",
+          "وفي ختام غزوة خيبر وقع حدثان مشهوران: محاولة اغتيال النبي ﷺ بالشاة المسمومة التي أهدتها زينب بنت الحارث فلفظها النبي ﷺ واستشهد بشر بن البراء رضي الله عنه وبقي أثرها يشعر به النبي ﷺ في مرض وفاته (صحيح البخاري ٤٤٢٨)؛ والقدوم المبهج لجعفر بن أبي طالب وأبي موسى الأشعري ومهاجري الحبشة، حيث عانق النبي ﷺ جعفراً وقال: 'والله ما أدري بأيهما أفرح: بفتح خيبر أم بقدوم جعفر!'."
+        ],
+        "hi": [
+          "ख़ैबर कोई एक नगर नहीं बल्कि तीन रक्षात्मक क्षेत्रों में बँटे आठ मज़बूत पत्थरों के क़िलों का समूह था: अन-नतात, अश-शिक़्क़ और अल-कतीबा। नबी ﷺ ने एक-एक करके व्यवस्थित रूप से इन क़िलों की घेराबंदी की।",
+          "नाइम क़िले के युद्ध के बाद हज़रत हुबाब इब्न अल-मुंज़िर के नेतृत्व में साब इब्न मुआज़ क़िला जीता गया, जिससे भूखी मुस्लिम सेना को प्रचुर खाद्य सामग्री मिली। इसके बाद अश-शिक़्क़ के क़िले समर्पित हो गए और रक्षक सबसे मज़बूत क़िले 'अल-क़मूस' में सिमट आए जिसका सेनापति प्रसिद्ध योद्धा मरहब था।",
+          "जब कई दिन तक क़िला नहीं टूटा, तो एक शाम नबी ﷺ ने सहीह अल-बुखारी (4210) और सहीह मुस्लिम (2406) में दर्ज ऐतिहासिक घोषणा की: 'कल मैं यह ध्वज ऐसे व्यक्ति को दूँगा जिसके हाथों अल्लाह विजय देगा—जो अल्लाह और उसके रसूल से प्रेम करता है और अल्लाह व उसके रसूल उससे प्रेम करते हैं।' प्रातःकाल उन्होंने हज़रत अली इब्न अबी तालिब (रज़ि.) को बुलवाया, जिनकी आँखों में तीव्र पीड़ा थी। नबी ﷺ ने अपनी बरकत वाली थूक लगाकर दुआ की और वे तुरंत पूर्णतः स्वस्थ हो गए। ध्वज देते हुए नबी ﷺ ने कहा कि पहले शांति से इस्लाम का संदेश देना—'यदि अल्लाह तुम्हारे माध्यम से एक भी व्यक्ति को मार्गदर्शन दे दे, तो यह तुम्हारे लिए लाल ऊँटों से भी उत्तम है!'—द्वंद्व युद्ध में हज़रत अली ने मरहब को पराजित किया और क़िला जीत लिया।",
+          "शेष दो क़िलों (वतीह और सलालिम) ने जीवन व परिवार की सुरक्षा और आधी उपज पर खेती करते रहने (बटाई/मुसाक़ात समझौता) की शर्त पर शांतिपूर्ण आत्मसमर्पण किया, जिसे नबी ﷺ ने सहर्ष स्वीकार किया। इसी दौरान नबी ﷺ ने हज़रत सफ़िय्या बिन्त हुयैय (रज़ि.) को आज़ाद कर उसी आज़ादी को महर बनाते हुए उनसे विवाह किया और उन्हें उम्मुल मोमिनीन का सम्मान दिया।",
+          "अंतिम दिनों में दो महत्वपूर्ण घटनाएँ हुईं: पहला, ज़ैनब बिन्त अल-हारिस ने विष मिला भुना मांस भेंट किया जिसे नबी ﷺ ने एक निवाला चखते ही थूक दिया और साथियों को चेताया (हालाँकि बिश्र इब्न अल-बरा शहीद हुए और वर्षों बाद अंतिम बीमारी में नबी ﷺ को उसका असर महसूस हुआ, सहीह अल-बुखारी 4428)। दूसरा, उसी समय हबशा (इथियोपिया) से हज़रत जाफ़र इब्न अबी तालिब (रज़ि.) और प्रवासी मुसलमान लौट आए; उन्हें गले लगाते हुए नबी ﷺ बोले, 'मुझे नहीं पता कि मैं किस बात से अधिक प्रसन्न हूँ—ख़ैबर की विजय से या जाफ़र के आगमन से!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadiths 4210, 4211, 4230, 4249, 4428): Ali's banner, Safiyyah RA, Ja'far's return, and the poisoned lamb",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4210"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Virtues of Ali ibn Abi Talib (Hadith 2406) & Kitab al-Jihad on Khaybar sharecropping (Hadith 1551)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2406"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Personalities Involved",
+        "ur": "اہم شخصیات اور ان کا کردار",
+        "ar": "أبرز الشخصيات المشاركة وأدوارها",
+        "hi": "प्रमुख व्यक्ति और उनकी भूमिकाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ combined military mastery, miraculous healing, strict battlefield ethics (forbidding looting and disrespecting scriptures), and visionary post-war economic rehabilitation through the Khaybar sharecropping treaty.",
+          "Ali ibn Abi Talib (RA) shone as the hero of Khaybar, immortalized by the Prophet's ﷺ explicit attestation that Allah and His Messenger loved him. Al-Hubab ibn al-Mundhir (RA) led the breakthrough at Fort as-Sa'b ibn Mu'adh, while Salamah ibn al-Akwa' (RA) and Amir ibn al-Akwa' (RA) showed immense bravery. Abdullah ibn Rawahah (RA) earned legendary admiration from the Jewish residents of Khaybar themselves: sent annually to assess the date harvest for the 50/50 split, he divided the yield into two equal halves and allowed the Jewish farmers to choose whichever half they preferred—prompting them to exclaim, 'By such justice the heavens and the earth stand!'",
+          "Ja'far ibn Abi Talib (RA) and Abu Musa al-Ash'ari (RA) brought immense joy upon returning from Abyssinia, and the Prophet ﷺ generously included them in the Khaybar distribution despite arriving after the fighting. Safiyyah bint Huyayy (RA), daughter of a Banu an-Nadir chief, embraced Islam sincerely and became a cherished Mother of the Believers renowned for dignity, scholarship, and devotion."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے اس غزوے میں عسکری مہارت، معجزانہ شفا، سخت جنگی اخلاقیات (لوٹ مار اور آسمانی صحیفوں کی بے حرمتی کی ممانعت) اور جنگ کے بعد انسان دوست معاشی بحالی کا بے مثال نمونہ پیش کیا۔",
+          "حضرت علی بن ابی طالبؓ فاتحِ خیبر بن کر ابھرے جنہیں اللہ اور اس کے رسول ﷺ کی محبت کی صریح شہادت نصیب ہوئی۔ حضرت حباب بن منذرؓ نے قلعہ صعب فتح کیا اور حضرت سلمہ بن اکوعؓ نے بے مثال شجاعت دکھائی۔ حضرت عبداللہ بن رواحہؓ کی بے لاگ عدل پسندی نے خود خیبر کے یہودی کاشتکاروں کو حیران کر دیا: جب وہ سالانہ پیداوار کی تقسیم کے لیے جاتے تو پھلوں کے دو برابر حصے کر کے یہودیوں کو اختیار دیتے کہ جونسا حصہ چاہیں لے لیں—جس پر وہ بے ساختہ پکار اٹھتے: 'اسی عدل پر آسمان اور زمین قائم ہیں!'",
+          "حبشہ سے واپس آنے والے حضرت جعفر بن ابی طالبؓ اور حضرت ابو موسیٰ اشعریؓ کی آمد نے لشکر کو خوشی سے نہال کر دیا اور نبی اکرم ﷺ نے انہیں بھی خیبر کے مال میں حصہ عطا فرمایا۔ حضرت صفیہ بنت حییؓ نے صدقِ دل سے اسلام قبول کیا اور ام المومنین کی حیثیت سے علم، وقار اور تقویٰ کی روشن مثال بنیں۔"
+        ],
+        "ar": [
+          "جمع النبي ﷺ في خيبر بين العبقرية العسكرية والضبط الأخلاقي الصارم في الحرب، والسياسة الاقتصادية الرحيمة بعد الفتح عبر عقد المساقاة.",
+          "وتألّق علي بن أبي طالب رضي الله عنه بطلاً للغزوة بشهادة نبوية خالدة بمحبة الله ورسوله له. وأبلى الحباب بن المنذر وسلمة بن الأكوع بلاءً حسناً. واشتهر عبد الله بن رواحة رضي الله عنه بعدله الفائق حين كان يخرص ثمار خيبر سنوياً فيقسمها نصفين ويخيّر يهود خيبر بينهما، فكانوا يقولون: 'بهذا قامت السماوات والأرض!'.",
+          "كما أضفى قدوم جعفر بن أبي طالب وأبي موسى الأشعري من الحبشة بهجة عظيمة، وأسهم لهما النبي ﷺ في الغنيمة. وأسلمت صفية بنت حيي رضي الله عنها وأصبحت أماً للمؤمنين عُرفت بحلمها وعلمها ووقارها."
+        ],
+        "hi": [
+          "नबी ﷺ ने ख़ैबर में सैन्य निपुणता, कठोर युद्ध नैतिकता और युद्धोपरांत मानवीय आर्थिक पुनर्वास (बटाई समझौते) का अद्वितीय उदाहरण प्रस्तुत किया।",
+          "हज़रत अली इब्न अबी तालिब (रज़ि.) ख़ैबर के महानायक बनकर उभरे। हज़रत हुबाब इब्न अल-मुंज़िर और सलमा इब्न अल-अकवा (रज़ि.) ने अदम्य वीरता दिखाई। हज़रत अब्दुल्लाह इब्न रवाहा (रज़ि.) की निष्पक्षता से स्वयं ख़ैबर के यहूदी किसान अभिभूत हो गए: जब वे सालाना उपज के दो बराबर हिस्से कर उन्हें अपनी पसंद का आधा भाग चुनने का विकल्प देते, तो वे कह उठते, 'इसी न्याय पर आकाश और पृथ्वी टिके हैं!'",
+          "इथियोपिया से लौटे हज़रत जाफ़र इब्न अबी तालिब और अबू मूसा अल-अशअरी (रज़ि.) के आगमन से अपार हर्ष हुआ और नबी ﷺ ने उन्हें भी हिस्से में शामिल किया। हज़रत सफ़िय्या बिन्त हुयैय (रज़ि.) सच्चे मन से इस्लाम लाकर अत्यंत सम्मानित उम्मुल मोमिनीन बनीं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Accounts of Ali ibn Abi Talib, Abdullah ibn Rawahah's fair assessment, Safiyyah RA, and Ja'far's arrival",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Geographic Context of the Khaybar Oasis",
+        "ur": "مقامات اور وادیِ خیبر کا جغرافیائی پس منظر",
+        "ar": "الأماكن والسياق الجغرافي لواحة خيبر",
+        "hi": "स्थान और ख़ैबर नख़लिस्तान की भौगोलिक पृष्ठभूमि"
+      },
+      "paragraphs": {
+        "en": [
+          "Situated roughly 150–160 kilometers north of Madinah along the ancient caravan corridor leading toward Syria (Sham), Khaybar is a striking basalt-rimmed oasis fed by natural springs and fertile volcanic soil. Its name in ancient Arabic denotes a fortified stronghold—and rightly so, for dark volcanic ridges rose steeply out of dense palm valleys, providing natural acropolises upon which massive stone castles stood.",
+          "Historians describe Khaybar's defenses in two main clusters (often grouped into three sectors: an-Natat, ash-Shiqq, and al-Katibah) housing over ten thousand armed defenders and abundant food reserves. Nearby settlements of Fadak, Wadi al-Qura, and Tayma' sat further north along the same trade route; witnessing Khaybar's disciplined capitulation and humane terms, Fadak negotiated an immediate bloodless peace accord directly with the Prophet ﷺ, followed soon by Wadi al-Qura and Tayma'."
+        ],
+        "ur": [
+          "مدینہ منورہ سے شمال کی جانب شام کے قدیم تجارتی راستے پر تقریباً ڈیڑھ سو تا ایک سو ساٹھ کلومیٹر دور واقع خیبر، سیاہ آتش فشانی چٹانوں اور قدرتی چشموں سے سیراب ہونے والی ایک زرخیز وادی ہے۔ قدیم زبان میں 'خیبر' کا معنی مضبوط قلعہ ہے، اور واقعی گھنے کھجور کے باغات کے درمیان بلند چٹانوں پر بڑے بڑے پتھریلے قلعے قائم تھے۔",
+          "مؤرخین خیبر کے قلعوں کو تین دفاعی خطوں (النطاۃ، الشق اور الکتیبہ) میں تقسیم کرتے ہیں جہاں دس ہزار سے زائد جنگجو اور وافر اناج موجود تھا۔ اسی شمالی تجارتی شاہراہ پر قریب ہی فدک، وادی القریٰ اور تیماء کی بستیاں واقع تھیں؛ خیبر کی فتح اور نبی اکرم ﷺ کے منصفانہ طرزِ عمل کو دیکھ کر اہلِ فدک نے بغیر کسی لڑائی کے فوراً پرامن صلح کر لی، اور اس کے بعد وادی القریٰ و تیماء نے بھی اطاعت قبول کی۔"
+        ],
+        "ar": [
+          "تقع خيبر على بعد نحو ١٥٠-١٦٠ كيلومتراً شمال المدينة المنورة على طريق القوافل نحو الشام، وهي واحة خصبة ذات عيون جارية محاطة بحرار بركانية سوداء. ويعني اسمها في اللغة القديمة الحصن المنيع، إذ أقيمت قلاعها الحجرية الضخمة فوق مرتفعات صخرية تطل على بساتين النخيل.",
+          "وتوزعت حصونها على ثلاثة قطاعات رئيسية (النطاة والشق والكتيبة) تضم آلاف المقاتلين ومخازن مؤن ضخمة. وعلى مقربة منها شمالاً تقع فدك ووادي القرى وتيماء؛ فلما رأت فدك فتح خيبر وعدل النبي ﷺ، صالحت بلا قتال، وتبعها وادي القرى وتيماء."
+        ],
+        "hi": [
+          "मदीना से उत्तर की ओर शाम (सीरिया) के प्राचीन व्यापार मार्ग पर लगभग 150–160 किलोमीटर दूर स्थित ख़ैबर प्राकृतिक झरनों और उपजाऊ ज्वालामुखीय भूमि से समृद्ध एक नख़लिस्तान है। प्राचीन भाषा में 'ख़ैबर' का अर्थ मज़बूत क़िला होता है, क्योंकि घने खजूर के बाग़ों के बीच ऊँची काली चट्टानों पर विशाल पत्थर के क़िले बने थे।",
+          "ख़ैबर के तीन प्रमुख रक्षा क्षेत्र (अन-नतात, अश-शिक़्क़ और अल-कतीबा) थे। इसी मार्ग पर उत्तर में स्थित फ़दक, वादी अल-क़ुरा और तैमा की बस्तियों ने ख़ैबर की विजय और नबी ﷺ के न्यायपूर्ण व्यवहार को देखकर शीघ्र ही शांतिपूर्ण समझौते कर लिए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Geography of Khaybar's fortresses, Fadak, Wadi al-Qura, and Tayma'",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah al-Fath (48:18–20)",
+        "ur": "قرآنی شواہد: سورۃ الفتح (۴۸: ۱۸–۲۰)",
+        "ar": "الأدلة القرآنية: سورة الفتح (٤٨: ١٨-٢٠)",
+        "hi": "क़ुरआनी प्रमाण: सूरह अल-फ़तह (48:18–20)"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical exegetes—including Ibn Abbas (RA), Mujahid, Qatadah, and Imam Ibn Kathir—are unanimous that the 'imminent conquest' (Fathan Qariba) and 'much war booty which they will take' promised in Surah al-Fath (48:18–20) directly refer to the conquest of Khaybar, accomplished barely two months after al-Hudaybiyyah.",
+          "Verse 15 of the same Surah also foretold that those who had lagged behind at Hudaybiyyah would ask to march out when the Muslims set forth for Khaybar's spoils, instructing the Prophet ﷺ: 'Say, You will never follow us; thus did Allah say before.' In this way, the Quran bound material reward directly to prior spiritual sincerity and steadfastness during moments of apparent hardship."
+        ],
+        "ur": [
+          "مفسرینِ کرام—بشمول حضرت ابن عباسؓ، مجاہدؒ، قتادہؒ اور حافظ ابن کثیرؒ—اس بات پر متفق ہیں کہ سورۃ الفتح (۴۸: ۱۸–۲۰) میں جس 'قریبی فتح' (فتحاً قریباً) اور 'کثیر غنائم' کا وعدہ کیا گیا، اس سے مراد صلح حدیبیہ کے محض دو ماہ بعد حاصل ہونے والی فتحِ خیبر ہے۔",
+          "اسی سورت کی آیت ۱۵ نے پیش گوئی کی تھی کہ حدیبیہ سے پیچھے رہنے والے لوگ خیبر کے غنائم کے وقت ساتھ چلنے کی اجازت مانگیں گے، چنانچہ حکم ہوا کہ فرما دیں: 'تم ہرگز ہمارے ساتھ نہیں چلو گے، اللہ پہلے ہی یہ فیصلہ فرما چکا ہے۔' یوں قرآن نے مادی فتوحات کو آزمائش کے وقت دکھائے گئے اخلاص اور ثابت قدمی سے مربوط فرمایا۔"
+        ],
+        "ar": [
+          "أجمع المفسرون—كابن عباس ومجاهد وقتادة وابن كثير—على أن 'الفتح القريب' و'المغانم الكثيرة' الموعود بها في سورة الفتح (٤٨: ١٨-٢٠) هي فتح خيبر الذي تحقق بعد شهرين فقط من صلح الحديبية.",
+          "كما أخبرت الآية ١٥ أن المخلفين عن الحديبية سيطلبون الخروج طمعاً في مغانم خيبر، فأمر الله نبيه أن يقول لهم: {لَن تَتَّبِعُونَا كَذَلِكُمْ قَالَ اللَّهُ مِن قَبْلُ}، ربطاً للتمكين المادي بالصدق والثبات وقت الشدة."
+        ],
+        "hi": [
+          "इब्न अब्बास (रज़ि.) और इमाम इब्न कसीर सहित सभी प्रमुख व्याख्याकार एकमत हैं कि सूरह अल-फ़तह (48:18–20) में जिस 'निकटवर्ती विजय' (फ़तहन क़रीबा) और 'प्रचुर उपलब्धियों' का वादा किया गया, वह हुदैबिया के मात्र दो माह बाद प्राप्त ख़ैबर की विजय है।",
+          "इसी सूरह की आयत 15 ने स्पष्ट कर दिया कि जो लोग हुदैबिया में कठिनाई के समय पीछे रह गए थे उन्हें ख़ैबर अभियान में शामिल नहीं किया जाएगा—यह सिखाते हुए कि सच्चा पुरस्कार कठिन समय में दिखाए गए निष्ठा और धैर्य से जुड़ा होता है।"
+        ]
+      },
+      "arabicQuote": "فَعَلِمَ مَا فِي قُلُوبِهِمْ فَأَنزَلَ السَّكِينَةَ عَلَيْهِمْ وَأَثَابَهُمْ فَتْحًا قَرِيبًا ۝ وَمَغَانِمَ كَثِيرَةً يَأْخُذُونَهَا ۗ وَكَانَ اللَّهُ عَزِيزًا حَكِيمًا",
+      "quoteTranslation": {
+        "en": "He knew what was in their hearts, so He sent down tranquility upon them and rewarded them with an imminent conquest [Khaybar], and much war booty which they will take. And ever is Allah Exalted in Might and Wise. (Surah al-Fath 48:18–19)",
+        "ur": "پس اس نے جان لیا جو ان کے دلوں میں تھا، تو ان پر سکینت نازل فرمائی اور انہیں عنقریب حاصل ہونے والی فتح (خیبر) اور بہت سے غنائم عطا کیے جنہیں وہ حاصل کریں گے، اور اللہ غالب اور حکمت والا ہے۔ (سورۃ الفتح ۴۸: ۱۸–۱۹)",
+        "ar": "وعد الله الصادق لأهل الحديبية بفتح خيبر القريب ومغانمه الكثيرة. (سورة الفتح ٤٨: ١٨-١٩)",
+        "hi": "अतः उसने जाना जो उनके दिलों में था, उन पर शांति उतारी और उन्हें निकटवर्ती विजय (ख़ैबर) तथा प्रचुर उपलब्धियाँ प्रदान कीं जिन्हें वे प्राप्त करेंगे। और अल्लाह अत्यंत शक्तिशाली, तत्वदर्शी है। (सूरह अल-फ़तह 48:18–19)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fath (48:15, 18–20)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/18-20"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence on Khaybar and Its Legal Rulings",
+        "ur": "غزوہ خیبر اور اس کے شرعی احکام پر مستند احادیث",
+        "ar": "الأدلة الحديثية الصحيحة في غزوة خيبر وأحكامها",
+        "hi": "ख़ैबर और उसके वैधानिक नियमों पर प्रामाणिक हदीसें"
+      },
+      "paragraphs": {
+        "en": [
+          "Beyond military history, Sahih al-Bukhari and Sahih Muslim record foundational Prophetic guidance delivered at Khaybar. First, Sahl ibn Sa'd (RA) narrates the Prophet's ﷺ celebrated charge to Ali ibn Abi Talib (RA) (Sahih al-Bukhari 4210): 'Proceed calmly until you alight in their courtyard; then invite them to Islam and inform them of what is obligatory upon them regarding Allah's rights. For by Allah, that Allah guides a single man through you is better for you than possessing red camels!' This proves that guidance and mercy—not bloodshed or conquest—remained the supreme objective.",
+          "Second, several enduring rulings of Islamic law were legislated on the day of Khaybar as recorded in Sahih al-Bukhari (4215–4218) and Sahih Muslim (1407, 1937): the prohibition of consuming domestic donkey meat, the prohibition of predatory fanged beasts and taloned birds, the final prohibition of temporary marriage (Nikah al-Mut'ah), and strict rules against misappropriating public spoils (ghulul) even down to a single cloak. Third, Ibn Umar (RA) reports in Sahih al-Bukhari (2328) and Sahih Muslim (1551) the Prophet's ﷺ formal agricultural contract (Musaqah) with the Jewish community of Khaybar, establishing a landmark precedent in Islamic commercial and agricultural law."
+        ],
+        "ur": [
+          "عسکری تاریخ کے علاوہ صحیح بخاری اور صحیح مسلم میں غزوہ خیبر کے موقع پر صادر ہونے والے بنیادی نبوی احکام محفوظ ہیں۔ اولاً، حضرت سہل بن سعدؓ (صحیح بخاری ۴۲۱۰) نے حضرت علیؓ کو دی جانے والی وہ عظیم ہدایت نقل کی: 'اطمینان سے جاؤ اور پہلے انہیں اسلام کی دعوت دو؛ اللہ کی قسم اگر اللہ تمہارے ذریعے ایک شخص کو بھی ہدایت دے دے تو یہ تمہارے لیے سرخ اونٹوں سے بہتر ہے!' یہ ثابت کرتا ہے کہ اصل مقصد خونریزی نہیں بلکہ انسانیت کی ہدایت اور رحمت تھا۔",
+          "ثانیاً، صحیح بخاری (۴۲۱۵–۴۲۱۸) اور صحیح مسلم (۱۴۰۷، ۱۹۳۷) کے مطابق غزوہ خیبر کے دن کئی دائمی شرعی احکام نازل ہوئے: پالتو گدھے کے گوشت کی حرمت، کچلی والے درندوں اور پنجے والے پرندوں کی حرمت، نکاحِ متعہ کی ممانعت، اور مالِ غنیمت میں خیانت (غلول) کی سخت وعید۔ ثالثاً، حضرت ابن عمرؓ (صحیح بخاری ۲۳۲۸، صحیح مسلم ۱۵۵۱) نے اہلِ خیبر کے ساتھ نصف پیداوار پر زرعی معاہدے (مساقاۃ) کو بیان کیا، جو اسلامی معاشی و زرعی فقہ کی بنیادی دلیل بنا۔"
+        ],
+        "ar": [
+          "إلى جانب الوقائع التاريخية، يحفظ الصحيحان أصولاً شرعية عظيمة شُرعت يوم خيبر. أولاً: وصية النبي ﷺ لعلي رضي الله عنه في صحيح البخاري (٤٢١٠): 'انفذ على رسلك حتى تنزل بساحتهم، ثم ادعهم إلى الإسلام... فوالله لأن يهدي الله بك رجلاً واحداً خير لك من أن يكون لك حمر النعم'، مما يرسخ أن الهداية لا القتل هي الغاية العليا.",
+          "ثانياً: ثبت في صحيح البخاري (٤٢١٥-٤٢١٨) وصحيح مسلم (١٤٠٧، ١٩٣٧) تحريم لحوم الحمر الأهلية وكل ذي ناب من السباع، وتحريم نكاح المتعة يوم خيبر، والتغليظ الشديد في الغلول. ثالثاً: يروي ابن عمر رضي الله عنهما في الصحيحين (البخاري ٢٣٢٨ ومسلم ١٥٥١) معاملة النبي ﷺ لأهل خيبر بشطر ما يخرج منها من ثمر وزرع، فكانت أصلاً في فقه المساقاة والمزارعة."
+        ],
+        "hi": [
+          "सैन्य इतिहास के अतिरिक्त सहीह अल-बुखारी और सहीह मुस्लिम में ख़ैबर के दिन दिए गए महत्वपूर्ण वैधानिक और नैतिक निर्देश दर्ज हैं। पहला, सहल इब्न साद (रज़ि.) ने सहीह अल-बुखारी (4210) में हज़रत अली (रज़ि.) को नबी ﷺ का प्रसिद्ध उपदेश दर्ज किया कि पहले शांति से इस्लाम की दावत देना क्योंकि 'तुम्हारे द्वारा एक भी व्यक्ति का मार्गदर्शन पाना लाल ऊँटों से उत्तम है'—जो सिद्ध करता है कि अंतिम लक्ष्य रक्तपात नहीं, मार्गदर्शन था।",
+          "दूसरा, सहीह अल-बुखारी (4215–4218) और सहीह मुस्लिम (1407, 1937) के अनुसार ख़ैबर के दिन पालतू गधे का मांस, अस्थायी विवाह (मुतआ) और सार्वजनिक संपत्ति में ग़बन (ग़ुलूल) को स्पष्ट रूप से निषिद्ध किया गया। तीसरा, इब्न उमर (रज़ि.) ने सहीह अल-बुखारी (2328) और सहीह मुस्लिम (1551) में ख़ैबर के किसानों के साथ आधी उपज के कृषि समझौते (मुसाक़ात) का वर्णन किया, जो इस्लामी कृषि कानून का मूल आधार बना।"
+        ]
+      },
+      "arabicQuote": "فَوَاللَّهِ لَأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلًا وَاحِدًا، خَيْرٌ لَكَ مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ",
+      "quoteTranslation": {
+        "en": "By Allah, if Allah guides a single person through you, that is better for you than possessing red camels [the most prized wealth of Arabia]. (Sahih al-Bukhari 4210)",
+        "ur": "اللہ کی قسم! اگر اللہ تمہارے ذریعے ایک شخص کو بھی ہدایت عطا فرما دے تو یہ تمہارے لیے سرخ اونٹوں (عرب کی قیمتی ترین دولت) سے بہتر ہے۔ (صحیح بخاری ۴۲۱۰)",
+        "ar": "وصية النبي ﷺ لعلي بن أبي طالب رضي الله عنه يوم خيبر في صحيح البخاري (٤٢١٠).",
+        "hi": "अल्लाह की क़सम! यदि अल्लाह तुम्हारे माध्यम से एक भी व्यक्ति को मार्गदर्शन दे दे, तो यह तुम्हारे लिए लाल ऊँटों (अरब की सबसे बहुमूल्य संपत्ति) से भी उत्तम है। (सहीह अल-बुखारी 4210)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 2328 (Musaqah accord), 4210 (Ali's instruction), 4215–4218 (Khaybar legal rulings)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2328"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1551 (Khaybar agricultural treaty) and Hadith 1937 (Dietary rulings at Khaybar)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1551"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Economic Justice, Integrity, and Interfaith Ethics",
+        "ur": "علما کی تشریحات: معاشی عدل، دیانت اور بین المذاہب اخلاقیات",
+        "ar": "الشروح العلمية: العدالة الاقتصادية والأمانة وأخلاقيات التعامل",
+        "hi": "विद्वानों की व्याख्या: आर्थिक न्याय, ईमानदारी और मानवीय नैतिकता"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam Ibn al-Qayyim in Zad al-Ma'ad analyzes the Khaybar campaign as a masterclass in both military ethics and public finance. First, when a freed servant of the Prophet ﷺ named Kirkirah (or Mid'am in a parallel report) was struck by a stray arrow and people remarked 'Congratulations on Paradise!', the Prophet ﷺ solemnly corrected them in Sahih al-Bukhari (3074, 4234): 'No! By Him in Whose hand is my soul, the cloak he took from the spoils of Khaybar before distribution is burning on him as fire!' Scholars derive from this Islam's zero-tolerance standard against corruption and embezzlement of public funds—even in the heat of victory.",
+          "Second, classical historians note that when copies of the Torah were found inside the conquered fortresses and the Jewish residents asked for them back, the Prophet ﷺ ordered every scroll returned intact and unharmed—demonstrating profound respect for sacred scripture and religious freedom even toward defeated adversaries.",
+          "Third, Imam al-Bukhari and later jurists emphasize the transformative economic impact of the Khaybar sharecropping contract: instead of displacing skilled farmers and leaving fertile orchards barren, the Prophet ﷺ preserved local livelihoods, partnered with Jewish agricultural expertise on equitable 50/50 terms, and lifted the Muslim community of Madinah out of years of acute poverty—as Aishah (RA) recalled in Sahih al-Bukhari (4242): 'When Khaybar was conquered, we said: Now we can finally eat our fill of dates!'"
+        ],
+        "ur": [
+          "امام ابن القیم نے زاد المعاد میں غزوہ خیبر کو جنگی اخلاقیات اور عوامی مالیات کا ایک عظیم علمی نصاب قرار دیا ہے۔ اولاً، جب نبی اکرم ﷺ کا ایک خادم (کرکرہ یا مدعم) بھٹکے ہوئے تیر سے ہلاک ہوا اور لوگوں نے اسے جنت کی بشارت دی، تو آپ ﷺ نے صحیح بخاری (۳۰۷۴، ۴۲۳۴) میں فرمایا: 'ہرگز نہیں! اس ذات کی قسم جس کے ہاتھ میں میری جان ہے، جو چادر اس نے تقسیم سے قبل مالِ غنیمت سے چرا لی تھی وہ اس پر آگ بن کر بھڑک رہی ہے۔' علما اس سے عوامی مال میں خیانت اور کرپشن کے خلاف اسلام کی زیرو ٹالرنس پالیسی اخذ کرتے ہیں۔",
+          "ثانیاً، سیرت نگار نقل کرتے ہیں کہ فتح کے بعد جب قلعوں سے تورات کے نسخے ملے اور یہودیوں نے ان کی واپسی کی درخواست کی، تو نبی اکرم ﷺ نے تمام نسخے پوری حفاظت کے ساتھ واپس لوٹانے کا حکم دیا—جو شکست خوردہ فریق کے مذہبی تقدس کے احترام کی روشن مثال ہے۔",
+          "ثالثاً، علمائے فقہ خیبر کے زرعی معاہدے (مساقاۃ) کی معاشی حکمت بیان کرتے ہیں کہ مقامی ماہر کاشتکاروں کو بے دخل کر کے باغات ویران کرنے کے بجائے انہیں نصف پیداوار کی منصفانہ شراکت پر برقرار رکھا گیا، جس سے ان کا روزگار بھی محفوظ رہا اور مدینہ کے مسلمانوں کی برسوں کی غربت بھی دور ہوئی—جیسا کہ حضرت عائشہؓ صحیح بخاری (۴۲۴۲) میں فرماتی ہیں: 'جب خیبر فتح ہوا تو ہم نے کہا: اب ہم پیٹ بھر کر کھجوریں کھا سکیں گے!'"
+        ],
+        "ar": [
+          "يتناول ابن القيم في زاد المعاد غزوة خيبر كمدرسة في أخلاقيات الحرب والمالية العامة. أولاً: حين أُصيب خادم بسهم عائر فقال الناس هنيئاً له الجنة، صحح النبي ﷺ في صحيح البخاري (٣٠٧٤، ٤٢٣٤): 'كلا والذي نفسي بيده، إن الشملة التي أخذها يوم خيبر من المغانم لم تصبها المقاسم لتشتعل عليه ناراً'—مما يؤسس مبدأ عدم التسامح المطلق مع الفساد والغلول في المال العام.",
+          "ثانياً: تذكر مصادر السيرة أن النبي ﷺ أمر بردّ صحائف التوراة التي وُجدت في الحصون إلى أهلها سالمةً عند طلبهم، تجسيداً لاحترام الحرية الدينية.",
+          "ثالثاً: يبرز الفقهاء الحكمة الاقتصادية لعقد المساقاة، إذ أبقى النبي ﷺ المزارعين المهرة في أراضيهم بشراكة عادلة (النصف)، فحفظ أرزاقهم وأغنى اقتصاد المدينة؛ كما قالت عائشة رضي الله عنها في صحيح البخاري (٤٢٤٢): 'لما فتحت خيبر قلنا الآن نشبع من التمر'."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम ने ज़ाद अल-मआद में ख़ैबर अभियान को युद्ध नैतिकता और सार्वजनिक वित्त का आदर्श उदाहरण बताया है। पहला, जब एक सेवक भटके हुए तीर से मारा गया और लोगों ने उसे जन्नत की बधाई दी, तो नबी ﷺ ने सहीह अल-बुखारी (3074, 4234) में चेताया कि वितरण से पहले सार्वजनिक माल से चुराई गई एक चादर उस पर आग बनकर जल रही है—जो भ्रष्टाचार और सार्वजनिक धन के ग़बन के प्रति इस्लाम की कठोर शून्य-सहिष्णुता को दर्शाता है।",
+          "दूसरा, ऐतिहासिक ग्रंथ बताते हैं कि जब क़िलों में तोरात की प्रतियाँ मिलीं और यहूदियों ने उन्हें वापस माँगा, तो नबी ﷺ ने सभी ग्रंथ सुरक्षित लौटाने का आदेश दिया।",
+          "तीसरा, विद्वानों ने बटाई समझौते (मुसाक़ात) की आर्थिक सूझबूझ को सराहा: कुशल किसानों को उजाड़ने के बजाय उन्हें सम्मानजनक 50/50 साझेदारी पर रखा गया, जिससे स्थानीय आजीविका बची और मदीना की वर्षों की निर्धनता समाप्त हुई—जैसा कि हज़रत आइशा (रज़ि.) ने सहीह अल-बुखारी (4242) में कहा: 'जब ख़ैबर फ़तह हुआ तो हमने कहा कि अब हम पेट भर खजूर खा सकेंगे!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3074 & 4234 (Warning against embezzlement of public spoils) and 4242 (Aishah RA on relief from poverty)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4242"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Chapter on Ghazwat Khaybar: Financial, agricultural, and ethical jurisprudence",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Primary Tier-1 evidence rests on Surah al-Fath (48:15, 18–20) and the rich dedicated chapter in Sahih al-Bukhari (Kitab al-Maghazi, Bab Ghazwat Khaybar, Hadiths 4196–4249) alongside Sahih Muslim (Kitab al-Jihad wa's-Siyar, Kitab al-Musaqah, and Kitab Fada'il as-Sahabah). Classical historians—Ibn Hisham, Ibn Sa'd, al-Baladhuri (in Futuh al-Buldan regarding land-tax and Musaqah precedents), Ibn Kathir (Al-Bidaya wa al-Nihaya), Ibn al-Qayyim (Zad al-Ma'ad), and Safiur Rahman Mubarakpuri (Ar-Raheeq Al-Makhtum)—preserve the detailed order of the fortresses and diplomatic accords with Fadak, Wadi al-Qura, and Tayma'."
+        ],
+        "ur": [
+          "بنیادی درجہ اول کے شواہد سورۃ الفتح (۴۸: ۱۵، ۱۸–۲۰)، صحیح بخاری (کتاب المغازی، باب غزوۃ خیبر ۴۱۹۶–۴۲۴۹) اور صحیح مسلم (کتاب الجہاد، کتاب المساقاۃ، کتاب فضائل الصحابہ) میں محفوظ ہیں۔ کلاسیکی مؤرخین—سیرت ابن ہشام، طبقات ابن سعد، فتوح البلدان (بلاذری)، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم) اور الرحیق المختوم (مبارکپوری)—قلعوں کی ترتیب اور فدک و تیماء کے معاہدوں کی مکمل تفصیل فراہم کرتے ہیں۔"
+        ],
+        "ar": [
+          "تتمثل المصادر الأولية في سورة الفتح (٤٨: ١٥، ١٨-٢٠) وباب غزوة خيبر الموسع في صحيح البخاري (٤١٩٦-٤٢٤٩) وصحيح مسلم. وتوثق كتب السيرة والتاريخ كسيرة ابن هشام، وفتوح البلدان للبلاذري، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري، تفاصيل الحصون ومعاهدات فدك ووادي القرى وتيماء."
+        ],
+        "hi": [
+          "प्राथमिक प्रमाण सूरह अल-फ़तह (48:15, 18–20), सहीह अल-बुखारी (किताब अल-मग़ाज़ी 4196–4249) और सहीह मुस्लिम में सुरक्षित हैं। सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम क़िलों के क्रम और फ़दक व तैमा की संधियों का विस्तृत विवरण देते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi, Chapter on Ghazwat Khaybar (Hadiths 4196–4249)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Chapter on Amr Khaybar (fortress sequence and land settlement)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات",
+        "ar": "اختلافات المؤرخين والروايات التاريخية",
+        "hi": "ऐतिहासिक विवरणों के बीच विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars carefully note three historical variations concerning Khaybar. First, regarding the fate of Zaynab bint al-Harith after the poisoned lamb incident: one report in Sahih al-Bukhari (2617) notes that the Prophet ﷺ initially pardoned her personally ('No, I will not kill her'), whereas other narrations in Sunan Abi Dawud and classical Seerah books record that she was later executed in legal retribution (Qisas) once Bishr ibn al-Bara' (RA) died from the poison. Imam Ibn Hajar and Imam Ibn Kathir reconcile both smoothly: the Prophet ﷺ forgave his own personal right, and only when Bishr subsequently succumbed to the poison did the legal right of Bishr's heirs to Qisas take effect.",
+          "Second, historians differ slightly on which specific fortress fell directly to Ali ibn Abi Talib (RA) (most identify al-Qamus, while some reports link Marhab's duel to Fort Na'im or Qamus as the culminating stronghold) and on the exact classification of which fortresses were taken by force versus negotiated peace—a distinction jurists carefully analyzed when determining land-tax status.",
+          "Third, regarding the later relocation of Khaybar's Jewish community during the Caliphate of Umar ibn al-Khattab (RA) (recorded in Sahih al-Bukhari 2730), historians note that the Prophet's ﷺ own sharecropping agreement explicitly stipulated 'We let you remain on this condition as long as Allah wills / as long as we approve,' and Umar (RA) acted years later only after repeated breaches of security including the wounding of his son Abdullah ibn Umar (RA) at Khaybar, while compensating them fully for their share of dates and property."
+        ],
+        "ur": [
+          "محقق علما نے غزوہ خیبر سے متعلق تین علمی اختلافات کی وضاحت کی ہے۔ اول، زہر آلود گوشت پیش کرنے والی عورت زینب بنت الحارث کے انجام پر: صحیح بخاری (۲۶۱۷) میں ابتدا میں نبی اکرم ﷺ کا اسے معاف فرمانا مروی ہے، جبکہ سنن ابی داؤد اور سیرت کی کتب میں بعد ازاں قتل کا ذکر ہے۔ حافظ ابن حجرؒ اور ابن کثیرؒ نے بہترین تطبیق کی ہے کہ نبی اکرم ﷺ نے اپنا ذاتی حق معاف فرما دیا تھا، لیکن بعد میں جب حضرت بشر بن البراءؓ اس زہر سے شہید ہو گئے تو ان کے ورثا کے مطالبے پر قصاص کا قانونی حکم نافذ ہوا۔",
+          "دوم، اس بارے میں معمولی اختلاف ہے کہ حضرت علیؓ کے ہاتھوں مرحب کا مقابلہ قلعہ ناعم کے سامنے ہوا یا قلعہ قموص کے سامنے، اور کونسے قلعے بزورِ شمشیر فتح ہوئے اور کونسے صلح سے—جسے فقہا نے خراجی اراضی کے احکام میں بڑی باریک بینی سے پرکھا۔",
+          "سوم، حضرت عمر بن خطابؓ کے دورِ خلافت میں اہلِ خیبر کی جلاوطنی (صحیح بخاری ۲۷۳۰) کے بارے میں مؤرخین واضح کرتے ہیں کہ خود نبوی معاہدے میں یہ شرط صراحتاً موجود تھی کہ 'ہم تمہیں اس وقت تک رہنے دیں گے جب تک ہم چاہیں'، اور حضرت عمرؓ نے یہ اقدام برسوں بعد امن شکنی کے متعدد واقعات (بشمول حضرت عبداللہ بن عمرؓ پر حملہ) کے بعد ان کے پھلوں اور حقوق کی مکمل قیمت ادا کر کے اٹھایا۔"
+        ],
+        "ar": [
+          "يوضح المحققون ثلاثة اختلافات تاريخية في تفاصيل خيبر. الأول في مصير زينب بنت الحارث صاحبة الشاة المسمومة: ففي صحيح البخاري (٢٦١٧) أن النبي ﷺ لم يقتلها ابتداءً، بينما ورد في سنن أبي داود وكتب السير أنها قُتلت لاحقاً. وجمع ابن حجر وابن كثير بأن النبي ﷺ عفا عنها في حق نفسه، فلما مات بشر بن البراء رضي الله عنه من أثر السم قُتلت قصاصاً بحق أوليائه.",
+          "والثاني في تحديد الحصن الذي قُتل عنده مرحب على يد علي رضي الله عنه (القموص أم ناعم)، وفي تصنيف الحصون التي فُتحت عنوة والتي فُتحت صلحاً.",
+          "والثالث حول إجلاء عمر بن الخطاب رضي الله عنه ليهود خيبر في خلافته (صحيح البخاري ٢٧٣٠)؛ إذ يوضح الفقهاء أن العهد النبوي نص على 'نقركم بها ما شئنا'، وأن عمر لم يفعل ذلك إلا بعد حوادث غدر متكررة منها الاعتداء على ابنه عبد الله بن عمر، مع إعطائهم كامل قيمة حقوقهم."
+        ],
+        "hi": [
+          "विद्वानों ने ख़ैबर से जुड़े तीन ऐतिहासिक अंतरों को स्पष्ट किया है। पहला, विषैला मांस देने वाली ज़ैनब बिन्त अल-हारिस के विषय में: सहीह अल-बुखारी (2617) में नबी ﷺ द्वारा आरंभ में उसे क्षमा करने का उल्लेख है, जबकि अन्य स्रोतों में बाद में मृत्युदंड का विवरण है। इमाम इब्न हजर और इब्न कसीर बताते हैं कि नबी ﷺ ने अपने व्यक्तिगत अधिकार में उसे क्षमा किया, किंतु जब बिश्र इब्न अल-बरा (रज़ि.) की विष से मृत्यु हो गई, तो उनके उत्तराधिकारियों के क़ानूनी अधिकार (क़िसास) के तहत दंड दिया गया।",
+          "दूसरा, इस बात पर मामूली अंतर है कि मरहब का द्वंद्व क़िला अल-क़मूस के सामने हुआ या क़िला नाइम के सामने, और कौन-से क़िले संधि से व कौन-से युद्ध से जीते गए।",
+          "तीसरा, वर्षों बाद ख़लीफ़ा उमर (रज़ि.) के शासनकाल में ख़ैबर से स्थानांतरण (सहीह अल-बुखारी 2730) के विषय में इतिहासकार स्पष्ट करते हैं कि मूल समझौते में 'जब तक हम उचित समझें' की शर्त शामिल थी और यह क़दम बार-बार सुरक्षा उल्लंघन (अब्दुल्लाह इब्न उमर पर हमले सहित) के बाद उनकी संपत्ति का पूरा मुआवज़ा देकर उठाया गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2617 (Poisoned lamb pardon) and Hadith 2730 (Terms of Khaybar land contract)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2730"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Long-Term Economic & Geopolitical Impact",
+        "ur": "نتائج اور دور رس معاشی و جغرافیائی اثرات",
+        "ar": "النتائج والآثار الاقتصادية والجيوسياسية بعيدة المدى",
+        "hi": "परिणाम और दीर्घकालिक आर्थिक व भू-राजनीतिक प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The victory at Khaybar transformed both the security and the economic stability of the young Islamic state. Strategically, the northern alliance of hostile fortresses that had engineered the Battle of the Trench was permanently dismantled; Fadak, Wadi al-Qura, and Tayma' peacefully aligned with Madinah, securing the entire northern Hijaz corridor toward Sham.",
+          "Economically, Khaybar ended the years of chronic material hardship endured by the Muhajirun and Ansar since the Hijrah. In a touching act of gratitude recorded in Sahih al-Bukhari (4248), the Muhajirun immediately returned to the Ansar the date palm groves the Ansar had generously lent them upon arriving in Madinah—now that Khaybar's revenue ensured the Muhajirun were self-sufficient. Simultaneously, the state's treasury gained sustainable income to support orphans, widows, travelers, and diplomatic embassies across the world."
+        ],
+        "ur": [
+          "فتحِ خیبر نے اسلامی ریاست کی سلامتی اور معیشت دونوں کو مستحکم بنیادیں فراہم کر دیں۔ اسٹریٹجک اعتبار سے شمال میں سازشوں کا وہ مرکز ہمیشہ کے لیے ختم ہو گیا جس نے غزوہ احزاب کی بنیاد رکھی تھی؛ فدک، وادی القریٰ اور تیماء نے پرامن معاہدے کر لیے اور شام تک شمالی حجاز کی سرحد محفوظ ہو گئی۔",
+          "معاشی لحاظ سے خیبر نے ہجرت کے بعد سے جاری مہاجرین اور انصار کی طویل تنگ دستی کا خاتمہ کر دیا۔ صحیح بخاری (۴۲۴۸) میں وفاداری کا ایک رقت انگیز منظر محفوظ ہے کہ خیبر کی آمدنی سے خود کفیل ہوتے ہی مہاجرین نے وہ تمام باغات اور کھجور کے درخت انصار کو واپس لوٹا دیے جو انصار نے ہجرت کے وقت ایثاراً انہیں دے رکھے تھے۔ اس کے ساتھ ہی بیت المال کو یتیموں، بیواؤں اور عالمی سفارت کاری کے لیے پائیدار آمدنی میسر آ گئی۔"
+        ],
+        "ar": [
+          "أحدث فتح خيبر تحولاً جذرياً في أمن الدولة الإسلامية واقتصادها؛ فاستراتيجياً زال التهديد الشمالي نهائياً، وانضمت فدك ووادي القرى وتيماء سلماً، فأُمن الطريق الشمالي نحو الشام.",
+          "واقتصادياً، انتهت سنوات الفاقة التي عاشها المهاجرون والأنصار منذ الهجرة. ويوثق صحيح البخاري (٤٢٤٨) مشهد وفاء مؤثراً حين ردّ المهاجرون إلى الأنصار منائحهم من النخل والأراضي بمجرد أن أغناهم الله بفيء خيبر، كما توافرت للدولة موارد مستدامة لرعاية الضعفاء وإرسال السفراء."
+        ],
+        "hi": [
+          "ख़ैबर की विजय ने मदीना राज्य की सुरक्षा और आर्थिक स्थिरता दोनों को मज़बूत किया। रणनीतिक रूप से उत्तरी षड्यंत्र का केंद्र समाप्त हुआ और फ़दक, वादी अल-क़ुरा व तैमा शांतिपूर्वक मदीना से जुड़ गए।",
+          "आर्थिक रूप से ख़ैबर ने हिजरत के बाद से चली आ रही निर्धनता समाप्त कर दी। सहीह अल-बुखारी (4248) में कृतज्ञता का मार्मिक दृश्य दर्ज है कि आत्मनिर्भर होते ही मुहाजिरों ने अंसार को वे सभी खजूर के बाग़ लौटा दिए जो अंसार ने हिजरत के समय उदारतापूर्वक उन्हें दिए थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4248: Muhajirun gratefully returning lent date groves to the Ansar after Khaybar",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4248"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Expedition of Khaybar",
+        "ur": "غزوہ خیبر سے حاصل ہونے والے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من غزوة خيبر",
+        "hi": "ख़ैबर अभियान से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Guidance Over Conquest: The Prophet's ﷺ unforgettable counsel to Ali (RA)—that guiding a single soul outweighs all worldly wealth—establishes compassion and peaceful persuasion as the heartbeat of Islamic mission.",
+          "2. Merit Earned Through Love of Allah, Not Ambition: Ali (RA) did not lobby for the banner while suffering from painful eye disease; yet Allah honored him above all contenders because of his sincere love for Allah and His Messenger.",
+          "3. Zero Tolerance for Public Corruption: Even a single stolen cloak invalidated claims of heroism, reminding every believer that public trust (Amanah) is sacred.",
+          "4. Sustainable, Fair Economic Partnership: Abdullah ibn Rawahah's (RA) legendary fairness in dividing the Khaybar harvest proves that justice toward people of other faiths upholds the moral order of the universe."
+        ],
+        "ur": [
+          "۱۔ فتح پر ہدایت کی برتری: حضرت علیؓ کو دی گئی یہ وصیت کہ ایک انسان کی ہدایت سرخ اونٹوں سے بہتر ہے، ثابت کرتی ہے کہ اسلامی مشن کی اصل روح رحمت اور خیرخواہی ہے۔",
+          "۲۔ قیادت کا معیار طلب نہیں بلکہ محبتِ الٰہی ہے: حضرت علیؓ آنکھوں کی تکلیف کے باعث جھنڈے کی دوڑ میں شریک نہ تھے، مگر اللہ اور اس کے رسول کی سچی محبت نے انہیں یہ شرف عطا فرمایا۔",
+          "۳۔ عوامی امانت میں خیانت کی ممانعت: ایک چادر کی چوری پر سخت وعید سکھاتی ہے کہ اجتماعی مال میں دیانتداری ایمان کا بنیادی تقاضا ہے۔",
+          "۴۔ غیر مسلموں کے ساتھ بے لاگ معاشی عدل: حضرت عبداللہ بن رواحہؓ کی منصفانہ تقسیم ثابت کرتی ہے کہ ہر انسان کے ساتھ عدل ہی نظامِ کائنات کے قیام کی بنیاد ہے۔"
+        ],
+        "ar": [
+          "١. أولوية الهداية على القتال: وصية النبي ﷺ لعلي بأن هداية رجل واحد خير من حمر النعم تجعل الرحمة والدعوة غاية الإسلام الأولى.",
+          "٢. الصدق والمحبة معيار الاصطفاء: لم يسعَ علي رضي الله عنه للراية وهو أرمد، فاصطفاه الله لصدق محبته.",
+          "٣. صيانة المال العام: التشديد في شملة واحدة من الغلول يؤكد قدسية الأمانة المالية.",
+          "٤. العدالة الاقتصادية الشاملة: إنصاف عبد الله بن رواحة ليهود خيبر يجسد العدالة الإسلامية التي لا تفرق بسبب الدين."
+        ],
+        "hi": [
+          "1. विजय से ऊपर मार्गदर्शन: हज़रत अली (रज़ि.) को दिया गया उपदेश कि एक व्यक्ति का मार्गदर्शन समस्त धन से श्रेष्ठ है, इस्लाम के मानवीय लक्ष्य को स्पष्ट करता है।",
+          "2. पद की लालसा नहीं, सच्ची निष्ठा: आँखों के रोग के कारण अली (रज़ि.) दौड़ में नहीं थे, फिर भी उनकी सच्ची भक्ति के कारण उन्हें चुना गया।",
+          "3. सार्वजनिक धन में पूर्ण ईमानदारी: एक चादर के ग़बन पर कठोर चेतावनी सार्वजनिक अमानत की पवित्रता सिखाती है।",
+          "4. निष्पक्ष आर्थिक न्याय: अब्दुल्लाह इब्न रवाहा (रज़ि.) की ईमानदार बटाई सिद्ध करती है कि अन्य धर्मों के लोगों के साथ न्याय ही सच्ची नैतिकता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Ethical and social reflections on the conquest and settlement of Khaybar",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "Contemporary Muslims can translate Khaybar's lessons directly into financial ethics, interfaith commerce, and personal gratitude. First, in business partnerships, accounting, and public office, emulate Abdullah ibn Rawahah's (RA) standard of transparent fairness—structuring deals so clearly and honestly that even partners of other faiths testify to your integrity—and uphold the Khaybar zero-tolerance rule against skimming even a coin of institutional or shared funds.",
+          "Second, remember the Muhajirun's noble gratitude when Khaybar brought prosperity: when Allah lifts us out of financial struggle into abundance, our very first instinct should be to repay those who stood by us during lean years and share our blessing with newcomers and struggling relatives."
+        ],
+        "ur": [
+          "آج کے مسلمان خیبر کے اسباق کو مالیاتی دیانت، کاروباری شراکت اور شکر گزاری میں براہِ راست اپنا سکتے ہیں۔ اولاً، کاروبار، حساب کتاب اور سرکاری ذمہ داریوں میں حضرت عبداللہ بن رواحہؓ جیسی شفاف دیانت داری قائم کریں کہ غیر مسلم شراکت دار بھی آپ کے عدل کی گواہی دیں، اور مشترکہ یا ادارہ جاتی مال میں ایک پیسے کی خیانت سے بھی بچیں۔",
+          "ثانیاً، خوشحالی کے وقت مہاجرین کی احسان شناسی کو یاد رکھیں: جب اللہ تعالیٰ ہمیں تنگ دستی سے نکال کر وسعت عطا فرمائے تو سب سے پہلے ان محسنوں کا حق ادا کریں جنہوں نے مشکل دنوں میں ہمارا ساتھ دیا۔"
+        ],
+        "ar": [
+          "يُترجم المسلم المعاصر دروس خيبر مباشرة في النزاهة المالية والشراكة العادلة والوفاء؛ ففي التجارة والوظيفة العامة يلتزم بشفافية عبد الله بن رواحة حتى يشهد له شركاؤه من غير المسلمين بالعدل، ويحذر من أدنى صور الفساد في المال العام.",
+          "كما يقتدي بوفاء المهاجرين حين أغناهم الله، فيبادر عند الرخاء إلى رد الجميل لمن وقفوا معه في أيام الشدة ومساعدة المحتاجين."
+        ],
+        "hi": [
+          "आधुनिक मुसलमान ख़ैबर के सबक़ को वित्तीय ईमानदारी, निष्पक्ष व्यापार और कृतज्ञता में उतार सकते हैं। व्यवसाय और सार्वजनिक पद पर अब्दुल्लाह इब्न रवाहा (रज़ि.) जैसी पारदर्शिता रखें ताकि अन्य धर्मों के साझेदार भी आपकी सत्यनिष्ठा की गवाही दें, और सार्वजनिक या साझा धन में एक पैसे के भी ग़बन से बचें।",
+          "साथ ही, जब जीवन में समृद्धि आए तो मुहाजिरों की भाँति सबसे पहले उन लोगों का उपकार चुकाएँ जिन्होंने कठिन दिनों में आपका साथ दिया था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4248 (Gratitude and reciprocity of the Muhajirun toward the Ansar)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4248"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Explore the verified primary Quranic verses, Sahih al-Bukhari and Sahih Muslim Hadith chapters, and classical Seerah references below for deeper study of the Khaybar expedition and its enduring legal precedents."
+        ],
+        "ur": [
+          "غزوہ خیبر اور اس کے فقہی و تاریخی اثرات کے گہرے مطالعے کے لیے ذیل میں درج مستند قرآنی، حدیثی اور کلاسیکی سیرت کے حوالہ جات سے رجوع کریں۔"
+        ],
+        "ar": [
+          "للتوسع في دراسة غزوة خيبر وأحكامها الفقهية والاقتصادية يُنصح بالرجوع إلى المراجع الأولية والكلاسيكية الموثقة أدناه."
+        ],
+        "hi": [
+          "ख़ैबर अभियान और इसके वैधानिक व आर्थिक सिद्धांतों के गहन अध्ययन हेतु नीचे दिए गए प्रामाणिक स्रोतों का अवलोकन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath (48:18–20)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Divine promise of the imminent conquest of Khaybar",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/18-20"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Chapter on Ghazwat Khaybar (Hadiths 4196–4249)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4210"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Musaqah (1551) & Virtues of Ali ibn Abi Talib (2406)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2406"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Catalog entry on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah al-Fath (48:18–20)",
+      "author": "Divine Revelation",
+      "referenceDetail": "Quranic foretelling of Khaybar",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/48/18-20"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Ghazwat Khaybar",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Hadiths 4196–4249",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:4210"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim",
+      "referenceDetail": "Khaybar sharecropping and Ali's banner",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2406"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Juristic analysis of Khaybar",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Verified historical narrative of Khaybar",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

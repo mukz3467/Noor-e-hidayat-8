@@ -453,7 +453,11 @@ fun LiabilitiesSectionContent(
     }
     Text(
         text = AppLocalization.get("zakat_debt_exclusion_note", language),
-        style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+        style = if (language == AppLanguage.URDU) {
+            MaterialTheme.typography.bodySmall
+        } else {
+            MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp)
+        },
         color = MaterialTheme.colorScheme.onSurfaceVariant
     )
 }

@@ -87,4 +87,77 @@ class HuqooqAcademyRepository(private val dao: HuqooqDao) {
             )
         )
     }
+
+    // --- 20-Page Book Reader Persistence ---
+
+    fun observeAllPageProgress(): Flow<List<HuqooqPageProgressEntity>> = dao.observeAllPageProgress()
+    fun observeAllPageBookmarks(): Flow<List<HuqooqPageBookmarkEntity>> = dao.observeAllPageBookmarks()
+    fun observeAllPageNotes(): Flow<List<HuqooqPageNoteEntity>> = dao.observeAllPageNotes()
+
+    suspend fun recordPageRead(
+        topicId: String,
+        departmentId: String,
+        pageNumber: Int,
+        totalPages: Int
+    ) {
+        val safeTotal = totalPages.coerceAtLeast(1)
+        val safePage = pageNumber.coerceIn(1, safeTotal)
+        val existing = dao.getPageProgressByTopicId(topicId)
+        val mergedPages = (existing?.pagesReadSet() ?: emptySet()) + safePage
+        val csv = mergedPages.sorted().joinToString(",")
+        val now = System.currentTimeMillis()
+        dao.upsertPageProgress(
+            HuqooqPageProgressEntity(
+                topicId = topicId,
+                departmentId = departmentId,
+                lastReadPage = safePage,
+                totalPages = safeTotal,
+                pagesReadCsv = csv,
+                updatedAt = now
+            )
+        )
+        if (mergedPages.size >= safeTotal) {
+            setLessonCompleted(topicId, departmentId, true)
+        }
+    }
+
+    suspend fun togglePageBookmark(
+        topicId: String,
+        pageNumber: Int,
+        pageTitleSnapshot: String
+    ): Boolean {
+        val key = "$topicId:$pageNumber"
+        val existing = dao.getPageBookmarkByKey(key)
+        return if (existing != null) {
+            dao.deletePageBookmarkByKey(key)
+            false
+        } else {
+            dao.upsertPageBookmark(
+                HuqooqPageBookmarkEntity(
+                    bookmarkKey = key,
+                    topicId = topicId,
+                    pageNumber = pageNumber,
+                    pageTitleSnapshot = pageTitleSnapshot
+                )
+            )
+            true
+        }
+    }
+
+    suspend fun savePageNote(topicId: String, pageNumber: Int, noteText: String) {
+        val key = "$topicId:$pageNumber"
+        if (noteText.isBlank()) {
+            dao.deletePageNoteByKey(key)
+        } else {
+            dao.upsertPageNote(
+                HuqooqPageNoteEntity(
+                    noteKey = key,
+                    topicId = topicId,
+                    pageNumber = pageNumber,
+                    noteText = noteText.trim(),
+                    updatedAt = System.currentTimeMillis()
+                )
+            )
+        }
+    }
 }

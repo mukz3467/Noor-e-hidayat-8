@@ -1,0 +1,2006 @@
+{
+  "version": 1,
+  "categoryId": "oppression_crimes",
+  "entries": [
+    {
+      "id": "theft_sariqah",
+      "arabicName": "السرقة وأخذ مال الغير خفية",
+      "urduName": "چوری کرنا اور دوسروں کا مال چھپا کر لے لینا",
+      "englishName": "Theft & Stealing Property (Sariqah)",
+      "hindiName": "चोरी करना और दूसरों का माल छिपाकर लेना",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "property_crimes",
+      "subcategoryLabel": {
+        "ur": "جان و مال کے خلاف جرائم",
+        "en": "Crimes Against Property",
+        "ar": "الاعتداء على الأموال",
+        "hi": "संपत्ति के विरुद्ध अपराध"
+      },
+      "definition": {
+        "ur": "کسی دوسرے شخص یا ادارے کی محفوظ ملکیت کو اس کی اجازت اور علم کے بغیر خفیہ طور پر اٹھا لینا یا ہتھیا لینا۔",
+        "en": "Secretly taking another person's or institution's safeguarded property without right or permission.",
+        "ar": "أخذ مال مملوك للغير من حرزه خفية بغير حق ولا إذن.",
+        "hi": "किसी अन्य व्यक्ति या संस्था की सुरक्षित संपत्ति को बिना अधिकार और अनुमति के छिपकर ले लेना।"
+      },
+      "explanation": {
+        "ur": "اسلام نے انسانی مال کی حرمت کو جان اور عزت کی حرمت کے ساتھ بیان فرمایا ہے۔ سورۃ المائدہ (5:38) میں چوری کو سنگین جرم قرار دیا گیا اور صحیح بخاری (6789) و صحیح مسلم (1684) میں رسول اللہ ﷺ نے عدل کی بالادستی واضح کرتے ہوئے فرمایا کہ چوری کی سزا میں امیر و غریب یا خاندانی حیثیت کی کوئی تفریق نہیں۔ واضح رہے کہ شرعی سزاؤں (حدود) کا نفاذ صرف بااختیار قانونی عدالت کا دائرہ ہے، کسی فرد یا ہجوم کو قانون ہاتھ میں لینے کی ہرگز اجازت نہیں۔",
+        "en": "Islam safeguards human property alongside life and honor. Surah Al-Ma'idah (5:38) establishes theft as a grave crime, and in Sahih al-Bukhari (6789) and Sahih Muslim (1684), the Prophet ﷺ affirmed absolute equality before justice regardless of lineage or wealth. In Islamic jurisprudence, all criminal penalties (hudud) fall strictly under the jurisdiction of legitimate judicial courts—private individuals or mobs are strictly forbidden from enforcing punishments.",
+        "ar": "صان الإسلام حرمة المال كما صان حرمة الدم والعرض. وغلظ القرآن جريمة السرقة (المائدة 5:38)، وأكد النبي ﷺ في الصحيحين (البخاري 6789، مسلم 1684) المساواة التامة أمام القضاء. وتطبيق الحدود مقصور شرعاً على القضاء المختص ويحرم على الأفراد أخذ القانون باليد.",
+        "hi": "इस्लाम ने जान और इज़्ज़त के साथ संपत्ति की सुरक्षा को भी अनिवार्य बनाया है। सूरह अल-माइदा (5:38) में चोरी को गंभीर अपराध बताया गया है और सहीह बुख़ारी (6789) व मुस्लिम (1684) में न्याय के सामने सबकी समानता स्पष्ट की गई है। किसी भी दंड का अधिकार केवल वैध न्यायालय को है, आम व्यक्तियों या भीड़ को नहीं।"
+      },
+      "examples": {
+        "ur": [
+          "گھروں، دکانوں، جیبوں یا کھیتوں سے سامان یا رقم چرانا",
+          "دفتر یا کمپنی کا سامان، ایندھن یا ڈیجیٹل اثاثے بلا اجازت اپنے ذاتی استعمال میں لانا",
+          "بجلی، گیس یا انٹرنیٹ کنکشن کی چوری کرنا"
+        ],
+        "en": [
+          "Stealing money, merchandise, or belongings from homes, shops, or pockets",
+          "Purloining workplace supplies, fuel, or digital accounts without authorization",
+          "Illegally tapping electricity, gas, or utility lines"
+        ],
+        "ar": [
+          "سرقة الأموال أو البضائع من البيوت والمتاجر",
+          "أخذ ممتلكات جهة العمل أو أدواتها بغير إذن للاستعمال الشخصي",
+          "الاعتداء على شبكات الكهرباء أو الماء أو الخدمات العامة بغير وجه حق"
+        ],
+        "hi": [
+          "घरों, दुकानों या जेब से सामान या पैसा चुराना",
+          "कार्यालय या कंपनी के संसाधन बिना अनुमति निजी उपयोग में लाना",
+          "बिजली, गैस या पानी के कनेक्शन की चोरी करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "چوری دوسروں کی حلال محنت پر ڈاکہ، معاشرے سے امن و تحفظ کا خاتمہ اور صریح کبیرہ جرم ہے۔",
+        "en": "Theft violates others' lawful livelihood, destroys public security, and is an explicit major crime.",
+        "ar": "تعدٍ على كدّ الناس وأموالهم، وهدم للأمن المجتمعي، وكبيرة منصوص عليها.",
+        "hi": "चोरी दूसरों की मेहनत का हनन, सामाजिक सुरक्षा की क्षति और स्पष्ट कबीरा गुनाह है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (المائدہ 5:38) میں حدِ شرعی کی صراحت اور صحیحین (بخاری 6789، مسلم 1684) کی نصوص کے باعث چوری بالاجماع کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin due to its explicit prohibition and prescribed judicial penalty in Surah Al-Ma'idah (5:38), Sahih al-Bukhari (6789), and Sahih Muslim (1684).",
+        "ar": "من الكبائر بالإجماع لورود الحد الشرعي في سورة المائدة (5:38) والصحيحين.",
+        "hi": "सूरह अल-माइदा (5:38) और सहीह बुख़ारी (6789) व मुस्लिम (1684) के कारण चोरी सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 38,
+          "endAyah": 38,
+          "contextNote": {
+            "ur": "چوری کے جرم کی سنگینی اور شرعی سزا کا بیان (جس کا نفاذ صرف مجاز عدالت کی شرائط سے مشروط ہے)۔",
+            "en": "Establishes the gravity of theft (note: legal penalties are strictly administered by competent courts under strict evidentiary conditions, never by private individuals).",
+            "ar": "بيان عظم جريمة السرقة وحدها الشرعي الذي يتولاه القضاء بشروطه الدقيقة.",
+            "hi": "चोरी के अपराध की गंभीरता का बयान (कानूनी दंड केवल सक्षम अदालत के अधिकार क्षेत्र में है)।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_6789", "muslim_1684"],
+      "worldlyConsequences": {
+        "ur": "قانونی سزا، معاشرے میں رسوائی، بے اعتمادی اور حرام مال کی نحوست۔",
+        "en": "Criminal prosecution, social disgrace, loss of trust, and spiritual emptiness.",
+        "ar": "المساءلة القانونية والفضيحة وذهاب البركة وفقدان الثقة.",
+        "hi": "कानूनी दंड, सामाजिक अपमान, अविश्वास और बरकत की हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حقوق العباد کی پامالی پر آخرت میں سخت حساب اور چوری شدہ مال کے بدلے نیکیوں سے ادائیگی۔",
+        "en": "Severe accountability on Judgment Day where wronged owners will be compensated from the wrongdoer's good deeds if unpaid in this world.",
+        "ar": "المؤاخذة الشديدة يوم القيامة والاقتصاص من الحسنات ما لم تُرد الحقوق في الدنيا.",
+        "hi": "आख़िरत में सख़्त हिसाब और दुनिया में माल न लौटाने पर नेकियों से भरपाई।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "کاروباری و سماجی تحفظ مجروح ہوتا ہے، خوف پھیلتا ہے اور محنت کش لوگ اپنی کمائی سے محروم ہو جاتے ہیں۔",
+        "en": "Spreads fear, undermines commerce, and harms hardworking families.",
+        "ar": "نشر الخوف وإضعاف التجارة والإضرار بالأسر الكادحة.",
+        "hi": "समाज में असुरक्षा फैलती है, व्यापार प्रभावित होता है और मेहनतकश परिवारों को नुकसान होता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "قناعت، حلال محنت اور صبر کو اپنی زندگی کا اصول بنائیں",
+          "دوسروں کے مال اور دفتری وسائل کو امانت سمجھیں اور اجازت کے بغیر استعمال نہ کریں",
+          "مالی تنگی میں چوری کے بجائے جائز روزگار، زکوٰۃ یا قانونی امداد کا راستہ اختیار کریں"
+        ],
+        "en": [
+          "Practice contentment and earn strictly through lawful work",
+          "Treat all workplace and public assets as sacred trusts never to be taken without authorization",
+          "Seek lawful assistance, work, or Zakat during hardship rather than ever stealing"
+        ],
+        "ar": [
+          "التحلي بالقناعة والكسب الحلال",
+          "عدّ ممتلكات العمل والمرافق العامة أمانة لا يحل أخذها بغير إذن",
+          "اللجوء للطرق المشروعة عند الحاجة كالعمل أو الزكاة"
+        ],
+        "hi": [
+          "संतोष और हलाल मेहनत को जीवन का सिद्धांत बनाएं",
+          "कार्यालय और सार्वजनिक संपत्ति को अमानत समझें",
+          "आर्थिक कठिनाई में चोरी के बजाय वैध सहायता या रोज़गार का रास्ता चुनें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ کے حضور سچی توبہ کریں اور فوراً چوری ترک کر دیں (المائدہ 5:39)",
+          "چوری شدہ چیز یا اس کی پوری قیمت مالک کو لازماً واپس کریں (بلا تشہیر یا کسی ذریعے سے بھی پہنچائی جا سکتی ہے تاکہ حق ادا ہو جائے)",
+          "اگر مالک یا اس کے ورثاء تلاش کے باوجود نہ ملیں تو ان کی نیت سے صدقہ کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and cease theft permanently (Surah Al-Ma'idah 5:39)",
+          "Return the stolen item or its full value to the rightful owner (this may be done discreetly or via an intermediary if disclosure would cause greater harm)",
+          "If the owner or heirs cannot be located after earnest effort, give the equivalent value in charity on their behalf"
+        ],
+        "ar": [
+          "التوبة النصوح والإقلاع التام (المائدة 5:39)",
+          "رد المال المسروق أو قيمته إلى صاحبه ولو بطريقة غير مباشرة توصل الحق دون مفسدة",
+          "التصدق به عن صاحبه عند اليأس من العثور عليه أو على ورثته"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा करें और चोरी पूरी तरह छोड़ दें (सूरह 5:39)",
+          "चुराई हुई वस्तु या उसका पूरा मूल्य मालिक को अवश्य लौटाएं (चाहे गोपनीय रूप से या किसी माध्यम से)",
+          "यदि पर्याप्त खोज के बाद भी मालिक या वारिस न मिलें तो उनकी ओर से सदक़ा करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "چوری کی توبہ مالک کو اس کا مال یا قیمت واپس کیے بغیر مکمل نہیں ہوتی۔ یہ حقوق العباد کا لازمی تقاضا ہے۔",
+        "en": "Repentance for theft is incomplete without restoring the stolen property or its value to the rightful owner (or their heirs).",
+        "ar": "لا تتم التوبة من السرقة إلا برد المال المسروق أو بدله إلى مالكه الشرعي أو ورثته.",
+        "hi": "चोरी की तौबा तब तक पूर्ण नहीं होती जब तक चुराई हुई संपत्ति या उसका मूल्य मालिक को वापस न किया जाए।"
+      },
+      "scholarlyNotes": {
+        "ur": "قانونی و شرعی وضاحت: اسلامی قانون میں چوری کی حد کے نفاذ کے لیے سخت شرائط (نصاب، حرز/محفوظ جگہ، قحط و اضطرار کا نہ ہونا، کامل ثبوت اور بااختیار عدالت کا فیصلہ) ضروری ہیں۔ کسی عام فرد یا ہجوم کو سزا دینے کا کوئی حق حاصل نہیں۔",
+        "en": "Judicial clarification: Classical Islamic law imposes strict conditions (minimum threshold/nisab, safeguarded custody/hirz, absence of famine or dire necessity, rigorous proof, and adjudication by a legitimate court). Mob justice or private punishment is strictly forbidden.",
+        "ar": "بيان قضائي مهم: لإقامة الحد شروط دقيقة منها النصاب والحرز وانتفاء المجاعة والضرورة وثبوت البينة أمام القضاء الشرعي المختص، ويحرم تماماً قيام الأفراد أو الغوغاء بالعقاب.",
+        "hi": "कानूनी स्पष्टीकरण: इस्लामी न्यायशास्त्र में दंड के लिए अत्यंत कठोर शर्तें हैं और इसका अधिकार केवल वैध न्यायालय को है। भीड़ या निजी व्यक्तियों द्वारा दंड देना सख़्त हराम है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:38", "url": "https://quran.com/5/38"},
+        {"title": "Sahih al-Bukhari 6789", "url": "https://sunnah.com/bukhari:6789"},
+        {"title": "Sahih Muslim 1684", "url": "https://sunnah.com/muslim:1684"}
+      ],
+      "relatedSinIds": ["highway_robbery_hirabah", "usurpation_land_ghasb", "breach_of_trust_khiyanah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "highway_robbery_hirabah",
+      "arabicName": "الحرابة وقطع الطريق والسطو المسلح",
+      "urduName": "ڈکیتی، رہزنی اور مسلح لوٹ مار (حرابہ)",
+      "englishName": "Armed Robbery & Highway Banditry (Hirabah)",
+      "hindiName": "डकैती, राहजनी और सशस्त्र लूटपाट (हिराबा)",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "violent_crimes",
+      "subcategoryLabel": {
+        "ur": "امنِ عامہ کے خلاف سنگین جرائم",
+        "en": "Violent Crimes Against Public Safety",
+        "ar": "الجرائم الخطيرة ضد الأمن العام",
+        "hi": "जन सुरक्षा के विरुद्ध गंभीर अपराध"
+      },
+      "definition": {
+        "ur": "اسلحے، طاقت یا دہشت کے زور پر راستوں، گھروں یا شہروں میں لوگوں کو خوفزدہ کر کے ان کا مال چھیننا یا جان کو نقصان پہنچانا۔",
+        "en": "Using weapons, force, or terror on roads, in homes, or in public places to rob, intimidate, or harm innocent people.",
+        "ar": "البروز لأخذ مال الغير أو ترويع الآمنين أو قتلهم مجاهرةً بالقوة والسلاح في الطرق أو المدن.",
+        "hi": "हथियार, बल या भय के ज़ोर पर रास्तों, घरों या शहरों में लोगों को डराकर उनका माल छीनना या जान को नुकसान पहुँचाना।"
+      },
+      "explanation": {
+        "ur": "سورۃ المائدہ (5:33-34) میں مسلح رہزنی اور زمین میں فساد پھیلانے کو اللہ اور اس کے رسول کے خلاف جنگ کے مترادف قرار دے کر سخت ترین قانونی سزاؤں کا ذکر کیا گیا ہے، جبکہ گرفتاری سے قبل سچی توبہ کرنے والوں کے لیے اللہ کی مغفرت کا دروازہ بھی کھلا رکھا گیا ہے۔ واضح رہے کہ ان قانونی سزاؤں کا نفاذ صرف ریاستی عدالت کا اختصاص ہے۔",
+        "en": "Surah Al-Ma'idah (5:33–34) condemns armed robbery and terrorizing the public as waging war against public peace and spreading corruption on earth, outlining severe judicial penalties administered solely by legitimate state courts, while keeping the door of Allah's mercy open for those who repent before apprehension.",
+        "ar": "عدّت سورة المائدة (5:33-34) الحرابة وقطع الطريق إفساداً في الأرض وترويعاً للآمنين وذكرت عقوباتها القضائية المغلظة التي يتولاها القضاء الشرعي المختص وحده، مع فتح باب التوبة قبل القدرة عليهم.",
+        "hi": "सूरह अल-माइदा (5:33-34) में सशस्त्र डकैती और जन-जीवन को भयभीत करने को धरती पर फ़साद फैलाना बताया गया है और इसके लिए वैध न्यायालय द्वारा कठोर दंड का उल्लेख है, जबकि पकड़े जाने से पहले सच्ची तौबा का द्वार खुला है।"
+      },
+      "examples": {
+        "ur": [
+          "شاہراہوں یا گلیوں میں اسلحہ دکھا کر موبائل، رقم یا گاڑی چھیننا (اسٹریٹ کرائم)",
+          "گھروں، بینکوں یا کاروباروں میں مسلح ڈکیتی کرنا",
+          "بھتہ خوری اور خوف پھیلا کر لوگوں سے پیسے وصول کرنا"
+        ],
+        "en": [
+          "Mugging and armed street robbery of phones, cash, or vehicles",
+          "Armed burglary or organized robbery of homes and businesses",
+          "Extortion and protection rackets using threats of violence"
+        ],
+        "ar": [
+          "السطو المسلح على المارة وسلب هواتفهم وسياراتهم وأموالهم",
+          "اقتحام البيوت والمتاجر بالقوة والسلاح",
+          "فرض الإتاوات وتهديد الآمنين لانتزاع أموالهم"
+        ],
+        "hi": [
+          "सड़कों या गलियों में हथियार दिखाकर मोबाइल, नकदी या वाहन छीनना",
+          "घरों या दुकानों में सशस्त्र डकैती करना",
+          "धमकी और भय दिखाकर जबरन वसूली (रंगदारी) करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ بیک وقت جان، مال، عزت اور پورے معاشرے کے امن پر حملہ ہے جو فساد فی الارض کی بدترین صورت ہے۔",
+        "en": "It simultaneously assaults human life, property, dignity, and collective public security.",
+        "ar": "اعتداء مركب على النفس والمال والعرض وأمن المجتمع بأسره.",
+        "hi": "यह एक साथ जान, माल, सम्मान और पूरे समाज की शांति पर हमला है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ المائدہ (5:33-34) اور صحیح بخاری (6802) کی صریح نصوص کے مطابق حرابہ اور رہزنی سنگین ترین کبائر میں سے ہے۔",
+        "en": "Unanimously one of the gravest major crimes based on Surah Al-Ma'idah (5:33–34) and Sahih al-Bukhari (6802).",
+        "ar": "من أغلظ الكبائر بالإجماع بنص سورة المائدة (5:33-34) وصحيح البخاري (6802).",
+        "hi": "सूरह अल-माइदा (5:33-34) और सहीह बुख़ारी (6802) के अनुसार यह सबसे गंभीर कबीरा गुनाहों में है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 33,
+          "endAyah": 34,
+          "contextNote": {
+            "ur": "مسلح فساد و رہزنی کی سنگینی، عدالتی سزا کا اصول، اور گرفتاری سے قبل توبہ کی قبولیت کا بیان۔",
+            "en": "Establishes the gravity of armed banditry (hirabah), judicial accountability, and the opening for repentance prior to capture.",
+            "ar": "بيان عظم جريمة الحرابة وأحكامها القضائية وباب التوبة قبل القدرة عليهم.",
+            "hi": "सशस्त्र लूटपाट और फ़साद की गंभीरता तथा पकड़े जाने से पहले तौबा का अवसर।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_6802"],
+      "worldlyConsequences": {
+        "ur": "سخت ترین فوجداری سزائیں، معاشرے کی نفرت، خاندان کی بدنامی اور بے سکون زندگی۔",
+        "en": "Severe criminal imprisonment/penalties, social condemnation, and perpetual fear.",
+        "ar": "العقوبات الجنائية المشددة وسوء السمعة وضياع الأمان النفسي.",
+        "hi": "कठोर कानूनी दंड, सामाजिक बहिष्कार और जीवन भर का भय।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ المائدہ (5:33) میں دنیا کی رسوائی کے ساتھ آخرت میں عظیم عذاب کی صریح وعید وارد ہوئی ہے۔",
+        "en": "Surah Al-Ma'idah (5:33) explicitly warns of severe punishment in the Hereafter alongside worldly disgrace.",
+        "ar": "الوعيد الصريح في سورة المائدة (5:33) بالعذاب العظيم في الآخرة.",
+        "hi": "सूरह अल-माइदा (5:33) में सांसारिक अपमान के साथ आख़िरत में बड़े अज़ाब की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "شہروں اور سڑکوں کا امن تباہ ہوتا ہے، کاروبار ٹھپ پڑ جاتے ہیں اور شہری مستقل خوف میں مبتلا رہتے ہیں۔",
+        "en": "Paralyzes commerce, terrorizes neighborhoods, and leaves lasting trauma on victims and families.",
+        "ar": "يعطل التجارة وينشر الذعر ويترك آثاراً نفسية عميقة في الضحايا وأسرهم.",
+        "hi": "शहरों और सड़कों की शांति भंग होती है, व्यापार ठप पड़ता है और पीड़ितों को गहरा आघात पहुँचता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "بُری صحبت، جرائم پیشہ گروہوں اور غیر قانونی اسلحے سے مکمل دوری اختیار کریں",
+          "نوجوانوں کو ہنر، حلال روزگار اور اخلاقی تربیت فراہم کی جائے",
+          "جرائم کی صورت میں قانون نافذ کرنے والے مجاز اداروں کے ساتھ تعاون کریں"
+        ],
+        "en": [
+          "Sever all ties with criminal gangs, bad company, and illegal weapons",
+          "Invest in lawful skills, employment, and ethical mentorship for youth",
+          "Report violent crimes to lawful law-enforcement authorities"
+        ],
+        "ar": [
+          "الابتعاد التام عن عصابات الإجرام ورفقة السوء والسلاح غير المشروع",
+          "تمكين الشباب بالحرف والعمل الحلال والتربية الأخلاقية",
+          "التعاون مع الجهات الأمنية والقضائية المختصة لحفظ الأمن"
+        ],
+        "hi": [
+          "अपराधी गिरोहों, बुरी संगत और अवैध हथियारों से पूरी तरह दूर रहें",
+          "युवाओं को कौशल, हलाल रोज़गार और नैतिक शिक्षा प्रदान करें",
+          "अपराध की सूचना वैध पुलिस और कानूनी संस्थाओं को दें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "فوری طور پر جرم اور مجرمانہ گروہ کو ہمیشہ کے لیے ترک کر کے اللہ سے سچی توبہ کریں",
+          "تمام چھینا گیا مال متاثرہ افراد کو واپس کریں اور اگر کسی کو جسمانی نقصان پہنچایا ہو تو شرعی و قانونی تلافی اور معافی طلب کریں"
+        ],
+        "en": [
+          "Immediately abandon violence and criminal circles and repent sincerely to Allah",
+          "Return every stolen item or its full value to victims and make lawful restitution and seek forgiveness for any harm caused"
+        ],
+        "ar": [
+          "الإقلاع الفوري عن الجريمة والتوبة الصادقة إلى الله",
+          "رد جميع الأموال المنهوبة لأصحابها والوفاء بحقوق الضحايا وفق الشرع والقانون"
+        ],
+        "hi": [
+          "तुरंत अपराध और गिरोह छोड़कर अल्लाह से सच्ची तौबा करें",
+          "छीना गया सारा माल पीड़ितों को वापस करें और हुए नुकसान की कानूनी व शरई भरपाई करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "سورۃ المائدہ (5:34) کے مطابق گرفتاری سے قبل توبہ سے اللہ کا حد والا حق ساقط ہو سکتا ہے، مگر بندوں کے لوٹے ہوئے اموال اور جان و جسم کے حقوق معافی یا ادائیگی کے بغیر ساقط نہیں ہوتے۔",
+        "en": "Per Surah 5:34 and classical fiqh, sincere repentance before capture may lift the public hudud right of Allah, but private human rights (stolen property, compensation for injury) remain binding until restored or forgiven.",
+        "ar": "التوبة قبل القدرة تُسقط حق الله في الحد، أما حقوق العباد من رد الأموال والضمان فلا تسقط إلا بالأداء أو العفو.",
+        "hi": "पकड़े जाने से पहले तौबा से अल्लाह का हक़ माफ़ हो सकता है, लेकिन पीड़ितों का लूटा हुआ माल और अधिकार लौटाना या माफ़ी लेना अनिवार्य रहता है।"
+      },
+      "scholarlyNotes": {
+        "ur": "قانونی تنبیہ: حرابہ کی سزاؤں کا تعین اور نفاذ صرف بااختیار شرعی/قانونی عدالت کے اختیار میں ہے؛ کسی فرد یا عوام کے گروہ کو تشدد یا نجی سزا دینے کی اجازت ہرگز نہیں۔",
+        "en": "Legal safeguard: Only legitimate judicial courts possess authority to adjudicate and enforce penalties for hirabah; private retaliation or mob violence is strictly prohibited in Islam.",
+        "ar": "ضابط قانوني وشرعي: إقامة العقوبات منوطة حصراً بالسلطة القضائية المختصة، ويحرم تماماً الانتقام الفردي أو عنف الغوغاء.",
+        "hi": "कानूनी नोट: हिराबा के दंड का निर्णय और कार्यान्वयन केवल वैध न्यायालय का अधिकार है; निजी प्रतिशोध या भीड़ की हिंसा सख़्त हराम है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:33-34", "url": "https://quran.com/5/33-34"},
+        {"title": "Sahih al-Bukhari 6802", "url": "https://sunnah.com/bukhari:6802"}
+      ],
+      "relatedSinIds": ["theft_sariqah", "unlawful_killing", "intimidating_pointing_weapon"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "usurpation_land_ghasb",
+      "arabicName": "الغصب والاستيلاء على أراضي وممتلكات الغير",
+      "urduName": "ناجائز قبضہ اور زمین ہتھیانا (غصب)",
+      "englishName": "Usurpation & Seizing Land Unjustly (Ghasb)",
+      "hindiName": "अवैध क़ब्ज़ा और दूसरों की ज़मीन हड़पना (ग़स्ब)",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "property_crimes",
+      "subcategoryLabel": {
+        "ur": "زمین اور جائیداد پر قبضہ",
+        "en": "Illegal Seizure of Property & Land",
+        "ar": "غصب الأراضي والعقارات",
+        "hi": "ज़मीन और संपत्ति पर अवैध क़ब्ज़ा"
+      },
+      "definition": {
+        "ur": "زور زبردستی، طاقت، جعلی کاغذات یا سرکاری اثر و رسوخ کے ذریعے کسی کی زمین، مکان، دکان یا عوامی جگہ پر ناجائز قبضہ کر لینا۔",
+        "en": "Forcibly or fraudulently seizing another person's land, home, property, or public land through power, intimidation, or forged documents.",
+        "ar": "الاستيلاء على أرض أو عقار أو مال للغير قهراً وظلماً بغير حق سواء بالقوة أو بالتزوير.",
+        "hi": "ज़ोर-ज़बरदस्ती, प्रभाव या जाली दस्तावेज़ों के ज़रिये किसी की ज़मीन, घर या सार्वजनिक भूमि पर अवैध क़ब्ज़ा कर लेना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:188) نے ناجائز طریقے سے دوسروں کا مال کھانے سے سختی سے منع فرمایا۔ صحیح بخاری (2452) اور صحیح مسلم (1610) میں رسول اللہ ﷺ نے انتہائی ہولناک وعید بیان فرمائی: 'جس نے کسی کی ایک بالشت زمین بھی ظلم سے ہتھیا لی، قیامت کے دن ساتوں زمینوں کا طوق اس کے گلے میں ڈالا جائے گا۔'",
+        "en": "Surah Al-Baqarah (2:188) strictly forbids devouring others' wealth unjustly or using corrupt influence to seize property. In Sahih al-Bukhari (2452) and Sahih Muslim (1610), the Prophet ﷺ gave a terrifying warning: 'Whoever usurps even a handspan of land unjustly will have seven earths collared around his neck on the Day of Resurrection.'",
+        "ar": "نهى القرآن (البقرة 2:188) عن أكل أموال الناس بالباطل، وجاء في الصحيحين (البخاري 2452، مسلم 1610): من ظلم قيد شبر من الأرض طوّقه من سبع أرضين يوم القيامة.",
+        "hi": "सूरह अल-बक़रा (2:188) में अनुचित तरीके से दूसरों का माल हड़पने से रोका गया है। सहीह बुख़ारी (2452) और सहीह मुस्लिम (1610) में चेतावनी है कि जिसने किसी की एक बालिश्त ज़मीन भी अन्याय से दबाई, क़यामत के दिन सातों ज़मीनों का तौक़ उसके गले में डाला जाएगा।"
+      },
+      "examples": {
+        "ur": [
+          "پڑوسی کے کھیت یا پلاٹ کی حد (مینڈھ) آگے بڑھا کر زمین دبا لینا",
+          "یتیموں، بیواؤں یا بیرونِ ملک مقیم افراد کی جائیداد پر قبضہ جما لینا",
+          "سرکاری سڑک، فٹ پاتھ یا پارک کی جگہ پر تجاوزات قائم کرنا"
+        ],
+        "en": [
+          "Shifting boundary markers to encroach on a neighbor's plot or farmland",
+          "Occupying property belonging to orphans, widows, or expatriate owners",
+          "Encroaching onto public roads, sidewalks, or municipal parks"
+        ],
+        "ar": [
+          "تغيير حدود الأرض للاستيلاء على جزء من ملك الجار",
+          "الاستيلاء على عقارات الأيتام أو الأرامل أو المغتربين",
+          "التعدي على الطرقات والأراضي العامة بالبناء أو الإشغال"
+        ],
+        "hi": [
+          "पड़ोसी के खेत या प्लॉट की सीमा खिसकाकर ज़मीन दबा लेना",
+          "अनाथों, विधवाओं या प्रवासियों की संपत्ति पर अवैध क़ब्ज़ा करना",
+          "सरकारी सड़क, फुटपाथ या पार्क पर अतिक्रमण करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ کھلا ظلم، طاقت کا ناجائز استعمال اور دوسروں کی نسلوں کی معاشی بنیاد چھیننے کا کبیرہ جرم ہے۔",
+        "en": "It is blatant oppression, abuse of power, and strips families of their generational livelihood and shelter.",
+        "ar": "ظلم بيّن واستقواء بالباطل وسلب لحقوق الناس ومصادر رزقهم.",
+        "hi": "यह खुला अन्याय, शक्ति का दुरुपयोग और परिवारों की आजीविका व आवास छीनने का कबीरा गुनाह है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (2:188) اور صحیحین (بخاری 2452، مسلم 1610) میں سات زمینوں کے طوق کی سخت وعید کی بنا پر غصب بالاتفاق کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin given Surah Al-Baqarah (2:188) and the warning of seven earths in Sahih al-Bukhari (2452) and Sahih Muslim (1610).",
+        "ar": "من الكبائر بالإجماع بنص البقرة (2:188) ووعيد التطويق بسبع أرضين في الصحيحين.",
+        "hi": "क़ुरआन (2:188) और सहीह बुख़ारी (2452) व मुस्लिम (1610) में सात ज़मीनों के तौक़ की चेतावनी के कारण यह सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 188,
+          "endAyah": 188,
+          "contextNote": {
+            "ur": "ناجائز طریقے اور حکام کو رشوت دے کر لوگوں کا مال و جائیداد ہتھیانے کی سخت ممانعت۔",
+            "en": "Forbids devouring others' wealth unjustly or bribing authorities to seize a portion of people's property.",
+            "ar": "تحريم أكل أموال الناس بالباطل والإدلاء بها إلى الحكام لإثم الاستيلاء عليها.",
+            "hi": "अनुचित तरीक़े या अधिकारियों को रिश्वत देकर दूसरों की संपत्ति हड़पने की कड़ी मनाही।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_2452", "muslim_1610"],
+      "worldlyConsequences": {
+        "ur": "نسلوں تک چلنے والی دشمنیاں، عدالتی مقدمات، خاندانوں کی بربادی اور برکت کا خاتمہ۔",
+        "en": "Generational feuds, endless litigation, family ruin, and loss of blessing.",
+        "ar": "العداوات الممتدة والمنازعات القضائية ومحق البركة.",
+        "hi": "पीढ़ियों तक चलने वाली दुश्मनी, अदालती मुक़दमे और बरकत की समाप्ति।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین کے مطابق ایک بالشت زمین ناحق دبانے پر بھی قیامت کے دن ساتوں زمینوں کا طوق گلے میں ڈالے جانے کی وعید ہے۔",
+        "en": "Warned in Sahih al-Bukhari (2452) and Sahih Muslim (1610) that usurping even a handspan of land brings the collar of seven earths on Judgment Day.",
+        "ar": "التطويق من سبع أرضين يوم القيامة حتى على قيد شبر واحد.",
+        "hi": "एक बालिश्त ज़मीन भी अन्याय से दबाने पर क़यामत के दिन सातों ज़मीनों का तौक़ गले में डाले जाने की चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "زمین کے تنازعات خونی جھگڑوں اور کمزوروں کی بے گھری کا سب سے بڑا سبب بنتے ہیں۔",
+        "en": "Land grabbing triggers violent disputes and displaces vulnerable families.",
+        "ar": "يؤدي غصب الأراضي إلى صراعات دموية وتشريد الأسر الضعيفة.",
+        "hi": "ज़मीन के विवाद हिंसक झगड़ों और कमजोर परिवारों के बेघर होने का प्रमुख कारण बनते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "زمین خریدتے یا تعمیر کرتے وقت باقاعدہ سرکاری پیمائش اور کاغذات کی تصدیق کرائیں",
+          "تعمیر میں پڑوسی کی حد اور عوامی سڑک سے ایک انچ بھی تجاوز نہ کریں",
+          "متنازعہ یا قبضہ شدہ جائیداد سستے داموں خریدنے سے بھی بچیں"
+        ],
+        "en": [
+          "Verify legal title deeds and official land surveys before purchasing or building",
+          "Never encroach even an inch onto a neighbor's boundary or public street",
+          "Refuse to buy disputed or illegally occupied property even at a discount"
+        ],
+        "ar": [
+          "التحقق من الصكوك الشرعية والحدود الرسمية قبل الشراء أو البناء",
+          "عدم التجاوز ولو بشبر واحد على ملك الجار أو الطريق العام",
+          "الامتناع عن شراء العقارات المغصوبة أو المتنازع عليها ظلماً"
+        ],
+        "hi": [
+          "ज़मीन खरीदने या निर्माण से पहले आधिकारिक पैमाइश और दस्तावेज़ों की जांच कराएं",
+          "पड़ोसी की सीमा या सार्वजनिक सड़क पर एक इंच भी अतिक्रमण न करें",
+          "विवादित या अवैध क़ब्ज़े वाली संपत्ति सस्ते में भी न खरीदें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے سچی توبہ کریں اور فوراً ناجائز قبضہ چھوڑ کر زمین اصل مالک کے حوالے کریں",
+          "قبضے کے دوران مالک کو جو مالی نقصان ہوا ہو یا جو کرایہ/منافع اس کا حق بنتا ہو، اس کی تلافی کریں اور معافی مانگیں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and immediately vacate and return the property to its rightful owner",
+          "Compensate the owner for lost use/income during the unlawful occupation and seek their forgiveness"
+        ],
+        "ar": [
+          "التوبة الصادقة ورد الأرض المغصوبة فوراً إلى مالكها الشرعي",
+          "تعويض المالك عن الضرر والمنفعة الفائتة وطلب مسامحته"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा करें और तुरंत अवैध क़ब्ज़ा छोड़कर ज़मीन असली मालिक को सौंपें",
+          "अवैध क़ब्ज़े के दौरान हुए नुकसान की भरपाई करें और मालिक से क्षमा मांगें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "غصب شدہ زمین اور جائیداد اصل مالک یا اس کے ورثاء کو واپس کرنا لازمی فرض ہے؛ عوامی زمین پر تجاوز ہو تو اسے ہٹا کر راستہ بحال کرنا ضروری ہے۔",
+        "en": "Returning usurped property to the owner (or heirs) is strictly obligatory; encroachments on public streets or commons must be removed to restore public access.",
+        "ar": "يجب رد العقار المغصوب لمالكه أو ورثته، وإزالة التعدي عن الأملاك العامة.",
+        "hi": "अवैध रूप से क़ब्ज़ा की गई संपत्ति मालिक या वारिसों को लौटाना अनिवार्य है और सार्वजनिक भूमि से अतिक्रमण हटाना ज़रूरी है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء کے نزدیک غاصب پر نہ صرف اصل زمین واپس کرنا بلکہ اس پر عارضی تعمیرات ہٹانا (اگر مالک چاہے) اور استعمال کے عرصے کا نقصان/کرایہ ادا کرنا بھی لازم ہے؛ اور سرکاری/عوامی املاک (وقف، سڑک، پارک) پر قبضہ پورے معاشرے کا حق مارنے کے باعث اور بھی سنگین ہے۔",
+        "en": "Jurists hold that a usurper must return the land intact and compensate for damages or deprived benefit; usurping public/waqf land is even graver because it violates the collective rights of the entire community.",
+        "ar": "يلزم الغاصب رد العين وإزالة ما أحدثه إن طلب المالك مع ضمان المنفعة، وغصب الأوقاف والأملاك العامة أشد إثماً لتعلق حق عموم الناس به.",
+        "hi": "फ़ुक़हा के अनुसार अवैध क़ब्ज़ा करने वाले को ज़मीन लौटाने के साथ नुकसान की भरपाई भी करनी होती है; वक़्फ़ या सार्वजनिक भूमि पर क़ब्ज़ा पूरे समाज के अधिकार का हनन है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 2:188", "url": "https://quran.com/2/188"},
+        {"title": "Sahih al-Bukhari 2452", "url": "https://sunnah.com/bukhari:2452"},
+        {"title": "Sahih Muslim 1610", "url": "https://sunnah.com/muslim:1610"}
+      ],
+      "relatedSinIds": ["theft_sariqah", "unjust_inheritance_denial", "consuming_orphan_wealth"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "general_oppression_zulm",
+      "arabicName": "الظلم والعدوان على العباد",
+      "urduName": "ظلم و زیادتی اور حق تلفی",
+      "englishName": "Oppression & Wronging Others (Zulm)",
+      "hindiName": "ज़ुल्म, अत्याचार और दूसरों के अधिकारों का हनन",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "oppression_core",
+      "subcategoryLabel": {
+        "ur": "ظلم کی تمام صورتیں",
+        "en": "Forms of Oppression",
+        "ar": "صور الظلم والعدوان",
+        "hi": "अत्याचार के रूप"
+      },
+      "definition": {
+        "ur": "کسی بھی انسان — چاہے مسلمان ہو یا غیر مسلم، کمزور ہو یا طاقتور — کی جان، مال، عزت یا جائز حق پر ناحق زیادتی کرنا۔",
+        "en": "Committing injustice or violating the life, property, dignity, or rightful claims of any human being, regardless of faith or status.",
+        "ar": "وضع الشيء في غير موضعه والاعتداء بغير حق على نفس إنسان أو ماله أو عرضه أو حقه المشروع.",
+        "hi": "किसी भी इंसान—चाहे वह किसी भी धर्म या वर्ग का हो—की जान, माल, सम्मान या वैध अधिकार पर अन्याय करना।"
+      },
+      "explanation": {
+        "ur": "حدیثِ قدسی (صحیح مسلم 2577) میں اللہ تعالیٰ فرماتا ہے: 'اے میرے بندو! میں نے اپنے اوپر ظلم کو حرام کر لیا ہے اور تمہارے درمیان بھی اسے حرام ٹھہرایا ہے، پس ایک دوسرے پر ظلم نہ کرو۔' اور صحیح بخاری (2447) میں نبی ﷺ نے فرمایا: 'ظلم سے بچو کیونکہ ظلم قیامت کے دن تاریکیاں بن جائے گا۔' قرآن (ابراہیم 14:42) تسلی دیتا ہے کہ اللہ ظالموں کے اعمال سے ہرگز غافل نہیں۔",
+        "en": "In a famous Hadith Qudsi (Sahih Muslim 2577), Allah declares: 'O My servants, I have forbidden oppression for Myself and have made it forbidden amongst you, so do not oppress one another.' In Sahih al-Bukhari (2447), the Prophet ﷺ warned: 'Beware of oppression, for oppression will be layers of darkness on the Day of Resurrection.' Surah Ibrahim (14:42) assures that Allah is never unaware of what wrongdoers do.",
+        "ar": "في الحديث القدسي (صحيح مسلم 2577): يا عبادي إني حرمت الظلم على نفسي وجعلته بينكم محرماً فلا تظالموا. وفي صحيح البخاري (2447): اتقوا الظلم فإن الظلم ظلمات يوم القيامة. وفي القرآن (إبراهيم 14:42): ولا تحسبن الله غافلاً عما يعمل الظالمون.",
+        "hi": "हदीस-ए-क़ुदसी (सहीह मुस्लिम 2577) में अल्लाह फ़रमाता है कि मैंने अपने ऊपर ज़ुल्म को हराम किया है और तुम्हारे बीच भी इसे हराम ठहराया है। सहीह बुख़ारी (2447) के अनुसार ज़ुल्म क़यामत के दिन अंधेरे बनकर सामने आएगा।"
+      },
+      "examples": {
+        "ur": [
+          "طاقت یا اثر و رسوخ سے کسی کمزور کی زمین، تنخواہ یا حق دبا لینا",
+          "بے گناہ پر جھوٹا مقدمہ بنوانا یا حراست و تشدد کا شکار کرانا",
+          "گھر، دفتر یا معاشرے میں ماتحتوں کو ذلیل کرنا اور ان کے حقوق پامال کرنا"
+        ],
+        "en": [
+          "Using influence or strength to deny a weaker person their land, wages, or legal rights",
+          "Filing false legal charges against an innocent person",
+          "Humiliating subordinates or abusing authority in the home or workplace"
+        ],
+        "ar": [
+          "استغلال النفوذ لهضم حق ضعيف في ماله أو أجره",
+          "تلفيق التهم والدعاوى الكيدية ضد الأبرياء",
+          "إذلال المرؤوسين والاعتداء على حقوقهم في البيت أو العمل"
+        ],
+        "hi": [
+          "ताक़त या प्रभाव के बल पर किसी कमजोर का हक़ या वेतन दबा लेना",
+          "निर्दोष व्यक्ति पर झूठा मुक़दमा दर्ज कराना",
+          "घर या कार्यस्थल पर अधीनस्थों को अपमानित और प्रताड़ित करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "ظلم اللہ کی صفتِ عدل کے منافی، انسانی وقار کی توہین اور دنیا و آخرت کی تباہی کا سب سے تیز سبب ہے۔",
+        "en": "Oppression contradicts divine justice, violates human dignity, and hastens ruin in both worlds.",
+        "ar": "يناقض عدل الله، ويهدر كرامة الإنسان، ويعجّل العقوبة في الدنيا والآخرة.",
+        "hi": "ज़ुल्म अल्लाह के न्याय के विपरीत, मानव गरिमा का अपमान और दोनों लोकों में विनाश का कारण है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (42:42، 14:42) اور صحیحین (بخاری 2447، مسلم 2577) کی صریح وعیدوں کے مطابق ظلم بالاتفاق کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin established by numerous Quranic verses (14:42, 42:42) and Sahih al-Bukhari (2447) and Sahih Muslim (2577).",
+        "ar": "من أعظم الكبائر بالإجماع بنصوص القرآن (42:42، 14:42) والصحيحين.",
+        "hi": "क़ुरआन (42:42, 14:42) और सहीह बुख़ारी (2447) व मुस्लिम (2577) के अनुसार ज़ुल्म सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 42,
+          "startAyah": 42,
+          "endAyah": 42,
+          "contextNote": {
+            "ur": "لوگوں پر ظلم اور ناحق زیادتی کرنے والوں کے لیے دردناک عذاب کی وعید۔",
+            "en": "Assigns blame and painful punishment to those who wrong people and transgress unjustly on earth.",
+            "ar": "إثبات السبيل والعذاب الأليم لمن يظلمون الناس ويبغون في الأرض بغير الحق.",
+            "hi": "लोगों पर अन्याय और अत्याचार करने वालों के लिए दर्दनाक सज़ा की चेतावनी।"
+          }
+        },
+        {
+          "surahNumber": 14,
+          "startAyah": 42,
+          "endAyah": 42,
+          "contextNote": {
+            "ur": "اللہ تعالیٰ ظالموں کے اعمال سے غافل نہیں بلکہ ایک ہولناک دن تک مہلت دیتا ہے۔",
+            "en": "Reassures that Allah is never heedless of what oppressors do; He merely defers them to a terrible Day.",
+            "ar": "تأكيد أن الله لا يغفل عن أعمال الظالمين وإنما يؤخرهم ليوم تشخص فيه الأبصار.",
+            "hi": "अल्लाह अत्याचारियों के कर्मों से बेख़बर नहीं है बल्कि उन्हें एक भयावह दिन तक मोहलत देता है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_2447", "muslim_2577"],
+      "worldlyConsequences": {
+        "ur": "مظلوم کی بددعا (جس کے اور اللہ کے درمیان کوئی پردہ نہیں)، زوالِ نعمت، اور معاشرے میں نفرت و بے چینی۔",
+        "en": "Faces the supplication of the oppressed (between which and Allah there is no barrier), loss of blessings, and societal decay.",
+        "ar": "التعرض لدعوة المظلوم التي ليس بينها وبين الله حجاب، وزوال النعم.",
+        "hi": "पीड़ित की बददुआ (जिसके और अल्लाह के बीच कोई पर्दा नहीं), नेमतों का छिनना और समाज में अशांति।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن ظلم تاریکیاں بن کر گھیر لے گا اور مظلوموں کو ظالم کی نیکیاں دے کر حساب پورا کیا جائے گا۔",
+        "en": "Appears as layered darkness on Judgment Day, with the oppressor's good deeds transferred to his victims until justice is satisfied.",
+        "ar": "ظلمات يوم القيامة واقتصاص المظلومين من حسنات الظالم يوم الحساب.",
+        "hi": "क़यामत के दिन ज़ुल्म अंधेरे बनकर सामने आएगा और पीड़ितों को अत्याचारी की नेकियाँ देकर इंसाफ़ किया जाएगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "ظلم سے قومیں اور تہذیبیں تباہ ہو جاتی ہیں اور امن و اخوت کی فضا ختم ہو جاتی ہے۔",
+        "en": "Destroys civilizations, breeds resentment, and shatters social cohesion.",
+        "ar": "الظلم مؤذن بخراب العمران وتمزيق السلم الاجتماعي.",
+        "hi": "अत्याचार से समाज और सभ्यताएँ नष्ट होती हैं और भाईचारा समाप्त हो जाता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہر معاملے میں خود کو سامنے والے کی جگہ رکھ کر عدل کا فیصلہ کریں",
+          "طاقت اور اختیار کے وقت اللہ کی قدرت کو اپنے اوپر یاد رکھیں",
+          "مظلوم کی مدد کریں اور ظالم کا ہاتھ عدل و قانون کے ذریعے روکیں"
+        ],
+        "en": [
+          "Treat every person with the fairness you would wish for yourself and your family",
+          "Remember Allah's supreme power over you whenever you hold power over anyone else",
+          "Stand for justice and support the oppressed through lawful means"
+        ],
+        "ar": [
+          "معاملة الناس بالعدل الذي تحبه لنفسك وأهلك",
+          "تذكر قدرة الله عليك عند قدرتك على غيرك",
+          "نصرة المظلوم وكف الظلم بالطرق المشروعة"
+        ],
+        "hi": [
+          "हर मामले में दूसरों के साथ वही न्याय करें जो आप अपने लिए चाहते हैं",
+          "जब आपके पास किसी पर अधिकार हो, तो अपने ऊपर अल्लाह की शक्ति को याद रखें",
+          "न्याय का साथ दें और वैध तरीकों से पीड़ितों की सहायता करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "ظلم فوراً روکیں اور اللہ سے ندامت کے ساتھ توبہ کریں",
+          "آج ہی دنیا میں مظلوم سے معافی مانگیں اور اس کا مالی یا اخلاقی حق پورا ادا کریں قبل اس کے کہ دینار و درہم نہ ہوں"
+        ],
+        "en": [
+          "Halt all injustice immediately and repent sincerely to Allah",
+          "Seek forgiveness from every person wronged and fully restore their financial or moral rights today before the Day when no currency avails"
+        ],
+        "ar": [
+          "الكف الفوري عن الظلم والتوبة الصادقة إلى الله",
+          "التحلل من المظلومين اليوم ورد حقوقهم المالية والمعنوية قبل يوم لا دينار فيه ولا درهم"
+        ],
+        "hi": [
+          "अन्याय तुरंत रोकें और अल्लाह से सच्ची तौबा करें",
+          "इसी दुनिया में पीड़ित से माफ़ी मांगें और उसका हर आर्थिक या नैतिक अधिकार वापस करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "حقوق العباد کا ظلم محض استغفار سے معاف نہیں ہوتا؛ اس کے لیے مظلوم کا حق لوٹانا اور اس سے معافی حاصل کرنا لازمی شرط ہے۔",
+        "en": "Oppression against people is not erased by words of repentance alone; restoring rights and seeking the victim's pardon are mandatory conditions.",
+        "ar": "ظلم العباد لا يسقط بمجرد الاستغفار بل يشترط رد المظالم واستحلال أصحابها.",
+        "hi": "इंसानों पर किया गया अन्याय केवल इस्तिग़फ़ार से माफ़ नहीं होता; इसके लिए अधिकार लौटाना और पीड़ित की क्षमा प्राप्त करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علمائے کرام نے ظلم کی تین اقسام بیان کی ہیں: 1. شرک (سب سے بڑا ظلم، لقمان 31:13)، 2. گناہوں کے ذریعے اپنی جان پر ظلم، اور 3. بندوں پر ظلم (جسے اللہ مظلوم کے حق کے بغیر نہیں چھوڑتا)۔",
+        "en": "Classical scholars divide zulm into three categories: (1) Shirk, the greatest injustice (31:13); (2) wronging oneself through sins against Allah; and (3) wronging fellow creatures, which requires restitution or their forgiveness.",
+        "ar": "قسم العلماء الظلم إلى ثلاثة: الشرك (لقمان 31:13)، وظلم العبد نفسه بالمعاصي، وظلم العباد وهو الذي لا يتركه الله حتى يُقتص فيه أو يُعفى.",
+        "hi": "विद्वानों ने ज़ुल्म के तीन प्रकार बताए हैं: शिर्क (सबसे बड़ा ज़ुल्म), गुनाहों से अपने ऊपर ज़ुल्म, और अन्य लोगों पर ज़ुल्म (जिसके लिए भरपाई या माफ़ी अनिवार्य है)।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 42:42", "url": "https://quran.com/42/42"},
+        {"title": "Quran 14:42", "url": "https://quran.com/14/42"},
+        {"title": "Sahih al-Bukhari 2447", "url": "https://sunnah.com/bukhari:2447"},
+        {"title": "Sahih Muslim 2577", "url": "https://sunnah.com/muslim:2577"}
+      ],
+      "relatedSinIds": ["abuse_of_authority_governance", "aiding_oppressor_wrongdoing", "physical_assault_harm"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "abuse_of_authority_governance",
+      "arabicName": "غش الرعية وإساءة استغلال السلطة",
+      "urduName": "اختیار و حکومت کا ناجائز استعمال اور عوام سے خیانت",
+      "englishName": "Abuse of Authority & Deceiving Those Under One's Care",
+      "hindiName": "सत्ता व अधिकार का दुरुपयोग और अधीनस्थों के साथ धोखा",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "governance_trust",
+      "subcategoryLabel": {
+        "ur": "منصب اور قیادت کی امانت",
+        "en": "Trust of Leadership & Governance",
+        "ar": "أمانة الولاية والمسؤولية",
+        "hi": "नेतृत्व और पद की अमानत"
+      },
+      "definition": {
+        "ur": "حکمران، سرکاری افسر، منیجر یا کسی بھی ذمہ دار شخص کا اپنے منصب کو عوام یا ماتحتوں کی خدمت و عدل کے بجائے ذاتی مفاد، دھوکہ دہی یا استحصال کے لیے استعمال کرنا۔",
+        "en": "A ruler, public official, manager, or anyone holding authority exploiting their office for self-enrichment, deceit, or mistreatment instead of honest service and justice.",
+        "ar": "استغلال الوالي أو المسؤول أو المدير لمنصبه في الغش والمحسوبية والظلم بدلاً من النصح والعدل وأداء الأمانة.",
+        "hi": "किसी शासक, अधिकारी, प्रबंधक या जिम्मेदार व्यक्ति द्वारा अपने पद का उपयोग न्याय और सेवा के बजाय स्वार्थ, पक्षपात या शोषण के लिए करना।"
+      },
+      "explanation": {
+        "ur": "اسلام میں عہدہ اور اختیار اعزاز نہیں بلکہ عظیم امانت ہے (النساء 4:58، ص 38:26)۔ صحیح بخاری (7151) اور صحیح مسلم (142) میں رسول اللہ ﷺ نے خبردار فرمایا کہ اللہ جس بندے کو کسی رعایا کا نگران بنائے اور وہ اس حال میں مرے کہ وہ اپنی رعایا سے دھوکہ و خیانت کرنے والا ہو تو اللہ اس پر جنت حرام کر دیتا ہے (یعنی ابتدا میں دخول سے محروم یا سخت وعید کا مستحق)۔",
+        "en": "In Islam, authority is a weighty trust rather than a personal privilege (Surah An-Nisa 4:58, Sad 38:26). In Sahih al-Bukhari (7151) and Sahih Muslim (142), the Prophet ﷺ issued a stark warning: any person whom Allah places in charge of people and who dies deceiving or betraying them faces the gravest warning of being barred from Paradise.",
+        "ar": "الولاية في الإسلام أمانة عظيمة لا تشريف (النساء 4:58، ص 38:26). وفي الصحيحين (البخاري 7151، مسلم 142): ما من عبد يسترعيه الله رعية يموت يوم يموت وهو غاش لرعيته إلا حرم الله عليه الجنة.",
+        "hi": "इस्लाम में पद और सत्ता विशेषाधिकार नहीं बल्कि एक बड़ी अमानत है (क़ुरआन 4:58, 38:26)। सहीह बुख़ारी (7151) और सहीह मुस्लिम (142) में उन जिम्मेदारों के लिए कड़ी चेतावनी है जो अपने अधीन लोगों के साथ धोखा और ख़यानत करते हैं।"
+      },
+      "examples": {
+        "ur": [
+          "سرکاری منصب پر رہتے ہوئے عوامی فنڈز میں کرپشن یا اقربا پروری کرنا",
+          "اہل امیدواروں کو نظرانداز کر کے نااہل رشتہ داروں کو ملازمتیں یا ٹھیکے دینا",
+          "عوام یا ملازمین کے جائز کام بلا وجہ لٹکائے رکھنا اور تکبر دکھانا"
+        ],
+        "en": [
+          "Embezzling public funds or practicing nepotism in public office",
+          "Awarding jobs or contracts to unqualified relatives over deserving candidates",
+          "Deliberately delaying citizens' lawful paperwork or intimidating subordinates"
+        ],
+        "ar": [
+          "الفساد المالي والمحسوبية في الوظائف والمناقصات العامة",
+          "تقديم غير الأكفاء من الأقارب على المستحقين الأكفاء",
+          "تعطيل مصالح المواطنين أو التسلط على المرؤوسين"
+        ],
+        "hi": [
+          "सरकारी पद पर रहकर सार्वजनिक धन में भ्रष्टाचार या भाई-भतीजावाद करना",
+          "योग्य उम्मीदवारों के बजाय अयोग्य रिश्तेदारों को नौकरी या ठेका देना",
+          "आम लोगों के वैध काम जानबूझकर अटकाना या अधीनस्थों को डराना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "قیادت و منصب لاکھوں انسانوں کے حقوق سے جڑا ہوتا ہے؛ اس میں خیانت پورے معاشرے کی بربادی کا سبب بنتی ہے۔",
+        "en": "Authority affects the livelihood and dignity of many people at once; betraying it harms entire communities.",
+        "ar": "لأن خيانة المسؤولية العامة يمتد ضررها إلى مصالح وحقوق جموع كبيرة من الناس.",
+        "hi": "पद और नेतृत्व से बड़ी संख्या में लोगों के अधिकार जुड़े होते हैं; इसमें ख़यानत पूरे समाज को नुकसान पहुँचाती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (7151) اور صحیح مسلم (142) میں جنت سے محرومی کی سخت ترین وعید کی بنا پر یہ بدترین کبائر میں شامل ہے۔",
+        "en": "Among the gravest major sins due to the severe warning in Sahih al-Bukhari (7151) and Sahih Muslim (142).",
+        "ar": "من أعظم الكبائر لورود الوعيد الشديد بحرمان الجنة في الصحيحين (البخاري 7151، مسلم 142).",
+        "hi": "सहीह बुख़ारी (7151) और सहीह मुस्लिम (142) में जन्नत से वंचित होने की कड़ी चेतावनी के कारण यह अत्यंत गंभीर कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 4,
+          "startAyah": 58,
+          "endAyah": 58,
+          "contextNote": {
+            "ur": "امانتیں (بشمول مناصب) اہل لوگوں کے سپرد کرنے اور عدل سے فیصلہ کرنے کا قرآنی حکم۔",
+            "en": "Commands rendering trusts (including public offices) to qualified people and judging with justice.",
+            "ar": "الأمر بأداء الأمانات إلى أهلها والحكم بين الناس بالعدل.",
+            "hi": "अमानतें (पद सहित) योग्य लोगों को सौंपने और न्याय से फ़ैसला करने का आदेश।"
+          }
+        },
+        {
+          "surahNumber": 38,
+          "startAyah": 26,
+          "endAyah": 26,
+          "contextNote": {
+            "ur": "حکمرانوں اور ذمہ داروں کو حق کے مطابق فیصلہ کرنے اور خواہشِ نفس سے بچنے کی ہدایت۔",
+            "en": "Directs leaders to judge among people in truth and never follow personal whim.",
+            "ar": "توجيه الحكام والقضاة بالحكم بالحق وترك اتباع الهوى.",
+            "hi": "शासकों और जिम्मेदारों को सत्य के साथ फ़ैसला करने और स्वार्थ से बचने का निर्देश।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_7151", "muslim_142"],
+      "worldlyConsequences": {
+        "ur": "اداروں کی تباہی، معاشی بحران، عوامی بددعا اور تاریخ میں بدنامی۔",
+        "en": "Institutional collapse, economic decline, public resentment, and disgrace.",
+        "ar": "فساد المؤسسات وانهيار الثقة العامة ولعنة التاريخ.",
+        "hi": "संस्थानों का पतन, आर्थिक संकट, जन आक्रोश और अपयश।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین کے مطابق رعایا سے دھوکہ کرنے والے نگران کے لیے جنت کی محرومی اور قیامت کے دن پشیمانی و رسوائی کی سخت وعید ہے۔",
+        "en": "Warned in Sahih al-Bukhari (7151) and Sahih Muslim (142) of severe deprivation and disgrace on the Day of Judgment.",
+        "ar": "الوعيد الشديد في الصحيحين بحرمان الجنة والندامة والخزي يوم القيامة.",
+        "hi": "सहीह बुख़ारी और मुस्लिम के अनुसार धोखा देने वाले अधिकारी के लिए आख़िरत में कड़ी चेतावनी और पछतावा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "جب اختیار والے دیانت کھو دیں تو پورا معاشرتی ڈھانچہ، انصاف اور میرٹ تباہ ہو جاتا ہے۔",
+        "en": "When leaders lose integrity, meritocracy, justice, and public trust collapse across society.",
+        "ar": "إذا فسد أصحاب المسؤولية ضاعت الكفاءة والعدالة وتفشى الفساد في المجتمع.",
+        "hi": "जब जिम्मेदार लोग ईमानदारी खो देते हैं, तो पूरे समाज में योग्यता, न्याय और विश्वास नष्ट हो जाता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہر منصب پر میرٹ، شفافیت اور تحریری احتساب کا نظام نافذ کریں",
+          "اختیار ملنے پر سادگی، عاجزی اور ماتحتوں کی فلاح کو ترجیح دیں",
+          "مفادات کے تصادم (Conflict of Interest) میں رشتہ داروں کے بجائے غیر جانبدار طریقہ اپنائیں"
+        ],
+        "en": [
+          "Enforce merit, transparency, and documented accountability in every leadership role",
+          "Prioritize humility, accessibility, and the welfare of those under your care",
+          "Recuse yourself from any decision involving personal or family conflict of interest"
+        ],
+        "ar": [
+          "تطبيق الكفاءة والشفافية والمساءلة في جميع المناصب",
+          "التواضع وحسن الرعاية لمصالح الناس والمرؤوسين",
+          "تجنب تضارب المصالح والمحاباة في التعيينات والعقود"
+        ],
+        "hi": [
+          "हर पद पर योग्यता, पारदर्शिता और जवाबदेही लागू करें",
+          "अधिकार मिलने पर विनम्रता और अधीनस्थों की भलाई को प्राथमिकता दें",
+          "हितों के टकराव वाले निर्णयों से स्वयं को अलग रखें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "منصب میں خیانت پر اللہ سے سچی توبہ کریں",
+          "ناجائز حاصل کیا گیا عوامی مال سرکاری خزانے یا متاثرہ ادارے کو واپس کریں اور مظلوموں کے حقوق بحال کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for abusing authority",
+          "Return any misappropriated funds to the public treasury or institution and rectify unjust decisions"
+        ],
+        "ar": [
+          "التوبة النصوح من غش الرعية واستغلال المنصب",
+          "رد الأموال المختلسة إلى بيت المال أو الجهة المتضررة وإزالة المظالم"
+        ],
+        "hi": [
+          "पद के दुरुपयोग पर अल्लाह से सच्ची तौबा करें",
+          "ग़बन किया गया धन राजकोष या संस्था को लौटाएं और अन्यायपूर्ण निर्णय सुधारें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "عوامی فنڈز کی واپسی سرکاری خزانے یا متعلقہ ادارے میں اور انفرادی طور پر متاثر افراد کے حقوق کی بحالی توبہ کے ساتھ لازم ہے۔",
+        "en": "Returning public assets to the treasury/institution and correcting wrongs done to affected individuals are essential conditions of repentance.",
+        "ar": "رد الأموال العامة للخزينة وإنصاف المتضررين شرط لازم مع التوبة.",
+        "hi": "सार्वजनिक धन को राजकोष या संस्था में लौटाना और प्रभावित लोगों के अधिकार बहाल करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "یہ حدیث صرف ملک کے سربراہ تک محدود نہیں بلکہ ہر افسر، استاد، کمپنی کے مالک اور گھر کے سربراہ سمیت ہر اس شخص پر لاگو ہوتی ہے جس کے ماتحت کوئی ذمہ داری ہو۔ نیز کسی گناہگار حاکم پر ذاتی تکفیر یا مسلح بغاوت کی دعوت کے بجائے شریعت عدل، نصیحت اور قانونی اصلاح کی تعلیم دیتی ہے۔",
+        "en": "This prophetic principle applies to every layer of leadership—from heads of state and officials to corporate managers and household heads. Scholars explain the warning 'barred from Paradise' as indicating severe punishment or delayed entry unless Allah forgives, never automatic disbelief.",
+        "ar": "يشمل هذا الحديث كل راعٍ ومسؤول في الدولة أو المؤسسة أو الأسرة، ويحمل العلماء وعيد تحريم الجنة على التغليظ واستحقاق العقاب الشديد دون تكفير المسلم.",
+        "hi": "यह सिद्धांत केवल शासक ही नहीं बल्कि हर अधिकारी, प्रबंधक और परिवार के मुखिया पर लागू होता है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 4:58", "url": "https://quran.com/4/58"},
+        {"title": "Quran 38:26", "url": "https://quran.com/38/26"},
+        {"title": "Sahih al-Bukhari 7151", "url": "https://sunnah.com/bukhari:7151"},
+        {"title": "Sahih Muslim 142", "url": "https://sunnah.com/muslim:142"}
+      ],
+      "relatedSinIds": ["embezzling_public_funds_ghulul", "bribery_rishwah", "unjust_judging_bias"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "unjust_judging_bias",
+      "arabicName": "الجور في القضاء والتحكيم",
+      "urduName": "فیصلے اور عدالت میں ناانصافی و طرفداری کرنا",
+      "englishName": "Unjust Judging & Biased Arbitration",
+      "hindiName": "न्याय और पंचायत में पक्षपात व अन्याय करना",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "justice_system",
+      "subcategoryLabel": {
+        "ur": "قضا اور عدل کے آداب",
+        "en": "Judicial Integrity & Fair Arbitration",
+        "ar": "نزاهة القضاء والتحكيم",
+        "hi": "न्यायिक निष्पक्षता और मध्यस्थता"
+      },
+      "definition": {
+        "ur": "قاضی، جج، ثالث یا کسی بھی فیصلہ ساز کا حق جاننے کے باوجود رشتہ داری، دوستی، دشمنی، تعصب یا رشوت کی بنیاد پر ناانصافی کا فیصلہ سنانا، یا بغیر علم فیصلہ کرنا۔",
+        "en": "A judge, arbitrator, or decision-maker knowingly issuing an unjust verdict due to kinship, hostility, bias, or bribery—or judging in ignorance.",
+        "ar": "قضاء الحاكم أو المحكّم بغير الحق عالماً به بدافع القرابة أو العداوة أو الرشوة، أو الحكم بين الناس على جهل.",
+        "hi": "न्यायाधीश, पंच या निर्णायक द्वारा सत्य जानते हुए भी रिश्तेदारी, दुश्मनी, पक्षपात या रिश्वत के कारण गलत फ़ैसला देना, या अज्ञानता में फ़ैसला सुनाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:135، المائدہ 5:8) میں حکم دیا گیا کہ عدل پر مضبوطی سے قائم رہو چاہے فیصلہ تمہارے اپنے، والدین یا رشتہ داروں کے خلاف ہی کیوں نہ جائے، اور کسی قوم کی دشمنی تمہیں ناانصافی پر آمادہ نہ کرے۔ سنن ابی داؤد (3573) میں صحیح حدیث ہے کہ تین طرح کے قاضیوں میں سے صرف وہی جنت میں جائے گا جو حق کو پہچانے اور اسی کے مطابق فیصلہ کرے، جبکہ حق جان کر ناانصافی کرنے والا اور جہالت سے فیصلہ کرنے والا دونوں جہنم کی وعید کے مستحق ہیں۔",
+        "en": "Surah An-Nisa (4:135) and Surah Al-Ma'idah (5:8) command believers to stand firmly for justice even against themselves, parents, or close relatives, and never let hatred of any group lead them away from fairness. In Sunan Abi Dawud (3573, graded Sahih), the Prophet ﷺ stated that of three types of judges, only one enters Paradise—the one who knows the truth and judges by it—while the one who knowingly judges unjustly and the one who judges in ignorance face the Fire.",
+        "ar": "أمر الله بالقيام بالقسط ولو على النفس والوالدين والأقربين (النساء 4:135، المائدة 5:8). وفي سنن أبي داود (3573، صحيح): القضاة ثلاثة: واحد في الجنة واثنان في النار؛ فأما الذي في الجنة فرجل عرف الحق فقضى به، ورجل عرف الحق فجار في الحكم فهو في النار، ورجل قضى للناس على جهل فهو في النار.",
+        "hi": "क़ुरआन (4:135, 5:8) में हर हाल में न्याय पर क़ायम रहने का आदेश है, चाहे वह अपने या रिश्तेदारों के विरुद्ध ही क्यों न हो। सुनन अबी दाऊद (3573, सहीह) में बताया गया है कि तीन प्रकार के न्यायाधीशों में से केवल वही सफल है जो सत्य जानकर न्याय करे; जानबूझकर अन्याय करने वाला और अज्ञानता से फ़ैसला करने वाला दोनों कड़ी चेतावनी के पात्र हैं।"
+      },
+      "examples": {
+        "ur": [
+          "رشتہ دار یا طاقتور کی خاطر عدالتی یا پنچایتی فیصلے میں مظلوم کو قصوروار ٹھہرانا",
+          "دونوں فریقوں کا مؤقف سنے بغیر یکطرفہ فیصلہ سنا دینا",
+          "مکمل شواہد اور قانونی/شرعی علم کے بغیر محض اندازے سے کسی کے خلاف فیصلہ دینا"
+        ],
+        "en": [
+          "Ruling against a rightful claimant in court or community mediation to favor a relative or influential person",
+          "Issuing a one-sided verdict without hearing both parties equally",
+          "Deciding disputes hastily on guesses without proper knowledge or evidence"
+        ],
+        "ar": [
+          "الحكم لصالح القريب أو صاحب النفوذ على حساب صاحب الحق في المحكمة أو الصلح",
+          "إصدار حكم من طرف واحد دون سماع حجة الخصم الآخر",
+          "الفصل في المنازعات بالظن والجهل دون بينة أو علم"
+        ],
+        "hi": [
+          "रिश्तेदार या प्रभावशाली व्यक्ति के पक्ष में पीड़ित के विरुद्ध फ़ैसला देना",
+          "दोनों पक्षों की बात सुने बिना एकतरफ़ा निर्णय सुना देना",
+          "पर्याप्त प्रमाण और ज्ञान के बिना केवल अनुमान से फ़ैसला करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "ناانصافی پر مبنی فیصلہ مظلوم کا حق ہمیشہ کے لیے ضائع کر دیتا ہے اور اللہ کے مقرر کردہ عدل کے نظام کو پامال کرتا ہے۔",
+        "en": "Biased verdicts permanently strip victims of their rights and corrupt the very foundation of justice.",
+        "ar": "الحكم الجائر يضيع حقوق المظلومين ويهدم ميزان العدل في المجتمع.",
+        "hi": "पक्षपातपूर्ण निर्णय पीड़ित के अधिकार समाप्त कर देता है और न्याय व्यवस्था को भ्रष्ट करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (4:135، 5:8) کی صریح تاکید اور سنن ابی داؤد (3573، صحیح) میں جہنم کی وعید کی بنا پر یہ کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin based on Surah An-Nisa (4:135), Surah Al-Ma'idah (5:8), and the authentic warning of the Fire in Sunan Abi Dawud (3573).",
+        "ar": "من الكبائر بنص القرآن (4:135، 5:8) ووعيد النار في حديث أبي داود الصحيح (3573).",
+        "hi": "क़ुरआन (4:135, 5:8) और सुनन अबी दाऊद (3573, सहीह) की कड़ी चेतावनी के अनुसार यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 4,
+          "startAyah": 135,
+          "endAyah": 135,
+          "contextNote": {
+            "ur": "انصاف پر قائم رہنے کا حکم، چاہے اپنے یا والدین اور قریبی رشتہ داروں کے خلاف ہی فیصلہ کیوں نہ ہو۔",
+            "en": "Commands standing firmly for justice even against oneself, parents, or close relatives.",
+            "ar": "الأمر بالقيام بالقسط والشهادة لله ولو على النفس والوالدين والأقربين.",
+            "hi": "हर हाल में न्याय पर क़ायम रहने का आदेश, चाहे अपने या माता-पिता के विरुद्ध ही क्यों न हो।"
+          }
+        },
+        {
+          "surahNumber": 5,
+          "startAyah": 8,
+          "endAyah": 8,
+          "contextNote": {
+            "ur": "کسی قوم کی دشمنی تمہیں ناانصافی پر آمادہ نہ کرے؛ عدل کرو کہ یہی تقویٰ کے زیادہ قریب ہے۔",
+            "en": "Forbids letting hatred of any people sway you from justice; 'Be just: that is nearer to righteousness.'",
+            "ar": "النهي عن أن يحمل شنآن قوم على عدم العدل والأمر بالعدل لأنه أقرب للتقوى.",
+            "hi": "किसी की शत्रुता तुम्हें अन्याय पर न उकसाए; न्याय करो, यही तक़वे के अधिक निकट है।"
+          }
+        }
+      ],
+      "hadithIds": ["abudawud_3573"],
+      "worldlyConsequences": {
+        "ur": "عدالتی و سماجی ثالثی پر اعتماد کا خاتمہ اور مظلوموں میں مایوسی و اشتعال۔",
+        "en": "Destroys public confidence in courts and mediation, fueling grievance and instability.",
+        "ar": "انهيار الثقة في القضاء والتحكيم وانتشار اليأس والاحتقان.",
+        "hi": "न्यायालयों और पंचायतों पर भरोसा टूटता है और समाज में असंतोष फैलता है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سنن ابی داؤد (3573) کے مطابق حق جان کر ناانصافی کرنے والا اور جہالت سے فیصلہ کرنے والا دونوں جہنم کی وعید کے مستحق ہیں۔",
+        "en": "Sunan Abi Dawud (3573) warns that both the knowingly biased judge and the ignorant judge face the Fire.",
+        "ar": "الوعيد بالنار للقاضي الجائر والقاضي على جهل في حديث أبي داود الصحيح (3573).",
+        "hi": "सुनन अबी दाऊद (3573) के अनुसार जानबूझकर अन्याय करने वाला और अज्ञानता से फ़ैसला करने वाला दोनों जहन्नम की चेतावनी के पात्र हैं।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "جب انصاف بکنے لگے تو لوگ قانون سے مایوس ہو کر انتقام اور جرم کی طرف مائل ہوتے ہیں۔",
+        "en": "When justice is compromised, citizens lose faith in peaceful resolution and disorder spreads.",
+        "ar": "إذا فُقد العدل في القضاء تفشى الظلم وضعف السلم الأهلي.",
+        "hi": "जब न्याय बिकने लगता है, तो शांतिपूर्ण समाधान पर भरोसा टूटता है और अव्यवस्था फैलती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہمیشہ دونوں فریقوں کی بات برابر توجہ اور وقار سے سنیں",
+          "غصے کی حالت میں یا رشتہ داری و ذاتی مفاد کے معاملات میں فیصلہ کرنے سے اجتناب کریں",
+          "تحریری شواہد اور گواہوں کی تصدیق کے بعد ہی فیصلہ سنائیں"
+        ],
+        "en": [
+          "Always listen equally and respectfully to both sides before forming any opinion",
+          "Never adjudicate while angry or when personally connected to either party",
+          "Base decisions strictly on verified evidence and authentic rules"
+        ],
+        "ar": [
+          "الاستماع العادل والمتساوي للخصمين قبل إصدار أي رأي",
+          "عدم القضاء حال الغضب أو عند وجود قرابة ومصلحة شخصية",
+          "الاعتماد التام على البينات الموثقة والأحكام الصحيحة"
+        ],
+        "hi": [
+          "हमेशा दोनों पक्षों की बात समान ध्यान और सम्मान से सुनें",
+          "क्रोध की अवस्था में या रिश्तेदारी व स्वार्थ होने पर फ़ैसला न करें",
+          "केवल सत्यापित प्रमाणों और नियमों के आधार पर ही निर्णय दें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "ناحق فیصلے پر اللہ سے سچی توبہ کریں",
+          "اگر فیصلہ واپس لینا یا قانونی نظرِ ثانی کرانا ممکن ہو تو فوراً حق بحال کرائیں اور مظلوم سے معافی مانگیں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for the biased ruling",
+          "Reverse or seek legal correction of the unjust decision wherever possible and compensate or seek pardon from the wronged party"
+        ],
+        "ar": [
+          "التوبة الصادقة من الجور في الحكم",
+          "تصحيح الحكم الجائر أو الترافع لنقضه ورد الحق للمظلوم وطلب عفوه"
+        ],
+        "hi": [
+          "अन्यायपूर्ण निर्णय पर अल्लाह से सच्ची तौबा करें",
+          "जहाँ संभव हो गलत फ़ैसले को पलटें या कानूनी सुधार कराएं और पीड़ित से क्षमा मांगें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "جان بوجھ کر ناحق فیصلہ کرنے والا مظلوم کے نقصان کی تلافی اور فیصلے کی اصلاح کا شرعاً و اخلاقاً ذمہ دار ہے۔",
+        "en": "One who knowingly rendered an unjust ruling is morally and legally accountable to help overturn it and make the wronged party whole.",
+        "ar": "يتحمل القاضي الجائر مسؤولية السعي لإبطال الظلم وضمان ما أتلفه من حقوق بغير حق.",
+        "hi": "जानबूझकर गलत फ़ैसला देने वाला पीड़ित के नुकसान की भरपाई और न्याय बहाल कराने के लिए उत्तरदायी है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فرق: جو اہل و دیانتدار قاضی یا ثالث مکمل تحقیق و دیانت سے فیصلہ کرے اور نادانستہ اجتہادی غلطی ہو جائے تو وہ گناہگار نہیں بلکہ کوشش پر ماجور ہے؛ وعید صرف جان بوجھ کر ناانصافی یا نااہلی و جہالت سے فیصلہ کرنے پر ہے۔",
+        "en": "Crucial distinction: A qualified, conscientious judge who investigates thoroughly in good faith yet errs unintentionally is NOT sinful; the severe warning applies exclusively to willful bias or judging without qualification.",
+        "ar": "فرق مهم: القاضي المؤهل المجتهد الذي يبذل وسعه لتحري الحق ثم يخطئ بلا تعمد ليس آثماً بل له أجر اجتهاده؛ والوعيد خاص بالجائر المتعمد أو الجاهل المتجرئ.",
+        "hi": "महत्वपूर्ण अंतर: योग्य और ईमानदार निर्णायक से पूरी जांच के बाद अनजाने में त्रुटि हो जाए तो वह गुनाहगार नहीं; चेतावनी केवल जानबूझकर अन्याय या अज्ञानता में फ़ैसला करने पर है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 4:135", "url": "https://quran.com/4/135"},
+        {"title": "Quran 5:8", "url": "https://quran.com/5/8"},
+        {"title": "Sunan Abi Dawud 3573", "url": "https://sunnah.com/abudawud:3573"}
+      ],
+      "relatedSinIds": ["ruling_against_allahs_revelation", "bribery_rishwah", "false_testimony"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "aiding_oppressor_wrongdoing",
+      "arabicName": "إعانة الظالم والتعاون على الإثم والعدوان",
+      "urduName": "ظالم کی مدد کرنا اور گناہ و زیادتی میں تعاون کرنا",
+      "englishName": "Aiding an Oppressor & Cooperating in Sin",
+      "hindiName": "अत्याचारी की मदद करना और गुनाह व अन्याय में सहयोग करना",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "complicity_injustice",
+      "subcategoryLabel": {
+        "ur": "ظلم میں شراکت اور اعانت",
+        "en": "Complicity in Oppression",
+        "ar": "المعاونة على الظلم والإثم",
+        "hi": "अन्याय और गुनाह में सहयोग"
+      },
+      "definition": {
+        "ur": "کسی ظالم یا مجرم کی ظلم، حق تلفی، فراڈ یا گناہ کے کام میں مالی، قانونی، زبانی یا عملی مدد کرنا اور اس کا ساتھ دینا۔",
+        "en": "Assisting, enabling, defending, or cooperating with an oppressor or wrongdoer in injustice, fraud, or sinful aggression.",
+        "ar": "مساندة الظالم أو المعتدي بالقول أو الفعل أو المال أو القلم أو الشهادة لإتمام ظلمه وعدوانه.",
+        "hi": "किसी अत्याचारी या अपराधी को अन्याय, धोखाधड़ी या गुनाह के काम में आर्थिक, मौखिक या व्यावहारिक सहायता देना।"
+      },
+      "explanation": {
+        "ur": "سورۃ المائدہ (5:2) میں صریح حکم ہے: 'گناہ اور زیادتی کے کاموں میں تعاون نہ کرو'، اور سورۃ ہود (11:113) میں ظالموں کی طرف جھکاؤ رکھنے سے بھی سختی سے منع کیا گیا ہے۔ صحیح بخاری (2444) میں نبی ﷺ نے فرمایا: 'اپنے بھائی کی مدد کرو خواہ وہ ظالم ہو یا مظلوم'—صحابہؓ نے پوچھا: ظالم کی مدد کیسے کریں؟ آپ ﷺ نے فرمایا: 'اس کا ہاتھ ظلم سے روک لو، یہی اس کی حقیقی مدد ہے۔'",
+        "en": "Surah Al-Ma'idah (5:2) explicitly commands: 'Do not cooperate in sin and aggression,' and Surah Hud (11:113) warns against even inclining toward wrongdoers. In Sahih al-Bukhari (2444), the Prophet ﷺ redefined helping one's brother who is an oppressor as restraining him from committing oppression—not siding with his wrongdoing.",
+        "ar": "نهى الله في سورة المائدة (5:2) عن التعاون على الإثم والعدوان، وحذر في سورة هود (11:113) من الركون إلى الظالمين. وفسّر النبي ﷺ في صحيح البخاري (2444) نصرة الأخ الظالم بمنعه عن الظلم لا بممالأته عليه.",
+        "hi": "सूरह अल-माइदा (5:2) में गुनाह और अत्याचार में सहयोग करने से स्पष्ट मनाही है और सूरह हूद (11:113) में अत्याचारियों की ओर झुकने से रोका गया है। सहीह बुख़ारी (2444) में नबी ﷺ ने बताया कि अत्याचारी की सच्ची मदद उसे अन्याय से रोकना है।"
+      },
+      "examples": {
+        "ur": [
+          "کسی رشتہ دار یا دوست کے ظلم کو جانتے ہوئے بھی اس کا دفاع کرنا یا جھوٹی سفارش کرنا",
+          "جعلی کاغذات بنا کر کسی کی زمین یا حق دبانے میں مدد کرنا",
+          "دفتر یا سیاست میں بدعنوان شخص کے ظلم پر پردہ ڈالنا اور سہولت کاری کرنا"
+        ],
+        "en": [
+          "Defending or vouching for a relative or friend whom you know is wronging someone",
+          "Drafting false paperwork or serving as a front to help seize another's property",
+          "Covering up corruption or enabling workplace harassment to protect a powerful figure"
+        ],
+        "ar": [
+          "الدفاع عن قريب أو صديق مع العلم بظلمه وتقديم شفاعة باطلة له",
+          "المساعدة في تزوير الأوراق لهضم حق إنسان",
+          "التستر على الفساد والظلم وتسهيله لأصحاب النفوذ"
+        ],
+        "hi": [
+          "जानते हुए भी किसी रिश्तेदार या मित्र के अन्याय का बचाव करना या झूठी सिफ़ारिश करना",
+          "जाली दस्तावेज़ बनाकर किसी का हक़ दबाने में मदद करना",
+          "भ्रष्टाचार या उत्पीड़न पर पर्दा डालना और सुविधा प्रदान करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "ظالم اکیلا زیادہ ظلم نہیں کر سکتا جب تک اسے مددگار نہ ملیں؛ لہٰذا ظلم کا معاون خود ظلم کے گناہ میں شریک ہوتا ہے۔",
+        "en": "Oppressors rely on enablers; facilitating injustice makes the accomplice a partner in the sin.",
+        "ar": "لا يقوى الظالم إلا بأعوانه، فمن أعانه على ظلمه فهو شريك له في الإثم.",
+        "hi": "अत्याचारी अपने सहयोगियों के बल पर ही अत्याचार कर पाता है; अतः सहयोगी भी गुनाह में बराबर का भागीदार होता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ المائدہ (5:2) کی صریح ممانعت اور سورۃ ہود (11:113) میں آگ چھونے کی سخت وعید کے باعث ظلم پر اعانت کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin based on the explicit prohibition in Surah Al-Ma'idah (5:2) and the Fire warning in Surah Hud (11:113).",
+        "ar": "من الكبائر بنص النهي في المائدة (5:2) ووعيد مس النار في سورة هود (11:113).",
+        "hi": "सूरह अल-माइदा (5:2) की स्पष्ट मनाही और सूरह हूद (11:113) में आग की चेतावनी के कारण यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 2,
+          "endAyah": 2,
+          "contextNote": {
+            "ur": "نیکی اور تقویٰ میں تعاون کا حکم اور گناہ و زیادتی میں تعاون کی صریح ممانعت۔",
+            "en": "Commands cooperation in righteousness and piety, and forbids cooperation in sin and transgression.",
+            "ar": "الأمر بالتعاون على البر والتقوى والنهي عن التعاون على الإثم والعدوان.",
+            "hi": "नेकी और तक़वे में सहयोग का आदेश और गुनाह व अन्याय में सहयोग से स्पष्ट मनाही।"
+          }
+        },
+        {
+          "surahNumber": 11,
+          "startAyah": 113,
+          "endAyah": 113,
+          "contextNote": {
+            "ur": "ظالموں کی طرف جھکاؤ رکھنے پر جہنم کی آگ چھونے کی سخت وعید۔",
+            "en": "Warns against inclining toward wrongdoers lest the Fire touch you.",
+            "ar": "التحذير الشديد من الركون إلى الذين ظلموا.",
+            "hi": "अत्याचारियों की ओर झुकने पर आग के छू लेने की कड़ी चेतावनी।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_2444"],
+      "worldlyConsequences": {
+        "ur": "ضمیر کی ملامت، ظالم کے ہاتھوں خود بھی انجامِ بد کا شکار ہونا، اور معاشرے میں بے وقعتی۔",
+        "en": "Guilty conscience, eventual betrayal by the very wrongdoer aided, and loss of moral credibility.",
+        "ar": "تأنيب الضمير، وغالباً ما يرتد شر الظالم على أعوانه أنفسهم.",
+        "hi": "अंतरात्मा की ग्लानि, अक्सर स्वयं उसी अत्याचारी से नुकसान उठाना और नैतिक साख की हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ ہود (11:113) میں آگ چھونے اور اللہ کی نصرت سے محرومی کی صریح وعید وارد ہوئی ہے۔",
+        "en": "Surah Hud (11:113) explicitly warns of being touched by the Fire and losing Allah's protection.",
+        "ar": "الوعيد الصريح في سورة هود (11:113) بمس النار وفقدان النصرة.",
+        "hi": "सूरह हूद (11:113) में आग के छू लेने और अल्लाह की मदद से वंचित होने की चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں ظلم مضبوط ہوتا ہے اور مظلوم تنہا اور بے یار و مددگار رہ جاتا ہے۔",
+        "en": "Entrenches systemic injustice and isolates vulnerable victims.",
+        "ar": "يقوّي شوكة الظالمين ويترك المظلومين بلا نصير.",
+        "hi": "समाज में अन्याय की जड़ें मजबूत होती हैं और पीड़ित असहाय रह जाता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "کسی کی مدد یا سفارش کرنے سے پہلے تحقیق کریں کہ وہ حق پر ہے یا ظلم پر",
+          "اپنے عزیزوں کو بھی نرمی مگر مضبوطی سے ظلم سے روکیں — یہی ان سے حقیقی خیرخواہی ہے",
+          "ایسی ملازمت یا کام سے انکار کریں جس کا براہِ راست مقصد لوگوں کے حقوق مارنا یا فراڈ کرنا ہو"
+        ],
+        "en": [
+          "Verify that a cause is just before supporting or interceding for anyone",
+          "Gently yet firmly restrain even loved ones from wronging others—true loyalty stops sin",
+          "Refuse roles or tasks directly aimed at defrauding or oppressing people"
+        ],
+        "ar": [
+          "التثبت من الحق قبل الشفاعة أو المساندة لأي طرف",
+          "نصح الأقارب وكفهم عن الظلم لأن ذلك هو النصرة الحقيقية",
+          "رفض المشاركة في أي عمل يقوم على الاحتيال أو هضم الحقوق"
+        ],
+        "hi": [
+          "किसी का समर्थन या सिफ़ारिश करने से पहले सत्य की जांच करें",
+          "अपने प्रियजनों को भी अन्याय से रोकें—यही उनकी सच्ची मदद है",
+          "धोखाधड़ी या किसी का हक़ मारने वाले काम में सहयोग करने से साफ़ इनकार करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "ظالم کی اعانت فوراً ترک کریں اور اللہ سے سچی توبہ کریں",
+          "مظلوم کا حق واپس دلانے کے لیے سچی گواہی دیں اور نقصان کی تلافی میں حصہ لیں"
+        ],
+        "en": [
+          "Immediately withdraw all support from the wrongdoing and repent to Allah",
+          "Testify truthfully to help restore the victim's rights and repair the harm caused"
+        ],
+        "ar": [
+          "الانسحاب الفوري من معاونة الظالم والتوبة الصادقة",
+          "أداء شهادة الحق والسعي في رد حق المظلوم وجبر الضرر"
+        ],
+        "hi": [
+          "अन्याय में सहयोग तुरंत बंद करें और अल्लाह से सच्ची तौबा करें",
+          "पीड़ित को उसका अधिकार दिलाने के लिए सच्ची गवाही दें और क्षतिपूर्ति में मदद करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر معاونت سے کسی کا مالی نقصان ہوا ہو تو اس نقصان کی تلافی میں تعاون اور جھوٹی سفارش یا جعلی دستاویز کی منسوخی لازم ہے۔",
+        "en": "If one's complicity caused financial or legal harm, rectifying the false record and assisting in financial restitution are obligatory.",
+        "ar": "يلزم إبطال الأوراق أو الشفاعات الباطلة والمشاركة في رد الحقوق لأصحابها.",
+        "hi": "यदि आपके सहयोग से किसी को आर्थिक या कानूनी नुकसान हुआ है, तो गलत दस्तावेज़ रद्द कराना और भरपाई में मदद करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فرق: کسی ملزم کو قانونی عدالت میں منصفانہ سماعت (Fair Trial) کا حق ملنا ظلم کی اعانت نہیں بلکہ عدل کا تقاضا ہے؛ گناہ اس وقت ہے جب جرم یا ظلم جانتے ہوئے جھوٹے شواہد سے مجرم کو بچایا جائے یا مظلوم کا حق مارا جائے۔",
+        "en": "Important distinction: Ensuring due process and a fair trial is part of justice, not aiding oppression; the sin lies in knowingly fabricating defenses, hiding evidence, or helping someone usurp rights.",
+        "ar": "فرق مهم: ضمان المحاكمة العادلة ليس من إعانة الظالم، وإنما الإثم في الدفاع بالباطل وتزييف البينات لهضم حقوق المظلومين.",
+        "hi": "महत्वपूर्ण अंतर: किसी आरोपी को निष्पक्ष सुनवाई मिलना न्याय का हिस्सा है, अत्याचार में मदद नहीं; गुनाह तब है जब झूठे सबूतों से अपराधी को बचाया जाए या पीड़ित का हक़ मारा जाए।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:2", "url": "https://quran.com/5/2"},
+        {"title": "Quran 11:113", "url": "https://quran.com/11/113"},
+        {"title": "Sahih al-Bukhari 2444", "url": "https://sunnah.com/bukhari:2444"}
+      ],
+      "relatedSinIds": ["general_oppression_zulm", "false_testimony", "bribery_rishwah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "spreading_corruption_earth",
+      "arabicName": "الإفساد في الأرض وتخريب السلم العام",
+      "urduName": "زمین میں فساد پھیلانا اور امنِ عامہ تباہ کرنا",
+      "englishName": "Spreading Corruption & Disorder on Earth (Fasad)",
+      "hindiName": "धरती पर फ़साद फैलाना और जन-शांति भंग करना",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "public_order",
+      "subcategoryLabel": {
+        "ur": "امنِ عامہ اور اصلاحِ ارض",
+        "en": "Public Peace & Stewardship",
+        "ar": "حفظ الأمن ومنع الإفساد",
+        "hi": "सार्वजनिक शांति और सुरक्षा"
+      },
+      "definition": {
+        "ur": "معاشرے میں بدامنی، تشدد، تخریب کاری، جعلی اشیاء، منشیات، فرقہ وارانہ نفرت یا عوامی املاک کی توڑ پھوڑ کے ذریعے امن و اصلاح کو برباد کرنا۔",
+        "en": "Destroying peace, public welfare, infrastructure, or moral order through violence, vandalism, narcotics trafficking, sectarian incitement, or large-scale sabotage.",
+        "ar": "السعي في تخريب الأمن والمصالح العامة ونشر العنف أو المخدرات أو الفتن وتدمير الممتلكات والموارد.",
+        "hi": "हिंसा, तोड़फोड़, नशीले पदार्थों के व्यापार, सांप्रदायिक नफ़रत या सार्वजनिक संपत्ति को नुकसान पहुँचाकर समाज की शांति भंग करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:205، الاعراف 7:56) میں زمین کی اصلاح کے بعد اس میں فساد برپا کرنے سے بار بار سخت ممانعت فرمائی گئی اور واضح کیا گیا کہ اللہ فساد کو ہرگز پسند نہیں فرماتا۔ امن، ماحول، انسانی جانیں، اور معاشرتی اعتماد سب اللہ کی امانتیں ہیں جنہیں برباد کرنا عظیم گناہ ہے۔",
+        "en": "Surah Al-Baqarah (2:205) and Surah Al-A'raf (7:56) repeatedly prohibit spreading corruption and destruction on earth after it has been set in order, declaring that Allah does not love corruption. Public safety, human lives, ecosystems, and civic trust are sacred trusts.",
+        "ar": "نهى الله مراراً في القرآن (البقرة 2:205، الأعراف 7:56) عن الإفساد في الأرض بعد إصلاحها وأكد أنه لا يحب الفساد، فالأمن والموارد وحياة الناس أمانات عظيمة.",
+        "hi": "सूरह अल-बक़रा (2:205) और सूरह अल-आराफ़ (7:56) में धरती के सुधरने के बाद उसमें फ़साद फैलाने से सख़्त मनाही है और स्पष्ट है कि अल्लाह फ़साद को पसंद नहीं करता।"
+      },
+      "examples": {
+        "ur": [
+          "احتجاج یا جھگڑے میں سرکاری بسوں، ہسپتالوں، دکانوں یا نجی گاڑیوں کو آگ لگانا اور توڑ پھوڑ کرنا",
+          "منشیات (آئس، ہیروئن وغیرہ) کی اسمگلنگ اور نوجوانوں کی نسلیں تباہ کرنا",
+          "جھوٹی افواہیں اور نفرت انگیز مواد پھیلا کر ہنگامے اور فسادات بھڑکانا"
+        ],
+        "en": [
+          "Burning or vandalizing buses, hospitals, shops, or citizens' vehicles during unrest",
+          "Trafficking illegal narcotics that destroy youth and families",
+          "Spreading inflammatory rumors or hate speech to incite mob violence"
+        ],
+        "ar": [
+          "تخريب الممتلكات العامة والخاصة كالمستشفيات والمركبات والمتاجر",
+          "ترويج المخدرات والسموم وإفساد الشباب",
+          "بث الشائعات وخطاب الكراهية لإثارة الفتن وأعمال الشغب"
+        ],
+        "hi": [
+          "प्रदर्शन या झगड़े में अस्पतालों, बसों, दुकानों या निजी वाहनों में तोड़फोड़ करना",
+          "नशीले पदार्थों की तस्करी कर युवाओं का भविष्य बर्बाद करना",
+          "झूठी अफ़वाहें और नफ़रत फैलाकर दंगे या भीड़ की हिंसा भड़काना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "فساد فی الارض بے گناہوں کو نقصان پہنچاتا ہے، اللہ کی نعمتوں کی ناشکری ہے، اور معاشرے کی اجتماعی زندگی کو مفلوج کر دیتا ہے۔",
+        "en": "Spreading disorder harms innocent people, destroys shared resources, and paralyzes communal life.",
+        "ar": "يضر بالأبرياء ويدمر المصالح المشتركة ويشل استقرار المجتمع.",
+        "hi": "फ़साद निर्दोष लोगों को नुकसान पहुँचाता है, साझा संसाधनों को नष्ट करता है और सामाजिक जीवन को पंगु बना देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (2:205، 7:56، 5:33) میں سخت ترین مذمت کی بنا پر جان بوجھ کر زمین میں فساد پھیلانا کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin by repeated explicit Quranic condemnations (2:205, 7:56, 5:33).",
+        "ar": "من الكبائر العظيمة بنص القرآن الكريم (2:205، 7:56، 5:33).",
+        "hi": "क़ुरआन (2:205, 7:56, 5:33) की कड़ी निंदा के कारण यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 205,
+          "endAyah": 205,
+          "contextNote": {
+            "ur": "زمین میں فساد پھیلانے، کھیتی اور نسل کو تباہ کرنے والوں کی مذمت؛ اللہ فساد کو پسند نہیں کرتا۔",
+            "en": "Condemns striving to spread corruption on earth and destroying crops and human welfare; Allah does not love corruption.",
+            "ar": "ذم السعي في الأرض للفساد وإهلاك الحرث والنسل وأن الله لا يحب الفساد.",
+            "hi": "धरती पर फ़साद फैलाने और खेती व जीवन को नष्ट करने वालों की निंदा।"
+          }
+        },
+        {
+          "surahNumber": 7,
+          "startAyah": 56,
+          "endAyah": 56,
+          "contextNote": {
+            "ur": "زمین کی اصلاح کے بعد اس میں فساد برپا کرنے کی صریح ممانعت۔",
+            "en": "Directly commands: 'Do not cause corruption upon the earth after its reformation.'",
+            "ar": "النهي الصريح عن الإفساد في الأرض بعد إصلاحها.",
+            "hi": "धरती के सुधरने के बाद उसमें फ़साद न फैलाने का सीधा आदेश।"
+          }
+        }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "امن و ترقی کا خاتمہ، معاشی بدحالی، سخت قانونی گرفت اور عوام کی نفرت۔",
+        "en": "Economic ruin, loss of safety, severe criminal liability, and public condemnation.",
+        "ar": "تدهور الأمن والاقتصاد والملاحقة القانونية وسخط المجتمع.",
+        "hi": "सुरक्षा और अर्थव्यवस्था की बर्बादी, कड़ी कानूनी कार्रवाई और जन आक्रोश।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کی ناراضی اور تمام متاثرہ انسانوں کے حقوق کا قیامت کے دن سخت حساب۔",
+        "en": "Incurs Allah's displeasure and heavy accountability for every innocent person harmed.",
+        "ar": "سخط الله والمساءلة الشديدة عن كل نفس ومال تضرر بالفساد.",
+        "hi": "अल्लाह की नाराज़गी और हर पीड़ित इंसान के अधिकार का सख़्त हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "عوامی سہولیات، تعلیم اور روزگار تباہ ہوتے ہیں اور پورا ملک عدم استحکام کا شکار ہو جاتا ہے۔",
+        "en": "Destroys schools, hospitals, livelihoods, and national stability.",
+        "ar": "يدمر المرافق التعليمية والصحية وأرزاق الناس واستقرار الأوطان.",
+        "hi": "स्कूल, अस्पताल, रोज़गार और सामाजिक स्थिरता बर्बाद हो जाती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہنگامہ آرائی، توڑ پھوڑ اور غیر مصدقہ اشتعال انگیز پوسٹس سے مکمل کنارہ کشی کریں",
+          "اختلاف یا شکایت کے لیے ہمیشہ پرامن اور قانونی راستہ اختیار کریں",
+          "عوامی املاک اور ماحول کی حفاظت کو اپنی دینی و شہری ذمہ داری سمجھیں"
+        ],
+        "en": [
+          "Reject all rioting, vandalism, and unverified inflammatory social media posts",
+          "Pursue grievances strictly through peaceful, lawful channels",
+          "Protect public infrastructure and shared spaces as a religious and civic duty"
+        ],
+        "ar": [
+          "رفض الشغب والتخريب وعدم نشر الشائعات المحرضة",
+          "سلوك السبل السلمية والقانونية في المطالبة بالحقوق",
+          "المحافظة على الممتلكات العامة بوصفها أمانة شرعية ووطنية"
+        ],
+        "hi": [
+          "तोड़फोड़, दंगे और असत्यापित भड़काऊ पोस्ट से पूरी तरह दूर रहें",
+          "शिकायत या मतभेद के लिए हमेशा शांतिपूर्ण और कानूनी मार्ग अपनाएं",
+          "सार्वजनिक संपत्ति की सुरक्षा को अपना धार्मिक व नागरिक कर्तव्य समझें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "تخریب کاری یا فساد کے ہر عمل کو فوراً ترک کر کے اللہ سے سچی توبہ کریں",
+          "جس نجی یا عوامی ملکیت کو نقصان پہنچایا ہو اس کا تاوان ادا کریں اور اصلاحِ معاشرہ میں مثبت کردار ادا کریں"
+        ],
+        "en": [
+          "Renounce all destructive activity immediately and repent sincerely to Allah",
+          "Compensate for any private or public property damaged and contribute constructively to community peace"
+        ],
+        "ar": [
+          "ترك كل صور الإفساد فوراً والتوبة النصوح إلى الله",
+          "ضمان ما أُتلف من أملاك خاصة أو عامة والمساهمة الإيجابية في الإصلاح"
+        ],
+        "hi": [
+          "सभी विध्वंसक गतिविधियों को तुरंत छोड़कर अल्लाह से सच्ची तौबा करें",
+          "नुकसान पहुँचाई गई निजी या सार्वजनिक संपत्ति की भरपाई करें और समाज में शांति के लिए काम करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "نجی نقصان کی ادائیگی مالک کو اور عوامی املاک کے نقصان کا تاوان متعلقہ عوامی ادارے یا عوامی فلاح میں ادا کرنا لازم ہے۔",
+        "en": "Compensate private owners directly and restore damaged public property through the relevant civic authority or public welfare.",
+        "ar": "ضمان الأضرار الخاصة لأصحابها والعامة للجهة المختصة أو في المصالح العامة.",
+        "hi": "निजी क्षति की भरपाई मालिक को और सार्वजनिक क्षति की भरपाई संबंधित नागरिक संस्था या जन-कल्याण में करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اسلام میں پرامن خیرخواہی اور عدل کی بات کہنا پسندیدہ ہے، مگر عوامی املاک جلانا، راستے بند کر کے مریضوں کو تکلیف دینا یا ہجوم کا تشدد شریعت میں قطعاً حرام ہے۔",
+        "en": "Constructive, peaceful advocacy for justice is noble in Islam, whereas vandalizing public property, blocking ambulances, or mob violence is strictly forbidden.",
+        "ar": "النصيحة السلمية الهادفة للإصلاح مشروعة، أما تخريب المرافق وقطع الطرق وإيذاء المرضى والعنف فمحرم قطعاً.",
+        "hi": "शांतिपूर्ण सुधार और न्याय की बात करना नेक है, जबकि सार्वजनिक संपत्ति जलाना, रास्ते रोकना या हिंसा करना इस्लाम में सख़्त हराम है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 2:205", "url": "https://quran.com/2/205"},
+        {"title": "Quran 7:56", "url": "https://quran.com/7/56"}
+      ],
+      "relatedSinIds": ["highway_robbery_hirabah", "destroying_environment_crops", "harming_people_pathways"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": false,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "betraying_treaties_covenants",
+      "arabicName": "الغدر ونقض العهود والمواثيق",
+      "urduName": "عہد شکنی اور معاہدوں میں غداری کرنا (غدر)",
+      "englishName": "Betraying Treaties & Covenants (Ghadr)",
+      "hindiName": "संधियों और समझौतों को तोड़ना व विश्वासघात (ग़द्र)",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "covenants_honor",
+      "subcategoryLabel": {
+        "ur": "معاہدوں اور امان کی پاسداری",
+        "en": "Sanctity of Treaties & Contracts",
+        "ar": "الوفاء بالعهود والمواثيق",
+        "hi": "संधियों और समझौतों की पवित्रता"
+      },
+      "definition": {
+        "ur": "کسی فرد، ادارے یا قوم کے ساتھ کیے گئے جائز معاہدے، امان، ویزہ/شہریت کے قانونی عہد یا کاروباری اقرار کو دھوکے سے توڑ دینا۔",
+        "en": "Treacherously breaking a lawful treaty, pledge of safety, legal residency/visa agreement, or binding covenant with any individual, institution, or nation.",
+        "ar": "نقض العهد أو الميثاق أو الأمان أو العقد المشروع مع مسلم أو غير مسلم على وجه الخيانة والغدر.",
+        "hi": "किसी व्यक्ति, संस्था या राष्ट्र के साथ किए गए वैध समझौते, सुरक्षा वचन या कानूनी अनुबंध को धोखे से तोड़ देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النحل 16:91، الانفال 8:58) میں اللہ کے نام پر کیے گئے عہدوں کو پورا کرنے کا سخت حکم ہے اور غداری کی شدید مذمت کی گئی ہے۔ صحیح بخاری (3187) اور صحیح مسلم (1735) میں نبی ﷺ نے فرمایا: 'قیامت کے دن ہر غدار کے لیے ایک جھنڈا نصب کیا جائے گا اور اعلان کیا جائے گا کہ یہ فلاں بن فلاں کی غداری کا جھنڈا ہے۔'",
+        "en": "Surah An-Nahl (16:91) and Surah Al-Anfal (8:58) strictly command honoring covenants and forbid treachery, declaring that Allah does not love traitors. In Sahih al-Bukhari (3187) and Sahih Muslim (1735), the Prophet ﷺ warned: 'For every betrayer, a banner will be raised on the Day of Resurrection announcing: This is the treachery of so-and-so.'",
+        "ar": "أمر الله بالوفاء بالعهود (النحل 16:91، الأنفال 8:58) وأكد أنه لا يحب الخائنين. وفي الصحيحين (البخاري 3187، مسلم 1735): لكل غادر لواء يوم القيامة يُعرف به.",
+        "hi": "सूरह अन-नहल (16:91) और सूरह अल-अनफ़ाल (8:58) में वादों और समझौतों को पूरा करने का कड़ा आदेश है। सहीह बुख़ारी (3187) और सहीह मुस्लिम (1735) के अनुसार क़यामत के दिन हर विश्वासघाती के लिए पहचान का एक झंडा लगाया जाएगा।"
+      },
+      "examples": {
+        "ur": [
+          "کسی ملک میں قانونی ویزے اور امان کے عہد پر جا کر وہاں کے شہریوں کو دھوکہ دینا یا قوانین پامال کرنا",
+          "تحریری شراکت داری یا ملازمت کے جائز معاہدے کی خفیہ خلاف ورزی کرنا",
+          "صلح کا معاہدہ کر کے دھوکے سے فریقِ ثانی کو نقصان پہنچانا"
+        ],
+        "en": [
+          "Violating the lawful terms of entry/residency or defrauding hosts after entering a country under a visa covenant",
+          "Secretly breaching binding employment or partnership contracts",
+          "Breaking a truce or reconciliation agreement treacherously"
+        ],
+        "ar": [
+          "مخالفة شروط التأشيرة وعهد الأمان والاحتيال على الناس في بلد الإقامة",
+          "الإخلال السري بعقود العمل أو الشراكة الملزمة",
+          "الغدر بالخصم بعد إبرام اتفاق صلح أو أمان"
+        ],
+        "hi": [
+          "वैध वीज़ा और सुरक्षा समझौते पर किसी देश में जाकर धोखाधड़ी या कानून का उल्लंघन करना",
+          "लिखित साझेदारी या रोज़गार अनुबंध को गुप्त रूप से तोड़ना",
+          "शांति या सुलह के समझौते के बाद दूसरे पक्ष से विश्वासघात करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "غداری انسانی امن، بین الاقوامی روابط اور سماجی اعتماد کی بنیاد تباہ کر دیتی ہے اور اللہ کے صریح حکم کی نافرمانی ہے۔",
+        "en": "Treachery shatters trust between individuals and nations and violates an explicit Quranic command.",
+        "ar": "الغدر يهدم الثقة والأمن بين الأفراد والأمم ويخالف أمر الله الصريح بالوفاء.",
+        "hi": "विश्वासघात लोगों और देशों के बीच विश्वास को तोड़ता है और अल्लाह के स्पष्ट आदेश का उल्लंघन है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (16:91، 8:58) اور صحیحین (بخاری 3187، مسلم 1735) میں قیامت کے دن رسوائی کے جھنڈے کی وعید کے باعث غدر بالاتفاق کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin given Surah 16:91, 8:58, and the public disgrace banner warned in Sahih al-Bukhari (3187) and Sahih Muslim (1735).",
+        "ar": "من الكبائر بالإجماع بنص القرآن (16:91، 8:58) ووعيد لواء الغدر في الصحيحين.",
+        "hi": "क़ुरआन (16:91, 8:58) और सहीह बुख़ारी (3187) व मुस्लिम (1735) की कड़ी चेतावनी के अनुसार यह सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 16,
+          "startAyah": 91,
+          "endAyah": 91,
+          "contextNote": {
+            "ur": "اللہ کے نام پر کیے گئے عہد پورے کرنے اور پکی قسمیں نہ توڑنے کا صریح حکم۔",
+            "en": "Explicit command to fulfill Allah's covenant when pledged and never break confirmed oaths.",
+            "ar": "الأمر الصريح بالوفاء بعهد الله وعدم نقض الأيمان بعد توكيدها.",
+            "hi": "अल्लाह के नाम पर किए गए समझौतों को पूरा करने और पक्की क़समें न तोड़ने का आदेश।"
+          }
+        },
+        {
+          "surahNumber": 8,
+          "startAyah": 58,
+          "endAyah": 58,
+          "contextNote": {
+            "ur": "اگر معاہدہ ختم کرنا بھی ہو تو کھلے اعلان کے ساتھ برابری کی بنیاد پر کیا جائے؛ خفیہ غداری جائز نہیں۔",
+            "en": "Even if treachery is feared from another party, termination must be openly notified on equal terms—never secretly betrayed, for Allah loves not the treacherous.",
+            "ar": "حتى عند خوف الخيانة يجب النبذ على سواء بإعلان واضح، ولا يجوز الغدر السري لأن الله لا يحب الخائنين.",
+            "hi": "यदि समझौता समाप्त भी करना हो तो स्पष्ट सूचना देकर किया जाए; गुप्त विश्वासघात हराम है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_3187", "muslim_1735"],
+      "worldlyConsequences": {
+        "ur": "عالمی و سماجی بدنامی، کاروباری ساکھ کی تباہی، قانونی کارروائی اور اعتماد کا مکمل خاتمہ۔",
+        "en": "Lasting dishonor, ruined reputation, legal penalties, and total loss of credibility.",
+        "ar": "سقوط المصداقية والملاحقة القانونية وفساد العلاقات.",
+        "hi": "सामाजिक व व्यावसायिक साख की हानि, कानूनी कार्रवाई और विश्वास की समाप्ति।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین کے مطابق قیامت کے دن پوری مخلوق کے سامنے غدار کی رسوائی کے لیے جھنڈا بلند کیا جائے گا۔",
+        "en": "Public exposure and humiliation before all creation via a banner of treachery on Judgment Day (Bukhari 3187, Muslim 1735).",
+        "ar": "الفضيحة على رؤوس الأشهاد يوم القيامة بنصب لواء الغدر.",
+        "hi": "क़यामत के दिन सबके सामने विश्वासघात का झंडा लगाकर अपमानित किए जाने की चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "عہد شکنی سے اسلام اور مسلمانوں کی اجتماعی ساکھ کو بھی شدید نقصان پہنچتا ہے۔",
+        "en": "Damages both personal honor and the collective reputation of Muslims in wider society.",
+        "ar": "يضر بسمعة الفرد والمسلمين ويهدم جسور التعايش السلمي.",
+        "hi": "इससे व्यक्तिगत सम्मान के साथ-साथ पूरे समाज की साख को गहरा नुकसान पहुँचता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "کسی بھی معاہدے پر دستخط کرنے سے پہلے تمام شرائط غور سے پڑھیں اور جائز شرائط ہی قبول کریں",
+          "اگر معاہدہ ختم کرنا ضروری ہو تو طے شدہ نوٹس اور قانونی طریقے سے باقاعدہ اطلاع دیں",
+          "غیر مسلم افراد اور ممالک کے ساتھ کیے گئے جائز عہدوں کی پاسداری کو بھی اتنا ہی مقدس سمجھیں"
+        ],
+        "en": [
+          "Read every contract carefully before signing and agree only to lawful terms you can honor",
+          "If ending an agreement, follow proper notice periods and transparent procedures",
+          "Honor lawful covenants with non-Muslims and host nations with the exact same fidelity as with Muslims"
+        ],
+        "ar": [
+          "قراءة بنود العقود بدقة قبل التوقيع وعدم الالتزام إلا بما يصح الوفاء به",
+          "اتباع الإشعار النظامي والشفافية عند إنهاء أي اتفاق",
+          "الوفاء التام بعهود غير المسلمين كما يُوفى بعهود المسلمين"
+        ],
+        "hi": [
+          "किसी भी समझौते पर हस्ताक्षर से पहले सभी शर्तें ध्यान से पढ़ें",
+          "यदि समझौता समाप्त करना हो तो तय नोटिस और पारदर्शी प्रक्रिया अपनाएं",
+          "सभी लोगों और देशों के साथ किए गए वैध समझौतों का समान ईमानदारी से पालन करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "عہد شکنی پر اللہ سے سچی توبہ کریں",
+          "فریقِ ثانی سے معافی مانگیں، معاہدے کی پابندی بحال کریں اور جو مالی یا عملی نقصان ہوا ہو اس کی تلافی کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for breaking faith",
+          "Apologize to the other party, restore the covenant or settle lawfully, and compensate any losses caused"
+        ],
+        "ar": [
+          "التوبة النصوح من الغدر ونقض العهد",
+          "الاعتذار للطرف الآخر وتعويض ما لحقه من ضرر والوفاء بالالتزامات"
+        ],
+        "hi": [
+          "विश्वासघात पर अल्लाह से सच्ची तौबा करें",
+          "दूसरे पक्ष से क्षमा मांगें और हुए नुकसान की पूरी भरपाई करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "معاہدے کی خلاف ورزی سے دوسرے فریق کو جو مالی نقصان پہنچے اس کا ازالہ اور حق کی ادائیگی لازم ہے۔",
+        "en": "Compensating the harmed party for financial losses resulting from breach of covenant is obligatory.",
+        "ar": "يجب جبر الضرر المالي الناتج عن نقض العهد ورد الحقوق لأصحابها.",
+        "hi": "समझौता तोड़ने से दूसरे पक्ष को हुए आर्थिक नुकसान की भरपाई करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "تمام مکاتبِ فکر کا اجماع ہے کہ عہد و پیمان کی پاسداری میں مسلم اور غیر مسلم کی کوئی تفریق نہیں؛ ہر جائز عہد اور امان کو پورا کرنا اسلامی اخلاق اور شریعت کا بنیادی اصول ہے۔",
+        "en": "All Islamic schools of jurisprudence agree unanimously that honoring lawful treaties, visas, and contracts is equally binding whether the counterparty is Muslim or non-Muslim.",
+        "ar": "أجمع الفقهاء على وجوب الوفاء بالعهود والعقود المشروعة مع المسلم وغير المسلم على حد سواء.",
+        "hi": "सभी फ़िक़ही मतों में सर्वसम्मति है कि वैध समझौतों और वचनों का पालन मुस्लिम और ग़ैर-मुस्लिम दोनों के साथ समान रूप से अनिवार्य है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 16:91", "url": "https://quran.com/16/91"},
+        {"title": "Quran 8:58", "url": "https://quran.com/8/58"},
+        {"title": "Sahih al-Bukhari 3187", "url": "https://sunnah.com/bukhari:3187"},
+        {"title": "Sahih Muslim 1735", "url": "https://sunnah.com/muslim:1735"}
+      ],
+      "relatedSinIds": ["breaking_promises", "persecuting_peaceful_minorities", "breach_of_trust_khiyanah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "embezzling_public_funds_ghulul",
+      "arabicName": "الغلول واختلاس المال العام",
+      "urduName": "سرکاری اور عوامی خزانے میں خورد برد (غلول)",
+      "englishName": "Embezzling Public Funds & Charity Assets (Ghulul)",
+      "hindiName": "सार्वजनिक धन और खजाने का ग़बन (ग़ुलूल)",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "public_funds",
+      "subcategoryLabel": {
+        "ur": "بیت المال اور عوامی فنڈز کی امانت",
+        "en": "Integrity of Public & Charity Funds",
+        "ar": "حرمة المال العام وأموال الأوقاف",
+        "hi": "सार्वजनिक और दान कोष की अमानत"
+      },
+      "definition": {
+        "ur": "سرکاری خزانے، عوامی ٹیکس، فلاحی اداروں، مسجد و مدرسہ کے چندے یا مشترکہ فنڈز میں سے کوئی رقم یا سامان خفیہ طور پر ہڑپ کر لینا۔",
+        "en": "Secretly misappropriating or embezzling money, gifts, or assets from the public treasury, tax funds, charities, mosques, or shared trusts.",
+        "ar": "اختلاس أو إخفاء شيء من المال العام أو بيت المال أو أموال الصدقات والأوقاف والمؤسسات المشتركة بغير حق.",
+        "hi": "सरकारी खजाने, टैक्स, धर्मार्थ संस्थाओं, मस्जिद या साझा कोष से गुप्त रूप से धन या संपत्ति का ग़बन करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (آل عمران 3:161) میں غلول (مشترکہ و سرکاری مال میں خیانت) کے بارے میں ہولناک منظر بیان ہوا کہ خیانت کرنے والا قیامت کے دن وہی چوری شدہ چیز اپنے کندھوں پر اٹھا کر لائے گا۔ صحیح بخاری (3073) میں اس شخص کا واقعہ ہے جو بظاہر نیک عمل میں شریک تھا مگر ایک معمولی چادر عوامی مال سے چرا لی تھی، جس پر نبی ﷺ نے آگ کی سخت وعید بیان فرمائی؛ اور صحیح مسلم (1831) میں سرکاری افسر کو ملنے والے تحائف کو بھی غلول قرار دیا گیا۔",
+        "en": "Surah Al-Imran (3:161) declares that whoever commits ghulul (embezzlement of shared/public wealth) will bring what he embezzled upon his shoulders on the Day of Resurrection. Sahih al-Bukhari (3073) illustrates the gravity of stealing even a single cloak from public funds, and Sahih Muslim (1831) strictly forbids public officials from pocketing 'gifts' given because of their office.",
+        "ar": "قال الله في سورة آل عمران (3:161): ومن يغلل يأت بما غل يوم القيامة. وبين صحيح البخاري (3073) خطورة أخذ ولو شملة واحدة من المال العام، وعدّ صحيح مسلم (1831) هدايا العمال والموظفين بسبب وظائفهم من الغلول المحرم.",
+        "hi": "सूरह आल-इमरान (3:161) के अनुसार सार्वजनिक माल में ग़बन करने वाला क़यामत के दिन वही चीज़ उठाकर लाएगा। सहीह बुख़ारी (3073) में एक साधारण चादर के ग़बन पर भी कड़ी चेतावनी है और सहीह मुस्लिम (1831) में अधिकारियों को पद के कारण मिलने वाले उपहारों को भी ग़ुलूल बताया गया है।"
+      },
+      "examples": {
+        "ur": [
+          "سرکاری ترقیاتی منصوبوں میں کک بیکس (کمیشن) لینا یا جعلی بل پاس کرانا",
+          "مسجد، یتیم خانے یا فلاحی ٹرسٹ کے چندے کو ذاتی استعمال میں لانا",
+          "سرکاری افسر کا اپنے عہدے کی وجہ سے کمپنیوں یا سائلین سے قیمتی 'تحائف' قبول کرنا"
+        ],
+        "en": [
+          "Taking kickbacks or approving inflated invoices on public infrastructure projects",
+          "Diverting mosque, orphanage, or charity donations for personal use",
+          "Public officials accepting valuable 'gifts' from contractors or applicants due to their position"
+        ],
+        "ar": [
+          "أخذ العمولات غير المشروعة أو تضخيم الفواتير في المشاريع الحكومية",
+          "التصرف الشخصي في تبرعات المساجد والأيتام والجمعيات الخيرية",
+          "قبول الموظف العام هدايا من المراجعين أو المقاولين بسبب منصبه"
+        ],
+        "hi": [
+          "सरकारी परियोजनाओं में कमीशन लेना या जाली बिल पास कराना",
+          "मस्जिद, अनाथालय या दान कोष का पैसा निजी उपयोग में लाना",
+          "सरकारी अधिकारी द्वारा पद के कारण ठेकेदारों या आवेदकों से महंगे उपहार लेना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "عوامی مال میں پوری قوم کے غریب، یتیم اور مستحق شہریوں کا حق ہوتا ہے؛ اس میں خیانت لاکھوں لوگوں سے بیک وقت چوری کے مترادف ہے۔",
+        "en": "Public and charitable funds belong collectively to the entire community, including orphans and the poor; embezzling them wrongs thousands simultaneously.",
+        "ar": "المال العام تتعلق به حقوق عموم الأمة وفقرائها، فالغلول فيه اعتداء على حقوق الملايين.",
+        "hi": "सार्वजनिक धन पर पूरे समाज और ग़रीबों का अधिकार होता है; इसका ग़बन एक साथ अनगिनत लोगों के साथ अन्याय है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "آل عمران (3:161) اور صحیحین (بخاری 3073، مسلم 1831) کی شدید وعیدوں کی بنا پر غلول بالاجماع سنگین ترین کبائر میں ہے۔",
+        "en": "Unanimously among the gravest major sins based on Surah Al-Imran (3:161), Sahih al-Bukhari (3073), and Sahih Muslim (1831).",
+        "ar": "من أخطر الكبائر بالإجماع بنص آل عمران (3:161) والصحيحين (البخاري 3073، مسلم 1831).",
+        "hi": "सूरह आल-इमरान (3:161) और सहीह बुख़ारी (3073) व मुस्लिम (1831) के कारण यह अत्यंत गंभीर कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 3,
+          "startAyah": 161,
+          "endAyah": 161,
+          "contextNote": {
+            "ur": "عوامی و مشترکہ مال میں خیانت کرنے والا قیامت کے دن وہی مال اٹھائے ہوئے پیش ہوگا۔",
+            "en": "Warns that whoever embezzles shared/public wealth will carry it forth on the Day of Resurrection.",
+            "ar": "التحذير الشديد من الغلول وأن صاحبه يأتي بما غل يوم القيامة.",
+            "hi": "सार्वजनिक माल में ग़बन करने वाला क़यामत के दिन वही माल लेकर हाज़िर होगा।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_3073", "muslim_1831"],
+      "worldlyConsequences": {
+        "ur": "ملک کی معاشی تباہی، فلاحی نظام کا زوال، حرام کمائی کی بے برکتی اور قانونی سزا۔",
+        "en": "National impoverishment, collapse of public services, legal prosecution, and loss of barakah.",
+        "ar": "تدمير الاقتصاد الوطني وانهيار الخدمات والملاحقة القضائية وذهاب البركة.",
+        "hi": "आर्थिक पतन, सार्वजनिक सेवाओं की बर्बादी, कानूनी दंड और बरकत का समाप्त होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن خیانت شدہ مال کا بوجھ اٹھانے کی رسوائی اور جہنم کی آگ کی سخت وعید۔",
+        "en": "Public disgrace of bearing the embezzled assets on Judgment Day and stern warning of Hellfire (Bukhari 3073).",
+        "ar": "حمل المال المغلول يوم القيامة والوعيد الشديد بالنار كما في صحيح البخاري (3073).",
+        "hi": "क़यामत के दिन ग़बन किए गए माल का बोझ उठाने का अपमान और जहन्नम की कड़ी चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "اسکول، ہسپتال، سڑکیں اور غریبوں کی امداد تباہ ہو جاتی ہے اور معاشرہ غربت میں ڈوب جاتا ہے۔",
+        "en": "Deprives communities of hospitals, schools, safe roads, and relief for the needy.",
+        "ar": "يحرم المجتمع من المستشفيات والمدارس والطرق وإغاثة الفقراء.",
+        "hi": "अस्पताल, स्कूल, सड़कें और ग़रीबों की सहायता प्रभावित होती है और समाज गरीबी में धंसता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "سرکاری و فلاحی حسابات کا شفاف آڈٹ اور رسیدوں کا پابند نظام قائم کریں",
+          "عہدے کے باعث ملنے والے ہر تحفے اور کمیشن کو سختی سے مسترد کریں",
+          "سرکاری گاڑی، ایندھن یا اسٹیشنری کو ذاتی کاموں میں استعمال نہ کریں"
+        ],
+        "en": [
+          "Maintain transparent audits and receipts for all public and charitable funds",
+          "Refuse all gifts, hospitality, or commissions offered due to your public or organizational role",
+          "Never use office vehicles, fuel, or supplies for unauthorized personal errands"
+        ],
+        "ar": [
+          "اعتماد الشفافية والتدقيق المالي الموثق في كل الأموال العامة والخيرية",
+          "رفض هدايا العمال والعمولات المرتبطة بالوظيفة رفضاً قاطعاً",
+          "عدم استخدام مركبات أو أدوات العمل في الأغراض الشخصية"
+        ],
+        "hi": [
+          "सार्वजनिक और दान कोष का पारदर्शी ऑडिट व रसीद व्यवस्था रखें",
+          "पद के कारण मिलने वाले हर उपहार या कमीशन को सख़्ती से अस्वीकार करें",
+          "सरकारी या कार्यालयी वाहन, ईंधन और सामग्री का निजी उपयोग न करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے سچی توبہ کریں اور فوراً ہر قسم کی خورد برد بند کریں",
+          "تمام غبن شدہ رقم سرکاری خزانے، متعلقہ ادارے یا مسجد/فلاحی فنڈ میں مکمل واپس جمع کرائیں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and immediately halt all misappropriation",
+          "Return every cent embezzled back to the public treasury, charity, or institution"
+        ],
+        "ar": [
+          "التوبة النصوح والكف الفوري عن أي اختلاس",
+          "إعادة كامل المبالغ المختلسة إلى الخزينة العامة أو الجهة الخيرية المتضررة"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा करें और हर प्रकार का ग़बन तुरंत बंद करें",
+          "ग़बन की गई पूरी राशि सरकारी खजाने या संबंधित संस्था में वापस जमा कराएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "عوامی مال کی واپسی سرکاری خزانے یا متاثرہ ادارے میں کرنی لازم ہے؛ اگر براہِ راست جمع کرانا ممکن نہ ہو تو معتبر فقہی مشورے سے عوامی فلاح و رفاہ (جیسے ہسپتال، پانی، غرباء) میں خرچ کر کے براءتِ ذمہ کی جائے۔",
+        "en": "Returning embezzled public funds to the treasury or affected charity is mandatory; if direct return is legally impossible without severe harm, scholars advise channeling the full amount into genuine public welfare (clean water, clinics, poor relief) without expecting personal charity reward.",
+        "ar": "يجب رد المال العام إلى بيت المال أو الجهة المختصة، وإذا تعذر ذلك تماماً فيُصرف في المصالح العامة بنية التخلص لا التصدق.",
+        "hi": "ग़बन किया गया सार्वजनिक धन राजकोष या संस्था को लौटाना अनिवार्य है; यदि प्रत्यक्ष वापसी असंभव हो तो विद्वानों की सलाह से बिना व्यक्तिगत सवाब की नियत के जन-कल्याण कार्यों में पूरी राशि लगाई जाए।"
+      },
+      "scholarlyNotes": {
+        "ur": "صحیح مسلم (1831) میں نبی ﷺ کا جملہ نہایت بلیغ معیار فراہم کرتا ہے: 'اگر یہ شخص اپنے ماں باپ کے گھر بیٹھا ہوتا تو دیکھتا کہ اسے کوئی تحفہ دیتا ہے یا نہیں!' یہی معیار ہر سرکاری اور دفتری تحفے کو جانچنے کی کسوٹی ہے۔",
+        "en": "The prophetic test in Sahih Muslim (1831)—'Had he sat in his parents' home, would these gifts have been brought to him?'—remains the timeless gold standard for identifying unlawful conflict-of-interest gifts.",
+        "ar": "وضع حديث مسلم (1831) معياراً دقيقاً لهدايا الوظيفة: أفلا قعد في بيت أبيه وأمه فينظر أيُهدى إليه أم لا.",
+        "hi": "सहीह मुस्लिम (1831) की कसौटी—'यदि वह अपने माता-पिता के घर बैठा होता तो क्या उसे यह उपहार मिलता?'—आज भी पद से जुड़े अनुचित उपहारों को परखने का सटीक मानदंड है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 3:161", "url": "https://quran.com/3/161"},
+        {"title": "Sahih al-Bukhari 3073", "url": "https://sunnah.com/bukhari:3073"},
+        {"title": "Sahih Muslim 1831", "url": "https://sunnah.com/muslim:1831"}
+      ],
+      "relatedSinIds": ["abuse_of_authority_governance", "bribery_rishwah", "breach_of_trust_khiyanah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "withholding_true_testimony",
+      "arabicName": "كتمان الشهادة الحق عند الحاجة إليها",
+      "urduName": "سچی گواہی چھپانا (کتمانِ شہادت)",
+      "englishName": "Concealing True Testimony When Needed",
+      "hindiName": "ज़रूरत के समय सच्ची गवाही छिपाना",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "justice_system",
+      "subcategoryLabel": {
+        "ur": "گواہی اور حق کی نصرت",
+        "en": "Duty of Truthful Testimony",
+        "ar": "أداء الشهادة وإقامة العدل",
+        "hi": "सच्ची गवाही का कर्तव्य"
+      },
+      "definition": {
+        "ur": "کسی معاملے، حق، قرض، جرم یا ظلم کی چشم دید حقیقت جاننے کے باوجود جب عدل کے قیام اور مظلوم کے حق کے لیے گواہی طلب کی جائے تو ذاتی آسانی، خوف یا تعلق کی وجہ سے گواہی چھپا لینا۔",
+        "en": "Refusing to give truthful testimony about a right, contract, crime, or injustice when summoned and needed to establish justice, out of convenience, bias, or self-interest.",
+        "ar": "الامتناع عن أداء شهادة الحق عند الطلب والحاجة إليها لإثبات حق أو دفع ظلم، بدافع المحاباة أو الكسل أو المصلحة.",
+        "hi": "किसी सत्य, अधिकार, अनुबंध या अन्याय की जानकारी होने के बावजूद न्याय के लिए बुलाए जाने पर स्वार्थ, आलस्य या पक्षपात से गवाही न देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:283) میں نہایت بلیغ اور سخت انداز میں فرمایا گیا: 'اور گواہی نہ چھپاؤ، اور جو شخص گواہی چھپائے گا تو بلاشبہ اس کا دل گناہگار ہے۔' جھوٹی گواہی جس طرح ظلم کا ہتھیار ہے، اسی طرح ضرورت کے وقت سچی گواہی دبا لینا بھی مظلوم کو اس کے حق سے محروم کر دیتا ہے۔",
+        "en": "Surah Al-Baqarah (2:283) commands clearly: 'And do not conceal testimony, for whoever conceals it—his heart is indeed sinful.' Just as false testimony enables injustice, withholding truthful testimony when vital deprives the innocent of their rightful protection.",
+        "ar": "قال تعالى في سورة البقرة (2:283): ولا تكتموا الشهادة ومن يكتمها فإنه آثم قلبه. فكما تحرم شهادة الزور، يحرم كتمان شهادة الحق حين يتوقف عليها إنصاف المظلوم.",
+        "hi": "सूरह अल-बक़रा (2:283) में स्पष्ट आदेश है: 'और गवाही न छिपाओ, जो उसे छिपाएगा उसका दिल गुनाहगार है।' जैसे झूठी गवाही अन्याय है, वैसे ही ज़रूरत पर सच्ची गवाही छिपाना भी पीड़ित को न्याय से वंचित करता है।"
+      },
+      "examples": {
+        "ur": [
+          "لین دین یا قرض کے گواہ ہونے کے باوجود عدالت میں سچ بتانے سے انکار کر دینا",
+          "حادثہ، تشدد یا جرم اپنی آنکھوں سے دیکھ کر بھی بے گناہ کو بچانے کے لیے گواہی نہ دینا",
+          "وراثت یا ملازمت کے تنازعے میں حقیقت جانتے ہوئے رشتہ دار کے خوف سے خاموش رہنا"
+        ],
+        "en": [
+          "Refusing to testify regarding a loan or financial agreement you witnessed",
+          "Staying silent after witnessing an accident or crime when your testimony would exonerate an innocent person",
+          "Concealing the truth in an inheritance or workplace dispute to avoid awkwardness with relatives"
+        ],
+        "ar": [
+          "الامتناع عن الشهادة في دين أو عقد كان شاهداً عليه عند النزاع",
+          "السكوت عن تبرئة بريء مع العلم التام بحقيقة الواقعة",
+          "كتمان الحق في نزاع ميراث أو عمل مجاملة للأقارب"
+        ],
+        "hi": [
+          "क़र्ज़ या समझौते का गवाह होने के बावजूद विवाद में सच बताने से मुकर जाना",
+          "दुर्घटना या अपराध देखने के बाद भी निर्दोष को बचाने के लिए गवाही न देना",
+          "विरासत या नौकरी के विवाद में रिश्तेदारों के दबाव में सच छिपाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "گواہی چھپانا انصاف کا راستہ بند کرتا ہے، حق دار کا حق ضائع کرتا ہے اور دل میں گناہ اور بزدلی پیدا کرتا ہے۔",
+        "en": "Concealing testimony obstructs justice, forfeits rightful claims, and stains the heart with sin.",
+        "ar": "يعطّل إقامة العدل ويضيع حقوق المظلومين ويورث القلب الإثم.",
+        "hi": "गवाही छिपाना न्याय का मार्ग रोकता है, पीड़ित के अधिकार नष्ट करता है और दिल को गुनाहगार बनाता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ البقرہ (2:283) میں 'اس کا دل گناہگار ہے' کی صریح وعید کی بنا پر جب حق کا ضیاع یا بے گناہ کا نقصان متعین ہو تو گواہی چھپانا کبیرہ گناہ شمار کیا جاتا ہے۔",
+        "en": "Classified as a major sin by scholars based on Surah Al-Baqarah (2:283) when a person's right or innocence depends upon that testimony.",
+        "ar": "عدّه العلماء من الكبائر بنص سورة البقرة (2:283) إذا تعيّنت الشهادة وتوقف عليها حفظ حق أو دفع ظلم.",
+        "hi": "सूरह अल-बक़रा (2:283) के स्पष्ट कथन के अनुसार जब किसी का अधिकार या निर्दोषता उस गवाही पर निर्भर हो, तो उसे छिपाना कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 283,
+          "endAyah": 283,
+          "contextNote": {
+            "ur": "گواہی نہ چھپانے کا صریح حکم اور چھپانے والے کے دل کو گناہگار قرار دینا۔",
+            "en": "Explicit prohibition against concealing testimony, declaring the concealer's heart sinful.",
+            "ar": "النهي الصريح عن كتمان الشهادة والحكم بإثم قلب كاتمها.",
+            "hi": "गवाही न छिपाने का स्पष्ट आदेश और छिपाने वाले के दिल को गुनाहगार बताना।"
+          }
+        }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "بے گناہ کو سزا یا مالی نقصان، ضمیر کا بوجھ، اور معاشرے میں ظلم کا بول بالا۔",
+        "en": "Wrongful loss or conviction of an innocent person, lasting regret, and emboldened injustice.",
+        "ar": "ضياع حق البريء، وتأنيب الضمير، وتجرؤ الظالمين.",
+        "hi": "निर्दोष को नुकसान या सज़ा, आत्मग्लानि और समाज में अन्याय को बढ़ावा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ البقرہ (2:283) میں دل کے گناہگار ہونے کی وعید اور اللہ کے علمِ کامل کے سامنے بازپرس۔",
+        "en": "Warned in Surah 2:283 that Allah knows all deeds and records the concealer's heart as sinful.",
+        "ar": "إثم القلب المنصوص في الآية والمساءلة أمام الله العليم بما يعملون.",
+        "hi": "आयत (2:283) में दिल के गुनाहगार होने की चेतावनी और अल्लाह के सामने जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "عدالتی نظام کمزور پڑتا ہے اور لوگ حق کے لیے کھڑے ہونے کا حوصلہ کھو دیتے ہیں۔",
+        "en": "Weakens courts and spreads civic apathy toward justice.",
+        "ar": "إضعاف القضاء وانتشار السلبية والتخاذل عن نصرة الحق.",
+        "hi": "न्याय प्रणाली कमजोर होती है और लोगों में सत्य के लिए खड़े होने का साहस घटता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "مالی اور قانونی معاملات کے گواہ بنیں تو نکات تحریری طور پر محفوظ رکھیں",
+          "جب عدل کے لیے بلایا جائے تو دیانتداری اور بے خوفی سے صرف وہی بیان کریں جو یقینی علم میں ہو",
+          "اگر جان یا خاندان کو سنگین خطرہ ہو تو قانونی گواہ تحفظ (Witness Protection) یا مجاز عدالتی طریقہ استعمال کریں"
+        ],
+        "en": [
+          "Keep accurate written notes whenever you serve as a witness to a contract",
+          "Answer lawful summonses honestly, stating only what you know with certainty",
+          "Use lawful witness-protection or confidential judicial procedures if facing genuine danger"
+        ],
+        "ar": [
+          "توثيق تفاصيل العقود التي يُستشهد عليها كتابياً",
+          "إجابة دعوة القضاء بالصدق التام والاقتصار على ما يُعلم يقيناً",
+          "الاستفادة من وسائل الحماية القانونية للشهود عند وجود خطر حقيقي"
+        ],
+        "hi": [
+          "किसी अनुबंध के गवाह बनें तो मुख्य बातें लिखित रूप में सुरक्षित रखें",
+          "न्यायालय द्वारा बुलाए जाने पर केवल वही सत्य कहें जो निश्चित रूप से ज्ञात हो",
+          "यदि वास्तविक ख़तरा हो तो कानूनी गवाह सुरक्षा प्रक्रिया का उपयोग करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "گواہی چھپانے پر اللہ سے سچی توبہ کریں",
+          "اگر اب بھی معاملہ کھلا ہو یا اپیل/اصلاح ممکن ہو تو فوراً سچی گواہی دے کر مظلوم کا حق بحال کرائیں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for withholding truth",
+          "Step forward immediately with truthful testimony if the case or remedy is still open, and apologize to the harmed party"
+        ],
+        "ar": [
+          "التوبة الصادقة من كتمان الشهادة",
+          "المبادرة بأداء شهادة الحق ما دام التدارك ممكناً والاعتذار للمتضرر"
+        ],
+        "hi": [
+          "गवाही छिपाने पर अल्लाह से सच्ची तौबा करें",
+          "यदि मामला अभी भी खुला हो या सुधार संभव हो तो तुरंत सच्ची गवाही देकर पीड़ित को न्याय दिलाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "حق کی گواہی ادا کر کے مظلوم کا نقصان دور کرانا لازم ہے؛ اگر وقت گزر چکا ہو تو سچی توبہ اور متاثرہ شخص کی دلجوئی و معذرت کی جائے۔",
+        "en": "Giving the truthful testimony to restore the lost right is mandatory whenever still possible; otherwise repent sincerely and seek the wronged party's pardon.",
+        "ar": "يلزم أداء الشهادة لرد الحق متى أمكن، وإلا فالتوبة الصادقة والاعتذار للمتضرر.",
+        "hi": "जब तक संभव हो सच्ची गवाही देकर अधिकार बहाल कराना अनिवार्य है; अन्यथा सच्ची तौबा और पीड़ित से क्षमा प्रार्थना करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء کی تفصیل کے مطابق گواہی دینا فرضِ کفایہ ہے، لیکن اگر آپ واحد گواہ ہوں یا آپ کے بغیر حق ضائع ہو رہا ہو تو فرضِ عین بن جاتا ہے اور چھپانا حرام ہے۔ البتہ جس گواہ کو اپنی جان یا مال پر ناقابلِ برداشت حقیقی خطرہ ہو (2:282 کے اصول 'وَلَا يُضَارَّ كَاتِبٌ وَلَا شَهِيدٌ' کے تحت) تو شریعت اسے نقصان سے بچانے کا حق دیتی ہے۔",
+        "en": "Jurists explain that testifying is a communal duty (fard kifayah), becoming an individual obligation (fard ayn) when no other witness suffices to protect a right. However, Quran 2:282 also protects witnesses from harm ('neither scribe nor witness should be harmed'), recognizing real safety threats.",
+        "ar": "أداء الشهادة فرض كفاية، ويتعين فرض عين إذا لم يوجد غيره وتوقف الحق عليه. ويراعي الشرع حماية الشاهد بنص الآية (2:282): ولا يضار كاتب ولا شهيد.",
+        "hi": "फ़ुक़हा के अनुसार गवाही देना फ़र्ज़-ए-किफ़ाया है, और यदि आपके बिना हक़ डूब रहा हो तो फ़र्ज़-ए-ऐन बन जाता है। साथ ही क़ुरआन (2:282) गवाह को नुकसान से बचाने का सिद्धांत भी देता है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 2:283", "url": "https://quran.com/2/283"}
+      ],
+      "relatedSinIds": ["false_testimony", "concealing_religious_knowledge", "unjust_judging_bias"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": false,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "persecuting_peaceful_minorities",
+      "arabicName": "ظلم المعاهدين والأقليات المسالمة",
+      "urduName": "پرامن غیر مسلم شہریوں اور اقلیتوں پر ظلم کرنا",
+      "englishName": "Persecuting Peaceful Non-Muslim Citizens & Minorities",
+      "hindiName": "शांतिपूर्ण ग़ैर-मुस्लिम नागरिकों और अल्पसंख्यकों पर अत्याचार",
+      "categoryId": "oppression_crimes",
+      "subcategoryId": "human_dignity",
+      "subcategoryLabel": {
+        "ur": "انسانی وقار اور اقلیتوں کے حقوق",
+        "en": "Human Dignity & Minority Rights",
+        "ar": "حقوق المعاهدين وحفظ كرامة الإنسان",
+        "hi": "मानव गरिमा और अल्पसंख्यकों के अधिकार"
+      },
+      "definition": {
+        "ur": "ایسے غیر مسلم شہریوں، معاہدوں یا اقلیتوں کی جان، مال، عزت، عبادت گاہ یا روزگار پر ناحق ظلم و زیادتی کرنا جو امن و معاہدے کے ساتھ رہ رہے ہوں۔",
+        "en": "Harming, oppressing, or violating the life, property, honor, livelihood, or places of worship of peaceful non-Muslim citizens or residents living under covenant.",
+        "ar": "الاعتداء بالقتل أو الظلم أو الأذى في المال أو العرض أو المعابد على غير المسلمين المسالمين والمعاهدين.",
+        "hi": "शांति और समझौते के साथ रहने वाले ग़ैर-मुस्लिम नागरिकों या अल्पसंख्यकों की जान, माल, सम्मान, पूजा स्थल या रोज़गार पर अन्याय करना।"
+      },
+      "explanation": {
+        "ur": "سورۃ الممتحنہ (60:8) میں اللہ نے پرامن غیر مسلموں کے ساتھ حسنِ سلوک اور انصاف کرنے کی واضح تعلیم دی، اور سورۃ المائدہ (5:8) میں ہر حال میں عدل کا حکم دیا۔ صحیح بخاری (3166) میں رسول اللہ ﷺ کی سخت ترین وعید موجود ہے: 'جس نے کسی معاہد (پرامن غیر مسلم شہری) کو ناحق قتل کیا وہ جنت کی خوشبو بھی نہ سونگھ سکے گا، حالانکہ اس کی خوشبو چالیس سال کی مسافت سے آتی ہے۔'",
+        "en": "Surah Al-Mumtahanah (60:8) explicitly encourages kindness and justice toward peaceful people of other faiths, and Surah Al-Ma'idah (5:8) mandates unwavering fairness. In Sahih al-Bukhari (3166), the Prophet ﷺ issued a stark warning: 'Whoever kills a person granted a covenant of peace (mu'ahad) will not smell the fragrance of Paradise, though its fragrance can be smelled from a distance of forty years.'",
+        "ar": "أقر القرآن (الممتحنة 60:8) البر والقسط مع المسالمين من غير المسلمين، وجاء في صحيح البخاري (3166): من قتل معاهداً لم يرح رائحة الجنة، وإن ريحها توجد من مسيرة أربعين عاماً.",
+        "hi": "सूरह अल-मुम्तहना (60:8) में शांतिपूर्ण ग़ैर-मुस्लिमों के साथ भलाई और न्याय का आदेश है। सहीह बुख़ारी (3166) में नबी ﷺ ने कड़ी चेतावनी दी कि जो किसी शांतिपूर्ण समझौते वाले नागरिक (मुआहद) की हत्या करेगा वह जन्नत की खुशबू भी नहीं पा सकेगा।"
+      },
+      "examples": {
+        "ur": [
+          "اقلیتی شہریوں یا ان کی بستیوں اور عبادت گاہوں پر حملہ یا ہراساں کرنا",
+          "مذہبی تعصب کی بنیاد پر ان کا جائز کاروبار، اجرت یا تحفظ پامال کرنا",
+          "جھوٹے الزامات لگا کر ہجوم کو ان کے خلاف اشتعال دلانا"
+        ],
+        "en": [
+          "Attacking, vandalizing, or harassing minority neighborhoods or houses of worship",
+          "Denying peaceful minority workers fair wages, dignity, or legal protection out of prejudice",
+          "Inciting mob violence against minorities through false accusations"
+        ],
+        "ar": [
+          "الاعتداء على أحياء أو دور عبادة الأقليات المسالمة أو مضايقتهم",
+          "هضم حقوقهم في العمل والأجر والحماية القانونية بدافع التعصب",
+          "التحريض وتلفيق التهم ضدهم لإثارة العنف"
+        ],
+        "hi": [
+          "अल्पसंख्यकों की बस्तियों या पूजा स्थलों पर हमला करना या उन्हें प्रताड़ित करना",
+          "धार्मिक पूर्वाग्रह के कारण उनके रोज़गार, वेतन या सुरक्षा के अधिकारों का हनन करना",
+          "झूठे आरोप लगाकर उनके विरुद्ध भीड़ को भड़काना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ عہد کی خلاف ورزی، انسانی حرمت کی پامالی، اللہ کے حکمِ عدل کی نافرمانی اور اسلام کی پرامن تعلیمات کو بدنام کرنے کا عظیم جرم ہے۔",
+        "en": "It violates covenants, assaults sacred human dignity, disobeys Allah's command to be just, and severely harms the reputation of Islam.",
+        "ar": "خيانة للعهد، وعدوان على حرمة النفس الإنسانية، ومخالفة صريحة لعدل الإسلام.",
+        "hi": "यह समझौते का उल्लंघन, मानव गरिमा का अपमान और इस्लाम के न्याय के सिद्धांतों के विरुद्ध गंभीर अपराध है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (60:8، 5:8) اور صحیح بخاری (3166) میں جنت کی خوشبو سے محرومی کی سخت ترین وعید کے باعث یہ سنگین ترین کبائر میں ہے۔",
+        "en": "Unanimously among the gravest major sins based on Surah 60:8, 5:8, and the severe warning in Sahih al-Bukhari (3166).",
+        "ar": "من أعظم الكبائر بالإجماع بنص القرآن (60:8، 5:8) ووعيد صحيح البخاري (3166).",
+        "hi": "क़ुरआन (60:8, 5:8) और सहीह बुख़ारी (3166) की कड़ी चेतावनी के अनुसार यह अत्यंत गंभीर कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 60,
+          "startAyah": 8,
+          "endAyah": 8,
+          "contextNote": {
+            "ur": "پرامن غیر مسلموں کے ساتھ بھلائی اور انصاف کرنے کی حوصلہ افزائی؛ اللہ انصاف کرنے والوں کو پسند کرتا ہے۔",
+            "en": "Affirms kindness and justice toward those who do not fight you over religion or expel you; Allah loves the just.",
+            "ar": "تقرير البر والقسط مع غير المسلمين المسالمين وأن الله يحب المقسطين.",
+            "hi": "शांतिपूर्ण ग़ैर-मुस्लिमों के साथ भलाई और न्याय का समर्थन; अल्लाह न्याय करने वालों को पसंद करता है।"
+          }
+        },
+        {
+          "surahNumber": 5,
+          "startAyah": 8,
+          "endAyah": 8,
+          "contextNote": {
+            "ur": "ہر حال اور ہر قوم کے ساتھ عدل قائم رکھنے کا عالمگیر قرآنی حکم۔",
+            "en": "Universal command to uphold justice fairly toward every group without prejudice.",
+            "ar": "الأمر العام بالعدل مع جميع الناس دون تحيز.",
+            "hi": "सभी लोगों के साथ बिना किसी पक्षपात के न्याय करने का सार्वभौमिक आदेश।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_3166"],
+      "worldlyConsequences": {
+        "ur": "قانونی سزائیں، معاشرے میں بدامنی، انسانی المیے اور پوری امت کی عالمی بدنامی۔",
+        "en": "Criminal penalties, societal breakdown, human tragedy, and international dishonor.",
+        "ar": "العقوبات القانونية وفتنة المجتمع والإساءة لصورة الإسلام عالمياً.",
+        "hi": "कानूनी दंड, सामाजिक अशांति, मानवीय त्रासदी और वैश्विक बदनामी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیح بخاری (3166) کے مطابق پرامن معاہد کو ناحق قتل کرنے والا جنت کی خوشبو سے محروم رہے گا، اور ہر ظلم کا قیامت میں سخت حساب ہوگا۔",
+        "en": "Sahih al-Bukhari (3166) warns that killing a peaceful person under covenant bars one from even the fragrance of Paradise.",
+        "ar": "الحرمان من رائحة الجنة لمن قتل معاهداً كما في صحيح البخاري (3166)، والمساءلة الشديدة عن كل ظلم.",
+        "hi": "सहीह बुख़ारी (3166) के अनुसार शांतिपूर्ण नागरिक की हत्या करने वाला जन्नत की खुशबू से वंचित रहेगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "شہری ہم آہنگی تباہ ہوتی ہے، اقلیتی خاندان خوف میں مبتلا ہوتے ہیں اور ملک میں امن ختم ہو جاتا ہے۔",
+        "en": "Shatters civic harmony, terrorizes innocent families, and undermines peace across the nation.",
+        "ar": "يدمر التعايش السلمي ويبث الخوف في الأسر الآمنة ويزعزع أمن البلاد.",
+        "hi": "सामाजिक सद्भाव नष्ट होता है, निर्दोष परिवार भय में जीते हैं और देश की शांति भंग होती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "پڑوس، کاروبار اور ملازمت میں اقلیتی شہریوں کے ساتھ انصاف، احترام اور حسنِ سلوک رکھیں",
+          "افواہوں اور ہجوم کے تشدد کی سختی سے مخالفت کریں اور قانون نافذ کرنے والے اداروں کو مطلع کریں",
+          "بچوں کو انسانی وقار، انصاف اور پرامن بقائے باہمی کی اسلامی تعلیم دیں"
+        ],
+        "en": [
+          "Treat minority neighbors, colleagues, and customers with full dignity, fairness, and kindness",
+          "Firmly reject rumors and mob violence, and alert lawful authorities to protect vulnerable people",
+          "Teach children Islam's universal principles of justice and human dignity"
+        ],
+        "ar": [
+          "معاملة الجيران والزملاء من الأقليات بالعدل والاحترام والإحسان",
+          "رفض الشائعات والعنف وإبلاغ السلطات لحماية الآمنين",
+          "تربية الأبناء على مبادئ الإسلام في العدل والكرامة الإنسانية"
+        ],
+        "hi": [
+          "पड़ोस, कार्यस्थल और व्यापार में अल्पसंख्यक नागरिकों के साथ न्याय, सम्मान और सद्भाव रखें",
+          "अफ़वाहों और भीड़ की हिंसा का विरोध करें तथा सुरक्षा के लिए पुलिस को सूचित करें",
+          "बच्चों को इस्लाम के मानव गरिमा और शांतिपूर्ण सह-अस्तित्व के सिद्धांत सिखाएं"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے سچی توبہ کریں اور ہر قسم کے تعصب و زیادتی کو ترک کریں",
+          "متاثرہ شخص یا خاندان سے معافی مانگیں اور ان کے مالی و اخلاقی نقصان کی پوری تلافی کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and renounce all prejudice and aggression",
+          "Apologize to the wronged person or family and make full financial and moral restitution"
+        ],
+        "ar": [
+          "التوبة النصوح وترك كل صور التعصب والأذى",
+          "الاعتذار للمتضررين وتعويض خسائرهم المادية والمعنوية بالكامل"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा करें और हर तरह के पूर्वाग्रह व अन्याय को छोड़ दें",
+          "पीड़ित व्यक्ति या परिवार से क्षमा मांगें और उनके आर्थिक व नैतिक नुकसान की पूरी भरपाई करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "پرامن غیر مسلم کا حقِ جان، مال اور عزت بالکل اسی طرح محترم ہے؛ لہٰذا نقصان کی پوری ادائیگی اور متاثرہ فرد سے معافی لازم ہے۔",
+        "en": "The life, property, and dignity of peaceful non-Muslims carry full inviolability; full restitution and seeking their forgiveness are obligatory.",
+        "ar": "حقوق المعاهدين في النفس والمال والعرض مصونة شرعاً، فيجب رد المظالم وتعويض الأضرار بالكامل.",
+        "hi": "शांतिपूर्ण ग़ैर-मुस्लिमों के जान, माल और सम्मान के अधिकार पूर्णतः सुरक्षित हैं; अतः पूरी भरपाई और क्षमा मांगना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "آج کے دور میں آئینی شہریت اور قانونی ویزہ/رہائش اسلامی فقہ کے مطابق معتبر عہدِ امان کا درجہ رکھتے ہیں۔ کسی بھی شہری پر ہجوم کا حملہ یا خود ساختہ سزا شریعت میں قطعاً حرام اور سنگین جرم ہے۔",
+        "en": "Contemporary Islamic jurists affirm that constitutional citizenship and legal visas constitute binding covenants of peace (aman). Mob vigilantism against any citizen is strictly prohibited and criminal under both Islamic ethics and law.",
+        "ar": "يؤكد الفقهاء المعاصرون أن المواطنة الدستورية وتأشيرات الإقامة عقود أمان ملزمة شرعاً، والاعتداء على أي مواطن أو أخذ القانون باليد محرم قطعاً.",
+        "hi": "समकालीन इस्लामी विद्वान स्पष्ट करते हैं कि संवैधानिक नागरिकता और वैध वीज़ा शरई रूप से बाध्यकारी सुरक्षा समझौते हैं; किसी भी नागरिक के विरुद्ध भीड़ की हिंसा सख़्त हराम है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 60:8", "url": "https://quran.com/60/8"},
+        {"title": "Quran 5:8", "url": "https://quran.com/5/8"},
+        {"title": "Sahih al-Bukhari 3166", "url": "https://sunnah.com/bukhari:3166"}
+      ],
+      "relatedSinIds": ["betraying_treaties_covenants", "general_oppression_zulm", "unlawful_killing"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    }
+  ]
+}

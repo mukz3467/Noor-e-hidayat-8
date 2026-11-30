@@ -1,0 +1,1928 @@
+{
+  "version": 1,
+  "categoryId": "worship_sins",
+  "entries": [
+    {
+      "id": "neglecting_hajj_when_able",
+      "arabicName": "ترك الحج مع الاستطاعة",
+      "urduName": "استطاعت کے باوجود حج نہ کرنا",
+      "englishName": "Neglecting Obligatory Hajj Despite Ability",
+      "hindiName": "क्षमता के बावजूद फ़र्ज़ हज न करना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "pillars_worship",
+      "subcategoryLabel": {
+        "ur": "ارکانِ اسلام کی کوتاہی",
+        "en": "Neglect of Pillars of Islam",
+        "ar": "التقصير في أركان الإسلام",
+        "hi": "इस्लाम के स्तंभों में कोताही"
+      },
+      "definition": {
+        "ur": "مالی، جسمانی اور سفری استطاعت میسر ہونے کے باوجود فرض حج کو دانستہ ترک کرنا یا بلاعذر موت تک مؤخر کرتے رہنا۔",
+        "en": "Deliberately abandoning or indefinitely postponing the obligatory pilgrimage of Hajj despite possessing financial, physical, and safe travel capability.",
+        "ar": "الامتناع عن أداء فريضة الحج أو تأخيره عمداً حتى الموت مع توافر الاستطاعة المالية والبدنية وأمن الطريق.",
+        "hi": "आर्थिक, शारीरिक और सुरक्षित यात्रा की क्षमता होने के बावजूद फ़र्ज़ हज को जानबूझकर छोड़ना या टालते रहना।"
+      },
+      "explanation": {
+        "ur": "حج اسلام کے پانچ بنیادی ارکان میں سے ایک ہے جو صاحبِ استطاعت مسلمان پر زندگی میں ایک بار فرض ہے۔ اگر کوئی شخص ضروری اخراجات، صحت اور محفوظ راستے کی سہولت کے باوجود فرضیت کو نظرانداز کر کے حج نہ کرے تو یہ ایک سنگین کبیرہ گناہ ہے، جبکہ فرضیت کا انکار کرنا عقیدے کے لیے مہلک ہے۔",
+        "en": "Hajj is one of the five pillars of Islam, obligatory once in a lifetime upon every able Muslim. Neglecting it despite having surplus funds, health, and safe passage is a grave major sin, whereas denying its obligation altogether contradicts an established pillar of faith.",
+        "ar": "الحج أحد أركان الإسلام الخمسة، وهو فرض على المستطيع مرة في العمر. وتركه مع تحقق الاستطاعة المالية والبدنية وأمن الطريق كبيرة عظيمة، أما جحود وجوبه فأشد خطراً في العقيدة.",
+        "hi": "हज इस्लाम के पांच स्तंभों में से एक है, जो सक्षम मुसलमान पर जीवन में एक बार फ़र्ज़ है। पर्याप्त धन, स्वास्थ्य और सुरक्षित मार्ग होने के बावजूद इसे छोड़ना गंभीर कबीरा गुनाह है।"
+      },
+      "examples": {
+        "ur": [
+          "وسائل وافر ہونے کے باوجود ہر سال دنیاوی سفر اور تفریح کو حج پر ترجیح دینا",
+          "بڑھاپے یا بیماری کے انتظار میں بلا عذر حج ٹالتے رہنا",
+          "فرض حج کی ادائیگی کے بجائے غیر ضروری آسائشوں پر مال خرچ کر دینا"
+        ],
+        "en": [
+          "Repeatedly prioritizing luxury vacations over obligatory Hajj despite ample wealth",
+          "Indefinitely delaying Hajj until old age or frailty without valid excuse",
+          "Spending surplus wealth on non-essential luxuries while ignoring the duty of Hajj"
+        ],
+        "ar": [
+          "تقديم الأسفار الترفيهية كل عام على أداء فريضة الحج مع وفرة المال",
+          "التسويف في الحج بلا عذر حتى العجز أو الكبر",
+          "إنفاق فائض المال في الكماليات وإهمال فريضة الحج"
+        ],
+        "hi": [
+          "पर्याप्त धन होने पर भी हर साल मनोरंजन की यात्राओं को हज पर प्राथमिकता देना",
+          "बिना किसी वैध कारण के बुढ़ापे तक हज टालते रहना",
+          "अनावश्यक विलासिता पर धन खर्च करके फ़र्ज़ हज की अनदेखी करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "حج اللہ کی بندگی، توحید اور امت کے اتحاد کا عظیم رکن ہے؛ استطاعت کے باوجود اسے چھوڑنا اللہ کے صریح فرض سے اعراض ہے۔",
+        "en": "Hajj is a core pillar of servitude, monotheism, and unity; abandoning it when able constitutes turning away from an explicit obligation of Allah.",
+        "ar": "الحج ركن عظيم للعبودية والتوحيد؛ وتركه مع الاستطاعة إعراض عن فريضة صريحة من الله.",
+        "hi": "हज अल्लाह की इबादत और तौहीद का महान स्तंभ है; क्षमता के बावजूद इसे छोड़ना स्पष्ट आदेश की अवहेलना है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (آل عمران 3:97) میں استطاعت کے باوجود اعراض پر سخت تنبیہ اور صحیح مسلم (1337) میں فرضیت کا صریح بیان آیا ہے۔",
+        "en": "Surah Al-Imran (3:97) issues a stern warning against turning away when able, and Sahih Muslim (1337) affirms its lifelong obligation.",
+        "ar": "ورد الوعيد الشديد في سورة آل عمران (3:97)، وثبتت الفرضية في صحيح مسلم (1337).",
+        "hi": "सूरह आल-इमरान (3:97) में क्षमता के बावजूद मुँह मोड़ने पर कड़ी चेतावनी है और सहीह मुस्लिम (1337) में इसकी फ़र्ज़ियत साबित है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 3,
+          "startAyah": 97,
+          "endAyah": 97,
+          "contextNote": {
+            "ur": "صاحبِ استطاعت پر بیت اللہ کا حج فرض ہے اور اعراض کرنے والے کے لیے سخت تنبیہ ہے۔",
+            "en": "Establishes the obligation of Hajj for those who can find a way, with a severe warning for those who refuse.",
+            "ar": "إيجاب حج البيت على من استطاع إليه سبيلاً والتحذير من الإعراض.",
+            "hi": "सक्षम लोगों पर काबा का हज फ़र्ज़ होने और इनकार करने पर चेतावनी का बयान।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_1337"],
+      "worldlyConsequences": {
+        "ur": "روحانی محرومی، قلبی بے چینی اور مال میں برکت کی کمی؛ عمر گزرنے کے بعد صحت یا وسائل ختم ہونے پر شدید حسرت۔",
+        "en": "Spiritual deprivation, regret if health or wealth is later lost, and missing a foundational milestone of faith.",
+        "ar": "الحرمان الروحي والندم الشديد عند زوال الصحة أو المال قبل الأداء.",
+        "hi": "आध्यात्मिक वंचना और स्वास्थ्य या धन समाप्त होने पर गहरा पश्चाताप।"
+      },
+      "afterlifeWarnings": {
+        "ur": "آل عمران (3:97) میں سخت وعید آئی ہے اور فرض رکن کے ترک پر آخرت میں سخت بازپرس ہوگی۔",
+        "en": "Surah 3:97 warns sternly against rejecting this duty, and neglecting an obligatory pillar carries grave accountability in the Hereafter.",
+        "ar": "التحذير الشديد في الآية (3:97) والمساءلة العسيرة يوم القيامة على ترك ركن مفروض.",
+        "hi": "आयत (3:97) में कड़ी चेतावनी है और फ़र्ज़ स्तंभ छोड़ने पर आख़िरत में सख़्त जवाबदेही होगी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "فرد میں تقویٰ کی کمزوری اور اہلِ خانہ کے لیے دینی فرائض کے سلسلے میں سستی کا غلط نمونہ۔",
+        "en": "Weakens personal devotion and sets a negligent example for family members regarding core Islamic obligations.",
+        "ar": "ضعف التقوى الفردية وتقديم قدوة سلبية للأسرة في التهاون بالفرائض.",
+        "hi": "व्यक्तिगत तक़वा कमजोर होता है और परिवार के लिए धार्मिक कर्तव्यों में लापरवाही का उदाहरण बनता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "استطاعت حاصل ہوتے ہی حج کے لیے نیت اور عملی منصوبہ بندی کریں",
+          "حج کے اخراجات الگ محفوظ کریں اور غیر ضروری اخراجات سے بچیں",
+          "مناسکِ حج کا صحیح علم پہلے سے حاصل کریں"
+        ],
+        "en": [
+          "Plan and register for Hajj as soon as financial and legal capability is attained",
+          "Set aside dedicated savings before spending on luxuries",
+          "Learn the authentic rites and rules of Hajj in advance"
+        ],
+        "ar": [
+          "المبادرة بالتخطيط للحج فور تحقق الاستطاعة",
+          "ادخار نفقة الحج قبل الكماليات",
+          "تعلم مناسك الحج وأحكامه مسبقاً"
+        ],
+        "hi": [
+          "क्षमता प्राप्त होते ही हज की योजना और पंजीकरण करें",
+          "विलासिता से पहले हज के खर्च के लिए बचत अलग रखें",
+          "हज के सही तरीक़े और नियम पहले से सीखें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "سابقہ کوتاہی اور تاخیر پر اللہ سے سچی توبہ کریں",
+          "جلد از جلد اگلے ممکنہ موقع پر حج ادا کرنے کا پختہ عزم اور عملی اقدام کریں",
+          "اگر مستقل عجز لاحق ہو چکا ہو تو فقہی احکام کے مطابق حجِ بدل کا انتظام کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for past negligence and delay",
+          "Take immediate practical steps to perform Hajj at the earliest opportunity",
+          "If permanently incapacitated despite wealth, arrange proxy Hajj (Hajj al-Badal) per scholarly guidance"
+        ],
+        "ar": [
+          "التوبة النصوح من التفريط والتسويف",
+          "المبادرة العملية لأداء الحج في أقرب موسم ممكن",
+          "الإنابة في الحج عند العجز البدني الدائم مع القدرة المالية وفق الفقه"
+        ],
+        "hi": [
+          "पिछली लापरवाही और देरी पर अल्लाह से सच्ची तौबा करें",
+          "अगले संभव अवसर पर हज करने के लिए तुरंत व्यावहारिक कदम उठाएं",
+          "स्थायी शारीरिक अक्षमता की स्थिति में शरई मार्गदर्शन के अनुसार हज-ए-बदल की व्यवस्था करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کا حق ہے؛ اس کی تلافی استطاعت کے باوجود فورًا حج کی ادائیگی، یا دائمی عجز و وفات کی صورت میں مالِ ترکہ سے حجِ بدل کی وصیت و انتظام سے ہوتی ہے۔",
+        "en": "This is a right of Allah; it is remedied by performing Hajj promptly, or through Hajj al-Badal if permanently unable due to chronic illness or old age.",
+        "ar": "هو حق لله يُتدارك بالمبادرة لأدائه، أو بحج البدل عند العجز الدائم أو الوصية به من التركة.",
+        "hi": "यह अल्लाह का हक़ है; इसकी भरपाई तुरंत हज अदा करके या स्थायी अक्षमता की स्थिति में हज-ए-बदल से होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء میں اس بات پر اختلاف ہے کہ استطاعت کے بعد حج فوراً (علی الفور) واجب ہے یا زندگی میں وسعت کے ساتھ (علی التراخی)؛ جمہور (حنفی، مالکی، حنبلی) کے نزدیک استطاعت کے بعد بلاعذر تاخیر گناہ ہے، جبکہ شافعیہ تاخیر کو جائز مگر وفات سے قبل ادائیگی کو لازم قرار دیتے ہیں۔ احتیاط اور تقویٰ فورًا ادا کرنے میں ہے۔",
+        "en": "Scholars differ on whether Hajj is immediately obligatory once able (Hanafi, Maliki, Hanbali majority) or flexible over one's lifetime (Shafi'i), though all agree dying without performing it while able is a major sin. Performing it promptly is the safest course.",
+        "ar": "اختلف الفقهاء هل الحج على الفور (الجمهور) أم على التراخي (الشافعية)، واتفقوا على تأثيم من مات تاركاً له مع الاستطاعة، والمبادرة أحوط وأبرأ للذمة.",
+        "hi": "फ़ुक़हा में मतभेद है कि क्षमता के बाद हज तुरंत फ़र्ज़ है (जमहूर) या जीवन भर में कभी भी (शाफ़ई), लेकिन सभी सहमत हैं कि सक्षम होते हुए बिना हज किए मरना कबीरा गुनाह है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 3:97", "url": "https://quran.com/3/97"},
+        {"title": "Sahih Muslim 1337", "url": "https://sunnah.com/muslim:1337"}
+      ],
+      "relatedSinIds": ["abandoning_salah", "refusing_zakat", "breaking_ramadan_fast"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "missing_jumuah_without_excuse",
+      "arabicName": "ترك صلاة الجمعة بغير عذر",
+      "urduName": "بلا عذر شرعی نمازِ جمعہ ترک کرنا",
+      "englishName": "Missing Friday Prayer (Jumu'ah) Without Excuse",
+      "hindiName": "बिना शरई कारण के जुमा की नमाज़ छोड़ना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "salah_obligations",
+      "subcategoryLabel": {
+        "ur": "نماز کے فرائض",
+        "en": "Prayer Obligations",
+        "ar": "فرائض الصلاة",
+        "hi": "नमाज़ के फ़र्ज़"
+      },
+      "definition": {
+        "ur": "ایسے بالغ، مقیم اور تندرست مسلمان مرد کا بلا عذرِ شرعی جمعہ کی نماز اور خطبہ ترک کر دینا جس پر جمعہ فرض ہے۔",
+        "en": "Deliberately missing the obligatory Friday congregational prayer (Jumu'ah) without a valid Islamic excuse by an accountable resident Muslim man.",
+        "ar": "التخلف عن صلاة الجمعة بغير عذر شرعي ممن تجب عليه من الرجال البالغين المقيمين القادرين.",
+        "hi": "बालिग़, मुक़ीम और स्वस्थ मुसलमान पुरुष द्वारा बिना किसी वैध शरई कारण के फ़र्ज़ जुमा की नमाज़ छोड़ देना।"
+      },
+      "explanation": {
+        "ur": "نمازِ جمعہ کی فرضیت قرآنِ مجید سے ثابت ہے اور اذان کے بعد خرید و فروخت چھوڑ کر ذکرِ الٰہی کی طرف دوڑنے کا حکم دیا گیا ہے۔ جو شخص سستی اور غفلت سے جمعہ چھوڑتا رہے، حدیث میں اس کے دل پر مہر لگ جانے کی سخت وعید بیان کی گئی ہے۔",
+        "en": "Friday prayer is explicitly commanded in the Quran, requiring believers to pause trade and hasten to the remembrance of Allah upon the call. Persistently neglecting Jumu'ah out of carelessness carries the prophetic warning of having one's heart sealed with heedlessness.",
+        "ar": "صلاة الجمعة فريضة ثابتة بالقرآن، أُمر فيها بترك البيع والسعي إلى ذكر الله عند النداء، وجاء الوعيد الشديد بالطبع على قلوب المتهاونين بها.",
+        "hi": "जुमा की नमाज़ क़ुरआन से फ़र्ज़ है और अज़ान के बाद व्यापार छोड़कर अल्लाह के ज़िक्र की ओर जाने का आदेश है। आलस्य से इसे छोड़ने पर दिल पर मुहर लग जाने की कड़ी चेतावनी दी गई है।"
+      },
+      "examples": {
+        "ur": [
+          "دکان یا کاروبار کھلا رکھ کر جمعہ کی اذان کے بعد بھی تجارت جاری رکھنا",
+          "سستی، نیند یا تفریح کی وجہ سے مسجد نہ جانا",
+          "لگاتار جمعے چھوڑنے کا عادی بن جانا"
+        ],
+        "en": [
+          "Continuing commercial transactions after the Jumu'ah call to prayer",
+          "Skipping Friday congregation due to sleep, laziness, or entertainment",
+          "Making a habit of missing consecutive Friday prayers without valid excuse"
+        ],
+        "ar": [
+          "الاستمرار في البيع والشراء بعد النداء لصلاة الجمعة",
+          "ترك الجمعة بسبب النوم أو الكسل أو الترفيه",
+          "الاعتياد على التخلف عن الجمعات المتتالية بلا عذر"
+        ],
+        "hi": [
+          "जुमा की अज़ान के बाद भी दुकान या व्यापार जारी रखना",
+          "नींद, आलस्य या मनोरंजन के कारण मस्जिद न जाना",
+          "लगातार जुमा की नमाज़ छोड़ने की आदत डालना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "جمعہ ہفتہ وار دینی بیداری، اجتماعی ذکر اور امت کی شیرازہ بندی کا فرض ہے؛ اسے چھوڑنا دل میں غفلت پیدا کرتا ہے۔",
+        "en": "Jumu'ah is an obligatory weekly spiritual renewal and communal bond; neglecting it breeds spiritual hardness and heedlessness.",
+        "ar": "الجمعة فريضة أسبوعية لإحياء الإيمان ووحدة المسلمين، وتركها يورث قسوة القلب والغفلة.",
+        "hi": "जुमा साप्ताहिक आध्यात्मिक जागरण और सामुदायिक एकता का फ़र्ज़ है; इसे छोड़ना दिल में ग़फ़लत पैदा करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ الجمعہ (62:9) میں صریح فرضیت اور صحیح مسلم (865) میں دل پر مہر لگنے کی سخت وعید کی بنا پر یہ کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin due to the explicit command in Surah Al-Jumu'ah (62:9) and the warning of sealed hearts in Sahih Muslim (865).",
+        "ar": "من الكبائر لورود الأمر الصريح في سورة الجمعة (62:9) ووعيد الختم على القلوب في صحيح مسلم (865).",
+        "hi": "सूरह अल-जुमुआ (62:9) के स्पष्ट आदेश और सहीह मुस्लिम (865) में दिल पर मुहर लगने की चेतावनी के कारण यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 62,
+          "startAyah": 9,
+          "endAyah": 9,
+          "contextNote": {
+            "ur": "جمعہ کی اذان کے وقت خرید و فروخت چھوڑ کر اللہ کے ذکر کی طرف جانے کا فرض حکم۔",
+            "en": "Commands believers to leave trade and hasten to Allah's remembrance when called to Friday prayer.",
+            "ar": "الأمر بترك البيع والسعي إلى ذكر الله عند النداء للجمعة.",
+            "hi": "जुमा की अज़ान पर व्यापार छोड़कर अल्लाह के ज़िक्र की ओर चलने का आदेश।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_865"],
+      "worldlyConsequences": {
+        "ur": "دل کی سختی، عبادت سے بے رغبتی، اور جمعہ کی برکات و روحانی سکون سے محرومی۔",
+        "en": "Hardness of heart, growing apathy toward worship, and loss of the weekly spiritual renewal of Jumu'ah.",
+        "ar": "قسوة القلب والغفلة والحرمان من بركة يوم الجمعة.",
+        "hi": "दिल की कठोरता, इबादत के प्रति उदासीनता और जुमा की बरकत से वंचना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیح مسلم (865) کے مطابق جمعے چھوڑنے والوں کے دلوں پر اللہ مہر لگا دے گا اور وہ غافلین میں شمار ہوں گے۔",
+        "en": "Sahih Muslim (865) warns that Allah will seal the hearts of those who abandon Friday prayers and they will be counted among the heedless.",
+        "ar": "جاء في صحيح مسلم (865) الوعيد بختم الله على قلوب تاركي الجمعات وكتابتهم من الغافلين.",
+        "hi": "सहीह मुस्लिम (865) में चेतावनी है कि अल्लाह जुमा छोड़ने वालों के दिलों पर मुहर लगा देगा और वे ग़ाफ़िलों में गिने जाएंगे।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مسجد اور معاشرے سے ربط ٹوٹ جاتا ہے اور دینی نصیحت و اصلاح کا ہفتہ وار ذریعہ چھوٹ جاتا ہے۔",
+        "en": "Severs connection with the mosque and community, depriving the individual of weekly moral reminders.",
+        "ar": "انقطاع الصلة بالمسجد والجماعة وفوات الموعظة الأسبوعية.",
+        "hi": "मस्जिद और समाज से जुड़ाव टूट जाता है और साप्ताहिक धार्मिक उपदेश छूट जाता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "جمعہ کے دن کام کے اوقات اور میٹنگز کو نماز کے وقت سے پہلے یا بعد طے کریں",
+          "غسل، پاکیزگی اور وقت سے پہلے مسجد جانے کی عادت بنائیں",
+          "اذانِ جمعہ کے بعد کاروبار فوراً روک دیں"
+        ],
+        "en": [
+          "Schedule work hours and meetings around Friday prayer well in advance",
+          "Make a habit of bathing and arriving early to listen to the khutbah",
+          "Pause all buying and selling immediately upon the call to prayer"
+        ],
+        "ar": [
+          "ترتيب مواعيد العمل بما لا يتعارض مع وقت الجمعة",
+          "التبكير إلى المسجد بعد الاغتسال والتطيب",
+          "إيقاف المعاملات التجارية فور النداء"
+        ],
+        "hi": [
+          "शुक्रवार को काम और मीटिंग का समय नमाज़ के अनुसार पहले से तय करें",
+          "ग़ुस्ल करके समय से पहले मस्जिद पहुंचने की आदत बनाएं",
+          "अज़ान होते ही व्यापार तुरंत रोक दें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے سچی توبہ کریں اور ندامت کے ساتھ استغفار کریں",
+          "جس جمعہ کی نماز چھوٹ گئی ہو اس کے بدلے ظہر کی چار رکعت فرض ادا کریں",
+          "آئندہ ہر جمعہ بروقت باجماعت ادا کرنے کا پختہ عہد کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for missing the obligation",
+          "Perform the four rak'ahs of Dhuhr prayer if Jumu'ah was missed",
+          "Firmly resolve to attend every future Friday congregation on time"
+        ],
+        "ar": [
+          "التوبة الصادقة والاستغفار من التفريط",
+          "أداء صلاة الظهر أربع ركعات عوضاً عما فات",
+          "العزم الصادق على المحافظة على الجمعة مستقبلاً"
+        ],
+        "hi": [
+          "फ़र्ज़ छोड़ने पर अल्लाह से सच्ची तौबा करें",
+          "जुमा छूटने की स्थिति में ज़ुहर की चार रकात नमाज़ अदा करें",
+          "भविष्य में हर जुमा समय पर पढ़ने का पक्का संकल्प लें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "جمعہ چھوٹ جانے پر اس کا بدل ظہر کی فرض نماز پڑھنا لازم ہے اور گزشتہ کوتاہی پر سچی توبہ کرنا ضروری ہے۔",
+        "en": "When Jumu'ah is missed, praying Dhuhr is obligatory as its substitute along with sincere repentance; Jumu'ah itself cannot be made up individually.",
+        "ar": "من فاتته الجمعة لزمه صلاة الظهر مع التوبة النصوح، ولا تُقضى الجمعة جمعة.",
+        "hi": "जुमा छूटने पर ज़ुहर की नमाज़ पढ़ना अनिवार्य है और पिछली लापरवाही पर सच्ची तौबा करनी चाहिए।"
+      },
+      "scholarlyNotes": {
+        "ur": "مسافر، شدید بیمار، عورتوں اور نابالغ بچوں پر جمعہ فرض نہیں بلکہ وہ ظہر ادا کریں گے۔ واضح رہے کہ فرض چھوڑنا اور نماز باطل ہونا دو الگ فقہی پہلو ہیں؛ یہاں مقصود بلا عذر فرضیت کی ادائیگی ترک کرنا ہے۔",
+        "en": "Travelers, the severely ill, women, and minors are excused from the obligation of Jumu'ah and pray Dhuhr instead. Scholars distinguish between missing an obligation (which incurs sin) and invalidating an act performed.",
+        "ar": "لا تجب الجمعة على المسافر والمريض والمرأة والصبي، ويصلونها ظهراً. ويميز الفقهاء بين إثم ترك الواجب وبين بطلان العبادة المؤداة.",
+        "hi": "यात्री, गंभीर रूप से बीमार, महिलाओं और नाबालिग़ बच्चों पर जुमा फ़र्ज़ नहीं है; वे ज़ुहर अदा करते हैं।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 62:9", "url": "https://quran.com/62/9"},
+        {"title": "Sahih Muslim 865", "url": "https://sunnah.com/muslim:865"}
+      ],
+      "relatedSinIds": ["abandoning_salah", "delaying_salah_without_missing", "rushing_salah_no_tumaninah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "rushing_salah_no_tumaninah",
+      "arabicName": "عدم الطمأنينة في الصلاة والنقر فيها",
+      "urduName": "نماز میں اطمینان (طمانینت) نہ رکھنا اور جلدی جلدی پڑھنا",
+      "englishName": "Rushing Prayer Without Tranquility (Tuma'ninah)",
+      "hindiName": "नमाज़ में इत्मीनान न रखना और जल्दबाज़ी करना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "salah_validity",
+      "subcategoryLabel": {
+        "ur": "نماز کے ارکان اور خشوع",
+        "en": "Pillars & Tranquility in Prayer",
+        "ar": "أركان الصلاة والخشوع",
+        "hi": "नमाज़ के अरकान और ख़ुशू"
+      },
+      "definition": {
+        "ur": "نماز کے رکوع، قومہ، سجدے اور جلسے میں اطمینان و ٹھہراؤ کے بغیر کوّے کی ٹھونگ کی طرح تیزی سے ارکان ادا کرنا۔",
+        "en": "Performing the postures of prayer (bowing, standing upright, prostration, and sitting) hurriedly without settling calmly in each posture.",
+        "ar": "أداء أركان الصلاة من ركوع واعتدال وسجود وجلوس بسرعة مفرطة دون استقرار الأعضاء وطمأنينتها.",
+        "hi": "नमाज़ के रुकू, क़ौमा, सजदा और जलसा में बिना ठहराव और शांति के बेहद तेज़ी से अरकान अदा करना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (757) اور صحیح مسلم (397) میں مشہور حدیثِ 'مسیء الصلوٰۃ' موجود ہے جس میں نبی ﷺ نے جلدی جلدی نماز پڑھنے والے صحابی کو تین بار فرمایا: 'واپس جا کر نماز پڑھو کیونکہ تم نے نماز نہیں پڑھی' اور انہیں ہر رکن میں اطمینان (طمانینت) کی تعلیم دی۔ یہ محض اخلاقی کمی نہیں بلکہ نماز کی صحت و قبولیت کا بنیادی مسئلہ ہے۔",
+        "en": "In the famous hadith of the man who prayed poorly (Sahih al-Bukhari 757, Sahih Muslim 397), the Prophet (peace be upon him) told him three times, 'Go back and pray, for you have not prayed,' and taught him to reach full stillness (tuma'ninah) in bowing, rising, prostrating, and sitting. Lack of tranquility invalidates prayer according to the majority of scholars.",
+        "ar": "في حديث المسيء صلاته المتفق عليه (البخاري 757، مسلم 397) قال النبي ﷺ لمن أسرع في صلاته: ارجع فصل فإنك لم تصل، وأمره بالطمأنينة في كل ركن. فترك الطمأنينة يبطل الصلاة عند جمهور العلماء.",
+        "hi": "सहीह बुख़ारी (757) और सहीह मुस्लिम (397) की प्रसिद्ध हदीस में नबी ﷺ ने जल्दबाज़ी में नमाज़ पढ़ने वाले से तीन बार फ़रमाया कि दोबारा नमाज़ पढ़ो क्योंकि तुमने नमाज़ नहीं पढ़ी, और हर रुकन में ठहराव (तुमानीनह) सिखाया।"
+      },
+      "examples": {
+        "ur": [
+          "رکوع سے اٹھتے وقت کمر سیدھی ہونے سے پہلے ہی سجدے میں گر جانا",
+          "دو سجدوں کے درمیان ٹھہرے بغیر فوراً دوسرا سجدہ کر لینا",
+          "قراءت اور تسبیحات اتنی تیزی سے پڑھنا کہ حروف واضح نہ ہوں"
+        ],
+        "en": [
+          "Dropping into prostration before standing fully upright from bowing",
+          "Not pausing calmly while sitting between the two prostrations",
+          "Reciting verses and dhikr so fast that letters and meanings blur"
+        ],
+        "ar": [
+          "الهوي إلى السجود قبل استواء الظهر بعد الركوع",
+          "عدم الجلوس مطمئناً بين السجدتين",
+          "العجلة في القراءة والتسبيح حتى تختلط الحروف"
+        ],
+        "hi": [
+          "रुकू से उठकर पीठ सीधी होने से पहले ही सजदे में चले जाना",
+          "दो सजदों के बीच शांत बैठे बिना तुरंत दूसरा सजदा कर लेना",
+          "क़िराअत और तस्बीह इतनी तेज़ी से पढ़ना कि अक्षर स्पष्ट न रहें"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "نماز اللہ کے حضور حاضری اور مناجات ہے؛ بے اطمینانی اس کے بنیادی رکن کو ضائع کر کے نماز کو باطل کر سکتی ہے۔",
+        "en": "Prayer is standing in intimate communion before Allah; rushing without stillness violates a core pillar and can render the prayer invalid.",
+        "ar": "الصلاة مناجاة لله ووقوف بين يديه، وترك الطمأنينة يخل بركن أساسي قد يبطل الصلاة.",
+        "hi": "नमाज़ अल्लाह के सामने हाज़िरी है; बिना ठहराव के जल्दबाज़ी करने से नमाज़ का मूल स्तंभ भंग हो जाता है और नमाज़ बातिल हो सकती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیحین (بخاری 757، مسلم 397) میں ایسی نماز کو 'نہ پڑھنے' کے برابر قرار دیا گیا، اور جان بوجھ کر فرض نماز فاسد کرنا کبیرہ گناہ ہے۔",
+        "en": "Both Sahih al-Bukhari (757) and Sahih Muslim (397) declare a prayer lacking tranquility invalid, and intentionally invalidating obligatory prayer is a grave sin.",
+        "ar": "نفى النبي ﷺ صحة الصلاة بدون طمأنينة في الصحيحين (البخاري 757، مسلم 397)، وإفساد الفريضة عمداً إثم عظيم.",
+        "hi": "सहीह बुख़ारी (757) और सहीह मुस्लिम (397) में बिना ठहराव वाली नमाज़ को अमान्य बताया गया है, और जानबूझकर फ़र्ज़ नमाज़ ख़राब करना बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 23,
+          "startAyah": 1,
+          "endAyah": 2,
+          "contextNote": {
+            "ur": "فلاح پانے والے مومنوں کی پہلی صفت نماز میں خشوع و خضوع اختیار کرنا ہے۔",
+            "en": "Identifies humility and focus (khushu') in prayer as the foremost trait of successful believers.",
+            "ar": "بيان أن أول صفات المؤمنين المفلحين الخشوع في الصلاة.",
+            "hi": "सफल मोमिनों की पहली पहचान नमाज़ में ख़ुशू और एकाग्रता बताई गई है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_757", "muslim_397"],
+      "worldlyConsequences": {
+        "ur": "نماز کی مٹھاس، سکونِ قلب اور برائیوں سے بچاؤ کے روحانی اثر سے محرومی۔",
+        "en": "Deprivation of the sweetness of prayer, inner serenity, and prayer's protective power against sin.",
+        "ar": "الحرمان من لذة الصلاة وسكينة القلب وأثرها في النهي عن الفحشاء.",
+        "hi": "नमाज़ की मिठास, मानसिक शांति और बुराइयों से बचाव के प्रभाव से वंचना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بے اطمینانی سے پڑھی گئی نماز قبولیت اور صحت سے محروم ہو کر قیامت کے دن نقصان کا باعث بن سکتی ہے۔",
+        "en": "Prayers invalidated by lack of tranquility risk rejection on the Day of Judgment when prayer is the first deed assessed.",
+        "ar": "قد تُرد الصلاة التي تفتقر للطمأنينة فتكون سبباً للخسارة يوم الحساب.",
+        "hi": "बिना ठहराव पढ़ी गई नमाज़ अमान्य होकर क़यामत के दिन नुकसान का कारण बन सकती है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بچوں اور دیکھنے والوں میں نماز کو محض رسمی ورزش سمجھنے کا غلط تاثر پیدا ہوتا ہے۔",
+        "en": "Gives children and onlookers the mistaken impression that prayer is merely a rushed physical routine.",
+        "ar": "إعطاء صورة خاطئة للأبناء والناظرين بأن الصلاة مجرد حركات سريعة.",
+        "hi": "बच्चों और देखने वालों में यह गलत छवि बनती है कि नमाज़ केवल एक औपचारिक कसरत है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہر رکن میں کم از کم ایک بار اطمینان سے تسبیح کہنے کی مقدار ٹھہریں",
+          "نماز کے اذکار اور سورتوں کے معانی سیکھیں تاکہ دل حاضر رہے",
+          "ہر نماز کو اپنی آخری نماز تصور کر کے ادا کریں"
+        ],
+        "en": [
+          "Pause steadily in every posture at least long enough for limbs to settle and say dhikr calmly",
+          "Learn the meanings of Surah Al-Fatihah and prayer adhkar to maintain focus",
+          "Approach each prayer as though it were your farewell prayer"
+        ],
+        "ar": [
+          "الاستقرار التام في كل ركن بمقدار تسبيحة مطمئنة على الأقل",
+          "فهم معاني الفاتحة والأذكار لاستحضار القلب",
+          "استحضار أن الصلاة قد تكون صلاة مودع"
+        ],
+        "hi": [
+          "हर रुकन में कम से कम एक बार शांत होकर तस्बीह कहने जितना ठहरें",
+          "सूरह फ़ातिहा और नमाज़ के अज़कार का अर्थ सीखें",
+          "हर नमाज़ को अपनी अंतिम नमाज़ समझकर पढ़ें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "گزشتہ بے اطمینانی پر اللہ سے معافی مانگیں",
+          "موجودہ نماز کا وقت باقی ہو تو اسے اطمینان سے دوبارہ ادا کریں",
+          "آئندہ ہر رکوع، قومہ، سجدہ اور جلسہ سکون سے ادا کرنے کی مشق کریں"
+        ],
+        "en": [
+          "Seek Allah's forgiveness for past rushed prayers",
+          "Repeat any current prayer performed without tranquility while its time remains",
+          "Practice deliberate stillness in every bowing, rising, prostration, and sitting going forward"
+        ],
+        "ar": [
+          "الاستغفار من التقصير السابق في أداء الصلاة",
+          "إعادة الصلاة الحاضرة إذا أُديت بلا طمأنينة",
+          "التدرب على التمهل والاستقرار في كل ركن"
+        ],
+        "hi": [
+          "पिछली जल्दबाज़ी के लिए अल्लाह से क्षमा मांगें",
+          "यदि वर्तमान नमाज़ का समय शेष है तो उसे इत्मीनान से दोबारा पढ़ें",
+          "आगे से हर रुकू, क़ौमा, सजदा और जलसा शांति से करने का अभ्यास करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "جمہور فقہاء کے نزدیک طمانینت نماز کا فرض رکن ہے، لہٰذا اس کے بغیر پڑھی گئی نماز کا اعادہ ضروری ہے؛ حنفیہ کے نزدیک یہ واجب ہے اور عمداً ترک پر نماز واجب الاعادہ اور گناہ ہے۔",
+        "en": "According to the Shafi'i, Maliki, and Hanbali majority, tranquility (tuma'ninah) is a pillar whose omission invalidates the prayer; in the Hanafi school it is wajib and intentionally omitting it is sinful and requires repeating the prayer.",
+        "ar": "الطمأنينة ركن تبطل الصلاة بتركه عند الجمهور، وواجبة تأثم بتركها وتجب إعادة الصلاة عند الحنفية.",
+        "hi": "जमहूर (शाफ़ई, मालिकी, हंबली) के अनुसार ठहराव (तुमानीनह) फ़र्ज़ है जिसके बिना नमाज़ बातिल है; हनफ़ी मत में यह वाजिब है और जानबूझकर छोड़ने पर नमाज़ दोहराना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اس مسئلے میں 'نماز باطل ہونا' (طمانینت کا ترک) اور 'خشوع کی کمی' (دھیان بٹ جانا) میں فرق ہے: دل میں غیر اختیاری خیالات آنا نماز باطل نہیں کرتا، مگر اعضا کا سکون و ٹھہراؤ نہ ہونا نماز کی صحت پر براہِ راست اثر انداز ہوتا ہے۔",
+        "en": "Scholars distinguish between physical stillness (tuma'ninah), which affects legal validity, and involuntary wandering thoughts, which reduce reward without invalidating the prayer.",
+        "ar": "يفرق العلماء بين الطمأنينة الظاهرة التي تتوقف عليها صحة الصلاة، وبين خواطر النفس غير الاختيارية التي تنقص الأجر ولا تبطل الصلاة.",
+        "hi": "विद्वान शारीरिक ठहराव (तुमानीनह), जो नमाज़ की वैधता से जुड़ा है, और अनैच्छिक विचारों, जो सवाब कम करते हैं पर नमाज़ बातिल नहीं करते, में अंतर करते हैं।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 23:1-2", "url": "https://quran.com/23/1-2"},
+        {"title": "Sahih al-Bukhari 757", "url": "https://sunnah.com/bukhari:757"},
+        {"title": "Sahih Muslim 397", "url": "https://sunnah.com/muslim:397"}
+      ],
+      "relatedSinIds": ["abandoning_salah", "praying_without_wudu", "preceding_imam_in_prayer"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "neglecting_purity_urine",
+      "arabicName": "عدم الاستنزاه من البول",
+      "urduName": "پیشاب کے چھینٹوں سے نہ بچنا اور طہارت میں غفلت",
+      "englishName": "Neglecting Purity from Urine",
+      "hindiName": "पेशाब के छींटों से न बचना और पाकी में लापरवाही",
+      "categoryId": "worship_sins",
+      "subcategoryId": "purity_taharah",
+      "subcategoryLabel": {
+        "ur": "طہارت اور پاکیزگی",
+        "en": "Ritual Purity (Taharah)",
+        "ar": "أحكام الطهارة",
+        "hi": "तहारत और पाकीज़गी"
+      },
+      "definition": {
+        "ur": "قضائے حاجت کے وقت پیشاب کے چھینٹوں سے بدن اور کپڑوں کو نہ بچانا اور استنجاء و پاکیزگی میں جان بوجھ کر لاپرواہی برتنا۔",
+        "en": "Carelessly failing to guard one's body and clothing from splashes of urine and neglecting proper ritual cleansing after using the restroom.",
+        "ar": "التهاون في التوقي من رشاش البول وتنظيف البدن والثوب منه عند قضاء الحاجة.",
+        "hi": "शौच के समय शरीर और कपड़ों को पेशाब के छींटों से न बचाना और उचित सफ़ाई में लापरवाही बरतना।"
+      },
+      "explanation": {
+        "ur": "طہارت نماز کی قبولیت کی بنیادی شرط ہے۔ صحیح بخاری (218) اور صحیح مسلم (292) میں دو قبروں پر عذاب کا واقعہ مذکور ہے جن میں سے ایک شخص پیشاب کے چھینٹوں سے پرہیز نہیں کرتا تھا۔ یہ واقعہ بتاتا ہے کہ جس چیز کو لوگ معمولی سمجھتے ہیں وہ اللہ کے نزدیک کس قدر سنگین ہے۔",
+        "en": "Ritual purity is a prerequisite for valid prayer. In Sahih al-Bukhari (218) and Sahih Muslim (292), the Prophet (peace be upon him) passed by two graves whose occupants were being punished, stating that one of them failed to protect himself from urine. What people often dismiss lightly carries severe consequences.",
+        "ar": "الطهارة شرط لصحة الصلاة. وفي الصحيحين (البخاري 218، مسلم 292) أخبر النبي ﷺ عن قبرين يعذبان، وكان أحدهما لا يستتر من البول، مما يبين عظم هذا التساهل.",
+        "hi": "पाकी नमाज़ की बुनियादी शर्त है। सहीह बुख़ारी (218) और सहीह मुस्लिम (292) में दो क़ब्रों के अज़ाब का उल्लेख है जिनमें से एक व्यक्ति पेशाब से नहीं बचता था।"
+      },
+      "examples": {
+        "ur": [
+          "ایسی حالت یا جگہ پیشاب کرنا جہاں چھینٹے کپڑوں پر پڑیں اور ان کی صفائی نہ کرنا",
+          "استنجاء مکمل کیے بغیر جلدی اٹھ کر ناپاک کپڑوں میں نماز پڑھ لینا",
+          "بغیر دھوئے یا خشک کیے طہارت کی شرط کو نظرانداز کرنا"
+        ],
+        "en": [
+          "Urinating in a posture or place that splashes clothing without cleansing it",
+          "Rushing out of the restroom without proper istinja and praying in soiled garments",
+          "Ignoring known impurity on clothes or skin before prayer"
+        ],
+        "ar": [
+          "التبول على وجه يرتد منه الرشاش إلى الثوب دون تطهيره",
+          "ترك الاستنجاء التام والصلاة بالثوب المتنجس",
+          "التساهل في إزالة النجاسة المعلومة عن البدن أو اللباس"
+        ],
+        "hi": [
+          "ऐसी स्थिति में पेशाब करना जिससे कपड़ों पर छींटे पड़ें और उन्हें न धोना",
+          "इस्तिंजा पूरा किए बिना नापाक कपड़ों में नमाज़ पढ़ लेना",
+          "कपड़ों या शरीर पर ज्ञात नापाकी की अनदेखी करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "بدن اور لباس کی ناپاکی نماز کو فاسد کرتی ہے اور اسلام کی بنیادی تعلیم 'طہارت نصف ایمان ہے' کے خلاف ہے۔",
+        "en": "Impurity on body or garments invalidates prayer and violates Islam's foundational emphasis on cleanliness and purity.",
+        "ar": "تنجس البدن أو الثوب يبطل الصلاة ويخالف أصل الطهارة في الإسلام.",
+        "hi": "शरीर और कपड़ों की नापाकी नमाज़ को अमान्य करती है और इस्लाम की पवित्रता की शिक्षा के विपरीत है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (218) اور صحیح مسلم (292) میں اس پر عذابِ قبر کی صریح وعید وارد ہے، جس کی بنا پر علمائے کرام (جیسے امام ذہبی) نے اسے کبائر میں شمار کیا۔",
+        "en": "Explicitly linked to punishment in the grave in Sahih al-Bukhari (218) and Sahih Muslim (292), leading scholars such as Al-Dhahabi to classify it as a major sin.",
+        "ar": "ورد فيه الوعيد بعذاب القبر في الصحيحين (البخاري 218، مسلم 292)، وعدّه الأئمة كالذهبي من الكبائر.",
+        "hi": "सहीह बुख़ारी (218) और सहीह मुस्लिम (292) में इस पर क़ब्र के अज़ाब की चेतावनी के कारण विद्वानों ने इसे कबीरा गुनाह माना है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 74,
+          "startAyah": 4,
+          "endAyah": 4,
+          "contextNote": {
+            "ur": "لباس کو پاک و صاف رکھنے کا قرآنی حکم۔",
+            "en": "Direct Quranic command to keep one's garments pure.",
+            "ar": "الأمر القرآني بتطهير الثياب.",
+            "hi": "कपड़ों को पाक रखने का क़ुरआनी आदेश।"
+          }
+        },
+        {
+          "surahNumber": 5,
+          "startAyah": 6,
+          "endAyah": 6,
+          "contextNote": {
+            "ur": "نماز کے لیے طہارت و پاکیزگی کی فرضیت کا بیان۔",
+            "en": "Establishes ritual purification as a requirement for prayer.",
+            "ar": "بيان وجوب الطهارة للصلاة.",
+            "hi": "नमाज़ के लिए पाकी की अनिवार्यता का बयान।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_218", "muslim_292"],
+      "worldlyConsequences": {
+        "ur": "نمازوں کے باطل ہونے کا خطرہ، جسمانی بدبو، اور حفظانِ صحت کے مسائل۔",
+        "en": "Risk of invalid prayers, poor hygiene, and physical discomfort.",
+        "ar": "بطلان الصلاة وفساد النظافة الشخصية.",
+        "hi": "नमाज़ों के बातिल होने का ख़तरा और व्यक्तिगत स्वच्छता की कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین کے مطابق پیشاب سے نہ بچنا عذابِ قبر کے اسباب میں سے ایک بڑا سبب ہے۔",
+        "en": "Confirmed in Sahih al-Bukhari and Sahih Muslim as a direct cause of punishment in the grave.",
+        "ar": "ثبت في الصحيحين أنه من أسباب عذاب القبر.",
+        "hi": "सहीह बुख़ारी और सहीह मुस्लिम के अनुसार यह क़ब्र के अज़ाब के प्रमुख कारणों में से है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "صفائی اور پاکیزگی کا اسلامی شعار کمزور پڑتا ہے اور عبادت کی روح متاثر ہوتی ہے۔",
+        "en": "Erodes the Islamic ethos of cleanliness and undermines the integrity of daily worship.",
+        "ar": "إضعاف شعار النظافة والطهارة في حياة المسلم.",
+        "hi": "स्वच्छता और पवित्रता का इस्लामी आदर्श कमजोर होता है और इबादत प्रभावित होती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "قضائے حاجت بیٹھ کر اور مناسب جگہ کریں تاکہ چھینٹے نہ اڑیں",
+          "استنجاء کے لیے پانی یا ٹشو کا درست اور معتدل استعمال کریں",
+          "کپڑے پر یقینی چھینٹا لگ جائے تو دھو کر پاک کریں، مگر وہم و وسوسے سے بچیں"
+        ],
+        "en": [
+          "Use proper posture and facilities to avoid splashing",
+          "Cleanse thoroughly with water or tissue in a balanced manner",
+          "Wash any confirmed impurity immediately while avoiding obsessive doubts (waswasah)"
+        ],
+        "ar": [
+          "اختيار الهيئة والمكان المناسبين لمنع تطاير الرشاش",
+          "الاستنجاء المتقن بالماء أو المنديل باعتدال",
+          "غسل ما تيقنت نجاسته مع تجنب الوسواس"
+        ],
+        "hi": [
+          "छींटों से बचने के लिए सही स्थिति और स्थान का उपयोग करें",
+          "पानी या टिश्यू से संतुलित और उचित सफ़ाई करें",
+          "निश्चित छींटे लगने पर तुरंत धोएं, लेकिन वहम (वसवसा) से बचें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "گزشتہ لاپرواہی پر اللہ سے توبہ و استغفار کریں",
+          "آئندہ طہارت کے آداب کی مکمل پابندی کریں",
+          "اگر یقینی طور پر ناپاکی کی حالت میں کوئی نماز پڑھی ہو تو اس کا اعادہ کریں"
+        ],
+        "en": [
+          "Repent to Allah for past carelessness in purity",
+          "Commit strictly to proper cleansing etiquette going forward",
+          "Repeat any prayer known with certainty to have been prayed in a state of disqualifying impurity"
+        ],
+        "ar": [
+          "التوبة والاستغفار من التساهل السابق",
+          "الالتزام الدائم بآداب الاستنجاء والطهارة",
+          "إعادة الصلاة التي تيقن أداؤها مع نجاسة مبطلة"
+        ],
+        "hi": [
+          "पिछली लापरवाही पर अल्लाह से तौबा करें",
+          "आगे से पाकी के नियमों का पूरी तरह पालन करें",
+          "यदि निश्चित रूप से नापाकी की हालत में कोई नमाज़ पढ़ी हो तो उसे दोहराएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ کے حق اور عبادت کی شرط سے متعلق ہے؛ اس کی اصلاح کامل پاکیزگی کی عادت اپنانے اور یقینی ناپاک حالت میں پڑھی گئی نمازوں کی تلافی سے ہوتی ہے۔",
+        "en": "Pertains to the right of Allah and conditions of worship; rectified through consistent hygiene and making up any prayers known with certainty to be invalid.",
+        "ar": "يتعلق بحق الله وشرط العبادة، ويُصلح بالالتزام بالطهارة وتدارك ما تيقن بطلانه من الصلوات.",
+        "hi": "यह अल्लाह के हक़ और इबादत की शर्त से जुड़ा है; इसे नियमित सफ़ाई और निश्चित रूप से बातिल हुई नमाज़ों की भरपाई से सुधारा जाता है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم اعتدال: شریعت غفلت سے روکتی ہے مگر وسوسے (وہم) کی بھی اجازت نہیں دیتی۔ جب تک نجاست کا یقین نہ ہو محض شک سے کپڑا ناپاک نہیں ہوتا۔",
+        "en": "Important balance: while Islam forbids carelessness, it equally discourages obsessive scrupulosity (waswasah). Certainty of purity is never overturned by mere doubt.",
+        "ar": "تنبيه مهم: كما تنهى الشريعة عن التساهل، تنهى عن الوسواس؛ فاليقين لا يزول بالشك، ولا يحكم بالنجاسة إلا بيقين.",
+        "hi": "महत्वपूर्ण संतुलन: इस्लाम लापरवाही को रोकता है, लेकिन अनावश्यक वहम (वसवसा) से भी मना करता है। केवल संदेह से कपड़े नापाक नहीं होते।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 74:4", "url": "https://quran.com/74/4"},
+        {"title": "Sahih al-Bukhari 218", "url": "https://sunnah.com/bukhari:218"},
+        {"title": "Sahih Muslim 292", "url": "https://sunnah.com/muslim:292"}
+      ],
+      "relatedSinIds": ["praying_without_wudu", "ignoring_cleanliness_etiquette", "tale_bearing_nameemah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "abandoning_quran_heedlessness",
+      "arabicName": "هجر القرآن الكريم",
+      "urduName": "قرآنِ مجید کو چھوڑ دینا (ہجرِ قرآن)",
+      "englishName": "Abandoning the Quran in Heedlessness",
+      "hindiName": "क़ुरआन को छोड़ देना और उससे ग़ाफ़िल रहना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "quran_etiquette",
+      "subcategoryLabel": {
+        "ur": "قرآنِ مجید کے حقوق و آداب",
+        "en": "Rights & Etiquette of the Quran",
+        "ar": "حقوق القرآن وآدابه",
+        "hi": "क़ुरआन के अधिकार और आदाब"
+      },
+      "definition": {
+        "ur": "قرآنِ مجید کی تلاوت، سماعت، تدبر اور اس کے احکام پر عمل کو مکمل طور پر ترک کر کے اس سے بے رخی اختیار کرنا۔",
+        "en": "Turning away from the Quran by completely neglecting its recitation, listening, reflection, and adherence to its guidance.",
+        "ar": "الإعراض عن القرآن الكريم بترك تلاوته والاستماع إليه وتدبره والعمل بأحكامه.",
+        "hi": "क़ुरआन की तिलावत, श्रवण, चिंतन और उसके आदेशों पर अमल को पूरी तरह छोड़ देना।"
+      },
+      "explanation": {
+        "ur": "سورۃ الفرقان (25:30) میں قیامت کے دن رسول اللہ ﷺ کی یہ شکایت نقل کی گئی ہے کہ 'اے میرے رب! میری قوم نے اس قرآن کو پسِ پشت ڈال دیا تھا۔' امام ابن القیمؒ نے ہجرِ قرآن کی پانچ صورتیں بیان کی ہیں: سننے اور ایمان لانے سے اعراض، اس پر عمل چھوڑ دینا، اسے حَکَم نہ بنانا، تدبر و فہم ترک کرنا، اور دل کی بیماریوں کے لیے اس سے شفا حاصل نہ کرنا۔",
+        "en": "Surah Al-Furqan (25:30) records the Messenger's complaint on the Day of Judgment that his people treated the Quran as a forsaken thing. Classical scholars like Ibn al-Qayyim explain that abandoning the Quran takes forms ranging from rejecting its message (the gravest) to neglecting recitation, reflection, and living by its commands.",
+        "ar": "ذكر الله في سورة الفرقان (25:30) شكوى الرسول ﷺ يوم القيامة من اتخاذ قومه القرآن مهجوراً. وبيّن العلماء أن الهجر درجات: أعظمها هجر الإيمان والعمل به، ومنها هجر التلاوة والتدبر.",
+        "hi": "सूरह अल-फ़ुरक़ान (25:30) में क़यामत के दिन रसूल ﷺ की शिकायत का वर्णन है कि उनकी क़ौम ने क़ुरआन को छोड़ दिया था। विद्वानों के अनुसार क़ुरआन को छोड़ने के कई स्तर हैं, जिनमें अमल, तिलावत और चिंतन की अनदेखी शामिल है।"
+      },
+      "examples": {
+        "ur": [
+          "مہینوں اور سالوں تک قرآن کھول کر تلاوت نہ کرنا جبکہ موبائل پر گھنٹوں ضائع کرنا",
+          "قرآن کے واضح حلال و حرام احکام سے دانستہ منہ موڑنا",
+          "قرآن حفظ کرنے کے بعد مکمل غفلت سے اسے بھلا دینا"
+        ],
+        "en": [
+          "Leaving the Quran unopened for months or years while spending hours daily on distractions",
+          "Deliberately ignoring the Quran's clear moral commands and prohibitions",
+          "Neglecting regular review of memorized Quran out of sheer heedlessness"
+        ],
+        "ar": [
+          "ترك قراءة القرآن شهوراً وسنوات مع إضاعة الساعات في اللهو",
+          "الإعراض العمدي عن أوامر القرآن ونواهيه",
+          "ترك تعاهد القرآن بعد حفظه إهمالاً وتفريطاً"
+        ],
+        "hi": [
+          "महीनों या सालों तक क़ुरआन न खोलना जबकि व्यर्थ चीज़ों में घंटों बिताना",
+          "क़ुरआन के स्पष्ट हलाल और हराम आदेशों की जानबूझकर अनदेखी करना",
+          "याद किए हुए क़ुरआन को लापरवाही से भुला देना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "قرآن اللہ کا کلام اور ہدایت کا سرچشمہ ہے؛ اس سے اعراض دل کو مردہ کر دیتا ہے اور گمراہی کی طرف لے جاتا ہے۔",
+        "en": "The Quran is Allah's speech and primary source of guidance; turning away from it deadens the heart and leads to misguidance.",
+        "ar": "القرآن كلام الله ومصدر الهداية، والإعراض عنه يميت القلب ويوقع في الضلال.",
+        "hi": "क़ुरआन अल्लाह का कलाम और मार्गदर्शन का स्रोत है; इससे मुँह मोड़ना दिल को बेजान कर देता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن کے احکام اور ایمان سے اعراض کبیرہ/کفر تک پہنچتا ہے، جبکہ تلاوت میں کوتاہی اور حفظ بھلا دینے کے حکم میں فقہاء کے ہاں درجات کا اختلاف ہے۔",
+        "en": "Rejecting the Quran's rulings is a major sin (or worse if denying faith), while scholars differ on the degree of sin regarding neglecting regular recitation or forgetting memorized portions due to negligence.",
+        "ar": "هجر العمل والإيمان من أعظم الذنوب، أما مجرد قلة التلاوة أو نسيان الحفظ فتتفاوت درجاته وأقوال العلماء في تأثيمه.",
+        "hi": "क़ुरआन के आदेशों से विमुख होना बड़ा गुनाह है, जबकि नियमित तिलावत में कमी या हिफ़्ज़ भूलने के दर्जे में विद्वानों के बीच मतभेद है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 25,
+          "startAyah": 30,
+          "endAyah": 30,
+          "contextNote": {
+            "ur": "قیامت کے دن قرآن کو پسِ پشت ڈالنے والوں کے خلاف رسول اللہ ﷺ کی شکایت۔",
+            "en": "The Prophet's complaint before Allah against those who treated the Quran as abandoned.",
+            "ar": "شكوى الرسول ﷺ من هجر القرآن يوم القيامة.",
+            "hi": "क़यामत के दिन क़ुरआन को छोड़ने वालों के ख़िलाफ़ रसूल ﷺ की शिकायत।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_5033"],
+      "worldlyConsequences": {
+        "ur": "دل کی تاریکی، بے سکونی، اور زندگی کے معاملات میں دینی بصیرت سے محرومی۔",
+        "en": "Spiritual emptiness, anxiety, and loss of moral clarity in life's decisions.",
+        "ar": "ظلمة القلب وضيق الصدر وفقدان البصيرة في الحياة.",
+        "hi": "दिल में अंधकार, बेचैनी और जीवन के निर्णयों में नैतिक स्पष्टता की कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن رسول اللہ ﷺ کی شکایت کا سامنا اور قرآن کے شفاعت کرنے کے بجائے حجت بن جانے کا خوف۔",
+        "en": "Fear of falling under the Prophet's complaint in Surah 25:30 rather than enjoying the Quran's intercession.",
+        "ar": "خشية الدخول تحت شكوى النبي ﷺ في الآية، وكون القرآن حجة على العبد لا له.",
+        "hi": "क़यामत के दिन रसूल ﷺ की शिकायत के दायरे में आने और क़ुरआन की शफ़ाअत से वंचित होने का भय।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھروں سے برکت اور دینی ماحول ختم ہو جاتا ہے اور نئی نسل کلامِ الٰہی سے ناآشنا رہ جاتی ہے۔",
+        "en": "Homes lose spiritual warmth and younger generations grow disconnected from divine guidance.",
+        "ar": "ذهاب البركة من البيوت ونشأة الأجيال بعيدة عن هدي القرآن.",
+        "hi": "घरों से बरकत और धार्मिक माहौल समाप्त होता है और नई पीढ़ी क़ुरआन से दूर हो जाती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "روزانہ چاہے ایک صفحہ یا چند آیات ہی ہوں، تلاوت کا مستقل معمول مقرر کریں",
+          "مستند ترجمہ اور تفسیر کے ساتھ قرآن سمجھنے کا وقت نکالیں",
+          "یاد کی ہوئی سورتوں کو نمازوں میں دہراتے رہیں"
+        ],
+        "en": [
+          "Establish a consistent daily portion of Quran recitation, even if just one page",
+          "Read verified translation and commentary regularly to reflect on its guidance",
+          "Review memorized surahs consistently in daily prayers"
+        ],
+        "ar": [
+          "تخصيص ورد يومي ثابت من التلاوة ولو صفحة واحدة",
+          "قراءة التفسير الموثوق للتدبر والعمل",
+          "تعاهد المحفوظ بتكراره في الصلوات"
+        ],
+        "hi": [
+          "प्रतिदिन कम से कम एक पृष्ठ या कुछ आयतों की तिलावत का नियम बनाएं",
+          "प्रामाणिक अनुवाद और तफ़सीर के साथ क़ुरआन समझने का समय निकालें",
+          "याद की हुई सूरतों को नमाज़ों में दोहराते रहें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "کلامِ الٰہی سے غفلت پر اللہ سے استغفار کریں",
+          "آج ہی قرآنِ مجید سے روزانہ تعلق بحال کریں",
+          "قرآن کے احکام کو اپنی عملی زندگی کا معیار بنائیں"
+        ],
+        "en": [
+          "Seek Allah's forgiveness for neglecting His Book",
+          "Reconnect with the Quran today with a realistic daily habit",
+          "Commit to applying its guidance in speech, character, and conduct"
+        ],
+        "ar": [
+          "الاستغفار من التقصير في حق كتاب الله",
+          "العودة الفورية إلى ورد يومي منتظم",
+          "تحكيم هدي القرآن في الأخلاق والسلوك"
+        ],
+        "hi": [
+          "अल्लाह की किताब से ग़फ़लत पर माफ़ी मांगें",
+          "आज से ही क़ुरआन से दैनिक जुड़ाव फिर से शुरू करें",
+          "क़ुरआन के उपदेशों को अपने व्यावहारिक जीवन में उतारें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اس کی تلافی باقاعدہ تلاوت، فہم و تدبر اور قرآن کے احکام پر عملی پیروی بحال کرنے سے ہوتی ہے۔",
+        "en": "Remedied by restoring regular recitation, reflection, and sincere practical obedience to Quranic guidance.",
+        "ar": "تداركه بالعودة الجادة إلى التلاوة والتدبر والعمل بأحكام القرآن.",
+        "hi": "इसकी भरपाई नियमित तिलावत, चिंतन और क़ुरआन के आदेशों पर अमल बहाल करने से होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "صحیح بخاری (5033) میں قرآن کو بار بار دہرانے (تعاہد) کی تاکید آئی ہے کیونکہ یہ رسی سے بندھے اونٹ سے زیادہ تیزی سے نکل جاتا ہے۔ غیر ارادی نسیان یا بڑھاپے کی بھول پر گناہ نہیں، مگر قصداً اعراض مذموم ہے۔",
+        "en": "Sahih al-Bukhari (5033) emphasizes regular review of the Quran as it slips away faster than a tethered camel. Natural forgetfulness or age-related memory loss is not sinful; deliberate heedlessness is what is blameworthy.",
+        "ar": "حث البخاري (5033) على تعاهد القرآن لأنه أشد تفصياً من الإبل في عقلها، ولا إثم في النسيان الطبيعي بل في الإعراض والترك المتعمد.",
+        "hi": "सहीह बुख़ारी (5033) में क़ुरआन को बार-बार दोहराने की ताकीद है। स्वाभाविक भूलने पर गुनाह नहीं है, बल्कि जानबूझकर उपेक्षा करना निंदनीय है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 25:30", "url": "https://quran.com/25/30"},
+        {"title": "Sahih al-Bukhari 5033", "url": "https://sunnah.com/bukhari:5033"}
+      ],
+      "relatedSinIds": ["wasting_time_heedlessness", "distorting_revelation_tafsir_opinion", "speaking_without_knowledge_religion"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    },
+    {
+      "id": "praying_without_wudu",
+      "arabicName": "الصلاة بغير طهارة عمداً",
+      "urduName": "جان بوجھ کر بغیر وضو یا طہارت کے نماز پڑھنا",
+      "englishName": "Intentionally Praying Without Wudu (Ablution)",
+      "hindiName": "जानबूझकर बिना वुज़ू या पाकी के नमाज़ पढ़ना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "purity_taharah",
+      "subcategoryLabel": {
+        "ur": "طہارت اور نماز کی صحت",
+        "en": "Purity & Validity of Prayer",
+        "ar": "الطهارة وصحة الصلاة",
+        "hi": "तहारत और नमाज़ की वैधता"
+      },
+      "definition": {
+        "ur": "بے وضو یا حالتِ جنابت میں ہوتے ہوئے پانی یا تیمم کی قدرت کے باوجود جان بوجھ کر نماز ادا کرنا۔",
+        "en": "Deliberately performing ritual prayer while in a state of minor or major ritual impurity despite having access to water or valid tayammum.",
+        "ar": "الدخول في الصلاة عمداً مع الحدث الأصغر أو الأكبر مع القدرة على الوضوء أو الغسل أو التيمم.",
+        "hi": "पानी या तयम्मुम की क्षमता होने के बावजूद जानबूझकर बिना वुज़ू या ग़ुस्ल की अवस्था में नमाज़ पढ़ना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (المائدہ 5:6) اور صحیحین (بخاری 135، مسلم 225) میں صریح نص ہے کہ بغیر طہارت کے کوئی نماز قبول نہیں ہوتی۔ اگر کوئی شخص شرم، سستی یا دکھاوے کی وجہ سے جان بوجھ کر بغیر وضو نماز پڑھے تو نماز تو ہرگز ادا نہ ہوگی بلکہ شعائرِ الٰہی کے ساتھ استہزاء اور عظیم گناہ کا ارتکاب ہوگا۔",
+        "en": "Both Surah Al-Ma'idah (5:6) and the Sahihayn (Bukhari 135, Muslim 225) explicitly establish that Allah does not accept any prayer without purification. Deliberately praying without wudu out of laziness, embarrassment, or showing off both renders the prayer invalid and constitutes a grave sin of disrespecting worship.",
+        "ar": "ثبت بالقرآن (المائدة 5:6) والصحيحين (البخاري 135، مسلم 225) أن الله لا يقبل صلاة بغير طهور. فمن صلى محدثاً عمداً كسلاً أو حياءً من الناس فصلاته باطلة وهو آثم إثماً عظيماً.",
+        "hi": "सूरह अल-माइदा (5:6) और सहीह बुख़ारी (135) व मुस्लिम (225) में स्पष्ट है कि बिना पाकी के कोई नमाज़ क़बूल नहीं होती। आलस्य या लोकलाज में जानबूझकर बिना वुज़ू नमाज़ पढ़ना नमाज़ को अमान्य करता है और गंभीर गुनाह है।"
+      },
+      "examples": {
+        "ur": [
+          "جماعت میں کھڑے ہونے کے دوران وضو ٹوٹ جائے مگر لوگوں کی شرم سے نماز جاری رکھنا",
+          "سستی کی وجہ سے وضو کیے بغیر فرض نماز پڑھ لینا",
+          "غسلِ جنابت واجب ہونے کے باوجود بغیر غسل نماز ادا کرنا"
+        ],
+        "en": [
+          "Continuing to pray in congregation after breaking wudu out of embarrassment before people",
+          "Praying an obligatory prayer without wudu simply out of laziness",
+          "Performing prayer while in a state requiring ghusl despite ability to bathe"
+        ],
+        "ar": [
+          "الاستمرار في صلاة الجماعة بعد انتقاض الوضوء حياءً من الناس",
+          "أداء الفريضة بغير وضوء كسلاً",
+          "الصلاة على جنابة مع القدرة على الاغتسال"
+        ],
+        "hi": [
+          "जमात में वुज़ू टूटने के बाद लोगों की शर्म से नमाज़ जारी रखना",
+          "आलस्य के कारण बिना वुज़ू फ़र्ज़ नमाज़ पढ़ लेना",
+          "ग़ुस्ल वाजिब होने के बावजूद बिना ग़ुस्ल नमाज़ अदा करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ کے صریح حکم کی خلاف ورزی، عبادت کی بے حرمتی اور لوگوں کے سامنے دکھاوے کا راستہ ہے۔",
+        "en": "It violates an explicit divine condition, disrespects the sanctity of worship, and often stems from fearing people's eyes more than Allah.",
+        "ar": "مخالفة صريحة لأمر الله، وتلاعب بشعيرة الصلاة، وتقديم لحياء الناس على حق الله.",
+        "hi": "यह अल्लाह के स्पष्ट आदेश का उल्लंघन, इबादत का अनादर और अक्सर लोगों के दिखावे का परिणाम है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "بالاتفاق یہ نماز باطل ہے اور جان بوجھ کر ایسا کرنا کبیرہ گناہ ہے کیونکہ یہ شعائرِ الٰہی کی بے توقیری ہے۔",
+        "en": "Unanimously invalidates the prayer and, when done intentionally, is a major sin due to violating an explicit pillar/condition and mocking worship.",
+        "ar": "تبطل الصلاة بالإجماع، وتعمد ذلك كبيرة عظيمة لما فيه من الاستهانة بشعيرة الصلاة.",
+        "hi": "सर्वसम्मति से ऐसी नमाज़ अमान्य है और जानबूझकर ऐसा करना इबादत के अनादर के कारण कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 6,
+          "endAyah": 6,
+          "contextNote": {
+            "ur": "نماز کے لیے وضو، غسل اور بوقتِ عذر تیمم کا صریح قرآنی حکم۔",
+            "en": "Explicitly commands ablution, bathing when needed, or tayammum before standing for prayer.",
+            "ar": "الأمر الصريح بالوضوء والغسل أو التيمم عند العذر للصلاة.",
+            "hi": "नमाज़ से पहले वुज़ू, ग़ुस्ल और मजबूरी में तयम्मुम का स्पष्ट आदेश।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_135", "muslim_225"],
+      "worldlyConsequences": {
+        "ur": "نماز کا مکمل طور پر ضائع ہو جانا، دل میں نفاق اور بے وقعتی کا احساس۔",
+        "en": "Complete nullification of the prayer and spiritual guilt from prioritizing people's opinions over Allah.",
+        "ar": "بطلان العبادة والشعور بالتناقض والذنب في القلب.",
+        "hi": "नमाज़ का पूरी तरह अमान्य होना और अल्लाह के बजाय लोगों की शर्म को प्राथमिकता देने का अपराधबोध।"
+      },
+      "afterlifeWarnings": {
+        "ur": "ایسی نماز اللہ کے ہاں قطعاً قبول نہیں ہوتی اور جان بوجھ کر فرض ضائع کرنے پر سخت پکڑ کا اندیشہ ہے۔",
+        "en": "Such prayer is rejected by Allah and intentionally failing to perform a valid obligatory prayer carries grave accountability.",
+        "ar": "لا يقبل الله هذه الصلاة، ويخشى على متعمدها العقاب الشديد لتفريطه في الفرض.",
+        "hi": "ऐसी नमाज़ अल्लाह के यहाँ क़बूल नहीं होती और जानबूझकर फ़र्ज़ ज़ाया करने पर सख़्त जवाबदेही होगी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دینی معاملات میں ظاہرداری کو حقیقت پر ترجیح دینے کا مزاج بنتا ہے۔",
+        "en": "Fosters superficiality where outward appearances take precedence over genuine obedience.",
+        "ar": "تكريس الظاهرية وتقديم مظهر التدين أمام الناس على حقيقته أمام الله.",
+        "hi": "धार्मिक मामलों में वास्तविकता के बजाय बाहरी दिखावे की प्रवृत्ति बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "اگر جماعت میں وضو ٹوٹ جائے تو بے جھجک صف سے نکل کر وضو کریں؛ یہ عین سنت اور دینداری ہے",
+          "پانی نہ ملنے یا بیماری کے عذر میں شریعت کی دی گئی تیمم کی رخصت استعمال کریں",
+          "لوگوں کی نظر کے بجائے اللہ کے دیکھنے کا استحضار رکھیں"
+        ],
+        "en": [
+          "If wudu breaks during congregation, step out calmly without embarrassment to renew it",
+          "Use the concession of tayammum when water is unavailable or medically harmful",
+          "Remember that Allah sees your state even when people do not"
+        ],
+        "ar": [
+          "الخروج من الصف بهدوء دون خجل لتجديد الوضوء عند انتقاضه",
+          "الاستفادة من رخصة التيمم عند فقد الماء أو الضرر",
+          "استحضار نظر الله قبل نظر المخلوقين"
+        ],
+        "hi": [
+          "जमात में वुज़ू टूटने पर बिना संकोच शांत होकर निकलें और वुज़ू करें",
+          "पानी न होने या बीमारी की स्थिति में तयम्मुम की छूट का उपयोग करें",
+          "लोगों की नज़र के बजाय अल्लाह की निगरानी को याद रखें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "فوراً اللہ سے سچی توبہ و استغفار کریں",
+          "وضو یا غسل کر کے وہ نماز دوبارہ صحیح طریقے سے ادا کریں",
+          "آئندہ کبھی لوگوں کی شرم سے بے وضو نماز نہ پڑھنے کا عزم کریں"
+        ],
+        "en": [
+          "Repent immediately and sincerely to Allah",
+          "Perform proper purification and repeat the invalid prayer",
+          "Resolve never to let shyness before people compromise the validity of worship"
+        ],
+        "ar": [
+          "التوبة النصوح الفورية إلى الله",
+          "التطهر وإعادة الصلاة التي وقعت بغير طهارة",
+          "العزم الصادق على عدم تكرار ذلك أبداً"
+        ],
+        "hi": [
+          "तुरंत अल्लाह से सच्ची तौबा करें",
+          "उचित पाकी हासिल करके अमान्य हुई नमाज़ दोबारा पढ़ें",
+          "भविष्य में कभी लोकलाज के कारण बिना वुज़ू नमाज़ न पढ़ने का संकल्प लें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "بغیر وضو پڑھی گئی تمام فرض نمازوں کی قضا/اعادہ لازم ہے، چاہے وہ جان بوجھ کر پڑھی گئی ہوں یا بھول کر؛ فرق یہ ہے کہ بھول کر پڑھنے پر گناہ نہیں ہوتا۔",
+        "en": "Every obligatory prayer performed without wudu must be repeated whether done intentionally or forgetfully; however, unintentional forgetfulness incurs no sin.",
+        "ar": "تجب إعادة كل صلاة فُعلت بغير طهارة سواء كانت عمداً أم نسياناً، غير أن الناسي لا إثم عليه.",
+        "hi": "बिना वुज़ू पढ़ी गई हर फ़र्ज़ नमाज़ दोहराना अनिवार्य है चाहे वह जानबूझकर हो या भूलकर; किंतु भूलकर पढ़ने पर गुनाह नहीं होता।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فرق: جو شخص بھول کر بے وضو نماز پڑھ لے اس پر گناہ نہیں، صرف یاد آنے پر وضو کر کے نماز لوٹانی ہوگی۔ گناہ صرف عمداً (جان بوجھ کر) بے وضو نماز پڑھنے پر ہے۔ نیز بعض فقہاء نے استہزاء کی نیت سے ایسا کرنے پر سخت حکم بیان کیا ہے، لیکن سستی یا شرم کی وجہ سے کرنے والے پر تکفیر نہیں کی جاتی بلکہ اسے کبیرہ گناہ اور توبہ کا حکم دیا جاتا ہے۔",
+        "en": "Scholars clearly distinguish between forgetfulness (no sin, just repeat the prayer) and deliberate violation (major sin). Without mockery of religion itself, scholars refrain from takfir of a lazy or embarrassed individual and instead call them to sincere repentance.",
+        "ar": "يفرق العلماء بين الناسي (فلا إثم عليه وعليه الإعادة) وبين المتعمد (فعليه الإثم العظيم والإعادة). ولا يُكفّر من فعل ذلك كسلاً أو حياءً دون استخفاف بأصل الدين، بل يؤمر بالتوبة النصوح.",
+        "hi": "विद्वान भूलने (कोई गुनाह नहीं, बस नमाज़ दोहरानी है) और जानबूझकर ऐसा करने (कबीरा गुनाह) में अंतर करते हैं। धर्म के मज़ाक़ के बिना किसी पर तकफ़ीर नहीं की जाती, बल्कि सच्ची तौबा का आदेश दिया जाता है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:6", "url": "https://quran.com/5/6"},
+        {"title": "Sahih al-Bukhari 135", "url": "https://sunnah.com/bukhari:135"},
+        {"title": "Sahih Muslim 225", "url": "https://sunnah.com/muslim:225"}
+      ],
+      "relatedSinIds": ["neglecting_purity_urine", "rushing_salah_no_tumaninah", "showing_off_riya"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "fasting_prohibited_days",
+      "arabicName": "صيام الأيام المنهي عن صيامها",
+      "urduName": "ممنوع ایام (عیدین اور ایامِ تشریق) میں روزہ رکھنا",
+      "englishName": "Fasting on Prohibited Days (Eid & Tashriq)",
+      "hindiName": "वर्जित दिनों (ईद और अय्यामे तशरीक़) में रोज़ा रखना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "fasting_rules",
+      "subcategoryLabel": {
+        "ur": "روزے کے شرعی حدود",
+        "en": "Legal Limits of Fasting",
+        "ar": "ضوابط الصيام الشرعية",
+        "hi": "रोज़े की शरई सीमाएँ"
+      },
+      "definition": {
+        "ur": "عید الفطر اور عید الاضحیٰ کے دنوں میں جان بوجھ کر روزہ رکھنا، جن میں شریعت نے صراحتاً روزہ رکھنے سے منع فرمایا ہے۔",
+        "en": "Deliberately fasting on Eid al-Fitr and Eid al-Adha (and the Days of Tashriq for non-exempt persons), which Islamic law explicitly prohibits.",
+        "ar": "تعمد الصيام في يومي عيد الفطر وعيد الأضحى، وكذا أيام التشريق لغير المستثنى، مع النهي الشرعي الصريح عن ذلك.",
+        "hi": "ईद-उल-फ़ित्र और ईद-उल-अज़हा के दिनों में जानबूझकर रोज़ा रखना, जिन दिनों शरीअत ने स्पष्ट रूप से रोज़े से मना किया है।"
+      },
+      "explanation": {
+        "ur": "عبادت اللہ کے حکم کی اطاعت کا نام ہے، نہ کہ محض اپنی خواہش سے مشقت اٹھانے کا۔ صحیح بخاری (1990) اور صحیح مسلم (1137) میں ثابت ہے کہ نبی ﷺ نے عید الفطر اور عید الاضحیٰ کے روزے سے صریح ممانعت فرمائی، کیونکہ یہ اللہ کی مہمانی، شکر اور خوشی کے دن ہیں۔",
+        "en": "Worship is defined by obedience to Allah's commands, not self-imposed hardship. Sahih al-Bukhari (1990) and Sahih Muslim (1137) record the explicit prophetic prohibition against fasting on Eid al-Fitr and Eid al-Adha, as these are days of Allah's hospitality, gratitude, and celebration.",
+        "ar": "العبادة مبناها على الاتباع لا على مجرد المشقة. وقد ثبت في الصحيحين (البخاري 1990، مسلم 1137) النهي الصريح عن صوم يومي العيدين لأنهما يوما ضيافة لله وشكر وفرح.",
+        "hi": "इबादत अल्लाह के आदेश का पालन है, केवल अपनी मर्ज़ी से कष्ट उठाना नहीं। सहीह बुख़ारी (1990) और सहीह मुस्लिम (1137) में दोनों ईद के दिनों में रोज़ा रखने से स्पष्ट मनाही है।"
+      },
+      "examples": {
+        "ur": [
+          "عید الفطر یا عید الاضحیٰ کے دن نذر یا قضا کا روزہ رکھنا",
+          "شوال کے چھ روزے عید کے پہلے ہی دن سے شروع کر دینا",
+          "ایامِ تشریق (11 تا 13 ذوالحجہ) میں بلا اجازتِ شرعی نفلی روزہ رکھنا"
+        ],
+        "en": [
+          "Fasting on Eid al-Fitr or Eid al-Adha to make up a missed fast or fulfill a vow",
+          "Starting the six fasts of Shawwal on the very day of Eid al-Fitr",
+          "Observing voluntary fasts on the Days of Tashriq (11–13 Dhul-Hijjah)"
+        ],
+        "ar": [
+          "صيام يوم عيد الفطر أو الأضحى قضاءً أو نذراً",
+          "البدء بصيام الست من شوال في أول يوم العيد",
+          "صيام أيام التشريق تطوعاً بغير استثناء شرعي"
+        ],
+        "hi": [
+          "ईद-उल-फ़ित्र या ईद-उल-अज़हा के दिन क़ज़ा या मन्नत का रोज़ा रखना",
+          "शव्वाल के छह रोज़े ईद के पहले ही दिन शुरू कर देना",
+          "अय्यामे तशरीक़ (11-13 ज़ुल-हिज्जा) में नफ़्ल रोज़ा रखना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ کی ضیافت کو ٹھکرانے اور سنتِ نبوی ﷺ کے صریح حکم کی مخالفت کرنے کے مترادف ہے۔",
+        "en": "It rejects the divine hospitality prescribed for Eid and directly opposes an authentic prophetic prohibition.",
+        "ar": "فيه إعراض عن ضيافة الله ومخالفة صريحة للنهي النبوي الثابت.",
+        "hi": "यह अल्लाह की मेहमाननवाज़ी को ठुकराने और नबवी मनाही का सीधा उल्लंघन है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "بالاجماع عیدین کا روزہ حرام اور ناجائز ہے؛ فقہاء نے اسے صریح نہی کی مخالفت قرار دیا ہے، اگرچہ اسے کبائر کی متفقہ فہرست کے بجائے حرام ممنوعات میں ذکر کیا جاتا ہے اور اصرار اسے سنگین بنا دیتا ہے۔",
+        "en": "Unanimously forbidden (haram) and legally invalid by authentic Sunnah; generally categorized as a prohibited act of disobedience rather than among the universally enumerated major sins unless persisted in defiantly.",
+        "ar": "محرم بالإجماع ولا ينعقد به الصوم عند الجمهور، وهو معصية صريحة لمخالفة النهي النبوي.",
+        "hi": "ईद के दिन रोज़ा सर्वसम्मति से हराम और अमान्य है; इसे नबवी मनाही के उल्लंघन के रूप में निषिद्ध गुनाह माना जाता है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_1990", "muslim_1137"],
+      "worldlyConsequences": {
+        "ur": "بھوک پیاس کی مشقت کے باوجود ثواب کے بجائے گناہ اور عید کی اجتماعی خوشی سے دوری۔",
+        "en": "Enduring hunger and thirst while earning sin rather than reward and alienating oneself from communal Eid joy.",
+        "ar": "المشقة بلا أجر بل بالإثم، ومخالفة فرحة المسلمين يوم العيد.",
+        "hi": "भूख-प्यास सहने के बावजूद सवाब के बजाय गुनाह और ईद की सामूहिक खुशी से अलगाव।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سنتِ رسول ﷺ کے صریح حکم کی مخالفت پر آخرت میں بازپرس اور عمل کا مردود ہونا۔",
+        "en": "Accountability for violating a clear prophetic prohibition and rejection of the act as valid worship.",
+        "ar": "المؤاخذة على مخالفة النهي النبوي ورد العمل غير الموافق للشرع.",
+        "hi": "स्पष्ट नबवी मनाही के उल्लंघन पर जवाबदेही और अमल का अस्वीकार होना।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "عبادت میں غلو اور شریعت سے ہٹ کر اپنی رائے کو معیار بنانے کا رجحان پیدا ہوتا ہے۔",
+        "en": "Encourages religious excess (ghuluw) and personal preference over authentic prophetic limits.",
+        "ar": "يفتح باب الغلو في العبادة والخروج عن الضوابط الشرعية.",
+        "hi": "इबादत में अतिवाद और शरई सीमाओं से हटने की प्रवृत्ति को बढ़ावा मिलता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "شوال کے نفلی روزے 2 شوال سے شروع کریں",
+          "عیدین اور ایامِ تشریق کے روزے کے شرعی احکام اہلِ علم سے سیکھیں",
+          "عید کے دن اللہ کی نعمتوں پر شکر کے ساتھ کھانا پینا اختیار کریں"
+        ],
+        "en": [
+          "Begin the six Shawwal fasts on the 2nd of Shawwal or later",
+          "Learn the days on which fasting is forbidden according to authentic Sunnah",
+          "Celebrate Eid gratefully by eating and sharing food as commanded"
+        ],
+        "ar": [
+          "البدء بصيام شوال من اليوم الثاني لا يوم العيد",
+          "تعلم الأيام المنهي عن صيامها من السنة الصحيحة",
+          "إظهار الشكر لله بالأكل والشرب وإطعام الطعام في العيد"
+        ],
+        "hi": [
+          "शव्वाल के रोज़े 2 शव्वाल या उसके बाद से शुरू करें",
+          "सहीह सुन्नत से उन दिनों के बारे में सीखें जिनमें रोज़ा मना है",
+          "ईद के दिन अल्लाह का शुक्र अदा करते हुए खाएं-पिएं और खुशी मनाएं"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اگر کسی نے نادانی یا غلطی سے عید کا روزہ رکھ لیا ہو تو فوراً افطار کر کے اللہ سے استغفار کرے",
+          "اگر وہ قضا یا نذر کا روزہ تھا تو کسی دوسرے جائز دن اس کی ادائیگی کرے"
+        ],
+        "en": [
+          "If someone fasted on Eid out of ignorance or error, break the fast immediately and seek Allah's forgiveness",
+          "Make up any intended missed fast or vow on a permissible day"
+        ],
+        "ar": [
+          "الإفطار فوراً لمن صام يوم العيد والاستغفار من المخالفة",
+          "قضاء الصوم الواجب أو النذر في يوم جائز شرعاً"
+        ],
+        "hi": [
+          "यदि किसी ने अनजाने में ईद का रोज़ा रख लिया हो तो तुरंत तोड़ दे और अल्लाह से क्षमा मांगे",
+          "क़ज़ा या मन्नत के रोज़े को किसी अन्य वैध दिन अदा करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "قرآنِ مجید میں اس کا علیحدہ صریح حوالہ نہیں بلکہ یہ سنتِ صحیحہ سے ثابت ہے۔ اس کی تلافی توبہ اور اگر کوئی واجب روزہ تھا تو جائز دن میں ادائیگی سے ہوتی ہے۔",
+        "en": "Established explicitly in the authentic Sunnah rather than a separate Quranic verse; rectified by repenting and performing any obligatory fast on a valid day.",
+        "ar": "ثابت بالسنة الصحيحة، وتداركه بالتوبة وأداء الصوم الواجب في يوم مشروع.",
+        "hi": "यह सहीह सुन्नत से स्पष्ट रूप से प्रमाणित है; इसकी भरपाई तौबा और किसी अन्य वैध दिन वाजिब रोज़ा अदा करने से होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "جمہور فقہاء کے نزدیک عیدین کا روزہ سرے سے منعقد ہی نہیں ہوتا، جبکہ حنفیہ کے نزدیک گناہ کے ساتھ منعقد تو ہو جاتا ہے مگر توڑنا واجب اور دوسرے دن قضا لازم ہے۔ ایامِ تشریق میں حجِ تمتع/قران والے کے لیے قربانی نہ پانے پر استثناء موجود ہے۔",
+        "en": "The majority hold that an Eid fast is both sinful and completely invalid; the Hanafi school considers it severely sinful (makruh tahrimi) and requires breaking it. Note that the Days of Tashriq carry an exception for the pilgrim unable to offer the sacrificial animal.",
+        "ar": "لا ينعقد صوم العيدين عند الجمهور مع الإثم، ويرى الحنفية تحريمه ووجوب إفطاره، ويُستثنى في أيام التشريق المتمتع والقارن العاجز عن الهدي.",
+        "hi": "जमहूर के अनुसार ईद का रोज़ा गुनाह और अमान्य दोनों है; हनफ़ी मत में यह मकरूह तहरीमी है और इसे तोड़ना अनिवार्य है। अय्यामे तशरीक़ में हज के उस यात्री को छूट है जो क़ुर्बानी न पा सके।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 1990", "url": "https://sunnah.com/bukhari:1990"},
+        {"title": "Sahih Muslim 1137", "url": "https://sunnah.com/muslim:1137"}
+      ],
+      "relatedSinIds": ["breaking_ramadan_fast", "innovating_in_religion_bidah", "neglecting_vows_nadhr"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "passing_before_praying_person",
+      "arabicName": "المرور بين يدي المصلي",
+      "urduName": "نمازی کے آگے سے گزرنا",
+      "englishName": "Passing Directly in Front of a Praying Person",
+      "hindiName": "नमाज़ पढ़ने वाले के ठीक आगे से गुज़रना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "salah_etiquette",
+      "subcategoryLabel": {
+        "ur": "مسجد اور نماز کے آداب",
+        "en": "Mosque & Prayer Etiquette",
+        "ar": "آداب المسجد والصلاة",
+        "hi": "मस्जिद और नमाज़ के आदाब"
+      },
+      "definition": {
+        "ur": "نماز پڑھنے والے شخص اور اس کے سترے (یا سجدے کی جگہ) کے درمیان سے بلا شدید مجبوری جان بوجھ کر گزرنا۔",
+        "en": "Deliberately walking directly between a praying person and their sutrah (barrier) or place of prostration without compelling necessity.",
+        "ar": "المرور عمداً بين المصلي وسترته أو في موضع سجوده بغير ضرورة قاهرة.",
+        "hi": "नमाज़ पढ़ने वाले व्यक्ति और उसके सुतरा (या सजदे की जगह) के बीच से बिना मजबूरी जानबूझकर गुज़रना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (510) اور صحیح مسلم (507) میں رسول اللہ ﷺ نے فرمایا: 'اگر نمازی کے آگے سے گزرنے والے کو معلوم ہو جائے کہ اس پر کتنا گناہ ہے تو اس کے لیے چالیس (دن/ماہ/سال) تک کھڑے رہنا اس کے آگے سے گزرنے سے بہتر ہوتا۔' یہ حدیث نماز کی تعظیم اور دوسرے کے خشوع کے تحفظ کی اہمیت واضح کرتی ہے۔",
+        "en": "In Sahih al-Bukhari (510) and Sahih Muslim (507), the Prophet (peace be upon him) warned that if the one passing in front of a praying person knew the burden of sin upon him, waiting for forty (days, months, or years) would be better than passing before him. This protects the sanctity of worship and the worshiper's concentration.",
+        "ar": "في الصحيحين (البخاري 510، مسلم 507): لو يعلم المار بين يدي المصلي ماذا عليه لكان أن يقف أربعين خيراً له من أن يمر بين يديه، وذلك تعظيماً للصلاة وحفظاً لخشوع المصلي.",
+        "hi": "सहीह बुख़ारी (510) और सहीह मुस्लिम (507) में नबी ﷺ ने फ़रमाया कि यदि नमाज़ी के आगे से गुज़रने वाले को इसके गुनाह का पता चल जाए, तो चालीस (दिन/महीने/साल) तक रुक जाना उसके लिए आगे से गुज़रने से बेहतर होता।"
+      },
+      "examples": {
+        "ur": [
+          "مسجد میں نکلنے کی جلدی میں نمازی کے عین سامنے سے گزر جانا جبکہ پیچھے سے راستہ موجود ہو",
+          "نمازی اور اس کے سترے کے درمیان سے بلا ضرورت عبور کرنا",
+          "مسجد میں سترہ رکھے بغیر دوسروں کی نماز میں خلل ڈالنا"
+        ],
+        "en": [
+          "Walking straight in front of someone praying in haste to leave the mosque when another path exists",
+          "Crossing between a worshiper and their sutrah unnecessarily",
+          "Disrupting a praying person's concentration instead of waiting or walking behind them"
+        ],
+        "ar": [
+          "المرور أمام المصلي استعجالاً للخروج مع وجود طريق آخر",
+          "اجتياز المسافة بين المصلي وسترته بلا حاجة",
+          "التشويش على المصلي بالعبور أمامه بدلاً من الانتظار"
+        ],
+        "hi": [
+          "मस्जिद से निकलने की जल्दी में नमाज़ी के ठीक सामने से गुज़र जाना जबकि दूसरा रास्ता हो",
+          "नमाज़ी और उसके सुतरा के बीच से अनावश्यक रूप से निकलना",
+          "रुकने के बजाय नमाज़ी के ध्यान में खलल डालना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ نماز کی حرمت اور نمازی کی اپنے رب سے مناجات و خشوع میں مداخلت ہے، نیز حدیث میں اس پر سخت وعید وارد ہے۔",
+        "en": "It infringes on the sanctity of prayer and disrupts the worshiper's communion with Allah, incurring a severe prophetic warning.",
+        "ar": "لما فيه من قطع خشوع المصلي وانتهاك حرمة مناجاته لربه، وقد ورد فيه الوعيد الشديد.",
+        "hi": "यह नमाज़ की पवित्रता और नमाज़ी की एकाग्रता में हस्तक्षेप है, जिस पर हदीस में कड़ी चेतावनी है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "بعض فقہاء (جیسے ابن حجر ہیتمی) نے حدیثِ چالیس کی شدید وعید کے باعث اسے کبائر میں شمار کیا جبکہ دیگر نے اسے صغائر یا محرمات میں رکھا ہے۔",
+        "en": "Some scholars (such as Ibn Hajar al-Haytami) counted it among major sins due to the emphatic warning of 'forty', while others categorize it as a prohibited minor sin unless persisted in.",
+        "ar": "عدّه بعض الفقهاء كابن حجر الهيتمي من الكبائر لشدة الوعيد في حديث الأربعين، ورآه آخرون من الصغائر المحرمة.",
+        "hi": "कुछ विद्वानों (जैसे इब्न हजर हैतमी) ने चालीस वाली कड़ी चेतावनी के कारण इसे कबीरा गुनाह माना है, जबकि अन्य इसे निषिद्ध सगीरा गुनाह मानते हैं।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_510", "muslim_507"],
+      "worldlyConsequences": {
+        "ur": "دوسرے مسلمان کی عبادت میں خلل اور مسجد کے آداب کی پامالی۔",
+        "en": "Disrupts a fellow believer's prayer and undermines mosque etiquette.",
+        "ar": "إشغال قلب المصلي والإخلال بآداب المساجد.",
+        "hi": "दूसरे मुसलमान की इबादत में विघ्न और मस्जिद के आदाब का उल्लंघन।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حدیث میں بیان کردہ عظیم گناہ کا بوجھ جس سے بچنے کے لیے طویل انتظار کو بہتر قرار دیا گیا۔",
+        "en": "Carries a weighty burden of sin described by the Prophet as worse than waiting for forty spans of time.",
+        "ar": "تحمل الإثم العظيم الذي جعل الوقوف أربعين أهون منه.",
+        "hi": "हदीस में बताया गया गंभीर गुनाह, जिससे बचने के लिए लंबा इंतज़ार करना बेहतर बताया गया है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مساجد میں بے احترامی اور جلد بازی کا ماحول پیدا ہوتا ہے۔",
+        "en": "Creates an atmosphere of haste and disrespect inside places of worship.",
+        "ar": "شيوع العجلة وقلة توقير الصلاة في المساجد.",
+        "hi": "मस्जिदों में जल्दबाज़ी और अनादर का माहौल बनता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "نمازی کے پیچھے سے گزریں یا اس کے نماز مکمل کرنے تک تھوڑا انتظار کر لیں",
+          "خود بھی نماز پڑھتے وقت دیوار، ستون یا سترے کے قریب کھڑے ہوں اور راستے میں نماز نہ پڑھیں",
+          "اگر سترہ موجود ہو تو سترے کے آگے سے گزرنے میں کوئی حرج نہیں"
+        ],
+        "en": [
+          "Walk behind the praying person or wait briefly until they finish",
+          "When praying yourself, stand near a wall, pillar, or sutrah and avoid blocking walkways",
+          "Remember that passing beyond a sutrah is completely permissible"
+        ],
+        "ar": [
+          "المرور من خلف المصلي أو الانتظار حتى يفرغ",
+          "حرص المصلي نفسه على اتخاذ سترة وعدم الصلاة في الممرات",
+          "المرور من وراء السترة جائز لا حرج فيه"
+        ],
+        "hi": [
+          "नमाज़ी के पीछे से गुज़रें या उसके नमाज़ पूरी करने तक थोड़ा इंतज़ार करें",
+          "स्वयं भी नमाज़ पढ़ते समय दीवार, स्तंभ या सुतरा के पास खड़े हों और रास्ता न रोकें",
+          "यदि सुतरा रखा हो तो सुतरा के बाहर से गुज़रने में कोई हर्ज नहीं है"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "غلطی ہو جانے پر اللہ سے استغفار کریں",
+          "آئندہ مساجد میں سکون، صبر اور ادب کا پورا خیال رکھیں"
+        ],
+        "en": [
+          "Seek Allah's forgiveness if you crossed in front of a worshiper",
+          "Exercise patience and mindfulness inside mosques going forward"
+        ],
+        "ar": [
+          "الاستغفار والتوبة من التسرع",
+          "التأني ومراعاة آداب الصلاة في المساجد مستقبلاً"
+        ],
+        "hi": [
+          "गलती होने पर अल्लाह से क्षमा मांगें",
+          "भविष्य में मस्जिदों में धैर्य और आदाब का पूरा ध्यान रखें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "گزرنے سے نمازی کی نماز جمہور کے نزدیک باطل نہیں ہوتی، تاہم گزرنے والے پر توبہ اور آئندہ احتیاط لازم ہے۔",
+        "en": "Passing in front does not invalidate the worshiper's prayer according to the majority of scholars, but the passerby must repent and exercise care.",
+        "ar": "لا تبطل صلاة المصلي بالمرور عند الجمهور، ويلزم المار التوبة والاحتياط مستقبلاً.",
+        "hi": "जमहूर के अनुसार आगे से गुज़रने से नमाज़ी की नमाज़ बातिल नहीं होती, किंतु गुज़रने वाले को तौबा और भविष्य में सावधानी बरतनी चाहिए।"
+      },
+      "scholarlyNotes": {
+        "ur": "امام کا سترہ مقتدیوں کے لیے کافی ہوتا ہے، چنانچہ جماعت کے دوران مقتدی کے آگے سے ضرورتاً گزرنے میں فقہاء نے گنجائش بیان کی ہے، نیز مسجد حرام میں شدید ازدحام کے وقت کی فقہی تفصیلات اہلِ علم نے بیان فرمائی ہیں۔ نمازی کو بھی چاہیے کہ آمد و رفت کے دروازے میں کھڑے نہ ہو۔",
+        "en": "The imam's sutrah serves as a sutrah for the congregation behind him. Worshipers themselves should also avoid praying directly in doorways or narrow passages to spare others difficulty.",
+        "ar": "سترة الإمام سترة لمن خلفه، كما ينبغي للمصلي ألا يقف في أبواب المسجد أو الممرات الضيقة إبعاداً للحرج عن الناس.",
+        "hi": "इमाम का सुतरा मुक़तदियों के लिए पर्याप्त होता है। नमाज़ी को भी चाहिए कि वह दरवाज़े या मुख्य रास्ते में न खड़ा हो।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 510", "url": "https://sunnah.com/bukhari:510"},
+        {"title": "Sahih Muslim 507", "url": "https://sunnah.com/muslim:507"}
+      ],
+      "relatedSinIds": ["preceding_imam_in_prayer", "rushing_salah_no_tumaninah", "harming_people_pathways"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    },
+    {
+      "id": "preceding_imam_in_prayer",
+      "arabicName": "مسابقة الإمام في الصلاة",
+      "urduName": "باجماعت نماز میں امام سے پہلے رکن ادا کرنا",
+      "englishName": "Preceding the Imam in Congregational Prayer",
+      "hindiName": "जमात की नमाज़ में इमाम से पहले रुकन अदा करना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "congregation_rules",
+      "subcategoryLabel": {
+        "ur": "جماعت اور اقتداء کے احکام",
+        "en": "Congregational Prayer Rules",
+        "ar": "أحكام الجماعة والاقتداء",
+        "hi": "जमात और इक़्तिदा के नियम"
+      },
+      "definition": {
+        "ur": "باجماعت نماز میں امام سے پہلے رکوع، سجدہ یا قیام کرنا، یا امام کے سر اٹھانے سے پہلے اپنا سر اٹھا لینا۔",
+        "en": "Intentionally moving into bowing, prostration, or rising ahead of the imam during congregational prayer.",
+        "ar": "تقدم المأموم على الإمام عمداً في الركوع أو السجود أو الرفع منهما في صلاة الجماعة.",
+        "hi": "जमात की नमाज़ में जानबूझकर इमाम से पहले रुकू, सजदा करना या सिर उठा लेना।"
+      },
+      "explanation": {
+        "ur": "امام اس لیے مقرر کیا گیا ہے کہ اس کی اقتداء کی جائے۔ صحیح بخاری (691) اور صحیح مسلم (427) میں نبی ﷺ نے امام سے پہلے سر اٹھانے والے کے لیے سخت وعید بیان فرمائی: 'کیا وہ شخص جو امام سے پہلے اپنا سر اٹھاتا ہے اس بات سے نہیں ڈرتا کہ اللہ اس کا سر گدھے کے سر جیسا کر دے یا اس کی صورت گدھے کی صورت جیسی کر دے!'",
+        "en": "The imam is appointed specifically to be followed. In Sahih al-Bukhari (691) and Sahih Muslim (427), the Prophet (peace be upon him) issued a stark warning: 'Does the one who raises his head before the imam not fear that Allah may turn his head into the head of a donkey, or make his form like that of a donkey?'",
+        "ar": "إنما جُعل الإمام ليؤتم به. وقد ورد في الصحيحين (البخاري 691، مسلم 427) الوعيد الشديد لمن يرفع رأسه قبل الإمام بخشية أن يحول الله رأسه رأس حمار أو صورته صورة حمار.",
+        "hi": "इमाम इसलिए बनाया जाता है ताकि उसका अनुसरण किया जाए। सहीह बुख़ारी (691) और सहीह मुस्लिम (427) में इमाम से पहले सिर उठाने वाले के लिए कड़ी चेतावनी दी गई है।"
+      },
+      "examples": {
+        "ur": [
+          "امام کے رکوع یا سجدے میں جانے سے پہلے ہی جھک جانا",
+          "امام کے تکبیر کہنے سے قبل سجدے سے سر اٹھا لینا",
+          "امام سے پہلے سلام پھیر کر نماز ختم کر دینا"
+        ],
+        "en": [
+          "Bowing or prostrating before the imam completes moving into that posture",
+          "Raising one's head from prostration ahead of the imam's takbir",
+          "Concluding the prayer with salam before the imam"
+        ],
+        "ar": [
+          "الانحناء للركوع أو السجود قبل شروع الإمام",
+          "رفع الرأس من السجود قبل تكبير الإمام",
+          "التسليم للخروج من الصلاة قبل الإمام"
+        ],
+        "hi": [
+          "इमाम के रुकू या सजदे में जाने से पहले ही झुक जाना",
+          "इमाम की तकबीर से पहले सजदे से सिर उठा लेना",
+          "इमाम से पहले सलाम फेर देना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ جماعت کے نظم، اقتداء کے حکم اور نبوی تنبیہ کی صریح خلاف ورزی ہے۔",
+        "en": "It violates the discipline of congregation, the command to follow the imam, and an explicit prophetic warning.",
+        "ar": "مخالفة لنظام الجماعة وأمر الاقتداء وورود الوعيد الشديد عليه.",
+        "hi": "यह जमात के अनुशासन, इक़्तिदा के आदेश और नबवी चेतावनी का सीधा उल्लंघन है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "بعض علمائے کرام نے مسخِ صورت کی سخت وعید کے باعث اسے کبائر میں شمار کیا ہے، جبکہ بعض کے نزدیک یہ حرام مگر اس کی نماز کی صحت کے بارے میں فقہی مذاہب میں تفصیلی اختلاف ہے۔",
+        "en": "Some scholars classify intentional precedence as a major sin due to the severe threat in Sahih al-Bukhari (691), while schools also differ on whether it invalidates the prayer.",
+        "ar": "عدّه بعض العلماء من الكبائر لشدة الوعيد الوارد في الصحيحين، واختلف الفقهاء في بطلان الصلاة بسببه.",
+        "hi": "सहीह बुख़ारी (691) की कड़ी चेतावनी के कारण कुछ विद्वान इसे कबीरा गुनाह मानते हैं, जबकि नमाज़ बातिल होने के विषय में फ़िक़ही मतों में विस्तार है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_691", "muslim_427"],
+      "worldlyConsequences": {
+        "ur": "جماعت کی روح اور خشوع میں خلل، اور بعض فقہاء کے نزدیک نماز کے باطل ہونے کا خطرہ۔",
+        "en": "Disrupts congregational harmony and risks invalidating the prayer according to several jurists.",
+        "ar": "الإخلال بروح الجماعة وتعريض الصلاة للبطلان عند جمع من الفقهاء.",
+        "hi": "जमात की एकता में विघ्न और कई फ़ुक़हा के अनुसार नमाज़ अमान्य होने का ख़तरा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حدیث میں بیان کردہ شدید وعید اور عبادت کے ثواب سے محرومی کا اندیشہ۔",
+        "en": "Exposure to the stern prophetic warning and potential loss of reward for the prayer.",
+        "ar": "التعرض للوعيد النبوي الشديد وذهاب أجر الصلاة.",
+        "hi": "कड़ी नबवी चेतावनी का ख़तरा और इबादत के सवाब से वंचना।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "اجتماعی نظم و ضبط اور قیادت کی اتباع کی تربیت کمزور پڑتی ہے۔",
+        "en": "Weakens collective discipline and attentiveness within congregational worship.",
+        "ar": "إضعاف الانضباط الجماعي وآداب المتابعة في المسجد.",
+        "hi": "सामूहिक अनुशासन और मस्जिद के आदाब कमजोर होते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "امام کی تکبیر سن کر اور اس کے رکن میں پہنچنے کے بعد حرکت کریں",
+          "نماز میں عجلت چھوڑ کر سکون اور توجہ سے اقتداء کریں",
+          "اگر بھول سے امام سے پہلے سر اٹھا لیں تو فوراً واپس رکن میں جا کر امام کا انتظار کریں"
+        ],
+        "en": [
+          "Move only after hearing the imam's takbir and seeing him initiate the transition",
+          "Maintain calm focus rather than anticipating movements out of habit",
+          "If you accidentally rise before the imam, immediately return to the posture until he moves"
+        ],
+        "ar": [
+          "عدم الانتقال إلا بعد سماع تكبير الإمام وشروعه في الركن",
+          "التأني وترك الاستعجال في حركات الصلاة",
+          "الرجوع فوراً إلى الركن لمن سبق الإمام ناسياً حتى يلحق به"
+        ],
+        "hi": [
+          "इमाम की तकबीर सुनने और उनके रुकन में जाने के बाद ही हरकत करें",
+          "जल्दबाज़ी छोड़कर शांति और ध्यान के साथ इक़्तिदा करें",
+          "यदि भूल से पहले सिर उठ जाए तो तुरंत वापस रुकन में जाकर इमाम का इंतज़ार करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "عمداً امام سے سبقت کرنے پر اللہ سے توبہ کریں",
+          "اگر کسی رکن میں عمداً امام سے آگے نکل کر نماز فاسد ہو گئی ہو تو اسے دوبارہ ادا کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for intentionally preceding the imam",
+          "Repeat the prayer if intentional precedence invalidated a full pillar"
+        ],
+        "ar": [
+          "التوبة والاستغفار من مسابقة الإمام عمداً",
+          "إعادة الصلاة إذا بطلت بسبق الإمام عمداً في ركن تام"
+        ],
+        "hi": [
+          "जानबूझकर इमाम से आगे बढ़ने पर अल्लाह से तौबा करें",
+          "यदि जानबूझकर किसी रुकन में आगे निकलने से नमाज़ ख़राब हुई हो तो उसे दोहराएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "بھول سے سبقت پر گناہ نہیں، صرف واپس لوٹ کر امام کی پیروی کرنی ہے۔ جان بوجھ کر پورے رکن میں سبقت پر حنبلی اور شافعی تفصیل کے مطابق نماز کے اعادے اور توبہ کا حکم ہے۔",
+        "en": "Accidental precedence incurs no sin and is fixed by returning to follow the imam; intentional precedence across a pillar requires repentance and repeating the prayer according to strict juristic opinions.",
+        "ar": "لا إثم على الناسي وعليه الرجوع لمتابعة الإمام، أما المتعمد فعليه التوبة وإعادة الصلاة على القول بالبطلان.",
+        "hi": "भूलकर आगे निकलने पर गुनाह नहीं है, बस वापस आकर इमाम का अनुसरण करना है; जानबूझकर करने पर तौबा और नमाज़ दोहराने का आदेश है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء نے مقتدی کی چار حالتیں بیان کی ہیں: متابعت (سنت، یعنی امام کے فورًا بعد)، مقارنت (بیک وقت، مکروہ)، تخلف (بلا عذر پیچھے رہ جانا، مکروہ/ناجائز) اور مسابقت (امام سے پہلے، حرام)۔",
+        "en": "Jurists define four states relative to the imam: following immediately after (Sunnah), moving simultaneously (disliked), lagging far behind without excuse (disliked/forbidden), and preceding him (forbidden).",
+        "ar": "قسم الفقهاء حال المأموم مع الإمام إلى أربعة: المتابعة (سنة)، والمقارنة (مكروهة)، والتخلف (مذموم)، والمسابقة (محرمة).",
+        "hi": "फ़ुक़हा ने मुक़तदी की चार स्थितियाँ बताई हैं: तुरंत अनुसरण (सुन्नत), साथ-साथ चलना (मकरूह), बिना कारण पीछे छूटना (निंदनीय), और आगे निकलना (हराम)।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 691", "url": "https://sunnah.com/bukhari:691"},
+        {"title": "Sahih Muslim 427", "url": "https://sunnah.com/muslim:427"}
+      ],
+      "relatedSinIds": ["rushing_salah_no_tumaninah", "passing_before_praying_person", "abandoning_salah"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    },
+    {
+      "id": "consuming_charity_unjustly",
+      "arabicName": "المسألة وأخذ الزكاة بغير استحقاق",
+      "urduName": "ناحق بھیک مانگنا اور غیر مستحق ہو کر زکوٰۃ و صدقہ لینا",
+      "englishName": "Begging Without Need & Taking Zakat Unjustly",
+      "hindiName": "बिना ज़रूरत भीख मांगना और अपात्र होकर ज़कात लेना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "zakat_charity",
+      "subcategoryLabel": {
+        "ur": "زکوٰۃ و صدقات کے احکام",
+        "en": "Zakat & Charity Ethics",
+        "ar": "أحكام الزكاة والصدقات",
+        "hi": "ज़कात और सदक़ा के नियम"
+      },
+      "definition": {
+        "ur": "مال و کفایت ہونے کے باوجود محض مال بڑھانے کے لیے لوگوں سے سوال (بھیک) کرنا یا خود کو فقیر ظاہر کر کے زکوٰۃ و خیرات وصول کرنا۔",
+        "en": "Begging from people merely to accumulate wealth despite sufficiency, or fraudulently claiming poverty to take Zakat and charity meant for the needy.",
+        "ar": "سؤال الناس أموالهم تكثراً مع الغنى والكفاية، أو التظاهر بالفقر لأخذ الزكاة والصدقة بغير استحقاق.",
+        "hi": "पर्याप्त संसाधन होने के बावजूद धन बढ़ाने के लिए भीख मांगना या ग़रीब बनकर ज़कात और दान हड़पना।"
+      },
+      "explanation": {
+        "ur": "زکوٰۃ اور صدقات واقعی محتاجوں، مسکینوں اور مستحقین کا حق ہیں۔ صحیح بخاری (1474) اور صحیح مسلم (1040) میں رسول اللہ ﷺ نے خبردار فرمایا کہ جو شخص مال بڑھانے کے لیے لوگوں سے سوال کرتا ہے وہ گویا جہنم کے انگارے مانگتا ہے، اور قیامت کے دن اس کے چہرے پر گوشت کا ایک ٹکڑا بھی نہ ہوگا۔",
+        "en": "Zakat and charity are sacred rights reserved for genuinely eligible recipients. In Sahih al-Bukhari (1474) and Sahih Muslim (1040), the Prophet (peace be upon him) warned that one who begs merely to increase wealth is asking only for burning coals, and one who habitually begs without need will meet Allah on Judgment Day with no flesh on his face.",
+        "ar": "الزكاة والصدقات حق للفقراء والمستحقين. وقد حذر النبي ﷺ في الصحيحين (البخاري 1474، مسلم 1040) من أن من يسأل الناس تكثراً فإنما يسأل جمراً، ومن يعتاد المسألة يأتي يوم القيامة وليس في وجهه مزعة لحم.",
+        "hi": "ज़कात और सदक़ा वास्तव में ज़रूरतमंदों का हक़ है। सहीह बुख़ारी (1474) और सहीह मुस्लिम (1040) में चेतावनी है कि जो व्यक्ति धन बढ़ाने के लिए लोगों से मांगता है, वह मानो आग के अंगारे मांगता है।"
+      },
+      "examples": {
+        "ur": [
+          "صاحبِ نصاب یا کمانے کے قابل ہونے کے باوجود زکوٰۃ کے پیسے وصول کرنا",
+          "جھوٹی بیماری یا قرض کا بہانہ بنا کر خیراتی اداروں سے فنڈ لینا",
+          "پیشے کے طور پر بلا ضرورت بھیک مانگنا"
+        ],
+        "en": [
+          "Accepting Zakat funds despite being financially self-sufficient or above nisab",
+          "Fabricating illness or debt stories to obtain charity funds",
+          "Turning begging into a profession despite the ability to earn a lawful living"
+        ],
+        "ar": [
+          "أخذ أموال الزكاة مع الغنى أو القدرة على الكسب",
+          "اختلاق قصص المرض أو الدين للحصول على التبرعات",
+          "اتخاذ التسول حرفة مع الاستغناء"
+        ],
+        "hi": [
+          "सक्षम होने या निसाब के मालिक होने के बावजूद ज़कात का पैसा लेना",
+          "झूठी बीमारी या क़र्ज़ का बहाना बनाकर दान या चंदा लेना",
+          "कमाने की क्षमता होते हुए भी भीख मांगने को पेशा बनाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اصل مستحقین کا حق مارنا، دھوکہ دہی، خودداری کی تباہی اور حرام مال کھانے کی بدترین صورت ہے۔",
+        "en": "It deprives truly needy people of their right, involves deceit, destroys self-dignity, and amounts to consuming unlawful wealth.",
+        "ar": "فيه ظلم للمستحقين الحقيقيين، وخداع، وإذلال للنفس، وأكل للمال بالباطل.",
+        "hi": "यह वास्तविक ज़रूरतमंदों का हक़ मारना, धोखाधड़ी, आत्मसम्मान की हानि और हराम माल खाना है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (1474) اور صحیح مسلم (1040) میں چہرے کا گوشت گرنے اور جہنم کے انگارے جمع کرنے کی سخت وعید کی بنا پر اسے کبائر میں شمار کیا گیا ہے۔",
+        "en": "Classified as a major sin due to the severe prophetic warnings of Hellfire's coals and facing Judgment Day with no flesh on one's face (Bukhari 1474, Muslim 1040).",
+        "ar": "من الكبائر لورود الوعيد الشديد بذهاب لحم الوجه وسؤال الجمر في الصحيحين (البخاري 1474، مسلم 1040).",
+        "hi": "सहीह बुख़ारी (1474) और सहीह मुस्लिम (1040) में चेहरे पर मांस न रहने और आग के अंगारों की कड़ी चेतावनी के कारण इसे कबीरा गुनाह माना गया है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_1474", "muslim_1040"],
+      "worldlyConsequences": {
+        "ur": "عزتِ نفس کا خاتمہ، معاشرے میں ذلت، اور مال میں برکت کا مٹ جانا۔",
+        "en": "Loss of personal dignity, social disgrace, and complete absence of blessing in wealth.",
+        "ar": "ذهاب ماء الوجه والمذلة ومحق بركة المال.",
+        "hi": "आत्मसम्मान की समाप्ति, समाज में अपमान और धन से बरकत का उठ जाना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین کے مطابق قیامت کے دن رسوائی، چہرے پر گوشت نہ رہنا اور جہنم کے انگاروں کا عذاب۔",
+        "en": "Disgrace on Judgment Day with no flesh on the face and punishment akin to accumulating burning coals of Hell.",
+        "ar": "الفضيحة يوم القيامة بذهاب لحم الوجه وعذاب الجمر لمن سأل تكثراً.",
+        "hi": "क़यामत के दिन अपमान, चेहरे पर मांस न होना और जहन्नम के अंगारों का अज़ाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خیراتی نظام پر لوگوں کا اعتماد متزلزل ہوتا ہے اور حقیقی سفید پوش محتاج امداد سے محروم رہ جاتے ہیں۔",
+        "en": "Erodes public trust in charity and diverts vital aid away from genuinely destitute families.",
+        "ar": "تضعف الثقة في العمل الخيري ويُحرم الفقراء المتعففون من حقهم.",
+        "hi": "दान व्यवस्था पर लोगों का भरोसा टूटता है और वास्तविक ज़रूरतमंद सहायता से वंचित रह जाते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "حلال محنت و مشقت کو اپنی عزت سمجھیں چاہے آمدنی کم ہو",
+          "زکوٰۃ لینے سے پہلے اپنے شرعی استحقاق کی دیانتداری سے تصدیق کریں",
+          "صبر، قناعت اور خودداری کی عادت اپنائیں"
+        ],
+        "en": [
+          "Take pride in honest work regardless of how modest the income",
+          "Honestly verify Zakat eligibility before ever accepting Zakat funds",
+          "Cultivate contentment (qana'ah) and self-reliance"
+        ],
+        "ar": [
+          "الاعتزاز بالكسب الحلال ولو كان يسيراً",
+          "التحقق الصادق من استحقاق الزكاة قبل قبولها",
+          "التحلي بالقناعة والتعفف عن أموال الناس"
+        ],
+        "hi": [
+          "हलाल मेहनत को अपना सम्मान समझें, चाहे आमदनी कम हो",
+          "ज़कात लेने से पहले अपनी पात्रता की ईमानदारी से जांच करें",
+          "संतोष और आत्मनिर्भरता की आदत डालें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ سے سچی توبہ کریں اور پیشہ ورانہ سوال فوراً ترک کر دیں",
+          "ناحق لی گئی زکوٰۃ یا خیرات اصل دینے والے یا مستحق فقراء کو لوٹائیں",
+          "حلال روزگار اختیار کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah and immediately cease unjustified begging",
+          "Return unjustly obtained Zakat or charity to the donor or distribute it to genuine recipients",
+          "Earn a lawful livelihood through honest work"
+        ],
+        "ar": [
+          "التوبة النصوح وترك المسألة بغير حاجة فوراً",
+          "رد أموال الزكاة أو الصدقة المأخوذة بغير حق لأصحابها أو صرفها للمستحقين",
+          "التوجه إلى الكسب الحلال"
+        ],
+        "hi": [
+          "अल्लाह से सच्ची तौबा करें और बिना ज़रूरत मांगना तुरंत बंद करें",
+          "गलत तरीके से ली गई ज़कात या दान दाता को लौटाएं या असली पात्रों को दें",
+          "हलाल रोज़गार अपनाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "ناحق وصول کی گئی زکوٰۃ یا دھوکے سے لیا گیا صدقہ واپس کرنا واجب ہے؛ اگر دینے والے کا علم ہو تو اسے لوٹائیں تاکہ وہ مستحق تک پہنچائے، ورنہ مستحق فقراء کو دے دیں۔",
+        "en": "Funds taken fraudulently or as ineligible Zakat must be returned to the giver so they can discharge it properly, or given directly to verified eligible recipients if the giver cannot be reached.",
+        "ar": "يجب رد ما أُخذ من الزكاة بغير استحقاق إلى المعطي ليصرفها في مصرفها أو تسليمها للفقراء المستحقين عند تعذر الوصول إليه.",
+        "hi": "धोखे से या अपात्र होकर ली गई ज़कात वापस करना अनिवार्य है; दाता को लौटाएं या न मिलने पर सही पात्रों तक पहुँचाएं।"
+      },
+      "scholarlyNotes": {
+        "ur": "شدید فاقہ، ناگہانی آفت یا قرض کی ادائیگی کی حقیقی مجبوری میں بقدرِ ضرورت سوال کی شرعی اجازت ہے (جیسا کہ قبیصہؓ کی حدیث میں ہے)؛ ممانعت صرف غنی ہونے یا مال بڑھانے کے لیے مانگنے پر ہے۔",
+        "en": "Islam permits asking strictly in genuine dire need—such as severe poverty, disaster, or unavoidable debt—while strictly forbidding begging out of greed or habit.",
+        "ar": "أباح الشرع السؤال للضرورة الحقيقية كالفقر المدقع أو الجائحة، وإنما النهي عن المسألة مع الكفاية أو للتكثر.",
+        "hi": "इस्लाम वास्तविक गंभीर संकट, आपदा या अनिवार्य क़र्ज़ की स्थिति में ज़रूरत के मुताबिक सहायता मांगने की अनुमति देता है; मनाही केवल लालच या आदत से मांगने पर है।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 1474", "url": "https://sunnah.com/bukhari:1474"},
+        {"title": "Sahih Muslim 1040", "url": "https://sunnah.com/muslim:1040"}
+      ],
+      "relatedSinIds": ["refusing_zakat", "unlawful_earnings_haram_income", "lying_kadhib"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "neglecting_vows_nadhr",
+      "arabicName": "عدم الوفاء بالنذر المشروع",
+      "urduName": "جائز نذر (منّت) پوری نہ کرنا",
+      "englishName": "Failing to Fulfill a Lawful Vow (Nadhr)",
+      "hindiName": "वैध मन्नत (नज़्र) पूरी न करना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "vows_obligations",
+      "subcategoryLabel": {
+        "ur": "نذر اور عہدِ عبادت",
+        "en": "Vows & Religious Commitments",
+        "ar": "النذور والعهود",
+        "hi": "मन्नत और धार्मिक संकल्प"
+      },
+      "definition": {
+        "ur": "اللہ کی اطاعت اور کسی جائز نیکی کی نذر (منت) مان لینے کے بعد قدرت کے باوجود اسے پورا نہ کرنا۔",
+        "en": "Failing to fulfill a lawful vow of obedience made to Allah despite having the ability to do so.",
+        "ar": "ترك الوفاء بنذر الطاعة المشروع الذي ألزمه المسلم نفسه لله مع القدرة على أدائه.",
+        "hi": "अल्लाह की आज्ञाकारिता और किसी वैध नेकी की मन्नत मानने के बाद क्षमता होते हुए भी उसे पूरा न करना।"
+      },
+      "explanation": {
+        "ur": "اگرچہ ابتداءً نذر ماننا ناپسندیدہ یا مکروہ بتایا گیا ہے، لیکن جب کوئی شخص اللہ کے لیے کسی طاعت (جیسے روزہ، نماز یا صدقہ) کی نذر مان لے تو قرآن (الحج 22:29، الانسان 76:7) اور صحیح بخاری (6696) کے مطابق اسے پورا کرنا واجب ہو جاتا ہے۔ البتہ اگر گناہ کی نذر مانی ہو تو اسے پورا کرنا حرام ہے اور اس کے بجائے کفارہ/توبہ کا حکم ہے۔",
+        "en": "While initiating vows is discouraged, once a believer vows an act of obedience to Allah—such as fasting, prayer, or charity—fulfilling it becomes strictly obligatory under Surah Al-Hajj (22:29), Surah Al-Insan (76:7), and Sahih al-Bukhari (6696). Conversely, a vow to commit a sin must never be fulfilled.",
+        "ar": "مع كراهة ابتداء النذر، إلا أن من نذر طاعة لله وجب عليه الوفاء بها بنص القرآن (الحج 22:29، الإنسان 76:7) وصحيح البخاري (6696). أما نذر المعصية فيحرم الوفاء به.",
+        "hi": "यद्यपि शुरुआत में मन्नत मानना पसंद नहीं किया गया है, लेकिन एक बार अल्लाह के लिए किसी नेकी (जैसे रोज़ा या सदक़ा) की मन्नत मान ली जाए तो क़ुरआन (22:29, 76:7) और सहीह बुख़ारी (6696) के अनुसार उसे पूरा करना अनिवार्य हो जाता है।"
+      },
+      "examples": {
+        "ur": [
+          "بیماری سے شفا یا کامیابی پر روزے یا صدقے کی منت مان کر بعد میں ٹال مٹول کر دینا",
+          "جان بوجھ کر اللہ سے کیا ہوا نذر کا عہد بھلا دینا",
+          "قدرت ہونے کے باوجود نذر کی قربانی یا خیرات ادا نہ کرنا"
+        ],
+        "en": [
+          "Vowing to fast or give charity upon recovery or success and then neglecting it afterward",
+          "Intentionally ignoring a religious vow once the hoped-for blessing arrives",
+          "Withholding vowed charity despite having the means"
+        ],
+        "ar": [
+          "نذر صيام أو صدقة عند الشفاء أو النجاح ثم التسويف وعدم الوفاء",
+          "تجاهل النذر عمداً بعد تحقق المراد",
+          "الامتناع عن إخراج الصدقة المنذورة مع القدرة"
+        ],
+        "hi": [
+          "बीमारी से ठीक होने या सफलता पर रोज़ा या दान की मन्नत मानकर बाद में टाल देना",
+          "मनोकामना पूरी होने के बाद मन्नत की जानबूझकर अनदेखी करना",
+          "क्षमता होने के बावजूद मन्नत का दान अदा न करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ سے کیے گئے عہد کی خلاف ورزی اور واجب عبادت کی ادائیگی سے روگردانی ہے۔",
+        "en": "It breaks a solemn covenant made directly with Allah and neglects a self-assumed obligation.",
+        "ar": "نقض للعهد مع الله وتفريط في واجب ألزمه العبد نفسه.",
+        "hi": "यह अल्लाह से किए गए वादे का उल्लंघन और स्वयं अनिवार्य की गई इबादत से मुँह मोड़ना है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "اللہ کے ساتھ عہد شکنی اور واجب نذر کے ترک کو علمائے کرام نے سخت گناہ قرار دیا ہے اور بعض حالات میں نفاق کی علامتوں (وعدہ خلافی) کے تحت کبیرہ کے قریب شمار کیا ہے۔",
+        "en": "Unanimously sinful as breaking a covenant with Allah; scholars vary on whether every neglect of a vow reaches the level of a major sin depending on its magnitude and persistence.",
+        "ar": "إثم متفق عليه لنقض العهد مع الله، وتتفاوت خطورته بحسب حجم النذر والإصرار على تركه.",
+        "hi": "अल्लाह से वादा तोड़ना सर्वसम्मति से गुनाह है; इसकी गंभीरता मन्नत के स्वरूप और जानबूझकर छोड़ने पर निर्भर करती है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 22,
+          "startAyah": 29,
+          "endAyah": 29,
+          "contextNote": {
+            "ur": "اپنی نذریں پوری کرنے کا صریح قرآنی حکم۔",
+            "en": "Direct Quranic command to fulfill one's vows.",
+            "ar": "الأمر الصريح بالوفاء بالنذور.",
+            "hi": "अपनी मन्नतें पूरी करने का स्पष्ट क़ुरआनी आदेश।"
+          }
+        },
+        {
+          "surahNumber": 76,
+          "startAyah": 7,
+          "endAyah": 7,
+          "contextNote": {
+            "ur": "نیک بندوں کی نمایاں صفت کہ وہ اپنی نذریں پوری کرتے ہیں۔",
+            "en": "Praises the righteous for fulfilling their vows out of fear of the Day of Judgment.",
+            "ar": "مدح الأبرار بوفائهم بالنذر وخوفهم يوم القيامة.",
+            "hi": "नेक लोगों की विशेषता कि वे अपनी मन्नतें पूरी करते हैं।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_6696"],
+      "worldlyConsequences": {
+        "ur": "دل میں بے اطمینانی، نعمت کی ناشکری اور وعدہ خلافی کی بری عادت۔",
+        "en": "Inner guilt, ingratitude after receiving Allah's favor, and weakening of personal integrity.",
+        "ar": "ضيق الصدر وكفران النعمة وضعف الأمانة في العهود.",
+        "hi": "मन में बेचैनी, अल्लाह की नेमत के प्रति कृतघ्नता और वादाख़िलाफ़ी की आदत।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ سے کیے گئے عہد کی بازپرس اور نذر پورا نہ کرنے کا گناہ۔",
+        "en": "Accountability before Allah for breaking a solemn vow made in His name.",
+        "ar": "المساءلة أمام الله يوم القيامة عن نقض النذر.",
+        "hi": "अल्लाह के नाम पर की गई मन्नत तोड़ने पर आख़िरत में जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دینی عہد و پیمان کی قدر کم ہوتی ہے اور قول و فعل میں تضاد پیدا ہوتا ہے۔",
+        "en": "Undermines the seriousness of religious commitments and creates inconsistency between words and deeds.",
+        "ar": "تضعيف هيبة العهود الشرعية وإيجاد التناقض بين القول والفعل.",
+        "hi": "धार्मिक संकल्पों की गंभीरता कम होती है और कथनी-करनी में अंतर आता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "بلا ضرورت نذر ماننے سے گریز کریں؛ محض دعا اور نفل نیکی کافی ہے",
+          "اگر نذر مان لی ہو تو اسے لکھ لیں اور شرائط پوری ہوتے ہی فوراً ادا کر دیں",
+          "صرف ایسی نذر مانیں جو شرعاً جائز اور آپ کی استطاعت میں ہو"
+        ],
+        "en": [
+          "Avoid making unnecessary vows; direct supplication and voluntary charity are better",
+          "Write down any vow made and fulfill it promptly once due",
+          "Ensure any commitment is strictly lawful and within your means"
+        ],
+        "ar": [
+          "تجنب إنشاء النذور والاكتفاء بالدعاء والصدقة المباشرة",
+          "تدوين النذر والمبادرة إلى الوفاء به فور وجوبه",
+          "التحقق من مشروعية المنذور والقدرة عليه"
+        ],
+        "hi": [
+          "अनावश्यक मन्नत मानने से बचें; सीधी दुआ और स्वैच्छिक नेकी बेहतर है",
+          "यदि मन्नत मानी हो तो उसे लिख लें और समय आते ही तुरंत पूरा करें",
+          "केवल वही संकल्प लें जो शरीअत के अनुरूप और आपकी क्षमता में हो"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "تاخیر اور کوتاہی پر اللہ سے توبہ کریں",
+          "اگر نذر طاعت کی ہو اور استطاعت موجود ہو تو جلد از جلد پوری کریں",
+          "اگر دائمی عجز ہو تو مستند مفتی سے کفارۂ یمین کے حکم کے مطابق تلافی کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for delaying or neglecting the vow",
+          "Fulfill the lawful vow as soon as possible if able",
+          "If permanently unable to fulfill it, offer expiation (kaffarah of an oath) per scholarly guidance"
+        ],
+        "ar": [
+          "التوبة من التسويف والتقصير",
+          "المبادرة إلى الوفاء بنذر الطاعة عند القدرة",
+          "إخراج كفارة يمين عند العجز الدائم وفق الإرشاد الفقهي"
+        ],
+        "hi": [
+          "देरी और लापरवाही पर अल्लाह से तौबा करें",
+          "सक्षम होने पर वैध मन्नत जल्द से जल्द पूरी करें",
+          "स्थायी असमर्थता की स्थिति में विद्वानों के मार्गदर्शन अनुसार क़सम का कफ़्फ़ारा अदा करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "جائز طاعت کی نذر کا پورا کرنا لازم ہے؛ معصیت (گناہ) کی نذر پوری کرنا حرام ہے اور جمہور کے نزدیک اس میں کفارۂ یمین یا توبہ ہے (فقہی مذاہب کی تفصیل کے مطابق)۔",
+        "en": "Lawful vows must be fulfilled; sinful vows must NOT be fulfilled (Bukhari 6696) and require repentance (and kaffarah per several jurists).",
+        "ar": "نذر الطاعة يجب الوفاء به، ونذر المعصية يحرم الوفاء به ويلزم فيه التوبة مع خلاف الفقهاء في وجوب الكفارة.",
+        "hi": "वैध मन्नत पूरी करना अनिवार्य है; गुनाह की मन्नत पूरी करना हराम है और उस पर तौबा (व कुछ मतों में कफ़्फ़ारा) आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "غیر اللہ (مثلاً کسی مزار یا مخلوق) کے نام کی نذر ماننا شرعاً حرام اور شرک کی سنگین صورت ہے؛ نذر صرف اللہ وحدہ لا شریک کے لیے مخصوص عبادت ہے۔",
+        "en": "Important theological note: Making a vow to anyone other than Allah (such as saints or shrines) is strictly prohibited and constitutes Shirk; vows are an act of worship exclusive to Allah alone.",
+        "ar": "تنبيه عقدي مهم: النذر عبادة لا تصرف إلا لله وحده، أما النذر لغير الله فمن الشرك المحرم.",
+        "hi": "महत्वपूर्ण अक़ीदा नोट: अल्लाह के अलावा किसी और के नाम की मन्नत मानना हराम और शिर्क है; मन्नत केवल अल्लाह के लिए विशिष्ट इबादत है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 22:29", "url": "https://quran.com/22/29"},
+        {"title": "Quran 76:7", "url": "https://quran.com/76/7"},
+        {"title": "Sahih al-Bukhari 6696", "url": "https://sunnah.com/bukhari:6696"}
+      ],
+      "relatedSinIds": ["breaking_promises", "shirk_akbar", "false_oath_yameen_ghamoos"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    },
+    {
+      "id": "seeking_worldly_gain_via_worship",
+      "arabicName": "إرادة الدنيا بعمل الآخرة",
+      "urduName": "عبادت اور دین کے ذریعے محض دنیا کمانا",
+      "englishName": "Seeking Purely Worldly Gain Through Worship",
+      "hindiName": "इबादत और दीन के ज़रिये केवल दुनिया कमाना",
+      "categoryId": "worship_sins",
+      "subcategoryId": "sincerity_worship",
+      "subcategoryLabel": {
+        "ur": "عبادت میں اخلاص",
+        "en": "Sincerity in Worship",
+        "ar": "الإخلاص في العبادة",
+        "hi": "इबादत में इख़्लास"
+      },
+      "definition": {
+        "ur": "ایسے اعمالِ آخرت (علمِ دین، تلاوت، دعوت، جہاد یا صدقہ) کو محض دنیاوی مال، شہرت یا منصب حاصل کرنے کا ذریعہ بنانا، بغیر رضائے الٰہی کے ارادے کے۔",
+        "en": "Performing acts intended for the Hereafter—such as sacred knowledge, Quran recitation, charity, or preaching—purely for wealth, status, or fame without seeking Allah's pleasure.",
+        "ar": "القيام بأعمال الآخرة كطلب العلم وتلاوة القرآن والإنفاق والدعوة لقصد المال أو الجاه أو الشهرة الدنيوية دون وجه الله.",
+        "hi": "आख़िरत के कामों (जैसे दीनी इल्म, तिलावत, दान या दावत) को अल्लाह की रज़ा के बजाय केवल धन, प्रसिद्धि या पद पाने का माध्यम बनाना।"
+      },
+      "explanation": {
+        "ur": "سورۃ ہود (11:15-16) میں ان لوگوں کے لیے سخت تنبیہ آئی ہے جو اپنے اعمال سے محض دنیا کی زینت چاہتے ہیں۔ صحیح مسلم (1905) میں ان تین افراد کا لرزہ خیز ذکر ہے جن سے جہنم کی آگ بھڑکائی جائے گی: عالم و قاری، سخی اور مجاہد جنہوں نے یہ عظیم اعمال محض لوگوں میں نام کمانے اور دنیاوی تعریف کے لیے کیے تھے۔",
+        "en": "Surah Hud (11:15–16) warns sternly against those who seek only worldly adornment through their deeds. Sahih Muslim (1905) recounts the chilling warning of the first three people with whom Hellfire will be kindled: a scholar/reciter, a charitable donor, and a fighter—each having acted solely for praise and status rather than for Allah.",
+        "ar": "حذر الله في سورة هود (11:15-16) ممن يريد بعمله الحياة الدنيا وزينتها. وجاء في صحيح مسلم (1905) حديث الثلاثة الذين تُسعّر بهم النار أولاً: قارئ وعالم ومنفق ومقاتل، لأنهم لم يريدوا وجه الله بل المدح والجاه.",
+        "hi": "सूरह हूद (11:15-16) में उन लोगों को कड़ी चेतावनी दी गई है जो अपने कर्मों से केवल सांसारिक शोभा चाहते हैं। सहीह मुस्लिम (1905) में उन तीन लोगों का भयावह उल्लेख है जिन्होंने केवल प्रसिद्धि के लिए बड़े नेक काम किए।"
+      },
+      "examples": {
+        "ur": [
+          "دینی علم یا قرآن کی تلاوت کو صرف شہرت، واہ واہ یا مالی منفعت کے لیے اختیار کرنا",
+          "سیاسی یا سماجی فائدے کے لیے صدقہ و خیرات کی نمائش کرنا",
+          "دینی خدمات کو ذاتی کاروبار اور مفاد پرستی کا آلہ بنانا"
+        ],
+        "en": [
+          "Pursuing religious scholarship or Quran recitation solely for fame, applause, or monetary gain",
+          "Displaying charity exclusively for political influence or commercial branding",
+          "Exploiting religious service as a purely self-serving business tool"
+        ],
+        "ar": [
+          "تعلم العلم الشرعي أو قراءة القرآن لمجرد الشهرة أو المال",
+          "التصدق بقصد المكاسب السياسية أو الدعاية الشخصية",
+          "استغلال العمل الدعوي لتحقيق المصالح الدنيوية المحضة"
+        ],
+        "hi": [
+          "दीनी इल्म या क़ुरआन की तिलावत केवल प्रसिद्धि या धन के लिए करना",
+          "राजनीतिक या व्यावसायिक लाभ के लिए दान का दिखावा करना",
+          "धार्मिक सेवा को केवल स्वार्थ का साधन बनाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ عبادت کی روح یعنی اخلاص کو ختم کر دیتا ہے اور عملِ صالح کو برباد کر کے شرکِ اصغر کے دائرے میں لے آتا ہے۔",
+        "en": "It destroys sincerity (ikhlas), nullifies righteous deeds, and enters the grave realm of minor shirk.",
+        "ar": "يهدم روح العبادة وهو الإخلاص، ويحبط العمل الصالح، ويدخل في الشرك الأصغر.",
+        "hi": "यह इबादत की आत्मा (इख़्लास) को नष्ट कर देता है, नेक अमल को बर्बाद करता है और शिर्क-ए-असग़र के दायरे में आता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ ہود (11:15-16) میں اعمال کے حبط ہونے اور صحیح مسلم (1905) میں جہنم کی سخت وعید کے باعث یہ کبیرہ گناہ اور شرکِ خفی ہے۔",
+        "en": "Classified as a major sin and hidden shirk due to the nullification of deeds in Surah Hud (11:15–16) and the severe Hellfire warning in Sahih Muslim (1905).",
+        "ar": "من الكبائر والشرك الخفي لورود حبط العمل في سورة هود (11:15-16) والوعيد الشديد في صحيح مسلم (1905).",
+        "hi": "सूरह हूद (11:15-16) में कर्मों के व्यर्थ होने और सहीह मुस्लिम (1905) में जहन्नम की कड़ी चेतावनी के कारण यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 11,
+          "startAyah": 15,
+          "endAyah": 16,
+          "contextNote": {
+            "ur": "جو لوگ اپنے اعمال سے محض دنیا اور اس کی زینت چاہتے ہیں، آخرت میں ان کے اعمال ضائع ہو جاتے ہیں۔",
+            "en": "Warns that those who desire only worldly life and its splendor through their deeds will find their efforts nullified in the Hereafter.",
+            "ar": "التحذير من إرادة الدنيا وزينتها بالعمل وحبط الأجر في الآخرة.",
+            "hi": "जो लोग अपने कर्मों से केवल दुनिया और उसकी शोभा चाहते हैं, आख़िरत में उनके कर्म व्यर्थ हो जाएंगे।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_1905"],
+      "worldlyConsequences": {
+        "ur": "دل کی بے چینی، تعریف و تنقید کا غلام بن جانا، اور دینی برکت کا خاتمہ۔",
+        "en": "Restlessness, enslavement to public approval, and loss of spiritual blessing.",
+        "ar": "اضطراب القلب والتعلق بمدح الناس وذهاب بركة العلم والعمل.",
+        "hi": "दिल की बेचैनी, लोगों की प्रशंसा का गुलाम बनना और आध्यात्मिक बरकत की समाप्ति।"
+      },
+      "afterlifeWarnings": {
+        "ur": "آخرت میں ان عظیم اعمال کا کوئی ثواب نہیں ملے گا بلکہ نیت کے فساد پر سخت عذاب کی وعید ہے۔",
+        "en": "Complete loss of reward in the Hereafter alongside the severe warning recorded in Sahih Muslim (1905).",
+        "ar": "حبط العمل في الآخرة والتعرض للوعيد الشديد في حديث مسلم (1905).",
+        "hi": "आख़िरत में ऐसे कर्मों का कोई सवाब नहीं मिलेगा और नियत की ख़राबी पर सख़्त सज़ा की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دینی خدمات پر عوام کا اعتماد ختم ہوتا ہے اور اخلاص کی جگہ مفاد پرستی رواج پاتی ہے۔",
+        "en": "Erodes community trust in religious leadership and replaces sincerity with opportunism.",
+        "ar": "إضعاف ثقة الناس بالدعاة والعمل الخيري وانتشار النفعية.",
+        "hi": "धार्मिक सेवाओं पर समाज का भरोसा कम होता है और इख़्लास की जगह स्वार्थ ले लेता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہر دینی عمل سے پہلے اور دوران میں اپنی نیت کا محاسبہ کرتے رہیں",
+          "پوشیدہ نیکیوں (خفیہ صدقہ، تنہائی کی نماز) کی کثرت کریں",
+          "اللہ سے اخلاص اور شرکِ خفی سے پناہ کی دعا مانگتے رہیں"
+        ],
+        "en": [
+          "Audit and renew your intention before, during, and after every act of worship",
+          "Cultivate secret righteous deeds known only to Allah",
+          "Supplicate regularly for sincerity and protection from hidden shirk"
+        ],
+        "ar": [
+          "مراقبة النية وتجديدها قبل العمل وأثناءه وبعده",
+          "الإكثار من خبايا الأعمال الصالحة في السر",
+          "الإلحاح في الدعاء بالإخلاص والسلامة من الشرك الخفي"
+        ],
+        "hi": [
+          "हर नेक काम से पहले और उसके दौरान अपनी नियत की जांच करते रहें",
+          "गुप्त नेकियों (गुप्त दान, एकांत की इबादत) को बढ़ाएं",
+          "अल्लाह से इख़्लास और छिपे शिर्क से सुरक्षा की दुआ मांगें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "نیت کے فساد اور دنیا طلبی پر اللہ سے سچی توبہ کریں",
+          "اپنی دینی خدمات کو خالص رضائے الٰہی کی نیت سے ازسرِ نو سنواریں",
+          "لوگوں کی تعریف کے بجائے اللہ کی قبولیت کو ہدف بنائیں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for corrupt intentions",
+          "Re-anchor your religious service solely to seeking Allah's pleasure",
+          "Measure success by Allah's acceptance rather than applause or income"
+        ],
+        "ar": [
+          "التوبة الصادقة من فساد القصد وإرادة الدنيا",
+          "تصحيح النية وجعل رضوان الله وحده غاية العمل",
+          "الزهد في مدح الناس وتعلق القلب بقبول الله"
+        ],
+        "hi": [
+          "नियत की ख़राबी और दुनियावी लालच पर अल्लाह से सच्ची तौबा करें",
+          "अपनी धार्मिक सेवा को फिर से केवल अल्लाह की प्रसन्नता के लिए समर्पित करें",
+          "लोगों की प्रशंसा के बजाय अल्लाह की स्वीकृति को लक्ष्य बनाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ دل کا گناہ اور حقِ الٰہی ہے؛ اس کی اصلاح خلوصِ نیت اور توبہ سے ہوتی ہے۔ البتہ اگر دین کے نام پر کسی کا مال دھوکے سے لیا ہو تو اسے واپس کرنا لازم ہے۔",
+        "en": "Primarily a sin of the heart requiring sincere repentance and renewal of intention; if anyone's money was taken deceitfully in religion's name, financial restitution is also obligatory.",
+        "ar": "هو ذنب قلبي علاجه التوبة وتصحيح النية، وإن أُخذ مال أحد بخداع باسم الدين وجب رده.",
+        "hi": "यह दिल का गुनाह है जिसका उपचार तौबा और नियत की शुद्धि है; यदि धर्म के नाम पर किसी से धोखे से धन लिया हो तो उसे लौटाना भी अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فقہی وضاحت: کسی امام، مؤذن یا استادِ قرآن کا وقف یا معاشرے سے مقررہ معقول وظیفہ/تنخواہ لینا تاکہ وہ اپنی ضروریات پوری کر کے تعلیم و خدمت جاری رکھ سکے، اس وعید میں داخل نہیں بشرطیکہ اصل مقصود رضائے الٰہی اور خدمتِ دین ہو۔",
+        "en": "Important scholarly distinction: Accepting a fair stipend or salary as an imam, muezzin, or Quran teacher to sustain one's family while serving sincerely for Allah's sake does not fall under this blameworthy sin; the prohibition targets making worldly gain the sole objective.",
+        "ar": "تنبيه فقهي مهم: لا يدخل في هذا الوعيد أخذ الإمام أو معلم القرآن رزقاً أو راتباً من الأوقاف أو الجهات المختصة للتفرغ للتعليم، ما دام أصل قصده وجه الله وخدمة الدين.",
+        "hi": "महत्वपूर्ण फ़िक़ही स्पष्टीकरण: किसी इमाम या क़ुरआन शिक्षक द्वारा परिवार के भरण-पोषण के लिए उचित वेतन लेना इस चेतावनी में नहीं आता, बशर्ते उसका मूल उद्देश्य अल्लाह की प्रसन्नता और दीन की सेवा हो।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 11:15-16", "url": "https://quran.com/11/15-16"},
+        {"title": "Sahih Muslim 1905", "url": "https://sunnah.com/muslim:1905"}
+      ],
+      "relatedSinIds": ["showing_off_riya", "corrupt_intention_niyyah", "excessive_love_of_dunya"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    }
+  ]
+}

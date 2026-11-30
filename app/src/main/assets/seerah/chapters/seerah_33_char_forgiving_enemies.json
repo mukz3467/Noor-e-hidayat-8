@@ -1,0 +1,740 @@
+{
+  "articleId": "seerah_33_char_forgiving_enemies",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This concluding chapter synthesizes primary Quranic injunctions on forgiveness and clemency (Surah Fussilat 41:34, Surah al-A'raf 7:199, Surah Yusuf 12:92, Surah an-Nur 24:22) and Tier-1 Sahih Hadith (Sahih al-Bukhari 1269, 2910, 3231, 4072, 4139; Sahih Muslim 2328, 2588) alongside classical Seerah accounts of the Conquest of Makkah and post-conflict reconciliation in Sirat Ibn Hisham, Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum. Distinctions between personal pardon and public justice, as well as varying classical reports on specific incidents, are presented transparently.",
+    "ur": "یہ اختتامی باب عفو و درگزر اور دشمنوں سے مصالحت پر بنیادی قرآنی احکام (سورۃ فصلت 41:34، سورۃ الاعراف 7:199، سورۃ یوسف 12:92، سورۃ النور 24:22) اور صحیح بخاری و مسلم کی درجہ اول احادیث (بخاری 1269، 2910، 3231، 4072، 4139؛ مسلم 2328، 2588) کو سیرت ابن ہشام، زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم میں محفوظ فتحِ مکہ کے عام معافی نامے اور تاریخی واقعات کے ساتھ یکجا کرتا ہے۔ ذاتی معافی اور عوامی عدل کے فرق نیز مخصوص واقعات کی مختلف روایات کو دیانت داری سے واضح کیا گیا ہے۔",
+    "ar": "يجمع هذا الفصل الختامي النصوص القرآنية التأسيسية في العفو والصفح (فصلت 41:34، الأعراف 7:199، يوسف 12:92، النور 24:22) وأحاديث الصحيحين (البخاري 1269، 2910، 3231، 4072، 4139؛ ومسلم 2328، 2588) مع روايات السيرة الموثقة حول العفو العام يوم فتح مكة في سيرة ابن هشام وزاد المعاد والبداية والنهاية والرحيق المختوم، مع بيان الفرق بين العفو الشخصي والعدالة العامة وذكر الفروق التاريخية بأمانة.",
+    "hi": "यह समापन अध्याय क्षमा, दया और पूर्व विरोधियों के साथ मेल-मिलाप पर मूल कुरआनी आदेशों (सूरह फ़ुस्सिलत 41:34, सूरह अल-आराफ़ 7:199, सूरह यूसुफ़ 12:92, सूरह अन-नूर 24:22) तथा सहीह अल-बुख़ारी व सहीह मुस्लिम की प्रथम-श्रेणी प्रामाणिक हदीसों (बुख़ारी 1269, 2910, 3231, 4072, 4139; मुस्लिम 2328, 2588) को सीरत इब्न हिशाम, ज़ाद अल-मआद, अल-बिदायह वन-निहायह और अर-रहीक़ अल-मख़्तूम के मक्का-विजय के आम क्षमादान विवरणों के साथ प्रस्तुत करता है। व्यक्तिगत क्षमा और सार्वजनिक न्याय के अंतर तथा ऐतिहासिक मतभेदों को पारदर्शिता से स्पष्ट किया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: The Culture of Blood Vengeance (Tha'r) in Pre-Islamic Arabia",
+        "ur": "1. تاریخی پس منظر: عہدِ جاہلیت کے عرب میں انتقام (ثأر) کی ثقافت",
+        "ar": "1. الخلفية التاريخية: ثقافة الثأر والانتقام في الجزيرة العربية قبل الإسلام",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: इस्लाम-पूर्व अरब में रक्त-प्रतिशोध (सअर) की संस्कृति"
+      },
+      "paragraphs": {
+        "en": [
+          "To appreciate the staggering moral revolution of the Prophet Muhammad's ﷺ forgiveness, one must first understand the code of blood vengeance (tha'r) that governed pre-Islamic Arabia. In tribal poetry and customary law, forgiving an enemy from a position of power was frequently ridiculed as weakness, while nursing a grudge for decades and exacting disproportionate retaliation across entire clans was celebrated as manly honor. Wars such as Basus and Dahis wal-Ghabra burned for forty years over single slights or slain animals because tribal honor forbade letting an injury go unavenged.",
+          "Over twenty-one years of prophetic mission, Muhammad ﷺ endured virtually every form of personal and political hostility imaginable: public mockery, slander, economic siege in the valley of Abu Talib, stones hurled until his sandals filled with blood at Ta'if, assassination plots on the night of Hijrah, the confiscation of his Companions' homes and livelihoods, the brutal killing and mutilation of his beloved uncle Hamzah (RA) at Uhud, coordinated armies marching to annihilate Madinah at Badr, Uhud, and Khandaq, and internal subversion led by the chief hypocrite Abdullah ibn Ubayy ibn Salul.",
+          "By the eighth year after Hijrah, however, the balance of power had shifted completely. The Prophet ﷺ stood at the head of ten thousand disciplined believers entering Makkah victorious—possessing total military, political, and legal authority over the very leaders who had tortured, exiled, and fought his community for two decades. It was precisely at this pinnacle of power—when forgiveness could never be dismissed as helplessness—that his clemency shattered the ancient cycle of vengeance forever."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ کے عفو و درگزر کے عظیم اخلاقی انقلاب کو سمجھنے کے لیے پہلے عہدِ جاہلیت کے عرب کی انتقامی ثقافت (ثأر) کو سمجھنا ضروری ہے۔ قبائلی شاعری اور عرفِ عام میں قدرت کے باوجود دشمن کو معاف کر دینا عموماً کمزوری سمجھا جاتا تھا، جبکہ دہائیوں تک کینہ پالنا اور پورے قبیلوں سے بڑھ چڑھ کر بدلہ لینا شجاعت اور غیرت کی علامت قرار پاتا تھا۔ حربِ بسوس اور داحس و غبراء جیسی جنگیں معمولی تنازعات پر چالیس چالیس سال تک بھڑکتی رہیں کیونکہ قبائلی انا انتقام کے بغیر صلح کو قبول نہ کرتی تھی۔",
+          "اکیس سالہ نبوی مشن کے دوران محمد ﷺ نے ذاتی اور سیاسی مخالفت کی تقریباً ہر ممکن شدت برداشت کی: سرِ عام تمسخر، بہتان تراشی، شعبِ ابی طالب کا تین سالہ معاشی مقاطعہ، طائف میں پتھروں کی بارش یہاں تک کہ جوتے خون سے بھر گئے، ہجرت کی شب قتل کی سازش، صحابہؓ کے گھروں اور اموال پر قبضہ، غزوہ احد میں محبوب چچا حضرت حمزہؓ کی شہادت و مثلہ، بدر و احد و خندق میں مدینہ کو مٹانے کے لیے لشکر کشی، اور مدینہ کے اندر رئیس المنافقین عبد اللہ بن ابی کی مسلسل ریشہ دوانیاں۔",
+          "تاہم آٹھویں ہجری تک طاقت کا توازن مکمل طور پر پلٹ چکا تھا۔ نبی اکرم ﷺ دس ہزار منظم مجاہدین کے ساتھ فاتحانہ مکہ مکرمہ میں داخل ہوئے—اور ان تمام سرداروں پر مکمل عسکری و سیاسی اختیار رکھتے تھے جنہوں نے بیس برس تک مسلمانوں کو ستایا اور جلاوطن کیا تھا۔ عین قدرت کے اس بامِ عروج پر—جب معافی کو کبھی عاجزی نہیں کہا جا سکتا تھا—آپ ﷺ کے عفو نے صدیوں پرانے انتقامی چکر کو ہمیشہ کے لیے توڑ دیا۔"
+        ],
+        "ar": [
+          "لفهم حجم الثورة الأخلاقية في عفو النبي محمد ﷺ، لا بد من استحضار ثقافة الثأر التي حكمت الجزيرة العربية قبل الإسلام؛ فقد كان العفو عن الخصم عند القدرة يُعدّ في كثير من الأعراف الجاهلية ضعفاً، بينما كان حفظ الضغينة لعقود والانتقام المضاعف من القبيلة كلها يُمجَّد في الشعر بوصفه ذروة المروءة. وقد اشتعلت حروب كالبسوس وداحس والغبراء أربعين عاماً بسبب إساءة عابرة لأن العصبية أبت كسر حلقة الانتقام.",
+          "وعلى مدى واحد وعشرين عاماً من الدعوة، تعرّض النبي ﷺ لأقسى أشكال العدوان الشخصي والسياسي: السخرية والاتهام، الحصار الاقتصادي في شعب أبي طالب، رجم الطائف حتى سال الدم من قدميه الشريفتين، مؤامرة الاغتيال ليلة الهجرة، مصادرة دور المهاجرين وأموالهم، استشهاد عمه الحبيب حمزة رضي الله عنه والتمثيل بجثمانه في أحد، وزحف الجيوش لاستئصال المدينة في بدر وأحد والأحزاب، إلى جانب كيد المنافقين في الداخل بقيادة عبد الله بن أبي.",
+          "ومع حلول السنة الثامنة للهجرة انقلبت موازين القوة بالكامل، فدخل النبي ﷺ مكة فاتحاً على رأس عشرة آلاف من الصحابة يملك كامل القدرة العسكرية والسياسية على محاسبة أولئك الزعماء الذين حاربوه عشرين عاماً. وفي ذروة القدرة تلك—حيث لا يُظن بالعفو عجزاً—أطلق ﷺ أعظم نموذج للصفح في التاريخ، محطماً دوامة الثأر إلى الأبد."
+        ],
+        "hi": [
+          "पैग़ंबर मुहम्मद ﷺ की क्षमाशीलता की महान नैतिक क्रांति को समझने के लिए इस्लाम-पूर्व अरब की रक्त-प्रतिशोध (सअर) संस्कृति को समझना आवश्यक है। क़बायली काव्य और प्रथागत कानून में शक्ति होने के बावजूद शत्रु को क्षमा करना प्रायः कमज़ोरी माना जाता था, जबकि दशकों तक वैर पालना और पूरे क़बीलों से बदला लेना शौर्य समझा जाता था। बसूस और दाहिस-ग़बरा जैसे युद्ध छोटे विवादों पर चालीस वर्षों तक चलते रहे।",
+          "इक्कीस वर्षों के नबवी मिशन के दौरान मुहम्मद ﷺ ने व्यक्तिगत और राजनीतिक शत्रुता के लगभग हर रूप को सहा: सार्वजनिक उपहास, लांछन, शिअब अबी तालिब में आर्थिक बहिष्कार, ताइफ़ में पथराव जिससे आपके जूते रक्त से भर गए, हिजरत की रात हत्या का षड्यंत्र, सहाबा की संपत्तियों का हरण, उहुद में प्रिय चाचा हम्ज़ा (रज़ि.) की शहादत और अंग-भंग, बद्र, उहुद व ख़ंदक़ में मदीना को मिटाने के सैन्य अभियान, तथा मदीना के भीतर अब्दुल्लाह इब्न उबय्य की कपटपूर्ण साज़िशें।",
+          "आठवीं हिजरी तक शक्ति का संतुलन पूरी तरह बदल चुका था। पैग़ंबर ﷺ दस हज़ार अनुशासित विश्वासियों के साथ विजेता के रूप में मक्का में प्रवेश कर रहे थे और उन सभी नेताओं पर पूर्ण अधिकार रखते थे जिन्होंने बीस वर्षों तक उनके समुदाय का उत्पीड़न किया था। शक्ति के इसी चरम शिखर पर—जहाँ क्षमा को कभी विवशता नहीं कहा जा सकता था—आपकी उदारता ने प्रतिशोध के प्राचीन चक्र को सदा के लिए तोड़ दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapters on pre-Islamic tribal vengeance, the ordeal at Ta'if, and the Conquest of Makkah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Chronicle of Makkan persecution, Uhud, and the entry into Makkah in 8 AH",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Forgiveness Formed Under Hardship: Ta'if, Uhud & Everyday Provocation",
+        "ur": "2. آزمائشوں میں تربیت یافتہ عفو: طائف، احد اور روزمرہ کی اشتعال انگیزیاں",
+        "ar": "2. العفو في أشد المحن: الطائف وأحد والمواقف اليومية",
+        "hi": "2. कठिन परीक्षाओं में निखरी क्षमा: ताइफ़, उहुद और दैनिक उकसावे"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ clemency at the Conquest of Makkah was not a sudden political tactic; it was the mature fruit of a lifelong disposition demonstrated even in his darkest hours. In Sahih al-Bukhari (3231), Aishah (RA) asked the Prophet ﷺ whether any day in his life had been harder than the Battle of Uhud. He answered that the hardest day was his rejection at Ta'if: bloodied and exhausted, he had left the town when Jibril (AS) appeared accompanied by the Angel of the Mountains, who offered to crush the two mountains of Makkah (al-Akhshabayn) down upon the hostile population at a single word from him. Instead of calling down destruction, the Prophet ﷺ replied: 'Rather, I hope that Allah will bring forth from their descendants people who will worship Allah alone and associate nothing with Him.'",
+          "Even in the chaos of the Battle of Uhud—with his face wounded, his tooth fractured, and seventy Companions slain—when urged to invoke a curse against the polytheists, he refused and prayed instead for guidance and mercy (Sahih Muslim 2599: 'I was not sent as a curser, rather I was sent as a mercy').",
+          "In ordinary life, Aishah (RA) summarized his temperament in Sahih Muslim (2328): the Messenger of Allah ﷺ never struck anyone with his hand—neither a woman nor a servant—except when fighting in the path of Allah, and he never took personal revenge for any wrong committed against himself; he acted decisively only when the sacred bounds and public rights established by Allah were violated."
+        ],
+        "ur": [
+          "فتحِ مکہ کے موقع پر نبی اکرم ﷺ کا عام عفو کوئی اچانک سیاسی حکمتِ عملی نہ تھا بلکہ ایک عمر بھر کی اخلاقی طبیعت کا ثمرہ تھا جس کا مظاہرہ آپ ﷺ نے سخت ترین مصائب میں بھی فرمایا۔ صحیح بخاری (3231) میں حضرت عائشہؓ نے دریافت کیا کہ کیا آپ ﷺ پر غزوہ احد سے زیادہ سخت کوئی دن آیا ہے؟ آپ ﷺ نے طائف کے دن کا ذکر فرمایا جب لہولہان اور غمگین حالت میں واپسی پر حضرت جبریلؑ پہاڑوں کے فرشتے کے ساتھ حاضر ہوئے اور پیشکش کی کہ اگر آپ ﷺ حکم فرمائیں تو مکہ کے دو پہاڑ (اخشبین) ان پر ملا دیے جائیں۔ ہلاکت کی بددعا کے بجائے آپ ﷺ نے فرمایا: 'بلکہ مجھے امید ہے کہ اللہ ان کی نسلوں سے ایسے لوگ پیدا فرمائے گا جو صرف ایک اللہ کی عبادت کریں گے اور اس کے ساتھ کسی کو شریک نہ ٹھہرائیں گے۔'",
+          "حتیٰ کہ غزوہ احد کے ہولناک لمحات میں—جب آپ ﷺ کا چہرہ مبارک زخمی ہوا، دندانِ مبارک شہید ہوئے اور ستر صحابہؓ شہید ہو چکے تھے—جب مشرکین پر بددعا کی درخواست کی گئی تو آپ ﷺ نے انکار فرمایا (صحیح مسلم 2599: 'مجھے لعنت کرنے والا بنا کر نہیں بھیجا گیا، بلکہ مجھے رحمت بنا کر بھیجا گیا ہے')۔",
+          "روزمرہ زندگی میں حضرت عائشہؓ نے آپ ﷺ کے مزاج کا خلاصہ صحیح مسلم (2328) میں یوں بیان فرمایا کہ رسول اللہ ﷺ نے کبھی اپنے ہاتھ سے کسی عورت یا خادم کو نہیں مارا، اور کبھی اپنی ذات کے معاملے میں کسی سے انتقام نہیں لیا؛ آپ ﷺ صرف اسی وقت مؤاخذہ فرماتے جب اللہ کی مقرر کردہ حرمتیں اور عوامی حدود پامال کی جاتیں۔"
+        ],
+        "ar": [
+          "لم يكن عفو النبي ﷺ يوم فتح مكة مناورة سياسية طارئة، بل كان ثمرة طبيعية لسجية راسخة تجلت في أحلك ساعات المحنة. ففي صحيح البخاري (3231) سألت عائشة رضي الله عنها النبي ﷺ هل أتى عليه يوم كان أشد من يوم أحد، فذكر لها يوم الطائف، وكيف جاءه جبريل عليه السلام ومعه ملك الجبال يعرض عليه أن يطبق عليهم الأخشبين إن شاء، فأجابه النبي ﷺ بكلمته الخالدة: «بل أرجو أن يخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئاً».",
+          "وحتى في غمرة معركة أحد وقد شُجّ وجهه الشريف وكُسرت رباعيته واستُشهد سبعون من أصحابه، طُلب منه أن يدعو على المشركين فأبى وقال كما في صحيح مسلم (2599): «إني لم أُبعث لعّاناً، وإنما بُعثت رحمة».",
+          "وفي الحياة اليومية لخّصت أم المؤمنين عائشة رضي الله عنها خلقه ﷺ في صحيح مسلم (2328) بقولها: ما ضرب رسول الله ﷺ شيئاً قط بيده، ولا امرأة ولا خادماً، إلا أن يجاهد في سبيل الله، وما نيل منه شيء قط فينتقم من صاحبه، إلا أن يُنتهك شيء من محارم الله فينتقم لله عز وجل."
+        ],
+        "hi": [
+          "मक्का-विजय के अवसर पर पैग़ंबर ﷺ की क्षमाशीलता कोई आकस्मिक राजनीतिक रणनीति नहीं थी, बल्कि जीवनभर के उस स्वभाव का परिपक्व फल थी जो आपके सबसे कठिन दिनों में भी प्रकट हुआ था। सहीह अल-बुख़ारी (3231) में आयशा (रज़ि.) ने पूछा कि क्या उहुद के दिन से अधिक कठिन कोई दिन आपके जीवन में आया था? आपने ताइफ़ के दिन का उल्लेख किया, जब लहूलुहान अवस्था में जिब्रील (अलै.) पर्वतों के फ़रिश्ते के साथ आए और मक्का के दोनों पहाड़ों को विरोधी लोगों पर मिला देने का प्रस्ताव रखा। विनाश माँगने के बजाय आपने कहा: 'बल्कि मुझे आशा है कि अल्लाह उनकी संतानों में से ऐसे लोग उत्पन्न करेगा जो केवल एक अल्लाह की उपासना करेंगे।'",
+          "उहुद के भीषण युद्ध में भी—जब आपका चेहरा घायल था, दाँत टूट चुका था और सत्तर सहाबा शहीद हो चुके थे—जब विरोधियों को श्राप देने का आग्रह किया गया तो आपने अस्वीकार कर दिया (सहीह मुस्लिम 2599: 'मुझे श्राप देने वाला बनाकर नहीं, बल्कि दया बनाकर भेजा गया है')।",
+          "दैनिक जीवन में आयशा (रज़ि.) ने सहीह मुस्लिम (2328) में आपके स्वभाव का सार बताया कि पैग़ंबर ﷺ ने कभी अपने हाथ से किसी स्त्री या सेवक को नहीं मारा और कभी अपने व्यक्तिगत अपमान का बदला नहीं लिया; आप तभी दंडित करते थे जब अल्लाह द्वारा निर्धारित सार्वजनिक सीमाओं और अधिकारों का उल्लंघन होता।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3231 (Aishah's narration of Ta'if and the Angel of the Mountains)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3231"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2328 (never taking personal revenge) & Hadith 2599 ('I was sent as a mercy')",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2328"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Chronological Account: Five Landmark Moments of Prophetic Forgiveness",
+        "ur": "3. ترتیب وار تفصیل: نبوی عفو و درگزر کے پانچ عظیم تاریخی واقعات",
+        "ar": "3. السرد التاريخي: خمس محطات كبرى في العفو النبوي عن الخصوم",
+        "hi": "3. कालानुक्रमिक विवरण: नबवी क्षमाशीलता के पाँच ऐतिहासिक पड़ाव"
+      },
+      "paragraphs": {
+        "en": [
+          "First: The Desert Assassin (Dhat ar-Riqa' / Najd expedition). Sahih al-Bukhari (2910 & 4139) narrates from Jabir ibn Abdullah (RA) that while the Prophet ﷺ rested alone beneath a desert tree with his sword hanging on a branch, an enemy Bedouin fighter (named Ghawrath ibn al-Harith in classical commentaries) crept up, seized the Prophet's ﷺ own sword, and raised it over his head crying, 'Who will protect you from me?' The Prophet ﷺ answered with serene certainty, 'Allah!' Trembling struck the attacker's hand and the sword clattered to the ground. Taking back the blade, the Prophet ﷺ asked calmly, 'And who will protect you from me now?' The man pleaded, 'Be the better taker of life (or be noble in taking vengeance)!' Rather than punishing or even detaining him, the Prophet ﷺ forgave him on the spot and sent him back unharmed to his tribe, where the man proclaimed that he had just come from the best of all human beings.",
+          "Second: The General Amnesty at the Conquest of Makkah (Ramadan 8 AH). Entering the sacred city with his head bowed in humility before Allah, the Prophet ﷺ instructed his commanders not to fight unless attacked. When he stood at the doorway of the Ka'bah before the assembled Quraysh—who trembled expecting retaliation for twenty years of persecution—he asked, 'O people of Quraysh, what do you think I am about to do with you?' They answered, 'Good; you are a noble brother and the son of a noble brother.' Classical Seerah works (Sirat Ibn Hisham, Zad al-Ma'ad, Al-Bidaya wa al-Nihaya) record that he echoed the words of Prophet Yusuf (AS) in Surah Yusuf (12:92)—'No blame will there be upon you today'—and declared a sweeping general amnesty: 'Go, for you are the freed ones (Idhhabu fa-antum at-tulaqa').'",
+          "Third: Reconciling the Fiercest Former Leaders. Through that amnesty, some of Islam's staunchest former adversaries were transformed into lifelong servants of the community: Abu Sufyan ibn Harb (commander at Uhud and Khandaq), Hind bint Utbah (who had instigated the mutilation of Hamzah RA), Ikrimah ibn Abi Jahl (son of Abu Jahl, who fled toward Yemen until his wife Umm Hakim secured a full pardon from the Prophet ﷺ), Safwan ibn Umayyah (who was granted four months of safe reflection before embracing Islam freely), and Suhayl ibn Amr (the tough Quraysh negotiator at Hudaybiyyah).",
+          "Fourth: Forgiving Wahshi ibn Harb, Killer of Hamzah (RA). Few personal losses pained the Prophet ﷺ more deeply than the martyrdom of his beloved uncle and foster-brother Hamzah ibn Abd al-Muttalib (RA) at Uhud. Yet as narrated in Sahih al-Bukhari (4072), when Wahshi ibn Harb—the spearman who had killed Hamzah—came to Madinah repentant and uttered the testimony of faith, the Prophet ﷺ fully accepted his Islam and guaranteed his life and dignity, asking only gently that Wahshi keep his face out of sight so the sight would not reopen the raw human grief over Hamzah.",
+          "Fifth: Compassion Toward Abdullah ibn Ubayy's Family (9 AH). Even toward Abdullah ibn Ubayy ibn Salul—who had abandoned the Muslim army with a third of its troops before Uhud and spearheaded the slander (Ifk) against Aishah (RA)—when his devout believing son Abdullah came weeping upon his father's death asking for the Prophet's ﷺ own shirt as a burial shroud, the Prophet ﷺ gave him his shirt out of sheer mercy and consideration for the faithful son (Sahih al-Bukhari 1269), until Quranic revelation (Surah at-Tawbah 9:84) subsequently established the permanent legal rule prohibiting funeral prayers for confirmed hypocrites."
+        ],
+        "ur": [
+          "اول: صحرا میں تلوار سونتنے والے حملہ آور کی معافی (غزوہ ذات الرقاع / نجد)۔ صحیح بخاری (2910 اور 4139) میں حضرت جابر بن عبد اللہؓ سے روایت ہے کہ نبی اکرم ﷺ ایک درخت کے سائے میں تنہا آرام فرما رہے تھے اور آپ کی تلوار شاخ پر لٹکی تھی کہ دشمن قبیلے کا ایک بدو (شارحین کے مطابق غورث بن حارث) چپکے سے آیا، آپ ﷺ کی تلوار اتار لی اور سونت کر بولا: 'تجھے مجھ سے کون بچائے گا؟' آپ ﷺ نے کامل اطمینان سے فرمایا: 'اللہ!' اس پر اس کے ہاتھ کانپ گئے اور تلوار زمین پر گر پڑی۔ آپ ﷺ نے تلوار اٹھا کر فرمایا: 'اب تجھے مجھ سے کون بچائے گا؟' اس نے گڑگڑا کر کہا: 'آپ بہترین پکڑ کرنے والے (یا احسان کرنے والے) بن جائیں!' آپ ﷺ نے اسے سزا دینا تو درکنار قید بھی نہ کیا بلکہ فوراً معاف کر کے محفوظ واپس بھیج دیا؛ اس نے اپنی قوم میں جا کر اعلان کیا کہ میں تمام انسانوں میں سب سے بہترین شخص کے پاس سے آیا ہوں۔",
+          "دوم: فتحِ مکہ کا تاریخی عام معافی نامہ (رمضان 8 ہجری)۔ شہرِ مکہ میں اللہ کے حضور عاجزی سے سر جھکائے داخل ہوتے ہوئے آپ ﷺ نے لشکر کو بلا ضرورت جنگ نہ کرنے کا حکم دیا۔ پھر بیت اللہ کے دروازے پر کھڑے ہو کر قریش کے خوفزدہ مجمع سے—جو بیس سالہ ظلم کے بدلے کے منتظر تھے—پوچھا: 'اے قریش! تمہارا کیا گمان ہے کہ میں تمہارے ساتھ کیا معاملہ کرنے والا ہوں؟' انہوں نے کہا: 'بھلائی کا، آپ کریم بھائی اور کریم بھائی کے بیٹے ہیں۔' سیرت ابن ہشام، زاد المعاد اور البدایہ والنہایہ میں منقول ہے کہ آپ ﷺ نے حضرت یوسفؑ کے قرآنی الفاظ (سورۃ یوسف 12:92) دوہرائے: 'آج تم پر کوئی ملامت نہیں' اور عام معافی کا اعلان فرمایا: 'جاؤ، تم سب آزاد ہو (اِذْهَبُوا فَأَنْتُمُ الطُّلَقَاءُ)۔'",
+          "سوم: بدترین سابق مخالفین سے مصالحت۔ اس عام معافی کے نتیجے میں اسلام کے سخت ترین سابق مخالفین امت کے مخلص خادم بن گئے: ابو سفیان بن حرب (احد و خندق کے سپہ سالار)، ہند بنت عتبہ (جنہوں نے حضرت حمزہؓ کی شہادت پر اکسایا تھا)، عکرمہ بن ابی جہل (جو یمن کی طرف بھاگ گئے تھے مگر اہلیہ ام حکیم کی درخواست پر آپ ﷺ نے مکمل امان دی)، صفوان بن امیہ (جنہیں آزادانہ غور و فکر کے لیے چار ماہ کی مہلت دی گئی)، اور سہیل بن عمرو (حدیبیہ کے سخت گیر مذاکرات کار)۔",
+          "چہارم: قاتلِ حمزہؓ، وحشی بن حرب کی معافی۔ نبی اکرم ﷺ کے لیے غزوہ احد میں محبوب چچا اور رضاعی بھائی حضرت حمزہؓ کی شہادت سے بڑھ کر شاید ہی کوئی ذاتی صدمہ ہو۔ اس کے باوجود صحیح بخاری (4072) کے مطابق جب حضرت حمزہؓ پر نیزہ چلانے والے وحشی بن حرب تائب ہو کر مدینہ آئے اور کلمہ شہادت پڑھا تو آپ ﷺ نے ان کا اسلام مکمل قبول فرمایا اور ان کی جان و عزت کو تحفظ دیا، محض نرمی سے اتنا فرمایا کہ وہ اپنا چہرہ سامنے نہ لائیں تاکہ چچا کا انسانی غم تازہ نہ ہو۔",
+          "پنجم: عبد اللہ بن ابی کے بیٹے کے ساتھ شفقت (9 ہجری)۔ حتیٰ کہ عبد اللہ بن ابی بن سلول—جس نے احد سے پہلے ایک تہائی لشکر الگ کر لیا اور واقعہ افک میں حضرت عائشہؓ پر بہتان تراشی کی قیادت کی—جب اس کے انتقال پر اس کے مخلص مومن بیٹے عبد اللہؓ روتے ہوئے آئے اور کفن کے لیے آپ ﷺ کی قمیص مبارک کی درخواست کی تو آپ ﷺ نے بیٹے کی دلجوئی اور شفقت میں اپنی قمیص عطا فرما دی (صحیح بخاری 1269)، تاآنکہ بعد ازاں سورۃ التوبہ (9:84) نے منافقین کے جنازے کے بارے میں مستقل شرعی حد مقرر فرما دی۔"
+        ],
+        "ar": [
+          "أولاً: العفو عن المهاجم في الصحراء (غزوة ذات الرقاع / نجد). روى البخاري (2910 و4139) عن جابر بن عبد الله رضي الله عنهما أن النبي ﷺ نام وحيداً تحت شجرة وعلّق سيفه بغصنها، فتسلل رجل من المشركين (سُمي في الشروح غورث بن الحارث) واخترط سيف النبي ﷺ قائلاً: «من يمنعك مني؟» فأجابه ﷺ بيقين هادئ: «الله!» فسقط السيف من يده، فأخذه النبي ﷺ وقال: «من يمنعك مني؟» فقال الرجل: «كن خير آخذ». فعفا عنه ﷺ فوراً ولم يعاقبه ولم يأسره، فعاد إلى قومه يقول: جئتكم من عند خير الناس.",
+          "ثانياً: العفو العام يوم فتح مكة (رمضان 8 هـ). دخل النبي ﷺ مكة مطأطئ الرأس تواضعاً لله وأمر قادة جيشه بالكف عن القتال إلا دفاعاً، ثم وقف على باب الكعبة أمام قريش المذعورة التي حاربته عشرين عاماً وسألهم: «يا معشر قريش، ما ترون أني فاعل بكم؟» قالوا: «خيراً، أخ كريم وابن أخ كريم». وتروي كتب السيرة كابن هشام وزاد المعاد والبداية والنهاية أنه ﷺ قال لهم بكلمة نبي الله يوسف عليه السلام: «لا تثريب عليكم اليوم، اذهبوا فأنتم الطلقاء».",
+          "ثالثاً: مصالحة أشد الخصوم السابقين وتحويلهم إلى بناة للمجتمع: ومنهم أبو سفيان بن حرب، وهند بنت عتبة، وعكرمة بن أبي جهل الذي فر نحو اليمن فأمّنه النبي ﷺ بشفاعة زوجته أم حكيم، وصفوان بن أمية الذي أمهله ﷺ أربعة أشهر ليفكر بحرية ثم أسلم طوعاً، وسهيل بن عمرو مفاوض قريش يوم الحديبية.",
+          "رابعاً: قبول توبة وحشي بن حرب قاتل حمزة رضي الله عنه. لم يكن هناك مصاب شخصي أشد إيلاماً للنبي ﷺ من استشهاد عمه وأخيه من الرضاعة حمزة بن عبد المطلب رضي الله عنه في أحد، ومع ذلك روى البخاري (4072) أنه حين قدم وحشي بن حرب تائباً وأعلن إسلامه، قبل النبي ﷺ إسلامه وأمّن دمه وكرامته، واكتفى بأن طلب منه بلطف أن يغيّب وجهه عنه حتى لا يتجدد ألمه البشري بذكرى عمه.",
+          "خامساً: الشفقة بأهل عبد الله بن أبي (9 هـ). فمع أن رأس المنافقين خذل الجيش يوم أحد وتولى كبر حديث الإفك، فإنه لما مات وجاء ابنه الصالح عبد الله رضي الله عنه يرجو قميص النبي ﷺ ليكفّنه فيه، أعطاه النبي ﷺ قميصه جبرًا لخاطر الابن المؤمن ورحمةً به (البخاري 1269)، قبل أن تنزل سورة التوبة (9:84) بالنهي التشريعي الدائم عن الصلاة على المنافقين."
+        ],
+        "hi": [
+          "प्रथम: मरुस्थल में तलवार तानने वाले हमलावर को क्षमा (ज़ात अर-रिक़ाअ / नजद अभियान)। सहीह अल-बुख़ारी (2910 और 4139) में जाबिर इब्न अब्दुल्लाह (रज़ि.) से वर्णित है कि जब पैग़ंबर ﷺ एक पेड़ की छाया में अकेले विश्राम कर रहे थे और आपकी तलवार शाखा पर टँगी थी, तब एक विरोधी बद्दू (टीकाओं में ग़ौरस इब्न अल-हारिस) चुपके से आया, आपकी तलवार खींचकर सिर पर तान दी और बोला: 'तुम्हें मुझसे कौन बचाएगा?' आपने शांत विश्वास से कहा: 'अल्लाह!' सुनते ही उसका हाथ काँप गया और तलवार गिर पड़ी। पैग़ंबर ﷺ ने तलवार उठाकर पूछा: 'अब तुम्हें मुझसे कौन बचाएगा?' उसने विनती की: 'आप उत्तम व्यवहार करने वाले बनिए!' आपने उसे दंड या बंदी बनाना तो दूर, उसी क्षण क्षमा कर सुरक्षित उसके क़बीले भेज दिया।",
+          "द्वितीय: मक्का-विजय पर ऐतिहासिक आम क्षमादान (रमज़ान 8 हिजरी)। विनम्रता से सिर झुकाए मक्का में प्रवेश करते हुए आपने सेना को बिना आवश्यकता युद्ध न करने का आदेश दिया। काबा के द्वार पर बीस वर्षों के उत्पीड़न के दोषी भयभीत क़ुरैश के समक्ष खड़े होकर आपने पूछा: 'ऐ क़ुरैश, तुम्हें क्या लगता है मैं तुम्हारे साथ क्या करूँगा?' उन्होंने कहा: 'भलाई; आप उदार भाई और उदार भाई के पुत्र हैं।' सीरत इब्न हिशाम, ज़ाद अल-मआद और अल-बिदायह वन-निहायह के अनुसार आपने पैग़ंबर यूसुफ़ (अलै.) के शब्द (सूरह यूसुफ़ 12:92) दोहराए—'आज तुम पर कोई दोष नहीं'—और घोषणा की: 'जाओ, तुम सब मुक्त हो (इज़्हबू फ़-अन्तुम अत-तुलक़ा)।'",
+          "तृतीय: कट्टरतम पूर्व विरोधियों से मेल-मिलाप। इस आम क्षमादान से अबू सुफ़ियान इब्न हर्ब, हिंद बिन्त उतबा, इक्रमा इब्न अबी जहल, सफ़वान इब्न उमय्या और सुहैल इब्न अम्र जैसे पूर्व विरोधी आगे चलकर समुदाय के निष्ठावान सेवक बने।",
+          "चतुर्थ: हम्ज़ा (रज़ि.) के हत्यारे वहशी इब्न हर्ब को क्षमा। उहुद में प्रिय चाचा हम्ज़ा (रज़ि.) की शहादत से बढ़कर कोई व्यक्तिगत आघात न था; फिर भी सहीह अल-बुख़ारी (4072) के अनुसार जब वहशी पश्चाताप कर मदीना आए और इस्लाम स्वीकार किया, तो पैग़ंबर ﷺ ने उनका इस्लाम स्वीकार कर उन्हें पूर्ण जीवन-सुरक्षा दी और केवल विनम्रता से कहा कि वे सामने न आया करें ताकि चाचा की पीड़ा ताज़ा न हो।",
+          "पंचम: अब्दुल्लाह इब्न उबय्य के विश्वासपात्र पुत्र के प्रति करुणा (9 हिजरी)। सहीह अल-बुख़ारी (1269) के अनुसार, यद्यपि अब्दुल्लाह इब्न उबय्य ने उहुद में सेना छोड़ी और आयशा (रज़ि.) पर लांछन लगाया था, फिर भी उसकी मृत्यु पर उसके नेक पुत्र के आग्रह पर आपने कफ़न के लिए अपना कुर्ता दे दिया—जब तक कि बाद में सूरह अत-तौबह (9:84) ने पाखंडियों के जनाज़े पर स्थायी नियम निर्धारित नहीं कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2910 & 4139 (desert attacker), Hadith 4072 (Wahshi ibn Harb), Hadith 1269 (Abdullah ibn Ubayy's shroud)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4072"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Conquest of Makkah general amnesty and reconciliation of Quraysh leaders",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Analysis of the Conquest of Makkah, Ikrimah, Safwan, and prophetic clemency",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. People Transformed by Clemency: From Adversaries to Builders of the Ummah",
+        "ur": "4. عفوِ نبوی سے بدلنے والی شخصیات: مخالفین سے امت کے معماروں تک",
+        "ar": "4. شخصيات غيّرها العفو النبوي من خصوم إلى بناة للأمة",
+        "hi": "4. क्षमा से रूपांतरित व्यक्तित्व: विरोधियों से उम्मत के निर्माताओं तक"
+      },
+      "paragraphs": {
+        "en": [
+          "Perhaps the most compelling historical proof of the wisdom of prophetic forgiveness lies in the subsequent lives of the individuals pardoned. Ikrimah ibn Abi Jahl—whose father had been the Prophet's ﷺ bitterest foe in Makkah and who himself led Quraysh cavalry at Uhud and Khandaq—returned from flight upon receiving the Prophet's ﷺ amnesty, vowed to spend twice as much effort in the service of truth as he had spent opposing it, and later died a steadfast martyr in the Levant.",
+          "Suhayl ibn Amr, who had once been captured at Badr and later negotiated hard terms against the Muslims at Hudaybiyyah, was spared humiliation at Badr (when Umar RA had asked to knock out his front teeth so he could no longer deliver hostile speeches, the Prophet ﷺ refused, hoping he would one day stand in a praiseworthy position). That prophetic hope came gloriously true in 11 AH: upon the Prophet's ﷺ passing, when Makkah trembled on the brink of apostasy, it was Suhayl ibn Amr who stood before the Quraysh and delivered a courageous speech keeping Makkah firmly anchored in Islam.",
+          "Likewise, Abu Sufyan ibn Harb fought courageously at Hunayn and Ta'if, Safwan ibn Umayyah lent his armor for the defense of the community at Hunayn even before formally embracing Islam and then entered the faith wholeheartedly, and Wahshi ibn Harb later helped defeat the false claimant Musaylimah al-Kadhdhab at the Battle of Yamamah—seeking to atone for his past through service to the community."
+        ],
+        "ur": [
+          "عفوِ نبوی کی حکمت کا سب سے قوی تاریخی ثبوت ان افراد کی بعد کی زندگیاں ہیں جنہیں آپ ﷺ نے معاف فرمایا۔ عکرمہ بن ابی جہل—جن کے والد مکہ میں اسلام کے سخت ترین دشمن تھے اور خود انہوں نے احد و خندق میں قریش کے رسالے کی قیادت کی—نبی اکرم ﷺ کی امان پا کر لوٹے، عہد کیا کہ جتنی محنت مخالفت میں کی اس سے دوگنی حق کی خدمت میں کریں گے، اور بالآخر شام کے محاذ پر ثابت قدمی سے شہادت پائی۔",
+          "سہیل بن عمرو، جو بدر میں قید ہوئے اور حدیبیہ میں سخت شرائط پر اڑے رہے، بدر کے موقع پر جب حضرت عمرؓ نے ان کے اگلے دانت توڑ دینے کی اجازت مانگی تاکہ وہ اسلام کے خلاف تقریریں نہ کر سکیں تو نبی اکرم ﷺ نے منع فرمایا اور امید ظاہر کی کہ شاید ایک دن وہ کسی قابلِ تحسین مقام پر کھڑے ہوں۔ یہ نبوی پیش گوئی 11 ہجری میں حرف بحرف پوری ہوئی: نبی اکرم ﷺ کے وصال کے بعد جب مکہ میں ارتداد کا خطرہ منڈلا رہا تھا تو یہی سہیل بن عمروؓ قریش کے سامنے کھڑے ہوئے اور ایسی جرأت مندانہ تقریر کی کہ پورا مکہ اسلام پر ثابت قدم رہا۔",
+          "اسی طرح ابو سفیان بن حربؓ نے حنین و طائف میں شجاعت دکھائی، صفوان بن امیہؓ نے اسلام قبول کرنے سے پہلے ہی حنین کے لیے اپنی زرہیں عاریتاً دیں اور پھر صدقِ دل سے مسلمان ہوئے، اور وحشی بن حربؓ نے بعد میں جنگِ یمامہ میں جھوٹے مدعیِ نبوت مسیلمہ کذاب کے خاتمے میں حصہ لے کر اپنے ماضی کا کفارہ ادا کرنے کی کوشش کی۔"
+        ],
+        "ar": [
+          "لعل أبلغ برهان تاريخي على حكمة العفو النبوي يتجلى في السير اللاحقة لمن شملهم الصفح. فعكرمة بن أبي جهل—الذي قاد خيالة قريش في أحد والأحزاب—عاد بعد أمان النبي ﷺ وتعهد بأن يبذل في سبيل الحق ضعف ما بذل في الصد عنه، ثم استُشهد ثابتاً في فتوح الشام.",
+          "وسهيل بن عمرو الذي أُسر في بدر وفاوض بشدة يوم الحديبية، حين استأذن عمر بن الخطاب رضي الله عنه في نزع ثنيتيه يوم بدر حتى لا يقوم خطيباً ضد الإسلام، نهاه النبي ﷺ وقال لعله يقوم مقاماً لا تذمه. وتحققت تلك البشارة النبوية في السنة الحادية عشرة؛ إذ لما تُوفي النبي ﷺ واضطرب أهل مكة، وقف سهيل بن عمرو خطيباً في قريش فثبّت الله به مكة على الإسلام.",
+          "وكذلك شهد أبو سفيان بن حرب حنيناً والطائف بشجاعة، وأعار صفوان بن أمية دروعه للمسلمين يوم حنين قبل أن يسلم ثم أسلم عن قناعة كاملة، وأسهم وحشي بن حرب لاحقاً في القضاء على مسيلمة الكذاب يوم اليمامة تكفيراً عن ماضيه."
+        ],
+        "hi": [
+          "नबवी क्षमा की दूरदर्शिता का सबसे सशक्त ऐतिहासिक प्रमाण उन व्यक्तियों के परवर्ती जीवन में मिलता है जिन्हें क्षमा किया गया। इक्रमा इब्न अबी जहल—जिन्होंने उहुद और ख़ंदक़ में क़ुरैश की घुड़सवार सेना का नेतृत्व किया था—क्षमादान पाकर लौटे, सत्य की सेवा में दोगुना श्रम करने का संकल्प लिया और बाद में शाम के अभियान में वीरगति प्राप्त की।",
+          "सुहैल इब्न अम्र, जिन्हें बद्र में बंदी बनाया गया था और जिन्होंने हुदैबिया में कठोर शर्तें रखी थीं—जब बद्र में हज़रत उमर (रज़ि.) ने उनके सामने के दाँत तोड़ने की अनुमति माँगी ताकि वे इस्लाम के विरुद्ध भाषण न दे सकें, तो पैग़ंबर ﷺ ने मना कर दिया और आशा व्यक्त की कि वे एक दिन प्रशंसनीय भूमिका निभाएंगे। यह आशा 11 हिजरी में सत्य सिद्ध हुई जब पैग़ंबर ﷺ के निधन के बाद सुहैल इब्न अम्र ने मक्का में ऐतिहासिक भाषण देकर पूरे शहर को इस्लाम पर दृढ़ रखा।",
+          "इसी प्रकार अबू सुफ़ियान इब्न हर्ब ने हुनैन व ताइफ़ में वीरता दिखाई, सफ़वान इब्न उमय्या ने इस्लाम स्वीकार करने से पहले ही हुनैन के लिए अपने कवच उधार दिए और फिर स्वेच्छा से विश्वासी बने, तथा वहशी इब्न हर्ब ने आगे चलकर यमामा के युद्ध में झूठे दावेदार मुसैलिमा के विरुद्ध निर्णायक योगदान दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Later biographies of Suhayl ibn Amr, Ikrimah ibn Abi Jahl, Safwan ibn Umayyah, and Wahshi",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4072 (Wahshi's account of his repentance and later role at Yamamah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4072"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Sacred & Geographic Setting: Ta'if, the Desert of Najd, Madinah & the Courtyard of the Ka'bah",
+        "ur": "5. جغرافیائی و مقدس پس منظر: طائف، صحرائے نجد، مدینہ اور صحنِ کعبہ",
+        "ar": "5. السياق الجغرافي والمكاني: الطائف وصحراء نجد والمدينة ورحاب الكعبة",
+        "hi": "5. भौगोलिक एवं पवित्र परिवेश: ताइफ़, नजद का मरुस्थल, मदीना और काबा का प्रांगण"
+      },
+      "paragraphs": {
+        "en": [
+          "Each landmark episode of prophetic clemency unfolded in a setting charged with symbolic weight. Ta'if—high in the cool Sarawat mountains southeast of Makkah—was the place of deepest physical rejection, where two towering mountains flanking Makkah (Abu Qubays and Qu'ayqi'an, known as al-Akhshabayn) were offered as instruments of annihilation and refused in favor of hope for future generations.",
+          "The arid scrubland of Najd (during Dhat ar-Riqa'), where the Prophet ﷺ rested alone beneath a desert thorn tree, demonstrated that his poise and forgiveness were not staged performances before crowds; they were just as real in total solitude with a blade inches from his chest.",
+          "Finally, the courtyard of the Ka'bah in Makkah—the very sanctuary where idols had stood and where early believers such as Bilal (RA) and the family of Yasir had been tormented—became the grand stage of reconciliation. Cleansing the sanctuary of idols while sparing the people of Makkah proved that the Prophet's ﷺ war had always been against falsehood and oppression, never against human beings for the sake of domination."
+        ],
+        "ur": [
+          "عفوِ نبوی کا ہر تاریخی منظر گہری معنوی اور جغرافیائی اہمیت رکھتا تھا۔ طائف—جو مکہ کے جنوب مشرق میں سرات کے بلند پہاڑوں میں واقع ہے—شدید ترین جسمانی ایذاء کا مقام تھا، جہاں مکہ کے دو بلند پہاڑوں (ابو قبیس اور قعیقعان، جنہیں اخشبین کہا جاتا ہے) کو ملانے کی پیشکش کو مستقبل کی نسلوں کی ہدایت کی امید پر رد کر دیا گیا۔",
+          "نجد کے خشک صحرائی علاقے (غزوہ ذات الرقاع) میں ایک خاردار درخت کے نیچے تنہا آرام کرتے ہوئے تلوار سونتنے والے کو معاف کر دینا اس بات کی دلیل تھا کہ آپ ﷺ کا حلم و عفو مجمع کے سامنے محض نمائش نہ تھا، بلکہ تنہائی میں سینے پر تنی تلوار کے سامنے بھی اتنا ہی راسخ تھا۔",
+          "آخرکار مکہ میں کعبہ مشرفہ کا صحن—وہی مقدس مقام جہاں کبھی بت رکھے تھے اور حضرت بلالؓ و آلِ یاسرؓ جیسے اولین مسلمانوں پر ظلم ڈھائے گئے تھے—مصالحت کا عظیم منبر بن گیا۔ بیت اللہ کو بتوں سے پاک کرتے ہوئے اہلِ مکہ کی جان بخشی کر دینا اس حقیقت کا اعلان تھا کہ آپ ﷺ کی جدوجہد ہمیشہ باطل اور ظلم کے خلاف تھی، انسانوں سے انتقام کے لیے نہیں۔"
+        ],
+        "ar": [
+          "جاءت كل محطة من محطات العفو النبوي في فضاء جغرافي ذي دلالة عميقة؛ فالطائف في مرتفعات السراة كان مسرح أشد الأذى البدني، وحين عُرض إطباق الأخشبين (جبلي أبي قبيس وقعيقعان) على قريش رفض النبي ﷺ الهلاك طمعاً في هداية الأجيال القادمة.",
+          "أما في صحراء نجد (ذات الرقاع) تحت شجرة وحيدة بعيداً عن الأنظار، فقد أثبت النبي ﷺ بعفوه عن المسلح المتسلل أن حلمه لم يكن استعراضاً أمام الحشود بل ثباتاً قلبياً صادقاً حتى في الخلوة.",
+          "وأخيراً، صار صحن الكعبة المشرفة في مكة—حيث عُذّب بلال وآل ياسر رضي الله عنهم—مسرحاً لأعظم مصالحة في التاريخ؛ إذ طهّر النبي ﷺ البيت من الأصنام وعفا عن أهل مكة، مؤكداً أن معركته كانت ضد الباطل والظلم لا للانتقام من البشر."
+        ],
+        "hi": [
+          "नबवी क्षमा का प्रत्येक पड़ाव गहरे प्रतीकात्मक भूगोल में घटित हुआ। मक्का के दक्षिण-पूर्व में सरात पर्वतों में बसा ताइफ़ सबसे कठोर शारीरिक अस्वीकृति का स्थल था, जहाँ मक्का के दोनों पहाड़ों (अख़शबैन) को टकराकर विनाश करने के प्रस्ताव को भावी पीढ़ियों के मार्गदर्शन की आशा में अस्वीकार कर दिया गया।",
+          "नजद के शुष्क मरुस्थल में एक अकेले वृक्ष के नीचे तलवार तानने वाले हमलावर को क्षमा करना सिद्ध करता है कि पैग़ंबर ﷺ का धैर्य भीड़ के सामने प्रदर्शन नहीं था, बल्कि पूर्ण एकांत में भी उतना ही अटल था।",
+          "अंततः मक्का में काबा का प्रांगण—वही स्थान जहाँ प्रारंभिक विश्वासियों को यातनाएँ दी गई थीं—मेल-मिलाप का महान मंच बन गया। काबा को मूर्तियों से शुद्ध करते हुए मक्कावासियों को अभयदान देना दर्शाता है कि आपका संघर्ष सदैव असत्य और अन्याय के विरुद्ध था, मनुष्यों के प्रति प्रतिशोध के लिए नहीं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Geographic accounts of Ta'if, Dhat ar-Riqa', and the Conquest of Makkah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Primary Quranic Evidence: Repelling Evil with Goodness & Earning Divine Forgiveness",
+        "ur": "6. قرآنی دلائل: برائی کا جواب بھلائی سے دینا اور اللہ کی مغفرت کی طلب",
+        "ar": "6. الأدلة القرآنية: دفع السيئة بالحسنة واستجلاب مغفرة الله",
+        "hi": "6. प्रमुख कुरआनी प्रमाण: बुराई का उत्तर भलाई से देना और ईश्वरीय क्षमा की कामना"
+      },
+      "paragraphs": {
+        "en": [
+          "The Quranic philosophy of forgiveness reaches an extraordinary psychological and spiritual height in Surah Fussilat (41:34): 'Good and evil are not equal. Repel evil with that which is better; and thereupon the one between whom and you is enmity will become as though he were a devoted friend.' Rather than viewing forgiveness as passive surrender, the Quran presents gracious restraint as an active moral force capable of dissolving hatred and transforming enemies into allies—a verse realized visibly in the conversion of Abu Sufyan, Ikrimah, Suhayl ibn Amr, and Thumamah ibn Uthal.",
+          "In Surah al-A'raf (7:199), Allah commands the Prophet ﷺ directly: 'Hold to forgiveness, enjoin what is right, and turn away from the ignorant.' Classical exegetes note that this concise verse encapsulates the highest code of social ethics—combining mercy toward human weakness, firmness in promoting virtue, and dignified detachment from petty provocation.",
+          "Similarly, Surah Yusuf (12:92) preserves Prophet Yusuf's (AS) words to his repentant brothers—'No blame will there be upon you today; may Allah forgive you'—which the Prophet Muhammad ﷺ echoed at the Conquest of Makkah, uniting the prophetic tradition of clemency across centuries. And Surah an-Nur (24:22), revealed after the ordeal of the slander (Ifk) when Abu Bakr (RA) vowed to stop supporting a relative who had participated in spreading the rumor, gently asks believers: 'Let them pardon and overlook. Would you not love that Allah should forgive you? And Allah is Forgiving and Merciful.'"
+        ],
+        "ur": [
+          "قرآن مجید کا فلسفۂ عفو سورۃ فصلت (41:34) میں غیر معمولی نفسیاتی اور روحانی بلندی کو پہنچتا ہے: 'نیکی اور بدی برابر نہیں ہو سکتیں؛ تم برائی کا جواب اس طریقے سے دو جو بہترین ہو، تو اچانک وہ شخص جس کے اور تمہارے درمیان دشمنی تھی، گویا ایک گہرا دوست بن جائے گا۔' قرآن عفو کو بے بسی نہیں بلکہ ایک فعال اخلاقی قوت قرار دیتا ہے جو عداوت کو پگھلا کر دشمنوں کو رفیق بنا دیتی ہے—جس کا عملی مظہر ابو سفیان، عکرمہ، سہیل بن عمرو اور ثمامہ بن اثالؓ کی تبدیلیِ قلب میں نظر آتا ہے۔",
+          "سورۃ الاعراف (7:199) میں اللہ تعالیٰ نبی اکرم ﷺ کو براہِ راست حکم فرماتا ہے: 'درگزر کو اختیار کیجیے، بھلائی کا حکم دیجیے اور جاہلوں سے اعراض کیجیے۔' مفسرین بیان کرتے ہیں کہ یہ جامع آیت سماجی اخلاقیات کا کامل دستور ہے جو انسانی لغزشوں پر عفو، حق کی تائید اور گھٹیا اشتعال انگیزی سے باوقار کنارہ کشی کو یکجا کرتی ہے۔",
+          "اسی طرح سورۃ یوسف (12:92) میں حضرت یوسفؑ کا اپنے نادم بھائیوں کو فرمان محفوظ ہے—'آج تم پر کوئی ملامت نہیں، اللہ تمہیں معاف فرمائے'—جسے نبی اکرم ﷺ نے فتحِ مکہ کے موقع پر دہرا کر انبیائے کرامؑ کی مشترکہ سنتِ عفو کو زندہ فرمایا۔ اور سورۃ النور (24:22)، جو واقعہ افک کے بعد نازل ہوئی، مومنین سے نہایت رقت انگیز سوال کرتی ہے: 'انہیں چاہیے کہ معاف کر دیں اور درگزر کریں؛ کیا تم یہ پسند نہیں کرتے کہ اللہ تمہیں معاف فرما دے؟'"
+        ],
+        "ar": [
+          "تبلغ الفلسفة القرآنية للعفو ذروتها النفسية والروحية في سورة فصلت (41:34): «وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ ۚ ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ». فالقرآن لا ينظر إلى الصفح بوصفه استسلاماً سلبياً، بل قوة أخلاقية فاعلة تذيب الأحقاد وتصنع من الأعداء أولياء—وهو ما تحقق عياناً في تحوّل أبي سفيان وعكرمة وسهيل بن عمرو وثمامة بن أثال.",
+          "وفي سورة الأعراف (7:199) يأمر الله نبيه ﷺ بقوله الجامع: «خُذِ الْعَفْوَ وَأْمُرْ بِالْعُرْفِ وَأَعْرِضْ عَنِ الْجَاهِلِينَ»، وهو ميثاق متكامل يجمع بين التسامح مع الناس والأمر بالمعروف والترفع الكريم عن السفهاء.",
+          "كما حفظت سورة يوسف (12:92) مقولة يوسف عليه السلام لإخوته: «لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ يَغْفِرُ اللَّهُ لَكُمْ» التي استحضرها النبي ﷺ يوم فتح مكة. وتوجه سورة النور (24:22) نداءً إيمانياً عميقاً عقب حادثة الإفك: «وَلْيَعْفُوا وَلْيَصْفَحُوا ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ اللَّهُ لَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ»."
+        ],
+        "hi": [
+          "क्षमा का कुरआनी दर्शन सूरह फ़ुस्सिलत (41:34) में असाधारण मनोवैज्ञानिक और आध्यात्मिक ऊँचाई पर पहुँचता है: 'भलाई और बुराई समान नहीं हो सकतीं। बुराई को उस आचरण से दूर करो जो सर्वोत्तम हो; तब जिसके और तुम्हारे बीच शत्रुता है, वह मानो घनिष्ठ मित्र बन जाएगा।' कुरआन क्षमा को निष्क्रिय समर्पण नहीं, बल्कि एक सक्रिय नैतिक शक्ति के रूप में प्रस्तुत करता है जो घृणा को पिघलाकर विरोधियों को मित्र बना देती है।",
+          "सूरह अल-आराफ़ (7:199) में अल्लाह पैग़ंबर ﷺ को प्रत्यक्ष आदेश देता है: 'क्षमाशीलता अपनाओ, भलाई का आदेश दो और अज्ञानियों से मुख मोड़ लो।' टीकाकारों के अनुसार यह संक्षिप्त आयत सामाजिक नैतिकता की संपूर्ण संहिता को समेटती है।",
+          "इसी प्रकार सूरह यूसुफ़ (12:92) में पैग़ंबर यूसुफ़ (अलै.) के शब्द—'आज तुम पर कोई दोष नहीं, अल्लाह तुम्हें क्षमा करे'—मक्का-विजय पर पैग़ंबर मुहम्मद ﷺ ने दोहराए। और सूरह अन-नूर (24:22) विश्वासियों से मार्मिक प्रश्न करती है: 'उन्हें चाहिए कि वे क्षमा करें और अनदेखा करें; क्या तुम यह नहीं चाहते कि अल्लाह तुम्हें क्षमा कर दे?'"
+        ]
+      },
+      "arabicQuote": "وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ ۚ ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ",
+      "quoteTranslation": {
+        "en": "Good and evil are not equal. Repel evil with that which is better; and thereupon the one between whom and you is enmity will become as though he were a devoted friend. (Surah Fussilat 41:34)",
+        "ur": "اور نیکی اور بدی برابر نہیں ہو سکتیں؛ تم برائی کا جواب بہترین طریقے سے دو، تو جس کے اور تمہارے درمیان دشمنی ہے وہ گویا ایک گہرا دوست بن جائے گا۔ (سورۃ فصلت 41:34)",
+        "ar": "القرآن الكريم — سورة فصلت، الآية 34: منهج دفع السيئة بالحسنة وتحويل العداوة إلى مودة.",
+        "hi": "भलाई और बुराई समान नहीं हो सकतीं। बुराई का प्रतिकार उस आचरण से करो जो सर्वोत्तम हो; तब जिसके और तुम्हारे बीच शत्रुता थी, वह मानो एक घनिष्ठ मित्र बन जाएगा। (सूरह फ़ुस्सिलत 41:34)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Fussilat 41:34 (repelling evil with goodness)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/41/34"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-A'raf 7:199, Surah Yusuf 12:92, and Surah an-Nur 24:22",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/24/22"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Forgiveness Elevates Honor & Breaks Cycles of Hatred",
+        "ur": "7. صحیح احادیث کے دلائل: عفو عزت میں اضافہ کرتا ہے اور نفرت کے سلسلے کو توڑتا ہے",
+        "ar": "7. الأدلة من الصحيحين: العفو يزيد العبد عزاً ويقتلع بذور الكراهية",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: क्षमा सम्मान बढ़ाती है और घृणा के चक्र को तोड़ती है"
+      },
+      "paragraphs": {
+        "en": [
+          "To overturn the pre-Islamic illusion that pardoning an enemy diminishes one's prestige, the Prophet ﷺ proclaimed a foundational law of moral honor in Sahih Muslim (2588), narrated by Abu Hurayrah (RA): 'Charity never decreases wealth; Allah does not increase a servant who forgives except in honor (izzan); and no one humbles himself for the sake of Allah except that Allah raises him.' Forgiveness from a position of strength does not lower a person—it elevates them in dignity before God and humanity.",
+          "This principle is reinforced across the Sahih collections by concrete biographical proofs: Aishah's (RA) witness that he never avenged personal injury (Sahih Muslim 2328), his refusal to invoke destruction upon Ta'if (Sahih al-Bukhari 3231), his immediate pardon of the armed desert attacker who held a sword over him (Sahih al-Bukhari 2910 & 4139), his full acceptance of the repentance of Wahshi ibn Harb despite the deep personal grief over Hamzah (Sahih al-Bukhari 4072), and his compassionate gesture of gifting his shirt for Abdullah ibn Ubayy's shroud to console his believing son (Sahih al-Bukhari 1269).",
+          "Together, these Tier-1 narrations establish beyond doubt that prophetic clemency was neither theoretical rhetoric nor selective leniency—it was lived consistently under physical danger, emotional bereavement, and supreme political authority."
+        ],
+        "ur": [
+          "جاہلیت کے اس مغالطے کو ختم کرنے کے لیے کہ دشمن کو معاف کرنے سے انسان کی عزت کم ہو جاتی ہے، نبی اکرم ﷺ نے صحیح مسلم (2588) میں حضرت ابو ہریرہؓ کی روایت سے عزت کا دائمی قانون بیان فرمایا: 'صدقے سے مال کم نہیں ہوتا، اور اللہ تعالیٰ معاف کرنے والے بندے کی عزت ہی میں اضافہ فرماتا ہے، اور جو اللہ کے لیے عاجزی اختیار کرتا ہے اللہ اسے بلندی عطا فرماتا ہے۔' قدرت کے باوجود معاف کر دینا انسان کو کمزور نہیں کرتا بلکہ اللہ اور مخلوق کے سامنے اس کے وقار کو بلند کر دیتا ہے۔",
+          "یہ اصول صحیحین کے ٹھوس عملی شواہد سے مزید مؤکد ہوتا ہے: حضرت عائشہؓ کی گواہی کہ آپ ﷺ نے کبھی ذاتی انتقام نہ لیا (مسلم 2328)، طائف والوں پر عذاب کی پیشکش رد کرنا (بخاری 3231)، سونتی ہوئی تلوار والے بدو کو فوراً معاف کر دینا (بخاری 2910 اور 4139)، حضرت حمزہؓ کے شدید ذاتی غم کے باوجود وحشی بن حرب کی توبہ قبول فرمانا (بخاری 4072)، اور مومن بیٹے کی دلجوئی کے لیے عبد اللہ بن ابی کے کفن کی خاطر اپنی قمیص عطا فرمانا (بخاری 1269)۔",
+          "یہ تمام درجہ اول روایات بلا شبہ ثابت کرتی ہیں کہ عفوِ نبوی محض وعظ یا منتخب نرمی نہ تھا بلکہ جان کے خطرے، گہرے ذاتی غم اور مکمل سیاسی اقتدار ہر حالت میں یکساں زندہ رہا۔"
+        ],
+        "ar": [
+          "لإبطال الوهم الجاهلي بأن العفو يُنقص الهيبة، أرسى النبي ﷺ قاعدة راسخة في صحيح مسلم (2588) عن أبي هريرة رضي الله عنه قال: «ما نقصت صدقة من مال، وما زاد الله عبداً بعفو إلا عزاً، وما تواضع أحد لله إلا رفعه الله». فالعفو عند المقدرة لا يحط من شأن صاحبه بل يرفعه عزةً عند الله وعند الناس.",
+          "وتتضافر نصوص الصحيحين على ترجمة هذا المبدأ إلى وقائع تاريخية ثابتة: شهادة عائشة رضي الله عنها بأنه لم ينتقم لنفسه قط (مسلم 2328)، ورفضه إطباق الأخشبين على أهل الطائف (البخاري 3231)، وعفوه الفوري عن الرجل الذي شهر سيفه فوق رأسه في الصحراء (البخاري 2910 و4139)، وقبوله توبة وحشي بن حرب رغم فاجعة استشهاد حمزة (البخاري 4072)، وإعطاؤه قميصه لابن عبد الله بن أبي جبراً لخاطره (البخاري 1269).",
+          "وتثبت هذه الروايات من الطبقة الأولى أن الصفح النبوي لم يكن شعاراً نظرياً، بل كان سلوكاً متصلاً في الخطر البدني والألم الشخصي وذروة السلطة السياسية على حد سواء."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व इस भ्रम को दूर करने के लिए कि क्षमा करने से प्रतिष्ठा घटती है, पैग़ंबर ﷺ ने सहीह मुस्लिम (2588) में अबू हुरैरा (रज़ि.) से वर्णित शाश्वत सिद्धांत घोषित किया: 'दान से धन कभी नहीं घटता; अल्लाह क्षमा करने वाले सेवक के सम्मान में केवल वृद्धि करता है; और जो अल्लाह के लिए विनम्र होता है अल्लाह उसे ऊँचा उठाता है।' शक्ति की स्थिति से की गई क्षमा व्यक्ति को छोटा नहीं, बल्कि ईश्वर और मानवता के समक्ष महान बनाती है।",
+          "सहीह संग्रहों के ठोस साक्ष्य इस सिद्धांत को प्रमाणित करते हैं: आयशा (रज़ि.) का साक्ष्य कि आपने कभी व्यक्तिगत प्रतिशोध नहीं लिया (मुस्लिम 2328), ताइफ़ पर विनाश के प्रस्ताव को ठुकराना (बुख़ारी 3231), मरुस्थल में तलवार तानने वाले हमलावर को तुरंत क्षमा करना (बुख़ारी 2910 व 4139), हम्ज़ा (रज़ि.) के गहरे शोक के बावजूद वहशी इब्न हर्ब के पश्चाताप को स्वीकार करना (बुख़ारी 4072), तथा विश्वासपात्र पुत्र को सांत्वना देने हेतु अपना कुर्ता प्रदान करना (बुख़ारी 1269)।",
+          "ये सभी प्रथम-श्रेणी विवरण निःसंदेह सिद्ध करते हैं कि नबवी क्षमा केवल सैद्धांतिक उपदेश नहीं थी, बल्कि प्राणघातक संकट, व्यक्तिगत शोक और सर्वोच्च राजनीतिक अधिकार तीनों स्थितियों में समान रूप से जीवंत रही।"
+        ]
+      },
+      "arabicQuote": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ، وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا، وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلَّا رَفَعَهُ اللَّهُ",
+      "quoteTranslation": {
+        "en": "Charity does not decrease wealth; Allah does not increase a servant who forgives except in honor; and no one humbles himself for the sake of Allah except that Allah raises him. (Sahih Muslim 2588)",
+        "ur": "صدقے سے مال میں کمی نہیں آتی، اور اللہ معاف کرنے والے بندے کی عزت ہی میں اضافہ فرماتا ہے، اور جو شخص اللہ کی رضا کے لیے عاجزی اختیار کرتا ہے اللہ اسے بلند فرما دیتا ہے۔ (صحیح مسلم 2588)",
+        "ar": "صحيح مسلم (2588) — عن أبي هريرة رضي الله عنه في أن العفو يزيد صاحبه عزاً ورفعة.",
+        "hi": "दान से धन नहीं घटता; अल्लाह क्षमा करने वाले सेवक के सम्मान में केवल वृद्धि करता है; और जो अल्लाह के लिए विनम्र होता है, अल्लाह उसे ऊँचा उठाता है। (सहीह मुस्लिम 2588)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2588 (forgiveness increases honor) & Hadith 2328 (never avenging personal injury)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2588"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2910 & 4139 (desert attacker), Hadith 3231 (Ta'if), Hadith 4072 (Wahshi), Hadith 1269 (shroud)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2910"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: The Wisdom Balancing Personal Clemency and Public Justice",
+        "ur": "8. علماء کی تشریحات: ذاتی عفو اور عوامی عدل کے درمیان حکیمانہ توازن",
+        "ar": "8. شروح العلماء: التوازن الحكيم بين العفو الشخصي والعدالة العامة",
+        "hi": "8. विद्वानों की व्याख्याएँ: व्यक्तिगत क्षमा और सार्वजनिक न्याय के बीच विवेकपूर्ण संतुलन"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars—including Imam an-Nawawi in his commentary on Sahih Muslim, Ibn Hajar al-Asqalani in Fath al-Bari, and Ibn al-Qayyim in Zad al-Ma'ad—carefully distinguished between personal forgiveness and the suspension of public justice. They noted that Aishah's (RA) statement in Sahih Muslim (2328) gives the exact key: the Prophet ﷺ forgave freely when the harm was directed at his own person, dignity, or property, yet he upheld accountability when the sacred rights of the community or legal justice for victims were at stake.",
+          "In Zad al-Ma'ad, Ibn al-Qayyim explained why the Prophet's ﷺ general amnesty at Makkah was both spiritually supreme and strategically unmatched: had Makkah been subjected to mass reprisals, the hearts of the Arabian tribes would have hardened in resentment for generations. By conquering Makkah virtually without bloodshed and pardoning its inhabitants, the Prophet ﷺ conquered hearts as completely as he conquered the city, triggering the Year of Delegations (9 AH) when tribes across Arabia voluntarily sent envoys to enter Islam.",
+          "Imam Ibn Kathir in Al-Bidaya wa al-Nihaya also highlighted the emotional realism of the Wahshi narration (Bukhari 4072): Islam does not demand artificial erasure of human sorrow. The Prophet ﷺ granted Wahshi full legal pardon, spiritual brotherhood, and safety—without pretending that seeing the man who killed his uncle did not ache. That honesty makes prophetic forgiveness deeply human and attainable."
+        ],
+        "ur": [
+          "کلاسیکی علماء—بشمول امام نوویؒ، حافظ ابن حجر عسقلانیؒ اور علامہ ابن قیمؒ (زاد المعاد)—نے ذاتی عفو اور عوامی عدل کے نفاذ کے درمیان باریک توازن کو واضح فرمایا۔ انہوں نے نشان دہی کی کہ حضرت عائشہؓ کا بیان (صحیح مسلم 2328) اصل کنجی فراہم کرتا ہے: جب تکلیف نبی اکرم ﷺ کی ذات، عزت یا ذاتی حق سے متعلق ہوتی تو آپ ﷺ فراخ دلی سے معاف فرما دیتے، لیکن جب معاشرے کے حقوق یا اللہ کی مقرر کردہ قانونی حدود کا معاملہ ہوتا تو عدل قائم فرماتے۔",
+          "زاد المعاد میں علامہ ابن قیمؒ نے بیان فرمایا کہ فتحِ مکہ کے موقع پر عام معافی روحانی بلندی کے ساتھ ساتھ حکمتِ عملی کا بھی بے مثال شاہکار تھی: اگر مکہ میں اجتماعی انتقام لیا جاتا تو عرب قبائل کے دل نسلوں تک کینے سے بھر جاتے۔ تقریباً بغیر خونریزی کے مکہ فتح کر کے اہلِ مکہ کو معاف کر دینے سے آپ ﷺ نے شہر کے ساتھ دل بھی فتح کر لیے، جس کے نتیجے میں 9 ہجری کا عام الوفود آیا اور پورے عرب سے قبائل رضا کارانہ اسلام قبول کرنے کے لیے مدینہ آنے لگے۔",
+          "حافظ ابن کثیرؒ نے البدایہ والنہایہ میں وحشی بن حربؓ کے واقعے (بخاری 4072) کی انسانی حقیقت پسندی کو بھی اجاگر کیا: اسلام انسانی غم کو مصنوعی طور پر مٹانے کا مطالبہ نہیں کرتا۔ نبی اکرم ﷺ نے وحشی کو مکمل قانونی امان، دینی اخوت اور تحفظ عطا فرمایا، اس حقیقت کے اعتراف کے ساتھ کہ چچا کے قاتل کو دیکھ کر انسانی دل میں تکلیف محسوس ہونا فطری ہے۔ یہی سچائی نبوی عفو کو قابلِ تقلید بناتی ہے۔"
+        ],
+        "ar": [
+          "ميّز العلماء—ومنهم الإمام النووي وابن حجر وابن القيم في «زاد المعاد»—بدقة بين العفو الشخصي وتعطيل العدالة العامة، مؤكدين أن قول عائشة رضي الله عنها في صحيح مسلم (2328) يضع المفتاح الدقيق: فقد كان النبي ﷺ أوسع الناس عفواً في حقه الشخصي، لكنه كان حازماً إذا تعلّق الأمر بحقوق المجتمع وحدود الله العامة.",
+          "وبيّن ابن القيم في «زاد المعاد» أن العفو العام يوم فتح مكة جمع بين الكمال الأخلاقي والحكمة القيادية؛ فلو أُعملت سياسة الانتقام الجماعي لتجذّر الحقد في قلوب القبائل لأجيال، أما حين فُتحت مكة بغير إراقة دماء عامة وعُفي عن أهلها، فُتحت القلوب قبل الديار، فأقبلت القبائل العربية في عام الوفود (9 هـ) تدخل في دين الله أفواجاً.",
+          "كما لفت العلماء في حديث وحشي (البخاري 4072) إلى الواقعية النفسية العميقة في الهدي النبوي؛ فالإسلام لا يطلب إنكار الألم البشري الطبيعي، بل يطلب ضبطه بالعدل والعفو: فقد قبل ﷺ توبة وحشي وأمّن حياته وكرامته، مع إظهار صدق مشاعره الإنسانية في الحزن على عمه حمزة رضي الله عنه."
+        ],
+        "hi": [
+          "शास्त्रीय विद्वानों—जिनमें इमाम नववी, इब्न हजर अल-असक़लानी और ज़ाद अल-मआद के लेखक इब्न अल-क़य्यिम शामिल हैं—ने व्यक्तिगत क्षमा और सार्वजनिक न्याय के बीच सूक्ष्म संतुलन स्पष्ट किया। उन्होंने बताया कि आयशा (रज़ि.) का कथन (मुस्लिम 2328) सटीक सूत्र देता है: पैग़ंबर ﷺ ने अपने व्यक्तिगत अपमान या क्षति पर उदारतापूर्वक क्षमा किया, किंतु जहाँ समाज के अधिकार या पीड़ितों के न्याय का प्रश्न था वहाँ न्याय की रक्षा की।",
+          "ज़ाद अल-मआद में इब्न अल-क़य्यिम ने समझाया कि मक्का-विजय पर आम क्षमादान आध्यात्मिक और रणनीतिक दोनों दृष्टियों से अद्वितीय था: यदि सामूहिक प्रतिशोध लिया जाता तो अरब क़बीलों के हृदय पीढ़ियों तक कटुता से भर जाते। बिना रक्तपात नगर जीतकर सबको क्षमा करने से आपने नगर के साथ लोगों के हृदय भी जीत लिए, जिसके परिणामस्वरूप 9 हिजरी (प्रतिनिधिमंडलों का वर्ष) में पूरे अरब से क़बीले स्वेच्छा से इस्लाम में प्रवेश करने लगे।",
+          "विद्वानों ने वहशी के वृत्तांत (बुख़ारी 4072) की मानवीय यथार्थवादिता को भी रेखांकित किया: इस्लाम स्वाभाविक मानवीय दुख को कृत्रिम रूप से नकारने की माँग नहीं करता, बल्कि उसे न्याय और क्षमा के अनुशासन में रखना सिखाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Legal and strategic wisdom of the Conquest of Makkah amnesty",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Commentary on the aftermath of Makkah's liberation and the Year of Delegations",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Verification of Historical Sources Across Hadith and Seerah Literature",
+        "ur": "9. احادیث اور کتبِ سیرت میں تاریخی مصادر کی توثیق",
+        "ar": "9. توثيق المصادر التاريخية بين الصحيحين وكتب السيرة",
+        "hi": "9. हदीस और सीरत साहित्य में ऐतिहासिक स्रोतों का सत्यापन"
+      },
+      "paragraphs": {
+        "en": [
+          "Consistent with our scholarly methodology throughout this library, every core event in this chapter is carefully sourced according to its evidentiary tier. The refusal to crush Ta'if (Sahih al-Bukhari 3231), the desert sword incident (Sahih al-Bukhari 2910 & 4139), the repentance and protection of Wahshi ibn Harb (Sahih al-Bukhari 4072), the gifting of the Prophet's ﷺ shirt for Abdullah ibn Ubayy's shroud (Sahih al-Bukhari 1269), Aishah's (RA) summary of never taking personal revenge (Sahih Muslim 2328), and the maxim that forgiveness increases honor (Sahih Muslim 2588) are all Tier-1 Sahih Hadith verified directly on Sunnah.com.",
+          "The extended historical chronicles of the Conquest of Makkah—including the famous proclamation 'Go, for you are the freed ones (Idhhabu fa-antum at-tulaqa'),' the individual amnesty journeys of Ikrimah ibn Abi Jahl and Safwan ibn Umayyah, and the Badr and post-prophetic accounts of Suhayl ibn Amr—are transmitted across the foremost classical Seerah and history authorities: Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+          "By keeping Tier-1 Sahih proofs distinct from Tier-2/3 historical chronicles—while showing how both converge completely on the Prophet's ﷺ unmatched mercy—students gain both historical depth and critical literacy."
+        ],
+        "ur": [
+          "اس پوری لائبریری کے تحقیقی منہج کے مطابق اس باب کے ہر اہم واقعے کو اس کے استنادی درجے کے ساتھ بیان کیا گیا ہے۔ طائف پر پہاڑ ملانے کی پیشکش کا انکار (بخاری 3231)، صحرا میں تلوار سونتنے والے کی معافی (بخاری 2910 اور 4139)، وحشی بن حرب کی توبہ اور امان (بخاری 4072)، عبد اللہ بن ابی کے کفن کے لیے قمیص عطا فرمانا (بخاری 1269)، حضرت عائشہؓ کا ذاتی انتقام نہ لینے کا بیان (مسلم 2328)، اور عفو سے عزت بڑھنے کا فرمان (مسلم 2588) سب درجہ اول کی صحیح احادیث ہیں جو Sunnah.com پر براہِ راست تصدیق شدہ ہیں۔",
+          "فتحِ مکہ کے تفصیلی تاریخی بیانات—بشمول معروف اعلان 'اذهبوا فأنتم الطلقاء'، عکرمہ بن ابی جہل اور صفوان بن امیہ کو امان ملنے کے واقعات، اور سہیل بن عمرو کے بدر و بعد از وصال واقعات—سیرت اور تاریخ کے مستند ترین مصادر یعنی سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں محفوظ ہیں۔",
+          "درجہ اول صحیح احادیث اور درجہ دوم و سوم کے تاریخی بیانات کو واضح طور پر ممتاز رکھتے ہوئے یہ دکھایا گیا ہے کہ دونوں ذرائع نبی اکرم ﷺ کے بے مثال عفو و رحمت پر مکمل ہم آہنگ ہیں۔"
+        ],
+        "ar": [
+          "اتساقاً مع المنهج العلمي المعتمد في هذه المكتبة، جرى توثيق كل واقعة بحسب مرتبتها الاستدلالية؛ فرفض إطباق الأخشبين على الطائف (البخاري 3231)، وقصة سيف الأعرابي في الصحراء (البخاري 2910 و4139)، وإسلام وحشي وتأمينه (البخاري 4072)، وإعطاء القميص لابن عبد الله بن أبي (البخاري 1269)، وشهادة عائشة بعدم الانتقام للنفس (مسلم 2328)، وحديث «ما زاد الله عبداً بعفو إلا عزاً» (مسلم 2588) كلها من الطبقة الأولى في الصحيحين.",
+          "أما التفاصيل التاريخية الموسعة لفتح مكة—بما في ذلك مقولة «اذهبوا فأنتم الطلقاء»، وتأمين عكرمة بن أبي جهل وصفوان بن أمية، ومواقف سهيل بن عمرو في بدر وبعد الوفاة—فمروية في أمهات كتب السيرة والتاريخ: سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+          "وبهذا التمييز الدقيق بين نصوص الصحيحين وروايات السيرة، مع بيان تكاملهما التام في إثبات صفح النبي ﷺ، يكتسب القارئ وعياً منهجياً وتاريخياً متوازناً."
+        ],
+        "hi": [
+          "इस पूरे पुस्तकालय की शोध-पद्धति के अनुरूप इस अध्याय की प्रत्येक घटना को उसके प्रमाण-स्तर के अनुसार दर्ज किया गया है। ताइफ़ पर पहाड़ गिराने के प्रस्ताव की अस्वीकृति (बुख़ारी 3231), मरुस्थल में तलवार की घटना (बुख़ारी 2910 व 4139), वहशी का पश्चाताप (बुख़ारी 4072), अब्दुल्लाह इब्न उबय्य के कफ़न हेतु कुर्ता देना (बुख़ारी 1269), आयशा (रज़ि.) का साक्ष्य (मुस्लिम 2328), और क्षमा से सम्मान बढ़ने का सिद्धांत (मुस्लिम 2588) सभी प्रथम-श्रेणी प्रामाणिक हदीसें हैं।",
+          "मक्का-विजय के विस्तृत ऐतिहासिक वृत्तांत—जिनमें 'इज़्हबू फ़-अन्तुम अत-तुलक़ा' की घोषणा, इक्रमा और सफ़वान को मिला क्षमादान तथा सुहैल इब्न अम्र के प्रसंग शामिल हैं—सीरत इब्न हिशाम, अल-बिदायह वन-निहायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम जैसे प्रमुख शास्त्रीय ग्रंथों में सुरक्षित हैं।",
+          "प्रथम-श्रेणी हदीसों और द्वितीय/तृतीय-श्रेणी ऐतिहासिक विवरणों में स्पष्ट अंतर रखते हुए यह प्रदर्शित किया गया है कि दोनों स्रोत पैग़ंबर ﷺ की अद्वितीय क्षमाशीलता पर पूर्णतः एकमत हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1269, 2910, 3231, 4072, and 4139",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1269"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Primary early Seerah account of the Conquest of Makkah amnesty",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Nuances & Scholarly Differences Addressed Honestly",
+        "ur": "10. تاریخی باریکیاں اور علمی اختلافات کی دیانت دارانہ وضاحت",
+        "ar": "10. الفروق التاريخية والمناقشات العلمية بأمانة وموضوعية",
+        "hi": "10. ऐतिहासिक सूक्ष्मताएँ और विद्वानों के मतभेदों का निष्पक्ष विवरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Historical integrity requires noting three important scholarly nuances. First, regarding the famous Conquest of Makkah proclamation ('Go, for you are the freed ones'): Hadith critics note that while the sweeping general amnesty at Makkah is established beyond any historical dispute across the entire Seerah and Hadith corpus, the exact wording 'Idhhabu fa-antum at-tulaqa'' is transmitted primarily via classical Seerah and mursal chains (such as Ibn Ishaq/Ibn Hisham and at-Tabari) rather than as a verbatim chain in Bukhari or Muslim. Furthermore, historians note that a very small list of specific individuals (varying between roughly four and nine across reports) were initially excluded from the blanket amnesty due to serious criminal offenses such as murder or treason; even among them, the majority—including Ikrimah ibn Abi Jahl, Hind bint Utbah, and Abdullah ibn Sa'd ibn Abi Sarh—were pardoned as soon as they sought clemency.",
+          "Second, regarding the poisoned roast lamb served to the Prophet ﷺ at Khaybar by Zaynab bint al-Harith: classical Hadith and Seerah reports (including Sahih al-Bukhari 2617 and collections by Abu Dawud and Ibn Hisham) record two perspectives on her legal outcome—one report noting that the Prophet ﷺ initially forgave her for the personal attempt on his own life, and another stating that she was subsequently executed in legal retaliation (qisas) only after the Companion Bishr ibn al-Bara' (RA) died from eating the poisoned meat, illustrating that while a leader may waive his personal right, the blood-right of a murdered victim's family belongs to justice.",
+          "Third, regarding the Prophet's ﷺ gifting his shirt and praying over Abdullah ibn Ubayy ibn Salul (Sahih al-Bukhari 1269): scholars note that this happened before the revelation of Surah at-Tawbah (9:84), which subsequently forbade funeral prayers over confirmed hypocrites; the Prophet ﷺ obeyed the divine legislation immediately while his initial gesture remains a poignant testament to his boundless mercy toward the grieving believing son."
+        ],
+        "ur": [
+          "تاریخی دیانت کا تقاضا ہے کہ تین اہم علمی نکات کی وضاحت کی جائے۔ اول، فتحِ مکہ کے مشہور جملے ('اذهبوا فأنتم الطلقاء') کے بارے میں: محدثین واضح کرتے ہیں کہ اگرچہ مکہ میں عام معافی کا تاریخی واقعہ تمام کتبِ حدیث و سیرت میں قطعی طور پر ثابت ہے، تاہم بعینہٖ یہ الفاظ صحیح بخاری یا مسلم کے بجائے بنیادی طور پر کتبِ سیرت اور مرسل اسانید (مثلاً ابن اسحاق، ابن ہشام اور طبری) کے ذریعے منقول ہیں۔ مزید یہ کہ مؤرخین بیان کرتے ہیں کہ ابتدائی طور پر چند مخصوص افراد (مختلف روایات میں چار سے نو کے درمیان) کو سنگین جرائم مثلاً قتل یا غداری کی بنا پر عام معافی سے مستثنیٰ رکھا گیا تھا؛ لیکن ان میں سے بھی اکثریت—بشمول عکرمہ بن ابی جہل، ہند بنت عتبہ اور عبد اللہ بن سعد بن ابی سرح—کو امان طلب کرنے پر معاف کر دیا گیا۔",
+          "دوم، خیبر میں زینب بنت حارث کی جانب سے زہر آلود گوشت پیش کرنے کے واقعے پر: کتبِ حدیث و سیرت (بشمول صحیح بخاری 2617، سنن ابی داؤد اور ابن ہشام) میں دو پہلو ملتے ہیں—ایک روایت کے مطابق نبی اکرم ﷺ نے اپنی ذات کے حق میں اسے ابتدا میں معاف کر دیا، جبکہ دوسری روایت میں مذکور ہے کہ جب صحابی حضرت بشر بن براءؓ اسی زہر کے اثر سے شہید ہو گئے تو قصاص کے قانونی حق کے تحت اسے سزا دی گئی؛ جو اس اصول کو واضح کرتا ہے کہ ذاتی حق معاف کیا جا سکتا ہے مگر مقتول کے ورثاء کا قانونی حق عدل کے تابع ہوتا ہے۔",
+          "سوم، عبد اللہ بن ابی کے جنازے اور قمیص عطا فرمانے کے واقعے (بخاری 1269) کے بارے میں: علماء واضح کرتے ہیں کہ یہ واقعہ سورۃ التوبہ (9:84) کے نزول سے پہلے کا ہے، جس کے بعد منافقین کی نمازِ جنازہ سے مستقل ممانعت نازل ہوئی اور آپ ﷺ نے اس حکمِ الٰہی کی کامل تعمیل فرمائی۔"
+        ],
+        "ar": [
+          "تقتضي الأمانة العلمية بيان ثلاث دقائق تاريخية مهمة. أولاً: بخصوص عبارة «اذهبوا فأنتم الطلقاء» يوم فتح مكة؛ يبيّن المحدثون أن أصل العفو العام عن أهل مكة ثابت قطعاً بتواتر السيرة، غير أن هذا اللفظ بعينه مروي بأسانيد السيرة والمرسلات (كابن إسحاق وابن هشام والطبري) لا في الصحيحين. كما يذكر المؤرخون استثناء نفر محدود جداً في البداية لجرائم جنائية أو خيانات جسيمة، ثم عفا النبي ﷺ عن معظمهم حين جاؤوا مستأمنين مثل عكرمة بن أبي جهل وهند بنت عتبة وعبد الله بن سعد بن أبي سرح.",
+          "ثانياً: بخصوص الشاة المسمومة في خيبر التي قدمتها زينب بنت الحارث؛ تجمع المصادر (البخاري 2617 وأبو داود وابن هشام) بين روايتين: أن النبي ﷺ عفا عنها ابتداءً في حقه الشخصي، وأنه لما مات الصحابي بشر بن البراء رضي الله عنه من أثر السم أُقيم عليها القصاص حقاً لأولياء المقتول، مما يجسد التفريق الدقيق بين العفو الشخصي وحقوق الضحايا.",
+          "ثالثاً: بخصوص إعطاء القميص والصلاة على عبد الله بن أبي (البخاري 1269)؛ يوضح العلماء أن ذلك وقع قبل نزول النهي القاطع في سورة التوبة (9:84)، فلما نزل النص امتثل النبي ﷺ للتشريع الإلهي مباشرة، مع بقاء موقفه الأول شاهداً على رحمته الفياضة بالابن المؤمن المفجوع."
+        ],
+        "hi": [
+          "ऐतिहासिक ईमानदारी के लिए तीन महत्वपूर्ण विद्वत् सूक्ष्मताओं का उल्लेख आवश्यक है। प्रथम, मक्का-विजय के प्रसिद्ध कथन ('इज़्हबू फ़-अन्तुम अत-तुलक़ा') के संबंध में: हदीस-समीक्षक स्पष्ट करते हैं कि मक्का का आम क्षमादान संपूर्ण सीरत और इतिहास में निर्विवाद रूप से स्थापित है, किंतु यह सटीक शब्दावली सहीह बुख़ारी या मुस्लिम के बजाय मुख्यतः सीरत और मुरसल परंपराओं (जैसे इब्न इसहाक़, इब्न हिशाम और तबरी) से प्राप्त है। साथ ही इतिहासकार दर्ज करते हैं कि प्रारंभ में गंभीर अपराधों के कारण बहुत सीमित संख्या में व्यक्तियों को आम क्षमादान से बाहर रखा गया था, जिनमें से अधिकांश—जैसे इक्रमा, हिंद और अब्दुल्लाह इब्न सअद—को क्षमा माँगने पर माफ़ कर दिया गया।",
+          "द्वितीय, ख़ैबर में ज़ैनब बिन्त अल-हारिस द्वारा विषयुक्त मांस परोसने की घटना पर: शास्त्रीय स्रोतों (बुख़ारी 2617, अबू दाऊद, इब्न हिशाम) में दो विवरण मिलते हैं—एक कि पैग़ंबर ﷺ ने अपने व्यक्तिगत अधिकार में उसे पहले क्षमा कर दिया, और दूसरा कि जब सहाबी बिश्र इब्न अल-बराअ (रज़ि.) की उसी विष से मृत्यु हो गई तो क़िसास (विधिक प्रतिशोध) के तहत दंड दिया गया—जो व्यक्तिगत क्षमा और पीड़ित परिवार के न्यायिक अधिकार के अंतर को दर्शाता है।",
+          "तृतीय, अब्दुल्लाह इब्न उबय्य के कफ़न हेतु कुर्ता देने और जनाज़े की नमाज़ (बुख़ारी 1269) पर: विद्वान स्पष्ट करते हैं कि यह घटना सूरह अत-तौबह (9:84) के अवतरण से पूर्व की है, जिसके बाद पाखंडियों के जनाज़े पर स्थायी निषेध लागू हो गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2617 (poisoned sheep at Khaybar) & Hadith 1269 (Abdullah ibn Ubayy before 9:84)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2617"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Reconciling the Khaybar poison reports and the Makkah amnesty exclusions",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences: The Bloodless Unification of Arabia",
+        "ur": "11. تاریخی نتائج: جزیرہ نمائے عرب کا پُرامن اتحاد",
+        "ar": "11. الآثار التاريخية: التوحيد السلمي للجزيرة العربية",
+        "hi": "11. ऐतिहासिक परिणाम: अरब प्रायद्वीप का शांतिपूर्ण एकीकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "The historical consequences of the Prophet's ﷺ clemency at Makkah and throughout his life reshaped world history. Within twenty-four months of the Conquest of Makkah, the fractured, warring tribes of the Arabian Peninsula—who had fought blood feuds for centuries—coalesced into a unified moral and civic community without the mass purges or vindictive executions that have scarred almost every other revolution in human history.",
+          "Former opponents did not merely surrender passively; they became active defenders of stability and learning. When the Prophet ﷺ passed away in 11 AH and several outlying tribes rebelled, Makkah itself—freed and forgiven only two years earlier—remained overwhelmingly loyal under the steady leadership of forgiven citizens like Suhayl ibn Amr and Attab ibn Asid (RA). No military occupation alone could ever have secured such voluntary loyalty.",
+          "Across subsequent centuries, the Conquest of Makkah amnesty became the gold standard of Islamic post-conflict ethics—consciously invoked by figures such as Salah ad-Din al-Ayyubi upon entering Jerusalem in 1187 CE when he spared its inhabitants in deliberate imitation of the Prophet's ﷺ mercy."
+        ],
+        "ur": [
+          "فتحِ مکہ اور پوری حیاتِ طیبہ میں نبی اکرم ﷺ کے عفو و درگزر کے تاریخی نتائج نے عالمی تاریخ کا رخ بدل دیا۔ فتحِ مکہ کے محض دو سال کے اندر جزیرہ نمائے عرب کے بکھرے ہوئے اور صدیوں سے خونی عداوتوں میں الجھے قبائل کسی اجتماعی قتلِ عام یا انتقامی تطہیر کے بغیر ایک متحد اخلاقی و شہری معاشرے میں ڈھل گئے، حالانکہ انسانی تاریخ کے تقریباً ہر دوسرے انقلاب میں انتقام کی خونریز مثالیں ملتی ہیں۔",
+          "سابق مخالفین نے محض مجبوری میں ہتھیار نہیں ڈالے بلکہ وہ استحکام اور دین کے سرگرم محافظ بن گئے۔ جب 11 ہجری میں نبی اکرم ﷺ کا وصال ہوا اور بعض دور دراز قبائل میں ارتداد کا فتنہ اٹھا تو خود مکہ مکرمہ—جسے صرف دو سال قبل معاف کیا گیا تھا—سہیل بن عمرو اور عتاب بن اسیدؓ جیسے معزز صحابہ کی قیادت میں اسلام پر چٹان کی طرح ثابت قدم رہا۔ محض عسکری قبضہ کبھی ایسی رضا کارانہ وفاداری پیدا نہیں کر سکتا تھا۔",
+          "آنے والی صدیوں میں فتحِ مکہ کا عام معافی نامہ بعد از جنگ اخلاقیات کا سنہری معیار بن گیا—جس کی پیروی سلطان صلاح الدین ایوبیؒ نے 1187ء میں بیت المقدس کی فتح کے موقع پر وہاں کے باشندوں کو امان دے کر سنتِ نبوی کی زندہ مثال کے طور پر کی۔"
+        ],
+        "ar": [
+          "غيّرت نتائج العفو النبوي يوم فتح مكة وطوال السيرة مجرى التاريخ؛ ففي غضون عامين فقط من الفتح، توحّدت قبائل الجزيرة العربية المتناحرة التي أنهكتها الثارات لقرون في مجتمع أخلاقي ومدني واحد، دون تصفيات جماعية أو إعدامات انتقامية كتلك التي لطخت معظم الثورات والفتوحات في تاريخ البشرية.",
+          "ولم يكتفِ الخصوم السابقون بالاستسلام السلبي، بل تحولوا إلى حماة للاستقرار؛ فعندما تُوفي النبي ﷺ سنة 11 هـ ووقعت حروب الردة في بعض الأطراف، بقيت مكة—التي فُتحت وعُفي عنها قبل عامين فقط—ثابتة على الإسلام بقيادة سهيل بن عمرو وعتاب بن أسيد رضي الله عنهما، وهو ولاء طوعي لا تصنعه القوة وحدها.",
+          "وعلى مر القرون صار عفو فتح مكة المثل الأعلى لأخلاق ما بعد النزاعات في الحضارة الإسلامية، واستحضره قادة كصلاح الدين الأيوبي عند دخول القدس سنة 1187م حين أمّن أهلها اقتداءً بسنة الرحمة النبوية."
+        ],
+        "hi": [
+          "मक्का-विजय और पूरे जीवनकाल में पैग़ंबर ﷺ की क्षमाशीलता के ऐतिहासिक परिणामों ने विश्व इतिहास को नई दिशा दी। मक्का-विजय के मात्र दो वर्षों के भीतर सदियों से रक्त-प्रतिशोध में उलझे अरब क़बीले बिना किसी सामूहिक संहार या प्रतिशोधात्मक दमन के एक एकीकृत नैतिक व नागरिक समाज में बदल गए।",
+          "पूर्व विरोधी केवल निष्क्रिय रूप से समर्पित नहीं हुए, बल्कि स्थिरता के सक्रिय रक्षक बन गए। जब 11 हिजरी में पैग़ंबर ﷺ का निधन हुआ और कुछ दूरस्थ क़बीलों में विद्रोह भड़का, तब मात्र दो वर्ष पहले क्षमा किया गया मक्का सुहैल इब्न अम्र और अत्ताब इब्न असीद (रज़ि.) के नेतृत्व में अडिग रहा। केवल सैन्य शक्ति कभी ऐसी स्वैच्छिक निष्ठा नहीं जीत सकती थी।",
+          "आगामी शताब्दियों में मक्का-विजय का आम क्षमादान युद्धोत्तर नैतिकता का स्वर्णिम मानदंड बन गया, जिसका अनुसरण 1187 ईस्वी में सलाहुद्दीन अय्यूबी ने यरुशलम के निवासियों को अभयदान देकर किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Stability of Makkah in 11 AH and long-term legacy of the Conquest amnesty",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons: Mastering the Ego & Healing Broken Communities",
+        "ur": "12. دائمی اسباق: نفس پر قابو اور بکھرے معاشروں کی مرہم پٹی",
+        "ar": "12. الدروس الخالدة: الانتصار على النفس وإصلاح المجتمعات",
+        "hi": "12. शाश्वत शिक्षाएँ: अहंकार पर विजय और टूटे समुदायों का उपचार"
+      },
+      "paragraphs": {
+        "en": [
+          "First, the hardest conquest is always over one's own ego. Returning injury for injury requires no spiritual discipline—it is the reflex of anger. Holding power over someone who hurt you deeply and choosing mercy for the sake of Allah demands the highest degree of inner strength and faith.",
+          "Second, forgiveness is never naive weakness; it distinguishes clearly between personal grievances and systemic injustice. A believer can forgive personal slights generously while still upholding law, protecting vulnerable victims, and refusing to enable ongoing harm—just as the Prophet ﷺ balanced personal pardon with firm defense of public rights.",
+          "Third, hope in human transformation must never die. Had the Prophet ﷺ written off the people of Ta'if, or Suhayl ibn Amr at Badr, or Ikrimah ibn Abi Jahl at Makkah as permanently beyond redemption, the Ummah would have lost generations of sincere believers and courageous leaders. Seeing people not only for who they were yesterday, but for who they may become by God's mercy tomorrow, is the hallmark of prophetic vision."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ سب سے مشکل فتح ہمیشہ اپنے نفس پر فتح ہوتی ہے۔ تکلیف کے بدلے تکلیف دینا کسی روحانی تربیت کا محتاج نہیں، وہ غصے کا فطری ردعمل ہے۔ اصل باطنی طاقت اور ایمان کا کمال یہ ہے کہ آپ کو گہرا دکھ دینے والے پر قدرت پا کر اللہ کی رضا کے لیے معاف کر دیا جائے۔",
+          "دوسرا سبق یہ ہے کہ عفو کبھی سادہ لوح کمزوری نہیں ہوتا؛ یہ ذاتی رنجشوں اور اجتماعی ناانصافی کے درمیان واضح فرق کرتا ہے۔ ایک مومن ذاتی زیادتیوں کو فراخ دلی سے معاف کر سکتا ہے اور ساتھ ہی قانون کی بالادستی، مظلوموں کے تحفظ اور جاری ظلم کی روک تھام پر بھی قائم رہتا ہے—جس طرح نبی اکرم ﷺ نے ذاتی عفو اور عوامی عدل میں توازن قائم فرمایا۔",
+          "تیسرا سبق یہ ہے کہ انسان کی اصلاح سے کبھی مایوس نہیں ہونا چاہیے۔ اگر نبی اکرم ﷺ اہلِ طائف، بدر کے قیدی سہیل بن عمرو یا مکہ کے عکرمہ بن ابی جہل کو ہمیشہ کے لیے ناقابلِ اصلاح سمجھ لیتے تو امت مخلص مومنین اور باہمت رہنماؤں کی نسلوں سے محروم ہو جاتی۔ انسانوں کو صرف ان کے ماضی کے بجائے اللہ کی رحمت سے ان کے روشن مستقبل کی نظر سے دیکھنا ہی نبوی بصیرت کی علامت ہے۔"
+        ],
+        "ar": [
+          "أول الدروس أن أعظم الانتصارات هو الانتصار على النفس؛ فردّ الإساءة بمثلها استجابة غضبية لا تحتاج إلى مجاهدة، أما الصفح عن المسيء عند تمام القدرة ابتغاء وجه الله فهو ذروة القوة الإيمانية.",
+          "وثانيها أن العفو ليس ضعفاً ساذجاً، بل وعي يفرق بين الحق الشخصي والظلم العام؛ فيتسع صدر المؤمن للصفح في شؤونه الخاصة، مع ثباته في حماية المظلومين وإقامة العدل العام، تماماً كما وازن النبي ﷺ بين الأمرين.",
+          "وثالثها ألا يموت الأمل في هداية الإنسان وتغيّره؛ فلو يئس النبي ﷺ من أهل الطائف أو من سهيل بن عمرو يوم بدر أو من عكرمة يوم الفتح، لخسرت الأمة أجيالاً من الصادقين. فالنظر إلى الناس بعين الأمل في ما يمكن أن يصيروا إليه برحمة الله هو جوهر البصيرة النبوية."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि सबसे कठिन विजय सदैव अपने अहंकार पर विजय होती है। चोट के बदले चोट देना क्रोध की सहज प्रतिक्रिया है, किंतु गहरा आघात पहुँचाने वाले पर पूर्ण अधिकार पाकर ईश्वर के लिए क्षमा चुनना सर्वोच्च आंतरिक शक्ति की माँग करता है।",
+          "दूसरी शिक्षा यह है कि क्षमा कभी भोली कमज़ोरी नहीं है; यह व्यक्तिगत क्लेश और व्यवस्थागत अन्याय में स्पष्ट भेद करती है। एक विश्वासी व्यक्तिगत अपमान को उदारता से क्षमा करते हुए भी कानून की रक्षा और निर्बल पीड़ितों के न्याय पर अडिग रहता है।",
+          "तीसरी शिक्षा यह है कि मानव परिवर्तन की आशा कभी नहीं मरनी चाहिए। यदि पैग़ंबर ﷺ ताइफ़ के लोगों, बद्र में सुहैल इब्न अम्र या मक्का में इक्रमा से निराश हो गए होते, तो उम्मत सच्चे विश्वासियों और साहसी नेतृत्व की पीढ़ियों से वंचित रह जाती।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2588 (honor granted by Allah to those who forgive)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2588"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Practical Application Today: Breaking Cycles of Grudge in Families, Communities & Public Life",
+        "ur": "13. آج کے دور میں عملی تطبیق: خاندانوں، معاشروں اور عوامی زندگی میں عداوت کا خاتمہ",
+        "ar": "13. التطبيق العملي المعاصر: كسر دوامة الضغائن في الأسر والمجتمعات",
+        "hi": "13. आज के जीवन में व्यावहारिक अनुप्रयोग: परिवारों, समुदायों और सार्वजनिक जीवन में वैर-चक्र तोड़ना"
+      },
+      "paragraphs": {
+        "en": [
+          "Modern life is saturated with resentment—years-long family estrangements over inheritance or harsh words, bitter workplace rivalries, sectarian polarization, and online outrage cycles where apologies are rarely accepted and past mistakes are weaponized forever. Practicing the Sunnah of forgiveness begins inside our own homes and circles: choosing to de-escalate an argument, pardoning a relative who asks for reconciliation in the spirit of Surah an-Nur (24:22), and refusing to pass tribal or family grudges down to our children.",
+          "Equally practical is the prophetic realism shown with Wahshi (RA): forgiving someone does not require denying emotional pain or pretending trust rebuilds overnight. Healthy Islamic forgiveness releases hatred, abandons revenge, and wishes the other person guidance and reform, while maintaining wise boundaries when needed.",
+          "As the closing chapter of this comprehensive Seerah library, the Prophet's ﷺ forgiveness gathers together every virtue studied from Lesson 1 to Lesson 33: his truthfulness, mercy, humility, generosity, patience, justice, devotion to Allah, family tenderness, care for the vulnerable, and fairness toward all humanity culminate in a heart large enough to forgive even his enemies and invite the entire world to peace with its Creator."
+        ],
+        "ur": [
+          "آج کی زندگی کینوں اور رنجشوں سے بھری پڑی ہے—وراثت یا تلخ باتوں پر برسوں تک خاندانی قطع تعلق، دفاتر کی رقابتیں، فرقہ وارانہ کشیدگی، اور سوشل میڈیا کے وہ طوفان جہاں معذرت قبول نہیں کی جاتی اور ماضی کی لغزشوں کو ہمیشہ کے لیے ہتھیار بنا لیا جاتا ہے۔ عفو کی سنت پر عمل اپنے گھروں اور حلقوں سے شروع ہوتا ہے: جھگڑے کو بڑھانے کے بجائے ٹھنڈا کرنا، سورۃ النور (24:22) کی روح کے تحت صلح کے طالب رشتہ دار کو معاف کرنا، اور خاندانی یا قبائلی عداوتوں کو اپنی اولاد میں منتقل نہ کرنا۔",
+          "اتنی ہی عملی رہنمائی وحشی بن حربؓ کے واقعے کی حقیقت پسندی میں ہے: کسی کو معاف کرنے کا مطلب یہ نہیں کہ جذباتی تکلیف کا انکار کیا جائے یا اعتماد راتوں رات بحال ہو جائے۔ صحت مند اسلامی عفو دل سے نفرت اور انتقام نکال دیتا ہے، دوسرے کی اصلاح و ہدایت کی دعا کرتا ہے، اور ضرورت کے مطابق حکیمانہ حدود بھی برقرار رکھتا ہے۔",
+          "اس جامع سیرت لائبریری کے اختتامی باب کے طور پر نبی اکرم ﷺ کا عفو سبق 1 سے سبق 33 تک پڑھی گئی تمام صفات کا حسین سنگم ہے: آپ ﷺ کی صداقت، رحمت، تواضع، سخاوت، صبر، عدل، عبادت، خاندانی شفقت، کمزوروں کی سرپرستی اور تمام انسانوں کے ساتھ انصاف ایک ایسے وسیع القلب کردار میں سمٹ آتے ہیں جو اپنے دشمنوں کو بھی معاف کر کے پوری دنیا کو اپنے خالق کے ساتھ امن کی دعوت دیتا ہے۔"
+        ],
+        "ar": [
+          "تمتلئ الحياة المعاصرة بالضغائن؛ من قطيعة أسرية تدوم سنوات بسبب خلافات مادية أو كلمات قاسية، إلى خصومات مهنية واستقطابات طائفية وحملات تشهير رقمية لا تقبل توبة ولا تعتذر عن خطأ. ويبدأ إحياء سنة العفو من بيوتنا ودوائرنا القريبة: بتهدئة النزاعات، وقبول اعتذار القريب استجابةً لقوله تعالى «ألا تحبون أن يغفر الله لكم»، والامتناع عن توريث الأحقاد للأبناء.",
+          "كما يمنحنا موقف النبي ﷺ مع وحشي واقعية نفسية متزنة: فالعفو الصحيح لا يعني إنكار الألم أو إكراه النفس على نسيان فوري، بل يعني إطفاء نار الانتقام وإرادة الهداية والصلاح للآخر، مع حفظ الحدود الحكيمة عند الحاجة.",
+          "وبوصفه الفصل الختامي لهذه المكتبة الشاملة في السيرة النبوية، يجمع عفو النبي ﷺ خلاصة الفضائل التي درسناها من الدرس الأول إلى الدرس الثالث والثلاثين: الصدق والرحمة والتواضع والكرم والصبر والعدل والعبادة والرفق بالأهل والضعفاء والإنصاف مع الناس كافة، لتتجلى كلها في قلب نبوي عظيم وسع حتى خصومه ودعا العالم كله إلى السلام والهداية."
+        ],
+        "hi": [
+          "आधुनिक जीवन कटुता से भरा है—संपत्ति या कठोर शब्दों पर वर्षों का पारिवारिक अलगाव, कार्यस्थल की ईर्ष्या, सांप्रदायिक ध्रुवीकरण और सोशल मीडिया पर अंतहीन आक्रोश जहाँ क्षमायाचना भी स्वीकार नहीं की जाती। क्षमा की सुन्नत का अभ्यास हमारे अपने घरों से शुरू होता है: विवाद को शांत करना, सूरह अन-नूर (24:22) की भावना से मेल-मिलाप चाहने वाले संबंधी को क्षमा करना, और पारिवारिक वैर को अगली पीढ़ी तक न पहुँचाना।",
+          "वहशी (रज़ि.) के प्रसंग की यथार्थवादिता भी अत्यंत व्यावहारिक है: किसी को क्षमा करने का अर्थ भावनात्मक पीड़ा को नकारना नहीं, बल्कि प्रतिशोध और घृणा को त्यागकर सामने वाले के सुधार की कामना करना है, साथ ही आवश्यकतानुसार विवेकपूर्ण सीमाएँ बनाए रखना।",
+          "इस संपूर्ण सीरत पुस्तकालय के समापन अध्याय के रूप में पैग़ंबर ﷺ की क्षमाशीलता पाठ 1 से पाठ 33 तक अध्ययन किए गए सभी सद्गुणों—सत्यनिष्ठा, करुणा, विनम्रता, उदारता, धैर्य, न्याय, उपासना, पारिवारिक स्नेह, निर्बलों की रक्षा और मानवमात्र के प्रति निष्पक्षता—का परम शिखर प्रस्तुत करती है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nur 24:22 ('Would you not love that Allah should forgive you?') & Surah Fussilat 41:34",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/24/22"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. Verified References & Further Reading",
+        "ur": "14. مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "14. المراجع الموثقة ومصادر التوسع",
+        "hi": "14. प्रमाणित संदर्भ एवं अतिरिक्त पठन"
+      },
+      "paragraphs": {
+        "en": [
+          "All primary scriptural and Hadith proofs cited in this chapter can be verified online via Quran.com (Surah Fussilat 41:34, Surah al-A'raf 7:199, Surah Yusuf 12:92, Surah an-Nur 24:22) and Sunnah.com (Sahih al-Bukhari 1269, 2617, 2910, 3231, 4072, 4139; Sahih Muslim 2328, 2588, 2599).",
+          "For full classical historical and biographical study of the Conquest of Makkah amnesty, the reconciliation of Quraysh leaders, and the legal balance between personal pardon and public justice, consult the verified records below for Sirat Ibn Hisham, Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس باب میں پیش کیے گئے تمام بنیادی قرآنی و حدیثی دلائل کی براہِ راست تصدیق Quran.com (سورۃ فصلت 41:34، سورۃ الاعراف 7:199، سورۃ یوسف 12:92، سورۃ النور 24:22) اور Sunnah.com (صحیح بخاری 1269، 2617، 2910، 3231، 4072، 4139؛ صحیح مسلم 2328، 2588، 2599) پر کی جا سکتی ہے۔",
+          "فتحِ مکہ کے عام معافی نامے، سردارانِ قریش سے مصالحت اور ذاتی عفو و عوامی عدل کے توازن کے مفصل مطالعے کے لیے ذیل میں درج سیرت ابن ہشام، زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم کے مستند حوالہ جات سے استفادہ کریں۔"
+        ],
+        "ar": [
+          "يمكن التحقق من جميع الآيات والأحاديث الواردة في هذا الفصل مباشرة عبر موقع Quran.com (فصلت 41:34، الأعراف 7:199، يوسف 12:92، النور 24:22) وموقع Sunnah.com (صحيح البخاري 1269، 2617، 2910، 3231، 4072، 4139؛ وصحيح مسلم 2328، 2588، 2599).",
+          "وللتوسع في دراسة عفو فتح مكة ومصالحة زعماء قريش والتوازن بين العفو الشخصي والعدالة العامة، يُرجع إلى المصادر الموثقة أدناه: سيرة ابن هشام وزاد المعاد والبداية والنهاية والرحيق المختوم."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी प्राथमिक कुरआनी और हदीस प्रमाण सीधे Quran.com (सूरह फ़ुस्सिलत 41:34, अल-आराफ़ 7:199, यूसुफ़ 12:92, अन-नूर 24:22) तथा Sunnah.com (सहीह अल-बुख़ारी 1269, 2617, 2910, 3231, 4072, 4139; सहीह मुस्लिम 2328, 2588, 2599) पर देखे जा सकते हैं।",
+          "मक्का-विजय के आम क्षमादान, क़ुरैश नेताओं के मेल-मिलाप और व्यक्तिगत क्षमा व सार्वजनिक न्याय के संतुलन के विस्तृत अध्ययन के लिए नीचे दिए गए प्रमाणित संदर्भ देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Fussilat 41:34, Surah al-A'raf 7:199, Surah Yusuf 12:92, Surah an-Nur 24:22",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/41/34"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1269, 2617, 2910, 3231, 4072, and 4139",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3231"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadiths 2328, 2588, and 2599",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2588"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah Fussilat 41:34 & Surah an-Nur 24:22",
+      "author": "Divine Revelation",
+      "referenceDetail": "Repelling evil with goodness and seeking Allah's forgiveness through pardoning others",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/41/34"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Book of Expeditions & Beginning of Creation",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Verified Hadiths 1269, 2617, 2910, 3231, 4072, and 4139",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3231"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Book of Virtues & Righteousness",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Verified Hadiths 2328, 2588, and 2599",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2588"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham (d. 218 AH)",
+      "referenceDetail": "Conquest of Makkah general amnesty and reconciliation of former opponents",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+      "referenceDetail": "Prophetic wisdom and juristic balance in Makkah's liberation and Khaybar",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir (d. 774 AH)",
+      "referenceDetail": "Biographies of forgiven Quraysh leaders and stability of Makkah after 8 AH",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Comprehensive narrative of Ta'if, the Conquest of Makkah, and prophetic mercy",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

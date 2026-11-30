@@ -1,0 +1,589 @@
+{
+  "articleId": "seerah_07_hijrah_to_madinah",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter relies directly on the Noble Quran (Surah at-Tawbah 9:40, Surah al-Anfal 8:30, Surah al-Hashr 59:8) and Tier-1 Sahih Hadith (Sahih al-Bukhari 3653, 3905, 3906; Sahih Muslim 2381), combined with classical historical chronicles in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. Scholars' careful distinctions regarding popular secondary details—such as the spider-and-dove report at Cave Thawr and the timing of Tala'a al-Badru Alayna—are stated transparently.",
+    "ur": "یہ باب بنیادی قرآنی نصوص (سورۃ التوبہ 9:40، سورۃ الانفال 8:30، سورۃ الحشر 59:8) اور صحیح بخاری و مسلم کی درجہ اول احادیث (بخاری 3653، 3905، 3906؛ مسلم 2381) پر مبنی ہے، اور اس کے ساتھ سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کے تاریخی بیانات شامل ہیں۔ غارِ ثور پر مکڑی کے جالے و کبوتر اور طلع البدر علینا کی اسنادی حیثیت پر علماء کی آراء دیانت داری سے واضح کی گئی ہیں۔",
+    "ar": "يستند هذا الفصل إلى النصوص القرآنية التأسيسية (التوبة 9:40، الأنفال 8:30، الحشر 59:8) وأحاديث الصحيحين (البخاري 3653 و3905 و3906؛ ومسلم 2381) مع روايات سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، مع بيان درجة روايات العنكبوت والحمامتين ونشيد طلع البدر علينا بأمانة علمية.",
+    "hi": "यह अध्याय मूल कुरआनी आयतों (सूरह अत-तौबह 9:40, अल-अनफ़ाल 8:30, अल-हश्र 59:8) और प्रथम-श्रेणी सहीह हदीसों (सहीह अल-बुख़ारी 3653, 3905, 3906; सहीह मुस्लिम 2381) पर आधारित है, जिसे सीरत इब्न हिशाम, अल-बिदायह वन-निहायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम के साथ प्रस्तुत किया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: From Pledges of Aqabah to a New Sanctuary in Yathrib",
+        "ur": "1. تاریخی پس منظر: بیعتِ عقبہ سے یثرب میں نئی پناہ گاہ تک",
+        "ar": "1. الخلفية التاريخية: من بيعتي العقبة إلى الملاذ الآمن في يثرب",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: बैअत-ए-अक़बा से यस्रिब में नए आश्रय तक"
+      },
+      "paragraphs": {
+        "en": [
+          "By the thirteenth year of Prophethood (622 CE), thirteen years of patience in Makkah had reached a historic crossroads. Following the Second Pledge of Aqabah, seventy-three men and two women from Yathrib's Aws and Khazraj tribes had sworn to shelter and defend the Prophet ﷺ and the believers as they defended their own families. Gradually, in small quiet groups, Makkan Muslims began migrating north, abandoning homes, businesses, and family estates for the sake of faith—until almost only the Prophet ﷺ, Abu Bakr (RA), Ali (RA), and detained or vulnerable believers remained in Makkah.",
+          "Alarmed that Islam was establishing a sovereign base along their vital northern trade route to Syria, Quraysh chieftains convened an emergency council at Dar an-Nadwah to eliminate the Prophet ﷺ before he could depart."
+        ],
+        "ur": [
+          "نبوت کے تیرھویں سال (622ء) تک مکہ میں تیرہ سالہ صبر ایک فیصلہ کن موڑ پر پہنچ چکا تھا۔ بیعتِ عقبہ ثانیہ کے بعد یثرب کے اوس و خزرج کے تہتر مردوں اور دو خواتین نے نبی اکرم ﷺ اور اہلِ ایمان کی حفاظت کا پختہ عہد کر لیا تھا۔ مسلمان چھوٹے چھوٹے گروہوں میں گھر بار اور کاروبار چھوڑ کر خاموشی سے مدینہ ہجرت کرنے لگے، یہاں تک کہ مکہ میں تقریباً صرف نبی اکرم ﷺ، حضرت ابو بکرؓ، حضرت علیؓ اور محبوس و کمزور مسلمان باقی رہ گئے۔",
+          "یہ دیکھ کر کہ شام کی اہم تجارتی شاہراہ پر اسلام کا محفوظ مرکز قائم ہونے جا رہا ہے، سردارانِ قریش نے دار الندوہ میں ہنگامی اجلاس بلایا تاکہ ہجرت سے پہلے ہی نبی اکرم ﷺ کو شہید کرنے کی سازش تیار کی جائے۔"
+        ],
+        "ar": [
+          "مع حلول العام الثالث عشر للبعثة (622م) وبعد بيعة العقبة الثانية، بدأ المسلمون يهاجرون خفية إلى يثرب تاركين دورهم وأموالهم، حتى لم يبق في مكة تقريباً إلا النبي ﷺ وأبو بكر وعلي رضي الله عنهما ومن حُبس من المستضعفين.",
+          "فأدركت قريش خطورة قيام قاعدة آمنة للإسلام على طريق تجارتها إلى الشام، فعقد زعماؤها اجتماعاً طارئاً في دار الندوة للتآمر على قتل النبي ﷺ قبل خروجه."
+        ],
+        "hi": [
+          "पैग़ंबरी के तेरहवें वर्ष (622 ई.) में द्वितीय बैअत-ए-अक़बा के बाद मक्का के विश्वासी अपने घर और संपत्ति छोड़कर छोटे समूहों में यस्रिब (मदीना) की ओर पलायन करने लगे, जब तक कि मक्का में मुख्यतः पैग़ंबर ﷺ, अबू बक्र (रज़ि.), अली (रज़ि.) और कुछ निर्बल लोग ही शेष न रह गए।",
+          "शाम जाने वाले व्यापारिक मार्ग पर इस्लाम का सुरक्षित केंद्र बनने की आशंका से क़ुरैश सरदारों ने दार अन-नदवा में आपात बैठक कर पैग़ंबर ﷺ की हत्या का षड्यंत्र रचा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Anfal 8:30 (Quraysh's conspiracy at Dar an-Nadwah)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/8/30"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Preceding Plan: Dar an-Nadwah Conspiracy & Meticulous Prophetic Strategy",
+        "ur": "2. پیشگی منصوبہ بندی: دار الندوہ کی سازش اور نبوی حکمتِ عملی",
+        "ar": "2. التخطيط الدقيق: مؤامرة دار الندوة وإعداد خطة الهجرة المحكمة",
+        "hi": "2. पूर्ववर्ती योजना: दार अन-नदवा षड्यंत्र और सटीक नबवी रणनीति"
+      },
+      "paragraphs": {
+        "en": [
+          "At Dar an-Nadwah, Abu Jahl proposed that one armed youth from every major Quraysh clan strike Muhammad ﷺ simultaneously so Banu Hashim could not avenge his blood against all tribes combined. Angel Jibril (AS) informed the Prophet ﷺ of the plot and brought Allah's permission to migrate.",
+          "Rather than leaving impulsively, the Prophet ﷺ executed a masterwork of planning paired with complete trust in Allah (tawakkul). As Aishah (RA) narrates in Sahih al-Bukhari (3905), he visited Abu Bakr's (RA) home at the unusual hour of midday heat—when Makkah's streets were deserted—announced divine permission for Hijrah, and honored Abu Bakr as his sole traveling companion, moving Abu Bakr to tears of joy. The Prophet ﷺ insisted on paying the full price for his camel, entrusted Ali (RA) to sleep in his bed and return every single deposit (amanah) entrusted to him by Makkans (even by his enemies!), hired the skilled non-Muslim desert guide Abdullah ibn Urayqit, and arranged an intelligence and supply team."
+        ],
+        "ur": [
+          "دار الندوہ میں ابو جہل نے تجویز دی کہ ہر بڑے قبیلے کا ایک مسلح نوجوان بیک وقت نبی اکرم ﷺ پر حملہ کرے تاکہ بنو ہاشم تمام قبائل سے خون کا بدلہ نہ لے سکیں۔ حضرت جبریلؑ نے آپ ﷺ کو سازش سے آگاہ کر کے ہجرت کی الٰہی اجازت پہنچائی۔",
+          "نبی اکرم ﷺ نے کامل توکل کے ساتھ بے مثال منصوبہ بندی فرمائی۔ صحیح بخاری (3905) میں حضرت عائشہؓ کی روایت کے مطابق آپ ﷺ دوپہر کی تیز گرمی کے غیر معمولی وقت میں حضرت ابو بکرؓ کے گھر تشریف لے گئے اور انہیں رفیقِ سفر منتخب فرمایا، جس پر ابو بکرؓ خوشی سے رو پڑے۔ آپ ﷺ نے اپنی اونٹنی کی پوری قیمت ادا کرنے پر اصرار کیا، حضرت علیؓ کو اپنے بستر پر سونے اور اہلِ مکہ کی تمام امانتیں لوٹانے کی ذمہ داری سونپی، ماہر غیر مسلم رہبر عبد اللہ بن اریقط کی خدمات حاصل کیں اور خفیہ رسد و خبر رسانی کا مربوط نظام ترتیب دیا۔"
+        ],
+        "ar": [
+          "اقترح أبو جهل في دار الندوة أن يجتمع فتى من كل قبيلة لضرب النبي ﷺ ضربة رجل واحد فيتفرق دمه بين القبائل، فأخبره الوحي بالمؤامرة وأذن له بالهجرة.",
+          "فجمع النبي ﷺ بين كمال التوكل وأدق التخطيط؛ إذ جاء بيت أبي بكر في ساعة الظهيرة الحارة (البخاري 3905) فبكى أبو بكر فرحاً بالصحبة، وأصر ﷺ على شراء راحلته بالثمن، وترك علياً رضي الله عنه في فراشه ليرد ودائع أهل مكة وأماناتهم، واستأجر الدليل الخبير عبد الله بن أريقط ونظّم شبكة إمداد واستطلاع محكمة."
+        ],
+        "hi": [
+          "दार अन-नदवा में अबू जहल ने प्रस्ताव रखा कि प्रत्येक क़बीले से एक युवक एक साथ हमला करे ताकि बनू हाशिम प्रतिशोध न ले सके। जिब्रील (अलै.) ने आपको षड्यंत्र की सूचना और हिजरत की अनुमति दी।",
+          "पैग़ंबर ﷺ ने ईश्वर पर पूर्ण भरोसे (तवक्कुल) के साथ सूक्ष्म रणनीति बनाई (बुख़ारी 3905): दोपहरी की तपती धूप में अबू बक्र (रज़ि.) के घर जाकर उन्हें सहयात्री चुना, ऊँटनी का पूरा मूल्य चुकाया, अली (रज़ि.) को अपने बिस्तर पर सुलाकर मक्का वालों की सारी अमानतें लौटाने का दायित्व सौंपा, कुशल ग़ैर-मुस्लिम मार्गदर्शक अब्दुल्लाह इब्न उरैक़ित को नियुक्त किया, और गुप्त सूचना व रसद व्यवस्था स्थापित की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3905 (Aishah's complete account of the Hijrah preparations and journey)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3905"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Chronological Account: Cave Thawr, Suraqah's Pursuit, Quba & Joyous Entry into Madinah",
+        "ur": "3. ترتیب وار تفصیل: غارِ ثور، سراقہ کا تعاقب، قبا اور مدینہ میں پُرمسرت آمد",
+        "ar": "3. السرد التاريخي: غار ثور ومطاردة سراقة وقباء والاستقبال المهيب بالمدينة",
+        "hi": "3. कालानुक्रमिक विवरण: सौर गुफा, सुराक़ा का पीछा, क़ुबा और मदीना में हर्षोल्लासपूर्ण प्रवेश"
+      },
+      "paragraphs": {
+        "en": [
+          "Slipping past the armed assassins surrounding his house at night, the Prophet ﷺ met Abu Bakr (RA) and—in a brilliant counter-intuitive move—headed south toward Yemen instead of north toward Madinah, ascending the steep, rugged Mount Thawr to shelter in Cave Thawr for three nights. During those three days, Abu Bakr's son Abdullah gathered intelligence in Makkah by day and briefed them at night; Abu Bakr's daughter Asma (RA) brought food tied with her torn waistband (earning the title Dhat an-Nitaqayn); and freedman Amir ibn Fuhayrah grazed sheep over their tracks to erase footprints and supply fresh milk.",
+          "Quraysh trackers reached the very mouth of Cave Thawr. Whispering in anxiety, Abu Bakr (RA) said, 'If one of them merely looks down at his feet, he will see us!' The Prophet ﷺ reassured him with words enshrined forever in the Quran and Sahih al-Bukhari (3653): 'O Abu Bakr, what do you think of two whose third is Allah? Do not grieve; indeed Allah is with us.' The searchers turned back empty-handed.",
+          "After three nights, Abdullah ibn Urayqit brought the two camels to the base of Mount Thawr and led them along a little-used western coastal route toward Madinah. Quraysh offered a massive bounty of 100 camels for their capture. Drawn by the reward, the master tracker Suraqah ibn Malik caught up with them on horseback—yet three times his horse's forelegs sank deep into hard desert ground! Realizing the Prophet ﷺ was divinely protected, Suraqah begged for a written pledge of peace, kept their route secret from other pursuers, and years later embraced Islam (Sahih al-Bukhari 3906).",
+          "On Monday in Rabi' al-Awwal (September 622 CE), the travelers reached Quba on the southern outskirts of Madinah, where the Prophet ﷺ stayed several days and established Masjid Quba—the first mosque built in Islam. On Friday he departed for central Madinah, led the first Jumu'ah prayer in the valley of Banu Salim ibn Awf, and entered Madinah amid jubilant crowds of Ansar and Muhajirun, letting his camel al-Qaswa' walk freely until she knelt on the site belonging to two orphans where al-Masjid an-Nabawi would rise."
+        ],
+        "ur": [
+          "رات کے اندھیرے میں گھر کا محاصرہ کیے ہوئے قاتلوں کے درمیان سے نکل کر نبی اکرم ﷺ حضرت ابو بکرؓ سے ملے اور غیر متوقع حکمتِ عملی اختیار کرتے ہوئے شمال (مدینہ) کے بجائے جنوب (یمن) کی جانب جبلِ ثور کے غار میں تین راتیں روپوش رہے۔ ان تین دنوں میں عبد اللہ بن ابی بکر دن بھر مکہ کی خبریں لاتے، حضرت اسماء بنت ابی بکرؓ کھانا پہنچاتیں (اسی سفر میں کمر بند چیرنے پر 'ذات النطاقین' کہلائیں)، اور عامر بن فہیرہؓ بکریاں چرا کر قدموں کے نشانات مٹاتے اور تازہ دودھ پہنچاتے۔",
+          "قریش کے کھوجی غارِ ثور کے دہانے تک پہنچ گئے۔ حضرت ابو بکرؓ نے فکرمندی سے عرض کیا: 'اگر ان میں سے کسی نے اپنے قدموں کی طرف دیکھ لیا تو ہمیں دیکھ لے گا!' نبی اکرم ﷺ نے وہ تاریخ ساز تسلی دی جو قرآن و بخاری (3653) میں امر ہو گئی: 'اے ابو بکر! ان دو کے بارے میں تمہارا کیا گمان ہے جن کا تیسرا اللہ ہے؟ غم نہ کرو، بے شک اللہ ہمارے ساتھ ہے۔' چنانچہ تعاقب کرنے والے ناکام لوٹ گئے۔",
+          "تین راتوں کے بعد عبد اللہ بن اریقط دونوں اونٹنیاں لے آئے اور ساحلی غیر معروف راستے سے مدینہ کی طرف روانہ ہوئے۔ قریش نے گرفتاری پر سو اونٹوں کا انعام مقرر کیا تھا؛ ماہر سوار سراقہ بن مالک نے تعاقب کر کے انہیں جا لیا، لیکن تین مرتبہ اس کے گھوڑے کے اگلے پاؤں سخت زمین میں دھنس گئے! الٰہی حفاظت کا یقین ہو جانے پر سراقہ نے امان نامہ لیا، دیگر تعاقب کرنے والوں کو واپس موڑا، اور برسوں بعد مسلمان ہو گیا (بخاری 3906)۔",
+          "ربیع الاول 1 ہجری (ستمبر 622ء) کے پیر کے دن آپ ﷺ مدینہ کے مضافات قبا پہنچے، چند روز قیام فرمایا اور اسلام کی پہلی مسجد (مسجدِ قبا) کی بنیاد رکھی۔ جمعہ کے روز بنو سالم بن عوف کی وادی میں پہلی نمازِ جمعہ ادا فرمائی اور پھر انصار و مہاجرین کے والہانہ استقبال کے درمیان مدینہ منورہ میں داخل ہوئے، جہاں آپ کی اونٹنی قصواء دو یتیم بچوں کی زمین پر بیٹھی اور وہیں مسجد نبوی تعمیر ہوئی۔"
+        ],
+        "ar": [
+          "خرج النبي ﷺ ليلاً من بين المتآمرين والتقى بصاحبه أبي بكر رضي الله عنه، واتجها بحكمة جنوباً نحو غار ثور حيث مكثا ثلاث ليالٍ. وتولى عبد الله بن أبي بكر جمع أخبار قريش، وأسماء ذات النطاقين إيصال الطعام، وعامر بن فهيرة تعفية الأثر بالغنم وتقديم اللبن.",
+          "ولما وقف المشركون على باب الغار قال أبو بكر رضي الله عنه بقلق: لو نظر أحدهم تحت قدميه لأبصرنا، فطمأنه ﷺ بقوله الخالد (البخاري 3653): «ما ظنك باثنين الله ثالثهما؟ لا تحزن إن الله معنا».",
+          "ثم انطلقا مع الدليل عبد الله بن أريقط عبر طريق الساحل، فلاحقهما سراقة بن مالك طمعاً في جائزة مئة ناقة، فساخت قوائم فرسه في الأرض الصلبة ثلاث مرات، فأيقن بحفظ الله له فطلب كتاب أمان وكفّ عنهما الناس (البخاري 3906).",
+          "وفي ربيع الأول وصل ﷺ إلى قباء وأسس مسجد قباء أول مسجد في الإسلام، ثم صلى أول جمعة في بني سالم بن عوف ودخل المدينة وسط فرحة غامرة للأنصار والمهاجرين حتى بركت ناقته القصواء في موضع المسجد النبوي."
+        ],
+        "hi": [
+          "रात्रि में घेरा डाले हमलावरों के बीच से सुरक्षित निकलकर पैग़ंबर ﷺ और अबू बक्र (रज़ि.) रणनीतिक रूप से उत्तर (मदीना) के बजाय दक्षिण की ओर जबल-ए-सौर की गुफा में तीन रातें रुके। अब्दुल्लाह इब्न अबी बक्र मक्का की खबरें लाते, असमा (रज़ि.) भोजन पहुँचातीं (जिनका नाम 'ज़ात अन-निताक़ैन' पड़ा) और आमिर इब्न फ़ुहैरा भेड़ें चराकर पैरों के निशान मिटाते।",
+          "क़ुरैश के खोजी गुफा के मुहाने तक आ पहुँचे। जब अबू बक्र (रज़ि.) ने चिंता व्यक्त की, तो आपने वह अमर आश्वासन दिया जो कुरआन और बुख़ारी (3653) में सुरक्षित है: 'उन दो के विषय में तुम्हारा क्या विचार है जिनका तीसरा अल्लाह है? उदास न हो, निःसंदेह अल्लाह हमारे साथ है।'",
+          "तीन रातों बाद अब्दुल्लाह इब्न उरैक़ित उन्हें तटीय मार्ग से ले चले। सौ ऊँटों के इनाम के लालच में सुराक़ा इब्न मालिक ने पीछा किया, किंतु तीन बार उसके घोड़े के पैर कठोर भूमि में धँस गए; उसने सुरक्षा-पत्र माँगा और अन्य खोजियों को लौटा दिया (बुख़ारी 3906)।",
+          "रबी अल-अव्वल (सितंबर 622 ई.) में आप क़ुबा पहुँचे और इस्लाम की प्रथम मस्जिद 'मस्जिद-ए-क़ुबा' की नींव रखी, शुक्रवार को प्रथम जुमा की नमाज़ पढ़ाई और अंसार व मुहाजिरीन के अपार हर्षोल्लास के बीच मदीना में प्रवेश किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3653 (Cave Thawr), Hadith 3905 (Hijrah team & Quba), Hadith 3906 (Suraqah ibn Malik)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3906"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2381 (Abu Bakr's companionship in Cave Thawr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2381"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Key Figures of the Hijrah Operation",
+        "ur": "4. سفرِ ہجرت کے کلیدی کردار",
+        "ar": "4. الشخصيات المحورية في عملية الهجرة النبوية",
+        "hi": "4. हिजरत अभियान के प्रमुख व्यक्तित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "The Hijrah succeeded through extraordinary teamwork spanning age, gender, and faith: Abu Bakr as-Siddiq (RA) as loyal companion; Ali ibn Abi Talib (RA) risking his life in the Prophet's ﷺ bed and faithfully returning Makkan trusts; Asma bint Abi Bakr (RA) carrying provisions up treacherous mountain slopes while pregnant; young Abdullah ibn Abi Bakr serving as intelligence courier; freedman Amir ibn Fuhayrah covering tracks; non-Muslim professional guide Abdullah ibn Urayqit honoring his contract impeccably; and in Quba and Madinah, Kulthum ibn al-Hidm and Abu Ayyub al-Ansari (RA), who hosted the Prophet ﷺ with selfless honor."
+        ],
+        "ur": [
+          "ہجرتِ مدینہ عمر، جنس اور مذہب کی حدود سے بالاتر غیر معمولی ٹیم ورک کی مثال تھی: رفیقِ غار حضرت ابو بکر صدیقؓ، بسترِ نبوی پر جان جوکھم میں ڈال کر امانتیں لوٹانے والے حضرت علیؓ، دشوار گزار پہاڑ پر کھانا پہنچانے والی حضرت اسماءؓ، نوجوان خبر رساں عبد اللہ بن ابی بکرؓ، نشانات مٹانے والے عامر بن فہیرہؓ، امین غیر مسلم رہبر عبد اللہ بن اریقط، اور قبا و مدینہ میں میزبان کلثوم بن ہدمؓ و حضرت ابو ایوب انصاریؓ۔"
+        ],
+        "ar": [
+          "تجلى في الهجرة عمل جماعي مذهل شارك فيه الكبار والشباب والنساء: أبو بكر الصديق الصاحب الأمين، وعلي بن أبي طالب الفدائي الأمين على الودائع، وأسماء ذات النطاقين، وعبد الله بن أبي بكر، وعامر بن فهيرة، والدليل غير المسلم الأمين عبد الله بن أريقط، ومضيفا النبي ﷺ في قباء والمدينة كلثوم بن الهدم وأبو أيوب الأنصاري رضي الله عنهم."
+        ],
+        "hi": [
+          "हिजरत आयु, लिंग और आस्था से परे अद्भुत सामूहिक समन्वय का उदाहरण थी: निष्ठावान सहयात्री अबू बक्र (रज़ि.), अमानतें लौटाने हेतु प्राण जोखिम में डालने वाले अली (रज़ि.), पर्वत पर भोजन ले जाने वाली असमा (रज़ि.), युवा संवादवाहक अब्दुल्लाह इब्न अबी बक्र, आमिर इब्न फ़ुहैरा, विश्वसनीय ग़ैर-मुस्लिम मार्गदर्शक अब्दुल्लाह इब्न उरैक़ित, तथा मदीना के मेज़बान अबू अय्यूब अल-अंसारी (रज़ि.)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3905 & Hadith 3906 (Roles of Abu Bakr's household, Abdullah ibn Urayqit, and Abu Ayyub al-Ansari)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3905"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Geographic Context: Cave Thawr, the Coastal Trail & Quba",
+        "ur": "5. جغرافیائی تناظر: غارِ ثور، ساحلی راستہ اور قبا",
+        "ar": "5. السياق الجغرافي: غار ثور وطريق الساحل وقباء",
+        "hi": "5. भौगोलिक संदर्भ: सौर गुफा, तटीय मार्ग और क़ुबा"
+      },
+      "paragraphs": {
+        "en": [
+          "Mount Thawr lies roughly 4–5 kilometers south of the Ka'bah—the opposite direction from Madinah—making it an ingenious refuge while Makkan search parties scoured the northern road. From there, Abdullah ibn Urayqit guided them along an arduous ~450-kilometer detour parallel to the Red Sea coast through rugged desert valleys (including the tent of Umm Ma'bad al-Khuza'iyyah in Qudayd) before cutting northeast into the fertile volcanic oasis of Quba and central Madinah."
+        ],
+        "ur": [
+          "جبلِ ثور کعبہ سے تقریباً چار پانچ کلومیٹر جنوب میں مدینہ کی مخالف سمت میں واقع ہے، جس نے تعاقب کرنے والوں کو گمراہ کرنے میں اہم کردار ادا کیا۔ وہاں سے عبد اللہ بن اریقط بحیرۂ احمر کے متوازی تقریباً 450 کلومیٹر طویل دشوار گزار ساحلی راستے سے (قدید میں ام معبد خزاعیہ کے خیمے کے قریب سے گزرتے ہوئے) انہیں سرسبز نخلستان قبا اور مدینہ منورہ لے کر پہنچے۔"
+        ],
+        "ar": [
+          "يقع جبل ثور جنوب الكعبة بنحو أربعة إلى خمسة كيلومترات في عكس اتجاه المدينة مما أربك المطاردين، ومنه سلك بهم الدليل طريقاً ساحلياً وعراً يمتد قرابة 450 كيلومتراً محاذياً للبحر الأحمر حتى وصلوا واحة قباء ثم المدينة المنورة."
+        ],
+        "hi": [
+          "जबल-ए-सौर काबा से लगभग 4–5 किलोमीटर दक्षिण में मदीना की विपरीत दिशा में स्थित है, जिससे खोजी दल भ्रमित हो गए। वहाँ से अब्दुल्लाह इब्न उरैक़ित उन्हें लाल सागर के समानांतर लगभग 450 किलोमीटर लंबे दुर्गम तटीय मार्ग से क़ुबा और मदीना ले गए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Detailed route map and stages of the Hijrah journey from Cave Thawr to Quba",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Primary Quranic Evidence: 'Do Not Grieve; Indeed Allah Is with Us'",
+        "ur": "6. قرآنی دلائل: 'غم نہ کرو، بے شک اللہ ہمارے ساتھ ہے'",
+        "ar": "6. الأدلة القرآنية: «لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا»",
+        "hi": "6. प्रमुख कुरआनी प्रमाण: 'उदास न हो, निःसंदेह अल्लाह हमारे साथ है'"
+      },
+      "paragraphs": {
+        "en": [
+          "Surah at-Tawbah (9:40) immortalizes the Cave Thawr moment as eternal scripture: 'When those who disbelieved had driven him out as one of two, when they were in the cave and he said to his companion: Do not grieve; indeed Allah is with us. And Allah sent down His tranquility (sakinah) upon him and supported him with soldiers you did not see.' Alongside it, Surah al-Anfal (8:30) records the thwarted Dar an-Nadwah plot ('They plan, and Allah plans—and Allah is the best of planners'), and Surah at-Tawbah (9:108) honors Masjid Quba as 'a mosque founded on piety from the very first day.'"
+        ],
+        "ur": [
+          "سورۃ التوبہ (9:40) نے غارِ ثور کے اس تاریخی لمحے کو ہمیشہ کے لیے محفوظ کر دیا: 'جب کافروں نے انہیں نکالا جبکہ وہ دو میں سے دوسرے تھے، جب دونوں غار میں تھے اور آپ ﷺ اپنے ساتھی سے فرما رہے تھے: غم نہ کرو، بے شک اللہ ہمارے ساتھ ہے۔' اس کے ساتھ سورۃ الانفال (8:30) دار الندوہ کی ناکام سازش اور سورۃ التوبہ (9:108) پہلے دن سے تقویٰ پر قائم مسجدِ قبا کی عظمت بیان کرتی ہے۔"
+        ],
+        "ar": [
+          "خلّدت سورة التوبة (9:40) لحظة الغار بقوله تعالى: «ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا فَأَنزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ»، كما وثقت سورة الأنفال (8:30) إحباط مؤامرة دار الندوة، وشرفت التوبة (9:108) مسجد قباء بقوله: «لمسجد أُسّس على التقوى من أول يوم»."
+        ],
+        "hi": [
+          "सूरह अत-तौबह (9:40) ने सौर गुफा के उस क्षण को अमर कर दिया: 'जब वे दोनों गुफा में थे और उन्होंने अपने साथी से कहा: उदास न हो, निःसंदेह अल्लाह हमारे साथ है। तब अल्लाह ने उन पर अपनी शांति (सकीना) उतारी।' सूरह अल-अनफ़ाल (8:30) दार अन-नदवा षड्यंत्र की विफलता और सूरह अत-तौबह (9:108) मस्जिद-ए-क़ुबा की पवित्र नींव की पुष्टि करती है।"
+        ]
+      },
+      "arabicQuote": "ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ۖ فَأَنزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ",
+      "quoteTranslation": {
+        "en": "The second of two, when they were in the cave and he said to his companion, 'Do not grieve; indeed Allah is with us.' And Allah sent down His tranquility upon him. (Surah at-Tawbah 9:40)",
+        "ur": "دو میں سے دوسرے، جب وہ دونوں غار میں تھے اور آپ ﷺ اپنے ساتھی سے فرما رہے تھے: غم نہ کرو، بے شک اللہ ہمارے ساتھ ہے؛ پس اللہ نے ان پر اپنی سکینت نازل فرمائی۔ (سورۃ التوبہ 9:40)",
+        "ar": "القرآن الكريم — سورة التوبة، الآية 40: شهادة إلهية لصحبة أبي بكر الصديق ونصر الله في غار ثور.",
+        "hi": "दो में से दूसरे, जब वे दोनों गुफा में थे और वे अपने साथी से कह रहे थे: 'उदास न हो, निःसंदेह अल्लाह हमारे साथ है।' तब अल्लाह ने उन पर अपनी शांति उतारी। (सूरह अत-तौबह 9:40)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah 9:40 & 9:108; Surah al-Anfal 8:30",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/40"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Bukhari's Detailed Hijrah Account & Suraqah's Testimony",
+        "ur": "7. صحیح احادیث کے دلائل: صحیح بخاری کی مفصل روایتِ ہجرت اور سراقہ کی گواہی",
+        "ar": "7. الأدلة من الصحيحين: رواية البخاري المفصلة للهجرة وشهادة سراقة",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: बुख़ारी का विस्तृत हिजरत विवरण और सुराक़ा का साक्ष्य"
+      },
+      "paragraphs": {
+        "en": [
+          "Sahih al-Bukhari (3905) contains one of the longest, richest historical reports in the entire Hadith corpus—detailing the midday visit to Abu Bakr (RA), purchasing the camel, Asma's torn waistband, the three nights in Cave Thawr, hiring Abdullah ibn Urayqit, and the joyous arrival in Quba and Madinah. Sahih al-Bukhari (3653) and Sahih Muslim (2381) preserve Abu Bakr's own words inside the cave, while Sahih al-Bukhari (3906) records Suraqah ibn Malik's dramatic firsthand confession of his horse sinking three times and his eventual conversion."
+        ],
+        "ur": [
+          "صحیح بخاری (3905) میں ہجرت کی تفصیلی روداد کتبِ حدیث کی طویل ترین اور جامع روایات میں شمار ہوتی ہے، جس میں دوپہر کی آمد، اونٹنی کی قیمت، اسماءؓ کا کمر بند، غارِ ثور کی تین راتیں، عبد اللہ بن اریقط اور قبا و مدینہ میں آمد سب محفوظ ہے۔ بخاری (3653) و مسلم (2381) میں غار کا مکالمہ اور بخاری (3906) میں سراقہ بن مالک کا اپنا بیان ثبت ہے۔"
+        ],
+        "ar": [
+          "يضم صحيح البخاري (3905) من أطول وأدق الروايات التاريخية في تفاصيل الهجرة النبوية، كما يحفظ البخاري (3653) ومسلم (2381) حوار غار ثور، ويروي البخاري (3906) شهادة سراقة بن مالك بنفسه."
+        ],
+        "hi": [
+          "सहीह अल-बुख़ारी (3905) में हिजरत का अत्यंत विस्तृत प्रामाणिक विवरण सुरक्षित है, बुख़ारी (3653) व मुस्लिम (2381) सौर गुफा के संवाद की पुष्टि करते हैं, और बुख़ारी (3906) सुराक़ा इब्न मालिक का प्रत्यक्ष अनुभव दर्ज करती है।"
+        ]
+      },
+      "arabicQuote": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا",
+      "quoteTranslation": {
+        "en": "O Abu Bakr, what do you think of two whose third is Allah? (Sahih al-Bukhari 3653; Sahih Muslim 2381)",
+        "ur": "اے ابو بکر! ان دو کے بارے میں تمہارا کیا گمان ہے جن کا تیسرا اللہ ہے؟ (صحیح بخاری 3653، صحیح مسلم 2381)",
+        "ar": "صحيح البخاري (3653) ومسلم (2381) — طمأنة النبي ﷺ لصاحبه أبي بكر في غار ثور.",
+        "hi": "ऐ अबू बक्र, उन दो के विषय में तुम्हारा क्या विचार है जिनका तीसरा अल्लाह है? (सहीह अल-बुख़ारी 3653; सहीह मुस्लिम 2381)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3653, 3905, and 3906 (Kitab Manaqib al-Ansar — Hijrah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3653"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: The Perfect Balance of Planning (Asbab) & Trust in Allah (Tawakkul)",
+        "ur": "8. علماء کی تشریحات: اسباب اختیار کرنے اور توکل علی اللہ کا کامل توازن",
+        "ar": "8. شروح العلماء: التوازن الكامل بين الأخذ بالأسباب والتوكل على الله",
+        "hi": "8. विद्वानों की व्याख्याएँ: व्यावहारिक योजना और ईश्वर पर भरोसे (तवक्कुल) का संतुलन"
+      },
+      "paragraphs": {
+        "en": [
+          "Ibn al-Qayyim in Zad al-Ma'ad and Ibn Hajar in Fath al-Bari highlighted the Hijrah as Islam's definitive lesson on tawakkul: the Prophet ﷺ could have waited for miracles alone, yet he took every rational human precaution—leaving at night, traveling south first, using a coastal detour, arranging intelligence and food logistics, and hiring a trustworthy specialist guide—and only when human means reached their absolute limit at the mouth of Cave Thawr did he rely wholly on Allah's unseen protection. Additionally, scholars noted his insistence on returning every Makkan deposit via Ali (RA) even while his enemies plotted to murder him, showing that moral integrity never bends to hostility."
+        ],
+        "ur": [
+          "علامہ ابن قیمؒ (زاد المعاد) اور حافظ ابن حجرؒ (فتح الباری) نے ہجرت کو توکل علی اللہ کا سب سے جامع عملی درس قرار دیا: نبی اکرم ﷺ نے رات کو نکلنے، جنوب کی طرف جانے، ساحلی راستے، خبر رسانی اور ماہر رہبر کے تمام عقلی اسباب مکمل اختیار فرمائے، اور جب غارِ ثور کے دہانے پر انسانی تدبیر ختم ہو گئی تو اللہ کی نصرت پر کامل بھروسا رکھا۔ نیز جان کے دشمنوں کی امانتیں واپس کروا کر ثابت کیا کہ اخلاقی دیانت دشمنی میں بھی نہیں بدلتی۔"
+        ],
+        "ar": [
+          "أبرز ابن القيم في زاد المعاد وابن حجر في فتح الباري أن الهجرة تمثل النموذج الأكمل للتوكل؛ إذ أخذ النبي ﷺ بجميع الأسباب العقلية من سرية واستطلاع ودليل خبير وطريق بديل، ثم فوض الأمر لله عند انقطاع الأسباب على باب الغار، كما حافظ على رد الأمانات لأعدائه رغم تآمرهم على قتله."
+        ],
+        "hi": [
+          "इब्न अल-क़य्यिम और इब्न हजर ने हिजरत को 'तवक्कुल' का सर्वोत्तम उदाहरण बताया: पैग़ंबर ﷺ ने हर व्यावहारिक सावधानी—रात्रि प्रस्थान, विपरीत दिशा, गुप्त सूचना और विशेषज्ञ मार्गदर्शक—अपनाई, और जब गुफा के मुहाने पर मानवीय साधन समाप्त हो गए तब पूर्णतः अल्लाह पर भरोसा किया। शत्रुओं की अमानतें भी लौटाकर आपने अटूट ईमानदारी का आदर्श रखा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Fawa'id al-Hijrah — legal and spiritual lessons from the migration to Madinah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Source Verification Across Quran, Sahih Hadith & Seerah Chronicles",
+        "ur": "9. قرآن، صحیح احادیث اور کتبِ سیرت میں مصادر کی توثیق",
+        "ar": "9. توثيق المصادر بين القرآن والصحيحين وكتب السيرة",
+        "hi": "9. कुरआन, सहीह हदीस और सीरत में स्रोत सत्यापन"
+      },
+      "paragraphs": {
+        "en": [
+          "Every central event of the Hijrah—Abu Bakr's companionship, Cave Thawr, Asma, Abdullah, Amir ibn Fuhayrah, Abdullah ibn Urayqit, Suraqah's pursuit, and arrival in Quba and Madinah—is solidly anchored in Surah at-Tawbah (9:40), Sahih al-Bukhari (3653, 3905, 3906), and Sahih Muslim (2381), while supplementary details such as the Dar an-Nadwah dialogue, Ali's night in the bed, and the Umm Ma'bad tent description are documented in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "ہجرت کے تمام بنیادی واقعات—رفاقتِ ابو بکرؓ، غارِ ثور، اسماء و عبد اللہ و عامرؓ، عبد اللہ بن اریقط، تعاقبِ سراقہ اور قبا و مدینہ میں آمد—قرآن (9:40) اور صحیح بخاری و مسلم میں ثابت ہیں، جبکہ دار الندوہ کا مکالمہ، حضرت علیؓ کا بستر پر سونا اور ام معبد کا حلیہ مبارک کتبِ سیرت میں محفوظ ہے۔"
+        ],
+        "ar": [
+          "تثبت المحاور الكبرى للهجرة في سورة التوبة (9:40) وصحيح البخاري (3653 و3905 و3906) ومسلم (2381)، بينما تكمل كتب السيرة كابن هشام والبداية والنهاية وزاد المعاد تفاصيل دار الندوة ومبيت علي وخيمة أم معبد."
+        ],
+        "hi": [
+          "हिजरत के सभी केंद्रीय प्रसंग सूरह अत-तौबह (9:40), सहीह अल-बुख़ारी (3653, 3905, 3906) और सहीह मुस्लिम (2381) में प्रमाणित हैं, जबकि दार अन-नदवा का संवाद, अली (रज़ि.) का बिस्तर पर सोना और उम्मे मअबद का वर्णन शास्त्रीय सीरत ग्रंथों में सुरक्षित है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Chronicle of Dar an-Nadwah, Hijrah, and arrival at Quba and Madinah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Differences & Weak Popular Reports Clarified Honestly",
+        "ur": "10. تاریخی اختلافات اور مشہور غیر ثابت روایات کی دیانت دارانہ وضاحت",
+        "ar": "10. بيان الاختلافات التاريخية والروايات الضعيفة المشهورة بأمانة",
+        "hi": "10. ऐतिहासिक मतभेदों और प्रचलित कमजोर विवरणों का निष्पक्ष स्पष्टीकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars clarify three widely circulated details honestly. First, the popular stories of a spider spinning a web and two doves nesting across the mouth of Cave Thawr do not appear in Sahih al-Bukhari or Sahih Muslim; Hadith critics such as Ibn Kathir, Ibn Hajar, and modern specialists note that the dove-nest report has weak chains, while the spider report is graded weak to disputed—whereas Allah's miraculous protection in Cave Thawr is already established with absolute certainty by Surah at-Tawbah (9:40) ('supported him with soldiers you did not see').",
+          "Second, regarding the beloved poem 'Tala'a al-Badru Alayna' ('The full moon rose over us from Thaniyyat al-Wada'): Ibn Hajar al-Asqalani and Ibn al-Qayyim (Zad al-Ma'ad) noted that its chain is broken (mu'dal) for the Hijrah arrival and that Thaniyyat al-Wada' lies north of Madinah toward Tabuk—suggesting it was more likely sung upon the Prophet's ﷺ victorious return from Tabuk in 9 AH rather than upon entering from southern Quba in 1 AH.",
+          "Third, historians differed slightly on the exact day of Rabi' al-Awwal on which the Prophet ﷺ reached Quba (commonly cited as 8 or 12 Rabi' al-Awwal, Monday, September 622 CE)."
+        ],
+        "ur": [
+          "محدثین اور محققین تین مشہور جزئیات کی دیانت دارانہ وضاحت کرتے ہیں۔ اول، غارِ ثور کے منہ پر مکڑی کے جالے اور کبوتر کے گھونسلے کے قصے صحیح بخاری یا مسلم میں موجود نہیں؛ ابن کثیرؒ اور ابن حجرؒ سمیت محدثین نے کبوتر والی روایت کو ضعیف اور مکڑی والی روایت کو مختلف فیہ قرار دیا ہے، جبکہ غارِ ثور میں اللہ کی غیبی حفاظت خود قرآن (9:40) سے قطعی طور پر ثابت ہے۔",
+          "دوم، مشہور نعت 'طلع البدر علینا من ثنیات الوداع' کے بارے میں حافظ ابن حجرؒ اور علامہ ابن قیمؒ (زاد المعاد) نے نشان دہی کی کہ ہجرت کے موقع پر اس کی سند منقطع/معضل ہے اور ثنیات الوداع مدینہ کے شمال (تبوک کی جانب) واقع ہے، چنانچہ زیادہ قرینِ قیاس ہے کہ یہ اشعار 9 ہجری میں غزوہ تبوک سے واپسی پر پڑھے گئے۔",
+          "سوم، قبا میں آمد کی متعین تاریخ کے بارے میں 8 اور 12 ربیع الاول (بروز پیر، ستمبر 622ء) کے اقوال ملتے ہیں۔"
+        ],
+        "ar": [
+          "يوضح المحققون ثلاث مسائل مشهورة بأمانة: أولاً أن روايتي نسج العنكبوت وعش الحمامتين على غار ثور ليستا في الصحيحين وقد ضعّف المحدثون رواية الحمامتين وتكلموا في سند العنكبوت، بينما تثبت الحماية الإلهية قطعاً بآية التوبة (9:40).",
+          "ثانياً نبه ابن القيم في زاد المعاد وابن حجر إلى أن نشيد «طلع البدر علينا من ثنيات الوداع» إسناده معضل في الهجرة وأن ثنيات الوداع جهة الشام، فالأقرب أنه قيل عند قدومه ﷺ من تبوك سنة 9 هـ.",
+          "ثالثاً تراوحت أقوال المؤرخين في يوم وصوله إلى قباء بين الثامن والثاني عشر من ربيع الأول يوم الإثنين."
+        ],
+        "hi": [
+          "विद्वान तीन प्रचलित विवरणों को पारदर्शिता से स्पष्ट करते हैं। प्रथम, सौर गुफा पर मकड़ी के जाले और कबूतर के घोंसले की कथाएँ सहीह बुख़ारी या मुस्लिम में नहीं हैं और हदीस-समीक्षकों ने उनकी श्रृंखलाओं को कमजोर बताया है, जबकि गुफा में अल्लाह की अदृश्य रक्षा सूरह अत-तौबह (9:40) से पूर्णतः प्रमाणित है।",
+          "द्वितीय, इब्न अल-क़य्यिम और इब्न हजर ने स्पष्ट किया कि प्रसिद्ध गीत 'तलअल बदरु अलैना' की श्रृंखला हिजरत के संदर्भ में खंडित है और 'सनिय्यात अल-वदा' मदीना के उत्तर (तबूक की ओर) स्थित है, अतः संभवतः यह 9 हिजरी में तबूक से लौटने पर गाया गया था।",
+          "तृतीय, क़ुबा पहुँचने की सटीक तिथि पर 8 और 12 रबी अल-अव्वल (सोमवार, सितंबर 622 ई.) के दो मत मिलते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Critical note on Tala'a al-Badru Alayna and Thaniyyat al-Wada'",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Critical review of Cave Thawr narrations and Hijrah chronology",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences: Dawn of the Islamic Calendar & the Madinan Community",
+        "ur": "11. تاریخی نتائج: ہجری تقویم اور مدنی معاشرے کا آغاز",
+        "ar": "11. الآثار التاريخية: ميلاد التقويم الهجري والدولة المدنية",
+        "hi": "11. ऐतिहासिक परिणाम: हिजरी संवत और मदीना समाज का उदय"
+      },
+      "paragraphs": {
+        "en": [
+          "The Hijrah was so transformative that when Caliph Umar ibn al-Khattab (RA) later consulted the Companions on establishing an official Islamic calendar, they chose neither the Prophet's ﷺ birth nor his passing, but the Hijrah (1 AH / 622 CE)—because Hijrah marked the transition of Islam from a persecuted minority into a self-governing moral community, a sanctuary of worship, and a beacon of justice."
+        ],
+        "ur": [
+          "ہجرت اتنا بڑا تاریخی موڑ تھی کہ بعد میں خلیفہ حضرت عمر بن خطابؓ نے صحابہؓ کے مشورے سے اسلامی کیلنڈر کا آغاز ولادت یا وفات کے بجائے سالِ ہجرت (1 ہجری / 622ء) سے مقرر فرمایا، کیونکہ ہجرت نے اسلام کو مظلوم اقلیت سے ایک خودمختار، منظم اور عدل پرور معاشرے میں تبدیل کر دیا۔"
+        ],
+        "ar": [
+          "بلغ أثر الهجرة حداً جعل عمر بن الخطاب رضي الله عنه والصحابة يختارونها بدايةً للتقويم الإسلامي (1 هـ / 622م)، لأنها كانت لحظة التحول من الدعوة المضطهدة إلى المجتمع المستقل والدولة العادلة."
+        ],
+        "hi": [
+          "हिजरत इतनी युगांतरकारी घटना थी कि बाद में ख़लीफ़ा उमर (रज़ि.) और सहाबा ने इस्लामी कैलेंडर (हिजरी संवत, 622 ई.) का प्रारंभ इसी वर्ष से निर्धारित किया, क्योंकि इसने उत्पीड़ित समुदाय को एक स्वतंत्र और न्यायपूर्ण समाज में रूपांतरित कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3934 (Origin of dating the Islamic calendar from the Hijrah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3934"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons: Courageous Sacrifice, Trustworthiness & Inclusive Teamwork",
+        "ur": "12. دائمی اسباق: ایثار، امانت داری اور اجتماعی تعاون",
+        "ar": "12. الدروس الخالدة: التضحية والأمانة والعمل الجماعي المنظم",
+        "hi": "12. शाश्वत शिक्षाएँ: साहसी त्याग, अमानतदारी और समावेशी सहयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "First, genuine trust in Allah (tawakkul) demands meticulous preparation alongside serene reliance on God. Second, keeping trusts (returning Makkan deposits via Ali RA) is an absolute duty even toward hostile opponents. Third, great missions succeed through intergenerational teamwork where women (Asma RA), youth (Ali and Abdullah), freedmen (Amir), and skilled non-Muslim allies (Abdullah ibn Urayqit) each fulfill a vital role."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ سچا توکل بہترین منصوبہ بندی اور کامل اطمینانِ قلب کے امتزاج کا نام ہے۔ دوسرا سبق یہ کہ دشمنوں کی امانتیں بھی دیانت سے لوٹانا فرض ہے۔ تیسرا سبق یہ کہ عظیم مقاصد خواتین، نوجوانوں، خادموں اور بااعتماد پیشہ ور افراد کی منظم شرکت سے کامیاب ہوتے ہیں۔"
+        ],
+        "ar": [
+          "أول الدروس أن التوكل الصادق يجمع بين التخطيط المتقن واليقين بالله؛ وثانيها أن الأمانة واجبة حتى مع الأعداء؛ وثالثها أن المشاريع الكبرى تنجح بتكامل أدوار المرأة والشباب وأهل الخبرة."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि सच्चे तवक्कुल में गहन योजना और शांत ईश्वर-भरोसा दोनों शामिल हैं। दूसरी शिक्षा शत्रुओं के प्रति भी अमानतदारी निभाना है। तीसरी शिक्षा महिला, युवा और विशेषज्ञ सहयोगियों की साझा भागीदारी का महत्व है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah 9:40 (Serenity in crisis)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/40"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Practical Application Today: Inner Hijrah, Strategic Planning & Unwavering Integrity",
+        "ur": "13. آج کے دور میں عملی تطبیق: قلبی ہجرت، منظم حکمتِ عملی اور غیر متزلزل دیانت",
+        "ar": "13. التطبيق العملي اليوم: الهجرة المعنوية والتخطيط الرشيد والنزاهة الثابتة",
+        "hi": "13. आज के जीवन में व्यावहारिक अनुप्रयोग: आंतरिक हिजरत, सुव्यवस्थित योजना और अडिग ईमानदारी"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet ﷺ taught in Sahih al-Bukhari (10) that 'the true migrant (muhajir) is the one who migrates away from what Allah has forbidden.' In everyday modern life, we embody the Hijrah by leaving toxic habits, unethical environments, and despair behind, combining smart planning with prayerful serenity ('Do not grieve; indeed Allah is with us'), and honoring every promise even to people who treat us unfairly."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے صحیح بخاری (10) میں فرمایا: 'حقیقی مہاجر وہ ہے جو ان چیزوں کو چھوڑ دے جن سے اللہ نے منع فرمایا۔' آج کی زندگی میں ہجرت کی روح یہ ہے کہ ہم گناہوں، منفی ماحول اور مایوسی کو ترک کریں، بہترین تدبیر کے ساتھ اللہ پر بھروسا رکھیں، اور مخالفین کے ساتھ بھی وعدہ و امانت کی پاسداری کریں۔"
+        ],
+        "ar": [
+          "علّمنا النبي ﷺ في صحيح البخاري (10) أن «المهاجر من هجر ما نهى الله عنه»، فنحيي روح الهجرة اليوم بهجر المعاصي واليأس، والجمع بين التخطيط المتقن والطمأنينة الإيمانية، وصيانة الأمانات في كل الأحوال."
+        ],
+        "hi": [
+          "पैग़ंबर ﷺ ने सहीह अल-बुख़ारी (10) में सिखाया: 'सच्चा मुहाजिर वह है जो उन कामों को छोड़ दे जिनसे अल्लाह ने मना किया है।' आज हम बुरी आदतों को त्यागकर, सुनियोजित परिश्रम के साथ शांत ईश्वर-विश्वास रखकर और हर परिस्थिति में ईमानदारी निभाकर हिजरत की भावना को जी सकते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 10 (Spiritual meaning of Hijrah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:10"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. Verified References & Further Reading",
+        "ur": "14. مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "14. المراجع الموثقة ومصادر التوسع",
+        "hi": "14. प्रमाणित संदर्भ एवं अतिरिक्त पठन"
+      },
+      "paragraphs": {
+        "en": [
+          "Verify all primary scriptural and Sahih records online via Quran.com (Surah at-Tawbah 9:40, 9:108; Surah al-Anfal 8:30) and Sunnah.com (Sahih al-Bukhari 10, 3653, 3905, 3906, 3934; Sahih Muslim 2381), and consult the verified classical Seerah records below."
+        ],
+        "ur": [
+          "تمام بنیادی قرآنی آیات اور صحیح احادیث کا مطالعہ Quran.com اور Sunnah.com پر کریں اور تفصیلی تاریخی مطالعے کے لیے ذیل میں درج مستند کتبِ سیرت سے استفادہ کریں۔"
+        ],
+        "ar": [
+          "تُراجع النصوص الأساسية مباشرة عبر Quran.com وSunnah.com، والمصادر التاريخية المعتمدة عبر السجلات الموثقة أدناه."
+        ],
+        "hi": [
+          "सभी प्राथमिक प्रमाण सीधे Quran.com और Sunnah.com पर देखे जा सकते हैं, तथा विस्तृत अध्ययन हेतु नीचे दिए गए प्रमाणित स्रोत देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3653, 3905, 3906, and 3934",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3905"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah 9:40 & Surah al-Anfal 8:30",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/40"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah at-Tawbah 9:40",
+      "author": "Divine Revelation",
+      "referenceDetail": "Cave Thawr and divine tranquility (sakinah)",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/9/40"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Book of the Merits of the Ansar (Hijrah)",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 3653, 3905, 3906, and 3934",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3905"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Merits of Abu Bakr (RA)",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadith 2381 (Cave Thawr)",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2381"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham (d. 218 AH)",
+      "referenceDetail": "Complete chronicle of the Hijrah to Madinah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+      "referenceDetail": "Jurisprudential and spiritual lessons of the Hijrah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir (d. 774 AH)",
+      "referenceDetail": "Detailed Hijrah chronology and critical review of reports",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "The Migration of the Prophet ﷺ",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

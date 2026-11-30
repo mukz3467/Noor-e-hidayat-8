@@ -1,0 +1,1938 @@
+{
+  "version": 1,
+  "categoryId": "other_verified_sins",
+  "entries": [
+    {
+      "id": "alcohol_intoxicants_khamr",
+      "arabicName": "شرب الخمر وتعاطي المسكرات والمخدرات",
+      "urduName": "شراب نوشی اور ہر قسم کے نشہ آور اشیاء (خمر و منشیات)",
+      "englishName": "Alcohol, Intoxicants & Narcotics (Khamr)",
+      "hindiName": "शराब पीना और हर प्रकार के नशीले पदार्थ (ख़म्र)",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "intoxicants",
+      "subcategoryLabel": {
+        "ur": "نشہ آور اور حرام اشیاء",
+        "en": "Intoxicants & Prohibited Substances",
+        "ar": "المسكرات والمحرمات",
+        "hi": "नशीले और हराम पदार्थ"
+      },
+      "definition": {
+        "ur": "ہر وہ مشروب یا نشہ آور مادہ استعمال کرنا، بیچنا یا پیش کرنا جو انسانی عقل کو ڈھانپ لے یا ہوش و حواس کو متاثر کرے۔",
+        "en": "Consuming, serving, or trading any beverage or substance that clouds the intellect or causes intoxication.",
+        "ar": "تعاطي أو ترويج كل ما خامر العقل وأسكره من الأشربة أو المخدرات، قليله وكثيره.",
+        "hi": "ऐसा कोई भी पेय या नशीला पदार्थ सेवन करना या बेचना जो बुद्धि को ढँक ले या नशा पैदा करे।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (المائدہ 5:90-91) نے شراب کو صریح ناپاک شیطانی عمل قرار دیتے ہوئے مکمل اجتناب کا حکم دیا ہے۔ صحیح مسلم (2003) میں رسول اللہ ﷺ کا جامع اصول مذکور ہے: «کُلُّ مُسْکِرٍ خَمْرٌ وَکُلُّ مُسْکِرٍ حَرَامٌ» (ہر نشہ آور چیز خمر ہے اور ہر نشہ آور چیز حرام ہے)۔ اور صحیح بخاری (5585) میں تنبیہ ہے کہ دنیا میں توبہ کے بغیر شراب نوشی پر اصرار آخرت میں جنت کی پاکیزہ شراب سے محرومی کا باعث ہے۔ اسی اصول کے تحت جدید منشیات (چرس، ہیروئن، آئس وغیرہ) بھی قطعاً حرام ہیں۔",
+        "en": "Surah Al-Ma'idah (5:90–91) explicitly declares intoxicants an abomination of Satan's handiwork and commands total abstention. In Sahih Muslim (2003), the Prophet ﷺ established the comprehensive rule: 'Every intoxicant is khamr, and every intoxicant is unlawful.' Sahih al-Bukhari (5585) warns that persisting in alcohol without repentance deprives a person of the pure drink of Paradise. By consensus, modern narcotics and recreational drugs fall squarely under this prohibition.",
+        "ar": "حرّم القرآن الخمر تحريماً قاطعاً ووصفها بأنها رجس من عمل الشيطان (المائدة 5:90-91)، وقرر النبي ﷺ في صحيح مسلم (2003) القاعدة الجامعة: «كل مسكر خمر وكل مسكر حرام»، وجاء الوعيد الشديد في البخاري (5585). وبناءً على هذه القاعدة تدخل جميع المخدرات الحديثة في التحريم القاطع.",
+        "hi": "सूरह अल-माइदा (5:90-91) में शराब को स्पष्ट रूप से शैतानी नापाक कार्य बताकर पूरी तरह बचने का आदेश दिया गया है। सहीह मुस्लिम (2003) में नबी ﷺ ने सिद्धांत बताया कि हर नशा करने वाली चीज़ ख़म्र और हराम है। इसी नियम के अंतर्गत सभी आधुनिक नशीले पदार्थ भी सख़्त हराम हैं।"
+      },
+      "examples": {
+        "ur": [
+          "شراب، بیئر یا الکوحل ملے مشروبات پینا",
+          "چرس، افیون، ہیروئن، آئس یا غیر طبی نشہ آور ادویات کا استعمال",
+          "شراب کی خرید و فروخت، تیاری یا محفلوں میں پیش کرنا"
+        ],
+        "en": [
+          "Drinking wine, beer, liquor, or any alcoholic beverage",
+          "Using recreational narcotics, opioids, or non-medical psychoactive drugs",
+          "Selling, serving, or facilitating the trade of intoxicants"
+        ],
+        "ar": [
+          "شرب الخمور بأنواعها قليلها وكثيرها",
+          "تعاطي المخدرات والحشيش والحبوب المسكرة لغير ضرورة طبية معتبرة",
+          "بيع المسكرات أو تقديمها أو الإعانة على تداولها"
+        ],
+        "hi": [
+          "शराब, बीयर या किसी भी मादक पेय का सेवन करना",
+          "चरस, अफ़ीम, हेरोइन या गैर-चिकित्सीय नशीली दवाओं का उपयोग",
+          "नशीले पदार्थों की खरीद-फरोख्त करना या परोसना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "نشہ عقل کی حفاظت (مقاصدِ شریعت میں سے ایک بنیادی مقصد) کو تباہ کرتا ہے، انسان کو نماز و ذکرِ الٰہی سے غافل کرتا ہے اور گھروں و معاشرے میں تشدد، حادثات اور جرائم کو جنم دیتا ہے۔",
+        "en": "Intoxicants destroy the preservation of intellect (a core objective of Shariah), obstruct prayer and remembrance of Allah, and trigger violence, accidents, and family ruin.",
+        "ar": "لأنها تذهب العقل الذي أمر الشرع بحفظه، وتصد عن ذكر الله وعن الصلاة، وتوقع العداوة والبغضاء وتجلب الجرائم والحوادث.",
+        "hi": "नशा बुद्धि की रक्षा को नष्ट करता है, नमाज़ और अल्लाह की याद से रोकता है, और परिवार व समाज में हिंसा तथा दुर्घटनाएँ बढ़ाता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (المائدہ 5:90-91) میں صریح حرمت اور صحیحین (بخاری 5585، مسلم 2003) کی سخت وعید کی بنیاد پر بالاجماع کبیرہ گناہ ہے۔",
+        "en": "Unanimously classified as a major sin based on Surah Al-Ma'idah (5:90–91), Sahih al-Bukhari (5585), and Sahih Muslim (2003).",
+        "ar": "كبيرة من الكبائر بالإجماع لنص سورة المائدة (5:90-91) والوعيد الصحيح في البخاري (5585) ومسلم (2003).",
+        "hi": "सूरह अल-माइदा (5:90-91) और सहीह बुख़ारी (5585) व मुस्लिम (2003) के आधार पर सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 90,
+          "endAyah": 91,
+          "contextNote": {
+            "ur": "شراب اور جوئے کو ناپاک شیطانی عمل قرار دے کر ان سے مکمل اجتناب کا حکم۔",
+            "en": "Declares intoxicants and gambling abominations of Satan's work that sow enmity and turn hearts away from prayer.",
+            "ar": "الأمر القاطع باجتناب الخمر والميسر وبيان مفاسدهما الدينية والاجتماعية.",
+            "hi": "शराब और जुए को शैतानी नापाक कार्य बताकर उनसे पूरी तरह बचने का आदेश।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_5585", "muslim_2003"],
+      "worldlyConsequences": {
+        "ur": "جگر و اعصاب کی مہلک بیماریاں، ٹریفک حادثات، خاندانی بربادی، مالی نقصان اور عزت کا زوال۔",
+        "en": "Severe liver and neurological disease, accidents, domestic breakdown, financial ruin, and addiction.",
+        "ar": "أمراض جسدية ونفسية خطيرة، وحوادث، وتفكك أسري، وضياع المال والكرامة.",
+        "hi": "गंभीर शारीरिक व मानसिक रोग, दुर्घटनाएँ, पारिवारिक विघटन और आर्थिक बर्बादी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "توبہ کے بغیر مرنے والے کے لیے آخرت میں جنت کی پاکیزہ شراب سے محرومی اور سخت عذاب کی وعید (بخاری 5585)۔",
+        "en": "Deprivation of the pure drink of Paradise and severe accountability if one dies without sincere repentance (Sahih al-Bukhari 5585).",
+        "ar": "الوعيد بالحرمان من شراب الجنة لمن مات مصراً عليها بلا توبة (البخاري 5585).",
+        "hi": "बिना तौबा मरने वाले के लिए जन्नत के पवित्र पेय से वंचित होने की चेतावनी (बुख़ारी 5585)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "نشے کا عادی فرد اپنی ذمہ داریاں ادا نہیں کر پاتا، بیوی بچے تشدد اور غربت کا شکار ہوتے ہیں اور معاشرے میں جرائم بڑھتے ہیں۔",
+        "en": "Addiction erodes personal dignity, inflicts trauma and poverty on families, and fuels crime and public health crises.",
+        "ar": "يُفقد الفرد اتزانه ومسؤوليته، ويعرض الأسرة للعنف والفقر، ويزيد الجرائم في المجتمع.",
+        "hi": "नशे की लत व्यक्ति की ज़िम्मेदारी ख़त्म कर देती है, परिवार को पीड़ा व गरीबी में डालती है और समाज में अपराध बढ़ाती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "نشے کی محفلوں اور بری صحبت سے مکمل کنارہ کشی اختیار کریں",
+          "ذہنی دباؤ یا غم میں نشے کے بجائے نماز، دعا اور مستند طبی/نفسیاتی مشورے کا سہارا لیں",
+          "اگر لت لگ چکی ہو تو فوراً مستند ری ہیبلیٹیشن ڈاکٹر سے علاج کروائیں"
+        ],
+        "en": [
+          "Avoid gatherings, venues, and peer circles where intoxicants are consumed",
+          "Address stress or grief through prayer, healthy support, and qualified medical or counseling care",
+          "Seek professional medical detoxification and rehabilitation immediately if struggling with addiction"
+        ],
+        "ar": [
+          "اجتناب مجالس السوء ورفقة السوء تماماً",
+          "معالجة الضغوط النفسية بالذكر والصلاة والاستشارة الطبية المختصة",
+          "المبادرة إلى العلاج الطبي والتأهيلي المتخصص عند وجود إدمان"
+        ],
+        "hi": [
+          "नशे की महफ़िलों और बुरी संगत से पूरी तरह दूरी बनाएं",
+          "तनाव या दुख में नशे के बजाय नमाज़, दुआ और योग्य चिकित्सकीय सलाह लें",
+          "लत लग जाने पर तुरंत प्रमाणित पुनर्वास और चिकित्सा सहायता प्राप्त करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "ہر قسم کی شراب اور نشے کو فوراً تلف کر دیں اور سچی توبہ کریں",
+          "حرام کاروبار یا نشے کی کمائی چھوڑ کر حلال روزگار اختیار کریں",
+          "توبہ کے بعد نمازوں کی پابندی اور نیک صحبت میں مستقل رہیں"
+        ],
+        "en": [
+          "Dispose of all intoxicants immediately and turn to Allah in sincere repentance",
+          "Leave any livelihood tied to intoxicants and seek lawful income",
+          "Maintain five daily prayers and surround yourself with supportive righteous companionship"
+        ],
+        "ar": [
+          "التخلص الفوري من المسكرات والتوبة النصوح إلى الله",
+          "ترك أي كسب مرتبط بالمسكرات والتحول إلى الكسب الحلال",
+          "المحافظة على الصلوات وملازمة الصحبة الصالحة"
+        ],
+        "hi": [
+          "सभी नशीले पदार्थों को तुरंत त्याग कर अल्लाह से सच्ची तौबा करें",
+          "नशे से जुड़ा कोई भी व्यापार छोड़ कर हलाल रोज़गार अपनाएं",
+          "नमाज़ की पाबंदी करें और नेक संगत में रहें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر نشے کی حالت میں کسی کا مالی یا جانی نقصان کیا ہو تو اس کا پورا تاوان اور معافی لازم ہے۔",
+        "en": "If intoxication caused injury or property damage to anyone, full compensation and seeking their forgiveness are required.",
+        "ar": "يجب ضمان ما أتلفه السكران من أموال الناس أو ألحق بهم من أذى وطلب عفوهم.",
+        "hi": "यदि नशे की हालत में किसी को शारीरिक या आर्थिक हानि पहुँचाई हो तो उसकी भरपाई और माफ़ी अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "طبی ضرورت: جان بچانے یا شدید مرض میں ماہر مسلمان طبیب کی تجویز کردہ ایسی دوا جس کا متبادل نہ ہو، اضطرار کے فقہی اصولوں کے تحت علماء سے رہنمائی لے کر دیکھی جاتی ہے، جبکہ تفریحی نشہ ہر حال میں قطعی حرام ہے۔",
+        "en": "Medical nuance: Essential medical treatments prescribed by qualified physicians (such as anesthesia in surgery) are governed by Islamic principles of necessity under scholarly guidance, whereas recreational intoxication is categorically prohibited.",
+        "ar": "ضابط طبي: العقاقير الطبية الضرورية كالتخدير الجراحي تخضع لضوابط الضرورة الشرعية بإشراف الأطباء المختصين، أما التعاطي للتلذذ والإسكار فمحرم قطعاً.",
+        "hi": "चिकित्सकीय स्पष्टीकरण: सर्जरी या गंभीर बीमारी में योग्य डॉक्टर द्वारा दी गई आवश्यक दवाएँ मजबूरी के नियम के अधीन हैं, जबकि मनोरंजन के लिए नशा हर हाल में हराम है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:90-91", "url": "https://quran.com/5/90-91"},
+        {"title": "Sahih al-Bukhari 5585", "url": "https://sunnah.com/bukhari:5585"},
+        {"title": "Sahih Muslim 2003", "url": "https://sunnah.com/muslim:2003"}
+      ],
+      "relatedSinIds": ["gambling_maysir", "wastefulness_israf_tabdhir", "boasting_openly_about_sins"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "gambling_maysir",
+      "arabicName": "القمار والميسر والمراهنة المحرمة",
+      "urduName": "جوا، سٹہ اور حرام شرطیں لگانا (میسر)",
+      "englishName": "Gambling, Betting & Lotteries (Maysir)",
+      "hindiName": "जुआ, सट्टा और हराम शर्तें लगाना (मैसिर)",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "financial_vices",
+      "subcategoryLabel": {
+        "ur": "مالی خرابیاں اور قمار",
+        "en": "Gambling & Unlawful Wagers",
+        "ar": "القمار والمراهنات المحرمة",
+        "hi": "जुआ और अवैध दांव"
+      },
+      "definition": {
+        "ur": "ایسا ہر کھیل، شرط یا لین دین جس میں ایک فریق کا نفع دوسرے فریق کے یقینی نقصان سے مشروط ہو اور نتیجہ محض اتفاق و قیاس پر مبنی ہو۔",
+        "en": "Any game, wager, or transaction where one party's gain depends directly on another party's loss through chance.",
+        "ar": "كل معاملة أو لعبة دائر أمرها بين الغُنم والغُرم بحيث يربح طرف على حساب خسارة طرف آخر بمحض الحظ والمصادفة.",
+        "hi": "ऐसा कोई भी खेल, शर्त या सौदा जिसमें एक पक्ष का लाभ दूसरे की हानि पर और संयोग पर आधारित हो।"
+      },
+      "explanation": {
+        "ur": "سورۃ البقرہ (2:219) میں جوئے کے گناہ کو اس کے ظاہری نفع سے کہیں بڑا قرار دیا گیا اور سورۃ المائدہ (5:90-91) میں اسے شراب کے ساتھ قطعی حرام و شیطانی عمل ٹھہرایا گیا۔ صحیح بخاری (4860) میں نبی کریم ﷺ نے فرمایا کہ جو شخص اپنے ساتھی سے محض اتنا کہہ دے کہ «آؤ جوا کھیلیں» تو اسے صدقہ دینا چاہیے۔ آج کے دور میں آن لائن بیٹنگ ایپس، کرکٹ سٹہ، کینو/کسینو گیمز، لاٹری ٹکٹس اور پیسے لگا کر لڈو یا کارڈز کھیلنا سب میسر میں شامل ہیں۔",
+        "en": "Surah Al-Baqarah (2:219) states that the sin of gambling far outweighs any apparent gain, and Surah Al-Ma'idah (5:90–91) categorically forbids it alongside intoxicants. In Sahih al-Bukhari (4860), the Prophet ﷺ taught that even inviting someone to 'come, let us gamble' warrants giving charity in expiation. Modern online betting apps, sports wagering, casino games, paid lotteries, and real-money card/ludo matches fall under maysir.",
+        "ar": "بين القرآن أن إثم الميسر أكبر من نفعه (البقرة 2:219) ثم حرمه تحريماً قاطعاً (المائدة 5:90-91)، وفي البخاري (4860) أن من قال لصاحبه تعال أقامرك فليتصدق. ويدخل في القمار المعاصر تطبيقات المراهنات الرياضية والكازينوهات واليانصيب والألعاب الإلكترونية المعتمدة على الرهان المالي.",
+        "hi": "सूरह अल-बक़रा (2:219) में जुए का गुनाह उसके लाभ से बड़ा बताया गया और सूरह अल-माइदा (5:90-91) में इसे पूरी तरह हराम घोषित किया गया। सहीह बुख़ारी (4860) में केवल जुए का न्योता देने पर भी सदक़ा करने की शिक्षा दी गई है। आज के ऑनलाइन सट्टा ऐप्स, लॉटरी और पैसे लगाकर खेले जाने वाले खेल सब मैसिर हैं।"
+      },
+      "examples": {
+        "ur": [
+          "آن لائن بیٹنگ ایپس، کرکٹ یا فٹبال میچوں پر سٹہ لگانا",
+          "لاٹری ٹکٹ خریدنا یا پیسے لگا کر تاش، لڈو اور موبائل گیمز کھیلنا",
+          "شرط لگا کر کھانے یا رقم کی بازی لگانا جس میں ہارنے والا ادائیگی کرے"
+        ],
+        "en": [
+          "Sports betting and online gambling apps",
+          "Buying lottery tickets or playing cards, ludo, or digital games for money stakes",
+          "Placing monetary wagers where the loser pays the winner"
+        ],
+        "ar": [
+          "المراهنات الرياضية وتطبيقات القمار عبر الإنترنت",
+          "شراء تذاكر اليانصيب أو اللعب بالورق والألعاب الإلكترونية على مال",
+          "الرهان بين المتنافسين بحيث يدفع الخاسر للفائز"
+        ],
+        "hi": [
+          "ऑनलाइन सट्टेबाज़ी ऐप्स और खेल मैचों पर दांव लगाना",
+          "लॉटरी टिकट खरीदना या पैसे लगाकर ताश व मोबाइल गेम खेलना",
+          "ऐसी शर्त लगाना जिसमें हारने वाले को पैसे या दावत देनी पड़े"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "جوا ناحق مال کھانے کی بدترین صورت ہے، محنت کی عادت ختم کرتا ہے، انسان کو قرضوں میں ڈبوتا ہے اور دلوں میں بغض و دشمنی پیدا کرتا ہے۔",
+        "en": "Gambling consumes wealth unjustly, erodes productive work ethic, traps families in debt, and breeds bitter hostility.",
+        "ar": "أكل لأموال الناس بالباطل، ومحق للبركة، وإثارة للعداوة والبغضاء، وتدمير للأسر بالديون.",
+        "hi": "जुआ नाहक़ माल खाने का रूप है, मेहनत की आदत ख़त्म करता है, कर्ज़ में डुबोता है और दुश्मनी पैदा करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ المائدہ (5:90-91) کی صریح قرآنی حرمت اور بخاری (4860) کی تنبیہ کی بنا پر بالاجماع کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin by explicit Quranic prohibition (5:90–91, 2:219) and Sahih al-Bukhari (4860).",
+        "ar": "كبيرة من الكبائر بالإجماع لصريح النص القرآني (المائدة 5:90-91) والحديث الصحيح (البخاري 4860).",
+        "hi": "सूरह अल-माइदा (5:90-91) के स्पष्ट आदेश और सहीह बुख़ारी (4860) के आधार पर सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 90,
+          "endAyah": 91,
+          "contextNote": {
+            "ur": "جوئے (میسر) کو شیطانی ناپاک عمل قرار دے کر قطعی ممانعت۔",
+            "en": "Explicitly prohibits gambling (maysir) as an instrument of Satanic enmity.",
+            "ar": "التحريم القاطع للميسر وبيان أنه يوقع العداوة والبغضاء.",
+            "hi": "जुए (मैसिर) को शैतानी कार्य बताकर पूर्ण निषेध।"
+          }
+        },
+        {
+          "surahNumber": 2,
+          "startAyah": 219,
+          "endAyah": 219,
+          "contextNote": {
+            "ur": "جوئے کا گناہ اس کے ظاہری مالی فائدے سے کہیں زیادہ بڑا ہے۔",
+            "en": "Clarifies that the sin and harm of gambling vastly outweigh any perceived benefit.",
+            "ar": "بيان أن إثم الميسر أكبر من نفعه الظاهر.",
+            "hi": "स्पष्ट करता है कि जुए का गुनाह उसके ऊपरी लाभ से कहीं अधिक बड़ा है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_4860"],
+      "worldlyConsequences": {
+        "ur": "جمع پونجی کا ضیاع، شدید قرض داری، ذہنی اضطراب، گھریلو جھگڑے اور خودکشی تک کے خطرات۔",
+        "en": "Loss of life savings, crushing debt, anxiety, family conflict, and compulsive addiction.",
+        "ar": "ضياع المدخرات وتراكم الديون والقلق المزمن وخراب البيوت.",
+        "hi": "जमा पूँजी की बर्बादी, भारी कर्ज़, मानसिक तनाव और घरेलू कलह।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حرام کمائی سے پلا ہوا جسم اور ناحق مال کھانے پر آخرت میں سخت بازپرس۔",
+        "en": "Severe accountability on Judgment Day for consuming unlawful wealth gained through gambling.",
+        "ar": "المساءلة الشديدة يوم القيامة عن أكل المال الحرام بالباطل.",
+        "hi": "जुए से कमाए हराम माल के लिए आख़िरत में सख़्त हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "کئی خاندان چند دنوں میں مفلس ہو جاتے ہیں، چوری و فراڈ کے جرائم بڑھتے ہیں اور حلال محنت کا جذبہ کمزور پڑتا ہے۔",
+        "en": "Families are impoverished overnight, theft and fraud rise to pay gambling debts, and lawful productivity declines.",
+        "ar": "تفتقر الأسر وتنتشر الجرائم لتغطية ديون القمار وتضعف قيمة العمل المنتج.",
+        "hi": "कई परिवार रातों-रात कंगाल हो जाते हैं और कर्ज़ चुकाने के लिए अपराध बढ़ते हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "موبائل سے تمام بیٹنگ اور قمار ایپس فوراً ڈیلیٹ اور بلاک کر دیں",
+          "صرف حلال تجارت، ہنر اور جائز سرمایہ کاری کے ذریعے کمائی کریں",
+          "تیز دولت کے جعلی اشتہارات اور انعامی شرطوں سے دور رہیں"
+        ],
+        "en": [
+          "Delete and block all betting and gambling apps immediately",
+          "Earn strictly through lawful work, skills, and real asset-backed trade",
+          "Reject get-rich-quick wagering schemes and deceptive promotional bets"
+        ],
+        "ar": [
+          "حذف وحظر جميع تطبيقات المراهنات والقمار فوراً",
+          "الاعتماد على الكسب الحلال والعمل المنتج والتجارة المشروعة",
+          "الابتعاد عن إعلانات الثراء السريع والمسابقات القائمة على الرهان"
+        ],
+        "hi": [
+          "मोबाइल से सभी सट्टा और जुआ ऐप्स तुरंत हटा दें",
+          "केवल हलाल मेहनत, कौशल और वैध व्यापार से कमाई करें",
+          "जल्दी अमीर बनाने वाली सट्टा योजनाओं से दूर रहें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "جوئے سے فوراً تائب ہوں اور آئندہ کبھی شرط نہ لگانے کا عہد کریں",
+          "جوئے سے جیتی گئی حرام رقم اپنے استعمال میں نہ لائیں بلکہ اس کے اصل مالک کو لوٹائیں یا علمائے کرام کی رہنمائی سے بلا نیتِ ثواب فقراء پر صرف کریں",
+          "سادہ زبان میں بھی جوا کھیلنے کی دعوت نکل جائے تو فوراً صدقہ و استغفار کریں (بخاری 4860)"
+        ],
+        "en": [
+          "Cease gambling immediately and repent sincerely to Allah",
+          "Do not consume gambling winnings; return funds to rightful owners where feasible or dispose of illicit gains to the poor without expecting reward, per scholarly guidance",
+          "Give charity and seek forgiveness even if an invitation to gamble slips out verbally (Sahih al-Bukhari 4860)"
+        ],
+        "ar": [
+          "الإقلاع الفوري عن القمار والتوبة النصوح",
+          "عدم الانتفاع بأموال القمار وردها لأصحابها أو التخلص منها في وجوه البر والفقراء بنية التخلص لا الثواب",
+          "المبادرة بالصدقة والاستغفار حتى عند زلة اللسان بالدعوة إلى القمار (البخاري 4860)"
+        ],
+        "hi": [
+          "जुआ तुरंत छोड़ कर अल्लाह से सच्ची तौबा करें",
+          "जुए से जीती गई हराम रकम स्वयं उपयोग न करें, बल्कि मालिक को लौटाएं या विद्वानों की सलाह से बिना सवाब की नीयत के गरीबों में निकाल दें",
+          "जुए का न्योता मुँह से निकल जाए तो भी सदक़ा और इस्तिग़फ़ार करें (बुख़ारी 4860)"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "جوئے میں جیتی گئی رقم حلال ملکیت نہیں بنتی؛ اصل مالک معلوم ہو تو لوٹانا، ورنہ حرام مال سے چھٹکارا پانا ضروری ہے۔",
+        "en": "Gambling winnings never become lawful property; return them to the counterparty if known or dispose of them to charitable relief without seeking reward.",
+        "ar": "لا يُملك مال القمار شرعاً؛ فيُرد لصاحبه إن عُرف وإلا يُتخلص منه بصرفه للفقراء.",
+        "hi": "जुए से जीता पैसा हलाल संपत्ति नहीं बनता; मालिक ज्ञात हो तो लौटाएं, अन्यथा हराम धन से मुक्त हों।"
+      },
+      "scholarlyNotes": {
+        "ur": "علمائے کرام کے نزدیک کوئی بھی ایسا مقابلہ جس میں شرکاء سے فیس لے کر اسی سے انعام دیا جائے قمار کے حکم میں آتا ہے، جبکہ بغیر فیس کے تعلیمی یا علمی انعام (تیسرے فریق کی طرف سے) جائز ہے۔",
+        "en": "Scholars note that competitions funded by participant entry fees paid out as prizes constitute gambling, whereas free educational prizes sponsored by an independent third party are permissible.",
+        "ar": "قرر الفقهاء أن المسابقات التي تُجمع فيها الجوائز من رسوم المتسابقين داخلة في القمار، بخلاف الجوائز المجانية المقدمة من طرف ثالث في المجالات المباحة والنافعة.",
+        "hi": "विद्वानों के अनुसार प्रतिभागियों की प्रवेश शुल्क से पुरस्कार बाँटना जुए में आता है, जबकि किसी तीसरे पक्ष द्वारा निःशुल्क शैक्षिक पुरस्कार देना जायज़ है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 5:90-91", "url": "https://quran.com/5/90-91"},
+        {"title": "Quran 2:219", "url": "https://quran.com/2/219"},
+        {"title": "Sahih al-Bukhari 4860", "url": "https://sunnah.com/bukhari:4860"}
+      ],
+      "relatedSinIds": ["alcohol_intoxicants_khamr", "wastefulness_israf_tabdhir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "cruelty_to_animals",
+      "arabicName": "تعذيب الحيوانات والإساءة إليها",
+      "urduName": "جانوروں پر ظلم، بھوکا رکھنا اور تکلیف دینا",
+      "englishName": "Cruelty & Abuse Toward Animals",
+      "hindiName": "जानवरों पर ज़ुल्म, भूखा रखना और कष्ट देना",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "mercy_creation",
+      "subcategoryLabel": {
+        "ur": "مخلوقِ خدا پر رحم اور ماحول",
+        "en": "Compassion Toward Creation",
+        "ar": "الرحمة بالمخلوقات والحيوان",
+        "hi": "जीव-जंतुओं के प्रति दया"
+      },
+      "definition": {
+        "ur": "بے زبان جانوروں یا پرندوں کو قید کر کے بھوکا پیاسا رکھنا، بلا وجہ مارنا، لڑانا، یا تکلیف دہ طریقے سے ذبح یا ہلاک کرنا۔",
+        "en": "Starving, beating, confining cruelly, staging animal fights, or inflicting needless pain upon animals and birds.",
+        "ar": "حبس الحيوان بغير طعام أو شراب، أو ضربه بغير حق، أو التحريش بين البهائم، أو إيذاؤه وتعذيبه.",
+        "hi": "बेज़ुबान जानवरों या पक्षियों को क़ैद कर भूखा-प्यासा रखना, बेवजह मारना, आपस में लड़ाना या कष्ट देना।"
+      },
+      "explanation": {
+        "ur": "اسلام رحمت کا دین ہے جو صرف انسانوں نہیں بلکہ بے زبان جانوروں کے حقوق کا بھی محافظ ہے۔ صحیح بخاری (2365) اور صحیح مسلم (2242) میں رسول اللہ ﷺ نے ایک عورت کا واقعہ بیان فرمایا جسے ایک بلی کو باندھ کر بھوکا مار دینے کے جرم میں جہنم کے عذاب میں مبتلا کیا گیا، نہ اس نے خود کھلایا نہ اسے چھوڑا کہ وہ زمین سے اپنا رزق تلاش کر لیتی۔ یہ حدیث واضح کرتی ہے کہ جانوروں پر ظلم معمولی بات نہیں بلکہ سنگین گناہ ہے۔",
+        "en": "Islam's mercy extends to all voiceless creatures. In Sahih al-Bukhari (2365) and Sahih Muslim (2242), the Prophet ﷺ recounted that a woman entered Hell because she confined a cat until it died of hunger—neither feeding it nor releasing it to forage for itself. This proves that cruelty to animals is a grave sin, not a trivial matter.",
+        "ar": "جاء الإسلام بالرحمة الشاملة لكل ذي كبد رطبة. وفي صحيح البخاري (2365) وصحيح مسلم (2242) أن امرأة عُذّبت في النار بسبب هرة حبستها حتى ماتت جوعاً، فلا هي أطعمتها ولا هي تركتها تأكل من خشاش الأرض، مما يثبت عظم جرم تعذيب الحيوان.",
+        "hi": "इस्लाम की दया सभी जीवों के लिए है। सहीह बुख़ारी (2365) और सहीह मुस्लिम (2242) में नबी ﷺ ने बताया कि एक स्त्री को बिल्ली को बाँधकर भूखा मारने के कारण जहन्नम की सज़ा हुई—न उसने उसे खिलाया न छोड़ा। यह दर्शाता है कि पशु क्रूरता गंभीर पाप है।"
+      },
+      "examples": {
+        "ur": [
+          "پالتو جانوروں یا پنجرے کے پرندوں کو بھوکا پیاسا رکھنا یا گرمی سردی میں بے یار و مددگار چھوڑنا",
+          "باربرداری کے جانوروں (گدھے، گھوڑے، بیل) پر طاقت سے زیادہ بوجھ لادنا اور بے رحمی سے مارنا",
+          "مرغوں، کتوں یا دیگر جانوروں کو تفریح یا شرط کے لیے آپس میں لڑانا"
+        ],
+        "en": [
+          "Neglecting pets or caged birds without food, water, or shelter",
+          "Overloading beasts of burden and beating them harshly",
+          "Staging dogfights, cockfights, or abusing stray animals for amusement"
+        ],
+        "ar": [
+          "ترك الطيور أو الحيوانات المملوكة دون طعام أو ماء أو مأوى",
+          "تحميل الدواب فوق طاقتها وضربها بقسوة",
+          "التحريش بين الحيوانات أو إيذاء الحيوانات السائبة عبثاً"
+        ],
+        "hi": [
+          "पालतू जानवरों या पिंजरे के पक्षियों को भूखा-प्यासा रखना",
+          "बोझ ढोने वाले पशुओं पर क्षमता से अधिक भार डालना और बेरहमी से पीटना",
+          "मनोरंजन या शर्त के लिए मुर्गों या कुत्तों को आपस में लड़ाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "جانور اللہ کی بے زبان مخلوق ہیں جو اپنا شکوہ انسانوں کے سامنے نہیں کر سکتے؛ ان پر ظلم سنگدلی اور اللہ کے عذاب کو دعوت دیتا ہے۔",
+        "en": "Animals are Allah's voiceless creatures unable to defend themselves; abusing them hardens the heart and invites divine punishment.",
+        "ar": "الحيوانات مخلوقات عاجزة لا تقدر على الشكوى، وتعذيبها قسوة قلب واستجلاب لسخط الله.",
+        "hi": "पशु अल्लाह की बेज़ुबान रचना हैं; उन पर अत्याचार हृदय को कठोर बनाता है और अल्लाह के क्रोध को बुलावा देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (2365) اور صحیح مسلم (2242) میں بلی کو قید کر کے مارنے پر جہنم کی صریح وعید وارد ہوئی ہے، جو اسے شدید گناہ و کبیرہ کے درجے میں ثابت کرتی ہے۔",
+        "en": "Explicit warning of Hellfire in Sahih al-Bukhari (2365) and Sahih Muslim (2242) establishes animal cruelty as a grave/major sin.",
+        "ar": "ورود الوعيد بالنار في الصحيحين (البخاري 2365، مسلم 2242) يدل على أنه من كبائر الذنوب.",
+        "hi": "सहीह बुख़ारी (2365) और मुस्लिम (2242) में जहन्नम की स्पष्ट चेतावनी इसे गंभीर कबीरा गुनाह सिद्ध करती है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_2365", "muslim_2242"],
+      "worldlyConsequences": {
+        "ur": "دل کی سنگدلی، رحمتِ الٰہی سے دوری اور انسانی ہمدردی کا خاتمہ۔",
+        "en": "Hardness of heart, deprivation of divine mercy, and erosion of human compassion.",
+        "ar": "قسوة القلب، وذهاب الرحمة، والحرمان من البركة.",
+        "hi": "दिल की कठोरता, अल्लाह की रहमत से दूरी और मानवीय करुणा का नाश।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بے زبان جانور پر ظلم اور بھوکا مارنے پر جہنم کے عذاب کی وعید (بخاری 2365، مسلم 2242)۔",
+        "en": "Warning of punishment in Hellfire for starving or tormenting animals (Sahih al-Bukhari 2365, Sahih Muslim 2242).",
+        "ar": "الوعيد بعذاب النار على تعذيب الحيوان وحبسه حتى الموت (البخاري 2365، مسلم 2242).",
+        "hi": "बेज़ुबान जीव को भूखा मारने या सताने पर जहन्नम के अज़ाब की चेतावनी (बुख़ारी 2365, मुस्लिम 2242)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "جو بچے یا افراد جانوروں پر تشدد کے عادی ہوں ان میں عمومی تشدد اور بے رحمی کا مزاج پروان چڑھتا ہے۔",
+        "en": "Cruelty toward animals fosters broader violence and desensitization in children and communities.",
+        "ar": "تعويد النفس أو الأطفال على إيذاء الحيوان يغرس العنف والقسوة في المجتمع.",
+        "hi": "पशुओं के प्रति हिंसा बच्चों और समाज में संवेदनहीनता तथा क्रूरता को बढ़ावा देती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "اگر جانور یا پرندہ پالیں تو اس کے چارے، پانی، صفائی اور علاج کا باقاعدہ انتظام کریں، ورنہ آزاد یا اہلِ نگہداشت کے سپرد کر دیں",
+          "بچوں کو گلی کے جانوروں کو پتھر مارنے سے روکیں اور رحم دلی سکھائیں",
+          "گرمیوں میں پرندوں اور جانوروں کے لیے پانی کا بندوبست کریں"
+        ],
+        "en": [
+          "Provide consistent food, water, shelter, and veterinary care for any animal in your custody, or rehome it responsibly",
+          "Teach children kindness to stray animals and forbid throwing stones or teasing them",
+          "Place clean water bowls for birds and animals during hot weather"
+        ],
+        "ar": [
+          "توفير الطعام والماء والعلاج لأي حيوان مملوك، أو تسليمه لمن يرعاه",
+          "تربية الأطفال على الرفق بالحيوان ومنعهم من إيذائه",
+          "وضع الماء للطيور والحيوانات في أيام الحر"
+        ],
+        "hi": [
+          "पालतू पशु या पक्षी के भोजन, पानी और इलाज का नियमित प्रबंध करें",
+          "बच्चों को गली के जानवरों को पत्थर मारने से रोकें और दया सिखाएं",
+          "गर्मियों में पक्षियों और पशुओं के लिए स्वच्छ पानी रखें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ کے حضور سچی توبہ اور ندامت کا اظہار کریں",
+          "فوراً جانور پر ظلم بند کریں اور اس کے آرام و خوراک کا بندوبست کریں",
+          "مخلوقِ خدا خصوصاً جانوروں اور مساکین کے ساتھ احسان و صدقہ کثرت سے کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah with genuine remorse",
+          "End all neglect or abuse immediately and ensure proper care",
+          "Multiply acts of kindness and charity toward both animals and people in need"
+        ],
+        "ar": [
+          "التوبة الصادقة والندم أمام الله تعالى",
+          "رفع الظلم عن الحيوان فوراً والإحسان إليه",
+          "الإكثار من الصدقة والإحسان إلى المخلوقات"
+        ],
+        "hi": [
+          "अल्लाह के सामने सच्चे मन से तौबा और पश्चाताप करें",
+          "पशु पर अत्याचार तुरंत बंद कर उसकी देखभाल करें",
+          "जीव-जंतुओं और जरूरतमंदों के प्रति दया व दान बढ़ाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی دوسرے شخص کے پالتو یا کاروباری جانور کو نقصان پہنچایا ہو تو مالک کو پورا مالی تاوان ادا کرنا اور معافی مانگنا لازم ہے۔",
+        "en": "If you harmed or killed someone else's animal, you must compensate the owner fairly and seek their forgiveness.",
+        "ar": "إذا كان الحيوان مملوكاً للغير وجب ضمان قيمته أو أرش نقصه لمالكه وطلب عفوه.",
+        "hi": "यदि किसी दूसरे व्यक्ति के पशु को हानि पहुँचाई हो तो मालिक को पूरा मुआवज़ा देना और क्षमा माँगना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "شرعی ذبح میں بھی نبی کریم ﷺ نے احسان، چھری تیز کرنے اور جانور کو آرام دینے کی تلقین فرمائی ہے۔ نقصان دہ یا موذی جانور سے دفاع کی صورت میں بھی بلاوجہ تکلیف دینے کی اجازت نہیں۔",
+        "en": "Even in lawful slaughter, Islamic ethics require a sharp blade and minimizing distress; even when protecting against harmful pests, needless torture is prohibited.",
+        "ar": "أمر الشرع بالإحسان حتى في الذبح الشرعي بإحداد الشفرة وإراحة الذبيحة، ولا يجوز تعذيب حتى المؤذي من الدواب.",
+        "hi": "वैध ज़बह में भी तेज़ छुरी और पशु को कम से कम कष्ट देने का आदेश है; किसी भी जीव को व्यर्थ तड़पाना वर्जित है।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 2365", "url": "https://sunnah.com/bukhari:2365"},
+        {"title": "Sahih Muslim 2242", "url": "https://sunnah.com/muslim:2242"}
+      ],
+      "relatedSinIds": ["destroying_environment_crops", "wastefulness_israf_tabdhir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "wastefulness_israf_tabdhir",
+      "arabicName": "الإسراف والتبذير وإضاعة المال",
+      "urduName": "اسراف، فضول خرچی اور مال و نعمت کا ضیاع (تبذیر)",
+      "englishName": "Extravagance, Waste & Squandering Wealth (Israf & Tabdhir)",
+      "hindiName": "फ़िज़ूलखर्ची, अपव्यय और धन-संपदा की बर्बादी (इसराफ़)",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "stewardship",
+      "subcategoryLabel": {
+        "ur": "نعمتوں کی ناقدری اور اسراف",
+        "en": "Stewardship & Moderation",
+        "ar": "حفظ النعم والاعتدال",
+        "hi": "नेमतों की कद्र और संयम"
+      },
+      "definition": {
+        "ur": "جائز امور میں ضرورت و اعتدال سے تجاوز کرنا (اسراف) یا ناجائز و بے فائدہ کاموں میں مال، کھانا، پانی اور وقت ضائع کرنا (تبذیر)۔",
+        "en": "Exceeding moderation in lawful spending (israf) or squandering wealth, food, water, and resources on unlawful or futile things (tabdhir).",
+        "ar": "مجاوزة الحد في الإنفاق المباح (الإسراف)، أو إنفاق المال في غير حقه ومعصية الله وإضاعة النعم (التبذير).",
+        "hi": "जायज़ कामों में ज़रूरत से अधिक खर्च करना (इसराफ़) या नाजायज़ व व्यर्थ कामों में धन, अन्न और पानी बर्बाद करना (तबज़ीर)।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاعراف 7:31) میں ارشاد ہے: کھاؤ اور پیو اور اسراف نہ کرو، بے شک اللہ اسراف کرنے والوں کو پسند نہیں کرتا۔ اور سورۃ الاسراء (17:26-27) میں فضول خرچی (تبذیر) کرنے والوں کو شیطانوں کے بھائی قرار دیا گیا۔ صحیح بخاری (2408) میں نبی کریم ﷺ نے اللہ تعالیٰ کی ناپسندیدگی کے تین امور میں «إِضَاعَةَ الْمَالِ» (مال ضائع کرنے) کو صراحتاً شمار فرمایا ہے۔ شادیوں پر نمود و نمائش، کھانا پھینکنا اور پانی بہانا سب اس زمرے میں آتے ہیں۔",
+        "en": "Surah Al-A'raf (7:31) commands: 'Eat and drink, but be not excessive; indeed, He likes not those who commit excess.' Surah Al-Isra (17:26–27) warns that squanderers (mubadhdhirin) are brothers of the devils. In Sahih al-Bukhari (2408), the Prophet ﷺ explicitly listed 'wasting wealth' (ida'at al-mal) among the three things Allah dislikes. Extravagant weddings, throwing away edible food, and wasting water are common modern forms.",
+        "ar": "نهى الله عن الإسراف فقال: ﴿وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا﴾ (الأعراف 7:31)، وذم المبذرين بقوله: ﴿إِنَّ الْمُبَذِّرِينَ كَانُوا إِخْوَانَ الشَّيَاطِينِ﴾ (الإسراء 17:27)، وورد في البخاري (2408) أن الله كره إضاعة المال.",
+        "hi": "सूरह अल-आराफ़ (7:31) में खाने-पीने के साथ फ़िज़ूलखर्ची से सख़्त मना किया गया है और सूरह अल-इसरा (17:26-27) में धन उड़ाने वालों को शैतानों का भाई कहा गया है। सहीह बुख़ारी (2408) में माल बर्बाद करना अल्लाह को नापसंद बताया गया है।"
+      },
+      "examples": {
+        "ur": [
+          "شادی بیاہ اور تقریبات میں دکھاوے کے لیے لاکھوں روپے ضائع کرنا اور کھانا کوڑے میں پھینکنا",
+          "گھر میں نل کھلا چھوڑ کر پانی، بجلی یا گیس بلا ضرورت ضائع کرنا",
+          "بلا ضرورت قیمتی اشیاء خرید کر قرض میں ڈوبنا یا حرام تفریحات پر پیسہ اڑانا"
+        ],
+        "en": [
+          "Lavish, ostentatious weddings and throwing away large quantities of edible food",
+          "Leaving taps running and wasting clean water, electricity, or fuel carelessly",
+          "Spending impulsively on luxury show-off items or unlawful entertainment"
+        ],
+        "ar": [
+          "البذخ في الولائم والأعراس وإلقاء الطعام الصالح في النفايات",
+          "إهدار الماء والكهرباء دون حاجة",
+          "إنفاق المال في التفاخر أو المحرمات"
+        ],
+        "hi": [
+          "शादी-ब्याह में दिखावे के लिए लाखों खर्च करना और बचा भोजन फेंक देना",
+          "पानी, बिजली या ईंधन को लापरवाही से बर्बाद करना",
+          "दिखावे या हराम मनोरंजन पर धन उड़ाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "مال اور نعمتیں اللہ کی امانت ہیں؛ انہیں ضائع کرنا ناشکری ہے جبکہ دنیا میں لاکھوں لوگ بنیادی خوراک و پانی کے محتاج ہیں۔",
+        "en": "Wealth and natural resources are trusts from Allah; wasting them shows ingratitude while millions lack basic food and water.",
+        "ar": "المال والنعم أمانة من الله، وإضاعتها كفران للنعمة وحرمان للمحتاجين.",
+        "hi": "धन और संसाधन अल्लाह की अमानत हैं; इन्हें बर्बाद करना नाशुक्री है जबकि लाखों लोग ज़रूरतमंद हैं।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "علمائے کرام کے نزدیک حرام کاموں میں مال اڑانا (تبذیر) بالاتفاق کبیرہ گناہ ہے (الاسراء 17:27)، جبکہ مباح امور میں معمولی اسراف کو بعض علماء صغیرہ اور عادت و کثرت کی صورت میں کبیرہ قرار دیتے ہیں۔",
+        "en": "Scholars distinguish between tabdhir (spending on unlawful things, unanimously a major sin under 17:27) and minor excess in permissible spending (which becomes grave when habitual or destructive).",
+        "ar": "فرق العلماء بين التبذير في المعاصي فهو كبيرة بلا خلاف (الإسراء 17:27)، وبين التوسع اليسير في المباحات فيختلف حكمه بحسب القدر والإصرار.",
+        "hi": "विद्वानों के अनुसार हराम कामों में धन उड़ाना (तबज़ीर) सर्वसम्मति से कबीरा गुनाह है, जबकि जायज़ कामों में हल्का अपव्यय मात्रा और आदत के अनुसार अलग दर्जा रखता है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 17,
+          "startAyah": 26,
+          "endAyah": 27,
+          "contextNote": {
+            "ur": "فضول خرچی (تبذیر) کی ممانعت اور مبذرین کو شیطانوں کے بھائی قرار دینے کی وعید۔",
+            "en": "Forbids squandering wealth and warns that spendthrifts are brothers of the devils.",
+            "ar": "النهي الشديد عن التبذير وبيان خطورته.",
+            "hi": "फ़िज़ूलखर्ची से मनाही और अपव्यय करने वालों के लिए कड़ी चेतावनी।"
+          }
+        },
+        {
+          "surahNumber": 7,
+          "startAyah": 31,
+          "endAyah": 31,
+          "contextNote": {
+            "ur": "کھانے پینے میں اعتدال کا حکم اور اسراف سے ممانعت۔",
+            "en": "Commands moderation in food and drink and forbids extravagance.",
+            "ar": "الأمر بالاعتدال في الأكل والشرب والنهي عن الإسراف.",
+            "hi": "खाने-पीने में संयम का आदेश और अपव्यय से निषेध।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_2408"],
+      "worldlyConsequences": {
+        "ur": "مالی تنگی، قرضوں کا بوجھ، برکت کا اٹھ جانا اور نعمتوں کا زوال۔",
+        "en": "Financial instability, debt, loss of blessing (barakah), and depletion of resources.",
+        "ar": "ضيق الرزق وتراكم الديون ومحق البركة وزوال النعم.",
+        "hi": "आर्थिक तंगी, कर्ज़ का बोझ, बरकत की कमी और नेमतों का छिन जाना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن ہر انسان سے پوچھا جائے گا کہ اس نے اپنا مال کہاں سے کمایا اور کہاں خرچ کیا۔",
+        "en": "On Judgment Day, every person will be questioned about how they earned their wealth and where they spent it.",
+        "ar": "السؤال يوم القيامة عن المال من أين اكتسبه وفيمَ أنفقه.",
+        "hi": "क़यामत के दिन हर व्यक्ति से पूछा जाएगा कि उसने धन कहाँ से कमाया और कहाँ खर्च किया।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "سماجی دکھاوے کی دوڑ غریب خاندانوں پر ناقابلِ برداشت دباؤ ڈالتی ہے اور غذائی و آبی وسائل کی قلت پیدا ہوتی ہے۔",
+        "en": "Conspicuous consumption pressures lower-income families into debt and worsens food and water scarcity.",
+        "ar": "التفاخر والإسراف يثقل كاهل الأسر الفقيرة ويستنزف موارد الغذاء والماء.",
+        "hi": "दिखावे की होड़ गरीब परिवारों को कर्ज़ में धकेलती है और अन्न व पानी की कमी बढ़ाती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "پلیٹ میں اتنا ہی کھانا لیں جتنا کھا سکیں اور بچا ہوا صاف کھانا مستحقین تک پہنچائیں",
+          "ماہانہ بجٹ بنائیں اور دکھاوے کے بجائے سادگی و کفایت شعاری اختیار کریں",
+          "وضو اور گھریلو استعمال میں بھی پانی کی بچت کو سنت سمجھ کر اپنائیں"
+        ],
+        "en": [
+          "Take only as much food as you can finish and share wholesome leftovers with those in need",
+          "Maintain a clear monthly budget prioritizing simplicity over showing off",
+          "Conserve water even during Wudu and daily household tasks"
+        ],
+        "ar": [
+          "الاقتصار على قدر الحاجة من الطعام وإيصال الفائض الصالح للمحتاجين",
+          "وضع ميزانية شهرية منضبطة وإيثار البساطة على التفاخر",
+          "الاقتصاد في الماء حتى في الوضوء والاستعمال اليومي"
+        ],
+        "hi": [
+          "थाली में उतना ही भोजन लें जितना खा सकें और बचा शुद्ध भोजन ज़रूरतमंदों को दें",
+          "मासिक बजट बनाएं और दिखावे के बजाय सादगी अपनाएं",
+          "वुज़ू और घरेलू कार्यों में पानी की बचत करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "نعمتوں کے ضیاع اور فضول خرچی پر اللہ سے استغفار کریں",
+          "آئندہ میانہ روی (الفرقان 25:67) اور صدقہ و خیرات کی عادت اپنائیں",
+          "بے جا اخراجات بند کر کے وہ رقم خاندان کی کفالت اور مستحقین کی مدد میں لگائیں"
+        ],
+        "en": [
+          "Seek Allah's forgiveness for past wastefulness and ingratitude",
+          "Adopt balanced spending (Surah Al-Furqan 25:67) and regular charity",
+          "Redirect saved funds toward family security and helping the needy"
+        ],
+        "ar": [
+          "الاستغفار والتوبة من إضاعة النعم",
+          "التزام القوام والاعتدال في النفقة (الفرقان 25:67)",
+          "توجيه الفائض إلى كفالة الأسرة ومساعدة الفقراء"
+        ],
+        "hi": [
+          "नेमतों की बर्बादी और फ़िज़ूलखर्ची पर अल्लाह से माफ़ी माँगें",
+          "संतुलित खर्च (सूरह अल-फ़ुरक़ान 25:67) और नियमित दान की आदत डालें",
+          "बचाया गया धन परिवार की देखभाल और ज़रूरतमंदों की मदद में लगाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی کی امانت یا مشترکہ رقم کو فضول خرچی میں ضائع کیا ہو تو اس کی واپسی لازم ہے۔",
+        "en": "If entrusted or shared funds were squandered, full restitution to the owners or partners is required.",
+        "ar": "إذا كان التبذير في مال أمانة أو شراكة وجب ضمانه ورده لأصحابه.",
+        "hi": "यदि किसी की अमानत या साझा धन बर्बाद किया हो तो उसकी भरपाई अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اسلام بخل (کنجوسی) اور اسراف دونوں کی مذمت کرتا ہے اور اعتدال کی راہ سکھاتا ہے: «نہ ہاتھ گردن سے باندھ رکھو اور نہ بالکل کھلا چھوڑ دو» (الاسراء 17:29)۔",
+        "en": "Islam rejects both stinginess and wastefulness, guiding believers to balanced stewardship (Surah Al-Isra 17:29).",
+        "ar": "ذم الإسلام البخل والإسراف معاً، وشرع الاعتدال والتوسط في النفقة (الإسراء 17:29).",
+        "hi": "इस्लाम कंजूसी और फ़िज़ूलखर्ची दोनों की निंदा करता है और संतुलित खर्च की शिक्षा देता है (सूरह 17:29)।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 17:26-27", "url": "https://quran.com/17/26-27"},
+        {"title": "Quran 7:31", "url": "https://quran.com/7/31"},
+        {"title": "Sahih al-Bukhari 2408", "url": "https://sunnah.com/bukhari:2408"}
+      ],
+      "relatedSinIds": ["destroying_environment_crops", "alcohol_intoxicants_khamr", "gambling_maysir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    },
+    {
+      "id": "consuming_carrion_pork_blood",
+      "arabicName": "أكل الميتة والدم ولحم الخنزير وما أُهلّ لغير الله",
+      "urduName": "مردار، بہتا خون، خنزیر کا گوشت اور غیر اللہ کے نام کا ذبیحہ کھانا",
+      "englishName": "Consuming Carrion, Flowing Blood, Pork & Unlawfully Slaughtered Meat",
+      "hindiName": "मुरदार, बहता खून, सूअर का मांस और ग़ैर-अल्लाह के नाम का ज़बीहा खाना",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "dietary_prohibitions",
+      "subcategoryLabel": {
+        "ur": "حرام غذائیں اور ذبیحہ کے احکام",
+        "en": "Dietary Prohibitions",
+        "ar": "المطاعم المحرمة",
+        "hi": "हराम भोजन के नियम"
+      },
+      "definition": {
+        "ur": "اختیار اور عام حالات میں مردار جانور، بہتا ہوا خون، خنزیر کا گوشت یا اس کی مصنوعات، یا اللہ کے سوا کسی اور کے نام پر ذبح کیا گیا جانور کھانا۔",
+        "en": "Knowingly consuming carrion, flowing blood, pork or pork derivatives, or meat dedicated to other than Allah outside extreme life-saving necessity.",
+        "ar": "تناول الميتة أو الدم المسفوح أو لحم الخنزير أو ما ذُبح لغير الله اختياراً دون ضرورة ملجئة.",
+        "hi": "सामान्य अवस्था में जानबूझकर मुरदार पशु, बहता खून, सूअर का मांस या अल्लाह के अलावा किसी और के नाम पर ज़बह किया गया मांस खाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید نے چار مقامات بالخصوص سورۃ البقرہ (2:173) اور سورۃ المائدہ (5:3) میں صراحت کے ساتھ مردار، بہتے خون، خنزیر کے گوشت، غیر اللہ کے نام پر ذبح کیے گئے جانور، اور گلا گھٹنے، چوٹ لگنے یا گر کر مر جانے والے جانور کو حرام قرار دیا ہے۔ ساتھ ہی اسلام کی آسانی بھی بیان فرمائی کہ اگر کوئی بھوک سے جان کے خطرے (اضطرار) میں مبتلا ہو تو بغاوت اور حد سے تجاوز کیے بغیر صرف جان بچانے کی مقدار کھانے پر گناہ نہیں۔",
+        "en": "The Quran explicitly prohibits carrion, flowing blood, pork, animals dedicated to other than Allah, and animals killed by strangling, blunt trauma, or falling (Surah Al-Baqarah 2:173; Surah Al-Ma'idah 5:3). At the same time, Islam establishes a clear mercy exception for life-threatening starvation (idtirar)—only enough to preserve life, without willful transgression.",
+        "ar": "نص القرآن بصراحة قاطعة في سورة البقرة (2:173) وسورة المائدة (5:3) على تحريم الميتة والدم ولحم الخنزير وما أُهلّ لغير الله به والمنخنقة والموقوذة والمتردية، واستثنى حالة الاضطرار المهدد للحياة بقدر ما يسد الرمق غير باغ ولا عاد.",
+        "hi": "क़ुरआन ने सूरह अल-बक़रा (2:173) और सूरह अल-माइदा (5:3) में स्पष्ट रूप से मुरदार, बहता खून, सूअर का मांस और ग़ैर-अल्लाह के नाम का ज़बीहा हराम घोषित किया है, जबकि जान बचाने की अत्यधिक मजबूरी (इज़्तिरार) में केवल प्राण रक्षा भर की छूट दी है।"
+      },
+      "examples": {
+        "ur": [
+          "خنزیر کا گوشت، بیکن، یا خنزیر کے جیلاٹن اور چربی پر مشتمل غذائی مصنوعات جان بوجھ کر کھانا",
+          "بغیر شرعی ذبح کے طبعی طور پر مرے ہوئے (مردار) جانور یا گلا گھونٹ کر مارے گئے جانور کا گوشت کھانا",
+          "اللہ کے علاوہ کسی اور کے نام پر چڑھایا گیا ذبیحہ کھانا"
+        ],
+        "en": [
+          "Knowingly eating pork, ham, bacon, or food products containing pork gelatin or lard",
+          "Eating meat from animals that died naturally (carrion) or by strangulation without lawful slaughter",
+          "Consuming meat sacrificed or dedicated to idols or other than Allah"
+        ],
+        "ar": [
+          "أكل لحم الخنزير أو مشتقاته كالجيلاتين والشحم الخنزيري مع العلم بذلك",
+          "أكل لحوم الحيوانات التي ماتت حتف أنفها أو خنقاً بغير تذكية شرعية",
+          "أكل ما ذُبح على النصب أو لغير الله تعالى"
+        ],
+        "hi": [
+          "जानबूझकर सूअर का मांस या उसके जिलेटिन व चर्बी से बने खाद्य पदार्थ खाना",
+          "स्वाभाविक रूप से मरे (मुरदार) या गला घोंटकर मारे गए पशु का मांस खाना",
+          "अल्लाह के अतिरिक्त किसी और के नाम पर चढ़ाया गया मांस खाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ تعالیٰ کے صریح قطعی حکم کی نافرمانی ہے اور حرام غذا روحانی پاکیزگی، قبولیتِ دعا اور جسمانی صحت کو متاثر کرتی ہے۔",
+        "en": "It directly violates explicit Quranic commands and harms spiritual purity, acceptance of supplications, and physical wholesomeness.",
+        "ar": "مخالفة صريحة لنصوص القرآن القطعية، وسبب لفساد القلب وحرمان إجابة الدعاء.",
+        "hi": "यह क़ुरआन के स्पष्ट आदेश का उल्लंघन है और आध्यात्मिक शुद्धता तथा दुआ की क़बूलियत को प्रभावित करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "سورۃ البقرہ (2:173) اور سورۃ المائدہ (5:3) میں صریح نصِ قرآنی کے ذریعے حرام قرار دیے جانے کی وجہ سے جان بوجھ کر بلا اضطرار کھانا بالاجماع کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin when consumed willfully without life-threatening necessity, based on explicit Quranic prohibition (2:173, 5:3).",
+        "ar": "كبيرة من الكبائر بالإجماع عند الأكل اختياراً بغير ضرورة لقطعية النص القرآني (البقرة 2:173، المائدة 5:3).",
+        "hi": "सूरह अल-बक़रा (2:173) और अल-माइदा (5:3) के स्पष्ट आदेश के कारण बिना मजबूरी जानबूझकर सेवन करना सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 173,
+          "endAyah": 173,
+          "contextNote": {
+            "ur": "مردار، خون، خنزیر اور غیر اللہ کے نام کے ذبیحہ کی صریح حرمت اور اضطرار کی رخصت۔",
+            "en": "Explicitly prohibits carrion, blood, pork, and meat dedicated to other than Allah, with the exception for dire necessity.",
+            "ar": "نص تحريم الميتة والدم ولحم الخنزير وما أهل لغير الله وبيان رخصة الاضطرار.",
+            "hi": "मुरदार, खून, सूअर और ग़ैर-अल्लाह के नाम के ज़बीहे का निषेध और मजबूरी की छूट।"
+          }
+        },
+        {
+          "surahNumber": 5,
+          "startAyah": 3,
+          "endAyah": 3,
+          "contextNote": {
+            "ur": "حرام گوشت اور غیر شرعی طریقے سے مرے ہوئے جانوروں کی مفصل وضاحت۔",
+            "en": "Details all prohibited forms of carrion and unlawfully killed animals.",
+            "ar": "التفصيل الكامل للمحرمات من اللحوم والميتات.",
+            "hi": "हराम मांस और अवैध तरीके से मरे पशुओं का विस्तृत वर्णन।"
+          }
+        }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "دعا کی قبولیت میں رکاوٹ، روحانی بے برکتی اور ناپاک غذا کے طبی نقصانات۔",
+        "en": "Obstruction to accepted prayers, loss of spiritual light, and health risks associated with impure meat.",
+        "ar": "منع إجابة الدعاء، وظلمة القلب، والأضرار الصحية.",
+        "hi": "दुआ की क़बूलियत में बाधा, आध्यात्मिक बेबरकती और स्वास्थ्य हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کے قطعی حلال و حرام کی حدود پامال کرنے پر آخرت میں سخت بازپرس۔",
+        "en": "Accountability before Allah for knowingly violating His explicit dietary boundaries.",
+        "ar": "المؤاخذة على انتهاك حدود الله الصريحة في الحلال والحرام.",
+        "hi": "अल्लाह की स्पष्ट हलाल-हराम सीमाओं को तोड़ने पर आख़िरत में जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "حلال و حرام کی تمیز ختم ہونے سے گھر کے ماحول اور بچوں کی دینی تربیت پر منفی اثر پڑتا ہے۔",
+        "en": "Carelessness regarding halal food weakens religious consciousness across the household.",
+        "ar": "التهاون في المطعم الحلال يضعف الورع والتربية الإيمانية في الأسرة.",
+        "hi": "हलाल-हराम में लापरवाही से परिवार और बच्चों की धार्मिक परवरिश कमजोर होती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "پیک شدہ اشیاء خریدتے وقت اجزاء (Ingredients) اور معتبر حلال تصدیق ضرور چیک کریں",
+          "غیر مسلم اکثریتی علاقوں یا سفر میں معتبر حلال ریسٹورنٹس، مچھلی یا نباتاتی غذا کا انتخاب کریں",
+          "مشتبہ گوشت کے بجائے یقینی حلال ذرائع اختیار کریں"
+        ],
+        "en": [
+          "Check ingredient labels and reliable halal certification on packaged foods",
+          "While traveling, choose verified halal outlets, seafood, or vegetarian dishes when meat status is uncertain",
+          "Avoid doubtful meat sources in favor of clearly lawful alternatives"
+        ],
+        "ar": [
+          "قراءة مكونات الأطعمة المعلبة والتحقق من خلوها من مشتقات الخنزير والكحول",
+          "اختيار المطاعم الحلال الموثوقة أو الأسماك والأطعمة النباتية عند السفر والاشتباه",
+          "الورع وتجنب اللحوم المشبوهة"
+        ],
+        "hi": [
+          "पैकेटबंद खाद्य पदार्थों के घटक (Ingredients) और विश्वसनीय हलाल प्रमाणन अवश्य जाँचें",
+          "यात्रा या संदेह की स्थिति में प्रमाणित हलाल भोजन, मछली या शाकाहारी भोजन चुनें",
+          "संदिग्ध मांस के बजाय स्पष्ट हलाल विकल्प अपनाएं"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "جان بوجھ کر حرام غذا کھانے پر اللہ سے سچی توبہ اور استغفار کریں",
+          "آئندہ صرف پاکیزہ و حلال رزق اختیار کرنے کا پختہ عزم کریں",
+          "اگر لاعلمی یا بھول سے کھا لیا ہو تو معلوم ہوتے ہی ترک کر دیں؛ بھول پر مؤاخذہ نہیں"
+        ],
+        "en": [
+          "Repent sincerely to Allah if consumed knowingly",
+          "Commit firmly to eating only pure, lawful (halal and tayyib) food going forward",
+          "If consumed unknowingly by mistake, stop immediately upon learning—there is no sin for genuine unawareness"
+        ],
+        "ar": [
+          "التوبة النصوح والاستغفار عند الأكل عمداً",
+          "العزم الصادق على تحري الحلال الطيب دائماً",
+          "التوقف الفوري إذا أكل جاهلاً ولا إثم على الخطأ غير المتعمد"
+        ],
+        "hi": [
+          "जानबूझकर खाने पर अल्लाह से सच्ची तौबा और इस्तिग़फ़ार करें",
+          "भविष्य में केवल हलाल व पाक भोजन अपनाने का दृढ़ संकल्प लें",
+          "यदि अनजाने में खा लिया हो तो पता चलते ही छोड़ दें; अनजाने की भूल पर गुनाह नहीं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی نے دھوکے سے دوسروں کو حرام گوشت یا غیر حلال مصنوعات بیچی ہوں تو خریداروں کو آگاہ کرنا، نقصان کی تلافی اور کاروبار کی اصلاح لازم ہے۔",
+        "en": "Anyone who deceptively sold non-halal meat as halal must cease immediately, rectify labeling, and compensate defrauded buyers where applicable.",
+        "ar": "من غش الناس ببيع لحم محرم على أنه حلال وجب عليه التوبة ورد الأموال أو تعويض المتضررين.",
+        "hi": "यदि किसी ने धोखे से हराम मांस बेचा हो तो तुरंत बंद करना और ग्राहकों की क्षतिपूर्ति करना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہی وضاحت: سمندری مچھلی مردار کی ممانعت سے مستثنیٰ ہے، اور اگر کوئی جان بچانے کے شدید اضطرار میں ہو تو صرف جان بچانے کی مقدار کی اجازت خود قرآن (2:173) میں مذکور ہے۔",
+        "en": "Jurisprudential note: Fish/seafood is exempted from the carrion prohibition, and life-saving emergency consumption is explicitly permitted by Surah Al-Baqarah (2:173).",
+        "ar": "ملاحظة فقهية: يستثنى من الميتة ميتة البحر (السمك)، كما يباح للمضطر الذي يخشى الهلاك أن يأكل بقدر ما يحفظ حياته (البقرة 2:173).",
+        "hi": "फ़िक़ही स्पष्टीकरण: मछली मुरदार के निषेध से बाहर है, और जान बचाने की मजबूरी में सीमित अनुमति स्वयं क़ुरआन (2:173) में दी गई है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 2:173", "url": "https://quran.com/2/173"},
+        {"title": "Quran 5:3", "url": "https://quran.com/5/3"}
+      ],
+      "relatedSinIds": ["alcohol_intoxicants_khamr", "wastefulness_israf_tabdhir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": false,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "boasting_openly_about_sins",
+      "arabicName": "المجاهرة بالمعاصي والتفاخر بها",
+      "urduName": "گناہوں کا کھلم کھلا اعلان اور ان پر فخر کرنا (مجاہرہ)",
+      "englishName": "Publicizing & Boasting About Sins (Mujahara)",
+      "hindiName": "गुनाहों का खुलेआम प्रचार और उन पर गर्व करना (मुजाहरा)",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "public_morality",
+      "subcategoryLabel": {
+        "ur": "حیا، سترپوشی اور عوامی اخلاقیات",
+        "en": "Modesty & Concealing Faults",
+        "ar": "الحياء وستر المعاصي",
+        "hi": "हया और सामाजिक मर्यादा"
+      },
+      "definition": {
+        "ur": "اللہ کی پردہ پوشی کے باوجود اپنے پوشیدہ گناہوں کو لوگوں، دوستوں یا سوشل میڈیا کے سامنے فخر یا بے باکی سے بیان کرنا اور عام کرنا۔",
+        "en": "Openly recounting, displaying, or boasting about sins that Allah had concealed, whether among peers or on social media.",
+        "ar": "إظهار المعاصي التي سترها الله والتحدث بها بين الناس أو عبر وسائل التواصل تفاخراً أو استهانةً بالذنب.",
+        "hi": "अल्लाह द्वारा पर्दा डाले गए अपने गुप्त गुनाहों को लोगों, दोस्तों या सोशल मीडिया पर गर्व या बेबाकी से बताना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (6069) اور صحیح مسلم (2990) میں رسول اللہ ﷺ نے ارشاد فرمایا: «میری پوری امت معاف کیے جانے کے قابل ہے سوائے مجاہرین (کھلم کھلا گناہ کرنے اور بتانے والوں) کے»۔ اور مجاہرہ کی ایک صورت یہ بتائی کہ رات کو بندہ کوئی گناہ کرے اور اللہ اس پر پردہ ڈال دے، مگر صبح اٹھ کر وہ خود کہے: اے فلاں! میں نے رات یہ یہ کیا—گویا وہ اللہ کا ڈالا ہوا پردہ خود چاک کر دیتا ہے۔ یہ گناہ سے ہلکا پن اور معاشرے میں بے حیائی پھیلانے کا سبب بنتا ہے۔",
+        "en": "In Sahih al-Bukhari (6069) and Sahih Muslim (2990), the Prophet ﷺ said: 'All of my Ummah will be forgiven except those who publicize their sins (al-mujahirun).' He explained that a person commits a sin at night while Allah conceals it, yet in the morning they uncover Allah's veil and tell others what they did. Publicizing sins normalizes wrongdoing and erodes communal modesty.",
+        "ar": "قال النبي ﷺ في صحيح البخاري (6069) وصحيح مسلم (2990): «كل أمتي معافى إلا المجاهرين»، ومن المجاهرة أن يعمل الرجل بالليل عملاً ثم يصبح وقد ستره الله فيقول: يا فلان عملت البارحة كذا وكذا، فيكشف ستر الله عنه.",
+        "hi": "सहीह बुख़ारी (6069) और सहीह मुस्लिम (2990) में नबी ﷺ ने फ़रमाया कि मेरी पूरी उम्मत माफ़ की जा सकती है सिवाय उन लोगों के जो अपने गुनाह खुलेआम बयान करते हैं। रात को अल्लाह पर्दा डाल दे और सुबह व्यक्ति स्वयं वह पर्दा हटाकर दूसरों को बताए—यह अत्यंत गंभीर पाप है।"
+      },
+      "examples": {
+        "ur": [
+          "سوشل میڈیا، ولاگز یا اسٹیٹس پر حرام کاموں، نشے یا بے حیائی کی ویڈیوز فخر سے شیئر کرنا",
+          "دوستوں کی محفل میں اپنے ماضی یا حال کے گناہوں کے قصے مزے لے کر سنانا",
+          "علی الاعلان رمضان کے روزے کی بے حرمتی کرنا یا گناہ کی ترغیب دینا"
+        ],
+        "en": [
+          "Posting videos or stories on social media boasting of drinking, immodesty, or haram behavior",
+          "Bragging to friends about past or present sins for entertainment",
+          "Openly flouting Islamic prohibitions in public to provoke or normalize sin"
+        ],
+        "ar": [
+          "نشر مقاطع وصور المعاصي على منصات التواصل الاجتماعي تفاخراً",
+          "التحدث في المجالس بالذنوب الماضية أو الحاضرة على سبيل المزاح أو الفخر",
+          "الإعلان العلني بالمعصية وتشجيع الآخرين عليها"
+        ],
+        "hi": [
+          "सोशल मीडिया पर नशे या हराम कामों के वीडियो गर्व से साझा करना",
+          "दोस्तों की महफ़िल में अपने गुनाहों के क़िस्से मज़े लेकर सुनाना",
+          "खुलेआम पाप का प्रदर्शन कर दूसरों को प्रेरित करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ کی سترپوشی کی ناشکری، گناہ کو معمولی سمجھنے کی علامت اور دوسروں کو برائی پر دلیر کرنے کا ذریعہ ہے۔",
+        "en": "It shows ingratitude for Allah's concealment, belittles sin, and emboldens others to imitate wrongdoing.",
+        "ar": "لأنه كشف لستر الله، واستهانة بالذنب، وإشاعة للفاحشة وتجرئة للناس على المعاصي.",
+        "hi": "यह अल्लाह के पर्दे की नाशुक्री, गुनाह को हल्का समझने और दूसरों को बुराई पर उकसाने का कारण है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (6069) اور صحیح مسلم (2990) میں مجاہرین کو عمومی معافی سے مستثنیٰ قرار دیا گیا ہے، جس کی بنا پر علماء اسے گناہ پر دوہرا اور سنگین کبیرہ جرم قرار دیتے ہیں۔",
+        "en": "Sahih al-Bukhari (6069) and Sahih Muslim (2990) explicitly exclude publicizers of sin from general pardon, marking mujahara as a grave major sin.",
+        "ar": "استثناء المجاهرين من المعافاة في الصحيحين (البخاري 6069، مسلم 2990) يدل على عظم إثمه وأنه من الكبائر.",
+        "hi": "सहीह बुख़ारी (6069) और मुस्लिम (2990) में सामान्य क्षमा से बाहर बताए जाने के कारण यह गंभीर कबीरा गुनाह है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_6069", "muslim_2990"],
+      "worldlyConsequences": {
+        "ur": "عزت و وقار کا خاتمہ، حیا کا مٹ جانا، اور دوسروں کے گناہوں کا وبال سر پر آنا۔",
+        "en": "Loss of dignity and modesty, ruined reputation, and bearing responsibility for influencing others to sin.",
+        "ar": "ذهاب الهيبة والحياء، وسوء السمعة، وتحمل أوزار المقتدين.",
+        "hi": "सम्मान और हया का नाश, बदनामी और दूसरों को बिगाड़ने का बोझ।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حدیث میں مجاہرین کو عمومی درگزر سے محرومی کی سخت وعید دی گئی ہے (بخاری 6069، مسلم 2990)۔",
+        "en": "Severe warning of exclusion from general forgiveness unless one sincerely repents (Sahih al-Bukhari 6069, Sahih Muslim 2990).",
+        "ar": "الوعيد الشديد بالحرمان من المعافاة ما لم يتب توبة نصوحاً (البخاري 6069، مسلم 2990).",
+        "hi": "बिना सच्ची तौबा किए सामान्य क्षमा से वंचित होने की कड़ी चेतावनी (बुख़ारी 6069, मुस्लिम 2990)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں برائی عام اور معمول بن جاتی ہے، نوجوان متاثر ہوتے ہیں اور خاندانی وقار مجروح ہوتا ہے۔",
+        "en": "Normalizes vice in society, corrupts impressionable youth, and brings grief to families.",
+        "ar": "تطبيع المنكرات في المجتمع وإفساد الناشئة وإلحاق العار بالأسر.",
+        "hi": "समाज में बुराई सामान्य लगने लगती है, युवा भटकते हैं और परिवार की प्रतिष्ठा आहत होती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "اگر کبھی گناہ سرزد ہو جائے تو کسی انسان کو بتانے کے بجائے تنہائی میں اللہ سے توبہ کریں",
+          "سوشل میڈیا پر پوسٹ کرنے سے پہلے سوچیں کہ کیا یہ مواد اللہ کی رضا کے مطابق ہے",
+          "ایسے اکاؤنٹس اور محفلوں سے دور رہیں جہاں گناہوں کا مذاق یا تذکرہ کیا جاتا ہو"
+        ],
+        "en": [
+          "If you slip into sin, conceal it and repent privately to Allah rather than telling peers",
+          "Pause before posting anything online to verify it does not display or normalize wrongdoing",
+          "Unfollow accounts and avoid gatherings that boast about sin"
+        ],
+        "ar": [
+          "الاستتار بستر الله عند الزلل والمبادرة إلى التوبة سراً",
+          "مراجعة كل ما يُنشر على وسائل التواصل قبل نشره",
+          "مقاطعة الحسابات والمجالس التي تروج للمعاصي"
+        ],
+        "hi": [
+          "यदि कभी गुनाह हो जाए तो किसी को बताने के बजाय एकांत में अल्लाह से तौबा करें",
+          "सोशल मीडिया पर कुछ भी पोस्ट करने से पहले उसकी नैतिकता जाँचें",
+          "गुनाहों का बखान करने वाले समूहों और खातों से दूर रहें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "سوشل میڈیا پر موجود تمام نامناسب پوسٹس، ویڈیوز اور تصاویر فوراً حذف کر دیں",
+          "اصل گناہ اور اس کے کھلم کھلا اظہار دونوں سے سچی توبہ کریں",
+          "جن لوگوں کے سامنے برائی کا ذکر کیا تھا، مناسب انداز میں نیک عمل و توبہ کا پیغام دیں"
+        ],
+        "en": [
+          "Immediately delete all online posts, photos, or videos displaying sin",
+          "Repent sincerely from both the sin itself and the act of publicizing it",
+          "Replace harmful public speech with positive example and humility"
+        ],
+        "ar": [
+          "حذف جميع المنشورات والمقاطع المخالفة من الحسابات فوراً",
+          "التوبة النصوح من المعصية ومن المجاهرة بها معاً",
+          "استبدال ذلك بالكلمة الطيبة والقدوة الحسنة"
+        ],
+        "hi": [
+          "सोशल मीडिया से सभी अनुचित पोस्ट और वीडियो तुरंत हटा दें",
+          "मूल गुनाह और उसके खुले प्रदर्शन दोनों से सच्ची तौबा करें",
+          "अच्छे आचरण और विनम्रता का उदाहरण प्रस्तुत करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر گناہ کے اظہار میں کسی دوسرے شخص کا نام یا عزت اچھالی ہو تو اس سے معافی مانگنا اور اس کی عزت کی تلافی لازم ہے۔",
+        "en": "If publicizing a sin also exposed or defamed another person, seeking their forgiveness and removing the content is mandatory.",
+        "ar": "إن تضمنت المجاهرة كشف ستر آخرين أو التشهير بهم وجب حذف ذلك وطلب عفوهم.",
+        "hi": "यदि गुनाह बताते समय किसी अन्य व्यक्ति की प्रतिष्ठा आहत हुई हो तो सामग्री हटाना और क्षमा माँगना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "استثنیٰ: شرعی مسئلہ پوچھنے کے لیے معتبر عالم یا طبی/نفسیاتی علاج کے لیے ڈاکٹر کے سامنے بقدرِ ضرورت اور پردہ رکھ کر (بلا فخر) صورتحال بیان کرنا مجاہرہ میں شامل نہیں۔",
+        "en": "Exception: Privately consulting a qualified scholar for religious guidance or a clinician for medical/addiction treatment—without pride—is not mujahara.",
+        "ar": "استثناء: ذكر الحالة على سبيل الاستفتاء الشرعي أو العلاج الطبي المختص سراً وبقدر الحاجة وبندم ليس من المجاهرة المذمومة.",
+        "hi": "अपवाद: धार्मिक मार्गदर्शन हेतु विद्वान या चिकित्सा हेतु डॉक्टर के सामने विनम्रता से एकांत में समस्या बताना मुजाहरा नहीं है।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 6069", "url": "https://sunnah.com/bukhari:6069"},
+        {"title": "Sahih Muslim 2990", "url": "https://sunnah.com/muslim:2990"}
+      ],
+      "relatedSinIds": ["alcohol_intoxicants_khamr", "garment_dragging_arrogance_isbal"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "wailing_excessive_lamentation",
+      "arabicName": "النياحة ولطم الخدود وشق الجيوب عند المصيبة",
+      "urduName": "میت پر نوحہ، بین کرنا، رخسار پیٹنا اور گریبان چاک کرنا",
+      "englishName": "Wailing, Slapping Cheeks & Tearing Clothes in Grief (Niyahah)",
+      "hindiName": "मृत्यु पर नौहा करना, गाल पीटना और कपड़े फाड़ना (नियाहा)",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "grief_etiquette",
+      "subcategoryLabel": {
+        "ur": "مصیبت پر صبر اور جاہلانہ رسوم",
+        "en": "Patience in Grief",
+        "ar": "الصبر عند المصيبة",
+        "hi": "विपत्ति में धैर्य"
+      },
+      "definition": {
+        "ur": "کسی کی وفات پر اللہ کے فیصلے پر بے صبری دکھاتے ہوئے چیخ و پکار (نوحہ و بین) کرنا، منہ یا سینہ پیٹنا، کپڑے پھاڑنا یا جاہلانہ الفاظ کہنا۔",
+        "en": "Loud wailing, screaming complaints against Allah's decree, slapping one's cheeks, or tearing clothing upon bereavement.",
+        "ar": "رفع الصوت بالندب والنياحة، أو لطم الخدود، أو شق الثياب، أو الدعاء بدعوى الجاهلية تسخطاً على قضاء الله.",
+        "hi": "किसी की मृत्यु पर अल्लाह के फ़ैसले के प्रति अधीर होकर चीख-पुकार (नौहा) करना, गाल पीटना या कपड़े फाड़ना।"
+      },
+      "explanation": {
+        "ur": "اسلام فطری غم اور آنسو بہانے کی مکمل اجازت دیتا ہے—خود رسول اللہ ﷺ کی آنکھوں سے صاحبزادے حضرت ابراہیمؓ کی وفات پر آنسو جاری ہوئے—مگر آپ ﷺ نے صبر کی حدود بیان فرمائیں۔ صحیح بخاری (1294) اور صحیح مسلم (103) میں ارشاد ہے: «لَيْسَ مِنَّا مَنْ لَطَمَ الْخُدُودَ، وَشَقَّ الْجُيُوبَ، وَدَعَا بِدَعْوَى الْجَاهِلِيَّةِ» (وہ ہمارے طریقے پر نہیں جو رخسار پیٹے، گریبان پھاڑے اور جاہلیت کی پکار پکارے)۔ سچا مومن مصیبت پر «إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ» کہہ کر اللہ سے اجر کی امید رکھتا ہے۔",
+        "en": "Islam fully permits natural grief and quiet weeping—the Prophet ﷺ himself wept at the passing of his son Ibrahim—while forbidding expressions of despair and protest against Allah's decree. In Sahih al-Bukhari (1294) and Sahih Muslim (103), he declared: 'He is not of our way who slaps the cheeks, tears the garments, and calls with the cries of ignorance (Jahiliyyah).' Believers respond with patience and 'Inna lillahi wa inna ilayhi raji'un.'",
+        "ar": "يبيح الإسلام الحزن الطبيعي ودمع العين وقد دمعت عينا النبي ﷺ على ولده إبراهيم، ولكنه حرم التسخط والنياحة، فقال ﷺ في البخاري (1294) ومسلم (103): «ليس منا من لطم الخدود وشق الجيوب ودعا بدعوى الجاهلية»، وشرع الاسترجاع والصبر.",
+        "hi": "इस्लाम स्वाभाविक दुख और आँसू बहाने की अनुमति देता है—स्वयं नबी ﷺ की आँखों से पुत्र इब्राहीम की मृत्यु पर आँसू बहे—परंतु सहीह बुख़ारी (1294) और मुस्लिम (103) में गाल पीटने, कपड़े फाड़ने और जाहिलियत की पुकार से सख़्त मना किया गया है।"
+      },
+      "examples": {
+        "ur": [
+          "میت پر چیخ چیخ کر بین کرنا اور تقدیر یا اللہ کے فیصلے پر شکوے کرنا",
+          "غم میں اپنے چہرے، سر یا سینے کو پیٹنا اور کپڑے پھاڑنا",
+          "نوحہ کرنے کے لیے پیشہ ورانہ طور پر رونے والوں کو بلانا"
+        ],
+        "en": [
+          "Screaming loud lamentations and protesting Allah's decree upon a death",
+          "Slapping one's face, beating the chest, or ripping clothing in grief",
+          "Hiring professional mourners to wail at funerals"
+        ],
+        "ar": [
+          "الصراخ والندب والاعتراض على قدر الله عند الموت",
+          "ضرب الوجه أو الصدر أو تمزيق الثياب جزعاً",
+          "استئجار النوائح لرفع الصوت بالبكاء"
+        ],
+        "hi": [
+          "मृत्यु पर ज़ोर-ज़ोर से विलाप करते हुए तक़दीर पर शिकवे करना",
+          "शोक में चेहरा या सीना पीटना और कपड़े फाड़ना",
+          "पेशेवर रोने वालों को बुलाकर नौहा करवाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ اللہ کی قضا و قدر پر ناراضی، صبر کے عظیم اجر سے محرومی اور زمانۂ جاہلیت کی قبیح رسم کا احیاء ہے۔",
+        "en": "It manifests anger against Allah's decree, forfeits the immense reward of patience, and revives pre-Islamic customs of despair.",
+        "ar": "تضجر وتسخط على قضاء الله، وحرمان من أجر الصابرين، وإحياء لعادات الجاهلية.",
+        "hi": "यह अल्लाह की तक़दीर पर असंतोष, धैर्य के महान पुण्य से वंचित होना और जाहिलियत की प्रथा को जीवित करना है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (1294) اور صحیح مسلم (103) میں «لَيْسَ مِنَّا» (وہ ہمارے طریقے پر نہیں) کی شدید براءت کی بنا پر جمہور علماء اسے کبیرہ گناہ شمار کرتے ہیں۔",
+        "en": "The emphatic prophetic disavowal 'not of our way' in Sahih al-Bukhari (1294) and Sahih Muslim (103) places wailing and self-striking among the major sins.",
+        "ar": "ورود الوعيد الشديد بقوله ﷺ «ليس منا» في الصحيحين (البخاري 1294، مسلم 103) يجعله من الكبائر عند جمهور العلماء.",
+        "hi": "सहीह बुख़ारी (1294) और मुस्लिम (103) में 'हममें से नहीं' की कड़ी चेतावनी के कारण अधिकांश विद्वान इसे कबीरा गुनाह मानते हैं।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_1294", "muslim_103"],
+      "worldlyConsequences": {
+        "ur": "غم کا مزید بھڑکنا، جسمانی و ذہنی نقصان، اور میت کے گھر میں سکون کے بجائے اضطراب پھیلنا۔",
+        "en": "Deepened emotional trauma, physical self-harm, and chaos replacing solace in the bereaved home.",
+        "ar": "تضاعف الجزع والأذى النفسي والجسدي وإثارة الفوضى في بيت المصاب.",
+        "hi": "मानसिक आघात बढ़ना, स्वयं को शारीरिक चोट पहुँचाना और शोक संतप्त घर में अशांति फैलना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "نبی کریم ﷺ کی طرف سے سخت ناپسندیدگی و براءت اور صبر کے اجرِ عظیم سے محرومی۔",
+        "en": "Prophetic disavowal of the act and forfeiture of the immense reward promised to the patient.",
+        "ar": "البراءة النبوية من الفعل والحرمان من أجر الصبر والاحتساب.",
+        "hi": "नबी ﷺ की नाराज़गी और धैर्य रखने वालों को मिलने वाले महान प्रतिफल से वंचित होना।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "غمزدہ اہلِ خانہ کا صبر ٹوٹتا ہے اور مرنے والے کے لیے دعا و استغفار کے بجائے بے فائدہ شور و غل ہوتا ہے۔",
+        "en": "Breaks the composure of grieving relatives and replaces beneficial prayers for the deceased with distress.",
+        "ar": "يزيد ألم أهل الميت ويشغلهم عن الدعاء والاستغفار للمتوفى.",
+        "hi": "शोकग्रस्त परिजनों का धैर्य टूटता है और मृतक के लिए दुआ के बजाय व्यर्थ शोर होता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "مصیبت کی خبر سنتے ہی «إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ» پڑھیں اور اللہ سے صبر مانگیں",
+          "فطری آنسو بہائیں مگر زبان سے شکوے اور جسم پیٹنے سے ہرگز گریز کریں",
+          "مرنے والے کے حق میں کثرت سے دعا، استغفار اور صدقۂ جاریہ کریں"
+        ],
+        "en": [
+          "Recite 'Inna lillahi wa inna ilayhi raji'un' immediately upon hearing sad news and pray for patience",
+          "Allow natural tears gently without screaming complaints or striking oneself",
+          "Channel grief into supplication, seeking forgiveness, and ongoing charity for the deceased"
+        ],
+        "ar": [
+          "المبادرة بقول «إنا لله وإنا إليه راجعون» وسؤال الله الصبر والرضا",
+          "الاقتصار على البكاء الطبيعي دون صراخ أو لطم أو اعتراض",
+          "توجيه المحبة إلى الدعاء للميت والصدقة الجارية عنه"
+        ],
+        "hi": [
+          "दुखद समाचार सुनते ही 'इन्ना लिल्लाहि व इन्ना इलैहि राजिऊन' पढ़ें और धैर्य की दुआ करें",
+          "स्वाभाविक आँसू बहाएं किंतु चीख-पुकार या शरीर पीटने से बचें",
+          "मृतक के लिए दुआ, इस्तिग़फ़ार और सदक़ा-ए-जारिया करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "ماضی میں بے صبری، شکوے یا نوحہ کرنے پر اللہ سے سچی توبہ کریں",
+          "اللہ کے فیصلے پر راضی ہونے کا اظہار کریں اور مرحوم کے لیے دعائے مغفرت کریں",
+          "آئندہ ہر مصیبت میں صبر و استرجاع کی سنت پر عمل کا عہد کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for past wailing or words of impatience",
+          "Affirm acceptance of Allah's decree and pray for forgiveness for the departed",
+          "Resolve to follow the Prophetic way of patience in all future trials"
+        ],
+        "ar": [
+          "التوبة والاستغفار عما بدر من جزع أو نياحة",
+          "إظهار الرضا بقضاء الله والدعاء للمتوفى بالرحمة",
+          "العزم على التزام الصبر والاحتساب في كل مصيبة"
+        ],
+        "hi": [
+          "अतीत में किए गए नौहा या अधीर शब्दों के लिए अल्लाह से सच्ची तौबा करें",
+          "अल्लाह के फ़ैसले पर राज़ी होने का इज़हार करें और मृतक की मग़फ़िरत की दुआ करें",
+          "भविष्य की हर विपत्ति में धैर्य अपनाने का संकल्प लें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ حقُ اللہ سے متعلق ہے؛ اس کی تلافی سچی توبہ، استغفار اور میت کے لیے نیک دعاؤں سے ہوتی ہے۔",
+        "en": "This pertains primarily to the rights of Allah; rectification is through sincere repentance, patience, and prayers for the deceased.",
+        "ar": "حق يتعلق بالله تعالى، وتكفيره بالتوبة الصادقة والرضا بالقضاء والدعاء للميت.",
+        "hi": "यह मुख्यतः अल्लाह के अधिकार से जुड़ा है; इसका सुधार सच्ची तौबा, धैर्य और मृतक के लिए दुआ से होता है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اہم فرق: خاموشی سے آنسو بہانا اور دل کا غمگین ہونا بالکل جائز اور رحمت کی علامت ہے؛ ممانعت صرف چیخ و پکار، شکوۂ تقدیر، منہ پیٹنے اور کپڑے پھاڑنے کی ہے۔",
+        "en": "Key distinction: Quiet tears and heartfelt sorrow are completely permissible and a sign of mercy; only wailing, self-harm, tearing clothes, and protesting Allah's decree are prohibited.",
+        "ar": "فرق مهم: مجرد حزن القلب ودمع العين مباح لا إثم فيه، وإنما المحرم رفع الصوت بالنياحة واللطم وشق الثياب والتسخط.",
+        "hi": "महत्वपूर्ण अंतर: शांति से आँसू बहाना और दिल का दुखी होना पूरी तरह जायज़ है; निषेध केवल चीख-पुकार, गाल पीटने और कपड़े फाड़ने का है।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 1294", "url": "https://sunnah.com/bukhari:1294"},
+        {"title": "Sahih Muslim 103", "url": "https://sunnah.com/muslim:103"}
+      ],
+      "relatedSinIds": ["boasting_ancestry_racism", "wastefulness_israf_tabdhir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "men_gold_silk_wearing",
+      "arabicName": "لبس الذهب والحرير للرجال",
+      "urduName": "مردوں کے لیے سونا اور خالص ریشم پہننا",
+      "englishName": "Men Wearing Gold & Pure Silk",
+      "hindiName": "पुरुषों द्वारा सोना और शुद्ध रेशम पहनना",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "dress_adornment",
+      "subcategoryLabel": {
+        "ur": "لباس اور زینت کے شرعی حدود",
+        "en": "Dress & Adornment Boundaries",
+        "ar": "أحكام اللباس والزينة",
+        "hi": "वस्त्र और शृंगार के नियम"
+      },
+      "definition": {
+        "ur": "بالغ مسلمان مرد کا سونے کے زیورات (انگوٹھی، چین، گھڑی وغیرہ) یا خالص قدرتی ریشم کا لباس بغیر کسی معتبر شرعی عذر کے پہننا۔",
+        "en": "Muslim men wearing gold jewelry (rings, chains, gold watches) or garments made of pure natural silk without a valid medical exemption.",
+        "ar": "تلبس الرجل المسلم بالذهب كالخاتم والسلسلة، أو لبس الحرير الطبيعي الخالص من غير عذر طبي معتبر.",
+        "hi": "मुस्लिम पुरुष द्वारा बिना किसी वैध चिकित्सकीय कारण के सोने के आभूषण या शुद्ध प्राकृतिक रेशम के वस्त्र पहनना।"
+      },
+      "explanation": {
+        "ur": "اسلام نے سونا اور ریشم خواتین کے لیے حلال اور مردوں کے لیے حرام قرار دیا ہے۔ صحیح بخاری (5837) اور صحیح مسلم (2067) میں رسول اللہ ﷺ نے خالص ریشم اور سونے کے استعمال سے مردوں کو صراحتاً منع فرمایا ہے۔ اس کی حکمت مردانہ وقار، سادگی اور اسراف و تکبر سے بچاؤ ہے، جبکہ خواتین کے لیے زینت کے طور پر یہ دونوں چیزیں حلال ہیں۔",
+        "en": "Islam permits gold and silk for women while prohibiting them for men. Sahih al-Bukhari (5837) and Sahih Muslim (2067) explicitly document the Prophet's ﷺ prohibition of pure silk and gold for men. This preserves simplicity, humility, and distinction in adornment, whereas women are fully permitted to wear both.",
+        "ar": "أحل الإسلام الذهب والحرير لإناث الأمة وحرّمهما على ذكورها، وثبت النهي الصريح للرجال في صحيح البخاري (5837) وصحيح مسلم (2067)، صيانةً للتواضع والاعتدال ومنعاً للترف والتشبه.",
+        "hi": "इस्लाम ने सोना और रेशम स्त्रियों के लिए हलाल और पुरुषों के लिए हराम ठहराया है। सहीह बुख़ारी (5837) और सहीह मुस्लिम (2067) में पुरुषों को शुद्ध रेशम और सोने के उपयोग से स्पष्ट रूप से रोका गया है।"
+      },
+      "examples": {
+        "ur": [
+          "مرد کا سونے کی انگوٹھی، گلے کی چین، بریسلیٹ یا خالص سونے کی گھڑی پہننا",
+          "شادی یا تقریب میں مرد کا خالص قدرتی ریشم کی شیروانی یا قمیض پہننا",
+          "دکھاوے کے لیے سونے کے بٹن یا کف لنکس استعمال کرنا"
+        ],
+        "en": [
+          "Men wearing gold wedding bands, necklaces, bracelets, or solid gold watches",
+          "Men wearing pure natural silk shirts or sherwanis at weddings or gatherings",
+          "Using solid gold cufflinks or gold buttons for display"
+        ],
+        "ar": [
+          "لبس الرجل لخاتم الذهب أو السلسلة أو الساعة المصنوعة من الذهب",
+          "ارتداء الرجال لثياب الحرير الطبيعي الخالص في المناسبات",
+          "استعمال أزرار من الذهب الخالص للزينة"
+        ],
+        "hi": [
+          "पुरुष द्वारा सोने की अंगूठी, चेन, कंगन या शुद्ध सोने की घड़ी पहनना",
+          "शादी या समारोह में पुरुष द्वारा शुद्ध रेशमी शेरवानी या कुर्ता पहनना",
+          "दिखावे के लिए सोने के बटन या कफ़लिंक इस्तेमाल करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ صریح نبوی ممانعت کی خلاف ورزی ہے اور مردوں میں تکبر، عیش پرستی اور بے جا نمود و نمائش کو فروغ دیتا ہے۔",
+        "en": "It violates an explicit Prophetic prohibition and encourages vanity, extravagance, and ostentation.",
+        "ar": "مخالفة صريحة للنهي النبوي، ومدعاة للخيلاء والترف المذموم.",
+        "hi": "यह स्पष्ट नबवी निषेध का उल्लंघन है और घमंड तथा विलासिता को बढ़ावा देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (5837) اور صحیح مسلم (2067) میں صریح ممانعت اور آخرت میں جنت کے ریشم سے محرومی کی وعید کے باعث علماء اسے مردوں کے لیے کبیرہ/سنگین گناہ شمار کرتے ہیں۔",
+        "en": "Explicit prohibition and the warning of being deprived of silk in Paradise (Sahih al-Bukhari 5837, Sahih Muslim 2067) classify willful violation by men as a grave/major sin.",
+        "ar": "لصراحة النهي والوعيد في الصحيحين (البخاري 5837، مسلم 2067) عدّه العلماء من الكبائر على الرجال.",
+        "hi": "सहीह बुख़ारी (5837) और मुस्लिम (2067) में स्पष्ट निषेध व चेतावनी के कारण विद्वान इसे पुरुषों के लिए गंभीर कबीरा गुनाह मानते हैं।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_5837", "muslim_2067"],
+      "worldlyConsequences": {
+        "ur": "دل میں تکبر اور دکھاوے کا رجحان، اور عبادت و سنت کے نور سے محرومی۔",
+        "en": "Cultivates vanity and show-off mentality while distancing a person from Prophetic simplicity.",
+        "ar": "نمو حب التفاخر والترف وضعف الاتباع للسنة.",
+        "hi": "मन में दिखावे और अहंकार की प्रवृत्ति तथा सुन्नत के अनुसरण में कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حدیث میں وعید ہے کہ جو مرد دنیا میں توبہ کے بغیر ریشم پہنے گا وہ آخرت میں جنت کا ریشم نہ پہنے گا (بخاری 5837)۔",
+        "en": "Prophetic warning that a man who wears silk in this world without repenting will not wear it in the Hereafter (Sahih al-Bukhari 5837).",
+        "ar": "الوعيد بأن من لبس الحرير في الدنيا لم يلبسه في الآخرة إن لم يتب (البخاري 5837).",
+        "hi": "हदीस में चेतावनी है कि जो पुरुष दुनिया में बिना तौबा रेशम पहनेगा वह आख़िरत में जन्नत का रेशम नहीं पहनेगा (बुख़ारी 5837)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "شادیوں میں سونے کی انگوٹھی یا چین کی رسموں سے غریب خاندانوں پر اضافی مالی بوجھ پڑتا ہے۔",
+        "en": "Social pressure for gold rings and chains for grooms places unnecessary financial strain on families.",
+        "ar": "إلزام العريس بخاتم الذهب يضيف أعباءً مالية غير مشروعة على الأسر.",
+        "hi": "शादियों में दूल्हे के लिए सोने की अंगूठी या चेन की रस्म से परिवारों पर अनावश्यक आर्थिक बोझ पड़ता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "مرد شادی یا روزمرہ استعمال میں سونے کے بجائے سادہ چاندی کی انگوٹھی یا اسٹیل/چمڑے کی گھڑی استعمال کریں",
+          "خالص ریشم کے بجائے سوتی، لیلن، اون یا جائز مصنوعی کپڑے پہنیں",
+          "خاندان کو شائستگی سے شرعی حکم سے آگاہ کریں تاکہ شادیوں میں یہ رسم ختم ہو"
+        ],
+        "en": [
+          "Men should choose a modest silver ring or steel/leather watch instead of gold",
+          "Wear cotton, linen, wool, or permissible fabrics instead of pure natural silk",
+          "Gently educate relatives before weddings to avoid gifting gold jewelry to grooms"
+        ],
+        "ar": [
+          "اختيار خاتم الفضة أو الساعات غير الذهبية بدلاً من الذهب",
+          "لبس القطن والكتان والصوف والأقمشة المباحة بدل الحرير الطبيعي",
+          "توعية الأهل برفق قبل الزواج لتجنب هدايا الذهب للرجال"
+        ],
+        "hi": [
+          "पुरुष सोने के बजाय सादी चाँदी की अंगूठी या स्टील/चमड़े की घड़ी पहनें",
+          "शुद्ध रेशम के बजाय सूती, ऊनी या जायज़ कपड़ों का उपयोग करें",
+          "शादियों में दूल्हे को सोना न देने के लिए परिवार को विनम्रता से समझाएं"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "سونے کا زیور یا خالص ریشمی لباس فوراً اتار دیں اور اللہ سے استغفار کریں",
+          "موجودہ سونا گھر کی خواتین کو تحفے میں دیا جا سکتا ہے یا بیچ کر جائز ضرورت میں لایا جا سکتا ہے",
+          "سنت کے مطابق سادہ اور باوقار لباس اختیار کریں"
+        ],
+        "en": [
+          "Remove gold jewelry or pure silk garments immediately and seek Allah's forgiveness",
+          "Gift existing gold to female family members or sell it for lawful benefit",
+          "Adopt dignified, modest attire aligned with the Sunnah"
+        ],
+        "ar": [
+          "خلع الذهب أو الحرير فوراً والاستغفار والتوبة إلى الله",
+          "إهداء الذهب لنساء الأسرة أو بيعه والانتفاع بثمنه",
+          "التزام اللباس المشروع البعيد عن الترف"
+        ],
+        "hi": [
+          "सोने का आभूषण या शुद्ध रेशमी वस्त्र तुरंत उतार कर अल्लाह से माफ़ी माँगें",
+          "मौजूदा सोना घर की महिलाओं को उपहार में दे सकते हैं या बेचकर वैध उपयोग कर सकते हैं",
+          "सुन्नत के अनुसार सादा और मर्यादित पहनावा अपनाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ حقُ اللہ کا معاملہ ہے؛ سونے اور ریشم کے ترک اور سچی توبہ سے اصلاح مکمل ہو جاتی ہے، اور سونا خواتین کے استعمال یا فروخت کے لیے جائز رہتا ہے۔",
+        "en": "This relates to the rights of Allah; ceasing usage and repenting suffices, and the gold remains lawful property to gift to women or sell.",
+        "ar": "يتعلق بحق الله، وتكفي التوبة وترك اللبس، ويبقى الذهب مالاً مباحاً يُهدى للنساء أو يُباع.",
+        "hi": "यह अल्लाह के अधिकार से जुड़ा है; उपयोग छोड़ने और तौबा करने से सुधार हो जाता है, और सोना स्त्रियों को देने या बेचने के लिए जायज़ है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہی استثناء: شدید جلدی بیماری (خارش وغیرہ) کی صورت میں طبی ضرورت کے تحت ریشم، اور طبی مجبوری (جیسے دانت یا ناک کا طبی متبادل) میں سونے کے استعمال کی رخصت احادیث و فقہ میں موجود ہے۔ خواتین کے لیے سونا اور ریشم دونوں مکمل حلال ہیں۔",
+        "en": "Fiqh exceptions: Men with verified skin conditions have a medical dispensation for silk, and medical prosthetics (e.g., dental work) are permitted by necessity. Both gold and silk are fully halal for women.",
+        "ar": "رخص فقهية: يُرخّص للرجل في الحرير لعذر طبي كالحكة، وفي الذهب لضرورة طبية كربط الأسنان. أما النساء فيحل لهن الذهب والحرير مطلقاً.",
+        "hi": "फ़िक़ही छूट: गंभीर त्वचा रोग में रेशम या चिकित्सकीय आवश्यकता (जैसे दाँत का उपचार) में सोने की छूट है। महिलाओं के लिए सोना और रेशम दोनों पूरी तरह हलाल हैं।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 5837", "url": "https://sunnah.com/bukhari:5837"},
+        {"title": "Sahih Muslim 2067", "url": "https://sunnah.com/muslim:2067"}
+      ],
+      "relatedSinIds": ["using_gold_silver_utensils", "garment_dragging_arrogance_isbal", "wastefulness_israf_tabdhir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "using_gold_silver_utensils",
+      "arabicName": "الأكل والشرب في آنية الذهب والفضة",
+      "urduName": "سونے اور چاندی کے برتنوں میں کھانا پینا",
+      "englishName": "Eating & Drinking From Gold or Silver Utensils",
+      "hindiName": "सोने और चाँदी के बर्तनों में खाना-पीना",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "luxury_prohibitions",
+      "subcategoryLabel": {
+        "ur": "عیش پرستی اور برتنوں کے احکام",
+        "en": "Prohibited Extravagance",
+        "ar": "النهي عن الترف والمفاخرة",
+        "hi": "विलासिता और बर्तनों के नियम"
+      },
+      "definition": {
+        "ur": "مرد یا عورت کسی کا بھی خالص سونے یا چاندی کے پیالوں، پلیٹوں، گلاسوں یا چمچوں میں کھانا یا پینا۔",
+        "en": "Eating or drinking—for both men and women—using plates, cups, bowls, or cutlery made of gold or silver.",
+        "ar": "استعمال أواني الذهب والفضة في الأكل أو الشرب للرجال والنساء على السواء.",
+        "hi": "पुरुष या स्त्री किसी का भी सोने या चाँदी की थालियों, प्यालों या बर्तनों में खाना या पीना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (5634) اور صحیح مسلم (2065) میں ام المؤمنین حضرت ام سلمہؓ سے مروی ہے کہ رسول اللہ ﷺ نے ارشاد فرمایا: «جو شخص چاندی کے برتن میں پیتا ہے وہ گویا اپنے پیٹ میں جہنم کی آگ اتارتا ہے»—اور مسلم کی روایت میں سونے اور چاندی دونوں کے برتنوں میں کھانے پینے کا ذکر ہے۔ واضح رہے کہ یہ ممانعت مرد اور عورت دونوں کے لیے یکساں ہے، کیونکہ اس سے غریبوں کی دل شکنی، تکبر اور انتہائی عیش پرستی جنم لیتی ہے۔",
+        "en": "In Sahih al-Bukhari (5634) and Sahih Muslim (2065), Umm Salamah (RA) narrated that the Prophet ﷺ warned: 'Whoever drinks from a silver vessel is only gulping the fire of Hell into his belly' (with Sahih Muslim explicitly mentioning both gold and silver vessels for eating and drinking). Unlike gold jewelry, this prohibition applies equally to both men and women, curbing elitist luxury and protecting the dignity of the poor.",
+        "ar": "روى البخاري (5634) ومسلم (2065) عن أم سلمة رضي الله عنها أن النبي ﷺ قال: «الذي يشرب في إناء الفضة إنما يجرجر في بطنه نار جهنم»، وفي رواية لمسلم ذكر الأكل والشرب في آنية الذهب والفضة، وهذا التحريم شامل للرجال والنساء معاً منعاً للترف وكسر قلوب الفقراء.",
+        "hi": "सहीह बुख़ारी (5634) और सहीह मुस्लिम (2065) में हज़रत उम्मे सलमा (रज़ि.) से वर्णित है कि जो चाँदी या सोने के बर्तन में खाता-पीता है वह अपने पेट में जहन्नम की आग भरता है। यह निषेध पुरुषों और स्त्रियों दोनों के लिए समान है।"
+      },
+      "examples": {
+        "ur": [
+          "شاہانہ ضیافتوں یا گھروں میں سونے یا چاندی کی پلیٹوں اور گلاسوں میں کھانا پینا",
+          "چاندی کے چمچوں یا سونے کے ورق چڑھے برتنوں کو کھانے پینے کے لیے استعمال کرنا",
+          "دولت کی نمائش کے لیے سونے چاندی کے ڈنر سیٹ رکھنا"
+        ],
+        "en": [
+          "Serving meals or drinks in solid silver or gold plates, cups, or goblets",
+          "Using sterling silver cutlery or gold-plated tableware for eating",
+          "Displaying wealth through gold and silver dining sets"
+        ],
+        "ar": [
+          "تقديم الطعام والشراب في صحون وأكواب الذهب أو الفضة",
+          "استعمال ملاعق الفضة الخالصة في الأكل",
+          "اتخاذ أطقم المائدة الذهبية والفضية للتفاخر"
+        ],
+        "hi": [
+          "शाही दावतों या घरों में सोने या चाँदी की थालियों व गिलासों में खाना-पीना",
+          "चाँदी के चम्मचों या सोने के बर्तनों का भोजन में उपयोग करना",
+          "दौलत दिखाने के लिए सोने-चाँदी के डिनर सेट इस्तेमाल करना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ صریح وعیدِ نبوی کی مخالفت، عیش پرستی و تکبر کی علامت اور معاشرے کے محروم طبقات کی دل آزاری کا باعث ہے۔",
+        "en": "It violates an explicit Prophetic warning, fosters elitist arrogance, and hurts the feelings of the poor.",
+        "ar": "مخالفة صريحة للوعيد النبوي الشديد، ومظهر للخيلاء والترف وكسر قلوب الفقراء.",
+        "hi": "यह स्पष्ट नबवी चेतावनी का उल्लंघन, विलासिता व अहंकार का प्रतीक और गरीबों के दिल दुखाने का कारण है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (5634) اور صحیح مسلم (2065) میں جہنم کی آگ کی سخت وعید کی بنا پر بالاجماع کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin given the explicit warning of Hellfire in Sahih al-Bukhari (5634) and Sahih Muslim (2065).",
+        "ar": "كبيرة بالإجماع لورود الوعيد الصريح بنار جهنم في الصحيحين (البخاري 5634، مسلم 2065).",
+        "hi": "सहीह बुख़ारी (5634) और मुस्लिम (2065) में जहन्नम की आग की स्पष्ट चेतावनी के कारण सर्वसम्मति से कबीरा गुनाह है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_5634", "muslim_2065"],
+      "worldlyConsequences": {
+        "ur": "تکبر اور دکھاوے کا مرض، روحانی خشوع کا خاتمہ اور نعمتوں میں بے برکتی۔",
+        "en": "Nurtures pride and materialism, diminishing humility and gratitude.",
+        "ar": "دخول الكبر والترف إلى القلب وذهاب التواضع والبركة.",
+        "hi": "अहंकार व दिखावे की बीमारी, विनम्रता में कमी और बरकत की हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیحین (بخاری 5634، مسلم 2065) میں سونے چاندی کے برتنوں میں کھانے پینے پر جہنم کی آگ کی سخت وعید ہے۔",
+        "en": "Severe warning of the Fire of Hell in Sahih al-Bukhari (5634) and Sahih Muslim (2065).",
+        "ar": "الوعيد الشديد بنار جهنم في صحيح البخاري (5634) وصحيح مسلم (2065).",
+        "hi": "सहीह बुख़ारी (5634) और मुस्लिम (2065) में जहन्नम की आग की कड़ी चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "امیر اور غریب کے درمیان طبقاتی خلیج بڑھتی ہے اور گھرانے میں سادگی کے بجائے نمود و نمائش کا کلچر پیدا ہوتا ہے۔",
+        "en": "Deepens class division between rich and poor and promotes materialism in family culture.",
+        "ar": "يعمق الفجوة الطبقية ويشيع ثقافة البذخ والمباهاة في المجتمع.",
+        "hi": "अमीर-गरीब के बीच खाई बढ़ती है और परिवार में दिखावे की संस्कृति फैलती है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "کھانے پینے کے لیے شیشے، چینی، مٹی، لکڑی یا اسٹین لیس اسٹیل کے صاف اور عمدہ برتن استعمال کریں",
+          "اگر گھر میں وراثتی چاندی کے برتن ہوں تو انہیں کھانے پینے میں ہرگز استعمال نہ کریں بلکہ بیچ کر یا خواتین کے زیور میں تبدیل کر لیں",
+          "مہمان نوازی میں دکھاوے کے بجائے خلوص اور عمدہ حلال کھانے کو ترجیح دیں"
+        ],
+        "en": [
+          "Use clean glass, ceramic, porcelain, wood, or stainless steel tableware",
+          "Never eat or drink from heirloom silver/gold vessels; sell them or convert silver/gold into lawful forms",
+          "Honor guests through warmth and wholesome halal food rather than extravagant utensils"
+        ],
+        "ar": [
+          "استعمال أواني الزجاج والخزف والفولاذ النظيفة المباحة",
+          "عدم استعمال الأواني الفضية الموروثة في الأكل والشرب وتحويلها لاستخدام مباح أو بيعها",
+          "إكرام الضيف بطيب الطعام وحسن الاستقبال لا بالتفاخر بالآنية"
+        ],
+        "hi": [
+          "भोजन के लिए काँच, चीनी मिट्टी, लकड़ी या स्टील के स्वच्छ बर्तन उपयोग करें",
+          "पुश्तैनी चाँदी या सोने के बर्तनों में कभी खाना-पीना न करें",
+          "मेहमाननवाज़ी में दिखावे के बजाय सादगी और अच्छे हलाल भोजन को महत्व दें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "سونے اور چاندی کے برتنوں کا استعمال فوراً ترک کر دیں اور اللہ سے معافی مانگیں",
+          "ان برتنوں کی قیمت یا زائد مال سے غرباء و مساکین کی مدد کریں",
+          "گھر میں تواضع اور سنتِ نبوی کی سادگی زندہ کریں"
+        ],
+        "en": [
+          "Immediately stop eating or drinking from gold and silver vessels and seek Allah's forgiveness",
+          "Give charity to the poor to cultivate humility and gratitude",
+          "Embrace the Prophetic spirit of modesty in daily household life"
+        ],
+        "ar": [
+          "ترك استعمال آنية الذهب والفضة فوراً والاستغفار والتوبة",
+          "التصدق على الفقراء شكراً لله وتربيةً للنفس على التواضع",
+          "إحياء سنة البساطة والتواضع في البيت"
+        ],
+        "hi": [
+          "सोने-चाँदी के बर्तनों का उपयोग तुरंत बंद कर अल्लाह से क्षमा माँगें",
+          "गरीबों की मदद कर विनम्रता और शुक्रगुज़ारी बढ़ाएं",
+          "घर में सादगी और सुन्नत का वातावरण अपनाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ حقُ اللہ سے متعلق ہے؛ استعمال ترک کر کے سچی توبہ کرنا کافی ہے، جبکہ برتنوں کی دھات بیچ کر جائز کام یا زکوٰۃ کی ادائیگی کی جا سکتی ہے۔",
+        "en": "This pertains to Allah's rights; ceasing use and repenting suffices, and the metal itself may be sold lawfully (noting Zakat obligations on gold and silver).",
+        "ar": "حق يتعلق بالله، وتكفي التوبة وترك الاستعمال، ويجوز بيع المعدن مع أداء الزكاة الواجبة فيه.",
+        "hi": "यह अल्लाह के अधिकार से जुड़ा है; उपयोग छोड़ना और तौबा करना पर्याप्त है, तथा धातु को वैध रूप से बेचा जा सकता है।"
+      },
+      "scholarlyNotes": {
+        "ur": "سادہ اسٹیل، پیتل، تانبا، شیشہ اور سیرامک کے تمام برتن مکمل طور پر جائز ہیں۔ ممانعت سونے اور چاندی کے برتنوں کے ساتھ خاص ہے اور مرد و عورت دونوں کو شامل ہے۔",
+        "en": "Stainless steel, glass, porcelain, wood, and brassware are completely permissible. The prohibition is specific to gold and silver utensils and applies equally to men and women.",
+        "ar": "تباح أواني الفولاذ والزجاج والخزف والخشب، وإنما يختص التحريم بآنية الذهب والفضة للرجال والنساء معاً.",
+        "hi": "स्टील, काँच, चीनी मिट्टी और लकड़ी के बर्तन पूरी तरह जायज़ हैं; निषेध केवल सोने-चाँदी के बर्तनों के लिए है और पुरुष व स्त्री दोनों पर लागू होता है।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 5634", "url": "https://sunnah.com/bukhari:5634"},
+        {"title": "Sahih Muslim 2065", "url": "https://sunnah.com/muslim:2065"}
+      ],
+      "relatedSinIds": ["men_gold_silk_wearing", "wastefulness_israf_tabdhir", "garment_dragging_arrogance_isbal"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "boasting_ancestry_racism",
+      "arabicName": "الفخر بالأحساب والطعن في الأنساب والعنصرية",
+      "urduName": "حسب و نسب پر فخر، ذات پات کا طعنہ اور نسلی تعصب",
+      "englishName": "Boasting of Lineage, Disparaging Ancestry & Racism",
+      "hindiName": "वंश-जाति पर घमंड, कुल का ताना और नस्लीय भेदभाव",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "social_prejudice",
+      "subcategoryLabel": {
+        "ur": "نسلی و قبائلی تعصب اور تفاخر",
+        "en": "Racism & Tribalism",
+        "ar": "العصبية الجاهلية والعنصرية",
+        "hi": "जातिवाद और नस्लीय भेदभाव"
+      },
+      "definition": {
+        "ur": "اپنے خاندان، قبیلے، قوم، زبان یا رنگ کی بنیاد پر خود کو برتر سمجھنا اور دوسروں کے حسب و نسب کو حقیر جان کر طعنہ دینا۔",
+        "en": "Claiming superiority based on family lineage, tribe, race, language, or skin color, and mocking or demeaning others' ancestry.",
+        "ar": "التعالي على الناس بالقبيلة أو النسب أو اللون أو اللغة، وعيب أنساب الآخرين واحتقارهم.",
+        "hi": "अपने कुल, जाति, क़बीले, भाषा या रंग के आधार पर स्वयं को श्रेष्ठ समझना और दूसरों के वंश का मज़ाक उड़ाना या उन्हें नीचा समझना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الحجرات 49:13) نے انسانی مساوات کا آفاقی منشور بیان فرمایا: تم سب ایک مرد اور ایک عورت سے پیدا کیے گئے ہو، اور قبائل و اقوام صرف تعارف کے لیے ہیں؛ اللہ کے نزدیک سب سے معزز وہی ہے جو سب سے زیادہ متقی ہے۔ صحیح مسلم (934) میں نبی کریم ﷺ نے زمانۂ جاہلیت کی چار بدترین خصلتوں میں «الْفَخْرُ فِي الْأَحْسَابِ وَالطَّعْنُ فِي الْأَنْسَابِ» (حسب و نسب پر فخر کرنا اور دوسروں کے نسب میں طعن کرنا) کو سرفہرست شمار فرمایا۔",
+        "en": "Surah Al-Hujurat (49:13) proclaims the universal charter of human equality: all people descend from a single pair, nations and tribes exist solely for mutual recognition, and the noblest in Allah's sight is the most righteous. In Sahih Muslim (934), the Prophet ﷺ identified 'boasting about lineage' and 'disparaging others' ancestry' as remnants of pre-Islamic ignorance (Jahiliyyah).",
+        "ar": "أرسى القرآن مبدأ المساواة الإنسانية في سورة الحجرات (49:13): ﴿إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ﴾، وعدّ النبي ﷺ في صحيح مسلم (934) الفخر بالأحساب والطعن في الأنساب من خصال الجاهلية المذمومة.",
+        "hi": "सूरह अल-हुजुरात (49:13) ने मानव समानता का सार्वभौमिक सिद्धांत दिया कि क़बीले केवल पहचान के लिए हैं और अल्लाह के यहाँ सबसे श्रेष्ठ वही है जो सबसे अधिक परहेज़गार है। सहीह मुस्लिम (934) में नबी ﷺ ने वंश पर घमंड और दूसरों के कुल पर ताने को जाहिलियत की बुराइयों में गिनाया है।"
+      },
+      "examples": {
+        "ur": [
+          "ذات پات، برادری یا علاقائی تعصب کی بنیاد پر لوگوں کو حقیر سمجھنا یا ان کے ساتھ ناانصافی کرنا",
+          "دوسروں کے خاندان، رنگت، زبان یا پیشے کا مذاق اڑانا اور طعنہ دینا",
+          "نکاح، ملازمت یا دوستی میں تقویٰ و کردار کے بجائے نسلی برتری کو معیار بنانا"
+        ],
+        "en": [
+          "Looking down on people or discriminating against them based on caste, tribe, ethnicity, or skin color",
+          "Mocking someone's family background, accent, language, or lawful profession",
+          "Rejecting worthy people in work, friendship, or community life purely out of racial or tribal prejudice"
+        ],
+        "ar": [
+          "احتقار الناس أو ظلمهم بسبب القبيلة أو اللون أو الجنسية",
+          "السخرية من أنساب الآخرين أو لهجاتهم أو مهنهم المباحة",
+          "التعصب القبلي والعرقي على حساب التقوى والكفاءة"
+        ],
+        "hi": [
+          "जाति, बिरादरी, रंग या क्षेत्र के आधार पर भेदभाव करना या किसी को नीचा समझना",
+          "दूसरों के परिवार, भाषा या हलाल पेशे का मज़ाक उड़ाना",
+          "तक़वा और चरित्र के बजाय जातिगत श्रेष्ठता को महत्व देना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "یہ تکبر کی بدترین شکل ہے، امت کے اتحاد کو پارہ پارہ کرتی ہے اور اللہ کے مقرر کردہ معیارِ عزت (تقویٰ) کی توہین ہے۔",
+        "en": "It is a virulent form of arrogance that fractures human brotherhood and rejects Allah's criterion of honor (taqwa).",
+        "ar": "صورة قبيحة من الكبر تمزق وحدة الأمة وتخالف ميزان التفاضل الإلهي القائم على التقوى.",
+        "hi": "यह अहंकार का घृणित रूप है जो सामाजिक एकता को तोड़ता है और अल्लाह के बनाए सम्मान के पैमाने (तक़वा) के विरुद्ध है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (الحجرات 49:13) کے واضح اصول اور صحیح مسلم (934) میں اسے امورِ جاہلیت میں شمار کیے جانے نیز تکبر و اذیتِ مسلم پر مشتمل ہونے کی بنا پر علماء اسے سنگین و کبیرہ گناہ قرار دیتے ہیں۔",
+        "en": "Violating the Quranic mandate of equality (49:13), practicing Jahiliyyah traits condemned in Sahih Muslim (934), and harming fellow believers through pride classify racism and lineage boasting as a grave/major sin.",
+        "ar": "لمخالفته صريح القرآن (الحجرات 49:13) وذمه في صحيح مسلم (934) واشتماله على الكبر وأذى الناس، عدّه العلماء من الكبائر.",
+        "hi": "सूरह अल-हुजुरात (49:13) के स्पष्ट सिद्धांत के विरुद्ध होने और सहीह मुस्लिम (934) की निंदा के कारण यह गंभीर कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 49,
+          "startAyah": 13,
+          "endAyah": 13,
+          "contextNote": {
+            "ur": "تمام انسانوں کی مساوات اور تقویٰ کو واحد معیارِ فضیلت قرار دینے کا قرآنی اعلان۔",
+            "en": "Establishes human equality across all peoples and declares righteousness (taqwa) the sole measure of true honor.",
+            "ar": "إعلان المساواة الإنسانية وأن التقوى وحدها ميزان الكرامة عند الله.",
+            "hi": "सभी मनुष्यों की समानता और तक़वा को ही सम्मान का एकमात्र मानदंड घोषित करने वाली आयत।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_934"],
+      "worldlyConsequences": {
+        "ur": "معاشرتی نفرتیں، لسانی و قبائلی فسادات، اور دل سے عاجزی و اخوت کا خاتمہ۔",
+        "en": "Social hatred, ethnic and tribal strife, and erosion of humility and brotherhood.",
+        "ar": "إشعال الفتن القبلية والعرقية وانتشار البغضاء وذهاب التواضع.",
+        "hi": "सामाजिक घृणा, जातीय-क्षेत्रीय विवाद और विनम्रता व भाईचारे का नाश।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن نسب نہیں بلکہ ایمان و عمل کام آئے گا، اور تکبر و طعنہ زنی پر سخت مواخذہ ہوگا۔",
+        "en": "On Judgment Day lineage avails nothing without faith and righteous deeds, while arrogance and insulting others incur severe accountability.",
+        "ar": "يوم القيامة لا تنفع الأنساب دون العمل الصالح، ويُحاسب المرء على كبره وطعنه في الناس.",
+        "hi": "क़यामत के दिन वंश नहीं बल्कि ईमान और नेक कर्म काम आएँगे, और घमंड व तानों का सख़्त हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "نسلی و ذات پات کا تعصب معاشرے کو ٹکڑوں میں بانٹ دیتا ہے، حقداروں کی حق تلفی ہوتی ہے اور نفرت کی دیواریں کھڑی ہو جاتی ہیں۔",
+        "en": "Divides communities, denies deserving people fair opportunities, and breeds generational resentment.",
+        "ar": "يمزق النسيج الاجتماعي ويهضم حقوق المستحقين ويورث الضغائن بين الأجيال.",
+        "hi": "जाति और नस्ल का भेदभाव समाज को टुकड़ों में बाँटता है और योग्य लोगों का हक मारता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "ہر انسان کو اللہ کی مخلوق سمجھ کر عزت دیں اور معیارِ فضیلت صرف کردار و تقویٰ کو بنائیں",
+          "ذات پات، رنگ یا زبان پر مبنی لطیفے اور طعنے کہنا اور پھیلانا مکمل بند کریں",
+          "گھر میں بچوں کو تمام اقوام و طبقات کے احترام کی تربیت دیں"
+        ],
+        "en": [
+          "Honor every human being equally and judge character solely by integrity and righteousness",
+          "Refuse to tell, share, or laugh at racial, ethnic, or caste-based jokes and slurs",
+          "Raise children to respect people of every background, color, and lawful trade"
+        ],
+        "ar": [
+          "احترام كل إنسان وجعل التقوى والخلق وحدهما معيار التقدير",
+          "التوقف التام عن تداول النكات والتعليقات العنصرية أو القبلية",
+          "تربية الأبناء على الأخوة الإنسانية والإسلامية بعيداً عن العصبية"
+        ],
+        "hi": [
+          "हर मनुष्य का सम्मान करें और श्रेष्ठता का पैमाना केवल चरित्र व तक़वा को बनाएं",
+          "जाति, रंग या भाषा पर आधारित चुटकुले और ताने पूरी तरह बंद करें",
+          "बच्चों को सभी समुदायों और वर्गों का आदर करना सिखाएं"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "اللہ کے حضور تکبر اور نسلی تعصب سے سچی توبہ کریں",
+          "جس شخص کے خاندان یا ذات پر طعنہ دیا ہو اس سے دل سے معافی مانگیں اور اس کی عزت کریں",
+          "معاشرے میں اخوت، مساوات اور باہمی احترام کا عملی پیغام عام کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for arrogance and prejudice",
+          "Apologize directly to anyone whose lineage or background you insulted and treat them with honor",
+          "Actively promote fairness, brotherhood, and equal dignity in your community"
+        ],
+        "ar": [
+          "التوبة النصوح من الكبر والعصبية الجاهلية",
+          "الاعتذار ممن طُعن في نسبه أو أُسيء إليه وإكرامه",
+          "نشر قيم العدل والأخوة والمساواة عملياً"
+        ],
+        "hi": [
+          "अहंकार और नस्लीय भेदभाव से अल्लाह के समक्ष सच्ची तौबा करें",
+          "जिसके वंश या जाति का अपमान किया हो उससे माफ़ी माँगें और सम्मान दें",
+          "समाज में भाईचारा और समानता को व्यावहारिक रूप से बढ़ावा दें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی مخصوص شخص یا خاندان کے نسب پر طعنہ دیا ہو تو اس سے معافی مانگنا اور جن کے سامنے تحقیر کی ہو وہاں اس کا وقار بحال کرنا ضروری ہے۔",
+        "en": "If a specific person or family was disparaged, seek their forgiveness and affirm their dignity where you insulted them.",
+        "ar": "إذا وقع الطعن في شخص أو أسرة بعينها وجب الاستحلال منهم ورد اعتبارهم.",
+        "hi": "यदि किसी विशेष व्यक्ति या परिवार को ताना दिया हो तो उनसे माफ़ी माँगना और उनका सम्मान बहाल करना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اپنے خاندان کا نسب جاننا تاکہ صلہ رحمی کی جا سکے جائز اور محمود ہے (الحجرات 49:13: «لِتَعَارَفُوا»)، مگر اسی نسب پر غرور کرنا اور دوسروں کو کم تر سمجھنا حرام ہے۔",
+        "en": "Knowing one's family heritage to uphold kinship ties is encouraged (49:13: 'so that you may know one another'), whereas using lineage for pride or demeaning others is strictly prohibited.",
+        "ar": "معرفة النسب لأجل التعارف وصلة الرحم مشروعة وممدوحة، وإنما المحرم التفاخر به واحتقار الآخرين.",
+        "hi": "रिश्तेदारी निभाने और पहचान के लिए अपना वंश जानना जायज़ है, किंतु उस पर घमंड करना या दूसरों को नीचा समझना हराम है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 49:13", "url": "https://quran.com/49/13"},
+        {"title": "Sahih Muslim 934", "url": "https://sunnah.com/muslim:934"}
+      ],
+      "relatedSinIds": ["garment_dragging_arrogance_isbal", "wailing_excessive_lamentation"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": false
+      }
+    },
+    {
+      "id": "garment_dragging_arrogance_isbal",
+      "arabicName": "إسبال الثياب خيلاءً وكبراً",
+      "urduName": "تکبر اور غرور سے کپڑا ٹخنوں سے نیچے لٹکانا (اسبال)",
+      "englishName": "Dragging Garments Below the Ankles in Arrogance (Isbal)",
+      "hindiName": "घमंड और अभिमान से वस्त्र टखनों से नीचे लटकाना (इसबाल)",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "humility_dress",
+      "subcategoryLabel": {
+        "ur": "لباس میں تواضع اور تکبر سے بچاؤ",
+        "en": "Humility in Dress",
+        "ar": "التواضع في اللباس",
+        "hi": "पहनावे में विनम्रता"
+      },
+      "definition": {
+        "ur": "مرد کا تکبر، بڑائی یا غرور کے اظہار کے لیے اپنا تہبند، شلوار، پتلون یا جبہ ٹخنوں سے نیچے لٹکانا۔",
+        "en": "A man letting his lower garment, trousers, or robe hang below the ankles out of pride, vanity, or arrogance.",
+        "ar": "إطالة الرجل إزاره أو ثوبه أو سرواله أسفل من الكعبين تكبراً وخيلاءً.",
+        "hi": "पुरुष द्वारा घमंड और अभिमान के साथ अपना पाजामा, पैंट या वस्त्र टखनों से नीचे लटकाना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (5787) اور صحیح مسلم (2085) میں نبی کریم ﷺ نے ارشاد فرمایا: «جو شخص تکبر کی وجہ سے اپنا کپڑا گھسیٹتا ہے اللہ تعالیٰ قیامت کے دن اس کی طرف نظرِ رحمت نہیں فرمائے گا»۔ اسی حدیث میں جب حضرت ابوبکر صدیقؓ نے عرض کیا کہ میرا تہبند کبھی بلا ارادہ ڈھیلا ہو کر نیچے آ جاتا ہے تو آپ ﷺ نے فرمایا: تم ان میں سے نہیں جو تکبر سے ایسا کرتے ہیں۔ یہ حدیث بتاتی ہے کہ تکبر سے کپڑا لٹکانا بالاجماع کبیرہ گناہ ہے، جبکہ بغیر تکبر کے لٹکانے میں فقہاء کے ہاں معتبر علمی اختلاف موجود ہے۔",
+        "en": "In Sahih al-Bukhari (5787) and Sahih Muslim (2085), the Prophet ﷺ warned: 'Allah will not look with mercy on the Day of Resurrection at one who drags his garment out of pride.' When Abu Bakr (RA) mentioned that one side of his garment slipped down unless he kept holding it up, the Prophet ﷺ assured him he was not among those who do so out of pride. Scholars unanimously agree that doing so out of arrogance is a major sin, while differing on the ruling when done without arrogance.",
+        "ar": "قال النبي ﷺ في البخاري (5787) ومسلم (2085): «لا ينظر الله يوم القيامة إلى من جر إزاره بطراً (خيلاء)»، وطمأن أبا بكر الصديق رضي الله عنه حين قال إن أحد شقي إزاره يسترخي بغير قصد فقال: «لست ممن يصنعه خيلاء». فأجمع العلماء على تحريم الإسبال خيلاءً وأنه كبيرة، واختلفوا في الإسبال لغير خيلاء.",
+        "hi": "सहीह बुख़ारी (5787) और सहीह मुस्लिम (2085) में नबी ﷺ ने फ़रमाया कि जो घमंड से अपना वस्त्र घसीटता है, क़यामत के दिन अल्लाह उस पर दया की दृष्टि नहीं डालेगा। घमंड से ऐसा करना सर्वसम्मति से कबीरा गुनाह है, जबकि बिना घमंड के मामले में विद्वानों के मध्य मतभेद है।"
+      },
+      "examples": {
+        "ur": [
+          "تکبر، شان و شوکت اور دوسروں پر برتری جتانے کے لیے ٹخنوں سے نیچے کپڑا لٹکانا",
+          "سنتِ نبوی کی پروا کیے بغیر جان بوجھ کر پائنچے زمین پر گھسیٹنا جس سے کپڑا ناپاک بھی ہو",
+          "تواضع کی یاددہانی کرانے پر غرور سے انکار کرنا"
+        ],
+        "en": [
+          "Letting trousers or robes drag below the ankles to project pride or superior status",
+          "Carelessly dragging hems along dusty or impure ground in disregard of Prophetic etiquette",
+          "Reacting with arrogance when gently reminded of modesty in attire"
+        ],
+        "ar": [
+          "إطالة الثوب أو السروال أسفل الكعبين تكبراً وتعالياً",
+          "جر أطراف الثياب في الأرض مما يعرضها للنجاسة مع الاستهانة بالسنة",
+          "الأنفة والكبر عند التذكير بالتواضع في اللباس"
+        ],
+        "hi": [
+          "घमंड और बड़प्पन दिखाने के लिए टखनों से नीचे कपड़े लटकाना",
+          "सुन्नत की अनदेखी कर पाँयचे ज़मीन पर घसीटना जिससे वस्त्र अशुद्ध भी होते हैं",
+          "विनम्रता की याद दिलाने पर अहंकार दिखाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "تکبر اللہ کے نزدیک سخت مبغوض صفت ہے، اور کپڑا گھسیٹنا اسراف، نجاست لگنے کے خطرے اور سنت کی مخالفت کا سبب بنتا ہے۔",
+        "en": "Arrogance is detested by Allah, and dragging hems invites impurity, wastefulness, and departure from Prophetic humility.",
+        "ar": "لأنه مظهر للكبر المذموم، ومدعاة لإصابة النجاسة، ومخالفة للتواضع النبوي.",
+        "hi": "अहंकार अल्लाह को अत्यंत अप्रिय है, और वस्त्र घसीटने से अशुद्धि लगने व सुन्नत से दूरी का खतरा रहता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "تکبر (خیلاء) کے ساتھ اسبال بالاجماع کبیرہ گناہ ہے (بخاری 5787، مسلم 2085)۔ بغیر تکبر کے اسبال کے حکم میں جمہور فقہاء (شافعیہ، بعض حنفیہ و مالکیہ) مکروہِ تنزیہی/تحریمی جبکہ بعض محققین (جیسے امام ابن حجر اور متعدد حنابلہ) مطلقاً حرام قرار دیتے ہیں۔",
+        "en": "Isbal with arrogance is unanimously a major sin (Sahih al-Bukhari 5787, Sahih Muslim 2085). Without arrogance, scholars differ: the majority (including Shafi'is and many Hanafis/Malikis) classify it as disliked (makruh), while other scholars consider it prohibited in all cases.",
+        "ar": "الإسبال خيلاءً كبيرة بالإجماع (البخاري 5787، مسلم 2085). أما الإسبال لغير خيلاء ففيه خلاف فقهي معتبر: ذهب الجمهور (الشافعية وكثير من الحنفية والمالكية) إلى الكراهة، وذهب آخرون إلى التحريم مطلقاً.",
+        "hi": "घमंड के साथ इसबाल सर्वसम्मति से कबीरा गुनाह है (बुख़ारी 5787, मुस्लिम 2085)। बिना घमंड के मामले में विद्वानों में मतभेद है—अधिकांश इसे मकरूह मानते हैं जबकि कुछ इसे हर हाल में वर्जित मानते हैं।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_5787", "muslim_2085"],
+      "worldlyConsequences": {
+        "ur": "دل میں غرور و بڑائی کا پیدا ہونا اور کپڑوں کا زمین کی گندگی سے آلودہ ہونا۔",
+        "en": "Fosters inner pride and exposes garments to street dirt and impurities.",
+        "ar": "تسلل الكبر إلى القلب وتعرض الثوب للأقذار والنجاسات.",
+        "hi": "मन में अहंकार बढ़ना और वस्त्रों का ज़मीन की गंदगी से अशुद्ध होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "تکبر سے کپڑا گھسیٹنے والے کی طرف قیامت کے دن اللہ کی نظرِ رحمت نہ فرمانے کی وعید (بخاری 5787، مسلم 2085)۔",
+        "en": "Warning that Allah will not look with mercy on Judgment Day at one who drags garments out of arrogance (Sahih al-Bukhari 5787, Sahih Muslim 2085).",
+        "ar": "الوعيد بعدم نظر الله إليه يوم القيامة نظر رحمة إن فعل ذلك خيلاءً (البخاري 5787، مسلم 2085).",
+        "hi": "घमंड से वस्त्र घसीटने वाले पर क़यामत के दिन अल्लाह की दया-दृष्टि न होने की चेतावनी (बुख़ारी 5787, मुस्लिम 2085)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "لباس میں تواضع اور سنت کی پیروی دل کو نرم کرتی ہے، جبکہ فخر و تکبر سماجی دوری پیدا کرتا ہے۔",
+        "en": "Modest dress cultivates humility in the community, whereas prideful display breeds social aloofness.",
+        "ar": "التواضع في اللباس يورث السكينة، بينما التباهي والكبر يورثان النفرة.",
+        "hi": "पहनावे में विनम्रता दिल को कोमल बनाती है, जबकि घमंड सामाजिक दूरी बढ़ाता है।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "مرد احتیاط اور سنت کی پیروی میں اپنے پائنچے ٹخنوں سے اوپر رکھیں تاکہ اختلاف سے بھی محفوظ رہیں",
+          "ہر وقت اپنے دل کا جائزہ لیں کہ لباس میں تکبر یا دکھاوے کی نیت نہ ہو",
+          "ٹخنے ڈھکنے والے دوسرے مسلمانوں پر سختی یا کفر کے فتوے لگانے کے بجائے حکمت و نرمی سے نصیحت کریں"
+        ],
+        "en": [
+          "Men should keep hems neatly above the ankles to follow the Sunnah and stay safely clear of scholarly disagreement",
+          "Regularly examine the heart to eliminate pride or vanity in appearance",
+          "Advise others gently without harshness or judgmental attitudes"
+        ],
+        "ar": [
+          "الأحوط والأتبع للسنة للرجال رفع الثوب فوق الكعبين خروجاً من الخلاف",
+          "تفقد القلب باستمرار لتنقيته من الكبر والخيلاء",
+          "النصح بالحكمة والرفق دون تشدد أو سوء ظن بالآخرين"
+        ],
+        "hi": [
+          "पुरुष सुन्नत और एहतियात के तौर पर पाँयचे टखनों से ऊपर रखें ताकि मतभेद से भी बचें",
+          "अपने दिल की नीयत जाँचें कि पहनावे में कोई घमंड न हो",
+          "दूसरों को कठोरता के बजाय विनम्रता से समझाएं"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "تکبر اور غرور کی نیت سے اللہ کے حضور سچی توبہ کریں",
+          "اپنے لباس کو سنتِ نبوی کے مطابق ٹخنوں سے اوپر درست کر لیں",
+          "دل میں عاجزی پیدا کرنے کے لیے مساکین کے ساتھ تواضع اور حسنِ سلوک کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah from any pride or arrogance in the heart",
+          "Adjust garment length above the ankles in accordance with the Sunnah",
+          "Practice humility in daily dealings with all people"
+        ],
+        "ar": [
+          "التوبة الصادقة من الكبر والخيلاء",
+          "تعديل طول الثوب ليكون فوق الكعبين اتباعاً للسنة",
+          "مجاهدة النفس على التواضع في التعامل مع الناس"
+        ],
+        "hi": [
+          "दिल के किसी भी घमंड के लिए अल्लाह से सच्ची तौबा करें",
+          "सुन्नत के अनुसार वस्त्र की लंबाई टखनों से ऊपर ठीक कर लें",
+          "दैनिक व्यवहार में विनम्रता अपनाएं"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ حقُ اللہ اور اصلاحِ نفس کا معاملہ ہے؛ دل سے تکبر نکالنے اور لباس درست کرنے سے توبہ مکمل ہو جاتی ہے۔",
+        "en": "This pertains to Allah's rights and self-purification; removing arrogance and correcting dress completes repentance.",
+        "ar": "يتعلق بحق الله وتزكية النفس، وتتم التوبة بترك الكبر وتصحيح اللباس.",
+        "hi": "यह अल्लाह के अधिकार और आत्म-सुधार से जुड़ा है; घमंड त्यागने और वस्त्र सुधारने से तौबा पूर्ण होती है।"
+      },
+      "scholarlyNotes": {
+        "ur": "واضح رہے کہ یہ حکم صرف مردوں کے لیے ہے؛ خواتین کے لیے سترپوشی کی خاطر قدموں تک کپڑا نیچے رکھنا شرعاً مشروع و مطلوب ہے۔ نیز غیر ارادی طور پر کپڑا نیچے آ جانے پر (جیسا کہ حضرت ابوبکرؓ کی حدیث میں آیا) کوئی گناہ نہیں۔",
+        "en": "Important clarification: This ruling applies exclusively to men; women are instructed to wear full-length garments covering their feet for modesty. Unintentional slipping without pride carries no sin, as clarified to Abu Bakr (RA).",
+        "ar": "توضيح مهم: هذا الحكم خاص بالرجال فقط، أما المرأة فيُشرع لها إرخاء ثوبها ستراً لقدميها. كما أن استرخاء الثوب بغير قصد ولا خيلاء لا إثم فيه.",
+        "hi": "महत्वपूर्ण स्पष्टीकरण: यह नियम केवल पुरुषों के लिए है; महिलाओं के लिए पर्दे हेतु पैरों तक लंबा वस्त्र पहनना उचित है। अनजाने में बिना घमंड कपड़ा नीचे आ जाने पर कोई पाप नहीं।"
+      },
+      "sourceLinks": [
+        {"title": "Sahih al-Bukhari 5787", "url": "https://sunnah.com/bukhari:5787"},
+        {"title": "Sahih Muslim 2085", "url": "https://sunnah.com/muslim:2085"}
+      ],
+      "relatedSinIds": ["men_gold_silk_wearing", "boasting_ancestry_racism", "using_gold_silver_utensils"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": false,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    },
+    {
+      "id": "destroying_environment_crops",
+      "arabicName": "الإفساد في الأرض وإتلاف الزروع والبيئة",
+      "urduName": "زمین میں فساد، فصلوں و درختوں کی تباہی اور ماحولیاتی آلودگی",
+      "englishName": "Corrupting the Earth, Destroying Crops & Harming the Environment",
+      "hindiName": "धरती पर फ़साद, फ़सलों-पेड़ों को नष्ट करना और पर्यावरण को नुकसान",
+      "categoryId": "other_verified_sins",
+      "subcategoryId": "environment_stewardship",
+      "subcategoryLabel": {
+        "ur": "زمین کی حفاظت اور ماحولیاتی ذمہ داری",
+        "en": "Environmental Stewardship",
+        "ar": "عمارة الأرض وحماية البيئة",
+        "hi": "पर्यावरण संरक्षण और उत्तरदायित्व"
+      },
+      "definition": {
+        "ur": "بلا ضرورتِ شرعی زمین کے قدرتی ماحول، فصلوں، درختوں، آبی ذخائر یا عوامی راستوں کو تباہ، آلودہ یا برباد کرنا۔",
+        "en": "Needlessly destroying crops, trees, wildlife, water sources, or polluting public spaces and the natural environment.",
+        "ar": "إتلاف الزروع والأشجار والنسل، وتلويث المياه والهواء والطرقات، والإفساد في الأرض بغير حق.",
+        "hi": "बिना किसी वैध कारण के फ़सलों, पेड़ों, जल स्रोतों को नष्ट करना या सार्वजनिक स्थानों व पर्यावरण को प्रदूषित करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاعراف 7:56) میں صریح حکم ہے: «وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا» (زمین میں اس کی اصلاح کے بعد فساد نہ پھیلاؤ)۔ اور سورۃ البقرہ (2:205) میں فصلوں اور نسل کو برباد کرنے کو مفسدین کی علامت قرار دیا گیا جسے اللہ سخت ناپسند فرماتا ہے۔ اس کے برعکس صحیح بخاری (2320) میں رسول اللہ ﷺ نے درخت لگانے اور کھیتی بونے کو صدقۂ جاریہ قرار دیا۔ چنانچہ قدرتی ماحول، دریاؤں اور فصلوں کو تباہ یا آلودہ کرنا اسلامی تعلیمات کی صریح خلاف ورزی ہے۔",
+        "en": "Surah Al-A'raf (7:56) commands: 'Do not cause corruption upon the earth after its reformation.' Surah Al-Baqarah (2:205) condemns those who strive to destroy crops and livestock, affirming that Allah does not love corruption. Conversely, in Sahih al-Bukhari (2320), the Prophet ﷺ declared planting trees and sowing crops an ongoing charity (sadaqah) whenever humans or animals benefit from them. Deliberate environmental destruction directly contravenes Islamic stewardship.",
+        "ar": "نهى القرآن عن الإفساد في الأرض فقال: ﴿وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا﴾ (الأعراف 7:56)، وذم إهلاك الحرث والنسل (البقرة 2:205). وبالمقابل حث النبي ﷺ في البخاري (2320) على الغرس والزرع وجعله صدقة جارية، مما يثبت حرمة الإضرار بالبيئة والمرافق العامة.",
+        "hi": "सूरह अल-आराफ़ (7:56) में आदेश है कि धरती के सुधार के बाद उसमें फ़साद न फैलाओ, और सूरह अल-बक़रा (2:205) में फ़सलों और नस्ल को नष्ट करने की कड़ी निंदा की गई है। इसके विपरीत सहीह बुख़ारी (2320) में पेड़ लगाने और खेती करने को सदक़ा बताया गया है।"
+      },
+      "examples": {
+        "ur": [
+          "دریاؤں، نہروں یا پینے کے پانی کے ذرائع میں زہریلا فضلہ اور کوڑا کرکٹ پھینکنا",
+          "دشمنی یا لاپرواہی میں کسی کی کھڑی فصلوں، باغات یا جنگلات کو آگ لگانا یا نقصان پہنچانا",
+          "گلی محلوں، سایہ دار جگہوں اور عوامی راستوں میں گندگی پھیلانا"
+        ],
+        "en": [
+          "Dumping toxic waste, sewage, or garbage into rivers, canals, and drinking water sources",
+          "Setting fire to or vandalizing farms, orchards, or forests out of malice or negligence",
+          "Littering public roads, shaded resting spots, and shared community areas"
+        ],
+        "ar": [
+          "إلقاء النفايات السامة والقمامة في الأنهار ومصادر مياه الشرب",
+          "إحراق المزارع والغابات أو إتلاف المحاصيل عمداً أو إهمالاً",
+          "إلقاء القاذورات في الطرقات والظلال والمرافق العامة"
+        ],
+        "hi": [
+          "नदियों, नहरों और पेयजल स्रोतों में जहरीला कचरा और गंदगी फेंकना",
+          "दुश्मनी या लापरवाही में फ़सलों, बागों या जंगलों को आग लगाना या नष्ट करना",
+          "सड़कों, छायादार स्थानों और सार्वजनिक स्थलों पर गंदगी फैलाना"
+        ]
+      },
+      "whyProhibited": {
+        "ur": "زمین تمام انسانوں، جانوروں اور آئندہ نسلوں کی مشترکہ امانت ہے؛ اسے برباد کرنا مخلوقِ خدا کو اجتماعی نقصان پہنچانا اور فساد فی الارض ہے۔",
+        "en": "The earth is a shared trust for all living creatures and future generations; harming it inflicts collective injury and violates Quranic stewardship.",
+        "ar": "الأرض أمانة مشتركة للأجيال والمخلوقات، وإفسادها إضرار عام بالناس والحيوان والنبات.",
+        "hi": "धरती सभी जीवों और भावी पीढ़ियों की साझा अमानत है; इसे नुकसान पहुँचाना व्यापक क्षति और फ़साद है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "بڑے پیمانے پر فصلوں، جنگلات یا عوامی آبی ذخائر کو قصداً تباہ یا زہریلا کرنا کبیرہ گناہ و فساد فی الارض ہے (البقرہ 2:205، الاعراف 7:56)، جبکہ معمولی گندگی یا لاپرواہی کا درجہ نقصان کی شدت کے مطابق طے ہوتا ہے۔",
+        "en": "Deliberate destruction of crops, forests, or poisoning water supplies is a major sin and corruption on earth (2:205, 7:56), whereas lesser littering or negligence varies in gravity according to harm caused.",
+        "ar": "إتلاف الزروع والغابات وتسميم المياه عمداً من الكبائر والإفساد في الأرض (البقرة 2:205، الأعراف 7:56)، وتتفاوت درجات الإضرار اليسير بحسب حجم الأذى.",
+        "hi": "जानबूझकर फ़सलों, जंगलों या जल स्रोतों को नष्ट या विषाक्त करना कबीरा गुनाह है (2:205, 7:56), जबकि छोटी लापरवाही का दर्जा क्षति की मात्रा के अनुसार तय होता है।"
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 205,
+          "endAyah": 205,
+          "contextNote": {
+            "ur": "فصلوں اور نسل کو برباد کرنے کی مذمت اور اللہ کی ناپسندیدگی کا بیان۔",
+            "en": "Condemns striving to spread corruption and destroy crops and livestock.",
+            "ar": "ذم السعي في الأرض بالفساد وإهلاك الحرث والنسل.",
+            "hi": "फ़सलों और नस्ल को नष्ट कर फ़साद फैलाने की निंदा।"
+          }
+        },
+        {
+          "surahNumber": 7,
+          "startAyah": 56,
+          "endAyah": 56,
+          "contextNote": {
+            "ur": "زمین میں اصلاح کے بعد فساد پھیلانے کی صریح قرآنی ممانعت۔",
+            "en": "Explicit Quranic command forbidding corruption on the earth.",
+            "ar": "النهي القرآني الصريح عن الإفساد في الأرض.",
+            "hi": "धरती पर सुधार के बाद फ़साद न फैलाने का स्पष्ट क़ुरआनी आदेश।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_2320"],
+      "worldlyConsequences": {
+        "ur": "وبائی بیماریاں، خوراک و صاف پانی کی قلت، موسمیاتی آفات اور قانونی سزا۔",
+        "en": "Waterborne and respiratory diseases, food and water shortages, ecological disasters, and legal penalties.",
+        "ar": "انتشار الأوبئة، ونقص الغذاء والمياه النظيفة، والكوارث البيئية.",
+        "hi": "बीमारियाँ, भोजन व स्वच्छ जल की कमी, पर्यावरणीय आपदाएँ और कानूनी कार्रवाई।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کی تخلیق میں فساد پھیلانے اور مخلوق کو اذیت دینے پر آخرت میں سخت حساب۔",
+        "en": "Accountability before Allah for harming His creation and spreading corruption upon the earth.",
+        "ar": "المساءلة أمام الله عن الإفساد في الأرض وإيذاء خلقه.",
+        "hi": "धरती पर फ़साद फैलाने और सृष्टि को कष्ट पहुँचाने के लिए आख़िरत में जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "پوری بستی، کسان، بچے اور جانور آلودگی اور قحط سے متاثر ہوتے ہیں اور آئندہ نسلوں کا حق ضائع ہوتا ہے۔",
+        "en": "Entire communities, farmers, children, and wildlife suffer from pollution and degraded ecosystems.",
+        "ar": "يتضرر المزارعون والأطفال والحيوانات وتُهدر حقوق الأجيال القادمة.",
+        "hi": "किसान, बच्चे, पशु और भावी पीढ़ियाँ प्रदूषण और संसाधनों की कमी से प्रभावित होती हैं।"
+      },
+      "preventionSteps": {
+        "ur": [
+          "کوڑا کرکٹ مقررہ جگہ پر ڈالیں اور پانی و بجلی کے ذرائع کو آلودگی سے بچائیں",
+          "صدقۂ جاریہ کی نیت سے درخت لگائیں اور ان کی حفاظت کریں (بخاری 2320)",
+          "کارخانوں اور کاروبار میں فضلے کے محفوظ اور قانونی نکاس کا اہتمام کریں"
+        ],
+        "en": [
+          "Dispose of waste responsibly and protect waterways from litter and chemical runoff",
+          "Plant and care for trees with the intention of ongoing charity (Sahih al-Bukhari 2320)",
+          "Ensure lawful, safe waste treatment in workshops, farms, and businesses"
+        ],
+        "ar": [
+          "وضع النفايات في أماكنها المخصصة وحماية مصادر المياه",
+          "غرس الأشجار ورعايتها بنية الصدقة الجارية (البخاري 2320)",
+          "الالتزام بالتخلص الآمن والقانوني من مخلفات المصانع والمزارع"
+        ],
+        "hi": [
+          "कचरा निर्धारित स्थान पर डालें और जल स्रोतों को प्रदूषण से बचाएं",
+          "सदक़ा-ए-जारिया की नीयत से पेड़ लगाएं और उनकी देखभाल करें (बुख़ारी 2320)",
+          "कारखानों व व्यापार में अपशिष्ट का सुरक्षित और वैध निस्तारण सुनिश्चित करें"
+        ]
+      },
+      "repentanceSteps": {
+        "ur": [
+          "ماحول یا دوسروں کی فصلوں کو نقصان پہنچانے پر اللہ سے سچی توبہ کریں",
+          "آلودگی یا گندگی صاف کریں اور نئے درخت لگا کر اصلاح کی عملی کوشش کریں",
+          "جس کی فصل یا باغ کو نقصان پہنچایا ہو اس کا پورا تاوان ادا کریں"
+        ],
+        "en": [
+          "Repent sincerely to Allah for environmental harm or vandalism",
+          "Clean up pollution where possible and plant trees to restore ecological balance",
+          "Compensate owners fully for any damaged crops, orchards, or land"
+        ],
+        "ar": [
+          "التوبة النصوح من الإفساد وإلحاق الأذى بالبيئة",
+          "المساهمة في إزالة الضرر وزراعة الأشجار وإصلاح الأرض",
+          "تعويض أصحاب الزروع والممتلكات المتضررة تعويضاً عادلاً"
+        ],
+        "hi": [
+          "पर्यावरण या फ़सलों को नुकसान पहुँचाने पर अल्लाह से सच्ची तौबा करें",
+          "गंदगी साफ़ करें और नए पेड़ लगाकर सुधार की पहल करें",
+          "जिसकी फ़सल या संपत्ति को हानि पहुँचाई हो उसकी पूरी भरपाई करें"
+        ]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی فرد کی فصل، باغ یا زمین کو نقصان پہنچایا ہو تو مالی تاوان اور معافی لازم ہے، اور عوامی مقام کی خرابی پر اس کی صفائی و بحالی ضروری ہے۔",
+        "en": "Damage to private crops or land requires fair financial compensation and forgiveness; damage to public spaces requires cleanup and restoration.",
+        "ar": "إتلاف زرع الغير يوجب الضمان المالي والاستحلال، وإفساد المرافق العامة يوجب إزالة الضرر وإصلاحه.",
+        "hi": "निजी फ़सल या भूमि की क्षति पर मुआवज़ा व क्षमा आवश्यक है, और सार्वजनिक स्थान की क्षति पर सफाई व सुधार ज़रूरी है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اسلامی تعلیمات میں جنگ کے دوران بھی درخت کاٹنے، کھیتیاں جلانے اور پانی خراب کرنے سے منع کیا گیا ہے، تو امن کے زمانے میں ماحول کی حفاظت بدرجۂ اولیٰ واجب ہے۔",
+        "en": "Classical Islamic ethics even forbid burning crops or cutting fruit trees during armed conflict—underscoring how strictly environmental preservation is mandated in peacetime.",
+        "ar": "نهى الإسلام عن قطع الأشجار وإحراق الزروع حتى في حال الحرب، فالمحافظة على البيئة في السلم أولى وأوجب.",
+        "hi": "इस्लामी शिक्षाओं में युद्ध के समय भी पेड़ काटने और फ़सलें जलाने से मना किया गया है, अतः शांति काल में पर्यावरण रक्षा और भी अनिवार्य है।"
+      },
+      "sourceLinks": [
+        {"title": "Quran 2:205", "url": "https://quran.com/2/205"},
+        {"title": "Quran 7:56", "url": "https://quran.com/7/56"},
+        {"title": "Sahih al-Bukhari 2320", "url": "https://sunnah.com/bukhari:2320"}
+      ],
+      "relatedSinIds": ["cruelty_to_animals", "wastefulness_israf_tabdhir"],
+      "verificationStatus": {
+        "verifiedAgainstQuran": true,
+        "verifiedAgainstHadith": true,
+        "scholarlyClassificationChecked": true,
+        "translationChecked": true,
+        "readyForPublication": true,
+        "classificationDisputed": true
+      }
+    }
+  ]
+}

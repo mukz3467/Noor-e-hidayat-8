@@ -191,13 +191,24 @@ fun HuqooqQuranCitationCard(
             }
             if (activeTranslation.isNotBlank()) {
                 Spacer(modifier = Modifier.height(8.dp))
+                val isUrduTrans = language == AppLanguage.URDU || com.example.ui.theme.containsUrduScript(activeTranslation)
                 Text(
                     text = activeTranslation,
-                    style = MaterialTheme.typography.bodyMedium.copy(
-                        fontSize = (14f * textScale).sp,
-                        lineHeight = (21f * textScale).sp
-                    ),
-                    color = MaterialTheme.colorScheme.onSurface
+                    style = if (isUrduTrans) {
+                        com.example.ui.theme.urduTextStyle(
+                            base = MaterialTheme.typography.bodyMedium,
+                            fontSizeSp = 14f * textScale,
+                            lineHeightMultiplier = 2.12f,
+                            forceRtl = true
+                        )
+                    } else {
+                        MaterialTheme.typography.bodyMedium.copy(
+                            fontSize = (14f * textScale).sp,
+                            lineHeight = (21f * textScale).sp
+                        )
+                    },
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.fillMaxWidth()
                 )
             }
             val contextText = citation.contextExplanation.get(language)
@@ -205,15 +216,40 @@ fun HuqooqQuranCitationCard(
                 Spacer(modifier = Modifier.height(8.dp))
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 Spacer(modifier = Modifier.height(8.dp))
+                val fullContext = "${AppLocalization.get("hq_context_label", language)}: $contextText"
+                val isUrduContext = language == AppLanguage.URDU || com.example.ui.theme.containsUrduScript(fullContext)
                 Text(
-                    text = "${AppLocalization.get("hq_context_label", language)}: $contextText",
-                    style = MaterialTheme.typography.bodySmall.copy(
-                        fontSize = (13f * textScale).sp,
-                        lineHeight = (19f * textScale).sp
-                    ),
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    text = fullContext,
+                    style = if (isUrduContext) {
+                        com.example.ui.theme.urduTextStyle(
+                            base = MaterialTheme.typography.bodySmall,
+                            fontSizeSp = 13f * textScale,
+                            lineHeightMultiplier = 2.05f,
+                            forceRtl = true
+                        )
+                    } else {
+                        MaterialTheme.typography.bodySmall.copy(
+                            fontSize = (13f * textScale).sp,
+                            lineHeight = (19f * textScale).sp
+                        )
+                    },
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.fillMaxWidth()
                 )
             }
+            Spacer(modifier = Modifier.height(8.dp))
+            com.example.ui.components.ClickableSourceLinkCard(
+                title = "Quran.com — ${citation.surahNumber}:${citation.startAyah}" +
+                    if (citation.endAyah > citation.startAyah) "-${citation.endAyah}" else "",
+                subtitle = "",
+                url = com.example.ui.components.resolveQuranComUrl(
+                    citation.surahNumber,
+                    citation.startAyah,
+                    citation.endAyah
+                ),
+                language = language,
+                testTagId = "hq_quran_link_${citation.surahNumber}_${citation.startAyah}"
+            )
         }
     }
 }
@@ -275,13 +311,24 @@ fun HuqooqHadithCitationCard(
             }
             if (translation.isNotBlank()) {
                 Spacer(modifier = Modifier.height(8.dp))
+                val isUrduTrans = language == AppLanguage.URDU || com.example.ui.theme.containsUrduScript(translation)
                 Text(
                     text = translation,
-                    style = MaterialTheme.typography.bodyMedium.copy(
-                        fontSize = (14f * textScale).sp,
-                        lineHeight = (21f * textScale).sp
-                    ),
-                    color = MaterialTheme.colorScheme.onSurface
+                    style = if (isUrduTrans) {
+                        com.example.ui.theme.urduTextStyle(
+                            base = MaterialTheme.typography.bodyMedium,
+                            fontSizeSp = 14f * textScale,
+                            lineHeightMultiplier = 2.12f,
+                            forceRtl = true
+                        )
+                    } else {
+                        MaterialTheme.typography.bodyMedium.copy(
+                            fontSize = (14f * textScale).sp,
+                            lineHeight = (21f * textScale).sp
+                        )
+                    },
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.fillMaxWidth()
                 )
             }
             Spacer(modifier = Modifier.height(8.dp))
@@ -299,6 +346,14 @@ fun HuqooqHadithCitationCard(
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
+            Spacer(modifier = Modifier.height(8.dp))
+            com.example.ui.components.ClickableSourceLinkCard(
+                title = "Sunnah.com — ${hadith.collection} #${hadith.hadithNumber}",
+                subtitle = "",
+                url = com.example.ui.components.resolveSunnahComUrl(hadith.collection, hadith.hadithNumber),
+                language = language,
+                testTagId = "hq_hadith_link_${hadith.id}"
+            )
         }
     }
 }
@@ -321,12 +376,23 @@ fun HuqooqBulletList(
                     color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.padding(end = 8.dp)
                 )
+                val activeLang = com.example.ui.theme.LocalAppSettings.current.language
+                val isUrduLine = activeLang == AppLanguage.URDU || com.example.ui.theme.containsUrduScript(line)
                 Text(
                     text = line,
-                    style = MaterialTheme.typography.bodyMedium.copy(
-                        fontSize = (14f * textScale).sp,
-                        lineHeight = (20f * textScale).sp
-                    ),
+                    style = if (isUrduLine) {
+                        com.example.ui.theme.urduTextStyle(
+                            base = MaterialTheme.typography.bodyMedium,
+                            fontSizeSp = 14f * textScale,
+                            lineHeightMultiplier = 2.08f,
+                            forceRtl = false
+                        )
+                    } else {
+                        MaterialTheme.typography.bodyMedium.copy(
+                            fontSize = (14f * textScale).sp,
+                            lineHeight = (20f * textScale).sp
+                        )
+                    },
                     color = MaterialTheme.colorScheme.onSurface
                 )
             }

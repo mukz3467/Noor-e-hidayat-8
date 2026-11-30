@@ -127,7 +127,7 @@ dependencies {
   implementation(libs.okhttp)
   implementation(libs.play.services.location)
   // implementation(libs.retrofit)
-  implementation(libs.maplibre.android)
+  // implementation(libs.maplibre.android)
   implementation(libs.androidx.media3.exoplayer)
   implementation(libs.androidx.media3.exoplayer.hls)
   implementation(libs.androidx.media3.ui)

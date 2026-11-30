@@ -123,7 +123,8 @@ data class IslamicReference(
     val gradeOrNoteEn: String = "",
     val gradeOrNoteUr: String = "",
     val gradeOrNoteAr: String = "",
-    val gradeOrNoteHi: String = ""
+    val gradeOrNoteHi: String = "",
+    val url: String = ""
 ) {
     fun noteFor(language: AppLanguage): String = when (language) {
         AppLanguage.URDU -> gradeOrNoteUr

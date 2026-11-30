@@ -695,7 +695,11 @@ fun ZakatScreen(
                 ZakatNumberField(AppLocalization.get("zakat_biz_other", language), otherLiquidBusiness, { otherLiquidBusiness = it }, selectedCurrency.code, testTag = "biz_other_input")
                 Text(
                     text = AppLocalization.get("zakat_biz_exclusion_note", language),
-                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                    style = if (language == AppLanguage.URDU) {
+                        MaterialTheme.typography.bodySmall
+                    } else {
+                        MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp)
+                    },
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }

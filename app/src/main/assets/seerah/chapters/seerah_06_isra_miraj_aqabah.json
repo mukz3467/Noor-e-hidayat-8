@@ -1,0 +1,560 @@
+{
+  "articleId": "seerah_06_isra_miraj_aqabah",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter relies directly on Tier 1 sources: Surah Al-Isra (17:1), Surah An-Najm (53:13–18), Sahih al-Bukhari (Hadiths 3886, 3887, 3892, 3893), and Sahih Muslim (Hadiths 162a, 172a), complemented by Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum for the Pledges of Aqabah and Mus'ab ibn Umayr's (RA) mission in Yathrib.",
+    "ur": "اس باب کی بنیاد درجہ اول کے قطعی مآخذ—سورۃ الاسراء (17:1)، سورۃ النجم (53:13-18)، صحیح بخاری (3886، 3887، 3892، 3893) اور صحیح مسلم (162a، 172a)—پر ہے، جبکہ بیعتِ عقبہ اولیٰ و ثانیہ اور حضرت مصعب بن عمیرؓ کی دعوتِ مدینہ کی تفصیلات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے لی گئی ہیں۔",
+    "ar": "يستند هذا الفصل إلى نصوص المستوى الأول القطعية: سورة الإسراء (17: 1) وسورة النجم (53: 13–18) وصحيح البخاري (3886، 3887، 3892، 3893) وصحيح مسلم (162a، 172a)، مع استكمال تفاصيل بيعتَي العقبة وسفارة مصعب بن عمير من سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "यह अध्याय स्तर-1 के प्रामाणिक स्रोतों—सूरह अल-इसरा (17:1), सूरह अन-नज्म (53:13–18), सहीह अल-बुखारी (3886, 3887, 3892, 3893) और सहीह मुस्लिम (162a, 172a)—पर आधारित है, जबकि बैअत-ए-अक़बा और मुसअब बिन उमैर (रज़ि.) के यसरिब मिशन के विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: After the Year of Sorrow—Divine Consolation and a New Horizon",
+        "ur": "تاریخی پس منظر: عام الحزن اور طائف کے بعد آسمانی تسلی اور نئے افق کا طلوع",
+        "ar": "الخلفية التاريخية: ما بعد عام الحزن—التكريم السماوي وفتح أفق يثرب",
+        "hi": "ऐतिहासिक पृष्ठभूमि: शोक वर्ष के बाद दिव्य सम्मान और नया क्षितिज"
+      },
+      "paragraphs": {
+        "en": [
+          "At the close of the tenth year of Prophethood, earthly prospects for Islam in Makkah appeared completely sealed. Abu Talib and Khadijah (RA) were gone, Ta'if had driven the Prophet ﷺ out in blood, and most visiting Arabian tribes at the annual pilgrimage turned away under the constant interference of Abu Lahab and Quraysh chiefs. Precisely at this moment of extreme human isolation, Allah honored His Messenger ﷺ with two transformative breakthroughs: first, the supreme heavenly honor of Al-Isra wal-Mi'raj (the Night Journey and Ascension), and second, the historic awakening of the Aws and Khazraj tribes of Yathrib at the valley pass of Aqabah.",
+          "Meanwhile, Yathrib itself was uniquely prepared by providence for the message. Its two major Arab tribes—Aws and Khazraj—had just exhausted themselves in the bloody Battle of Bu'ath, leaving their elders yearning for an honest, unifying leader outside tribal factions. Moreover, living alongside Jewish tribes in Yathrib had made them familiar with monotheism, scripture, and the expectation of a coming final prophet."
+        ],
+        "ur": [
+          "نبوت کے دسویں سال کے اختتام پر مکہ میں دعوتِ اسلام کے ظاہری اسباب تقریباً مسدود نظر آتے تھے۔ ابو طالب اور حضرت خدیجہؓ رخصت ہو چکے تھے، طائف نے پتھروں سے لہولہان کر دیا تھا اور حج کے موسم میں آنے والے اکثر عرب قبائل ابو لہب اور قریش کے پروپیگنڈے کے زیرِ اثر تھے۔ عین اسی تنہائی اور آزمائش کے عالم میں اللہ تعالیٰ نے اپنے حبیب ﷺ کو دو عظیم الشان انعامات سے نوازا: اول، اسراء و معراج کا بے مثال آسمانی اعزاز، اور دوم، منیٰ کی گھاٹی عقبہ میں اہلِ یثرب (اوس و خزرج) کی تاریخی نصرت و بیعت۔",
+          "دوسری طرف یثرب (مدینہ) کی زمین مشیتِ الٰہی سے پہلے ہی قبولِ حق کے لیے تیار ہو چکی تھی۔ وہاں کے دو بڑے عرب قبائل اوس اور خزرج حال ہی میں 'جنگِ بعاث' کی تباہ کن خانہ جنگی سے تھک چکے تھے اور ایک غیر جانبدار، امین اور متحد کرنے والی قیادت کے متلاشی تھے؛ نیز وہاں کے یہودی قبائل کے ساتھ رہنے کے باعث وہ توحید، آسمانی کتاب اور آخری نبی کی آمد کی بشارتوں سے پہلے ہی مانوس تھے۔"
+        ],
+        "ar": [
+          "في ختام السنة العاشرة للبعثة بدت الأبواب الأرضية في مكة والطائف شبه مغلقة بعد رحيل أبي طالب وخديجة وصدود القبائل في مواسم الحج. وفي ذروة هذا الضيق أكرم الله نبيه ﷺ بفتحين عظيمين: التكريم السماوي الأعظم بالإسراء والمعراج، ثم استجابة أهل يثرب (الأوس والخزرج) في بيعتَي العقبة.",
+          "وكانت يثرب مهيأةً بتدبير إلهي لتلقي الرسالة؛ فقد أنهكت حرب بُعاث قبيلتَي الأوس والخزرج فأصبحتا تتوقان إلى قائد حكيم يجمع كلمتهما، كما أن مجاورتهم لليهود جعلتهم على دراية بالتوحيد والنبوة وبشارة النبي الخاتم."
+        ],
+        "hi": [
+          "नुबुव्वत के दसवें वर्ष के अंत में मक्का और ताइफ़ में सांसारिक द्वार लगभग बंद प्रतीत हो रहे थे। ठीक इसी चरम एकाकीपन के समय अल्लाह ने अपने रसूल ﷺ को दो महान उपहार दिए: प्रथम, अल-इसरा वल-मेअराज (रात्रि-यात्रा एवं आकाश-आरोहण) का अद्वितीय दिव्य सम्मान, और द्वितीय, अक़बा की घाटी में यसरिब (मदीना) के औस और ख़ज़रज क़बीलों की ऐतिहासिक निष्ठा।",
+          "यसरिब स्वयं भी ईश्वरीय विधान से इस संदेश के लिए तैयार था—बुआस के रक्तपातपूर्ण युद्ध से थके औस और ख़ज़रज को एक निष्पक्ष, एकजुट करने वाले नेतृत्व की तलाश थी, और यहूदी क़बीलों के पड़ोस के कारण वे एकेश्वरवाद तथा अंतिम पैग़ंबर के आगमन की अपेक्षा से पहले से परिचित थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapters on Al-Isra wal-Mi'raj and presenting Islam to tribes during pilgrimage seasons",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Prelude to the Night Journey and Outreach at the Pilgrimage Seasons",
+        "ur": "معراج کی تمہید اور حج کے مواسم میں عرب قبائل کو دعوت",
+        "ar": "تمهيد الإسراء وعرض الدعوة على القبائل في مواسم الحج",
+        "hi": "इसरा की भूमिका और हज के अवसर पर क़बीलों को संदेश"
+      },
+      "paragraphs": {
+        "en": [
+          "Even before Al-Isra wal-Mi'raj and the Aqabah pledges, the Prophet ﷺ tirelessly visited the seasonal markets and encampments of visiting Arab tribes—Banu Amir, Banu Shayban, Kindah, Kalb, and Hanifah—asking not for wealth or kingship, but simply for protection so he could convey Allah's word freely. Though Abu Lahab trailed behind him mocking him and most tribes refused out of fear of Quraysh, this persistent outreach planted the seed that soon blossomed when six pilgrims from Khazraj stopped to listen near Aqabah."
+        ],
+        "ur": [
+          "اسراء و معراج اور بیعتِ عقبہ کے اردگرد کے برسوں میں حضور ﷺ ہر حج کے موسم میں عرب کے مختلف قبائل—بنو عامر، بنو شیبان، کندہ، کلب اور بنو حنیفہ—کے خیموں میں جا کر دعوتِ اسلام پیش فرماتے اور محض اتنی پناہ طلب فرماتے کہ اللہ کا پیغام آزادی سے پہنچا سکیں۔ اگرچہ ابو لہب پیچھے پیچھے جھوٹا پروپیگنڈا کرتا اور اکثر قبائل قریش کے خوف سے انکار کر دیتے، مگر اسی مسلسل محنت کا پھل اس وقت نکلا جب عقبہ کے مقام پر خزرج کے چھ حاجی آپ کی بات سن کر ایمان لے آئے۔"
+        ],
+        "ar": [
+          "واصل النبي ﷺ في مواسم الحج عرض نفسه ودعوته على قبائل العرب كبني عامر وبني شيبان وكندة وكلب، يطلب الإيواء ليبلّغ كلام ربه، غير أن أبا لهب كان يتبعه للتشويش فتصد القبائل خوفاً من قريش، حتى أثمر هذا الدأب بلقاء ستة من شباب الخزرج عند العقبة."
+        ],
+        "hi": [
+          "इसरा-मेअराज और अक़बा के दौर में नबी ﷺ हर हज के अवसर पर विभिन्न अरब क़बीलों के शिविरों में जाकर इस्लाम का संदेश देते और केवल इतनी सुरक्षा माँगते कि अल्लाह की वाणी स्वतंत्र रूप से पहुँचा सकें। यद्यपि अबू लहब पीछे लगकर बाधा डालता था, किंतु यही निरंतर प्रयास तब सफल हुआ जब अक़बा के पास ख़ज़रज के छह तीर्थयात्रियों ने ध्यानपूर्वक संदेश सुना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Abdul-Malik ibn Hisham",
+          "referenceDetail": "The Prophet ﷺ presenting Islam to tribes at Mina and the first meeting with six men of Khazraj",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Detailed Chronological Account: Al-Isra to Jerusalem, Al-Mi'raj Through the Seven Heavens, and the Two Pledges of Aqabah",
+        "ur": "مفصل تاریخی ترتیب: مسجدِ اقصیٰ کا سفر، سات آسمانوں کی معراج، پانچ نمازوں کا تحفہ اور بیعتِ عقبہ اولیٰ و ثانیہ",
+        "ar": "السرد الزمني المفصل: الإسراء إلى المسجد الأقصى، والمعراج إلى السماوات السبع، وبيعتا العقبة",
+        "hi": "विस्तृत कालानुक्रमिक विवरण: मस्जिद अल-अक़्सा की यात्रा, सात आसमानों का आरोहण और अक़बा की दोनों संधियाँ"
+      },
+      "paragraphs": {
+        "en": [
+          "On a miraculous night roughly a year before the Hijrah, Angel Jibril (AS) came to the Prophet ﷺ in Makkah, washed his heart with Zamzam water, filled it with faith and wisdom, and brought Al-Buraq—a swift heavenly steed whose stride reached the edge of sight. In a single portion of the night (Al-Isra), Muhammad ﷺ traveled from Masjid al-Haram in Makkah to Masjid al-Aqsa in Jerusalem (Bayt al-Maqdis), where he tethered Al-Buraq to the ring used by earlier prophets and led all the previous prophets of Allah in congregational prayer—signifying the unity and culmination of divine revelation.",
+          "From Jerusalem began Al-Mi'raj (the Ascension) through the seven heavens accompanied by Jibril (AS). At each heaven the gate opened upon hearing Muhammad's ﷺ name, and he met and exchanged warm greetings with his brother prophets: Adam (AS) in the first heaven, Isa and Yahya (AS) in the second, Yusuf (AS) in the third, Idris (AS) in the fourth, Harun (AS) in the fifth, Musa (AS) in the sixth, and Ibrahim (AS) reclining against Al-Bayt al-Ma'mur (the heavenly house visited daily by seventy thousand angels) in the seventh. Beyond lay Sidrat al-Muntaha (the Lote Tree of the Utmost Boundary). There, Allah spoke directly to His Messenger ﷺ and gifted the Ummah the supreme obligation of Prayer—initially fifty prayers, then mercifully reduced through Musa's (AS) counsel and the Prophet's ﷺ repeated humble requests to five daily prayers carrying the full reward of fifty (Sahih al-Bukhari 349, 3887)—along with the closing verses of Surah Al-Baqarah (2:285–286) and the promise of forgiveness for major sins for anyone who dies free of Shirk (Sahih Muslim 173).",
+          "Returning to Makkah before dawn, the Prophet ﷺ informed Quraysh of his journey. Scoffers mocked him and rushed to Abu Bakr (RA) hoping to shake his faith; Abu Bakr calmly replied: 'If he truly said it, then he has spoken the truth—I believe him in what is even greater than that, news coming from heaven morning and evening!' From that day Abu Bakr earned the immortal title As-Siddiq (The Truthful Affirmant). When Quraysh demanded proof of Jerusalem, Allah raised the visual image of Bayt al-Maqdis before the Prophet's ﷺ eyes so he described its gates and columns accurately, and confirmed the arrival of a Makkan caravan he had seen along the road (Sahih al-Bukhari 3886).",
+          "Shortly afterward came the historic breakthrough at Aqabah in Mina. Following the conversion of six men of Khazraj in the 11th year, twelve men from Yathrib returned in the 12th year of Prophethood (621 CE) to swear the First Pledge of Aqabah (Bay'at an-Nisa): worshipping Allah alone, avoiding theft, adultery, infanticide, slander, and obeying the Prophet ﷺ in all good (Sahih al-Bukhari 3892). The Prophet ﷺ sent the refined, articulate young companion Mus'ab ibn Umayr (RA) back with them as Islam's first ambassador-teacher; through Mus'ab's gentleness and Quranic recitation, key tribal leaders Sa'd ibn Mu'adh and Usayd ibn Hudayr embraced Islam, transforming Yathrib within one year so that nearly every household entered the faith. In Dhu al-Hijjah of the 13th year (June 622 CE), seventy-three men and two courageous women (Nusaybah bint Ka'b and Asma' bint Amr RA) met the Prophet ﷺ secretly at night at Aqabah—witnessed by his uncle al-Abbas—and swore the Second (Greater) Pledge of Aqabah: pledging full political protection, brotherhood, and defense of the Prophet ﷺ as they protected their own families, and appointing twelve tribal representatives (Nuqaba'). The road to Madinah was officially open."
+        ],
+        "ur": [
+          "ہجرت سے تقریباً ایک سال قبل ایک معجزانہ شب میں حضرت جبرائیل علیہ السلام مکہ میں آپ ﷺ کے پاس تشریف لائے، زمزم کے پانی سے قلبِ اطہر کو دھو کر ایمان و حکمت سے معمور فرمایا اور جنتی سواری 'براق' پیش کی جس کا ایک قدم حدِ نگاہ پر پڑتا تھا۔ رات کے ایک حصے میں (اسراء) آپ ﷺ مسجدِ حرام سے بیت المقدس (مسجدِ اقصیٰ) تشریف لے گئے، جہاں آپ نے تمام انبیائے کرام علیہم السلام کی امامت فرمائی—جو تمام آسمانی پیغامات کی وحدت اور رسالتِ محمدی ﷺ کی ختمیت کی علامت تھی۔",
+          "بیت المقدس سے جبرائیل علیہ السلام کے ہمراہ سات آسمانوں کی معراج کا آغاز ہوا۔ ہر آسمان کے دروازے آپ کے نام پر کھلتے گئے اور آپ نے انبیائے کرام سے ملاقات فرمائی: پہلے آسمان پر حضرت آدم، دوسرے پر حضرت عیسیٰ و یحییٰ، تیسرے پر حضرت یوسف، چوتھے پر حضرت ادریس، پانچویں پر حضرت ہارون، چھٹے پر حضرت موسیٰ اور ساتویں آسمان پر بیت المعمور سے ٹیک لگائے حضرت ابراہیم علیہم السلام سے ملاقات ہوئی۔ پھر سدرۃ المنتہیٰ پر اللہ تعالیٰ سے براہِ راست ہمکلامی کا شرف ملا اور امت کے لیے پانچ وقت کی نماز کا عظیم تحفہ عطا ہوا—ابتدا میں پچاس نمازیں فرض ہوئیں، پھر حضرت موسیٰ علیہ السلام کے مشورے اور آپ ﷺ کی عاجزانہ درخواستوں سے تخفیف ہو کر عمل میں پانچ اور اجر میں پچاس قرار پائیں (صحیح بخاری 349، 3887)—نیز سورۃ البقرۃ کی آخری آیات اور شرک سے بچنے والوں کے لیے مغفرت کی بشارت عطا ہوئی (صحیح مسلم 173)۔",
+          "صبح سے قبل مکہ واپسی پر جب آپ ﷺ نے یہ واقعہ بیان فرمایا تو مشرکین نے تمسخر اڑایا اور حضرت ابو بکرؓ کے پاس دوڑے، مگر انہوں نے بے مثال یقین سے فرمایا: 'اگر آپ ﷺ نے واقعی یہ فرمایا ہے تو یقیناً سچ فرمایا ہے، میں تو اس سے بڑی خبر یعنی آسمان سے صبح و شام وحی آنے کی تصدیق کرتا ہوں!' اسی دن سے آپ 'صدیق' کہلائے۔ قریش کے مطالبے پر اللہ تعالیٰ نے بیت المقدس کو آپ کی نگاہوں کے سامنے روشن کر دیا اور آپ نے اس کے دروازوں اور ستونوں کا بالکل درست نقشہ بیان فرمایا (صحیح بخاری 3886)۔",
+          "اسی کے ساتھ منیٰ کی گھاٹی عقبہ میں تاریخ ساز انقلاب برپا ہوا۔ گیارہویں نبوی میں خزرج کے چھ افراد کے ایمان لانے کے بعد بارہویں نبوی (621ء) میں یثرب کے بارہ نمائندوں نے 'بیعتِ عقبہ اولیٰ' کی: شرک، چوری، زنا، اولاد کے قتل اور بہتان سے اجتناب اور نیکی میں اطاعتِ رسول (صحیح بخاری 3892)۔ حضور ﷺ نے نوجوان صحابی حضرت مصعب بن عمیرؓ کو معلمِ قرآن بنا کر یثرب بھیجا، جن کے حسنِ اخلاق سے سردارانِ اوس سعد بن معاذ اور اسید بن حضیرؓ اسلام لے آئے اور ایک سال میں مدینہ کے تقریباً ہر گھر میں اسلام پہنچ گیا۔ تیرہویں نبوی کے ذوالحجہ (جون 622ء) میں تہتر مرد اور دو جری خواتین (نسیبہ بنت کعب اور اسماء بنت عمروؓ) نے رات کی خاموشی میں حضرت عباس کی موجودگی میں 'بیعتِ عقبہ ثانیہ' کی، جس میں آپ ﷺ کی مکمل حفاظت و نصرت کا عہد کیا گیا اور بارہ نقباء مقرر ہوئے۔ یوں ہجرتِ مدینہ کا دروازہ کھل گیا۔"
+        ],
+        "ar": [
+          "في ليلة مباركة قبيل الهجرة بنحو عام، جاء جبريل عليه السلام النبي ﷺ فغسل قلبه بماء زمزم وملأه إيماناً وحكمة، وأتاه بالبراق فسار به في جزء من الليل من المسجد الحرام إلى المسجد الأقصى (الإسراء)، حيث أمّ النبي ﷺ جميع الأنبياء والمرسلين في دلالة خالدة على وحدة الرسالات وختم النبوة.",
+          "ومن القدس عُرج به إلى السماوات السبع (المعراج)، فالتقى بآدم في الأولى، وعيسى ويحيى في الثانية، ويوسف في الثالثة، وإدريس في الرابعة، وهارون في الخامسة، وموسى في السادسة، وإبراهيم عليه السلام مسنداً ظهره إلى البيت المعمور في السابعة. ثم ارتقى إلى سدرة المنتهى حيث فُرضت الصلوات الخمس بأجر خمسين بعد مراجعة موسى عليه السلام (صحيح البخاري 349 و3887)، وأُعطي خواتيم سورة البقرة ومغفرة المقحمات لمن لا يشرك بالله (صحيح مسلم 173).",
+          "وحين أخبر قريشاً صباحاً كذّبوه، فصدّقه أبو بكر فوراً واستحق لقب «الصديق»، وجلّى الله لرسوله بيت المقدس فوصف أبوابه وصفاً دقيقاً وأخبرهم بقافلة قادمة (صحيح البخاري 3886).",
+          "وعقب إسلام ستة من الخزرج في السنة الحادية عشرة، بايع اثنا عشر رجلاً من يثرب في «بيعة العقبة الأولى» (621م) على التوحيد ومكارم الأخلاق (صحيح البخاري 3892). فأرسل معهم النبي ﷺ أول سفير ومعلّم في الإسلام مصعب بن عمير، فأسلم على يديه سعد بن معاذ وأسيد بن حضير وعامة أهل يثرب. وفي ذي الحجة من السنة الثالثة عشرة (يونيو 622م) بايع ثلاثة وسبعون رجلاً وامرأتان (نسيبة بنت كعب وأسماء بنت عمرو) في «بيعة العقبة الثانية» على النصرة والحماية الكاملة، واختار النبي ﷺ منهم اثني عشر نقيباً تمهيداً للهجرة."
+        ],
+        "hi": [
+          "हिजरत से लगभग एक वर्ष पूर्व एक चमत्कारी रात्रि में फ़रिश्ता जिब्रील (अलै.) नबी ﷺ के पास आए, उनके हृदय को ज़मज़म से धोकर ईमान व प्रज्ञा से परिपूर्ण किया और 'बुर्राक़' सवारी पर उन्हें मक्का की मस्जिद अल-हरम से यरुशलम की मस्जिद अल-अक़्सा (अल-इसरा) ले गए, जहाँ उन्होंने सभी पूर्व पैग़ंबरों की इमामत में नमाज़ पढ़ाई।",
+          "यरुशलम से सात आसमानों का आरोहण (अल-मेअराज) प्रारंभ हुआ जहाँ उनकी भेंट क्रमशः आदम, ईसा व यह्या, यूसुफ़, इदरीस, हारून, मूसा और सातवें आसमान में बैत अल-मअमूर के पास इब्राहीम (अलै.) से हुई। सिदरतुल-मुंतहा के पार अल्लाह ने अपनी उम्मत के लिए पाँच वक्त की नमाज़ (पचास नमाज़ों के पुण्य सहित), सूरह अल-बक़रा की अंतिम आयतें और शिर्क से बचने वालों की क्षमा का उपहार दिया (सहीह अल-बुखारी 349, 3887; सहीह मुस्लिम 173)।",
+          "प्रातः मक्का लौटने पर विरोधियों ने उपहास किया, किंतु अबू बक्र (रज़ि.) ने तुरंत विश्वास व्यक्त कर 'अस-सिद्दीक़' की उपाधि प्राप्त की, और अल्लाह ने नबी ﷺ के समक्ष यरुशलम का दृश्य प्रत्यक्ष कर दिया जिससे आपने उसके द्वारों का सटीक वर्णन किया (सहीह अल-बुखारी 3886)।",
+          "इसके पश्चात मीना की अक़बा घाटी में ऐतिहासिक परिवर्तन हुआ: बारहवें वर्ष (621 ई.) में यसरिब के बारह लोगों ने 'प्रथम अक़बा संधि' (सहीह अल-बुखारी 3892) की। नबी ﷺ ने युवा मुसअब बिन उमैर (रज़ि.) को शिक्षक बनाकर भेजा, जिनके सौम्य आचरण से सअद बिन मुआज़ और उसैद बिन हुज़ैर सहित लगभग पूरा यसरिब इस्लाम में आ गया। तेरहवें वर्ष (जून 622 ई.) में तिहत्तर पुरुषों और दो साहसी महिलाओं (नुसैबा बिन्त कअब व असमा बिन्त अम्र रज़ि.) ने रात्रि में 'द्वितीय अक़बा संधि' कर पूर्ण सुरक्षा और भ्रातृत्व की शपथ ली तथा बारह प्रतिनिधि (नुक़बा) नियुक्त हुए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 63, Hadith 3887 (Full narration of Al-Mi'raj & Five Prayers) & Hadith 3886 (Description of Jerusalem)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3887"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 63, Hadith 3892 — Ubadah ibn as-Samit (RA) narrating the exact terms of the First Pledge of Aqabah",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3892"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Figures: Abu Bakr as-Siddiq, Mus'ab ibn Umayr, Sa'd ibn Mu'adh, Ubadah ibn as-Samit, and Nusaybah bint Ka'b (RA)",
+        "ur": "اہم شخصیات: حضرت ابو بکر صدیقؓ، مصعب بن عمیرؓ، سعد بن معاذؓ، عبادہ بن صامتؓ اور نسیبہ بنت کعبؓ",
+        "ar": "الشخصيات المحورية: أبو بكر الصديق، ومصعب بن عمير، وسعد بن معاذ، وعبادة بن الصامت، ونسيبة بنت كعب",
+        "hi": "प्रमुख व्यक्तित्व: अबू बक्र सिद्दीक़, मुसअब बिन उमैर, सअद बिन मुआज़, उबादा बिन सामित और नुसैबा बिन्त कअब (रज़ि.)"
+      },
+      "paragraphs": {
+        "en": [
+          "Two unforgettable profiles stand out alongside the Prophet ﷺ in this turning point. First, Mus'ab ibn Umayr (RA)—once the wealthiest, most elegantly dressed youth of Makkah who sacrificed every comfort for Islam—proved that calm wisdom, good manners, and pure Quranic recitation win hearts faster than swords, converting Yathrib's greatest leaders Sa'd ibn Mu'adh and Usayd ibn Hudayr in a single afternoon. Second, the presence of two women—Nusaybah bint Ka'b (Umm Umarah) and Asma' bint Amr (RA)—among the seventy-five pledgers at the Second Pledge of Aqabah establishes women's direct civic and spiritual agency at the very founding covenant of the Madinan society."
+        ],
+        "ur": [
+          "اس تاریخی موڑ پر دو نہایت روشن کردار نمایاں ہیں۔ اول، حضرت مصعب بن عمیرؓ—جو کبھی مکہ کے سب سے خوش پوش اور نازونعم میں پلے ہوئے نوجوان تھے—نے ثابت کیا کہ نرم گفتاری، اعلیٰ اخلاق اور قرآن کی تلاوت تلوار کے بغیر ایک پورے شہر کے دل فتح کر سکتی ہے؛ چنانچہ ان کے ہاتھ پر سعد بن معاذ اور اسید بن حضیرؓ جیسے بڑے سردار ایک ہی مجلس میں مسلمان ہو گئے۔ دوم، بیعتِ عقبہ ثانیہ کے پچہتر شرکاء میں دو معزز خواتین—حضرت نسیبہ بنت کعب (امِ عمارہ) اور حضرت اسماء بنت عمروؓ—کی شرکت اس بات کی شہادت ہے کہ اسلامی ریاست کی تاسیسی بیعت میں خواتین براہِ راست شریک تھیں۔"
+        ],
+        "ar": [
+          "يبرز في هذا المنعطف شخصيتان ملهمتان: مصعب بن عمير الذي ترك ترف مكة ليغدو أول سفير يفتح يثرب بالقرآن والحكمة حتى أسلم سعد بن معاذ وأسيد بن حضير، وكذلك مشاركة المرأتين الجليلتين نسيبة بنت كعب وأسماء بنت عمرو رضي الله عنهما في بيعة العقبة الثانية، تأكيداً لحضور المرأة في تأسيس المجتمع المسلم الأول."
+        ],
+        "hi": [
+          "इस निर्णायक मोड़ पर दो प्रेरक व्यक्तित्व उभरते हैं: प्रथम, मुसअब बिन उमैर (रज़ि.), जिन्होंने मक्का की समस्त विलासिता त्यागकर केवल विनम्रता और क़ुरआन पाठ से पूरे यसरिब का हृदय जीत लिया; और द्वितीय, द्वितीय अक़बा संधि में नुसैबा बिन्त कअब और असमा बिन्त अम्र (रज़ि.) की सहभागिता, जो मदीना समाज की स्थापना में महिलाओं की प्रत्यक्ष भूमिका को सिद्ध करती है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Abdul-Malik ibn Hisham",
+          "referenceDetail": "Mus'ab ibn Umayr's mission in Yathrib and the full list of seventy-five pledgers at Second Aqabah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Sacred Geography: Masjid al-Haram, Masjid al-Aqsa, and the Valley of Aqabah in Mina",
+        "ur": "مقامات اور مقدس جغرافیہ: مسجدِ حرام، مسجدِ اقصیٰ اور منیٰ کی وادیِ عقبہ",
+        "ar": "الأماكن والجغرافيا المقدسة: المسجد الحرام، والمسجد الأقصى، وشِعب العقبة بمنى",
+        "hi": "स्थान और पवित्र भूगोल: मस्जिद अल-हरम, मस्जिद अल-अक़्सा और मीना की अक़बा घाटी"
+      },
+      "paragraphs": {
+        "en": [
+          "Al-Isra linked forever the two great sanctuaries of monotheism—Masjid al-Haram in Makkah and Masjid al-Aqsa in Jerusalem, separated by roughly 1,200 kilometers of caravan road that normally took a full month each way. By binding both sanctuaries in Surah Al-Isra (17:1) and making Jerusalem the Prophet's ﷺ first Qiblah during his Makkan and early Madinan prayers, Islam forged an unbreakable spiritual tie across the sacred heritage of Ibrahim, Dawud, Sulayman, and Isa (AS). Meanwhile, the narrow mountain pass of Aqabah on the Makkah side of Mina provided natural nighttime concealment during the crowded Hajj season so the seventy-five Yathrib delegates could swear their historic covenant undetected by Quraysh."
+        ],
+        "ur": [
+          "معجزۂ اسراء نے توحید کے دو عظیم مراکز—مسجدِ حرام (مکہ) اور مسجدِ اقصیٰ (بیت المقدس)—کو ہمیشہ کے لیے ایک لازوال روحانی رشتے میں جوڑ دیا، جن کے درمیان عام قافلوں کے لیے ایک ماہ کی مسافت تھی۔ سورۃ الاسراء (17:1) میں دونوں مساجد کے ذکر اور مسجدِ اقصیٰ کے قبلۂ اول ہونے نے تمام انبیائے کرام کے ورثے کی وحدت کو واضح کر دیا۔ دوسری طرف منیٰ کے مکہ کی جانب واقع تنگ گھاٹی 'عقبہ' نے حج کی بھیڑ میں رات کی تاریکی میں یثرب کے پچہتر وفود کو قریش کی نظروں سے بچ کر بیعت کرنے کا محفوظ ماحول فراہم کیا۔"
+        ],
+        "ar": [
+          "ربط الإسراء إلى الأبد بين الحرمين الشريفين المسجد الحرام والمسجد الأقصى اللذين تفصل بينهما مسيرة شهر للقوافل، فوثّق الصلة الروحية بين ميراث الأنبياء جميعاً. أما شِعب العقبة في أطراف منى فقد وفّر سِتراً طبيعياً في ليالي الحج لإبرام بيعتَي العقبة بعيداً عن عيون قريش."
+        ],
+        "hi": [
+          "अल-इसरा ने एकेश्वरवाद के दो महान पवित्र स्थलों—मक्का की मस्जिद अल-हरम और यरुशलम की मस्जिद अल-अक़्सा (जिनके बीच क़ाफ़िले को एक माह लगता था)—को सदैव के लिए आध्यात्मिक सूत्र में बाँध दिया। वहीं मीना के छोर पर स्थित अक़बा की संकरी घाटी ने हज के समय रात्रि में यसरिब के प्रतिनिधियों को गोपनीय रूप से संधि करने का सुरक्षित स्थान प्रदान किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Al-Isra",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Al-Isra (17:1)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/17/1"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah Al-Isra (17:1) and Surah An-Najm (53:13–18)",
+        "ur": "قرآنی دلائل: سورۃ الاسراء (17:1) اور سورۃ النجم (53:13-18)",
+        "ar": "الأدلة القرآنية: سورة الإسراء (17: 1) وسورة النجم (53: 13–18)",
+        "hi": "क़ुरआनी प्रमाण: सूरह अल-इसरा (17:1) और सूरह अन-नज्म (53:13–18)"
+      },
+      "paragraphs": {
+        "en": [
+          "Two unmistakable Quranic passages document the Night Journey and Ascension. Surah Al-Isra (17:1) opens with majestic glorification: 'Exalted is He who took His Servant by night from Al-Masjid al-Haram to Al-Masjid al-Aqsa, whose surroundings We have blessed, to show him of Our signs.' Notice the word 'Bi-abdihi' (His Servant), which classical exegetes emphasize refers to both soul and body together. Complementing it, Surah An-Najm (53:13–18) describes the Prophet's ﷺ vision of Jibril in his true angelic form near Sidrat al-Muntaha: 'The sight [of the Prophet] did not swerve, nor did it transgress. He certainly saw of the greatest signs of his Lord.'"
+        ],
+        "ur": [
+          "قرآنِ مجید کے دو نہایت صریح مقامات معجزۂ اسراء اور معراج کو ثابت کرتے ہیں۔ سورۃ الاسراء (17:1) کا آغاز تسبیح و تعظیم سے ہوتا ہے: 'پاک ہے وہ ذات جو اپنے بندے کو رات کے ایک حصے میں مسجدِ حرام سے مسجدِ اقصیٰ تک لے گئی جس کے ماحول کو ہم نے بابرکت بنایا، تاکہ ہم اسے اپنی کچھ نشانیاں دکھائیں۔' مفسرین کے مطابق لفظ 'بِعبدہ' (اپنے بندے کو) روح اور جسم دونوں پر دلالت کرتا ہے۔ اسی طرح سورۃ النجم (53:13-18) میں سدرۃ المنتہیٰ کے پاس عظیم نشانیوں کے مشاہدے اور نگاہِ نبوت کے ثابت قدم رہنے کا ذکر ہے۔"
+        ],
+        "ar": [
+          "يوثّق القرآن الكريم معجزة الإسراء والمعراج في موضعين صريحين: مطلع سورة الإسراء (17: 1) بقوله ﴿سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى﴾—حيث يدل لفظ «بعبده» عند جمهور العلماء على الروح والجسد معاً—وسورة النجم (53: 13–18) في ذكر سدرة المنتهى ورؤيته ﷺ من آيات ربه الكبرى."
+        ],
+        "hi": [
+          "क़ुरआन मजीद के दो स्पष्ट प्रसंग इसरा और मेअराज को प्रमाणित करते हैं। सूरह अल-इसरा (17:1) में अल्लाह की महिमा के साथ मस्जिद अल-हरम से मस्जिद अल-अक़्सा की रात्रि-यात्रा का वर्णन है, जहाँ 'बि-अब्दिही' (अपने बंदे) शब्द को विद्वान आत्मा और शरीर दोनों का द्योतक मानते हैं। सूरह अन-नज्म (53:13–18) में सिदरतुल-मुंतहा और अल्लाह की महान निशानियों के प्रत्यक्ष दर्शन का उल्लेख है।"
+        ]
+      },
+      "arabicQuote": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا",
+      "quoteTranslation": {
+        "en": "Exalted is He who took His Servant by night from Al-Masjid al-Haram to Al-Masjid al-Aqsa, whose surroundings We have blessed, to show him of Our signs. (Surah Al-Isra 17:1)",
+        "ur": "پاک ہے وہ ذات جو اپنے بندے کو رات کے ایک حصے میں مسجدِ حرام سے مسجدِ اقصیٰ تک لے گئی جس کے اردگرد ہم نے برکت رکھی تاکہ ہم اسے اپنی نشانیاں دکھائیں۔ (سورۃ الاسراء 17:1)",
+        "ar": "الآية الجامعة لمعجزة الإسراء وربط المسجدين المباركين. (سورة الإسراء 17: 1)",
+        "hi": "पवित्र है वह जो अपने बंदे को रात्रि के एक भाग में मस्जिद अल-हरम से मस्जिद अल-अक़्सा तक ले गया, जिसके चारों ओर हमने बरकत रखी है, ताकि हम उसे अपनी निशानियाँ दिखाएँ। (सूरह अल-इसरा 17:1)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah An-Najm",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah An-Najm (53:13–18) — Vision near Sidrat al-Muntaha",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/53/13-18"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence: Sahih al-Bukhari and Sahih Muslim on Mi'raj, Five Prayers, and Aqabah",
+        "ur": "مستند احادیث: معراج، فرضیتِ نماز اور بیعتِ عقبہ پر صحیحین کی روایات",
+        "ar": "الأدلة الحديثية الصحيحة في الصحيحين حول المعراج والصلوات الخمس والعقبة",
+        "hi": "प्रामाणिक हदीस प्रमाण: मेअराज, पाँच नमाज़ों और अक़बा पर सहीह बुखारी व मुस्लिम"
+      },
+      "paragraphs": {
+        "en": [
+          "The Night Journey and Ascension are transmitted through mutawatir (mass-transmitted) chains across more than twenty-five Companions. Sahih al-Bukhari (349, 3207, 3886, 3887) and Sahih Muslim (162a, 164a, 172a, 173) narrate in rich detail from Anas ibn Malik, Malik ibn Sa'sa'ah, Abu Dharr, Jabir ibn Abdullah, and Abdullah ibn Mas'ud (RA) the washing of the heart, Al-Buraq, leading the prophets at Bayt al-Maqdis, the seven heavens, Al-Bayt al-Ma'mur, Sidrat al-Muntaha, and the prescription of five daily prayers rewarded as fifty. Likewise, Sahih al-Bukhari (3892, 3893) preserves Ubadah ibn as-Samit's (RA) direct eyewitness wording of the Pledge of Aqabah and the selection of the twelve Nuqaba'."
+        ],
+        "ur": [
+          "واقعۂ اسراء و معراج پچیس سے زائد صحابہ کرام سے تواتر کے ساتھ مروی ہے۔ صحیح بخاری (349، 3207، 3886، 3887) اور صحیح مسلم (162a، 164a، 172a، 173) میں حضرت انس بن مالک، مالک بن صعصعہ، ابو ذر، جابر اور عبد اللہ بن مسعود رضی اللہ عنہم سے شقِ صدر، براق، بیت المقدس میں امامتِ انبیاء، سات آسمان، بیت المعمور، سدرۃ المنتہیٰ اور پانچ نمازوں کی فرضیت بسندِ صحیح محفوظ ہے۔ اسی طرح صحیح بخاری (3892، 3893) میں حضرت عبادہ بن صامتؓ سے بیعتِ عقبہ کے عین الفاظ منقول ہیں۔"
+        ],
+        "ar": [
+          "تواترت أحاديث الإسراء والمعراج عن أكثر من خمسة وعشرين صحابياً في صحيح البخاري (349، 3207، 3886، 3887) وصحيح مسلم (162a، 172a، 173) مبينةً تفاصيل الرحلة وفرض الصلوات الخمس، كما حفظ صحيح البخاري (3892، 3893) نص بيعة العقبة عن عبادة بن الصامت رضي الله عنه."
+        ],
+        "hi": [
+          "इसरा और मेअराज का विवरण पच्चीस से अधिक सहाबा से प्रामाणिक रूप से प्राप्त है। सहीह अल-बुखारी (349, 3207, 3886, 3887) और सहीह मुस्लिम (162a, 172a, 173) में बुर्राक़, मस्जिद अल-अक़्सा में इमामत, सात आसमान, बैत अल-मअमूर, सिदरतुल-मुंतहा और पाँच नमाज़ों के उपहार का विस्तृत वर्णन है, तथा सहीह अल-बुखारी (3892) में उबादा बिन सामित (रज़ि.) से अक़बा की संधि के प्रत्यक्ष शब्द सुरक्षित हैं।"
+        ]
+      },
+      "arabicQuote": "هِيَ خَمْسٌ وَهِيَ خَمْسُونَ، لَا يُبَدَّلُ الْقَوْلُ لَدَيَّ",
+      "quoteTranslation": {
+        "en": "They are five [daily prayers in performance] and they are fifty [in reward]; My Word does not change. (Sahih al-Bukhari 349)",
+        "ur": "یہ (عمل میں) پانچ ہیں اور (اجر میں) پچاس ہیں، میرے ہاں بات بدلی نہیں جاتی۔ (صحیح بخاری 349)",
+        "ar": "فضل الله ورحمته في فرض الصلوات الخمس ليلة المعراج. (صحيح البخاري 349)",
+        "hi": "ये करने में पाँच हैं और पुण्य में पचास के बराबर हैं; मेरे यहाँ वचन बदला नहीं जाता। (सहीह अल-बुखारी 349)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 8 (Prayers), Hadith 349 — Prescription of the five daily prayers during Mi'raj",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:349"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim",
+          "referenceDetail": "Book 1 (Faith), Hadith 173 — The three gifts of Mi'raj (Five prayers, last verses of Al-Baqarah, forgiveness)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:173"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Detailed Scholarly Explanations: Why Salah Was Prescribed Above the Heavens and the Constitutional Nature of Aqabah",
+        "ur": "علمی تشریحات: نماز کی فرضیت آسمانوں کے اوپر کیوں ہوئی اور بیعتِ عقبہ کی آئینی حیثیت",
+        "ar": "الشروح العلمية: حكمة فرض الصلاة فوق السماوات والطبيعة التأسيسية لبيعة العقبة",
+        "hi": "विस्तृत विद्वत्तापूर्ण व्याख्या: आकाशों के पार नमाज़ का आदेश और अक़बा संधि का संवैधानिक महत्व"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars—especially Ibn al-Qayyim in Zad al-Ma'ad and Ibn Kathir in his Tafsir—highlight a unique honor granted to Salah: every other pillar of Islam (Zakat, fasting, Hajj) was revealed on earth through Angel Jibril (AS), whereas the five daily prayers were commanded directly by Allah above the seven heavens! This signifies that Salah is the believer's daily spiritual 'Mi'raj'—a direct private audience with the Creator amid earthly hardships. Meanwhile, leading all past prophets at Masjid al-Aqsa signified that spiritual leadership of humanity had passed to the Final Messenger ﷺ.",
+          "With regard to the Two Pledges of Aqabah, historians and jurists note the extraordinary institutional maturity of the Prophet ﷺ: before migrating a single family, he built an educated moral community through Mus'ab ibn Umayr (RA), secured explicit mutual defense guarantees in the Second Pledge, and appointed twelve accountable local leaders (Nuqaba'—nine from Khazraj and three from Aws), creating a legitimate social contract rather than seizing power by force."
+        ],
+        "ur": [
+          "امام ابن قیم (زاد المعاد) اور حافظ ابن کثیر اس منفرد شرف کو اجاگر کرتے ہیں کہ زکوٰۃ، روزہ اور حج سمیت تمام احکام زمین پر بذریعہ جبرائیل نازل ہوئے، مگر پانچ نمازیں براہِ راست سات آسمانوں کے اوپر فرض کی گئیں—جو اس بات کی دلیل ہے کہ نماز مومن کی روزمرہ روحانی معراج اور رب سے براہِ راست مناجات ہے۔ نیز بیت المقدس میں تمام انبیاء کی امامت نے انسانی روحانی قیادت کے خاتم النبیین ﷺ کی طرف منتقل ہونے کا اعلان فرمایا۔",
+          "بیعتِ عقبہ کے سلسلے میں محققین آپ ﷺ کی آئینی و تنظیمی بصیرت کو نمایاں کرتے ہیں: ایک فرد کی ہجرت سے پہلے حضرت مصعب بن عمیرؓ کے ذریعے فکری و اخلاقی تیاری کرائی، بیعتِ عقبہ ثانیہ میں باقاعدہ دفاعی معاہدہ طے فرمایا اور بارہ مقامی نقباء (نو خزرج اور تین اوس سے) مقرر کر کے طاقت کے بجائے عوامی رضامندی اور عمرانی معاہدے کی بنیاد پر ریاستِ مدینہ کی داغ بیل ڈالی۔"
+        ],
+        "ar": [
+          "يبرز ابن القيم وابن كثير مكانة الصلاة الفريدة: فجميع الفرائض نزلت في الأرض عبر جبريل، إلا الصلوات الخمس فقد فُرضت مباشرةً فوق السماوات السبع، لتكون معراج المؤمن اليومي ومصدر ثباته. كما ترمز إمامته للأنبياء في الأقصى إلى انتقال القيادة الروحية للعالم إلى أمته ﷺ.",
+          "أما في بيعتَي العقبة فتتجلى العبقرية التأسيسية: التمهيد التربوي عبر مصعب بن عمير، ثم العقد الاجتماعي والسياسي الواضح، وتعيين اثني عشر نقيباً محلياً قبل الهجرة بسلام وطواعية."
+        ],
+        "hi": [
+          "इब्न अल-क़य्यिम और इब्न कसीर नमाज़ के अद्वितीय सम्मान को रेखांकित करते हैं: इस्लाम के अन्य सभी स्तंभ पृथ्वी पर जिब्रील (अलै.) के माध्यम से अवतरित हुए, जबकि पाँच दैनिक नमाज़ों का आदेश सीधे सात आसमानों के पार मिला—जो दर्शाता है कि नमाज़ प्रत्येक विश्वासी का दैनिक आध्यात्मिक 'मेअराज' है।",
+          "अक़बा की दोनों संधियों में नबी ﷺ की संस्थागत परिपक्वता झलकती है: हिजरत से पहले मुसअब (रज़ि.) द्वारा शांतिपूर्ण शिक्षा, स्पष्ट आपसी सुरक्षा-अनुबंध और बारह स्थानीय प्रतिनिधियों की नियुक्ति ने बलप्रयोग के बजाय जन-सहमति पर आधारित सामाजिक अनुबंध स्थापित किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Vol. 1 & 3 — Spiritual significance of Mi'raj, Salah, and the Pledges of Aqabah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Historical Sources",
+        "ur": "متعلقہ تاریخی مآخذ",
+        "ar": "المصادر التاريخية المعتمدة",
+        "hi": "संबंधित ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Primary verified sources include Surah Al-Isra (17:1), Surah An-Najm (53:13–18), Sahih al-Bukhari (349, 3207, 3886–3894), Sahih Muslim (162a–174), Sirat Ibn Hisham, Musnad Ahmad (Ka'b ibn Malik's RA vivid eyewitness report of the Second Pledge of Aqabah), Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس باب کے بنیادی مستند مآخذ سورۃ الاسراء (17:1)، سورۃ النجم (53:13-18)، صحیح بخاری (349، 3207، 3886-3894)، صحیح مسلم (162a-174)، مسند احمد (حضرت کعب بن مالکؓ کی بیعتِ عقبہ ثانیہ کی مفصل روایت)، سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم ہیں۔"
+        ],
+        "ar": [
+          "تُستقى تفاصيل هذا الفصل من سورتَي الإسراء والنجم وصحيح البخاري وصحيح مسلم ومسند أحمد (حديث كعب بن مالك في بيعة العقبة الثانية) وسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "इस अध्याय के मुख्य प्रमाणिक स्रोत सूरह अल-इसरा, सूरह अन-नज्म, सहीह बुखारी (349, 3207, 3886–3894), सहीह मुस्लिम (162a–174), मुसनद अहमद (कअब बिन मालिक रज़ि. का विवरण), सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim — Book of Faith",
+          "author": "Imam Muslim",
+          "referenceDetail": "Hadiths 162a–174 — Complete narrations of Al-Isra wal-Mi'raj",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:162a"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts: Exact Date of Isra & Mi'raj and Whether the Prophet ﷺ Saw Allah Visually",
+        "ur": "تاریخی و علمی اختلافات: اسراء و معراج کی متعین تاریخ اور رویتِ باری تعالیٰ کا مسئلہ",
+        "ar": "اختلاف الروايات: تحديد تاريخ الإسراء والمعراج ومسألة الرؤية البصرية ليلة المعراج",
+        "hi": "ऐतिहासिक व शास्त्रीय मतभेद: इसरा-मेअराज की तिथि और प्रत्यक्ष दर्शन का प्रश्न"
+      },
+      "paragraphs": {
+        "en": [
+          "Two scholarly discussions require honest precision. First, while mainstream Sunni scholarship unanimously affirms that Al-Isra wal-Mi'raj occurred physically in wakefulness (body and soul together) before the Hijrah, historians differ markedly on its exact month and year—citing Rabi' al-Awwal, Rabi' ath-Thani, Ramadan, Shawwal, or 27 Rajab (the most popularly remembered date, though Ibn Taymiyyah and Ibn al-Qayyim noted no Sahih Hadith fixes the exact day). Second, regarding whether the Prophet ﷺ saw Allah with his physical eyes during Mi'raj, the Companions themselves differed respectfully: Aishah (RA) and Abu Dharr (RA) held he saw dazzling light (Nur, Sahih Muslim 177a–178a), whereas Ibn Abbas (RA) held he saw Him with his heart (or sight). Both views remain within respected classical scholarship."
+        ],
+        "ur": [
+          "اس باب میں دو اہم علمی مباحث کی وضاحت ضروری ہے۔ اول، جمہور اہلِ سنت کا اتفاق ہے کہ اسراء و معراج ہجرت سے قبل حالتِ بیداری میں جسم و روح سمیت واقع ہوئے، تاہم اس کی متعین تاریخ و مہینے میں مؤرخین کے متعدد اقوال ہیں (ربیع الاول، ربیع الثانی، رمضان، شوال یا 27 رجب، اگرچہ امام ابن تیمیہ اور ابن قیم کے مطابق کسی صحیح حدیث میں متعین تاریخ مذکور نہیں)۔ دوم، شبِ معراج رویتِ باری تعالیٰ کے بارے میں خود صحابہ میں علمی اختلاف رہا: حضرت عائشہؓ اور حضرت ابو ذرؓ کی روایت (صحیح مسلم 177a-178a) کے مطابق آپ نے نور کا مشاہدہ فرمایا، جبکہ حضرت ابن عباسؓ سے قلبی یا بصری مشاہدے کا قول منقول ہے—دونوں آراء معتبر علمی دائرے میں ہیں۔"
+        ],
+        "ar": [
+          "ينبغي توضيح مسألتين بأمانة علمية: أولاهما أن جمهور أهل السنة متفقون على وقوع الإسراء والمعراج يقظةً بالروح والجسد قبل الهجرة، لكن المؤرخين اختلفوا في تعيين شهره ويومه بين ربيع الأول ورمضان وشوال و27 رجب، ونبّه ابن القيم وابن تيمية أنه لم يثبت في تحديد اليوم حديث صحيح. وثانيتهما مسألة الرؤية البصرية لله تعالى ليلة المعراج؛ فقد اختلف فيها الصحابة باحترام علمي بين قول عائشة وأبي ذر (صحيح مسلم 177a–178a) إنه رأى نوراً، وقول ابن عباس إنه رآه بفؤاده."
+        ],
+        "hi": [
+          "दो शास्त्रीय बिंदुओं पर स्पष्टता आवश्यक है। प्रथम, अधिकांश विद्वान एकमत हैं कि इसरा और मेअराज हिजरत से पहले जाग्रत अवस्था में शरीर और आत्मा सहित हुए, किंतु सटीक महीने व तिथि (रबी-उल-अव्वल, रमज़ान, शव्वाल या 27 रजब) पर इतिहासकारों में मतभेद हैं और किसी सहीह हदीस में तिथि निश्चित नहीं की गई है। द्वितीय, मेअराज की रात्रि में अल्लाह के प्रत्यक्ष दर्शन के प्रश्न पर स्वयं सहाबा में सम्मानजनक मतभेद रहे—हज़रत आइशा और अबू ज़र (रज़ि.) के अनुसार आपने दिव्य प्रकाश (नूर, सहीह मुस्लिम 178a) देखा, जबकि इब्न अब्बास (रज़ि.) ने हृदय से दर्शन का मत रखा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim",
+          "referenceDetail": "Book 1 (Faith), Hadith 178a — Abu Dharr's (RA) question to the Prophet ﷺ regarding seeing his Lord",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:178a"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Critical note on the date of Al-Isra wal-Mi'raj",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Impact: Establishing Daily Salah and Opening the Doors of Madinah",
+        "ur": "اثرات و نتائج: پنجگانہ نماز کا قیام اور مدینہ منورہ کے دروازوں کا کھلنا",
+        "ar": "الآثار والنتائج: إقامة الصلوات الخمس وفتح أبواب المدينة المنورة",
+        "hi": "परिणाम और प्रभाव: पाँच दैनिक नमाज़ों की स्थापना और मदीना के द्वार खुलना"
+      },
+      "paragraphs": {
+        "en": [
+          "Al-Isra wal-Mi'raj and the Pledges of Aqabah permanently reshaped Islamic history. Spiritually, the five daily prayers became the heartbeat uniting Muslims worldwide five times every day. Strategically, the Second Pledge of Aqabah ended thirteen years of helplessness in Makkah and gave the Ummah a voluntary, secure, enthusiastic homeland in Yathrib—making the Hijrah possible within months."
+        ],
+        "ur": [
+          "اسراء و معراج اور بیعتِ عقبہ نے اسلامی تاریخ کا رخ ہمیشہ کے لیے بدل دیا۔ روحانی سطح پر پنجگانہ نماز دنیا بھر کے مسلمانوں کو روزانہ پانچ مرتبہ اللہ سے جوڑنے والی دھڑکن بن گئی، اور سیاسی و دعوتی سطح پر بیعتِ عقبہ ثانیہ نے تیرہ سالہ مکی بے بسی کا خاتمہ کر کے مسلمانوں کو یثرب کی صورت میں ایک پُرامن اور باعزت مرکز عطا فرمایا۔"
+        ],
+        "ar": [
+          "صنعت معجزة الإسراء وبيعتا العقبة تحولاً جذرياً في التاريخ: فأضحت الصلوات الخمس نبض الأمة الروحي اليومي، ووفرت بيعة العقبة الثانية للرسالة وطناً آمناً حراً في يثرب أنهى سنوات الاستضعاف المكي."
+        ],
+        "hi": [
+          "इसरा-मेअराज और अक़बा की संधियों ने इस्लामी इतिहास को स्थायी रूप से बदल दिया। आध्यात्मिक रूप से पाँच दैनिक नमाज़ें विश्वभर के मुसलमानों को प्रतिदिन ईश्वर से जोड़ने वाली धड़कन बनीं, और रणनीतिक रूप से द्वितीय अक़बा संधि ने मदीना में एक सुरक्षित, स्वतंत्र आश्रय का मार्ग प्रशस्त किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Strategic impact of the Second Pledge of Aqabah leading to the Hijrah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Key Lessons: Greatest Relief After Greatest Grief, Treasuring Salah, and Winning Hearts Through Wisdom",
+        "ur": "اہم اسباق: شدید غم کے بعد عظیم انعام، نماز کی قدر اور حکمت سے دلوں کی فتح",
+        "ar": "الدروس والعبر: الفرج العظيم بعد الكرب، وتعظيم الصلاة، وكسب القلوب بالحكمة",
+        "hi": "प्रमुख शिक्षाएँ: गहन संकट के बाद महान राहत, नमाज़ का महत्व और विवेक से हृदय जीतना"
+      },
+      "paragraphs": {
+        "en": [
+          "Three unforgettable lessons emerge from this chapter. First, Allah rewarded His Messenger's ﷺ darkest earthly hour (Year of Sorrow and Ta'if) with the loftiest spiritual elevation in creation—teaching believers never to judge their future by a painful season. Second, Salah is not a burden; it is a divine mercy gifted above the seven heavens to recharge weary hearts. Third, Mus'ab ibn Umayr (RA) proved that patient teaching, gentle manners, and clear Quranic wisdom open cities that force could never win."
+        ],
+        "ur": [
+          "اس باب کے تین ناقابلِ فراموش اسباق ہیں۔ اول، اللہ تعالیٰ نے اپنے نبی ﷺ کے سخت ترین زمینی غم (عام الحزن اور طائف) کے بعد کائنات کا بلند ترین آسمانی اعزاز عطا فرمایا—جو مومن کو سکھاتا ہے کہ کٹھن حالات کے پیچھے عظیم کامیابیاں پوشیدہ ہوتی ہیں۔ دوم، نماز بوجھ نہیں بلکہ سات آسمانوں کے اوپر سے ملا ہوا رحمتِ الٰہی کا تحفہ ہے۔ سوم، حضرت مصعب بن عمیرؓ نے ثابت کیا کہ صبر، اخلاق اور قرآن کی تعلیم سے شہر اور دل جیتے جاتے ہیں۔"
+        ],
+        "ar": [
+          "تُستخلص من هذا الفصل ثلاث عبر كبرى: أن أعظم التكريم الإلهي يأتي عقب أشد الابتلاء؛ وأن الصلاة هدية ربانية ومصدر طمأنينة وليست عبئاً؛ وأن الدعوة الهادئة بالقرآن والأخلاق—كما فعل مصعب بن عمير—تفتح القلوب والديار."
+        ],
+        "hi": [
+          "इस अध्याय से तीन अमूल्य शिक्षाएँ मिलती हैं: प्रथम, सबसे गहरे संकट के बाद ही महानतम ईश्वरीय सम्मान प्राप्त होता है; द्वितीय, नमाज़ कोई बोझ नहीं बल्कि सात आसमानों के पार से प्राप्त आत्मिक शांति का उपहार है; और तृतीय, मुसअब (रज़ि.) ने सिद्ध किया कि धैर्य, सौम्य व्यवहार और ज्ञान से हृदय व नगर दोनों जीते जा सकते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Al-Baqarah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Al-Baqarah (2:285–286) — Closing verses gifted on the Night of Mi'raj",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/2/285-286"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life: Protecting the Five Prayers, Empowering Youth Teachers, and Honoring Commitments",
+        "ur": "عصرِ حاضر میں تطبیق: پنجگانہ نماز کی حفاظت، نوجوان معلمین کی تربیت اور عہد کی پاسداری",
+        "ar": "التطبيق المعاصر: المحافظة على الصلوات الخمس، وتمكين الشباب الدعاة، والوفاء بالعهود",
+        "hi": "आधुनिक जीवन में अनुप्रयोग: पाँच नमाज़ों की रक्षा, युवा शिक्षकों को अवसर और वचनबद्धता"
+      },
+      "paragraphs": {
+        "en": [
+          "Honoring Al-Isra wal-Mi'raj in daily life means guarding the five daily prayers with presence of heart (Khushu'), reciting the last two verses of Surah Al-Baqarah nightly, and remembering the sanctity of Masjid al-Aqsa alongside Makkah and Madinah. Honoring Aqabah means trusting capable young men and women—just as the Prophet ﷺ entrusted young Mus'ab ibn Umayr and honored Nusaybah and Asma' (RA)—with community teaching, leadership, and civic covenants built on mutual responsibility."
+        ],
+        "ur": [
+          "آج اسراء و معراج کی حقیقی قدردانی یہ ہے کہ پنجگانہ نماز کو خشوع و خضوع کے ساتھ قائم کیا جائے، رات کو سورۃ البقرۃ کی آخری دو آیات کی تلاوت معمول بنائی جائے اور مکہ و مدینہ کے ساتھ مسجدِ اقصیٰ کی حرمت کو دل میں زندہ رکھا جائے۔ بیعتِ عقبہ کی پیروی یہ ہے کہ باصلاحیت نوجوان مردوں اور خواتین کو—حضرت مصعب بن عمیرؓ اور حضرت نسیبہؓ کی طرح—تعلیم، دعوت اور سماجی خدمت کی ذمہ داریاں سونپی جائیں۔"
+        ],
+        "ar": [
+          "يكون الاقتداء العملي بالإسراء والمعراج بالمحافظة على الصلوات الخمس بخشوع، وقراءة خواتيم سورة البقرة كل ليلة، وإبقاء مكانة المسجد الأقصى حيةً في الوجدان؛ ويكون الاقتداء بالعقبة بتمكين الشباب والنساء الأكفاء في التعليم وخدمة المجتمع والوفاء بالمواثيق."
+        ],
+        "hi": [
+          "दैनिक जीवन में इसरा-मेअराज का सच्चा सम्मान पाँच दैनिक नमाज़ों को एकाग्रता से अदा करना, रात्रि में सूरह अल-बक़रा की अंतिम दो आयतों का पाठ करना और मक्का-मदीना के साथ मस्जिद अल-अक़्सा की पवित्रता को हृदय में जीवित रखना है। अक़बा की प्रेरणा यह है कि योग्य युवा पुरुषों और महिलाओं को शिक्षा व सामुदायिक नेतृत्व की जिम्मेदारी सौंपी जाए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 66 (Virtues of the Quran), Hadith 5009 — Sufficiency of reciting the last two verses of Surah Al-Baqarah at night",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5009"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المصادر والمراجع للاستزادة",
+        "hi": "संदर्भ ग्रंथ और आगे का अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "Study Surah Al-Isra (17:1), Surah An-Najm (53:13–18), Sahih al-Bukhari (349, 3886–3894), and Sahih Muslim (162a–178a), alongside Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "مزید تفصیلی مطالعے کے لیے سورۃ الاسراء (17:1)، سورۃ النجم (53:13-18)، صحیح بخاری (349، 3886-3894) اور صحیح مسلم (162a-178a) کے ساتھ سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کا مطالعہ کریں۔"
+        ],
+        "ar": [
+          "للاستزادة يُرجع إلى سورتَي الإسراء والنجم وصحيح البخاري وصحيح مسلم وسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "विस्तृत अध्ययन के लिए सूरह अल-इसरा (17:1), सूरह अन-नज्म (53:13–18), सहीह बुखारी (349, 3886–3894) और सहीह मुस्लिम (162a–178a) के साथ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम पढ़ें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari — Book 63",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Al-Isra wal-Mi'raj and the Pledges of Aqabah",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari/63"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (Urdu)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Publisher book edition — Al-Isra wal-Mi'raj & Pledges of Aqabah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Abdul-Malik ibn Hisham",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Islam Museum Source Catalogue Record",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    }
+  ]
+}

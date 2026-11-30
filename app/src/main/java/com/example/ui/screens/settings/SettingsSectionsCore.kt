@@ -486,14 +486,27 @@ internal fun QuranReadingSectionContent(
             )
             if (settings.showInlineTranslation) {
                 Spacer(modifier = Modifier.height(6.dp))
+                val previewTransText = when (language) {
+                    AppLanguage.URDU -> "شروع اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے"
+                    AppLanguage.ARABIC -> "سورة الفاتحة — الآية ١"
+                    AppLanguage.HINDI -> "अल्लाह के नाम से जो अत्यन्त कृपाशील और दयावान है"
+                    AppLanguage.ENGLISH -> "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+                }
                 Text(
-                    text = when (language) {
-                        AppLanguage.URDU -> "شروع اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے"
-                        AppLanguage.ARABIC -> "سورة الفاتحة — الآية ١"
-                        AppLanguage.HINDI -> "अल्लाह के नाम से जो अत्यन्त कृपाशील और दयावान है"
-                        AppLanguage.ENGLISH -> "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+                    text = previewTransText,
+                    style = if (language == AppLanguage.URDU) {
+                        com.example.ui.theme.urduTextStyle(
+                            base = MaterialTheme.typography.bodyMedium,
+                            fontSizeSp = settings.translationFontSize,
+                            lineHeightMultiplier = 2.1f,
+                            forceRtl = true
+                        )
+                    } else {
+                        MaterialTheme.typography.bodyMedium.copy(
+                            fontSize = settings.translationFontSize.sp,
+                            lineHeight = (settings.translationFontSize * 1.45f).sp
+                        )
                     },
-                    fontSize = settings.translationFontSize.sp,
                     color = Color.White.copy(alpha = 0.92f),
                     textAlign = TextAlign.Center,
                     modifier = Modifier.fillMaxWidth()

@@ -10,7 +10,10 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -39,8 +42,21 @@ fun BusinessContractDetailScreen(
     onToggleCompleted: () -> Unit,
     onSaveNote: (String) -> Unit,
     onSaveQuizScore: (Int, Int) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    bookDocument: BusinessBookDocument? = null,
+    pageProgress: BusinessPageProgressEntity? = null,
+    pageBookmarksMap: Map<String, BusinessPageBookmarkEntity> = emptyMap(),
+    pageNotesMap: Map<String, BusinessPageNoteEntity> = emptyMap(),
+    resolveQuranCitations: (List<BusinessQuranRefSpec>) -> List<BusinessQuranCitation> = { emptyList() },
+    resolveRelatedTitle: (String) -> String? = { null },
+    onRecordPageRead: (Int, Int) -> Unit = { _, _ -> },
+    onTogglePageBookmark: (Int, String) -> Unit = { _, _ -> },
+    onSavePageNote: (Int, String) -> Unit = { _, _ -> },
+    onOpenRelatedItem: (String) -> Unit = {}
 ) {
+    val hasVerifiedBook = bookDocument?.isComplete20PageBook == true
+    var isBookMode by remember(contract.id, hasVerifiedBook) { mutableStateOf(hasVerifiedBook) }
+
     Scaffold(
         topBar = {
             NoorTopBar(
@@ -50,15 +66,49 @@ fun BusinessContractDetailScreen(
             )
         }
     ) { innerPadding ->
-        LazyColumn(
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+        Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
                 .background(MaterialTheme.colorScheme.background)
                 .testTag("contract_detail_${contract.id}")
         ) {
+            if (hasVerifiedBook && bookDocument != null) {
+                BusinessDetailModeToggle(
+                    isBookMode = isBookMode,
+                    totalPages = bookDocument.pages.size,
+                    language = language,
+                    onSelectBookMode = { isBookMode = it },
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                )
+            }
+            if (hasVerifiedBook && isBookMode && bookDocument != null) {
+                BusinessBookReaderContent(
+                    book = bookDocument,
+                    pageProgress = pageProgress,
+                    pageBookmarksMap = pageBookmarksMap,
+                    pageNotesMap = pageNotesMap,
+                    hadithCatalog = hadithCatalog,
+                    language = language,
+                    resolveQuranCitations = resolveQuranCitations,
+                    resolveRelatedTitle = resolveRelatedTitle,
+                    onRecordPageRead = onRecordPageRead,
+                    onTogglePageBookmark = onTogglePageBookmark,
+                    onSavePageNote = onSavePageNote,
+                    onOpenRelatedItem = onOpenRelatedItem,
+                    modifier = Modifier.weight(1f)
+                )
+            } else {
+                LazyColumn(
+                    contentPadding = PaddingValues(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.weight(1f).fillMaxWidth()
+                ) {
+                    if (!hasVerifiedBook) {
+                        item {
+                            BusinessStagedBookNoticeCard(language = language)
+                        }
+                    }
             item {
                 val contractArtRes = remember(contract.id) { BusinessVisualThemeResolver.forContract(contract) }
                 Card(
@@ -195,6 +245,14 @@ fun BusinessContractDetailScreen(
                     onToggleBookmark, onToggleCompleted, onSaveNote
                 )
             }
+            item {
+                com.example.ui.components.ResearchChapterSection(
+                    lessonId = contract.id,
+                    language = language
+                )
+            }
+                }
+            }
         }
     }
 }
@@ -213,8 +271,20 @@ fun BusinessSectorDetailScreen(
     onToggleCompleted: () -> Unit,
     onSaveNote: (String) -> Unit,
     onSaveQuizScore: (Int, Int) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    bookDocument: BusinessBookDocument? = null,
+    pageProgress: BusinessPageProgressEntity? = null,
+    pageBookmarksMap: Map<String, BusinessPageBookmarkEntity> = emptyMap(),
+    pageNotesMap: Map<String, BusinessPageNoteEntity> = emptyMap(),
+    resolveQuranCitations: (List<BusinessQuranRefSpec>) -> List<BusinessQuranCitation> = { emptyList() },
+    resolveRelatedTitle: (String) -> String? = { null },
+    onRecordPageRead: (Int, Int) -> Unit = { _, _ -> },
+    onTogglePageBookmark: (Int, String) -> Unit = { _, _ -> },
+    onSavePageNote: (Int, String) -> Unit = { _, _ -> },
+    onOpenRelatedItem: (String) -> Unit = {}
 ) {
+    val hasVerifiedBook = bookDocument?.isComplete20PageBook == true
+    var isBookMode by remember(sector.id, hasVerifiedBook) { mutableStateOf(hasVerifiedBook) }
     val sections: List<Pair<String, String>> = listOf(
         "A. ${AppLocalization.get("ba_sec_intro", language)}" to sector.introductionA.get(language),
         "B. ${AppLocalization.get("ba_sec_operates", language)}" to sector.howItOperatesB.get(language),
@@ -238,15 +308,49 @@ fun BusinessSectorDetailScreen(
             )
         }
     ) { innerPadding ->
-        LazyColumn(
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+        Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
                 .background(MaterialTheme.colorScheme.background)
                 .testTag("sector_detail_${sector.id}")
         ) {
+            if (hasVerifiedBook && bookDocument != null) {
+                BusinessDetailModeToggle(
+                    isBookMode = isBookMode,
+                    totalPages = bookDocument.pages.size,
+                    language = language,
+                    onSelectBookMode = { isBookMode = it },
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                )
+            }
+            if (hasVerifiedBook && isBookMode && bookDocument != null) {
+                BusinessBookReaderContent(
+                    book = bookDocument,
+                    pageProgress = pageProgress,
+                    pageBookmarksMap = pageBookmarksMap,
+                    pageNotesMap = pageNotesMap,
+                    hadithCatalog = hadithCatalog,
+                    language = language,
+                    resolveQuranCitations = resolveQuranCitations,
+                    resolveRelatedTitle = resolveRelatedTitle,
+                    onRecordPageRead = onRecordPageRead,
+                    onTogglePageBookmark = onTogglePageBookmark,
+                    onSavePageNote = onSavePageNote,
+                    onOpenRelatedItem = onOpenRelatedItem,
+                    modifier = Modifier.weight(1f)
+                )
+            } else {
+                LazyColumn(
+                    contentPadding = PaddingValues(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.weight(1f).fillMaxWidth()
+                ) {
+                    if (!hasVerifiedBook) {
+                        item {
+                            BusinessStagedBookNoticeCard(language = language)
+                        }
+                    }
             item {
                 val sectorArtRes = remember(sector.id) { BusinessVisualThemeResolver.forSector(sector) }
                 Card(
@@ -367,7 +471,15 @@ fun BusinessSectorDetailScreen(
                 )
             }
             item {
+                com.example.ui.components.ResearchChapterSection(
+                    lessonId = sector.id,
+                    language = language
+                )
+            }
+            item {
                 SourceRefsSection(sector.referencesR, language)
+            }
+                }
             }
         }
     }
@@ -387,8 +499,21 @@ fun SpecializedTopicDetailScreen(
     onToggleCompleted: () -> Unit,
     onSaveNote: (String) -> Unit,
     onSaveQuizScore: (Int, Int) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    bookDocument: BusinessBookDocument? = null,
+    pageProgress: BusinessPageProgressEntity? = null,
+    pageBookmarksMap: Map<String, BusinessPageBookmarkEntity> = emptyMap(),
+    pageNotesMap: Map<String, BusinessPageNoteEntity> = emptyMap(),
+    resolveQuranCitations: (List<BusinessQuranRefSpec>) -> List<BusinessQuranCitation> = { emptyList() },
+    resolveRelatedTitle: (String) -> String? = { null },
+    onRecordPageRead: (Int, Int) -> Unit = { _, _ -> },
+    onTogglePageBookmark: (Int, String) -> Unit = { _, _ -> },
+    onSavePageNote: (Int, String) -> Unit = { _, _ -> },
+    onOpenRelatedItem: (String) -> Unit = {}
 ) {
+    val hasVerifiedBook = bookDocument?.isComplete20PageBook == true
+    var isBookMode by remember(topic.id, hasVerifiedBook) { mutableStateOf(hasVerifiedBook) }
+
     Scaffold(
         topBar = {
             NoorTopBar(
@@ -398,15 +523,72 @@ fun SpecializedTopicDetailScreen(
             )
         }
     ) { innerPadding ->
-        LazyColumn(
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+        Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
                 .background(MaterialTheme.colorScheme.background)
                 .testTag("specialized_detail_${topic.id}")
         ) {
+            if (topic.isDisputedContemporaryIssue && hasVerifiedBook && isBookMode) {
+                Card(
+                    shape = RoundedCornerShape(14.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer.copy(alpha = 0.65f)),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.error.copy(alpha = 0.4f)),
+                    modifier = Modifier
+                        .padding(horizontal = 16.dp, vertical = 6.dp)
+                        .testTag("disputed_issue_banner_${topic.id}")
+                ) {
+                    Column(modifier = Modifier.padding(10.dp)) {
+                        Text(
+                            text = AppLocalization.get("ba_disputed_warning_title", language),
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = MaterialTheme.colorScheme.onErrorContainer
+                        )
+                        Text(
+                            text = AppLocalization.get("ba_disputed_warning_body", language),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onErrorContainer
+                        )
+                    }
+                }
+            }
+            if (hasVerifiedBook && bookDocument != null) {
+                BusinessDetailModeToggle(
+                    isBookMode = isBookMode,
+                    totalPages = bookDocument.pages.size,
+                    language = language,
+                    onSelectBookMode = { isBookMode = it },
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                )
+            }
+            if (hasVerifiedBook && isBookMode && bookDocument != null) {
+                BusinessBookReaderContent(
+                    book = bookDocument,
+                    pageProgress = pageProgress,
+                    pageBookmarksMap = pageBookmarksMap,
+                    pageNotesMap = pageNotesMap,
+                    hadithCatalog = hadithCatalog,
+                    language = language,
+                    resolveQuranCitations = resolveQuranCitations,
+                    resolveRelatedTitle = resolveRelatedTitle,
+                    onRecordPageRead = onRecordPageRead,
+                    onTogglePageBookmark = onTogglePageBookmark,
+                    onSavePageNote = onSavePageNote,
+                    onOpenRelatedItem = onOpenRelatedItem,
+                    modifier = Modifier.weight(1f)
+                )
+            } else {
+                LazyColumn(
+                    contentPadding = PaddingValues(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.weight(1f).fillMaxWidth()
+                ) {
+                    if (!hasVerifiedBook) {
+                        item {
+                            BusinessStagedBookNoticeCard(language = language)
+                        }
+                    }
             item {
                 val topicArtRes = remember(topic.id) { BusinessVisualThemeResolver.forSpecialized(topic) }
                 Card(
@@ -518,7 +700,15 @@ fun SpecializedTopicDetailScreen(
                 )
             }
             item {
+                com.example.ui.components.ResearchChapterSection(
+                    lessonId = topic.id,
+                    language = language
+                )
+            }
+            item {
                 SourceRefsSection(topic.sources, language)
+            }
+                }
             }
         }
     }

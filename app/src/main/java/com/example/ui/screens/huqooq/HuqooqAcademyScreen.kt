@@ -57,6 +57,11 @@ fun HuqooqAcademyScreen(
     val bookmarksSet by vm.bookmarksSet.collectAsStateWithLifecycle()
     val quizResultsMap by vm.quizResultsMap.collectAsStateWithLifecycle()
     val metaState by vm.metaState.collectAsStateWithLifecycle()
+    val bookManifestMap by vm.bookManifestMap.collectAsStateWithLifecycle()
+    val activeBook by vm.activeBook.collectAsStateWithLifecycle()
+    val pageProgressMap by vm.pageProgressMap.collectAsStateWithLifecycle()
+    val pageBookmarksMap by vm.pageBookmarksMap.collectAsStateWithLifecycle()
+    val pageNotesMap by vm.pageNotesMap.collectAsStateWithLifecycle()
 
     AppDirectionProvider(language = language) {
         if (currentRoute !is HuqooqRoute.Home) {
@@ -78,6 +83,7 @@ fun HuqooqAcademyScreen(
                 val lesson = ready?.lessons?.firstOrNull { it.id == route.lessonId }
                 if (ready != null && lesson != null) {
                     val citations = remember(lesson.id) { vm.resolveQuranCitations(lesson.quranRefSpecs) }
+                    val currentBook = activeBook?.takeIf { it.topicId == lesson.id }
                     HuqooqLessonDetailScreen(
                         lesson = lesson,
                         quranCitations = citations,
@@ -92,7 +98,27 @@ fun HuqooqAcademyScreen(
                         onToggleCompleted = { vm.toggleCompleted(lesson) },
                         onSaveQuizScore = { s, t -> vm.saveQuizScore(lesson, s, t) },
                         onOpenCalculator = { vm.openCalculator() },
-                        onBack = { vm.navigateBack() }
+                        onBack = { vm.navigateBack() },
+                        bookDocument = currentBook,
+                        pageProgress = pageProgressMap[lesson.id],
+                        pageBookmarksMap = pageBookmarksMap,
+                        pageNotesMap = pageNotesMap,
+                        resolveQuranCitations = { specs -> vm.resolveQuranCitations(specs) },
+                        resolveRelatedTitle = { relId ->
+                            ready.lessons.firstOrNull { it.id == relId }?.title?.get(language)
+                        },
+                        onRecordPageRead = { pageNum, totalPages ->
+                            vm.recordPageRead(lesson.id, lesson.department.id, pageNum, totalPages)
+                        },
+                        onTogglePageBookmark = { pageNum, pageTitle ->
+                            vm.togglePageBookmark(lesson.id, pageNum, pageTitle)
+                        },
+                        onSavePageNote = { pageNum, text ->
+                            vm.savePageNote(lesson.id, pageNum, text)
+                        },
+                        onOpenRelatedTopic = { relId ->
+                            vm.openRelatedTopicById(relId, language)
+                        }
                     )
                     return@AppDirectionProvider
                 }
@@ -105,6 +131,7 @@ fun HuqooqAcademyScreen(
                         selectedGroupFilter = selectedGroupFilter,
                         progressMap = progressMap,
                         bookmarksSet = bookmarksSet,
+                        bookManifestMap = bookManifestMap,
                         language = language,
                         onSelectGroupFilter = { vm.selectGroupFilter(it) },
                         onOpenLesson = { vm.openLesson(it, language) },
@@ -119,6 +146,7 @@ fun HuqooqAcademyScreen(
                     bookmarks = bookmarksList,
                     lessons = ready?.lessons.orEmpty(),
                     progressMap = progressMap,
+                    bookManifestMap = bookManifestMap,
                     language = language,
                     onOpenLesson = { vm.openLesson(it, language) },
                     onBack = { vm.navigateBack() }
@@ -244,10 +272,12 @@ fun HuqooqAcademyScreen(
                             ) {
                                 // Hero Banner
                                 item {
+                                    val verifiedBooksCount = bookManifestMap.values.count { it.isCompleteVerified }
                                     HuqooqHeroCard(
                                         language = language,
                                         completedCount = completedTotal,
-                                        totalCount = totalLessons
+                                        totalCount = totalLessons,
+                                        verifiedBooksCount = verifiedBooksCount
                                     )
                                 }
 
@@ -408,7 +438,8 @@ fun HuqooqAcademyScreen(
 private fun HuqooqHeroCard(
     language: AppLanguage,
     completedCount: Int,
-    totalCount: Int
+    totalCount: Int,
+    verifiedBooksCount: Int = 0
 ) {
     val goldAccent = Color(0xFFE5C158)
     val deepEmerald = Color(0xFF061E16)
@@ -470,6 +501,14 @@ private fun HuqooqHeroCard(
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
                     color = Color.White
                 )
+                if (totalCount > 0) {
+                    Text(
+                        text = HuqooqBookStrings.libraryProgressSummary(language, verifiedBooksCount, totalCount),
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.SemiBold),
+                        color = goldAccent,
+                        modifier = Modifier.testTag("hq_library_books_summary")
+                    )
+                }
                 LinearProgressIndicator(
                     progress = { if (totalCount == 0) 0f else completedCount.toFloat() / totalCount },
                     color = goldAccent,
@@ -590,6 +629,7 @@ private fun HuqooqDepartmentScreen(
     selectedGroupFilter: String,
     progressMap: Map<String, HuqooqProgressEntity>,
     bookmarksSet: Set<String>,
+    bookManifestMap: Map<String, HuqooqBookManifestEntry>,
     language: AppLanguage,
     onSelectGroupFilter: (String) -> Unit,
     onOpenLesson: (String) -> Unit,
@@ -711,6 +751,7 @@ private fun HuqooqDepartmentScreen(
                 }
 
                 items(filtered, key = { it.id }) { lesson ->
+                    val hasVerifiedBook = bookManifestMap[lesson.id]?.isCompleteVerified == true
                     HuqooqLessonListCard(
                         title = lesson.title.get(language),
                         subtitle = lesson.introduction.get(language),
@@ -718,6 +759,7 @@ private fun HuqooqDepartmentScreen(
                         imageRes = HuqooqVisualThemeResolver.forLesson(lesson),
                         isCompleted = progressMap[lesson.id]?.isCompleted == true,
                         isBookmarked = bookmarksSet.contains(lesson.id),
+                        verifiedBookBadge = if (hasVerifiedBook) HuqooqBookStrings.verifiedBookBadge(language) else null,
                         tag = "hq_lesson_card_${lesson.id}",
                         onClick = { onOpenLesson(lesson.id) }
                     )
@@ -732,6 +774,7 @@ private fun HuqooqBookmarksScreen(
     bookmarks: List<HuqooqBookmarkEntity>,
     lessons: List<HuqooqLesson>,
     progressMap: Map<String, HuqooqProgressEntity>,
+    bookManifestMap: Map<String, HuqooqBookManifestEntry>,
     language: AppLanguage,
     onOpenLesson: (String) -> Unit,
     onBack: () -> Unit
@@ -772,6 +815,7 @@ private fun HuqooqBookmarksScreen(
             ) {
                 items(bookmarks, key = { it.itemId }) { bm ->
                     val lesson = lessons.firstOrNull { it.id == bm.itemId }
+                    val hasVerifiedBook = bookManifestMap[bm.itemId]?.isCompleteVerified == true
                     HuqooqLessonListCard(
                         title = lesson?.title?.get(language) ?: bm.titleSnapshot,
                         subtitle = lesson?.groupLabel?.get(language) ?: bm.departmentId,
@@ -780,6 +824,7 @@ private fun HuqooqBookmarksScreen(
                             ?: R.drawable.img_huqooq_academy_hero,
                         isCompleted = progressMap[bm.itemId]?.isCompleted == true,
                         isBookmarked = true,
+                        verifiedBookBadge = if (hasVerifiedBook) HuqooqBookStrings.verifiedBookBadge(language) else null,
                         tag = "hq_bookmark_card_${bm.itemId}",
                         onClick = { onOpenLesson(bm.itemId) }
                     )
@@ -798,7 +843,8 @@ private fun HuqooqLessonListCard(
     isCompleted: Boolean,
     isBookmarked: Boolean,
     tag: String,
-    onClick: () -> Unit
+    onClick: () -> Unit,
+    verifiedBookBadge: String? = null
 ) {
     val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val goldAccent = Color(0xFFE5C158)
@@ -884,6 +930,23 @@ private fun HuqooqLessonListCard(
                                 contentDescription = "Bookmarked",
                                 tint = goldAccent,
                                 modifier = Modifier.size(16.dp)
+                            )
+                        }
+                    }
+                    if (!verifiedBookBadge.isNullOrBlank()) {
+                        Spacer(modifier = Modifier.height(5.dp))
+                        Surface(
+                            shape = RoundedCornerShape(6.dp),
+                            color = Color(0xFF4ADE80).copy(alpha = 0.20f),
+                            border = BorderStroke(0.6.dp, Color(0xFF4ADE80).copy(alpha = 0.65f))
+                        ) {
+                            Text(
+                                text = verifiedBookBadge,
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                color = Color(0xFFBBF7D0),
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.dp)
                             )
                         }
                     }

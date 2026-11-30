@@ -1,0 +1,1133 @@
+{
+  "version": 1,
+  "categoryId": "family_social_rights",
+  "entries": [
+    {
+      "id": "severing_family_ties",
+      "arabicName": "قطيعة الرحم",
+      "urduName": "رشتہ داروں سے قطع تعلق کرنا (قطعِ رحمی)",
+      "englishName": "Severing Family Ties (Qati'at al-Rahim)",
+      "hindiName": "रिश्तेदारों से संबंध तोड़ना (क़त्अ-ए-रहमी)",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "kinship_parents",
+      "subcategoryLabel": { "ur": "والدین اور صلہ رحمی کے حقوق", "en": "Parents & Kinship Obligations", "ar": "حقوق الوالدين وصلة الرحم", "hi": "माता-पिता और रिश्तेदारी के अधिकार" },
+      "definition": {
+        "ur": "خونی رشتہ داروں (بھائی بہن، چچا پھوپھی، ماموں خالہ وغیرہ) سے بلا شرعی عذر بول چال بند کرنا، ان کی خبرگیری چھوڑنا اور ان کے ساتھ بدسلوکی کرنا۔",
+        "en": "Deliberately cutting off blood relatives, ignoring their welfare, refusing greetings, or mistreating kin without valid excuse.",
+        "ar": "هجر الأقارب من ذوي الأرحام وترك الإحسان إليهم والإساءة لهم بغير عذر شرعي.",
+        "hi": "बिना किसी वैध कारण के ख़ूनी रिश्तेदारों से बोलचाल बंद करना, उनकी ख़बर न लेना या उनसे दुर्व्यवहार करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (47:22-23، 4:1) میں رشتے توڑنے والوں پر اللہ کی لعنت کا ذکر ہے، اور متفق علیہ حدیث (بخاری 5984، مسلم 2556) میں رسول اللہ ﷺ نے واضح فرمایا: 'رشتہ ناطہ توڑنے والا جنت میں داخل نہیں ہوگا۔' صلہ رحمی واجب ہے اور قطع رحمی کبیرہ گناہ ہے؛ البتہ اگر کسی رشتہ دار سے شدید دینی یا جسمانی نقصان کا اندیشہ ہو تو خود کو محفوظ رکھتے ہوئے کم از کم سلام، دعا اور ضرورت کی مدد جاری رکھنا مشروع ہے۔",
+        "en": "The Quran (47:22-23, 4:1) warns of Allah's curse upon those who sever family ties, and Sahih al-Bukhari (5984) and Sahih Muslim (2556) state: 'The one who severs ties of kinship will not enter Paradise.' Maintaining kinship is obligatory; if a relative is abusive, maintaining safe boundaries while still offering greeting, prayers, and avoidance of harm preserves the obligation.",
+        "ar": "لعن الله قاطعي الأرحام (47:22-23)، وفي الصحيحين (البخاري 5984، مسلم 2556): لا يدخل الجنة قاطع رحم. ويُكتفى بالسلام والدعاء والبعد الآمن عند وجود أذى محقق.",
+        "hi": "क़ुरआन (47:22-23, 4:1) और सहीह बुख़ारी (5984) व मुस्लिम (2556) के अनुसार रिश्ते तोड़ने वाला जन्नत में दाख़िल न होगा। सुरक्षित दूरी रखते हुए सलाम व दुआ जारी रखनी चाहिए।"
+      },
+      "examples": {
+        "ur": ["معمولی جھگڑے یا جائیداد کے تنازعے پر بھائی بہنوں سے برسوں بات چیت بند رکھنا۔", "امیری کے بعد غریب رشتہ داروں کو پہچاننے اور ملنے سے کترانا۔", "خوشی و غمی میں شریک نہ ہونا اور بیماری میں عیادت چھوڑ دینا۔"],
+        "en": ["Refusing to speak to siblings or relatives for years over petty disputes or money.", "Ignoring poorer relatives after gaining wealth or status.", "Boycotting family milestones, illnesses, and funerals out of resentment."],
+        "ar": ["مقاطعة الإخوة والأقارب سنوات لخلافات دنيوية.", "التكبر على الأقارب الفقراء.", "الامتناع عن الزيارة والسؤال في المرض والمناسبات."],
+        "hi": ["छोटे विवाद पर वर्षों तक भाई-बहनों से बात बंद रखना।", "धन आने पर ग़रीब रिश्तेदारों से कतराना।", "बीमारी या सुख-दुख में शामिल न होना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اللہ نے رحم (رشتہ داری) کو اپنے نام 'الرحمن' سے مشتق کیا ہے؛ اسے توڑنا اللہ کی رحمت سے دوری اور خاندانی نظام کی تباہی ہے۔",
+        "en": "Because kinship is deeply honored by Allah (Al-Rahman); severing it invites divine displeasure and fractures family support.",
+        "ar": "لأن الله وصل من وصل الرحم وقطع من قطعها، وقطيعتها تهدم الترابط الأسري.",
+        "hi": "क्योंकि अल्लाह ने रिश्तेदारी को बहुत ऊँचा दर्जा दिया है; इसे तोड़ना अल्लाह की रहमत से दूरी है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (47:22-23) میں لعنت اور متفق علیہ حدیث (بخاری 5984، مسلم 2556) میں جنت سے محرومی کی وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on Quran (47:22-23), Sahih al-Bukhari (5984), and Sahih Muslim (2556).",
+        "ar": "من الكبائر بالإجماع بنص القرآن (47:22-23) والصحيحين.",
+        "hi": "क़ुरआन (47:22-23) और सहीह बुख़ारी (5984) व मुस्लिम (2556) के अनुसार यह सर्वसम्मति से बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 47, "startAyah": 22, "endAyah": 23, "contextNote": { "ur": "زمین میں فساد برپا کرنے اور رشتے توڑنے والوں پر اللہ کی لعنت۔", "en": "Warning against spreading corruption and severing ties of kinship.", "ar": "وتقطعوا أرحامكم أولئك الذين لعنهم الله.", "hi": "फ़साद फैलाने और रिश्ते तोड़ने वालों पर अल्लाह की लानत।" } },
+        { "surahNumber": 4, "startAyah": 1, "endAyah": 1, "contextNote": { "ur": "اللہ سے ڈرو اور رشتوں کا خیال رکھو۔", "en": "Fear Allah and be mindful of the wombs (ties of kinship).", "ar": "واتقوا الله الذي تساءلون به والأرحام.", "hi": "अल्लाह से डरो और रिश्तेदारी का ध्यान रखो।" } }
+      ],
+      "hadithIds": ["bukhari_5984", "muslim_2556"],
+      "worldlyConsequences": {
+        "ur": "رزق اور عمر کی برکت میں کمی، تنہائی اور خاندانی سکون کا خاتمہ۔",
+        "en": "Loss of blessings in provision and life, loneliness, and broken family unity.",
+        "ar": "نقص البركة في الرزق والعمر والوحشة الأسرية.",
+        "hi": "रिज़्क़ व उम्र की बरकत में कमी, अकेलापन और पारिवारिक तनाव।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جنت میں داخلے سے محرومی کی سخت نبوی وعید (بخاری 5984) اور قرآن میں لعنت کا ذکر (47:23)۔",
+        "en": "Severe warning of being barred from Paradise (Bukhari 5984) and Allah's curse (47:23).",
+        "ar": "الوعيد بعدم دخول الجنة ولعنة الله (47:23، البخاري 5984).",
+        "hi": "जन्नत में प्रवेश से वंचित होने की चेतावनी (बुख़ारी 5984) और लानत (47:23)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "آنے والی نسلیں رشتہ داروں سے اجنبی ہو جاتی ہیں اور مصیبت میں سہارا دینے والا خاندانی نظام ٹوٹ جاتا ہے۔",
+        "en": "Future generations grow up estranged and lose the family safety net during hardships.",
+        "ar": "ينشأ الأبناء على القطيعة ويفقد المجتمع التكافل الأسري.",
+        "hi": "आने वाली पीढ़ियाँ अपनों से अनजान हो जाती हैं और संकट में पारिवारिक सहारा टूट जाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کم از کم فون کال، پیغام یا ملاقات سے رشتہ داروں کی خبرگیری کا معمول بنائیں۔", "اصل صلہ رحمی کرنے والا وہ ہے جو تعلق توڑنے والے سے بھی جوڑے۔", "مالی اور وراثتی معاملات شفاف رکھیں تاکہ رنجشیں پیدا نہ ہوں۔"],
+        "en": ["Schedule regular calls, messages, or visits to check on relatives.", "True Silat al-Rahim is reconnecting even with those who cut you off.", "Keep money and inheritance matters completely fair and transparent."],
+        "ar": ["المواظبة على السؤال والزيارة والاتصال بالأقارب.", "وصل من قطعك احتساباً للأجر.", "العدل والشفافية في الأموال والمواريث."],
+        "hi": ["फ़ोन, संदेश या मुलाक़ात से नियमित हालचाल पूछते रहें।", "जो रिश्ता तोड़े उससे भी जोड़ने का प्रयास करें।", "आर्थिक मामलों में पारदर्शिता रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً قطع رحمی ترک کریں اور اللہ سے سچی توبہ کریں۔", "آج ہی ناراض رشتہ دار کو سلام، پیغام یا ملاقات کے ذریعے صلح کی پہل کریں۔"],
+        "en": ["End the estrangement immediately and repent sincerely to Allah.", "Reach out today with Salam, a warm call, or a small gift to restore ties."],
+        "ar": ["التوبة النصوح والمبادرة الفورية بالتواصل والسلام والهدية.", "العفو عما مضى."],
+        "hi": ["तुरंत अलगाव छोड़ें, सच्ची तौबा करें और आज ही सलाम या कॉल से सुलह की पहल करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "تعلق بحال کرنا، اگر کوئی مالی یا وراثتی حق روکا ہو تو فوراً ادا کرنا، اور دل آزاری پر معذرت کرنا لازم ہے۔",
+        "en": "Reconnect warmly, pay any withheld financial or inheritance rights, and apologize for any past hurt.",
+        "ar": "إعادة الصلة وأداء أي حق مالي والاعتذار عما بدر.",
+        "hi": "संबंध बहाल करना, कोई आर्थिक हक़ रोका हो तो लौटाना और माफ़ी माँगना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء کے نزدیک محرم رشتہ داروں سے صلہ رحمی بالاتفاق واجب ہے اور دور کے رشتہ داروں سے حسنِ سلوک مستحب یا واجبِ کفایہ کے درجے میں زیرِ بحث رہا ہے؛ کم از کم سلام، خیرخواہی اور ایذا نہ دینا سب کے لیے لازم ہے۔",
+        "en": "Jurists unanimously agree kinship ties with close blood relatives (Maharim) are strictly obligatory, while extended ties are emphasized according to closeness and ability—at minimum greeting, goodwill, and zero harm.",
+        "ar": "صلة الرحم المحرَم واجبة بالإجماع، وتختلف تفاصيل درجات الصلة المستحبة بحسب القرب والقدرة، وأدناها السلام وعدم الهجر.",
+        "hi": "क़रीबी ख़ूनी रिश्तेदारों से संबंध निभाना सर्वसम्मति से वाजिब है; न्यूनतम स्तर पर सलाम, भलाई की दुआ और कष्ट न देना आवश्यक है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 47:22-23", "url": "https://quran.com/47/22-23" },
+        { "title": "Quran 4:1", "url": "https://quran.com/4/1" },
+        { "title": "Sahih al-Bukhari 5984", "url": "https://sunnah.com/bukhari:5984" },
+        { "title": "Sahih Muslim 2556", "url": "https://sunnah.com/muslim:2556" }
+      ],
+      "relatedSinIds": ["disobedience_parents", "unjust_inheritance_denial", "unjustified_boycott_desertion"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "violating_wifes_rights",
+      "arabicName": "تضييع حقوق الزوجة وإيذاؤها",
+      "urduName": "بیوی کے شرعی حقوق پامال کرنا اور اس پر ظلم کرنا",
+      "englishName": "Violating a Wife's Rights & Marital Mistreatment",
+      "hindiName": "पत्नी के शरई अधिकारों का हनन और उस पर अत्याचार",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "spousal_children_rights",
+      "subcategoryLabel": { "ur": "ازدواجی اور اولاد کے حقوق", "en": "Spousal & Children's Rights", "ar": "حقوق الزوجين والأبناء", "hi": "पति-पत्नी और बच्चों के अधिकार" },
+      "definition": {
+        "ur": "شوہر کا بیوی کو مہر، مناسب نان نفقہ و رہائش، عزت، حسنِ معاشرت یا انصاف سے محروم کرنا، یا اسے جسمانی و ذہنی اذیت دینا۔",
+        "en": "A husband denying his wife her Mahr (dower), fair maintenance, housing, kindness, respect, or equal justice, or subjecting her to physical or emotional abuse.",
+        "ar": "منع الزوجة حقها في المهر أو النفقة والسكن أو حسن العشرة، أو إيذاؤها بالضرب أو الإهانة أو الظلم.",
+        "hi": "पति द्वारा पत्नी को महर, उचित भरण-पोषण, सम्मान या न्याय से वंचित करना अथवा उसे शारीरिक या मानसिक प्रताड़ना देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:19، البقرہ 2:228) میں بیویوں کے ساتھ بھلائی سے رہنے (عاشروہن بالمعروف) اور ان کے مساوی معروف حقوق کا صریح حکم دیا گیا ہے۔ صحیح مسلم (1218، خطبہ حجۃ الوداع) میں نبی کریم ﷺ نے فرمایا: 'عورتوں کے معاملے میں اللہ سے ڈرو، تم نے انہیں اللہ کی امانت کے ساتھ حاصل کیا ہے۔' اور بخاری (5185) میں خواتین کے ساتھ خیرخواہی کی وصیت فرمائی گئی۔",
+        "en": "The Quran commands living with wives in kindness (4:19) and affirms their reciprocal rights (2:228). In his Farewell Sermon (Sahih Muslim 1218), the Prophet ﷺ solemnly instructed: 'Fear Allah concerning women, for you have taken them as a trust from Allah,' reinforced by Bukhari (5185).",
+        "ar": "أمر الله بحسن معاشرة الزوجات (4:19) وأثبت لهن حقوقاً مثل الذي عليهن بالمعروف (2:228)، وأوصى النبي ﷺ في حجة الوداع (مسلم 1218): فاتقوا الله في النساء فإنكم أخذتموهن بأمانة الله.",
+        "hi": "क़ुरआन (4:19, 2:228) में पत्नियों के साथ भलाई से रहने का आदेश है और सहीह मुस्लिम (1218) व बुख़ारी (5185) में उन्हें अल्लाह की अमानत बताकर उनके अधिकारों की रक्षा की ताकीद की गई है।"
+      },
+      "examples": {
+        "ur": ["مہر ادا نہ کرنا یا دھوکے و دباؤ سے معاف کروانا۔", "استطاعت کے باوجود نان نفقہ روکنا یا بیوی کی ذاتی کمائی و جائیداد پر زبردستی قبضہ کرنا۔", "بیوی پر ہاتھ اٹھانا، گالیاں دینا، تذلیل کرنا یا اسے معلق (نہ آباد نہ آزاد) رکھنا۔"],
+        "en": ["Withholding agreed Mahr or pressuring her to waive it.", "Refusing reasonable maintenance despite ability, or seizing her personal income/inheritance.", "Hitting, insulting, humiliating, or abandoning a wife in limbo without care or fair release."],
+        "ar": ["أكل المهر أو التحايل لإسقاطه.", "التقصير في النفقة الواجبة أو الاستيلاء على مالها الخاص.", "الضرب والسب والإهانة أو تركها كالمعلقة."],
+        "hi": ["महर न देना या दबाव में माफ़ करवाना।", "सामर्थ्य होने पर भी ख़र्च न देना या उसकी निजी कमाई हड़प लेना।", "मारपीट, गाली-गलौज, अपमान या बिना देखभाल के अधर में छोड़ना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ بیوی اللہ کی امانت ہے؛ اس پر ظلم میثاقِ غلیظ کی خلاف ورزی، حقوق العباد کی پامالی اور گھر کے سکون کی تباہی ہے۔",
+        "en": "Because a wife is a sacred trust from Allah; mistreating her breaks a solemn covenant and destroys the home's peace.",
+        "ar": "لأنها أمانة الله وظلمها نقض للميثاق الغليظ وإفساد للأسرة.",
+        "hi": "क्योंकि पत्नी अल्लाह की अमानत है; उस पर अन्याय पवित्र अनुबंध और परिवार की शांति को नष्ट करता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:19، 2:228) اور صحیح مسلم (1218) و بخاری (5185)؛ واجب نفقہ و مہر کھانا، تشدد کرنا اور ظلم کرنا کبیرہ گناہوں میں شمار ہوتا ہے (جبکہ بعض مستحب آدابِ محبت میں کوتاہی مختلف درجہ رکھتی ہے)۔",
+        "en": "Based on Quran (4:19, 2:228), Muslim (1218), and Bukhari (5185). Denying obligatory Mahr/maintenance, abuse, and cruelty are major sins (distinct from lapses in recommended courtesies).",
+        "ar": "ظلم الزوجة وأكل مهرها والاعتداء عليها ومنع نفقتها الواجبة من كبائر الذنوب بنص القرآن (4:19) ومسلم (1218).",
+        "hi": "क़ुरआन (4:19, 2:228) और मुस्लिम (1218) के अनुसार महर, ख़र्च रोकना व मारपीट करना बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 19, "endAyah": 19, "contextNote": { "ur": "عورتوں کے ساتھ بھلائی اور حسنِ اخلاق کے ساتھ زندگی گزارو۔", "en": "Live with them in kindness and equity.", "ar": "وعاشروهن بالمعروف.", "hi": "उनके साथ भलाई और सद्व्यवहार से रहो।" } },
+        { "surahNumber": 2, "startAyah": 228, "endAyah": 228, "contextNote": { "ur": "عورتوں کے بھی دستور کے مطابق ویسے ہی حقوق ہیں جیسے ان پر ذمہ داریاں ہیں۔", "en": "And due to the wives is similar to what is expected of them, according to what is reasonable.", "ar": "ولهن مثل الذي عليهن بالمعروف.", "hi": "स्त्रियों के भी उचित रूप से वैसे ही अधिकार हैं जैसे उन पर दायित्व हैं।" } }
+      ],
+      "hadithIds": ["muslim_1218", "bukhari_5185"],
+      "worldlyConsequences": {
+        "ur": "گھر کی بربادی، طلاق، اولاد کی نفسیاتی تباہی اور بیوی کی بددعا۔",
+        "en": "Broken marriage, divorce, traumatized children, and loss of blessings in the home.",
+        "ar": "تفكك الأسرة وتدمير نفسية الأبناء والطلاق.",
+        "hi": "घर का टूटना, तलाक़, बच्चों पर गहरा मानसिक आघात और बरकत की कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بیوی پر ظلم اور مہر یا نفقہ مارنے کا قیامت کے دن سخت حساب اور نیکیوں سے ادائیگی کی وعید۔",
+        "en": "Severe accountability before Allah for betraying His trust and oppressing one's wife.",
+        "ar": "حساب شديد يوم القيامة على خيانة أمانة الله وظلم الزوجة.",
+        "hi": "अल्लाह की अमानत में ख़यानत और पत्नी पर अत्याचार का क़यामत में कठोर हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خواتین استحصال کا شکار ہوتی ہیں اور بچے تشدد و بدسلوکی کے ماحول میں پروان چڑھتے ہیں۔",
+        "en": "Normalizes domestic abuse and passes trauma onto the next generation.",
+        "ar": "يُورث العنف الأسري عبر الأجيال ويُضعف بناء المجتمع.",
+        "hi": "घरेलू हिंसा बढ़ती है और अगली पीढ़ी मानसिक आघात में पलती है।"
+      },
+      "preventionSteps": {
+        "ur": ["نبی کریم ﷺ کی گھریلو سیرت (نرمی، مدد، عزت اور صبر) کو اپنا نمونہ بنائیں۔", "مہر خوش دلی سے ادا کریں اور بیوی کے ذاتی مال کا مکمل احترام کریں۔", "گھریلو اختلاف کو چیخ و پکار یا تشدد کے بجائے نرمی و مشورے سے حل کریں۔"],
+        "en": ["Emulate the Prophet's gentleness, patience, and helpfulness at home.", "Pay Mahr faithfully and fully respect her independent property and income.", "Resolve disagreements through calm dialogue rather than shouting or force."],
+        "ar": ["الاقتداء بهدي النبي ﷺ في الرفق بأهله.", "أداء المهر والنفقة بطيب نفس وصيانة مالها الخاص.", "حل الخلافات بالحوار والاحترام."],
+        "hi": ["नबी ﷺ के घरेलू आदर्श—विनम्रता, धैर्य और सम्मान—को अपनाएँ।", "महर व ख़र्च ख़ुशी से अदा करें और उसकी निजी संपत्ति का सम्मान करें।", "विवाद शांति से सुलझाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی توبہ کریں اور ہر قسم کا ظلم و بدکلامی فوراً بند کریں۔", "بیوی سے سچے دل سے معافی مانگیں، رکا ہوا مہر یا نفقہ ادا کریں اور عملی حسنِ سلوک سے اعتماد بحال کریں۔"],
+        "en": ["Repent sincerely to Allah and stop all mistreatment immediately.", "Apologize sincerely to your wife, pay any owed Mahr or maintenance, and demonstrate lasting kindness."],
+        "ar": ["التوبة النصوح والكف الفوري عن كل أذى.", "الاعتذار للزوجة وأداء كل حقوقها المالية والمعنوية."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, दुर्व्यवहार तुरंत बंद करें, पत्नी से क्षमा माँगें और सभी बकाया अधिकार अदा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "مہر، واجب نفقہ، غصب شدہ مال کی واپسی اور بیوی سے معذرت و حسنِ معاشرت لازم ہے۔",
+        "en": "Pay any unpaid Mahr, maintenance, or taken property, and seek her forgiveness through genuine reform.",
+        "ar": "أداء المهر والنفقة ورد أي مال أُخذ منها والاستحلال منها.",
+        "hi": "बकाया महर, ख़र्च और लिया गया धन लौटाना तथा सच्चे दिल से माफ़ी माँगना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "شرعاً بیوی پر شوہر کے والدین یا سسرال کی جبری خدمت فرض نہیں بلکہ اس کا رضاکارانہ حسنِ اخلاق اور احسان ہے؛ اس بنیاد پر بیوی پر ظلم کرنا شرعی طور پر ناجائز ہے۔",
+        "en": "Jurists clearly distinguish obligatory duties from recommended kindness: serving in-laws is a noble voluntary kindness, not an enforceable legal duty that justifies abusing a wife.",
+        "ar": "يفرّق الفقهاء بين الحقوق الواجبة والبرّ المستحب؛ فخدمة أهل الزوج إحسان وفضل لا يجوز الظلم بسببه.",
+        "hi": "विद्वान वाजिब अधिकार और स्वैच्छिक भलाई में स्पष्ट अंतर करते हैं; ससुराल की सेवा एक नेक भलाई है, इस आधार पर पत्नी पर अत्याचार करना नाजायज़ है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:19", "url": "https://quran.com/4/19" },
+        { "title": "Quran 2:228", "url": "https://quran.com/2/228" },
+        { "title": "Sahih Muslim 1218", "url": "https://sunnah.com/muslim:1218" },
+        { "title": "Sahih al-Bukhari 5185", "url": "https://sunnah.com/bukhari:5185" }
+      ],
+      "relatedSinIds": ["violating_husbands_rights", "physical_assault_harm", "miserliness_bukhl"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "violating_husbands_rights",
+      "arabicName": "تضييع حقوق الزوج والنشوز بغير حق",
+      "urduName": "شوہر کے شرعی حقوق پامال کرنا اور ناحق نافرمانی",
+      "englishName": "Violating a Husband's Legitimate Rights",
+      "hindiName": "पति के शरई अधिकारों का हनन और अनुचित अवहेलना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "spousal_children_rights",
+      "subcategoryLabel": { "ur": "ازدواجی اور اولاد کے حقوق", "en": "Spousal & Children's Rights", "ar": "حقوق الزوجين والأبناء", "hi": "पति-पत्नी और बच्चों के अधिकार" },
+      "definition": {
+        "ur": "بیوی کا بغیر شرعی عذر (بیماری، تکلیف یا شوہر کے ظلم کے بغیر) شوہر کے معروف شرعی حقوق ادا نہ کرنا، اس کی امانت میں خیانت کرنا یا بدزبانی و تذلیل کرنا۔",
+        "en": "A wife refusing a husband's lawful, reasonable marital rights without valid excuse (such as illness, harm, or hardship), betraying household trust, or treating him with contempt.",
+        "ar": "تقصير الزوجة في حقوق الزوج الشرعية بالمعروف دون عذر، أو إيذاؤه وإهمال أمانة البيت.",
+        "hi": "बिना किसी वैध कारण (बीमारी, कष्ट या अत्याचार) के पत्नी द्वारा पति के उचित शरई अधिकारों की अवहेलना करना या अपमान करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (2:228، 4:34) میں میاں بیوی دونوں کے باہمی معروف حقوق اور گھر کے نظام کی پاسداری بیان کی گئی ہے، اور صحیح بخاری (5193) میں بغیر عذرِ شرعی کے ازدواجی حق سے انکار کر کے شوہر کو رنجیدہ رکھنے پر سخت تنبیہ وارد ہوئی ہے۔ اہم شرعی توازن: شوہر کی اطاعت صرف 'معروف' (جائز و بھلائی) میں ہے؛ کسی گناہ یا ظلم میں اطاعت جائز نہیں، اور بیماری، حیض یا حقیقی تکلیف میں کوئی گناہ نہیں۔",
+        "en": "The Quran (2:228, 4:34) establishes reciprocal rights and harmony within the household, and Sahih al-Bukhari (5193) warns against refusing lawful marital rights without valid excuse so that the husband spends the night aggrieved. Essential balance: obedience is strictly in what is lawful and reasonable (Ma'ruf)—never in sin, abuse, or during illness, menstruation, or genuine distress.",
+        "ar": "أثبت القرآن الحقوق المتبادلة بالمعروف (2:228، 4:34)، وحذّر البخاري (5193) من الامتناع بغير عذر شرعي. والطاعة مقيدة بالمعروف فقط فلا طاعة في معصية ولا حرج عند المرض أو الأذى.",
+        "hi": "क़ुरआन (2:228, 4:34) और सहीह बुख़ारी (5193) में बिना वैध कारण पति के उचित अधिकारों से इनकार पर चेतावनी दी गई है। यह केवल जायज़ व भलाई की बातों में लागू है—गुनाह, बीमारी या अत्याचार में नहीं।"
+      },
+      "examples": {
+        "ur": ["بغیر بیماری یا عذر کے محض ضد یا سزا کے طور پر ازدواجی حقوق سے انکار کرنا۔", "شوہر کے گھر، عزت یا مال کی امانت میں خیانت کرنا اور ناپسندیدہ افراد کو اجازت کے بغیر بلانا۔", "شوہر کی محنت و احسانات کی مستقل ناشکری اور بدزبانی کرنا۔"],
+        "en": ["Withholding marital affection deliberately as spite or punishment without excuse.", "Misusing the husband's entrusted finances or compromising home privacy without consent.", "Constantly humiliating, cursing, or denying all kindness shown by a devoted husband."],
+        "ar": ["الامتناع عن الحق الزوجي عناداً دون عذر.", "إضاعة أمانة البيت والمال أو إدخال من يكره.", "كثرة الإهانة وكفران الإحسان."],
+        "hi": ["बिना किसी बीमारी या कारण के केवल ज़िद में वैवाहिक अधिकार से इनकार करना।", "घर या धन की अमानत में ख़यानत करना।", "निरंतर अपमान और एहसान-फ़रामोशी करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ میاں بیوی کے حقوق باہمی اعتماد و سکون کا ستون ہیں؛ ان کی پامالی گھر میں نفرت، بداعتمادی اور فتنہ پیدا کرتی ہے۔",
+        "en": "Because reciprocal marital rights sustain peace, affection, and chastity; violating them breeds alienation and breaks homes.",
+        "ar": "لأن أداء الحقوق المتبادلة أساس السكينة والعفة، وتضييعها يهدم استقرار الأسرة.",
+        "hi": "क्योंकि आपसी अधिकारों का सम्मान घर की शांति और पवित्रता की नींव है; इनकी अनदेखी परिवार को तोड़ती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:34) اور صحیح بخاری (5193) میں فرشتوں کی لعنت کی وعید کی بنا پر بغیر شرعی عذر کے مستقل نشوز و حق تلفی کو علماء کبیرہ گناہوں میں شمار کرتے ہیں۔",
+        "en": "Based on Quran (4:34) and the severe warning in Bukhari (5193); persistent refusal of legitimate rights without valid excuse is classified among major sins.",
+        "ar": "عدّه العلماء من الكبائر عند العمد دون عذر لورود الوعيد في البخاري (5193).",
+        "hi": "क़ुरआन (4:34) और सहीह बुख़ारी (5193) की चेतावनी के कारण बिना वैध कारण अधिकारों का हनन गंभीर गुनाह माना जाता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 228, "endAyah": 228, "contextNote": { "ur": "میاں بیوی دونوں کے ایک دوسرے پر دستور کے مطابق معروف حقوق ہیں۔", "en": "Spouses have reciprocal rights upon one another according to fairness.", "ar": "ولهن مثل الذي عليهن بالمعروف.", "hi": "पति-पत्नी दोनों के एक-दूसरे पर उचित अधिकार हैं।" } },
+        { "surahNumber": 4, "startAyah": 34, "endAyah": 34, "contextNote": { "ur": "نیک بیویاں اللہ کی اطاعت گزار اور غیب میں امانت کی حفاظت کرنے والی ہوتی ہیں۔", "en": "Righteous wives are devoutly obedient to Allah and guard trust in the unseen.", "ar": "فالصالحات قانتات حافظات للغيب بما حفظ الله.", "hi": "नेक स्त्रियाँ अल्लाह की आज्ञाकारी और अमानत की रक्षक होती हैं।" } }
+      ],
+      "hadithIds": ["bukhari_5193"],
+      "worldlyConsequences": {
+        "ur": "ازدواجی محبت کا ختم ہونا، گھر میں کشیدگی، اور طلاق یا بیرونی فتنے کا خطرہ۔",
+        "en": "Loss of affection, chronic marital tension, and risk of divorce or emotional estrangement.",
+        "ar": "ذهاب المودة وكثرة الشقاق وخطر الطلاق.",
+        "hi": "वैवाहिक प्रेम की समाप्ति, घरेलू तनाव और तलाक़ का ख़तरा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بغیر شرعی عذر حق سے انکار کر کے شوہر کو ناراض رکھنے پر صبح تک فرشتوں کی لعنت کی وعید (بخاری 5193)۔",
+        "en": "Severe warning in Sahih al-Bukhari (5193) regarding refusing without valid excuse while causing resentment.",
+        "ar": "وعيد لعن الملائكة في البخاري (5193) عند الامتناع بغير عذر.",
+        "hi": "बिना वैध कारण इनकार पर फ़रिश्तों की लानत की चेतावनी (बुख़ारी 5193)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بچوں کی تربیت متاثر ہوتی ہے اور خاندان کا سکون و اعتماد بکھر جاتا ہے۔",
+        "en": "Harms children's emotional security and destabilizes the family unit.",
+        "ar": "يُضعف استقرار الأسرة ويؤثر على تربية الأولاد.",
+        "hi": "बच्चों की परवरिश और पारिवारिक स्थिरता प्रभावित होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["میاں بیوی آپس میں کھل کر جذبات، تکالیف اور ضروریات پر محبت سے بات کریں۔", "گھر کے معاملات میں احترام، شکرگزاری اور عفو و درگزر کو اپنائیں۔", "اختلاف کی صورت میں رشتہ داروں یا سوشل میڈیا پر راز افشا کرنے کے بجائے باوقار اصلاح کریں۔"],
+        "en": ["Communicate openly and kindly about needs, stress, or health issues.", "Practice mutual gratitude, respect, and forgiveness daily.", "Resolve disputes privately or through wise mediation rather than escalating hostility."],
+        "ar": ["الحوار الصادق واللطيف بين الزوجين.", "الشكر المتبادل والتغافل عن الزلات اليسيرة.", "معالجة الخلافات بحكمة دون تشهير."],
+        "hi": ["आपसी ज़रूरतों और समस्याओं पर प्रेम से संवाद करें।", "एक-दूसरे के प्रति आभार, सम्मान और क्षमा का भाव रखें।", "मतभेद को समझदारी से निजी तौर पर सुलझाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ کے حضور توبہ کریں اور معروف حقوق کی ادائیگی شروع کریں۔", "شوہر سے معذرت کر کے محبت و اعتماد بحال کریں۔"],
+        "en": ["Repent sincerely to Allah and fulfill reasonable marital responsibilities.", "Apologize warmly to your husband and rebuild mutual trust."],
+        "ar": ["التوبة النصوح وأداء الحقوق بالمعروف.", "الاعتذار للزوج وتجديد المودة."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, पति से क्षमा माँगें और आपसी विश्वास बहाल करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "شوہر سے معافی، حسنِ سلوک کا آغاز، اور اگر اس کے مال میں کوئی خیانت کی ہو تو اس کی واپسی یا معافی لازم ہے۔",
+        "en": "Seek forgiveness, commit to kind companionship, and return or settle any misused property.",
+        "ar": "الاستحلال من الزوج ورد أي مال أُخذ بغير إذن.",
+        "hi": "पति से क्षमा माँगना, सद्व्यवहार करना और बिना अनुमति लिए गए किसी धन की भरपाई करना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "تمام فقہاء متفق ہیں کہ حیض، بیماری، شدید تھکاوٹ، نفسیاتی تکلیف یا شوہر کے ظلم کی صورت میں انکار پر بیوی پر کوئی گناہ نہیں؛ نیز شوہر پر بھی بیوی کی محبت، نرمی اور جسمانی و جذباتی راحت کا خیال رکھنا واجب ہے۔",
+        "en": "All jurists agree there is ZERO sin during menstruation, illness, exhaustion, emotional harm, or abuse; equally, a husband is obligated to care for his wife's emotional and physical well-being.",
+        "ar": "أجمع العلماء على عدم الإثم عند وجود عذر كالمرض أو الحيض أو الإرهاق أو أذى الزوج، ويجب على الزوج مراعاة حال زوجته برحمة.",
+        "hi": "विद्वान एकमत हैं कि बीमारी, मासिक धर्म, थकान या पति के दुर्व्यवहार की स्थिति में इनकार करने पर पत्नी पर कोई गुनाह नहीं होता।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:228", "url": "https://quran.com/2/228" },
+        { "title": "Quran 4:34", "url": "https://quran.com/4/34" },
+        { "title": "Sahih al-Bukhari 5193", "url": "https://sunnah.com/bukhari:5193" }
+      ],
+      "relatedSinIds": ["violating_wifes_rights", "ingratitude_kufran_niamah", "betrayal_marital_trust"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "neglecting_childrens_rights",
+      "arabicName": "تضييع حقوق الأولاد والجور بينهم",
+      "urduName": "بچوں کے حقوق پامال کرنا اور اولاد میں ناانصافی کرنا",
+      "englishName": "Neglecting Children's Rights & Unfair Favoritism",
+      "hindiName": "बच्चों के अधिकारों की अनदेखी और संतानों में भेदभाव",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "spousal_children_rights",
+      "subcategoryLabel": { "ur": "ازدواجی اور اولاد کے حقوق", "en": "Spousal & Children's Rights", "ar": "حقوق الزوجين والأبناء", "hi": "पति-पत्नी और बच्चों के अधिकार" },
+      "definition": {
+        "ur": "اولاد کی دینی و اخلاقی تربیت، نفقہ، شفقت اور تحفظ میں غفلت برتنا، یا تحائف و سلوک میں بیٹے اور بیٹی یا بچوں کے درمیان ناانصافی کرنا۔",
+        "en": "Neglecting children's Islamic upbringing, financial support, affection, and safety, or showing unfair favoritism among children (including favoring sons over daughters).",
+        "ar": "التفريط في تربية الأولاد والنفقة عليهم وحمايتهم، أو التفضيل الجائر بينهم في العطية والمعاملة.",
+        "hi": "बच्चों की धार्मिक-नैतिक परवरिश, भरण-पोषण, स्नेह व सुरक्षा में लापरवाही करना या उपहार व व्यवहार में भेदभाव करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (التحریم 66:6) میں اپنے آپ کو اور اپنے اہل و عیال کو جہنم کی آگ سے بچانے کا حکم ہے۔ متفق علیہ حدیث (بخاری 2587، مسلم 1623) میں رسول اللہ ﷺ نے ایک بچے کو خاص تحفہ دے کر باقی کو محروم کرنے کو 'ظلم' قرار دیا اور فرمایا: 'اللہ سے ڈرو اور اپنی اولاد کے درمیان عدل کرو۔'",
+        "en": "The Quran (66:6) commands parents to protect themselves and their families from the Fire. In Sahih al-Bukhari (2587) and Sahih Muslim (1623), the Prophet ﷺ refused to witness an unequal gift to one child, calling it injustice and commanding: 'Fear Allah and treat your children equitably.'",
+        "ar": "أمر الله بوقاية الأهل من النار (66:6)، وفي الصحيحين (البخاري 2587، مسلم 1623): اتقوا الله واعدلوا بين أولادكم، وسمّى التفضيل بغير مسوّغ جوراً.",
+        "hi": "क़ुरआन (66:6) में परिवार की सुरक्षा व तर्बियत का आदेश है, और बुख़ारी (2587) व मुस्लिम (1623) में नबी ﷺ ने संतानों के बीच न्याय करने का स्पष्ट आदेश दिया और भेदभाव को अन्याय बताया।"
+      },
+      "examples": {
+        "ur": ["بیٹوں کو تعلیم، تحائف اور جائیداد دینا اور بیٹیوں کو نظرانداز یا محروم کرنا۔", "بچوں کی نماز، اخلاق اور آن لائن سرگرمیوں کی تربیت سے بالکل غافل رہنا۔", "بچوں پر بے رحمانہ تشدد کرنا، گالیاں دینا یا طلاق کے بعد ان کا نفقہ بند کر دینا۔"],
+        "en": ["Giving gifts, education, or property to sons while neglecting daughters.", "Completely ignoring children's prayers, character development, and online safety.", "Physically or verbally abusing children, or cutting off child support after divorce."],
+        "ar": ["تفضيل الذكور على الإناث في العطايا والمعاملة.", "إهمال تعليم الأولاد الصلاة والأخلاق ومراقبتهم.", "تعنيف الأطفال أو قطع نفقتهم بعد الطلاق."],
+        "hi": ["बेटों को अधिक उपहार व सुविधाएँ देकर बेटियों को नज़रअंदाज़ करना।", "बच्चों की नमाज़, नैतिकता और ऑनलाइन सुरक्षा की अनदेखी करना।", "बच्चों से मारपीट या तलाक़ के बाद उनका ख़र्च रोक देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اولاد اللہ کی امانت ہے؛ ان کے حقوق کی پامالی بچوں کے دلوں میں حسد و نفرت پیدا کرتی ہے اور ان کی دنیا و آخرت خراب کرتی ہے۔",
+        "en": "Because children are a trust from Allah; neglect and favoritism plant lifelong resentment among siblings and harm their faith and well-being.",
+        "ar": "لأن الأولاد أمانة ورعية؛ فالجور بينهم يزرع الحقد والإهمال يضيع دينهم ودنياهم.",
+        "hi": "क्योंकि बच्चे अल्लाह की अमानत हैं; भेदभाव से भाई-बहनों में ईर्ष्या पैदा होती है और उनका भविष्य बिगड़ता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (66:6) اور بخاری (2587) و مسلم (1623)؛ بچوں کا واجب نفقہ روکنا، ظلم و تشدد اور دینی تربیت بالکل ترک کرنا کبیرہ گناہ ہے، جبکہ عطایا (ہبہ) میں برابری پر حنابلہ و ظاہریہ وجوب اور جمہور سخت استحباب/کراہتِ تفضیل بیان کرتے ہیں۔",
+        "en": "Grounded in Quran (66:6), Bukhari (2587), and Muslim (1623). Abandoning obligatory child support, abuse, or total neglect of upbringing is a major sin; regarding equal gifts, Hanbali and Zahiri jurists rule equality strictly obligatory while other schools strongly urge it and censure unjust favoritism.",
+        "ar": "إهمال النفقة والتربية الواجبة وتعنيف الصغار كبيرة؛ وفي التسوية في الهبة أوجبها الحنابلة والظاهرية وشدد الجمهور في كراهة التفضيل بلا مبرر.",
+        "hi": "क़ुरआन (66:6) और बुख़ारी (2587) के अनुसार बच्चों का ख़र्च रोकना व हिंसा बड़ा गुनाह है, जबकि उपहारों में समानता पर कुछ विद्वान इसे वाजिब और अन्य अत्यंत आवश्यक मानते हैं।"
+      },
+      "quranReferences": [
+        { "surahNumber": 66, "startAyah": 6, "endAyah": 6, "contextNote": { "ur": "اپنے آپ کو اور اپنے اہل و عیال کو جہنم کی آگ سے بچاؤ۔", "en": "Protect yourselves and your families from a Fire.", "ar": "قوا أنفسكم وأهليكم ناراً.", "hi": "स्वयं को और अपने परिवार को जहन्नम की आग से बचाओ।" } }
+      ],
+      "hadithIds": ["bukhari_2587", "muslim_1623"],
+      "worldlyConsequences": {
+        "ur": "اولاد میں آپسی عداوت، والدین سے دوری، ذہنی امراض اور نافرمانی کا پھیلنا۔",
+        "en": "Sibling rivalries, alienation from parents, emotional wounds, and rebellious behavior.",
+        "ar": "العداوة بين الإخوة وعقوق الآباء مستقبلاً والاضطراب النفسي.",
+        "hi": "भाई-बहनों में दुश्मनी, माता-पिता से दूरी और बच्चों में मानसिक समस्याएँ।"
+      },
+      "afterlifeWarnings": {
+        "ur": "رعیت (اہل و عیال) کی ذمہ داری میں خیانت پر قیامت کے دن سخت بازپرس ہوگی (بخاری 7151)۔",
+        "en": "Severe accountability before Allah for betraying the guardianship of one's household (Bukhari 7151).",
+        "ar": "المساءلة الشديدة يوم القيامة عن تضييع الرعية والأمانة.",
+        "hi": "परिवार की ज़िम्मेदारी में लापरवाही पर क़यामत के दिन कड़ा हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "غیر متوازن اور نظرانداز کی گئی نسل پورے معاشرے کے اخلاقی مستقبل کو کمزور کر دیتی ہے۔",
+        "en": "Neglected and mistreated children grow up carrying wounds that weaken the next generation of families.",
+        "ar": "تنشئة جيل متأزم نفسياً وأخلاقياً يضعف الأمة بأسرها.",
+        "hi": "उपेक्षित और दुखी बचपन पूरे समाज के नैतिक भविष्य को कमज़ोर करता है।"
+      },
+      "preventionSteps": {
+        "ur": ["بچوں کو محبت، وقت، اچھی صحبت اور عمر کے مطابق دینی و دنیوی تعلیم دیں۔", "تحائف اور جیب خرچ میں تمام بیٹوں اور بیٹیوں کے ساتھ یکساں عدل رکھیں۔", "غصے کے بجائے نرمی، مثال اور مستقل مکالمے سے تربیت کریں۔"],
+        "en": ["Invest daily affection, time, and balanced Islamic and worldly education in every child.", "Be strictly fair in gifts and treatment across all sons and daughters.", "Guide with patience, warmth, and good example rather than harshness."],
+        "ar": ["إعطاء الأبناء الحب والوقت والتربية الصالحة.", "العدل التام بين الذكور والإناث في العطايا والمعاملة.", "الرفق والحوار بدلاً من القسوة."],
+        "hi": ["बच्चों को स्नेह, समय और अच्छी शिक्षा दें।", "बेटे-बेटियों सभी के साथ उपहार व व्यवहार में पूरा न्याय करें।", "कठोरता के बजाय प्यार और संवाद से सिखाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["گزشتہ غفلت یا ناانصافی پر اللہ سے توبہ کریں۔", "اگر کسی بچے کو ناحق زیادہ تحفہ دیا ہو تو باقی بچوں کو بھی برابر دیں یا واپس لے کر عدل قائم کریں، اور نظرانداز بچوں کی دل جوئی کریں۔"],
+        "en": ["Repent to Allah for past neglect or favoritism.", "Equalize unfair gifts among remaining children (or revoke the unequal gift) and actively nurture neglected children."],
+        "ar": ["التوبة النصوح.", "إصلاح الجور بإعطاء سائر الأولاد مثله أو الرجوع فيه، وتدارك التقصير في التربية والنفقة."],
+        "hi": ["पिछली लापरवाही या भेदभाव से तौबा करें, अन्य बच्चों को भी बराबर हक दें और उनकी परवरिश पर पूरा ध्यान दें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "رکا ہوا واجب نفقہ ادا کرنا، تحائف میں عدل بحال کرنا اور متاثرہ اولاد سے محبت و معذرت کا اظہار کرنا۔",
+        "en": "Pay any unpaid child support, restore fairness in gifts, and repair emotional bonds with neglected children.",
+        "ar": "أداء النفقة المتأخرة وتحقيق العدل بين الأبناء وجبر خواطرهم.",
+        "hi": "बकाया भरण-पोषण देना, उपहारों में न्याय करना और उपेक्षित बच्चों का दिल जीतना।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء نے واضح کیا ہے کہ کسی بچے کی حقیقی ضرورت (مثلاً علاج، تعلیمی فیس، معذوری یا شادی کے اخراجات) پر ضرورت کے مطابق خرچ کرنا ناانصافی نہیں، بلکہ اصل ممانعت بلاضرورت محض تحفے یا جائیداد کی تقسیم میں تفریق کرنے پر ہے۔",
+        "en": "Jurists clarify that meeting a specific child's genuine need (medical treatment, disability support, or tuition) is NOT unfair favoritism; the prohibition targets arbitrary favoritism in gifts and wealth distribution.",
+        "ar": "لا يدخل في الجور تلبية حاجة خاصة لأحد الأولاد كعلاج أو تعليم أو إعاقة بقدر الحاجة، وإنما الممنوع التفضيل في العطية المجردة.",
+        "hi": "किसी बच्चे की वास्तविक आवश्यकता (इलाज, शिक्षा या विकलांगता) पर ख़र्च करना भेदभाव नहीं है; मनाही बिना कारण उपहार या संपत्ति में पक्षपात की है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 66:6", "url": "https://quran.com/66/6" },
+        { "title": "Sahih al-Bukhari 2587", "url": "https://sunnah.com/bukhari:2587" },
+        { "title": "Sahih Muslim 1623", "url": "https://sunnah.com/muslim:1623" }
+      ],
+      "relatedSinIds": ["unjust_inheritance_denial", "disobedience_parents", "violating_wifes_rights"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "mistreating_orphans_weak",
+      "arabicName": "قهر اليتيم ودعّه وإهانة الضعفاء",
+      "urduName": "یتیموں کو جھڑکنا، دھکے دینا اور کمزوروں کی تذلیل کرنا",
+      "englishName": "Mistreating Orphans & Humiliating the Vulnerable",
+      "hindiName": "अनाथों को झिड़कना और कमज़ोरों का अपमान करना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "vulnerable_community",
+      "subcategoryLabel": { "ur": "یتیموں، پڑوسیوں اور کمزوروں کے حقوق", "en": "Orphans, Neighbors & Vulnerable Groups", "ar": "حقوق الأيتام والجيران والضعفاء", "hi": "अनाथों, पड़ोसियों और कमज़ोरों के अधिकार" },
+      "definition": {
+        "ur": "یتیم بچوں، بیواؤں، معذوروں، غریبوں یا بے سہارا افراد پر سختی کرنا، انہیں جھڑکنا، ان کے حقوق دبانا یا ان کی تذلیل کرنا۔",
+        "en": "Rebuking, oppressing, neglecting, humiliating, or exploiting orphans, widows, the disabled, or the poor.",
+        "ar": "إهانة اليتيم وقهره ودعّه عن حقه والتجبر على الأرامل والمساكين والضعفاء.",
+        "hi": "अनाथ बच्चों, विधवाओं, दिव्यांगों या असहाय लोगों को झिड़कना, अपमानित करना या उनके अधिकार दबाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الضحیٰ 93:9) میں صریح حکم ہے: 'پس یتیم پر سختی نہ کرو'، اور سورۃ الماعون (107:1-2) میں یتیم کو دھکے دینے والے کو دین کو جھٹلانے والوں کی علامت بتایا گیا ہے۔ صحیح بخاری (5304) میں یتیم کی کفالت کرنے والے کو جنت میں نبی کریم ﷺ کے ساتھ دو انگلیوں کی طرح قریب ہونے کی بشارت ہے—جس کے برعکس یتیم کی دل آزاری شدید محرومی و گناہ ہے۔",
+        "en": "The Quran commands directly: 'As for the orphan, do not oppress him' (93:9), and identifies the one who harshly pushes away the orphan as denying the religion (107:1-2). Sahih al-Bukhari (5304) promises the caretaker of an orphan closeness to the Prophet ﷺ in Paradise like two fingers together—highlighting how grave cruelty to them is.",
+        "ar": "قال تعالى: فأما اليتيم فلا تقهر (93:9)، ووصف الذي يدعّ اليتيم بتكذيب الدين (107:1-2)، وبشّر البخاري (5304) كافل اليتيم بمرافقة النبي ﷺ في الجنة.",
+        "hi": "क़ुरआन (93:9, 107:1-2) में अनाथ पर सख़्ती करने और उसे धकेलने की कठोर निंदा है, जबकि बुख़ारी (5304) में अनाथ की देखभाल करने वाले को जन्नत में नबी ﷺ के क़रीब होने की ख़ुशख़बरी है।"
+      },
+      "examples": {
+        "ur": ["یتیم بچے سے گھر میں نوکروں جیسا سلوک کرنا اور اپنے بچوں سے کم تر رکھنا۔", "بیوہ اور یتیموں کو گھر سے نکالنا یا ان کی مدد کے نام پر ذلیل کرنا۔", "غریب، سائل یا معذور شخص کو حقارت سے جھڑکنا اور دھتکارنا۔"],
+        "en": ["Treating an orphaned relative like a servant while pampering one's own children.", "Evicting widows and orphans or humiliating them when offering help.", "Harshly scolding, mocking, or pushing away a poor or disabled person."],
+        "ar": ["معاملة اليتيم كخادم وتمييز الأبناء عليه في القسوة.", "إهانة الأرملة والأيتام أو طردهم.", "نهر الفقراء والمعاقين واحتقارهم."],
+        "hi": ["अनाथ रिश्तेदार से नौकर जैसा व्यवहार करना।", "विधवा और अनाथों को घर से निकालना या अपमानित करना।", "ग़रीब या दिव्यांग व्यक्ति को झिड़कना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یتیم اور بے سہارا افراد کے پاس دنیوی سہارا نہیں ہوتا؛ ان پر ظلم دل کی انتہائی سختی اور قرآنی حکم کی کھلی نافرمانی ہے۔",
+        "en": "Because orphans and the helpless lack worldly protectors; harming them reflects extreme hard-heartedness and defies direct Quranic commands.",
+        "ar": "لأنه ظلم لمن لا نصير له ودليل على قسوة القلب ومخالفة صريحة للقرآن.",
+        "hi": "क्योंकि असहाय लोगों का कोई सांसारिक सहारा नहीं होता; उन पर अत्याचार दिल की कठोरता और क़ुरआन की नाफ़रमानी है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (93:9، 107:1-2) کی صریح ممانعت و شدید مذمت کی بنا پر یتیم اور کمزور پر ظلم و قہر کبیرہ گناہ ہے۔",
+        "en": "Major sin based on explicit Quranic prohibition and condemnation (93:9, 107:1-2) alongside Bukhari (5304).",
+        "ar": "من الكبائر بنص القرآن (93:9، 107:1-2) لكونه ظلماً لأضعف فئات المجتمع.",
+        "hi": "क़ुरआन (93:9, 107:1-2) की कठोर निंदा के आधार पर अनाथ व कमज़ोर पर अत्याचार बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 93, "startAyah": 9, "endAyah": 9, "contextNote": { "ur": "پس یتیم پر ہرگز سختی نہ کرو۔", "en": "So as for the orphan, do not oppress him.", "ar": "فأما اليتيم فلا تقهر.", "hi": "अतः अनाथ पर सख़्ती न करो।" } },
+        { "surahNumber": 107, "startAyah": 1, "endAyah": 2, "contextNote": { "ur": "دین کو جھٹلانے والے کی علامت یہ ہے کہ وہ یتیم کو دھکے دیتا ہے۔", "en": "That is the one who drives away the orphan.", "ar": "فذلك الذي يدع اليتيم.", "hi": "वही है जो अनाथ को धकेलता है।" } }
+      ],
+      "hadithIds": ["bukhari_5304"],
+      "worldlyConsequences": {
+        "ur": "دل کی سختی، اللہ کی مدد سے محرومی اور بے سہارا کی بددعا کا خوف۔",
+        "en": "Hardness of heart, loss of Allah's support, and the unanswered-barrier prayer of the wronged.",
+        "ar": "قسوة القلب وحرمان التوفيق ودعوة اليتيم المظلوم.",
+        "hi": "दिल की कठोरता, अल्लाह की मदद से दूरी और असहाय की बद्दुआ।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ الماعون میں سخت مذمت اور قیامت کے دن کمزوروں پر کیے گئے ظلم کا سخت حساب۔",
+        "en": "Stern condemnation in Surah al-Ma'un and severe reckoning on Judgment Day.",
+        "ar": "الذم الشديد في سورة الماعون والحساب العسير على قهر الضعفاء.",
+        "hi": "सूरह अल-माऊन में कठोर निंदा और क़यामत के दिन भारी जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بے سہارا بچے ٹوٹ پھوٹ اور استحصال کا شکار ہو کر معاشرے میں محرومی محسوس کرتے ہیں۔",
+        "en": "Leaves orphaned children traumatized, vulnerable to exploitation, and alienated from society.",
+        "ar": "يُدمّر نفسية الأيتام ويعرّضهم للضياع ويمزق التكافل.",
+        "hi": "अनाथ बच्चे मानसिक रूप से टूट जाते हैं और समाज की करुणा समाप्त होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["یتیم کے سر پر شفقت سے ہاتھ رکھیں اور اسے اپنے بچوں جیسا احترام و پیار دیں۔", "یتیموں اور بیواؤں کی خاموشی سے عزتِ نفس بچا کر مدد کریں۔", "اگر کسی سائل کو کچھ نہ دے سکیں تو نرمی اور اچھی بات سے معذرت کریں۔"],
+        "en": ["Show warmth, dignity, and equal affection to orphaned children.", "Support widows and orphans discreetly while protecting their self-respect.", "If unable to give to someone in need, decline gently with kind words."],
+        "ar": ["مسح رأس اليتيم وإكرامه كالأبناء.", "مساعدة الأرامل والأيتام بستر وعزة نفس.", "رد السائل بقول معروف عند عدم القدرة."],
+        "hi": ["अनाथ बच्चों को अपने बच्चों जैसा स्नेह और सम्मान दें।", "विधवाओं व अनाथों की आत्मसम्मान बचाकर सहायता करें।", "मदद न कर सकें तो विनम्र शब्दों में बात करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً سختی اور بدسلوکی بند کریں اور اللہ سے سچی توبہ کریں۔", "جس یتیم یا کمزور کا دل دکھایا ہو اس کی دل جوئی، معذرت اور عملی خیرخواہی کریں۔"],
+        "en": ["Stop all harshness immediately and repent sincerely to Allah.", "Apologize, show genuine care, and restore any withheld rights or support."],
+        "ar": ["الكف الفوري والتوبة النصوح.", "جبر خاطر اليتيم والإحسان إليه ورد أي حق ضُيّع عليه."],
+        "hi": ["सख़्ती तुरंत बंद करें, सच्ची तौबा करें और पीड़ित अनाथ का दिल जीतकर उसके अधिकार बहाल करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر یتیم کا کوئی مال یا حق دبایا ہو تو مکمل واپسی، اور دل آزاری پر شفقت، معذرت اور عملی کفالت۔",
+        "en": "Return any usurped property in full and repair emotional harm through apology and active care.",
+        "ar": "رد أي مال أو حق للغلام والاعتذار والإحسان المستمر له.",
+        "hi": "किसी भी दबे हुए धन या हक़ को लौटाना और स्नेह व देखभाल से दिल जोड़ना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "یتیم کی اچھی تعلیم و اخلاقی تربیت کے لیے نرمی و حکمت سے رہنمائی کرنا سختی یا قہر نہیں بلکہ خیرخواہی ہے؛ مذمت ظلم، تذلیل اور بے رحمی کی ہے۔",
+        "en": "Gentle, loving moral guidance for an orphan's education is kindness, not oppression; the prohibition targets cruelty, humiliation, and exploitation.",
+        "ar": "التوجيه التربوي الرحيم لليتيم من الإحسان، أما القهر والإهانة والاستغلال فمحرم.",
+        "hi": "अनाथ की भलाई के लिए प्रेमपूर्ण मार्गदर्शन नेकी है; मनाही क्रूरता, अपमान और शोषण की है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 93:9", "url": "https://quran.com/93/9" },
+        { "title": "Quran 107:1-2", "url": "https://quran.com/107/1-2" },
+        { "title": "Sahih al-Bukhari 5304", "url": "https://sunnah.com/bukhari:5304" }
+      ],
+      "relatedSinIds": ["consuming_orphan_wealth", "general_oppression_zulm", "mocking_ridiculing_people"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "harming_neighbors",
+      "arabicName": "إيذاء الجار",
+      "urduName": "پڑوسیوں کو تکلیف اور اذیت دینا",
+      "englishName": "Harming & Mistreating Neighbors",
+      "hindiName": "पड़ोसियों को कष्ट और परेशानी देना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "vulnerable_community",
+      "subcategoryLabel": { "ur": "یتیموں، پڑوسیوں اور کمزوروں کے حقوق", "en": "Orphans, Neighbors & Vulnerable Groups", "ar": "حقوق الأيتام والجيران والضعفاء", "hi": "अनाथों, पड़ोसियों और कमज़ोरों के अधिकार" },
+      "definition": {
+        "ur": "پڑوسی (خواہ مسلمان ہو یا غیر مسلم، رشتہ دار ہو یا اجنبی) کو زبان، شور شرابے، گندگی، جھانکنے، پارکنگ یا کسی بھی شر سے تکلیف پہنچانا۔",
+        "en": "Causing harm or distress to a neighbor—Muslim or non-Muslim—through noise, trash, blocking access, invading privacy, verbal abuse, or malice.",
+        "ar": "إلحاق الأذى بالجار (مسلماً كان أو غير مسلم) بالقول أو الفعل أو الإزعاج أو انتهاك الخصوصية.",
+        "hi": "पड़ोसी (चाहे मुस्लिम हो या ग़ैर-मुस्लिम) को शोर, गंदगी, रास्ता रोकने, अपशब्दों या किसी भी शर से तकलीफ़ पहुँचाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:36) میں قریبی اور اجنبی دونوں پڑوسیوں کے ساتھ حسنِ سلوک کا حکم ہے۔ صحیح بخاری (6016) میں رسول اللہ ﷺ نے تین بار قسم کھا کر فرمایا: 'واللہ وہ (کامل) مومن نہیں جس کے شر سے اس کا پڑوسی محفوظ نہ ہو۔' اور صحیح مسلم (46) میں فرمایا: 'وہ شخص جنت میں داخل نہیں ہوگا جس کے شر سے اس کا پڑوسی محفوظ نہ ہو۔'",
+        "en": "The Quran (4:36) commands kindness to both close and distant neighbors. In Sahih al-Bukhari (6016), the Prophet ﷺ swore three times: 'By Allah, he does not truly believe whose neighbor is not safe from his harm,' and Sahih Muslim (46) warns he will not enter Paradise.",
+        "ar": "أمر الله بالإحسان للجار ذي القربى والجار الجنب (4:36)، وأقسم النبي ﷺ في البخاري (6016): والله لا يؤمن من لا يأمن جاره بوائقه، وفي مسلم (46) لا يدخل الجنة.",
+        "hi": "क़ुरआन (4:36) में पड़ोसियों से भलाई का आदेश है, और बुख़ारी (6016) व मुस्लिम (46) में कहा गया है कि जिसके शर से उसका पड़ोसी सुरक्षित न हो, उसका ईमान पूर्ण नहीं।"
+      },
+      "examples": {
+        "ur": ["پڑوسی کے دروازے کے سامنے گاڑی کھڑی کرنا یا کوڑا اور گندا پانی پھینکنا۔", "رات گئے تیز آواز میں موسیقی، شور یا ہنگامہ کر کے پڑوسیوں کا آرام خراب کرنا۔", "پڑوسی کی غیبت کرنا، گھر میں جھانکنا یا اس کے اہلِ خانہ کی عزت میں خیانت کرنا۔"],
+        "en": ["Blocking a neighbor's driveway or throwing garbage/water onto their property.", "Playing loud noise late at night that disturbs neighbors' sleep and sick elders.", "Peeking into a neighbor's home, gossiping about them, or harming their family's honor."],
+        "ar": ["إغلاق مدخل الجار بالسيارة أو إلقاء القمامة أمام بيته.", "إزعاج الجيران بالأصوات المرتفعة ليلاً.", "التلصص على بيت الجار أو إيذاء أهله."],
+        "hi": ["पड़ोसी के दरवाज़े पर गाड़ी खड़ी करना या कूड़ा फेंकना।", "देर रात तेज़ शोर करके उनकी नींद ख़राब करना।", "पड़ोसी के घर में झाँकना या उनकी बुराई करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ پڑوسی کے حقوق کی اہمیت اتنی زیادہ ہے کہ جبریلؑ کی بار بار وصیت پر نبی ﷺ کو گمان ہوا کہ شاید پڑوسی کو وارث بنا دیا جائے گا؛ اسے ستانا ایمان کے تقاضوں کے خلاف ہے۔",
+        "en": "Because neighborly safety is fundamental to Islamic faith and social peace; harming a neighbor directly contradicts complete faith.",
+        "ar": "لعظم حق الجار في الشرع، وإيذاؤه ينافي كمال الإيمان ويفسد أمن الأحياء.",
+        "hi": "क्योंकि पड़ोसी की सुरक्षा ईमान की प्रमुख पहचान है; उसे सताना ईमान के तकाज़े के विरुद्ध है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:36) اور صحیح بخاری (6016) و صحیح مسلم (46) میں جنت سے محرومی اور نفیِ ایمان کی شدید وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin given the emphatic warnings in Sahih al-Bukhari (6016) and Sahih Muslim (46).",
+        "ar": "من الكبائر بالإجماع لنفي كمال الإيمان والوعيد في الصحيحين (البخاري 6016، مسلم 46).",
+        "hi": "सहीह बुख़ारी (6016) और मुस्लिम (46) की कठोर चेतावनी के अनुसार यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 36, "endAyah": 36, "contextNote": { "ur": "قریبی پڑوسی اور اجنبی پڑوسی دونوں کے ساتھ احسان کا حکم۔", "en": "Command to do good to the neighbor who is near of kin and the neighbor who is a stranger.", "ar": "والجار ذي القربى والجار الجنب.", "hi": "क़रीबी और दूर के दोनों पड़ोसियों से भलाई करने का आदेश।" } }
+      ],
+      "hadithIds": ["bukhari_6016", "muslim_46"],
+      "worldlyConsequences": {
+        "ur": "محلے میں مستقل دشمنی، ذہنی بے سکونی اور مصیبت کے وقت ہمدردوں سے محرومی۔",
+        "en": "Turns home life into constant neighborhood hostility and isolates you during emergencies.",
+        "ar": "العداوة في الحي وضيق العيش وفقدان النصير عند الشدة.",
+        "hi": "मोहल्ले में निरंतर तनाव और मुसीबत के समय सहयोग से वंचित रहना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "نفیِ کمالِ ایمان اور جنت سے محرومی کی سخت نبوی وعید (بخاری 6016، مسلم 46)۔",
+        "en": "Severe Prophetic warning of lacking faith and being barred from Paradise (Bukhari 6016, Muslim 46).",
+        "ar": "الوعيد بعدم دخول الجنة في صحيح مسلم (46).",
+        "hi": "सहीह मुस्लिम (46) में जन्नत से वंचित होने की कठोर चेतावनी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "محلے اور عمارتیں غیر محفوظ اور کشیدہ بن جاتی ہیں اور معاشرتی بھائی چارہ ختم ہوتا ہے۔",
+        "en": "Destroys neighborhood peace, safety, and mutual care.",
+        "ar": "يُفسد أمن الأحياء ويمزق الترابط المجتمعي.",
+        "hi": "मोहल्ले और समाज की शांति व भाईचारा समाप्त हो जाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["پڑوسی کو سلام کریں، کبھی کبھار کھانا یا تحفہ بھیجیں اور اس کی نجی زندگی کا احترام کریں۔", "گھر کی تعمیر، صفائی، پارکنگ اور آواز کے معاملے میں پڑوسی کی راحت کو مقدم رکھیں۔", "پڑوسی کی چھوٹی کوتاہی پر صبر اور نرمی سے معاملہ حل کریں۔"],
+        "en": ["Greet neighbors warmly, share food or gifts occasionally, and respect their privacy.", "Be considerate about noise, trash, parking, and home renovations.", "Handle minor neighborhood annoyances with patience and polite conversation."],
+        "ar": ["إفشاء السلام وإهداء الطعام للجار وحفظ حرمته.", "مراعاة الهدوء والنظافة والوقوف المناسب.", "الصبر على أذى الجار ومعالجة الخلاف برفق."],
+        "hi": ["पड़ोसी को सलाम करें, कभी-कभी भोजन या उपहार भेजें और उनकी निजता का सम्मान करें।", "शोर, सफ़ाई व पार्किंग में उनकी सुविधा का ध्यान रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً تکلیف کا سبب (شور، قبضہ، گندگی وغیرہ) ختم کریں اور اللہ سے توبہ کریں۔", "پڑوسی کے پاس جا کر خندہ پیشانی سے معافی مانگیں اور حسنِ سلوک کی نئی ابتدا کریں۔"],
+        "en": ["Immediately remove the source of harm and repent to Allah.", "Visit your neighbor warmly to apologize and begin a new chapter of kindness."],
+        "ar": ["إزالة سبب الأذى فوراً والتوبة.", "الاعتذار للجار والإحسان إليه."],
+        "hi": ["कष्ट का कारण तुरंत समाप्त करें, अल्लाह से तौबा करें और पड़ोसी से माफ़ी माँगकर अच्छे संबंध शुरू करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "تکلیف کا ازالہ، اگر پڑوسی کی دیوار یا پراپرٹی کو نقصان پہنچایا ہو تو اس کی مرمت/تلافی، اور اس سے معافی طلب کرنا لازم ہے۔",
+        "en": "Remove the nuisance, repair or pay for any damage caused to their property, and ask forgiveness.",
+        "ar": "إزالة الأذى وضمان ما أُتلف من ممتلكات الجار والاستحلال منه.",
+        "hi": "पड़ोसी की संपत्ति को हुई किसी भी क्षति की भरपाई और उनसे क्षमा याचना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علماء متفق ہیں کہ تکلیف نہ دینا ہر پڑوسی (مسلمان ہو یا غیر مسلم) کا قطعی واجب حق ہے، جبکہ تحائف دینا اور مزید احسان کرنا بلند درجے کی مستحب نیکی ہے۔",
+        "en": "Scholars unanimously agree that refraining from harm is strictly obligatory toward every neighbor—Muslim or non-Muslim alike—while gifts and extra generosity are highly rewarded Sunnah.",
+        "ar": "أجمع العلماء أن كف الأذى واجب لكل جار مسلماً كان أو غير مسلم، والزيادة في الإحسان والهدايا مستحبة مؤكدة.",
+        "hi": "विद्वान एकमत हैं कि कष्ट न देना हर पड़ोसी (मुस्लिम या ग़ैर-मुस्लिम) का वाजिब हक़ है, और उपहार व भलाई श्रेष्ठ सुन्नत है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:36", "url": "https://quran.com/4/36" },
+        { "title": "Sahih al-Bukhari 6016", "url": "https://sunnah.com/bukhari:6016" },
+        { "title": "Sahih Muslim 46", "url": "https://sunnah.com/muslim:46" }
+      ],
+      "relatedSinIds": ["harming_people_pathways", "spying_prying_tajassus", "entering_homes_without_permission"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "mistreating_employees_servants",
+      "arabicName": "ظلم العمال والخدم وتكليفهم فوق طاقتهم",
+      "urduName": "ملازمین اور گھریلو خادموں پر ظلم، تشدد اور طاقت سے زیادہ بوجھ",
+      "englishName": "Mistreating Employees, Domestic Workers & Overburdening Staff",
+      "hindiName": "कर्मचारियों व घरेलू सहायकों से दुर्व्यवहार और अत्यधिक बोझ डालना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "vulnerable_community",
+      "subcategoryLabel": { "ur": "یتیموں، پڑوسیوں اور کمزوروں کے حقوق", "en": "Orphans, Neighbors & Vulnerable Groups", "ar": "حقوق الأيتام والجيران والضعفاء", "hi": "अनाथों, पड़ोसियों और कमज़ोरों के अधिकार" },
+      "definition": {
+        "ur": "گھریلو ملازمین، مزدوروں یا ماتحت عملے کے ساتھ توہین آمیز سلوک کرنا، مارپیٹ کرنا، یا ان کی طاقت و معاہدے سے زیادہ کام کا بوجھ ڈالنا۔",
+        "en": "Verbally degrading, striking, exploiting, or forcing domestic workers, laborers, or subordinates to perform work beyond their capacity or fair agreement.",
+        "ar": "إهانة الخدم والموظفين أو ضربهم أو تكليفهم من العمل ما لا يطيقون دون إعانة أو إنصاف.",
+        "hi": "घरेलू सहायकों, मज़दूरों या अधीनस्थ कर्मचारियों का अपमान करना, मारपीट करना या क्षमता व समझौते से अधिक काम का बोझ डालना।"
+      },
+      "explanation": {
+        "ur": "متفق علیہ حدیث (بخاری 30، مسلم 1661) میں رسول اللہ ﷺ نے ماتحتوں کے بارے میں عظیم انسانی منشور عطا فرمایا: 'وہ تمہارے بھائی ہیں جنہیں اللہ نے تمہارے ماتحت کیا ہے؛ انہیں وہی کھلاؤ جو خود کھاتے ہو، ویسا پہناؤ جیسا خود پہنتے ہو، اور ان پر اتنا بوجھ نہ ڈالو جو ان کی طاقت سے زیادہ ہو، اور اگر ڈالو تو خود ان کی مدد کرو۔'",
+        "en": "In Sahih al-Bukhari (30) and Sahih Muslim (1661), the Prophet ﷺ established a timeless charter of worker dignity: 'They are your brothers whom Allah placed under your care. Feed them from what you eat, clothe them from what you wear, and do not burden them beyond their capacity; if you do, assist them yourselves.'",
+        "ar": "في الصحيحين (البخاري 30، مسلم 1661): إخوانكم خولكم جعلهم الله تحت أيديكم ... ولا تكلفوهم ما يغلبهم فإن كلفتموهم فأعينوهم.",
+        "hi": "सहीह बुख़ारी (30) और मुस्लिम (1661) में नबी ﷺ ने कहा कि वे तुम्हारे भाई हैं; उन्हें वैसा ही खिलाओ-पहनाओ जैसा ख़ुद इस्तेमाल करते हो और उन पर क्षमता से अधिक बोझ न डालो।"
+      },
+      "examples": {
+        "ur": ["گھریلو ملازمہ یا کم عمر خادم کو جھڑکنا، مارنا یا باسی بچا ہوا کھانا دینا۔", "بغیر اوورٹائم ادائیگی کے ملازمین سے روزانہ 14–16 گھنٹے کام لینا اور آرام نہ دینا۔", "ملازم کی بیماری یا ایمرجنسی میں بھی چھٹی نہ دینا اور بے عزتی کرنا۔"],
+        "en": ["Yelling at, striking, or feeding stale leftovers to domestic helpers.", "Forcing staff to work 14–16 hours daily without rest or fair overtime compensation.", "Refusing medical leave or publicly humiliating subordinates."],
+        "ar": ["إهانة الخادم أو ضربه أو إطعامه بقايا الطعام الفاسد.", "إجبار الموظفين على ساعات عمل شاقة بلا راحة ولا أجر إضافي.", "منع الإجازات المرضية والتسلط على المرؤوسين."],
+        "hi": ["घरेलू सहायक से मारपीट करना या बचा-खुचा बासी खाना देना।", "बिना आराम या अतिरिक्त भुगतान के 14–16 घंटे काम लेना।", "बीमारी में भी छुट्टी न देना और सबके सामने अपमानित करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ تمام انسان عزتِ نفس میں برابر ہیں؛ ماتحت کی مجبوری کا فائدہ اٹھانا تکبر، ظلم اور نبوی وصیت کی صریح خلاف ورزی ہے۔",
+        "en": "Because every human holds equal dignity; exploiting an employee's economic dependence is arrogance and oppression.",
+        "ar": "لأن الكرامة الإنسانية محفوظة للجميع، واستغلال حاجة الأجير ظلم وكبر.",
+        "hi": "क्योंकि सभी इंसान सम्मान में बराबर हैं; कर्मचारी की मजबूरी का लाभ उठाना अहंकार और अन्याय है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (30) و مسلم (1661) اور ظلم کی عمومیت کی رو سے ملازم پر تشدد، شدید توہین اور طاقت سے باہر جبر کبیرہ گناہ ہے۔",
+        "en": "Based on Bukhari (30) and Muslim (1661); abusing, beating, or severely exploiting workers is a major sin of oppression.",
+        "ar": "من كبائر الظلم بنص الصحيحين (البخاري 30، مسلم 1661).",
+        "hi": "सहीह बुख़ारी (30) और मुस्लिम (1661) के अनुसार कर्मचारियों का शोषण व उत्पीड़न बड़ा गुनाह है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_30", "muslim_1661"],
+      "worldlyConsequences": {
+        "ur": "گھر اور کمپنی سے برکت کا خاتمہ، لیبر و انسانی حقوق کے قانونی مقدمات اور ملازمین کی بددعا۔",
+        "en": "Loss of blessings at home and work, labor-law prosecution, and the supplications of the wronged.",
+        "ar": "ذهاب البركة والمساءلة القانونية ودعوة المظلوم.",
+        "hi": "घर व व्यापार से बरकत का अंत, क़ानूनी कार्यवाही और पीड़ितों की बद्दुआ।"
+      },
+      "afterlifeWarnings": {
+        "ur": "ماتحت پر ظلم اور تشدد کا قیامت کے دن پورا بدلہ لیا جائے گا۔",
+        "en": "Every insult, blow, and unjust burden placed on a worker will be accounted for before Allah.",
+        "ar": "القصاص يوم القيامة عن كل ظلم وإهانة للمرؤوسين.",
+        "hi": "कर्मचारी पर किए गए हर अन्याय और अपमान का आख़िरत में हिसाब लिया जाएगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بچے گھر میں کمزوروں کی تذلیل کرنا سیکھتے ہیں اور معاشرے میں جدید غلامی و استحصال پروان چڑھتا ہے۔",
+        "en": "Teaches children to mistreat the vulnerable and fuels workplace exploitation across society.",
+        "ar": "يُربي الأبناء على التكبر ويُشيع الاستغلال الطبقي في المجتمع.",
+        "hi": "बच्चे कमज़ोरों के अपमान की आदत सीखते हैं और समाज में शोषण बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["ملازمین کے کام کے اوقات، آرام، کھانا اور چھٹی واضح اور منصفانہ رکھیں۔", "گھریلو خادموں کو عزت سے بلائیں، اچھا کھانا دیں اور کبھی ہاتھ نہ اٹھائیں۔", "چائلڈ لیبر (کم عمر بچوں سے مشقت) سے مکمل گریز کریں۔"],
+        "en": ["Set fair working hours, rest periods, days off, and safe conditions.", "Speak respectfully to domestic staff, offer dignified meals, and never raise a hand.", "Strictly reject child labor and exploitative contracts."],
+        "ar": ["تحديد ساعات العمل والراحة والإجازات بإنصاف.", "إكرام الخدم في القول والطعام وعدم ضربهم مطلقاً.", "رفض عمالة الأطفال والاستغلال."],
+        "hi": ["काम के घंटे, आराम और छुट्टियाँ न्यायपूर्ण रखें।", "घरेलू सहायकों को सम्मान दें, अच्छा भोजन दें और कभी हाथ न उठाएँ।", "बाल श्रम से पूर्णतः बचें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً بدسلوکی اور ظلم بند کریں اور اللہ سے توبہ کریں۔", "متاثرہ ملازم سے عاجزی کے ساتھ معذرت کریں، اس کے کام کا بوجھ کم کریں اور زائد کام یا نقصان کا معاوضہ ادا کریں۔"],
+        "en": ["Stop all abuse immediately and repent sincerely to Allah.", "Apologize humbly to the worker, ease unfair workloads, and compensate any unpaid overtime or injury."],
+        "ar": ["التوقف الفوري والتوبة النصوح.", "الاعتذار للعامل وتعويضه عن العمل الإضافي أو الأذى وتحسين معاملته."],
+        "hi": ["दुर्व्यवहार तुरंत बंद करें, सच्ची तौबा करें, कर्मचारी से क्षमा माँगें और अतिरिक्त काम या क्षति की भरपाई करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "معذرت، اضافی کام کی اجرت، علاج یا نقصان کی تلافی، اور آئندہ منصفانہ شرائطِ ملازمت لازم ہیں۔",
+        "en": "Apologize, pay for overtime or medical harm, and establish fair, humane working conditions.",
+        "ar": "الاستحلال وأداء أجر العمل الإضافي وتعويض أي ضرر.",
+        "hi": "क्षमा याचना, अतिरिक्त काम का भुगतान और किसी भी चोट या नुक़सान की भरपाई अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "رسول اللہ ﷺ کی دس سال خدمت کرنے والے حضرت انسؓ گواہی دیتے ہیں کہ آپ ﷺ نے کبھی انہیں جھڑکا تک نہیں؛ یہی ہر مسلمان آجر و مالک کے لیے معیار ہے۔",
+        "en": "Anas ibn Malik testified that in ten years of serving the Prophet ﷺ, he was never even scolded once—setting the gold standard for every Muslim employer.",
+        "ar": "خدم أنس رضي الله عنه النبي ﷺ عشر سنين فلم يقل له أفّ قط؛ فذلك هو القدوة العليا في معاملة الخدم والموظفين.",
+        "hi": "हज़रत अनस (रज़ि.) ने दस वर्ष नबी ﷺ की सेवा की और आपने कभी उन्हें डाँटा तक नहीं; यही हर नियोक्ता के लिए आदर्श है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 30", "url": "https://sunnah.com/bukhari:30" },
+        { "title": "Sahih Muslim 1661", "url": "https://sunnah.com/muslim:1661" }
+      ],
+      "relatedSinIds": ["withholding_workers_wages", "physical_assault_harm", "general_oppression_zulm"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "unjustified_boycott_desertion",
+      "arabicName": "هجر المسلم فوق ثلاث ليالٍ بغير عذر شرعي",
+      "urduName": "تین دن سے زیادہ بلا شرعی عذر کسی مسلمان سے بول چال بند رکھنا",
+      "englishName": "Boycotting a Fellow Muslim Beyond Three Days Without Valid Reason",
+      "hindiName": "बिना वैध कारण तीन दिन से अधिक किसी मुसलमान से बोलचाल बंद रखना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "social_harmony",
+      "subcategoryLabel": { "ur": "معاشرتی اخوت اور احترام", "en": "Social Brotherhood & Mutual Respect", "ar": "الأخوة الاجتماعية وحفظ الكرامة", "hi": "सामाजिक भाईचारा और सम्मान" },
+      "definition": {
+        "ur": "ذاتی رنجش یا معمولی دنیوی جھگڑے کی بنا پر کسی مسلمان بھائی یا بہن سے تین راتوں سے زیادہ تک سلام و کلام مکمل بند رکھنا۔",
+        "en": "Cutting off speech and greeting with a fellow Muslim for more than three nights due to personal anger or worldly disputes.",
+        "ar": "مقاطعة المسلم وترك السلام عليه لأكثر من ثلاث ليالٍ بسبب حظ نفس أو خلاف دنيوي.",
+        "hi": "व्यक्तिगत नाराज़गी या छोटे विवाद के कारण तीन दिनों से अधिक समय तक किसी मुसलमान से सलाम व बातचीत बंद रखना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (49:10) نے تمام مومنوں کو بھائی بھائی قرار دے کر آپس میں صلح کرانے کا حکم دیا ہے۔ متفق علیہ حدیث (بخاری 6077، مسلم 2560) میں فرمایا گیا کہ کسی مسلمان کے لیے جائز نہیں کہ اپنے بھائی سے تین راتوں سے زیادہ قطع تعلق رکھے، دونوں ملیں تو ایک ادھر منہ پھیرے اور ایک ادھر، اور ان دونوں میں بہتر وہ ہے جو سلام میں پہل کرے۔",
+        "en": "The Quran (49:10) declares believers to be brothers and commands reconciliation. Sahih al-Bukhari (6077) and Sahih Muslim (2560) forbid cutting off a fellow Muslim for more than three nights, adding that the better of the two is the one who initiates Salam first.",
+        "ar": "قال تعالى: إنما المؤمنون إخوة فأصلحوا بين أخويكم (49:10)، وفي الصحيحين (البخاري 6077، مسلم 2560): لا يحل لمسلم أن يهجر أخاه فوق ثلاث ليالٍ ... وخيرهما الذي يبدأ بالسلام.",
+        "hi": "क़ुरआन (49:10) में आपसी सुलह का आदेश है और बुख़ारी (6077) व मुस्लिम (2560) में तीन रातों से अधिक बोलचाल बंद रखने से मना किया गया है; सलाम में पहल करने वाला बेहतर है।"
+      },
+      "examples": {
+        "ur": ["معمولی بحث کے بعد دوست، پڑوسی یا ساتھی کو بلاک کر کے مہینوں منہ پھیرے رکھنا۔", "مسجد یا تقریب میں آمنا سامنا ہونے پر جان بوجھ کر سلام کیے بغیر گزر جانا۔", "انا کی وجہ سے دوسرے کی صلح کی کوشش ٹھکرا دینا۔"],
+        "en": ["Blocking a friend or neighbor for months after a minor disagreement.", "Deliberately turning away without offering Salam when crossing paths.", "Rejecting someone's sincere effort to reconcile out of ego."],
+        "ar": ["حظر صديق أو جار ومقاطعته أشهراً لخلاف يسير.", "الإعراض عند اللقاء وترك السلام.", "رفض مبادرة الصلح عناداً وكبراً."],
+        "hi": ["छोटे विवाद पर दोस्त या पड़ोसी से महीनों बात बंद रखना।", "सामने पड़ने पर जानबूझकर बिना सलाम किए मुँह फेर लेना।", "अहंकार के कारण सुलह की पहल ठुकरा देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ تین دن کا وقت فطری غصہ ٹھنڈا ہونے کے لیے کافی ہے؛ اس کے بعد ضد پر قائم رہنا دل میں کینہ پالنا اور مغفرت میں رکاوٹ ڈالنا ہے۔",
+        "en": "Because three days allow natural anger to cool; persisting beyond that turns into sinful grudge-holding that blocks forgiveness.",
+        "ar": "لأن الثلاث كافية لهدوء الغضب، وما زاد عليها يورث الشحناء ويمنع المغفرة.",
+        "hi": "क्योंकि तीन दिन ग़ुस्सा शांत होने के लिए पर्याप्त हैं; उसके बाद ज़िद करना दिल में द्वेष बढ़ाता है और मग़फ़िरत रोकता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (49:10) اور بخاری (6077) و مسلم (2560)؛ تین دن سے زیادہ ہجر حرام ہے اور سال بھر یا طویل ضد و شحناء کے ساتھ کبیرہ گناہ کے درجے تک پہنچ جاتا ہے (اور رشتہ دار ہو تو قطع رحمی کا کبیرہ گناہ)۔",
+        "en": "Explicitly prohibited by Bukhari (6077) and Muslim (2560); a sin beyond three days that escalates to a major sin if prolonged or directed at blood relatives.",
+        "ar": "محرم بنص الصحيحين، ويعظم إثمه إذا طال أو كان مع ذي رحم فيصير قطيعة رحم وهي كبيرة.",
+        "hi": "सहीह बुख़ारी (6077) और मुस्लिम (2560) से हराम; लंबा खिंचने या रिश्तेदार से होने पर यह बड़ा गुनाह बन जाता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 49, "startAyah": 10, "endAyah": 10, "contextNote": { "ur": "بے شک مومن آپس میں بھائی بھائی ہیں، پس اپنے بھائیوں کے درمیان صلح کراؤ۔", "en": "The believers are but brothers, so make settlement between your brothers.", "ar": "إنما المؤمنون إخوة فأصلحوا بين أخويكم.", "hi": "निश्चय ही मोमिन आपस में भाई-भाई हैं, अतः अपने भाइयों के बीच सुलह कराओ।" } }
+      ],
+      "hadithIds": ["bukhari_6077", "muslim_2560"],
+      "worldlyConsequences": {
+        "ur": "دل کی تنگی، ذہنی بوجھ اور قریبی دوستیوں کا زوال۔",
+        "en": "Emotional heaviness, bitterness, and loss of meaningful friendships.",
+        "ar": "ضيق الصدر وتنافر القلوب وضياع الأصدقاء.",
+        "hi": "मन का बोझ, कड़वाहट और अच्छे संबंधों का समाप्त होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "آپسی شحناء و ہجر کی وجہ سے ہفتہ وار مغفرت کے مؤخر ہونے کی وعید (مسلم 2565)۔",
+        "en": "Weekly forgiveness is deferred until disputing believers reconcile (Muslim 2565).",
+        "ar": "تأخير المغفرة للمتشاحنين حتى يصطلحا.",
+        "hi": "सुलह होने तक आपसी रंजिश वालों की माफ़ी रुकने की चेतावनी (मुस्लिम 2565)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مساجد، محلوں اور خاندانوں میں دھڑے بندی اور سرد جنگ کی فضا پیدا ہوتی ہے۔",
+        "en": "Splits communities, mosques, and families into rival camps.",
+        "ar": "يُقسّم المجتمع والأسر إلى أطراف متنافرة.",
+        "hi": "समाज और परिवारों में गुटबंदी तथा तनाव का वातावरण बनता है।"
+      },
+      "preventionSteps": {
+        "ur": ["غصہ ٹھنڈا ہوتے ہی تین دن کے اندر اندر سلام میں پہل کر دیں۔", "اپنی انا کو اللہ کی رضا کے لیے قربان کر کے صلح کی فضیلت حاصل کریں۔", "دو افراد میں جھگڑا دیکھیں تو صلح کرانے کی کوشش کریں۔"],
+        "en": ["Initiate Salam within three days as soon as anger cools.", "Set ego aside for Allah's sake to earn the honor of being the better person.", "Actively help reconcile friends or family who have fallen out."],
+        "ar": ["المبادرة بالسلام قبل مرور ثلاث ليالٍ.", "كسر الأنا طلباً لفضل البدء بالسلام.", "السعي بالإصلاح بين المتخاصمين."],
+        "hi": ["ग़ुस्सा शांत होते ही तीन दिन के भीतर सलाम में पहल करें।", "अहंकार छोड़कर सुलह की नेकी कमाएँ।", "दूसरों के बीच भी मेल-मिलाप कराएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے استغفار کریں اور فوراً اس شخص کو سلام کر کے قطع کلامی ختم کریں۔", "اگر سامنے والا جواب نہ دے تب بھی سلام میں پہل کرنے سے آپ کی ذمہ داری اتر جاتی ہے۔"],
+        "en": ["Repent to Allah and immediately greet the person with Salam to end the boycott.", "If you sincerely initiate Salam and they still refuse, the sin is lifted from you."],
+        "ar": ["الاستغفار والمبادرة بالسلام فوراً؛ فإن ردّ فبها وإن أبى برئت ذمة البادئ.", "تصفية القلب من الحقد."],
+        "hi": ["अल्लाह से माफ़ी माँगें और तुरंत सलाम करके अलगाव समाप्त करें; यदि सामने वाला न माने तब भी पहल करने वाला गुनाह से मुक्त हो जाता है।"]
+      },
+      "restitutionGuidance": {
+        "ur": "سلام و صلح کی پہل کرنا اور اگر جھگڑے میں کوئی زیادتی کی ہو تو معذرت کرنا۔",
+        "en": "Initiate greeting/reconciliation and apologize for any wrong done during the dispute.",
+        "ar": "المبادرة بالسلام والاعتذار عما بدر من إساءة.",
+        "hi": "सलाम व सुलह की पहल करें और किसी ग़लती के लिए माफ़ी माँगें।"
+      },
+      "scholarlyNotes": {
+        "ur": "علماء نے واضح کیا ہے کہ اگر کسی شخص کی صحبت سے دین، جان یا اخلاق کو حقیقی نقصان پہنچتا ہو (جیسے ظالم یا بدکردار دوست)، تو بے تکلفی اور دوستی ترک کرنا (محض سلام کی حد تک رہنا) حرام ہجر میں شامل نہیں۔",
+        "en": "Scholars clarify that stepping back from close companionship with someone who actively harms your faith, safety, or well-being—while avoiding malice and returning Salam—is healthy self-protection, not sinful boycotting.",
+        "ar": "يُستثنى اجتناب المخالطة القريبة لمن يضر في الدين أو النفس أو العرض، ويكفي السلام لدفع إثم الهجر.",
+        "hi": "विद्वान स्पष्ट करते हैं कि यदि किसी की संगत से धर्म या सुरक्षा को वास्तविक हानि हो तो घनिष्ठता छोड़ना (और केवल सलाम रखना) गुनाह नहीं है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 49:10", "url": "https://quran.com/49/10" },
+        { "title": "Sahih al-Bukhari 6077", "url": "https://sunnah.com/bukhari:6077" },
+        { "title": "Sahih Muslim 2560", "url": "https://sunnah.com/muslim:2560" }
+      ],
+      "relatedSinIds": ["malice_grudge_bughz", "severing_family_ties", "missing_returning_salam"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "harming_parents_indirectly",
+      "arabicName": "التسبّب في سبّ الوالدين وإيذائهما",
+      "urduName": "اپنے والدین کو بالواسطہ گالی دلوانا یا اذیت کا سبب بننا",
+      "englishName": "Causing One's Own Parents to Be Insulted or Distressed",
+      "hindiName": "अपने माता-पिता को परोक्ष रूप से गाली दिलवाना या दुख का कारण बनना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "kinship_parents",
+      "subcategoryLabel": { "ur": "والدین اور صلہ رحمی کے حقوق", "en": "Parents & Kinship Obligations", "ar": "حقوق الوالدين وصلة الرحم", "hi": "माता-पिता और रिश्तेदारी के अधिकार" },
+      "definition": {
+        "ur": "دوسروں کے ماں باپ کو گالی دے کر جواب میں اپنے والدین کو گالی دلوانا، یا ایسے شرمناک افعال کرنا جن سے والدین کو شدید رسوائی اور دلی اذیت پہنچے۔",
+        "en": "Insulting another person's parents so they retaliate by insulting yours, or engaging in shameful misconduct that brings grief and disgrace upon one's parents.",
+        "ar": "سبّ آباء الناس وأمهاتهم فيسبّوا أباه وأمه، أو التسبب في إلحاق العار والأذى النفسي بالوالدين.",
+        "hi": "दूसरों के माता-पिता को गाली देकर बदले में अपने माता-पिता को गाली दिलवाना या अपने बुरे कर्मों से उन्हें गहरा दुख पहुँचाना।"
+      },
+      "explanation": {
+        "ur": "قرآن (17:23) میں والدین کے سامنے 'اُف' تک کہنے سے منع کیا گیا ہے۔ متفق علیہ حدیث (بخاری 5973، مسلم 90) میں رسول اللہ ﷺ نے فرمایا: 'سب سے بڑے کبیرہ گناہوں میں سے یہ ہے کہ آدمی اپنے والدین پر لعنت کرے۔' صحابہؓ نے حیرت سے پوچھا: کوئی اپنے والدین پر لعنت کیسے کر سکتا ہے؟ فرمایا: 'وہ کسی کے باپ کو گالی دیتا ہے تو وہ اس کے باپ کو گالی دیتا ہے، اور کسی کی ماں کو گالی دیتا ہے تو وہ اس کی ماں کو گالی دیتا ہے۔'",
+        "en": "The Quran (17:23) forbids even a sigh of irritation ('Uff') toward parents. In Sahih al-Bukhari (5973) and Sahih Muslim (90), the Prophet ﷺ named cursing one's own parents among the greatest major sins—explaining that when a person abuses someone else's father or mother, they cause that person to abuse their own parents in return.",
+        "ar": "في الصحيحين (البخاري 5973، مسلم 90): إن من أكبر الكبائر أن يلعن الرجل والديه؛ يسبّ أبا الرجل فيسبّ أباه ويسبّ أمه فيسبّ أمه.",
+        "hi": "सहीह बुख़ारी (5973) और मुस्लिम (90) में नबी ﷺ ने दूसरों के माता-पिता को गाली देकर बदले में अपने माता-पिता को गाली दिलवाने को सबसे बड़े कबीरा गुनाहों में गिनाया है।"
+      },
+      "examples": {
+        "ur": ["جھگڑے یا آن لائن بحث میں کسی کی ماں یا باپ کو گالی دینا جس کے جواب میں اپنے والدین کی توہین ہو۔", "اپنے والدین کے سامنے طنزیہ انداز، آنکھیں دکھانا یا جھنجھلاہٹ کا اظہار کرنا۔", "جرائم، نشے یا بدنامی والے کام کر کے بوڑھے والدین کو لوگوں کے سامنے شرمسار کرنا۔"],
+        "en": ["Using profanity targeting others' mothers or fathers during arguments or online gaming/chats.", "Rolling eyes, sighing loudly, or showing irritated body language toward parents.", "Bringing public shame and heartbreak to elderly parents through reckless misconduct."],
+        "ar": ["شتم آباء الآخرين وأمهاتهم في الشجار أو الإنترنت.", "التأفف والعبوس في وجه الوالدين.", "جلب العار والهمّ للوالدين بسوء السلوك."],
+        "hi": ["झगड़े या ऑनलाइन बहस में किसी के माता-पिता को गाली देना।", "माता-पिता के सामने झुँझलाना या आँखें दिखाना।", "बुरे कर्मों से बुजुर्ग माता-पिता को समाज में शर्मिंदा करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ حدیث میں اسے صراحتاً 'اکبر الکبائر' (سب سے بڑے کبیرہ گناہوں میں سے) قرار دیا گیا ہے اور اس میں دو خاندانوں کے والدین کی توہین شامل ہے۔",
+        "en": "Because authentic Hadith explicitly ranks it among the greatest major sins, insulting the honor of two families' parents at once.",
+        "ar": "لوصفه في الصحيحين بأنه من أكبر الكبائر ولما فيه من إهانة لوالديه ووالدي غيره.",
+        "hi": "क्योंकि सहीह हदीस में इसे सबसे बड़े गुनाहों में गिना गया है और इससे दो परिवारों के माता-पिता का अपमान होता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (5973) و صحیح مسلم (90) میں صراحتاً 'اکبر الکبائر' میں شمار اور قرآن (17:23) کی تائید۔",
+        "en": "Explicitly named among the greatest major sins (Akbar al-Kaba'ir) in Bukhari (5973) and Muslim (90).",
+        "ar": "من أكبر الكبائر بنص الصحيحين (البخاري 5973، مسلم 90).",
+        "hi": "सहीह बुख़ारी (5973) और मुस्लिम (90) में स्पष्ट रूप से सबसे बड़े गुनाहों में शामिल।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 23, "endAyah": 23, "contextNote": { "ur": "والدین کو اف تک نہ کہو، انہیں نہ جھڑکو اور ان سے عزت کی بات کرو۔", "en": "Do not say to them even 'Uff' and do not repel them, but speak to them a noble word.", "ar": "فلا تقل لهما أفّ ولا تنهرهما وقل لهما قولاً كريماً.", "hi": "माता-पिता को 'उफ़' तक न कहो, उन्हें न झिड़को और उनसे सम्मानपूर्वक बात करो।" } }
+      ],
+      "hadithIds": ["bukhari_5973", "muslim_90"],
+      "worldlyConsequences": {
+        "ur": "والدین کے دل کو گہری چوٹ، گھر کی برکت کا زوال اور مکافاتِ عمل۔",
+        "en": "Deeply wounds parents, strips blessings from one's life, and sets a painful example for one's own children.",
+        "ar": "إيلام الوالدين وذهاب البركة والتوفيق في الحياة.",
+        "hi": "माता-पिता के दिल को गहरी ठेस, जीवन की बरकत में कमी और बुरे संस्कार।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سب سے بڑے کبیرہ گناہوں میں شمار ہونے پر اللہ کی سخت ناراضی اور عذاب کی وعید۔",
+        "en": "Severe divine displeasure for committing one of the gravest major sins.",
+        "ar": "سخط الله وعذابه لارتكاب جريمة من أكبر الكبائر.",
+        "hi": "सबसे बड़े गुनाहों में शामिल होने के कारण अल्लाह की कड़ी नाराज़गी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں گالی گلوچ اور والدین کے احترام میں کمی کا زہریلا کلچر پھیلتا ہے۔",
+        "en": "Normalizes vulgarity targeting families and erodes respect for elders across society.",
+        "ar": "ينشر البذاءة ويُضعف توقير الوالدين وكبار السن.",
+        "hi": "समाज में गाली-गलौज और बड़ों के अनादर की संस्कृति फैलती है।"
+      },
+      "preventionSteps": {
+        "ur": ["غصے کے عالم میں بھی کبھی کسی کے والدین یا خاندان پر حرف نہ آنے دیں۔", "والدین کے سامنے ہمیشہ دھیمی آواز، مسکراہٹ اور عاجزی رکھیں۔", "اپنے کردار کو ایسا بنائیں کہ لوگ آپ کے والدین کو دعائیں دیں۔"],
+        "en": ["Never insult anyone's parents or family even when severely provoked.", "Always maintain a soft tone, patience, and gentleness before your parents.", "Live so honorably that people pray for the parents who raised you."],
+        "ar": ["صون اللسان تماماً عن سبّ أهالي الناس.", "خفض الجناح ولين القول مع الوالدين.", "التحلي بحسن الخلق ليدعو الناس لوالديك بالخير."],
+        "hi": ["ग़ुस्से में भी कभी किसी के माता-पिता को अपशब्द न कहें।", "अपने माता-पिता के सामने हमेशा विनम्र और मधुर वाणी रखें।", "ऐसा आचरण रखें कि लोग आपके माता-पिता को दुआ दें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اللہ سے سچی توبہ کریں اور بدزبانی ترک کریں۔", "اپنے والدین سے معافی مانگیں اور جس شخص کے والدین کو گالی دی ہو اس سے بھی معذرت کریں۔"],
+        "en": ["Repent sincerely to Allah and abandon all profanity.", "Seek forgiveness from your parents and apologize to anyone whose parents you insulted."],
+        "ar": ["التوبة النصوح وترك السبّ تماماً.", "طلب العفو من الوالدين والاعتذار لمن شتمت أهله."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, अपने माता-पिता और जिनका अपमान किया हो उनसे क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "والدین کی خدمت و دل جوئی، اور جس کے والدین کی توہین کی ہو اس سے معذرت لازم ہے۔",
+        "en": "Honor and serve your parents actively, and apologize to the person whose parents you abused.",
+        "ar": "البر والإحسان للوالدين والاستحلال ممن أُسِيء إلى والديه.",
+        "hi": "माता-पिता की सेवा व सम्मान करें और जिस व्यक्ति के माता-पिता का अपमान किया हो उससे माफ़ी माँगें।"
+      },
+      "scholarlyNotes": {
+        "ur": "یہ حدیث شرعی اصول 'سدِ ذرائع' کی عظیم مثال ہے کہ جو شخص برائی کا سبب بنے وہ بھی اس کے وبال کا ذمہ دار ہوتا ہے۔",
+        "en": "Scholars cite this Hadith as a foundational proof that deliberately provoking a sinful retaliation makes one accountable for the harm caused.",
+        "ar": "هذا الحديث أصل عظيم في قاعدة سدّ الذرائع وأن المتسبب في الشر شريك في وزره.",
+        "hi": "यह हदीस इस सिद्धांत का प्रमाण है कि बुराई को भड़काने वाला भी उसके परिणाम का ज़िम्मेदार होता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:23", "url": "https://quran.com/17/23" },
+        { "title": "Sahih al-Bukhari 5973", "url": "https://sunnah.com/bukhari:5973" },
+        { "title": "Sahih Muslim 90", "url": "https://sunnah.com/muslim:90" }
+      ],
+      "relatedSinIds": ["disobedience_parents", "abusive_language_sabb", "severing_family_ties"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "denying_lineage_paternity",
+      "arabicName": "الانتساب إلى غير الأب أو نفي النسب الصحيح",
+      "urduName": "اپنے حقیقی والد سے نسبت کا انکار کرنا یا جھوٹا نسب جوڑنا",
+      "englishName": "Knowingly Attributing Oneself to Other Than One's Biological Father",
+      "hindiName": "जानबूझकर अपने असली पिता के अलावा किसी और से वंश जोड़ना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "kinship_parents",
+      "subcategoryLabel": { "ur": "والدین اور صلہ رحمی کے حقوق", "en": "Parents & Kinship Obligations", "ar": "حقوق الوالدين وصلة الرحم", "hi": "माता-पिता और रिश्तेदारी के अधिकार" },
+      "definition": {
+        "ur": "علم ہونے کے باوجود جان بوجھ کر اپنے حقیقی باپ کے بجائے کسی اور (جیسے منہ بولے باپ) کی طرف اپنا نسب منسوب کرنا، یا شوہر کا اپنی جائز اولاد کے نسب کا جھوٹا انکار کرنا۔",
+        "en": "Knowingly claiming lineage from someone other than one's biological father (including legally erasing biological parentage in adoption), or a father falsely denying his legitimate child.",
+        "ar": "ادعاء الشخص نسبه لغير أبيه الحقيقي وهو يعلم، أو جحود الأب نسب ولده الصحيح.",
+        "hi": "जानते हुए भी अपने जैविक पिता के बजाय किसी अन्य से अपना वंश जोड़ना, या पिता द्वारा अपनी वैध संतान को अस्वीकार करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاحزاب 33:4-5) میں حکم ہے کہ لے پالک بچوں کو ان کے حقیقی باپوں کی نسبت سے پکارو، یہی اللہ کے نزدیک زیادہ انصاف کی بات ہے۔ صحیح بخاری (3508) اور مسلم (61) میں فرمایا گیا کہ جو شخص جانتے بوجھتے اپنے باپ کے سوا کسی اور کی طرف خود کو منسوب کرے، اس نے کفران (ناشکری/سنگین نافرمانی) کیا اور اس پر جنت حرام ہونے کی سخت وعید ہے۔ واضح رہے کہ یتیم یا لے پالک کی پرورش (کفالت) عظیم نیکی ہے، صرف اس کا اصل نسب چھپانا یا بدلنا منع ہے۔",
+        "en": "The Quran (33:4-5) commands calling adopted children by their biological fathers' names as more just before Allah. Sahih al-Bukhari (3508) and Sahih Muslim (61) issue a severe warning against knowingly attributing oneself to other than one's true father. Note: sponsoring and loving an orphan (Kafalah) is deeply rewarded—only erasing or falsifying their true parentage is prohibited.",
+        "ar": "أمر الله بدعوة الأدعياء لآبائهم (33:4-5)، وحذّر الصحيحان (البخاري 3508، مسلم 61) بشدة ممن ادّعى إلى غير أبيه وهو يعلم. وكفالة اليتيم ورعايته قربة عظيمة، وإنما المحرم تغيير النسب الحقيقي.",
+        "hi": "क़ुरआन (33:4-5) और बुख़ारी (3508) व मुस्लिम (61) में जानबूझकर असली पिता का नाम बदलकर किसी और से वंश जोड़ने पर कठोर चेतावनी है। अनाथ का पालन-पोषण महान नेकी है, केवल उसका असली वंश बदलना मना है।"
+      },
+      "examples": {
+        "ur": ["گود لیے گئے بچے کے شناختی کاغذات میں اصل باپ کی جگہ پرورش کرنے والے کا نام بطور حقیقی والد درج کرانا۔", "شہرت، قبائلی فخر یا مفاد کے لیے جھوٹا نسب و خاندان اختیار کرنا۔", "شوہر کا غصے یا بدگمانی میں بغیر ثبوت اپنے جائز بچے سے انکار کرنا۔"],
+        "en": ["Falsifying birth records of a fostered child to replace their biological father's name.", "Claiming a fake prestigious lineage or tribe for status or worldly benefit.", "A father falsely denying paternity of his legitimate child out of anger."],
+        "ar": ["تزوير نسب المكفول وتسجيله باسم الكافل كأب حقيقي.", "انتحال نسب شريف أو قبيلة أخرى للمصلحة.", "إنكار الزوج نسب ولده الثابت ظلماً."],
+        "hi": ["गोद लिए बच्चे के काग़ज़ों में असली पिता का नाम मिटाकर अपना नाम लिखवाना।", "प्रतिष्ठा या लाभ के लिए झूठा वंश बताना।", "ग़ुस्से में अपनी वैध संतान को अस्वीकार करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ نسب کی حفاظت شریعت کے پانچ بنیادی مقاصد (مقاصدِ شریعت) میں سے ہے؛ نسب بدلنے سے وراثت، محرمیت اور نکاح کے شرعی احکام خلط ملط ہو جاتے ہیں۔",
+        "en": "Because preserving lineage is one of the five core objectives of Islamic law; falsifying parentage confuses inheritance, Mahram boundaries, and marriage law.",
+        "ar": "لأن حفظ النسب من الضرورات الخمس، وتغييره يخلط المحارم والمواريث وأحكام النكاح.",
+        "hi": "क्योंकि वंश की रक्षा शरीअत के पाँच मूल उद्देश्यों में से है; इसे बदलने से विरासत और विवाह के नियम बिगड़ जाते हैं।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (33:4-5) اور متفق علیہ حدیث (بخاری 3508، مسلم 61) میں جنت سے محرومی اور کفرانِ نعمت کی شدید وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on Quran (33:4-5), Sahih al-Bukhari (3508), and Sahih Muslim (61).",
+        "ar": "من الكبائر بالإجماع بنص القرآن (33:4-5) والصحيحين (البخاري 3508، مسلم 61).",
+        "hi": "क़ुरआन (33:4-5) और सहीह बुख़ारी (3508) व मुस्लिम (61) के अनुसार सर्वसम्मति से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 33, "startAyah": 4, "endAyah": 5, "contextNote": { "ur": "لے پالک بچوں کو ان کے حقیقی باپوں کی نسبت سے پکارو، یہی اللہ کے نزدیک زیادہ عدل کی بات ہے۔", "en": "Call them by the names of their biological fathers; that is more just in the sight of Allah.", "ar": "ادعوهم لآبائهم هو أقسط عند الله.", "hi": "उन्हें उनके असली पिताओं के नाम से पुकारो, यही अल्लाह के यहाँ अधिक न्यायसंगत है।" } }
+      ],
+      "hadithIds": ["bukhari_3508", "muslim_61"],
+      "worldlyConsequences": {
+        "ur": "وراثت اور محرمیت کے شرعی مسائل میں الجھن، خاندانی شناخت کا ضیاع اور بچے کے لیے بعد میں شدید ذہنی صدمہ۔",
+        "en": "Confusion in inheritance and Mahram rules, loss of family identity, and severe psychological shock when discovered.",
+        "ar": "اختلاط الأنساب والمواريث والمحارم وصدمة نفسية للمكفول.",
+        "hi": "विरासत और रिश्तों के नियमों में उलझन तथा सच पता चलने पर बच्चे को गहरा मानसिक आघात।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جان بوجھ کر غیر والد کی طرف نسب منسوب کرنے والے پر جنت حرام ہونے کی شدید نبوی وعید (بخاری 3508، مسلم 61)۔",
+        "en": "Severe Prophetic warning of Paradise being forbidden for knowingly falsifying one's lineage (Bukhari 3508, Muslim 61).",
+        "ar": "الوعيد الشديد بتحريم الجنة على من ادعى لغير أبيه وهو يعلم (مسلم 61).",
+        "hi": "जानबूझकर वंश बदलने वाले पर जन्नत हराम होने की कठोर चेतावनी (मुस्लिम 61)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "حقیقی ورثاء کے حقوق مارے جاتے ہیں اور معاشرتی و خاندانی شفافیت متاثر ہوتی ہے۔",
+        "en": "Distorts rightful inheritance and undermines social and familial transparency.",
+        "ar": "يُضيّع حقوق الورثة ويُفسد شفافية الأنساب في المجتمع.",
+        "hi": "असली वारिसों के हक़ प्रभावित होते हैं और सामाजिक पारदर्शिता घटती है।"
+      },
+      "preventionSteps": {
+        "ur": ["یتیم یا لے پالک کی بھرپور محبت سے کفالت کریں مگر اس کے حقیقی والد کا نام محفوظ رکھیں (اور اگر معلوم نہ ہو تو دینی بھائی یا مولیٰ کہیں، 33:5)۔", "دستاویزات میں بطور سرپرست (Guardian) اندراج کرائیں، بطور حقیقی والد نہیں۔", "قانونی وصیت (ایک تہائی تک) یا زندگی میں ہبہ کے ذریعے لے پالک کا معاشی تحفظ کریں۔"],
+        "en": ["Foster and love orphaned children wholeheartedly while preserving their biological father's name (or calling them brothers in faith if unknown, 33:5).", "Register officially as legal guardian rather than biological parent.", "Provide financially for a fostered child via lifetime gifts or a bequest up to one-third."],
+        "ar": ["كفالة اليتيم بحب مع حفظ نسبه الحقيقي (أو إخوانكم في الدين إن جُهل أبوه).", "التسجيل ككافل وولي أمر لا كأب بيولوجي.", "تأمينه مالياً بالهبة أو الوصية في حدود الثلث."],
+        "hi": ["अनाथ बच्चे का पूरा स्नेह से पालन करें पर उसके असली पिता का नाम सुरक्षित रखें।", "काग़ज़ों में अभिभावक (गार्जियन) के रूप में दर्ज कराएँ, जैविक पिता के रूप में नहीं।", "जीवन में उपहार या एक-तिहाई वसीयत से उसकी आर्थिक सुरक्षा करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اللہ سے سچی توبہ کریں۔", "غلط درج شدہ نسب کی قانونی و خاندانی اصلاح کروائیں اور حقیقی نسبت واضح کریں۔"],
+        "en": ["Repent sincerely to Allah.", "Correct falsified lineage records legally and transparently restore the true parentage."],
+        "ar": ["التوبة النصوح.", "تصحيح الوثائق وإثبات النسب الحقيقي ورفع أي التباس في الميراث."],
+        "hi": ["सच्ची तौबा करें, ग़लत दस्तावेज़ सुधारें और असली वंश स्पष्ट करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "نسب کی درستگی اور اگر غلط نسب کی وجہ سے وراثت یا کسی کا حق متاثر ہوا ہو تو اس کی شرعی اصلاح لازم ہے۔",
+        "en": "Correct the lineage record and rectify any inheritance or legal rights affected by the false attribution.",
+        "ar": "تصحيح النسب ورد أي حق مالي أو ميراث تأثر بالادعاء الباطل.",
+        "hi": "वंश का सुधार करना और इसके कारण प्रभावित हुए किसी भी विरासत के हक़ को ठीक करना आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "محدثین نے واضح کیا ہے کہ بخاری (3508) میں 'کفر' سے مراد کفرانِ نعمت اور کبیرہ گناہ ہے، دائرہ اسلام سے خارج ہونا نہیں؛ اسی طرح اگر بچے کے حقیقی والد کا نام بالکل معلوم نہ ہو تو سرکاری کارڈ پر فرضی/شرعی سرپرست کا نام قانوناً مجبوری کے تحت لکھنے کے مسائل میں معتبر دارالافتاء سے رہنمائی لیں۔",
+        "en": "Hadith scholars clarify 'Kufr' here signifies grave ingratitude/major sin, not disbelief outside Islam; if biological parentage is genuinely unknown, Quran 33:5 provides compassionate guidance and local scholars advise on administrative ID requirements.",
+        "ar": "المراد بالكفر في الحديث كفر النعمة وهو كبيرة لا يخرج من الملة، وإذا جُهل نسب الطفل تماماً فيُرجع للآية (33:5) وأهل العلم في الإجراءات الرسمية.",
+        "hi": "विद्वान स्पष्ट करते हैं कि हदीस में इसका अर्थ बड़ा गुनाह और नाशुक्री है, धर्म से बाहर होना नहीं; यदि असली पिता अज्ञात हो तो आयत 33:5 और विद्वानों के मार्गदर्शन पर अमल करें।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 33:4-5", "url": "https://quran.com/33/4-5" },
+        { "title": "Sahih al-Bukhari 3508", "url": "https://sunnah.com/bukhari:3508" },
+        { "title": "Sahih Muslim 61", "url": "https://sunnah.com/muslim:61" }
+      ],
+      "relatedSinIds": ["unjust_inheritance_denial", "mistreating_orphans_weak", "lying_kadhib"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "reminding_charity_mann_adha",
+      "arabicName": "المنّ والأذى بالصدقة والمعروف",
+      "urduName": "صدقہ و مدد کر کے احسان جتانا اور دل دکھانا (منّ و اذیٰ)",
+      "englishName": "Boasting of Charity & Hurting Recipients (Mann & Adha)",
+      "hindiName": "दान या मदद करके एहसान जताना और दिल दुखाना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "social_harmony",
+      "subcategoryLabel": { "ur": "معاشرتی اخوت اور احترام", "en": "Social Brotherhood & Mutual Respect", "ar": "الأخوة الاجتماعية وحفظ الكرامة", "hi": "सामाजिक भाईचारा और सम्मान" },
+      "definition": {
+        "ur": "کسی محتاج، رشتہ دار یا دوست کی مالی یا اخلاقی مدد کرنے کے بعد بار بار اپنا احسان جتانا، طعنہ دینا یا اس کی عزتِ نفس مجروح کرنا۔",
+        "en": "Reminding recipients of your charity or favors, taunting them, or humiliating their dignity after helping them.",
+        "ar": "تعداد الإحسان والصدقة على المعطى وإيذاؤه بالتعيير وكسر كرامته.",
+        "hi": "किसी ज़रूरतमंद, रिश्तेदार या मित्र की सहायता करके बार-बार एहसान जताना, ताना मारना या उसका स्वाभिमान आहत करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:264) میں صریح تنبیہ ہے: 'اے ایمان والو! احسان جتا کر اور اذیت پہنچا کر اپنے صدقات برباد نہ کرو۔' اور صحیح مسلم (106) میں احسان جتانے والے (المنّان) کو ان تین اشخاص میں شمار کیا گیا ہے جن سے قیامت کے دن اللہ رحمت کے ساتھ کلام نہیں فرمائے گا اور ان کے لیے دردناک عذاب ہے۔",
+        "en": "The Quran (2:264) commands: 'O you who have believed, do not invalidate your charities with reminders of generosity or injury.' Sahih Muslim (106) lists the one who boasts/reminds of his charity (al-Mannan) among three people whom Allah will neither speak to mercifully nor purify on Judgment Day.",
+        "ar": "قال تعالى: لا تبطلوا صدقاتكم بالمنّ والأذى (2:264)، وفي صحيح مسلم (106) المنّان من الثلاثة الذين لا يكلمهم الله يوم القيامة ولا ينظر إليهم.",
+        "hi": "क़ुरआन (2:264) में एहसान जताकर और कष्ट देकर अपने सदक़े बर्बाद न करने का आदेश है, और मुस्लिम (106) में एहसान जताने वाले के लिए कड़ी चेतावनी है।"
+      },
+      "examples": {
+        "ur": ["ذرا سی ناراضی پر رشتہ دار یا غریب کو طعنہ دینا کہ 'تمہارا خرچہ تو میں نے اٹھایا تھا۔'", "راشن یا مدد دیتے وقت محتاج کی شرمندگی کے باوجود ویڈیو بنا کر سوشل میڈیا پر ڈالنا۔", "محفل میں دوسروں کے سامنے کسی کی غربت اور اپنی مدد کا چرچا کرنا۔"],
+        "en": ["Taunting a relative during an argument by saying 'I was the one who paid your bills!'", "Filming embarrassed needy people receiving food packs to post online for praise.", "Publicly mentioning someone's poverty and your help in front of others."],
+        "ar": ["تعيير القريب أو الفقير عند أول خلاف: أنا الذي أنفقت عليك.", "تصوير الفقراء عند تسليم المساعدات ونشر صورهم.", "التحدث أمام الناس بالمساعدة لكسر نفس المحتاج."],
+        "hi": ["ज़रा सी अनबन पर कहना कि 'तुम्हारा ख़र्च तो मैंने उठाया था।'", "मदद देते समय ज़रूरतमंदों का वीडियो बनाकर सोशल मीडिया पर डालना।", "महफ़िल में किसी की ग़रीबी और अपनी मदद का बखान करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اصل رزق دینے والا اللہ ہے؛ بندے کا احسان جتانا تکبر ہے، غریب کی عزتِ نفس کو کچل دیتا ہے اور صدقے کا ثواب ضائع کر دیتا ہے۔",
+        "en": "Because Allah is the true Provider; boasting over charity reflects arrogance, crushes the recipient's dignity, and voids the charity's reward.",
+        "ar": "لأن المنعم الحقيقي هو الله، والمنّ كبر يكسر كرامة الفقير ويُحبط ثواب الصدقة.",
+        "hi": "क्योंकि असली देने वाला अल्लाह है; एहसान जताना घमंड है, ग़रीब के आत्मसम्मान को तोड़ता है और सदक़े का सवाब मिटा देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:264) اور صحیح مسلم (106) میں دردناک عذاب اور اللہ کی رحمت سے دوری کی صریح وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on Quran (2:264) and the severe Hereafter warning in Sahih Muslim (106).",
+        "ar": "من الكبائر بالإجماع بنص القرآن (2:264) وصحيح مسلم (106).",
+        "hi": "क़ुरआन (2:264) और सहीह मुस्लिम (106) की कठोर चेतावनी के अनुसार यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 264, "endAyah": 264, "contextNote": { "ur": "احسان جتا کر اور تکلیف دے کر اپنے صدقات ضائع نہ کرو۔", "en": "Do not invalidate your charities with reminders of your generosity or injury.", "ar": "يا أيها الذين آمنوا لا تبطلوا صدقاتكم بالمن والأذى.", "hi": "एहसान जताकर और कष्ट पहुँचाकर अपने सदक़े व्यर्थ न करो।" } }
+      ],
+      "hadithIds": ["muslim_106"],
+      "worldlyConsequences": {
+        "ur": "لوگوں کے دلوں میں نفرت، عزت میں کمی اور نیکیوں کی برکت کا زوال۔",
+        "en": "Breeds deep resentment, damages personal respect, and erases the spiritual sweetness of giving.",
+        "ar": "بغض الناس وسقوط المروءة وذهاب أثر الإحسان.",
+        "hi": "लोगों में नाराज़गी, सम्मान में कमी और नेकी की बरकत की समाप्ति।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صدقے کا پورا ثواب ضائع ہو جاتا ہے اور قیامت کے دن اللہ کے کلامِ رحمت سے محرومی و دردناک عذاب کی وعید ہے (2:264، مسلم 106)۔",
+        "en": "Complete nullification of charity's reward plus severe warning of painful punishment on Judgment Day (2:264, Muslim 106).",
+        "ar": "بطلان ثواب الصدقة والوعيد الشديد في مسلم (106).",
+        "hi": "सदक़े का पूरा सवाब नष्ट हो जाता है और क़यामत के दिन दर्दनाक अज़ाब की चेतावनी है (मुस्लिम 106)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خوددار محتاج مدد لینے سے گھبرانے لگتے ہیں اور معاشرے میں صدقہ و خیرخواہی کا وقار مجروح ہوتا ہے۔",
+        "en": "Deters dignified people in need from seeking help and degrades the spirit of Islamic charity.",
+        "ar": "يجرح كرامة المتعففين ويُفسد روح التكافل الخيري.",
+        "hi": "स्वाभिमानी ज़रूरतमंद मदद लेने से हिचकने लगते हैं और समाज में दान की गरिमा घटती है।"
+      },
+      "preventionSteps": {
+        "ur": ["خفیہ صدقہ دیں تاکہ دائیں ہاتھ کا دیا بائیں کو بھی معلوم نہ ہو۔", "مدد کر کے بھول جائیں اور محتاج کا شکریہ ادا کریں کہ وہ آپ کے صدقے کی قبولیت کا وسیلہ بنا۔", "خیراتی کاموں میں کبھی مستحقین کے چہرے کیمرے کے سامنے نہ لائیں۔"],
+        "en": ["Give charity privately so even your closest companions do not know.", "Forget the favor immediately and feel grateful that Allah allowed you to serve.", "Never photograph or film the faces of charity recipients."],
+        "ar": ["الإسرار بالصدقة قدر الإمكان.", "نسيان المعروف فور تقديمه وشكر الله على التوفيق.", "عدم تصوير وجوه المحتاجين في الأعمال الخيرية."],
+        "hi": ["गुप्त रूप से दान दें।", "मदद करके भूल जाएँ और अल्लाह का शुक्र करें कि उसने आपको माध्यम बनाया।", "दान देते समय ज़रूरतमंदों की फ़ोटो या वीडियो कभी न बनाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["احسان جتانے پر اللہ سے سچی توبہ کریں۔", "جس شخص کا دل دکھایا ہو اس سے عاجزی کے ساتھ معافی مانگیں اور اس کی عزت بحال کریں۔", "اگر آن لائن کوئی تصویر یا ویڈیو ڈالی ہو تو فوراً حذف کر دیں۔"],
+        "en": ["Repent sincerely to Allah for boasting or hurting someone.", "Apologize humbly to the recipient and honor them warmly.", "Delete any online photos or videos showing beneficiaries immediately."],
+        "ar": ["التوبة النصوح.", "الاعتذار لمن أُوذِي بالمنّ وجبر خاطره.", "حذف أي صور أو مقاطع نُشرت للمستفيدين."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, जिस व्यक्ति का दिल दुखाया हो उससे क्षमा माँगें और ऑनलाइन कोई तस्वीर/वीडियो हो तो तुरंत हटाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ شخص سے معذرت، اگر کوئی تصویر نشر کی ہو تو فوری ازالہ، اور آئندہ خالص اللہ کی رضا کے لیے خفیہ صدقہ کرنا۔",
+        "en": "Apologize directly, remove any humiliating media, and replace boasting with secret, sincere charity.",
+        "ar": "الاستحلال من المتضرر وإزالة التشهير والإخلاص في الصدقة مستقبلاً.",
+        "hi": "प्रभावित व्यक्ति से माफ़ी माँगना, अपमानजनक मीडिया हटाना और भविष्य में गुप्त रूप से दान करना।"
+      },
+      "scholarlyNotes": {
+        "ur": "اداروں کی شفاف آڈٹ رپورٹ یا صرف ترغیب کے لیے مستحقین کی شناخت چھپا کر (چہرے اور نام کے بغیر) مجموعی رپورٹ دینا احسان جتانے میں شامل نہیں۔",
+        "en": "Transparent financial auditing by charities or reporting aggregate impact anonymously without exposing recipients' identities is not sinful Mann.",
+        "ar": "التقارير المالية الشفافة للجمعيات دون كشف هوية المستفيدين لا تدخل في المنّ المحرّم.",
+        "hi": "संस्थाओं द्वारा लाभार्थियों की पहचान छिपाकर पारदर्शी हिसाब-किताब दिखाना एहसान जताना नहीं है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:264", "url": "https://quran.com/2/264" },
+        { "title": "Sahih Muslim 106", "url": "https://sunnah.com/muslim:106" }
+      ],
+      "relatedSinIds": ["showing_off_riya", "corrupt_intention_niyyah", "arrogance_kibr"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "failing_honor_guests_elders",
+      "arabicName": "التقصير في إكرام الضيف وتوقير الكبير",
+      "urduName": "مہمان کی ناقدری اور بزرگوں کی بے ادبی کرنا",
+      "englishName": "Dishonoring Guests & Disrespecting Elders",
+      "hindiName": "मेहमान का अनादर और बुजुर्गों की बेअदबी करना",
+      "categoryId": "family_social_rights",
+      "subcategoryId": "social_harmony",
+      "subcategoryLabel": { "ur": "معاشرتی اخوت اور احترام", "en": "Social Brotherhood & Mutual Respect", "ar": "الأخوة الاجتماعية وحفظ الكرامة", "hi": "सामाजिक भाईचारा और सम्मान" },
+      "definition": {
+        "ur": "مہمان کے ساتھ ترش روئی، بخل یا بدسلوکی کرنا (خصوصاً مسافر و ضرورت مند مہمان کی ضیافت ترک کرنا)، اور بزرگوں کا ادب و احترام نہ کرنا۔",
+        "en": "Treating guests—especially travelers in need—with coldness, stinginess, or disrespect, or behaving rudely toward elderly people.",
+        "ar": "إساءة استقبال الضيف ومنعه الضيافة الواجبة عند الحاجة، وقلة الأدب مع كبار السن.",
+        "hi": "मेहमान (विशेषकर यात्री व ज़रूरतमंद) के साथ रुखाई या कंजूसी करना और बुजुर्गों के साथ असम्मानजनक व्यवहार करना।"
+      },
+      "explanation": {
+        "ur": "متفق علیہ حدیث (بخاری 6018، مسلم 47) میں رسول اللہ ﷺ نے فرمایا: 'جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے اسے چاہیے کہ اپنے مہمان کا اکرام کرے۔' فقہاء یہاں واضح فرق بیان کرتے ہیں: مسافر مہمان کی ایک دن رات بنیادی ضیافت کئی فقہاء (جیسے حنابلہ) کے نزدیک واجب جبکہ جمہور (حنفیہ، مالکیہ، شافعیہ) کے نزدیک سنتِ مؤکدہ ہے؛ اور مہمان یا بزرگ کی توہین و دل آزاری بالاتفاق ناجائز و گناہ ہے۔",
+        "en": "Sahih al-Bukhari (6018) and Sahih Muslim (47) declare: 'Whoever believes in Allah and the Last Day, let him honor his guest.' Jurists carefully distinguish obligations from recommended virtues here: Hanbali scholars hold basic one-day hospitality for a traveler obligatory while Hanafi, Maliki, and Shafi'i schools view it as strongly emphasized Sunnah—and all agree insulting guests or elders is sinful.",
+        "ar": "في الصحيحين (البخاري 6018، مسلم 47): من كان يؤمن بالله واليوم الآخر فليكرم ضيفه. ويفرّق الفقهاء بين وجوب الضيافة الواحدة للمسافر (عند الحنابلة) وسنيتها المؤكدة (عند الجمهور)، مع اتفاقهم على تحريم إهانة الضيف والكبير.",
+        "hi": "सहीह बुख़ारी (6018) और मुस्लिम (47) में मेहमान के सम्मान को ईमान की निशानी बताया गया है। विद्वान यात्री की बुनियादी मेहमाननवाज़ी पर फ़िक़ही विवरण देते हैं, और मेहमान व बुजुर्ग का अपमान सर्वसम्मति से गुनाह है।"
+      },
+      "examples": {
+        "ur": ["آنے والے مہمان کو دیکھ کر منہ بنانا، بوجھ ظاہر کرنا یا بے رخی سے پیش آنا۔", "بزرگوں کی بات کاٹنا، ان کا مذاق اڑانا یا بس و محفل میں ان کا احترام نہ کرنا۔", "ضرورت مند مسافر کو استطاعت کے باوجود بنیادی کھانے پینے یا پناہ سے انکار کرنا۔"],
+        "en": ["Frowning, showing annoyance, or acting cold toward visiting guests.", "Interrupting, mocking, or speaking disrespectfully to elderly people.", "Turning away a needy traveler when able to offer basic hospitality."],
+        "ar": ["التأفف من الضيف وإظهار التبرم بقدومه.", "مقاطعة كبار السن والسخرية منهم أو رفع الصوت عليهم.", "منع الضيافة الأساسية عن مسافر محتاج مع القدرة."],
+        "hi": ["मेहमान को देखकर मुँह बनाना या बोझ जताना।", "बुजुर्गों की बात काटना, उन पर चिल्लाना या उनका उपहास करना।", "समर्थ होने पर भी ज़रूरतमंद यात्री को बुनियादी आतिथ्य न देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ مہمان نوازی اور بزرگوں کا احترام ایمان کی علامت اور اسلامی تہذیب کا حسن ہیں؛ ان کی ناقدری بخل، بے ادبی اور دل آزاری ہے۔",
+        "en": "Because hospitality and honoring elders are marks of faith and Islamic civility; neglecting them breeds stinginess and disrespect.",
+        "ar": "لأن إكرام الضيف وتوقير الكبير من علامات الإيمان ومكارم الأخلاق.",
+        "hi": "क्योंकि अतिथि-सत्कार और बड़ों का सम्मान ईमान की पहचान है; इसकी उपेक्षा कंजूसी और अभद्रता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "بخاری (6018) و مسلم (47)؛ بنیادی ضیافت کے وجوب بمقابلہ سنتِ مؤکدہ ہونے میں فقہاء کا معروف اختلاف ہے، البتہ مہمان یا بزرگ کی تذلیل و ایذا رسانی بالاتفاق گناہ ہے۔",
+        "en": "Grounded in Bukhari (6018) and Muslim (47). Jurists differ on whether basic hospitality is obligatory or emphasized Sunnah, while unanimously prohibiting insulting or mistreating guests and elders.",
+        "ar": "مختلف بين الوجوب والسنة المؤكدة في أصل الضيافة، مع الإجماع على إثم إهانة الضيف وتحقير الكبير.",
+        "hi": "बुख़ारी (6018) और मुस्लिम (47) के अनुसार मूल मेहमाननवाज़ी पर फ़िक़ही मतभेद है, पर मेहमान या बुजुर्ग का अपमान सर्वसम्मति से गुनाह है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_6018", "muslim_47"],
+      "worldlyConsequences": {
+        "ur": "گھر سے خیر و برکت کی کمی، رشتوں میں سرد مہری اور معاشرتی وقار میں گراوٹ۔",
+        "en": "Loss of warmth and blessing in the home, strained relations, and poor reputation.",
+        "ar": "فوات بركة الضيف وجفاء العلاقات الاجتماعية.",
+        "hi": "घर की बरकत में कमी, रिश्तों में रूखापन और सामाजिक सम्मान घटना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "مہمان کی دل آزاری، بخل اور بزرگوں کی بے ادبی پر آخرت میں ملامت و بازپرس۔",
+        "en": "Missing great reward and incurring blame before Allah for stinginess or disrespect.",
+        "ar": "الحرمان من الأجر والمساءلة عن البخل أو إيذاء الضيف والكبير.",
+        "hi": "मेहमान का दिल दुखाने, कंजूसी और बुजुर्गों के अपमान पर आख़िरत में जवाबदेही।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں خودغرضی بڑھتی ہے اور بوڑھے افراد تنہائی و بے توقیری کا شکار ہوتے ہیں۔",
+        "en": "Increases social individualism and leaves elderly members feeling isolated and disrespected.",
+        "ar": "ينشر الأنانية ويُشعر كبار السن بالوحدة والإهمال.",
+        "hi": "समाज में स्वार्थ बढ़ता है और बुजुर्ग अकेलापन व उपेक्षा महसूस करते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["مہمان کا استقبال مسکراہٹ اور خوش اخلاقی سے کریں اور بغیر تکلف کے جو میسر ہو پیش کریں۔", "بزرگوں کو نشست، گفتگو اور خدمت میں ہمیشہ مقدم رکھیں۔", "مہمان بھی میزبان پر بوجھ نہ بننے اور تین دن سے زیادہ بغیر دعوت نہ ٹھہرنے کے آداب ملحوظ رکھے۔"],
+        "en": ["Welcome guests warmly and serve what is easily available without extravagant stress.", "Give elders priority in seating, listening, and service.", "As a guest, also observe Islamic etiquette by not overburdening hosts."],
+        "ar": ["استقبال الضيف ببشاشة وتقديم الميسور دون تكلف.", "تقديم كبار السن في المجلس والحديث.", "مراعاة الضيف أيضاً عدم إثقال المضيف."],
+        "hi": ["मेहमान का मुस्कराकर स्वागत करें और बिना दिखावे के उपलब्ध भोजन प्रेम से परोसें।", "बुजुर्गों को बैठने, बोलने और सेवा में प्राथमिकता दें।", "मेहमान को भी मेज़बान पर अनावश्यक बोझ न बनने का शिष्टाचार रखना चाहिए।"]
+      },
+      "repentanceSteps": {
+        "ur": ["بدسلوکی یا بے ادبی پر اللہ سے استغفار کریں۔", "جس مہمان یا بزرگ کا دل دکھایا ہو اس سے معذرت کر کے عزت افزائی کریں۔"],
+        "en": ["Seek Allah's forgiveness for coldness or disrespect.", "Apologize warmly to any guest or elder you treated poorly."],
+        "ar": ["الاستغفار والاعتذار لمن أُسِيء استقباله أو التطاول عليه.", "الإكرام العملي له مستقبلاً."],
+        "hi": ["अल्लाह से माफ़ी माँगें और जिस मेहमान या बुजुर्ग का अनादर हुआ हो उनसे क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ مہمان یا بزرگ سے معافی اور آئندہ خوش اخلاقی و اکرام کا التزام کافی ہے۔",
+        "en": "Sincere apology and honoring them warmly going forward suffice.",
+        "ar": "الاعتذار والإكرام والوفاء بالآداب الشرعية.",
+        "hi": "सच्चे दिल से माफ़ी माँगना और आगे से सम्मानपूर्वक व्यवहार करना पर्याप्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اکرامِ ضیف میں قرض لے کر دکھاوے کے تکلفات کرنا شرعاً مطلوب نہیں؛ سادہ کھانا، صاف ماحول اور خندہ پیشانی اصل سنت ہے۔",
+        "en": "Islamic hospitality never demands going into debt for lavish banquets; warm welcome and sharing simple available food is the true Sunnah.",
+        "ar": "لا يُطلب التكلف أو الاستدانة لإكرام الضيف؛ بل البشاشة وتقديم الموجود هو السنة.",
+        "hi": "अतिथि-सत्कार में क़र्ज़ लेकर दिखावा करना आवश्यक नहीं; मुस्कराहट और उपलब्ध सादा भोजन प्रेम से परोसना ही सच्ची सुन्नत है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 6018", "url": "https://sunnah.com/bukhari:6018" },
+        { "title": "Sahih Muslim 47", "url": "https://sunnah.com/muslim:47" }
+      ],
+      "relatedSinIds": ["breaking_minor_etiquette_guests", "miserliness_bukhl", "harming_neighbors"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    }
+  ]
+}

@@ -55,19 +55,18 @@ fun MoreHubScreen(
         MoreHubItem("duas", "duas", Icons.Default.VolunteerActivism, R.drawable.img_btn_duas_3d, "Supplications", "hub_item_duas"),
         MoreHubItem("tasbeeh", "tasbeeh", Icons.Default.Fingerprint, R.drawable.img_btn_tasbeeh_3d, "Daily Dhikr", "hub_item_tasbeeh"),
         MoreHubItem("prayer_times", "prayer_times", Icons.Default.AccessTime, R.drawable.img_btn_prayer_times_3d, "Daily Schedule", "hub_item_prayer"),
-        MoreHubItem("qibla", "qibla", Icons.Default.Explore, R.drawable.img_btn_qibla_3d, "Compass Bearing", "hub_item_qibla"),
         MoreHubItem("zakat", "zakat", Icons.Default.Calculate, R.drawable.img_btn_zakat_3d, "Wealth & Nisab", "hub_item_zakat"),
         MoreHubItem("calendar", "calendar", Icons.Default.CalendarMonth, R.drawable.img_btn_calendar_3d, "Hijri & Events", "hub_item_calendar"),
-        MoreHubItem("podcasts", "podcasts", Icons.Default.Podcasts, R.drawable.img_ott_podcast_studio, "Scholarly Audio", "hub_item_podcasts"),
         MoreHubItem("bookmarks", "bookmarks", Icons.Default.Bookmark, R.drawable.img_btn_bookmarks_3d, "Saved Verses & Hadith", "hub_item_bookmarks"),
         MoreHubItem("ramadan_companion", "ramadan_companion", Icons.Default.NightsStay, R.drawable.img_btn_ramadan_3d, "Fasting & Worship", "hub_item_ramadan"),
         MoreHubItem("asma_ul_husna", "asma_ul_husna", Icons.Default.AutoAwesome, R.drawable.img_btn_asma_3d, "99 Names of Allah", "hub_item_asma"),
         MoreHubItem("hajj_umrah", "hajj_umrah_guide", Icons.Default.Mosque, R.drawable.img_kaaba_header, "Pilgrimage Guide", "hub_item_hajj_umrah"),
-        MoreHubItem("mosque_finder", "mosque_finder", Icons.Default.LocationSearching, R.drawable.img_btn_mosque_finder_3d, "Nearby Mosques & Map", "hub_item_mosque_finder"),
+        MoreHubItem("mosque_finder", "mosque_and_qibla_finder", Icons.Default.LocationSearching, R.drawable.img_btn_mosque_finder_3d, "Nearby Mosques & Qibla", "hub_item_mosque_finder"),
         MoreHubItem("seerah", "seerah", Icons.Default.HistoryEdu, R.drawable.img_ott_seerah_madinah, "Prophetic Biography", "hub_item_seerah"),
         MoreHubItem("missed_salah", "missed_salah_tracker", Icons.Default.EventAvailable, R.drawable.img_btn_missed_salah_3d, "Private Qada Tracker", "hub_item_missed_salah"),
         MoreHubItem("stories_prophets", "stories_of_prophets", Icons.Default.AutoStories, R.drawable.img_ott_stories_prophets, "25 Quranic Prophets", "hub_item_stories_prophets"),
-        MoreHubItem("shifa_ruqyah", "shifa_ruqyah", Icons.Default.Healing, R.drawable.img_btn_shifa_3d, "Quranic Healing & Sunnah", "hub_item_shifa_ruqyah")
+        MoreHubItem("shifa_ruqyah", "shifa_ruqyah", Icons.Default.Healing, R.drawable.img_btn_shifa_3d, "Quranic Healing & Sunnah", "hub_item_shifa_ruqyah"),
+        MoreHubItem("sins_encyclopedia", "sins_encyclopedia", Icons.Default.Gavel, R.drawable.img_quran_theme_hereafter_scales_3d, "Major & Minor Sins, Repentance", "hub_item_sins_encyclopedia")
     )
 
     val goldAccent = Color(0xFFD4AF37)
@@ -159,12 +158,14 @@ fun MoreHubScreen(
                         }
 
                         // Crisp localized title anchored at bottom
+                        val isUrduTitle = language == AppLanguage.URDU ||
+                            com.example.ui.theme.containsUrduScript(titleText)
                         Text(
                             text = titleText,
                             style = MaterialTheme.typography.titleSmall.copy(
                                 fontWeight = FontWeight.Bold,
-                                fontSize = 13.5.sp,
-                                lineHeight = 17.sp,
+                                fontSize = if (isUrduTitle) 12.5.sp else 13.5.sp,
+                                lineHeight = if (isUrduTitle) 23.sp else 17.sp,
                                 shadow = Shadow(
                                     color = Color.Black.copy(alpha = 0.80f),
                                     offset = Offset(0f, 1.5f),

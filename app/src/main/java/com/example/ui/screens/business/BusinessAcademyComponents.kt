@@ -162,6 +162,20 @@ fun QuranCitationCard(
                 style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
                 color = MaterialTheme.colorScheme.onSurface
             )
+            Spacer(modifier = Modifier.height(8.dp))
+            val quranUrl = com.example.ui.components.resolveQuranComUrl(
+                citation.surahNumber,
+                citation.startAyah,
+                citation.endAyah
+            )
+            com.example.ui.components.ClickableSourceLinkCard(
+                title = "Quran.com — ${citation.surahNumber}:${citation.startAyah}" +
+                    if (citation.endAyah > citation.startAyah) "-${citation.endAyah}" else "",
+                subtitle = "",
+                url = quranUrl,
+                language = language,
+                testTagId = "ba_quran_link_${citation.surahNumber}_${citation.startAyah}"
+            )
         }
     }
 }
@@ -234,6 +248,15 @@ fun HadithCitationCard(
                 text = hadith.gradingSourceAndNotes.get(language),
                 style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic),
                 color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+            val hadithUrl = com.example.ui.components.resolveSunnahComUrl(hadith.collection, hadith.hadithNumber)
+            com.example.ui.components.ClickableSourceLinkCard(
+                title = "Sunnah.com — ${hadith.collection} #${hadith.hadithNumber}",
+                subtitle = "",
+                url = hadithUrl,
+                language = language,
+                testTagId = "ba_hadith_link_${hadith.id}"
             )
         }
     }
@@ -485,20 +508,15 @@ fun SourceRefsSection(sources: List<BusinessSourceRef>, language: AppLanguage) {
         icon = Icons.Default.LibraryBooks
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            sources.forEach { src ->
-                Column {
-                    EvidenceCategoryBadge(src.category, language)
-                    Spacer(modifier = Modifier.height(4.dp))
-                    Text(
-                        text = src.title,
-                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold)
-                    )
-                    Text(
-                        text = "${src.attribution} • ${src.url}",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
+            sources.forEachIndexed { idx, src ->
+                com.example.ui.components.ClickableSourceLinkCard(
+                    title = src.title,
+                    subtitle = src.attribution,
+                    url = src.url,
+                    language = language,
+                    badgeText = src.category.label(language),
+                    testTagId = "ba_src_link_$idx"
+                )
             }
         }
     }

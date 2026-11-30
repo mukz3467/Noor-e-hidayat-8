@@ -1,0 +1,623 @@
+{
+  "articleId": "seerah_25_char_patience",
+  "estimatedPages": 14,
+  "readingTimeMinutes": 24,
+  "methodologyNote": {
+    "en": "This chapter studies the Prophet's ﷺ patience (Sabr), clement forbearance (Hilm), and mastery over anger (Kazm al-Ghayz) across personal grief, social provocation, and religious mission. Primary evidence is anchored in the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah, supplemented by Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, Sirat Ibn Hisham, and Ar-Raheeq Al-Makhtum.",
+    "ur": "یہ باب نبی کریم ﷺ کے صبر، حلم (بردباری) اور ضبطِ نفس (کظمِ غیظ) کا ذاتی صدمات، معاشرتی اشتعال انگیزی اور دعوتی آزمائشوں کے تناظر میں مفصل مطالعہ پیش کرتا ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تاریخی سیاق کے لیے زاد المعاد، البدایہ والنہایہ، سیرت ابن ہشام اور الرحیق المختوم سے مدد لی گئی ہے۔",
+    "ar": "يتناول هذا الفصل صبر النبي ﷺ وحلمه وكظمه للغيظ في مواجهة الفقد الشخصي والاستفزاز الاجتماعي وشدائد الدعوة، استناداً إلى القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية، مع الاستئناس بزاد المعاد والبداية والنهاية وسيرة ابن هشام والرحيق المختوم.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ के धैर्य (सब्र), सहनशीलता (हिल्म) और क्रोध-नियंत्रण (कज़्म अल-ग़ैज़) का व्यक्तिगत शोक, सामाजिक उकसावे और मिशन की चुनौतियों के संदर्भ में विस्तृत अध्ययन प्रस्तुत करता है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह पर आधारित हैं, तथा ऐतिहासिक संदर्भ ज़ाद अल-मआद, अल-बिदाया वल-निहाया, सीरत इब्न हिशाम और अर-रहीक़ अल-मख़्तूम से लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Rage, Honor Culture, and True Forbearance in Arabia",
+        "ur": "1. تاریخی پس منظر: عرب کے قبائلی غصے اور جاہلی حمیت کے مقابل نبوی حلم",
+        "ar": "1. الخلفية التاريخية: حمية الغضب الجاهلي في مقابل الحلم النبوي",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: अरब की क्रोध-संस्कृति बनाम पैग़म्बरी सहनशीलता"
+      },
+      "paragraphs": {
+        "en": [
+          "Pre-Islamic Arabian tribal honor (hamiyyah) frequently equated explosive anger with masculinity and courage. A single sharp insult, a pulled garment, or a dispute over grazing water could ignite generational blood feuds such as the forty-year Basus War. Restraining anger when publicly provoked was commonly sneered at as timidity.",
+          "The Prophet Muhammad ﷺ overturned this impulsive standard by redefining strength itself: real fortitude is not physical dominance or quick fury, but the inward mastery that governs one's tongue, hands, and heart under extreme provocation and devastating sorrow. Over twenty-three years of prophethood, he endured verbal mockery, physical assaults, starvation in the Valley of Abu Talib, the loss of his beloved wife Khadijah (RA), his uncle Abu Talib, his uncle Hamzah (RA), and six of his seven children during his own lifetime—without ever descending into bitterness, despair, or uncontrolled rage."
+        ],
+        "ur": [
+          "قبل از اسلام عرب کی قبائلی حمیت (جاہلی غیرت) میں فوری غصے اور انتقامی بھڑک اٹھنے کو مردانگی اور بہادری سمجھا جاتا تھا۔ ایک معمولی طعنہ، چادر کھینچنے کا واقعہ یا چراگاہ کا تنازع برسوں طویل خونی جنگوں—جیسے چالیس سالہ جنگِ بسوس—کو بھڑکا دیتا تھا۔ اشتعال کے موقع پر غصہ پی جانے کو عموماً بزدلی پر محمول کیا جاتا۔",
+          "نبی کریم ﷺ نے اس جاہلی پیمانے کو یکسر پلٹ دیا اور قوت کی نئی تعریف بیان کی: اصل طاقت جسمانی پچھاڑ یا فوری بھڑک اٹھنے میں نہیں بلکہ شدید اشتعال اور گہرے صدمے کے وقت اپنی زبان، ہاتھ اور دل پر قابو پانے میں ہے۔ تئیس سالہ دورِ نبوت میں آپ نے طعن و تشنیع، جسمانی اذیتوں، شعبِ ابی طالب کے فاقوں، حضرت خدیجہ اور ابوطالب کی وفات، حضرت حمزہ کی شہادت اور اپنی حیاتِ مبارکہ میں سات میں سے چھ بچوں کی جدائی کو ایسے باوقار صبر سے برداشت فرمایا کہ کبھی مایوسی، تلخی یا بے قابو غصے کا شکار نہ ہوئے۔"
+        ],
+        "ar": [
+          "اقترنت الحمية القبلية قبل الإسلام بسرعة الغضب والاندفاع للانتقام؛ فكلمة جارحة أو خصومة عابرة قد تشعل حروباً تمتد عقوداً كحرب البسوس، وكثيراً ما عُدّ كظم الغيظ عند الاستفزاز ضعفاً ومهانة.",
+          "فقلب النبي ﷺ هذا المعيار الجاهلي وعرّف القوة الحقيقية بأنها ملك النفس عند الغضب. وخلال ثلاث وعشرين سنة من الدعوة تحمّل ﷺ السخرية والأذى الجسدي وحصار الشعب وفقد السيدة خديجة وعمه أبي طالب وحمزة وستة من أولاده السبعة في حياته، فكان نموذجاً فريداً للثبات دون سخط أو يأس أو تهور."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब की क़बीलाई सम्मान-संस्कृति में तात्कालिक क्रोध और प्रतिशोध को वीरता समझा जाता था। एक छोटा-सा अपमान या चरागाह का विवाद दशकों तक चलने वाले रक्तपात को जन्म दे देता था, और उकसावे पर क्रोध रोक लेने को प्रायः कायरता मान लिया जाता था।",
+          "पैग़म्बर मुहम्मद ﷺ ने शक्ति की परिभाषा ही बदल दी: वास्तविक बल शारीरिक आक्रामकता में नहीं, बल्कि तीव्र उकसावे और गहरे दुख में अपनी वाणी, हाथों और हृदय पर नियंत्रण रखने में है। तेईस वर्षों के मिशन में उन्होंने उपहास, शारीरिक प्रताड़ना, तीन वर्ष के बहिष्कार, पत्नी ख़दीजा (रज़ि.), चाचा अबू तालिब व हमज़ा (रज़ि.) तथा अपने जीवनकाल में सात में से छह संतानों के वियोग को अडिग धैर्य के साथ सहा, बिना कभी कटुता या अनियंत्रित क्रोध के वश में हुए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Analysis of Makkan trials, the Year of Sorrow, and prophetic steadfastness",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Early Trials That Forged Forbearance: The Makkan Persecution and the Year of Sorrow",
+        "ur": "2. صبر و حلم کی ابتدائی بھٹی: مکی مصائب اور عام الحزن",
+        "ar": "2. الابتلاءات المبكرة التي صقلت الصبر: اضطهاد مكة وعام الحزن",
+        "hi": "2. धैर्य की आरंभिक परीक्षाएँ: मक्की उत्पीड़न और शोक-वर्ष"
+      },
+      "paragraphs": {
+        "en": [
+          "During the thirteen years in Makkah, patience was not a passive mood but a daily discipline of survival and mission. In Sahih al-Bukhari (240), Abdullah ibn Mas'ud (RA) witnessed Quraysh nobles dumping the heavy entrails of a slaughtered camel onto the Prophet's ﷺ back while he remained motionless in prostration beside the Ka'bah, until his young daughter Fatimah (RA) came weeping to lift the filth off him. In Sahih al-Bukhari (3856), Uqbah ibn Abi Mu'ayt twisted a garment tightly around the Prophet's ﷺ neck attempting to strangle him until Abu Bakr (RA) rushed in to free him.",
+          "Three consecutive years of economic and social boycott in the Valley of Abu Talib reduced the Prophet ﷺ and his clan to chewing leaves and dried hides. Soon afterward came the Year of Sorrow (10th year of prophethood), when both Khadijah (RA) and Abu Talib died within days of each other, followed by the stoning at Ta'if. Yet when persecuted companion Khabbab ibn al-Aratt (RA) pleaded for immediate divine intervention (Sahih al-Bukhari 3612), the Prophet ﷺ reminded him of steadfast believers of earlier eras and assured him that Allah would complete this affair—urging calm perseverance rather than hasty despair."
+        ],
+        "ur": [
+          "مکہ کے تیرہ سالوں میں صبر محض خاموش انتظار نہیں بلکہ دعوت اور بقا کا روزمرہ امتحان تھا۔ صحیح البخاری (240) میں حضرت عبداللہ بن مسعود رضی اللہ عنہ گواہ ہیں کہ جب نبی کریم ﷺ کعبہ کے پاس سجدے میں تھے تو قریش کے بدبخت سرداروں نے ذبح شدہ اونٹ کی بھاری اوجھڑی آپ کی پشتِ مبارک پر رکھ دی، یہاں تک کہ ننھی سیدہ فاطمہ رضی اللہ عنہا روتی ہوئی آئیں اور اسے ہٹایا۔ صحیح البخاری (3856) میں عقبہ بن ابی معیط نے چادر آپ کی گردنِ مبارک میں لپیٹ کر گلا گھونٹنے کی کوشش کی یہاں تک کہ حضرت ابوبکر صدیق رضی اللہ عنہ نے دوڑ کر چھڑایا۔",
+          "شعبِ ابی طالب میں تین سالہ معاشی و سماجی مقاطعہ، پھر عام الحزن میں چند دنوں کے وقفے سے حضرت خدیجہ اور ابوطالب کی وفات اور اس کے بعد طائف کا سنگ باری والا سفر—یہ سب یکے بعد دیگرے آئے۔ جب ستم رسیدہ صحابی حضرت خباب بن ارت رضی اللہ عنہ نے فوری نصرت کی درخواست کی (صحیح البخاری 3612) تو آپ نے سابقہ امتوں کے صبر کی مثال دے کر انہیں تسلی دی کہ اللہ اس دین کو ضرور غالب فرمائے گا، مگر تم جلدی کر رہے ہو۔"
+        ],
+        "ar": [
+          "خلال ثلاث عشرة سنة في مكة كان الصبر منهجاً يومياً للحياة والدعوة. ففي صحيح البخاري (240) شهد ابن مسعود رضي الله عنه وضع سادة قريش سلا الجزور على ظهر النبي ﷺ وهو ساجد عند الكعبة حتى جاءت فاطمة رضي الله عنها فألقته عنه. وفي صحيح البخاري (3856) خنقه عقبة بن أبي معيط بثوبه حتى أقبل أبو بكر فدفعه عنه.",
+          "وتوالت المحن بحصار شعب أبي طالب ثلاث سنوات، ثم عام الحزن بوفاة خديجة وأبي طالب، ثم أذى الطائف. ولما اشتكى خباب بن الأرت رضي الله عنه شدة الاضطهاد (صحيح البخاري 3612)، ذكّره النبي ﷺ بثبات المؤمنين السابقين وبشّره بتمام هذا الأمر وحذّره من الاستعجال."
+        ],
+        "hi": [
+          "मक्का के तेरह वर्षों में धैर्य दैनिक जीवन और मिशन का अनुशासन था। सहीह अल-बुख़ारी (240) में इब्न मसऊद (रज़ि.) साक्षी हैं कि जब पैग़म्बर ﷺ काबा के पास सज्दे में थे तो क़ुरैश के सरदारों ने ऊँट की भारी अंतड़ियाँ उनकी पीठ पर रख दीं, जब तक कि छोटी फ़ातिमा (रज़ि.) ने आकर उसे नहीं हटाया। सहीह अल-बुख़ारी (3856) में उक़बा बिन अबी मुऐत ने कपड़ा कसकर उनका गला घोंटने का प्रयास किया जब तक अबू बक्र (रज़ि.) ने आकर उन्हें नहीं छुड़ाया।",
+          "तीन वर्ष के सामाजिक बहिष्कार, शोक-वर्ष में ख़दीजा (रज़ि.) और अबू तालिब के निधन तथा ताइफ़ की पत्थरबाज़ी के बीच जब पीड़ित साथी ख़ब्बाब (रज़ि.) ने शीघ्र हस्तक्षेप की प्रार्थना की (सहीह अल-बुख़ारी 3612), तो पैग़म्बर ﷺ ने उन्हें पूर्व विश्वासियों के धैर्य की याद दिलाकर आश्वस्त किया कि अल्लाह इस संदेश को अवश्य पूर्ण करेगा, बस जल्दबाज़ी न करो।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 240 (Camel entrails placed on his back), Hadith 3856 (Strangulation attempt), and Hadith 3612 (Counseling Khabbab ibn al-Aratt on patience)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3612"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Defining Moments of Forbearance: The Najrani Cloak, Unfair Accusations, and the Death of Ibrahim",
+        "ur": "3. حلم اور ضبطِ نفس کے یادگار واقعات: نجرانی چادر، گستاخانہ اعتراض اور حضرت ابراہیم کی وفات",
+        "ar": "3. مواقف خالدة في الحلم والصبر: البرد النجراني والاتهام الجائر ووفاة إبراهيم",
+        "hi": "3. सहनशीलता और आत्म-संयम के अविस्मरणीय प्रसंग: नजरानी चादर, अनुचित आरोप और इब्राहीम का निधन"
+      },
+      "paragraphs": {
+        "en": [
+          "Even after becoming head of state in Madinah—when a single word could have had an insolent offender detained—the Prophet's ﷺ forbearance grew even more astonishing. Anas ibn Malik (RA) narrates in Sahih al-Bukhari (3149 and 5809) that while walking beside the Prophet ﷺ, who was wearing a thick-bordered Najrani cloak, a rough Bedouin caught up with him and yanked the cloak so violently that its coarse collar bruised the side of the Prophet's ﷺ neck, shouting: 'O Muhammad! Give me from the wealth of Allah that is with you!' Instead of reacting with outrage or letting his guards intervene, the Prophet ﷺ turned toward the man, smiled warmly, and ordered that a generous gift be handed to him.",
+          "A second remarkable test of self-control came after the Battle of Hunayn when a harsh critic publicly accused the Prophet ﷺ of unfairness in distributing spoils (Sahih al-Bukhari 3150 and 6100), declaring that the division was not done for Allah's sake. Although the Prophet's ﷺ face reddened with deep hurt at the slander, he mastered his emotion completely and replied with quiet dignity: 'May Allah have mercy on Musa (Moses)—he was hurt with far more than this, yet he remained patient!'",
+          "The tenderest picture of prophetic Sabr under personal heartbreak occurred at the passing of his young son Ibrahim (10 AH). Holding the dying infant in his arms, tears streamed down the Prophet's ﷺ cheeks. When Abd al-Rahman ibn Awf (RA) asked in surprise, 'Even you weep, O Messenger of Allah?' the Prophet ﷺ answered in Sahih al-Bukhari (1303): 'O Ibn Awf, it is mercy!' and added, 'Indeed, the eye sheds tears and the heart grieves, yet we say nothing except what pleases our Lord; and indeed, O Ibrahim, we are deeply saddened by your departure.' Authentic patience never demanded cold emotional suppression—it united honest human grief with complete submission to Allah."
+        ],
+        "ur": [
+          "مدینہ میں سربراہِ مملکت بننے کے بعد—جب ایک اشارے پر کسی گستاخ کو سزا دی جا سکتی تھی—آپ کا حلم اور بھی حیرت انگیز ہو گیا۔ صحیح البخاری (3149 اور 5809) میں حضرت انس رضی اللہ عنہ بیان کرتے ہیں کہ ایک بار آپ موٹے حاشیے والی نجرانی چادر اوڑھے چل رہے تھے کہ ایک دیہاتی نے پیچھے سے چادر اتنے زور سے کھینچی کہ گردنِ مبارک پر خراش کا نشان پڑ گیا، اور کرخت لہجے میں بولا: 'اے محمد! اللہ کا جو مال تمہارے پاس ہے اس میں سے مجھے بھی دو!' آپ نے غصہ کرنے کے بجائے اس کی طرف مڑ کر مسکرایا اور اسے عطیہ دینے کا حکم فرمایا۔",
+          "ضبطِ نفس کا دوسرا یادگار واقعہ غزوۂ حنین کے بعد پیش آیا جب ایک بدزبان شخص نے تقسیمِ مال پر علانیہ بدگمانی کا الزام لگایا (صحیح البخاری 3150 اور 6100) کہ اس تقسیم میں اللہ کی رضا پیشِ نظر نہیں رکھی گئی۔ اس بہتان سے چہرۂ مبارک سرخ ہو گیا مگر آپ نے مکمل ضبطِ نفس سے فرمایا: 'اللہ حضرت موسیٰ علیہ السلام پر رحم فرمائے، انہیں اس سے کہیں زیادہ ستایا گیا مگر انہوں نے صبر کیا!'",
+          "ذاتی صدمے پر صبر کا سب سے رقت انگیز منظر 10 ہجری میں آپ کے ننھے صاحبزادے حضرت ابراہیم کی وفات کے وقت سامنے آیا۔ آپ نے بچے کو گود میں لیا تو آنکھوں سے آنسو بہنے لگے۔ حضرت عبدالرحمن بن عوف رضی اللہ عنہ کے حیرت سے پوچھنے پر صحیح البخاری (1303) میں آپ نے فرمایا: 'یہ رحمت ہے! آنکھ آنسو بہاتی ہے اور دل غمگین ہے، مگر ہم زبان سے وہی کہیں گے جو ہمارے رب کو راضی کرے، اور اے ابراہیم! ہم تمہاری جدائی سے یقیناً غمزدہ ہیں۔' یوں ثابت ہوا کہ سچا صبر جذبات کو دبانے کا نام نہیں بلکہ انسانی غم کے ساتھ مکمل رضائے الٰہی پر قائم رہنے کا نام ہے۔"
+        ],
+        "ar": [
+          "حتى بعد أن صار رئيس الدولة في المدينة، ازداد حلمه ﷺ بهاءً. ففي صحيح البخاري (3149 و5809) عن أنس رضي الله عنه أنه كان يمشي مع النبي ﷺ وعليه بُرد نجراني غليظ الحاشية، فأدركه أعرابي فجبذه بردائه جبذة شديدة أثّرت في صفحة عنقه ﷺ وقال بجفاء: يا محمد مر لي من مال الله الذي عندك! فالتفت إليه ﷺ ثم ضحك وأمر له بعطاء.",
+          "وتجلّى ضبطه للغضب بعد حنين حين اتهمه رجل علانيةً بأن قسمته ما أريد بها وجه الله (صحيح البخاري 3150 و6100)، فاحمرّ وجهه ﷺ ثم كظم غيظه وقال: رحم الله موسى قد أوذي بأكثر من هذا فصبر.",
+          "وأما أرقّ صور الصبر عند المصيبة فكانت عند وفاة ابنه إبراهيم سنة 10 هـ؛ إذ احتضنه ودمعت عيناه، فقال في صحيح البخاري (1303): إن العين تدمع والقلب يحزن ولا نقول إلا ما يرضي ربنا، وإنا بفراقك يا إبراهيم لمحزونون. فبيّن أن الصبر الحق يجمع بين الصدق العاطفي والرضا بقضاء الله."
+        ],
+        "hi": [
+          "मदीना के राज्य-प्रमुख बनने के बाद भी पैग़म्बर ﷺ की सहनशीलता और अधिक अद्भुत हो गई। सहीह अल-बुख़ारी (3149 और 5809) में अनस (रज़ि.) बताते हैं कि पैग़म्बर ﷺ मोटे किनारे वाली नजरानी चादर ओढ़े चल रहे थे कि एक ग्रामीण ने पीछे से चादर इतनी ज़ोर से खींची कि उनकी गर्दन पर निशान पड़ गए और रूखे स्वर में बोला: 'ऐ मुहम्मद! अल्लाह के जिस धन के तुम संरक्षक हो, उसमें से मुझे भी दो!' क्रोध करने के बजाय पैग़म्बर ﷺ उसकी ओर मुड़े, मुस्कुराए और उसे उपहार देने का आदेश दिया।",
+          "हुनैन के बाद जब एक आलोचक ने खुलेआम उन पर अन्यायपूर्ण वितरण का आरोप लगाया (सहीह अल-बुख़ारी 3150 और 6100), तो पीड़ा से उनका चेहरा लाल हो गया, फिर भी उन्होंने पूर्ण आत्म-संयम रखते हुए कहा: 'अल्लाह मूसा पर रहम करे—उन्हें इससे कहीं अधिक सताया गया, फिर भी उन्होंने धैर्य रखा!'",
+          "व्यक्तिगत शोक में धैर्य का सबसे मार्मिक दृश्य उनके नन्हे पुत्र इब्राहीम के निधन (10 हिजरी) पर दिखा। शिशु को गोद में लिए उनकी आँखों से आँसू बह निकले और सहीह अल-बुख़ारी (1303) में उन्होंने कहा: 'आँखें आँसू बहाती हैं और हृदय दुखी है, किंतु हम वही कहेंगे जिससे हमारा रब प्रसन्न हो; और ऐ इब्राहीम, तुम्हारे वियोग से हम अत्यंत दुखी हैं।' सच्चा धैर्य भावनाओं का दमन नहीं, बल्कि स्वाभाविक दुख के बीच ईश्वर की रज़ा पर अडिग रहना है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3149 & 5809 (Smiling at the Bedouin who violently pulled his Najrani cloak) and Hadith 3150 (Recalling the patience of Prophet Musa)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3149"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1303 (Patient grief and submission at the passing of his son Ibrahim)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1303"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. People Involved: Eyewitnesses, Provocateurs, and Companions Trained in Hilm",
+        "ur": "4. متعلقہ شخصیات: چشم دید گواہ اور حلم کی تربیت پانے والے صحابہ",
+        "ar": "4. الشخصيات المرتبطة: الشهود والصحابة المتربون على الحلم",
+        "hi": "4. प्रमुख व्यक्तित्व: प्रत्यक्षदर्शी और सहनशीलता में प्रशिक्षित साथी"
+      },
+      "paragraphs": {
+        "en": [
+          "Aishah bint Abi Bakr (RA) offered a sweeping lifelong verdict on the Prophet's ﷺ self-restraint in Sahih al-Bukhari (6126) and Sahih Muslim (2328): 'The Messenger of Allah ﷺ never took revenge for himself in any personal matter—except when the sacred limits of Allah were violated—and he never struck anyone with his hand, neither a woman nor a servant, unless fighting in defense in the path of Allah.' Anas ibn Malik (RA) corroborated this over ten continuous years of close daily service.",
+          "The Prophet ﷺ also actively cultivated forbearance in his companions. When a companion came seeking brief, all-encompassing life advice (Sahih al-Bukhari 6116), the Prophet ﷺ repeatedly replied: 'Do not become angry (La taghdab).' He also praised al-Ashajj of Abd al-Qays (Sahih Muslim 17) for possessing two traits beloved to Allah: forbearance (al-hilm) and deliberate calm (al-anah). Even a Jewish scholar of Madinah—Zayd ibn Sa'nah, noted in classical Hadith collections (Ibn Hibban and al-Hakim)—tested the Prophet's ﷺ forbearance by rudely demanding early debt repayment; seeing his calm gentleness overwhelm Umar's anger, Zayd immediately embraced Islam."
+        ],
+        "ur": [
+          "ام المؤمنین حضرت عائشہ صدیقہ رضی اللہ عنہا نے صحیح البخاری (6126) اور صحیح مسلم (2328) میں آپ کے ضبطِ نفس پر جامع گواہی دی: 'رسول اللہ ﷺ نے کبھی اپنی ذات کے لیے کسی سے انتقام نہیں لیا—سوائے اس کے کہ اللہ کی حرمت پامال کی جائے—اور نہ کبھی کسی عورت یا خادم پر ہاتھ اٹھایا۔' دس برس خدمت کرنے والے حضرت انس رضی اللہ عنہ نے اس کی مکمل تصدیق کی۔",
+          "آپ نے صحابہ میں بھی حلم اور ضبطِ نفس کی تربیت فرمائی۔ جب ایک صحابی نے جامع نصیحت طلب کی (صحیح البخاری 6116) تو آپ نے بار بار فرمایا: 'غصہ نہ کرو (لا تغضب)۔' آپ نے قبیلۂ عبدالقیس کے سردار اشج رضی اللہ عنہ کو صحیح مسلم (17) میں اس بشارت سے نوازا کہ تم میں دو خصلتیں ہیں جو اللہ کو محبوب ہیں: حلم (بردباری) اور اناۃ (وقار و تحمل)۔ کتبِ حدیث میں یہودی عالم زید بن سعنہ کا واقعہ بھی ملتا ہے جنہوں نے قرض کے معاملے میں سخت کلامی کر کے آپ کے حلم کا امتحان لیا اور آپ کی بردباری دیکھ کر ایمان لے آئے۔"
+        ],
+        "ar": [
+          "قدّمت السيدة عائشة رضي الله عنها شهادة شاملة على ضبط نفسه ﷺ في صحيح البخاري (6126) وصحيح مسلم (2328): ما انتقم رسول الله ﷺ لنفسه في شيء قط إلا أن تُنتهك حرمة الله، وما ضرب بيده شيئاً قط لا امرأة ولا خادماً إلا أن يجاهد في سبيل الله.",
+          "وربّى النبي ﷺ أصحابه على هذه الفضيلة؛ فأوصى السائل في صحيح البخاري (6116) بقوله المتكرر: لا تغضب، ومدح الأشج العبدي في صحيح مسلم (17) بقوله: إن فيك خصلتين يحبهما الله: الحلم والأناة. وتذكر كتب السنن والسيرة قصة الحبر زيد بن سعنة الذي اختبر حلم النبي ﷺ بغلظة في مطالبة دَين قبل أجله فزاده الجهل حلماً فأسلم."
+        ],
+        "hi": [
+          "हज़रत आयशा (रज़ि.) ने सहीह अल-बुख़ारी (6126) और सहीह मुस्लिम (2328) में पैग़म्बर ﷺ के आत्म-संयम की समग्र गवाही दी: 'अल्लाह के रसूल ﷺ ने कभी किसी व्यक्तिगत मामले में अपने लिए प्रतिशोध नहीं लिया—सिवाय जब ईश्वर की पवित्र मर्यादा भंग हो—और न ही कभी किसी स्त्री या सेवक पर हाथ उठाया।'",
+          "उन्होंने अपने साथियों में भी सहनशीलता का संस्कार डाला। सहीह अल-बुख़ारी (6116) में बार-बार संक्षिप्त उपदेश माँगने पर उन्होंने हर बार कहा: 'क्रोध मत करो।' सहीह मुस्लिम (17) में उन्होंने अब्दुल क़ैस के सरदार अशज्ज की प्रशंसा करते हुए कहा कि तुममें दो गुण हैं जो अल्लाह को प्रिय हैं: सहनशीलता (हिल्म) और धैर्यपूर्ण शांति (अनात)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2328 (Never taking personal revenge or striking anyone) and Hadith 17 (Praise of forbearance and calm deliberation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2328"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6116 ('Do not become angry') and Hadith 6126 (Never avenging personal injury)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6116"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Contexts: From the Courtyard of the Ka'bah to the Lanes of Madinah",
+        "ur": "5. مقامات اور تاریخی تناظر: صحنِ کعبہ سے مدینہ کی گلیوں تک",
+        "ar": "5. الأماكن والسياقات: من فناء الكعبة إلى طرقات المدينة وبقيع الغرقد",
+        "hi": "5. स्थान और संदर्भ: काबा के प्रांगण से मदीना की गलियों और बक़ी तक"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ patience was tested in every arena of human life: inside the sacred precinct of the Ka'bah under public mockery, in the impoverished gorge of Shi'b Abi Talib during three years of hunger, on the bloodstained foothills of Mount Uhud where seventy companions—including his beloved uncle Hamzah (RA)—fell, along the sun-baked lanes of Madinah where rough visitors pulled his cloak, and in the upper palm-groves of al-Awali where his infant son Ibrahim breathed his last before burial at al-Baqi'.",
+          "Crucially, his forbearance remained constant whether he was powerless in Makkah or sovereign in Madinah—proving that his patience was rooted in spiritual character rather than tactical necessity."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے صبر کا امتحان زندگی کے ہر میدان میں ہوا: صحنِ کعبہ میں علانیہ تضحیک کے وقت، شعبِ ابی طالب میں تین سالہ بھوک کے دوران، جبلِ احد کے دامن میں ستر شہدا اور عمِ مکرم حضرت حمزہ رضی اللہ عنہ کی شہادت پر، مدینہ کی گلیوں میں نجرانی چادر کھینچے جانے کے وقت، اور عوالی کے نخلستان میں ننھے بیٹے ابراہیم کے آخری سانسوں کے لمحے میں۔",
+          "قابلِ ذکر حقیقت یہ ہے کہ مکہ کی بے سروسامانی ہو یا مدینہ کا اقتدار، ہر حال میں آپ کا حلم یکساں رہا—جس سے ثابت ہوتا ہے کہ یہ کسی مصلحت کے بجائے راسخ اخلاقی و روحانی صفت تھی۔"
+        ],
+        "ar": [
+          "اختُبر صبر النبي ﷺ في كل ميدان: في فناء الكعبة تحت السخرية والأذى، وفي شعب أبي طالب أثناء الجوع، وعند سفح أحد حيث استشهد سبعون من أصحابه وفي مقدمتهم عمه حمزة رضي الله عنه، وفي طرقات المدينة مع جفاء بعض الأعراب، وفي عوالي المدينة عند وفاة ولده إبراهيم ودفنه بالبقيع.",
+          "ولم يتغير حلمه بين ضعف مكة وتمكين المدينة، مما يبرهن على أنه خُلُق إيماني أصيل لا مجرد سياسة مؤقتة."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के धैर्य की परीक्षा जीवन के हर क्षेत्र में हुई: काबा के प्रांगण में उपहास के बीच, अबू तालिब की घाटी में तीन वर्षों के अभाव में, उहुद की तलहटी में सत्तर साथियों और चाचा हमज़ा (रज़ि.) की शहादत पर, मदीना की गलियों में उकसावे के क्षणों में, और अवाली के बाग़ में नन्हे पुत्र इब्राहीम के अंतिम क्षणों में।",
+          "मक्का की असहायता हो या मदीना की सत्ता, उनकी सहनशीलता सदैव एक जैसी रही—जो सिद्ध करता है कि यह कोई अस्थायी रणनीति नहीं, बल्कि उनका स्थायी आध्यात्मिक चरित्र था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+          "author": "Abd al-Malik ibn Hisham",
+          "referenceDetail": "Chronicle of Shi'b Abi Talib, the Year of Sorrow, and Uhud",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Glad Tidings to the Patient and the Resolve of Restraining Anger",
+        "ur": "6. قرآنی دلائل: صابرین کے لیے بشارت اور غصہ ضبط کرنے والوں کی عظمت",
+        "ar": "6. الأدلة القرآنية: بشارة الصابرين وعزيمة الصبر وكظم الغيظ",
+        "hi": "6. क़ुरआनी प्रमाण: धैर्यवानों के लिए शुभ समाचार और क्रोध पर नियंत्रण का संकल्प"
+      },
+      "paragraphs": {
+        "en": [
+          "Patience (Sabr) is mentioned in the Noble Quran over ninety times, underscoring its central place in faith. Surah al-Baqarah (2:155–157) prepares believers honestly for worldly tests—fear, hunger, loss of wealth, lives, and fruits—and gives glad tidings to the patient who respond in calamity by declaring: 'Indeed we belong to Allah, and indeed to Him we shall return (Inna lillahi wa inna ilayhi raji'un),' promising them blessings, mercy, and guidance from their Lord.",
+          "Surah az-Zumar (39:10) reveals the unmatched reward of endurance: 'Indeed, the patient will be given their reward without account (bi-ghayri hisab).' On interpersonal forbearance, Surah ash-Shura (42:43) declares: 'And whoever is patient and forgives—indeed, that is of the matters of firm resolve (min azm al-umur),' while Surah Aal Imran (3:134) defines the righteous (al-muttaqun) as 'those who restrain anger (al-kazimin al-ghayz) and pardon people—and Allah loves the doers of good.'"
+        ],
+        "ur": [
+          "قرآنِ مجید میں صبر کا ذکر نوے سے زائد مقامات پر آیا ہے جو ایمان میں اس کے مرکزی مقام کو ظاہر کرتا ہے۔ سورۃ البقرۃ (2:155-157) میں خوف، بھوک اور جان و مال کے نقصان کی آزمائشوں پر صبر کرنے والوں کو بشارت دی گئی ہے جو مصیبت میں 'إنا للہ وإنا إلیہ راجعون' کہتے ہیں؛ ان کے لیے رب کی طرف سے رحمتیں اور ہدایت کا وعدہ ہے۔",
+          "سورۃ الزمر (39:10) صبر کا بے حساب اجر بیان کرتی ہے: 'بے شک صبر کرنے والوں کو ان کا اجر بغیر حساب کے پورا دیا جائے گا۔' اور باہمی معاملات میں سورۃ الشوریٰ (42:43) فرماتی ہے: 'اور جو صبر کرے اور معاف کر دے تو بے شک یہ بڑی ہمت کے کاموں (عزم الامور) میں سے ہے'، جبکہ سورۃ آل عمران (3:134) متقین کی شناخت 'غصہ پی جانے والوں اور لوگوں کو معاف کرنے والوں' سے کرتی ہے۔"
+        ],
+        "ar": [
+          "ورد ذكر الصبر في القرآن الكريم في أكثر من تسعين موضعاً، تأكيداً لمكانته المحورية في الإيمان. وتبشّر سورة البقرة (2:155-157) الصابرين الذين إذا أصابتهم مصيبة قالوا إنا لله وإنا إليه راجعون بصلوات من ربهم ورحمة وهداية.",
+          "وتقرر سورة الزمر (39:10) جزاءهم الاستثنائي: إنما يوفى الصابرون أجرهم بغير حساب. وفي التعامل مع الإساءة تؤكد سورة الشورى (42:43): ولمن صبر وغفر إن ذلك لمن عزم الأمور، كما تمدح سورة آل عمران (3:134) الكاظمين الغيظ والعافين عن الناس."
+        ],
+        "hi": [
+          "क़ुरआन मजीद में धैर्य (सब्र) का उल्लेख नब्बे से अधिक बार हुआ है। सूरह अल-बक़रा (2:155-157) जीवन की परीक्षाओं—भय, भूख तथा जन-धन की हानि—में धैर्य रखने और 'इन्ना लिल्लाहि व इन्ना इलैहि राजिऊन' कहने वालों को ईश्वर की कृपा और मार्गदर्शन का शुभ समाचार देती है।",
+          "सूरह अज़-ज़ुमर (39:10) घोषणा करती है कि धैर्यवानों को उनका प्रतिफल बिना किसी हिसाब के दिया जाएगा। वहीं सूरह अश-शूरा (42:43) कहती है: 'जो कोई धैर्य रखे और क्षमा करे, निःसंदेह यह बड़े संकल्प के कार्यों में से है,' और सूरह आल-इमरान (3:134) क्रोध को पी जाने और लोगों को माफ़ करने वालों को ईश्वर का प्रिय बताती है।"
+        ]
+      },
+      "arabicQuote": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنْ عَزْمِ الْأُمُورِ",
+      "quoteTranslation": {
+        "en": "And whoever is patient and forgives—indeed, that is of the matters of firm resolve. (Surah ash-Shura 42:43)",
+        "ur": "اور جو صبر کرے اور معاف کر دے تو بے شک یہ بڑی ہمت اور پختہ ارادے کے کاموں میں سے ہے۔ (سورۃ الشوریٰ 42:43)",
+        "ar": "سورة الشورى (42:43): بيان أن الصبر على الأذى والمغفرة من أعلى مقامات العزيمة والقوة.",
+        "hi": "और जो धैर्य रखे तथा क्षमा कर दे, निःसंदेह यह दृढ़ संकल्प के कार्यों में से है। (सूरह अश-शूरा 42:43)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah ash-Shura 42:43, Surah al-Baqarah 2:155–157, Surah Aal Imran 3:134, and Surah az-Zumar 39:10",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/42/43"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Redefining Strength, First-Shock Patience, and Emotional Regulation",
+        "ur": "7. مستند احادیث: حقیقی پہلوان، صدمے کے پہلے لمحے کا صبر اور غصے کا عملی علاج",
+        "ar": "7. الأدلة من الحديث الصحيح: حقيقة القوة والصبر عند الصدمة الأولى وعلاج الغضب",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: सच्चा बलवान, प्रथम आघात का धैर्य और क्रोध का व्यावहारिक उपचार"
+      },
+      "paragraphs": {
+        "en": [
+          "In one of the most penetrating psychological redefinitions in history, Abu Hurayrah (RA) narrates in Sahih al-Bukhari (6114) and Sahih Muslim (2609) that the Prophet ﷺ declared: 'The strong person is not the one who overcomes others in wrestling; rather, the strong person is the one who controls himself at the moment of anger (alladhi yamliku nafsahu inda al-ghadab).' When he noticed a man flushed with furious rage whose neck veins bulged (Sahih al-Bukhari 6115), he prescribed an immediate spiritual interruption: seeking refuge in Allah from Shaytan (A'udhu billahi minash-Shaytanir-rajim).",
+          "Regarding bereavement and shock, Anas ibn Malik (RA) reports in Sahih al-Bukhari (1283) that the Prophet ﷺ passed a grieving woman weeping bitterly at a grave and gently reminded her to remain conscious of Allah and be patient; when she later learned who had spoken to her and apologized, he taught a timeless rule: 'Verily, patience is at the first strike of calamity (Innama as-sabru inda as-sadmatil-ula).' Furthermore, in Sahih Muslim (2999), he summarized the believer's resilient worldview: every circumstance of a believer is wondrous and good—if prosperity touches him, he is grateful; if hardship strikes him, he is patient, and both bring lasting reward. And in Sahih al-Bukhari (1469), he noted that whoever actively practices patience, Allah grants him patience, and no gift is wider or better than Sabr."
+        ],
+        "ur": [
+          "انسانی نفسیات کی سب سے گہری تعریف بیان کرتے ہوئے حضرت ابوہریرہ رضی اللہ عنہ صحیح البخاری (6114) اور صحیح مسلم (2609) میں روایت کرتے ہیں کہ نبی کریم ﷺ نے فرمایا: 'پہلوان (طاقتور) وہ نہیں جو کشتی میں دوسروں کو پچھاڑ دے، بلکہ اصل طاقتور وہ ہے جو غصے کے وقت اپنے نفس پر قابو رکھے۔' جب آپ نے ایک شخص کو غصے سے سرخ چہرے اور پھولی رگوں کے ساتھ دیکھا (صحیح البخاری 6115) تو غصے کا فوری روحانی علاج 'أعوذ باللہ من الشیطان الرجیم' پڑھنا بتایا۔",
+          "صدمے کے باب میں صحیح البخاری (1283) میں آپ کا اصول محفوظ ہے: 'حقیقی صبر تو صدمے کے پہلے جھٹکے کے وقت ہوتا ہے (إنما الصبر عند الصدمۃ الأولیٰ)۔' صحیح مسلم (2999) میں مومن کے مستحکم مزاج کا خلاصہ فرمایا کہ اس کا ہر معاملہ خیر ہے: خوش حالی ملے تو شکر کرتا ہے اور تکلیف پہنچے تو صبر کرتا ہے۔ اور صحیح البخاری (1469) میں خوشخبری دی کہ جو صبر کی مشق کرتا ہے اللہ اسے صبر عطا فرما دیتا ہے، اور صبر سے بڑھ کر وسیع و بہتر کوئی عطیہ نہیں۔"
+        ],
+        "ar": [
+          "في إعادة تعريف عميقة لمعنى القوة النفسية، روى أبو هريرة رضي الله عنه في صحيح البخاري (6114) وصحيح مسلم (2609) قول النبي ﷺ: ليس الشديد بالصُّرَعة، إنما الشديد الذي يملك نفسه عند الغضب. وحين رأى رجلاً احمرّ وجهه وانتفخت أوداجه من الغضب (صحيح البخاري 6115) أرشده إلى الاستعاذة بالله من الشيطان الرجيم.",
+          "وفي مصائب الفقد قرّر ﷺ في صحيح البخاري (1283): إنما الصبر عند الصدمة الأولى. ولخّص في صحيح مسلم (2999) فلسفة المؤمن: عجباً لأمر المؤمن إن أمره كله خير؛ إن أصابته سراء شكر فكان خيراً له، وإن أصابته ضراء صبر فكان خيراً له. وأخبر في صحيح البخاري (1469) أنه ومن يتصبر يصبره الله، وما أُعطي أحد عطاء خيراً وأوسع من الصبر."
+        ],
+        "hi": [
+          "मानव मनोविज्ञान की अत्यंत गहन परिभाषा देते हुए सहीह अल-बुख़ारी (6114) और सहीह मुस्लिम (2609) में पैग़म्बर ﷺ ने फ़रमाया: 'बलवान वह नहीं जो कुश्ती में दूसरों को पछाड़ दे; वास्तव में बलवान वह है जो क्रोध के क्षण में स्वयं पर नियंत्रण रखे।' जब उन्होंने एक क्रोधित व्यक्ति को देखा (सहीह अल-बुख़ारी 6115), तो तत्काल आध्यात्मिक विराम के रूप में शैतान से अल्लाह की शरण माँगने ('अऊज़ु बिल्लाहि मिनश-शैतानिर-रजीम') का उपाय बताया।",
+          "सहीह अल-बुख़ारी (1283) में उन्होंने शाश्वत नियम सिखाया: 'वास्तविक धैर्य विपत्ति के पहले आघात के समय होता है।' सहीह मुस्लिम (2999) में उन्होंने विश्वासी के संतुलित दृष्टिकोण का सार बताया कि सुख में वह कृतज्ञ रहता है और दुख में धैर्य रखता है, और दोनों में उसका कल्याण है। सहीह अल-बुख़ारी (1469) में उन्होंने कहा कि जो धैर्य का अभ्यास करता है, अल्लाह उसे धैर्य प्रदान करता है और धैर्य से बड़ा कोई उपहार नहीं।"
+        ]
+      },
+      "arabicQuote": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+      "quoteTranslation": {
+        "en": "The strong person is not the one who overcomes others in wrestling; rather, the strong person is the one who controls himself at the time of anger. (Sahih al-Bukhari 6114; Sahih Muslim 2609)",
+        "ur": "طاقتور وہ نہیں جو کشتی میں پچھاڑ دے، بلکہ اصل طاقتور وہ ہے جو غصے کے وقت اپنے نفس پر قابو پالے۔ (صحیح البخاری 6114؛ صحیح مسلم 2609)",
+        "ar": "متفق عليه: صحيح البخاري (6114) وصحيح مسلم (2609) عن أبي هريرة رضي الله عنه.",
+        "hi": "बलवान वह नहीं जो कुश्ती में दूसरों को हरा दे; वास्तव में बलवान वह है जो क्रोध के समय स्वयं को नियंत्रित करे। (सहीह अल-बुख़ारी 6114; सहीह मुस्लिम 2609)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6114 (True strength is self-control in anger), Hadith 1283 (Patience at first shock), and Hadith 1469 (No gift is better than patience)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6114"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2609 (Self-mastery in anger) and Hadith 2999 (Wondrous resilience of the believer in ease and hardship)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2999"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: The Three Classical Categories of Sabr and Prophetic Anger Management",
+        "ur": "8. علمی تشریحات: صبر کی تین اقسام اور غصے پر قابو پانے کا نبوی طریقہ",
+        "ar": "8. الشروح العلمية: أقسام الصبر الثلاثة والمنهج النبوي في ضبط الغضب",
+        "hi": "8. विद्वानों की व्याख्या: धैर्य के तीन शास्त्रीय प्रकार और क्रोध-प्रबंधन की पैग़म्बरी विधि"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam Ibn al-Qayyim and classical spiritual masters classify Sabr into three essential branches, all modeled perfectly by the Prophet ﷺ: (1) patience in sustaining obedience and worship (Sabr ala at-Ta'ah), such as steady prayer, fasting, and ethical discipline even when fatigued; (2) patience in refraining from sins and destructive impulses (Sabr an al-Ma'siyah), including restraining harsh speech, retaliation, and greed; and (3) patience in enduring involuntary trials, illness, and bereavement (Sabr ala al-Aqdar al-Mu'limah) without despair or accusing Allah.",
+          "Scholars also note the practical behavioral remedies the Prophet ﷺ offered for anger across the Hadith corpus: pausing to seek refuge in Allah, staying silent instead of speaking rashly, changing physical posture (sitting down if standing, lying down if sitting, as preserved in Sunan Abi Dawud), and cooling physiological heat with ablution. Crucially, Sabr is never passive resignation to correctable oppression: the Prophet ﷺ combined personal forbearance with lawful problem-solving, medical care, strategic planning, and defending the innocent."
+        ],
+        "ur": [
+          "امام ابن القیم اور اکابر علما صبر کی تین بنیادی اقسام بیان کرتے ہیں جن کی کامل مثال سیرتِ نبوی ﷺ میں ملتی ہے: (1) اطاعت اور عبادت پر استقامت (صبر علی الطاعۃ)؛ (2) گناہوں، غصے، بدزبانی اور حرص سے نفس کو روکے رکھنا (صبر عن المعصیۃ)؛ اور (3) بیماری، نقصان اور جدائی جیسی تکلیف دہ تقدیری آزمائشوں پر مایوسی اور ناشکری کے بغیر ثابت قدم رہنا (صبر علی الأقدار المؤلمۃ)۔",
+          "علما غصے کے نبوی عملی علاج کو بھی اجاگر کرتے ہیں: فوراً اعوذ باللہ پڑھنا، جلدبازی میں بولنے کے بجائے خاموشی اختیار کرنا، جسمانی کیفیت بدلنا (کھڑے ہوں تو بیٹھ جانا، سنن ابی داؤد) اور وضو کرنا۔ ساتھ ہی یہ وضاحت بھی ضروری ہے کہ صبر ظلم کے سامنے بے بسی یا تدبیر چھوڑنے کا نام نہیں؛ نبی کریم ﷺ ذاتی حلم کے ساتھ علاج، منصوبہ بندی اور مظلوم کے دفاع کا مکمل اہتمام فرماتے تھے۔"
+        ],
+        "ar": [
+          "يقسم العلماء—ومنهم ابن القيم—الصبر إلى ثلاثة أنواع جامعة تجلت كلها في السيرة النبوية: الصبر على طاعة الله، والصبر عن معصيته ونزغات الغضب، والصبر على أقداره المؤلمة دون جزع أو تسخط.",
+          "كما يبرز الشراح الوسائل العملية النبوية لضبط الغضب: الاستعاذة بالله، والسكوت عند فورة الغضب، وتغيير الهيئة الجسدية بالجلوس أو الاضطجاع كما في سنن أبي داود، والوضوء. ويؤكدون أن الصبر ليس استسلاماً سلبياً للظلم أو تركاً للأسباب، بل ثبات إيجابي يجمع بين ضبط النفس والأخذ بالأسباب المشروعة."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम और शास्त्रीय विद्वान धैर्य (सब्र) को तीन श्रेणियों में बाँटते हैं, जो पैग़म्बर ﷺ के जीवन में पूर्ण रूप से दिखती हैं: (1) अच्छे कर्मों और उपासना में निरंतरता का धैर्य; (2) पापों, कटु वाणी और प्रतिशोधी आवेगों से स्वयं को रोकने का धैर्य; और (3) बीमारी, हानि और वियोग जैसी अनचाही विपत्तियों को निराशा के बिना सहने का धैर्य।",
+          "विद्वान क्रोध के व्यावहारिक पैग़म्बरी उपचार भी बताते हैं: ईश्वर की शरण माँगना, उकसावे में चुप रहना, शारीरिक स्थिति बदलना (खड़े हों तो बैठ जाना, सुनन अबी दाऊद) और वुज़ू करना। साथ ही धैर्य का अर्थ अन्याय के आगे निष्क्रिय समर्पण नहीं है; यह आत्म-नियंत्रण के साथ विवेकपूर्ण प्रयास और न्यायसंगत समाधान का मार्ग है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Prophetic guidance in trials, bereavement, and mastering anger",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Authenticated Narrations",
+        "ur": "9. متعلقہ تاریخی مآخذ اور مستند روایات",
+        "ar": "9. المصادر التاريخية والروايات المعتمدة",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और प्रामाणिक वर्णन"
+      },
+      "paragraphs": {
+        "en": [
+          "This chapter is built directly upon Tier-1 sources in Sahih al-Bukhari (Hadiths 240, 1283, 1303, 1469, 3149, 3150, 3612, 3856, 5809, 6100, 6114, 6115, 6116, 6126) and Sahih Muslim (Hadiths 17, 2328, 2609, 2999), corroborated by direct witnesses including Aishah, Anas ibn Malik, Abdullah ibn Mas'ud, Abu Hurayrah, and Khabbab ibn al-Aratt (RA).",
+          "At Tier 2 and Tier 3, Ash-Shama'il al-Muhammadiyyah documents his serene everyday temperament, while Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum chronicle the historical sequence of Makkan persecution, Shi'b Abi Talib, Uhud, and the passing of his children."
+        ],
+        "ur": [
+          "یہ باب براہِ راست صحیح البخاری (احادیث 240، 1283، 1303، 1469، 3149، 3150، 3612، 3856، 5809، 6100، 6114، 6115، 6116، 6126) اور صحیح مسلم (احادیث 17، 2328، 2609، 2999) کی مستند روایات پر مبنی ہے۔",
+          "درجہ دوم اور سوم میں الشمائل المحمدیہ آپ کے پرسکون مزاج کی عکاسی کرتی ہے جبکہ سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم مکی مصائب، شعبِ ابی طالب، احد اور اولاد کی وفات کا تاریخی تسلسل بیان کرتی ہیں۔"
+        ],
+        "ar": [
+          "يعتمد هذا الفصل مباشرة على نصوص الدرجة الأولى في صحيح البخاري (240، 1283، 1303، 1469، 3149، 3150، 3612، 3856، 5809، 6100، 6114، 6115، 6116، 6126) وصحيح مسلم (17، 2328، 2609، 2999).",
+          "وتكمل الشمائل المحمدية وسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم السياق التاريخي الكامل لهذه المواقف."
+        ],
+        "hi": [
+          "यह अध्याय सीधे सहीह अल-बुख़ारी (हदीस 240, 1283, 1303, 1469, 3149, 3150, 3612, 3856, 5809, 6100, 6114, 6115, 6116, 6126) और सहीह मुस्लिम (हदीस 17, 2328, 2609, 2999) के प्रथम-श्रेणी प्रमाणों पर आधारित है।",
+          "द्वितीय और तृतीय श्रेणी में अश-शमाइल अल-मुहम्मदिय्याह, सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम ऐतिहासिक क्रम और संदर्भ प्रदान करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's forbearance, weeping in compassion, and self-control",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Nuances: Personal Forbearance Versus Principled Moral Indignation",
+        "ur": "10. تاریخی وضاحتیں: ذاتی بردباری بمقابلہ حدودِ الٰہی کے لیے حمیت",
+        "ar": "10. الفروق والتوضيحات: الحلم في الحق الشخصي والغضب لانتهاك حرمات الله",
+        "hi": "10. ऐतिहासिक स्पष्टीकरण: व्यक्तिगत सहनशीलता बनाम नैतिक मर्यादा की रक्षा"
+      },
+      "paragraphs": {
+        "en": [
+          "A crucial scholarly nuance clarifies Aishah's (RA) remark in Sahih al-Bukhari (6126): the Prophet ﷺ never grew vengeful for his personal ego, yet he did display firm moral indignation when Allah's sacred limits or the rights of the weak were trampled—for example, when someone tried to intercede to exempt a high-status thief from justice (Sahih al-Bukhari 3475), or when an imam made congregational prayer unbearably long for tired laborers (Sahih al-Bukhari 705). Even in principled indignation, however, his expression remained dignified, verbal, and proportionate—never abusive, cruel, or physically violent.",
+          "Likewise, scholars note that weeping at a loved one's death (as the Prophet ﷺ did for Ibrahim and his grandson) is completely consistent with Sabr; what contradicts patience is wailing in despair, tearing clothes, or uttering bitter complaints against Allah's decree."
+        ],
+        "ur": [
+          "شارحینِ حدیث حضرت عائشہ رضی اللہ عنہا کے بیان (صحیح البخاری 6126) کی اہم باریکی واضح کرتے ہیں: نبی کریم ﷺ اپنی ذاتی انا کے لیے کبھی انتقامی غصہ نہ فرماتے، البتہ جب اللہ کی حدود یا کمزوروں کے حقوق پامال ہوتے—جیسے معزز مجرم کی سفارش پر (صحیح البخاری 3475) یا محنت کشوں پر طویل قراءت کا بوجھ ڈالنے پر (صحیح البخاری 705)—تو آپ کے چہرے پر اصولی ناگواری نمایاں ہوتی، لیکن اس میں بھی کبھی بدزبانی، ظلم یا بے قابو تشدد نہ ہوتا۔",
+          "اسی طرح علما واضح کرتے ہیں کہ عزیزوں کی وفات پر آنسو بہانا صبر کے منافی نہیں بلکہ فطری رحمت ہے؛ صبر کے خلاف تو نوحہ و ماتم، گریبان چاک کرنا اور تقدیرِ الٰہی پر شکوہ کرنا ہے۔"
+        ],
+        "ar": [
+          "يوضح الشراح توازن شهادة عائشة رضي الله عنها (صحيح البخاري 6126): فلم يكن ﷺ يغضب لحظ نفسه قط، لكنه كان يغضب غضباً منضبطاً إذا انتُهكت حرمات الله أو حقوق الضعفاء، كغضبه في الشفاعة للحدود (البخاري 3475) أو تطويل الصلاة على المصلين (البخاري 705)، ومع ذلك لم يخرج غضبه عن الوقار والعدل.",
+          "كما يوضحون أن البكاء الطبيعي عند فراق الأحبة—كما بكى على إبراهيم—لا ينافي الصبر الجميل، وإنما ينافيه التسخط والنياحة وقول ما لا يرضي الله."
+        ],
+        "hi": [
+          "विद्वान हज़रत आयशा (रज़ि.) के कथन (सहीह अल-बुख़ारी 6126) की सूक्ष्मता स्पष्ट करते हैं: पैग़म्बर ﷺ ने कभी अपने व्यक्तिगत अहंकार के लिए क्रोध या प्रतिशोध नहीं किया, किंतु जब ईश्वर की नैतिक मर्यादा या निर्बलों के अधिकारों का हनन होता—जैसे किसी प्रभावशाली अपराधी की सिफ़ारिश पर (सहीह अल-बुख़ारी 3475)—तो वे दृढ़ नैतिक असहमति प्रकट करते थे, पर उसमें भी कभी अपशब्द या हिंसा नहीं होती थी।",
+          "इसी प्रकार प्रियजन के निधन पर आँसू बहाना धैर्य के विरुद्ध नहीं है; धैर्य के विरुद्ध निराशा में विलाप करना और ईश्वर के निर्णय के प्रति कटुता प्रकट करना है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3475 (Firm principled stand when justice was challenged)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3475"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Historical Impact of Prophetic Steadfastness",
+        "ur": "11. صبر و حلم کے تاریخی اثرات اور معاشرتی نتائج",
+        "ar": "11. الآثار التاريخية والنتائج التربوية للصبر والحلم النبوي",
+        "hi": "11. पैग़म्बरी धैर्य के ऐतिहासिक परिणाम और सामाजिक प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "Without the Prophet's ﷺ extraordinary patience during the thirteen Makkan years, the fledgling community could easily have fractured into underground vendettas or collapsed in despair. Instead, disciplined perseverance preserved moral clarity, won the silent admiration of thoughtful observers, and forged a resilient generation of companions who weathered famine, exile, bereavement, and war without losing ethical compass.",
+          "In Madinah, his forbearance toward rough newcomers and harsh critics modeled emotional maturity for an entire civilization—turning impulsive desert warriors into calm judges, governors, and educators who understood that winning hearts requires greater strength than winning arguments."
+        ],
+        "ur": [
+          "مکہ کے تیرہ سالوں میں نبی کریم ﷺ کے غیر معمولی صبر کے بغیر نوزائیدہ مسلم جماعت یا تو انتقامی کارروائیوں میں الجھ جاتی یا مایوسی کا شکار ہو کر بکھر جاتی۔ مگر منظم استقامت نے اخلاقی برتری قائم رکھی اور صحابہ کی ایسی مضبوط نسل تیار کی جو قحط، ہجرت، جدائی اور جنگ کے حالات میں بھی اخلاقی توازن پر قائم رہی۔",
+          "مدینہ میں بدزبان نوواردوں اور سخت ناقدین کے ساتھ آپ کے حلم نے جذباتی پختگی کی وہ روایت قائم کی جس نے جلدباز قبائلیوں کو باوقار قاضی، حکمران اور مربی بنا دیا۔"
+        ],
+        "ar": [
+          "لولا صبر النبي ﷺ العجيب طوال ثلاثة عشر عاماً في مكة لانجرفت الجماعة الناشئة إلى صراعات دموية أو يأس مبكر، لكن ثباته صنع جيلاً متيناً حفظ قيمه في الجوع والهجرة والفقد والحرب.",
+          "وفي المدينة حوّل حلمه ﷺ على الجفاة والمنتقدين بيئةً سريعة الغضب إلى حضارة تُعظّم ضبط النفس وتعرف أن كسب القلوب يتطلب قوة أعظم من الانتصار للذات."
+        ],
+        "hi": [
+          "मक्का के तेरह वर्षों में पैग़म्बर ﷺ के असाधारण धैर्य के बिना नवजात समुदाय निराशा में बिखर सकता था या प्रतिशोध के चक्र में फँस सकता था। किंतु अनुशासित धैर्य ने नैतिक स्पष्टता बचाए रखी और ऐसे दृढ़ साथियों की पीढ़ी गढ़ी जो हर विपत्ति में संतुलित रही।",
+          "मदीना में कटु आलोचकों और रूखे आगंतुकों के प्रति उनकी सहनशीलता ने आवेशी समाज को शांत न्यायाधीशों, प्रशासकों और शिक्षकों की सभ्यता में बदल दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Role of prophetic forbearance in winning hearts and stabilizing the early Muslim community",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from Prophetic Patience and Self-Control",
+        "ur": "12. نبوی صبر و حلم سے حاصل ہونے والے دائمی اسباق",
+        "ar": "12. الدروس المستفادة من الصبر والحلم النبوي",
+        "hi": "12. पैग़म्बरी धैर्य और आत्म-संयम से मिलने वाली शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, self-control is a trainable skill, not merely an inherited personality trait: 'Whoever practices patience, Allah will make him patient' (Sahih al-Bukhari 1469). Second, the critical window is the very first moment of shock or provocation—pausing for five seconds before replying saves marriages, friendships, and careers from words that cannot be taken back.",
+          "Third, healthy Islamic patience welcomes tears and honest grief while anchoring the tongue in gratitude and submission. Fourth, smiling calmly at an ignorant insult disarms hostility far more powerfully than escalating fury."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ صبر و ضبط محض پیدائشی مزاج نہیں بلکہ مشق سے حاصل ہونے والی صلاحیت ہے: 'جو صبر کی کوشش کرے گا اللہ اسے صبر عطا فرمائے گا' (صحیح البخاری 1469)۔ دوسرا سبق یہ ہے کہ اصل امتحان صدمے یا اشتعال کے پہلے چند لمحات میں ہوتا ہے—بولنے سے پہلے چند سیکنڈ رک جانا رشتوں اور زندگیوں کو ناقابلِ تلافی نقصان سے بچا لیتا ہے۔",
+          "تیسرا سبق یہ ہے کہ اسلامی صبر فطری غم اور آنسوؤں کی نفی نہیں کرتا بلکہ زبان کو شکوے سے روک کر رضا پر قائم رکھتا ہے۔ چوتھا سبق یہ ہے کہ جاہلانہ اشتعال کے جواب میں پرسکون مسکراہٹ دشمنی کو غصے سے کہیں زیادہ مؤثر انداز میں ٹھنڈا کر دیتی ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن الصبر والحلم خُلُقان يكتسبهما الإنسان بالتدريب والمجاهدة: ومن يتصبر يصبره الله (البخاري 1469). والدرس الثاني أن اللحظة الحاسمة هي الصدمة الأولى، فالتوقف لحظات قبل الرد يصون البيوت والعلاقات من الندم.",
+          "والدرس الثالث أن الصبر الصحيح لا ينفي الحزن الإنساني والدموع، وإنما يضبط اللسان عن السخط. والدرس الرابع أن الحلم عند الإساءة يطفئ نار الخصومة أسرع من الانفعال."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि धैर्य और आत्म-नियंत्रण केवल जन्मजात स्वभाव नहीं, बल्कि अभ्यास से विकसित होने वाला गुण है (सहीह अल-बुख़ारी 1469)। दूसरी शिक्षा यह है कि निर्णायक क्षण आघात या उकसावे का पहला पल होता है—प्रतिक्रिया देने से पहले कुछ सेकंड रुकना रिश्तों और सम्मान को अपूरणीय क्षति से बचा लेता है।",
+          "तीसरी शिक्षा यह है कि सच्चा धैर्य स्वाभाविक आँसुओं को स्वीकार करते हुए वाणी को कृतज्ञता और समर्पण में स्थिर रखता है। चौथी शिक्षा यह है कि कटु उकसावे पर शांत मुस्कान शत्रुता को क्रोध से कहीं अधिक प्रभावी ढंग से शांत कर देती है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1469 (Practicing patience until Allah grants steadfast Sabr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1469"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Traffic, Family Conflict, Grief, and Social Media",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: گھریلو اختلاف، ٹریفک، صدمات اور سوشل میڈیا",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: الخلافات الأسرية والضغوط اليومية ووسائل التواصل",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: परिवार, तनाव, शोक और सोशल मीडिया"
+      },
+      "paragraphs": {
+        "en": [
+          "Today's high-speed digital life constantly triggers impatience and outrage—whether in road traffic, stressful workplaces, heated family disagreements, or provocative online comments. Applying the Prophet's ﷺ Sunnah means building a deliberate 'pause protocol': when anger rises, recite A'udhu billahi minash-Shaytanir-rajim, refrain from sending angry messages or raising one's voice, sit down or step away to make wudu, and revisit the conversation only once calm returns.",
+          "In long-term hardships—chronic illness, unemployment, delayed hopes, or bereavement—prophetic Sabr encourages seeking legitimate medical, professional, and emotional support while anchoring the heart in Inna lillahi wa inna ilayhi raji'un, daily prayer, and trust that every patiently borne difficulty purifies the soul and earns measureless reward."
+        ],
+        "ur": [
+          "آج کی تیز رفتار ڈیجیٹل زندگی ہر قدم پر جلدبازی اور غصے کو بھڑکاتی ہے—چاہے ٹریفک ہو، دفتری دباؤ، گھریلو اختلاف یا سوشل میڈیا کے اشتعال انگیز تبصرے۔ سنتِ نبوی پر عمل کا تقاضا ہے کہ غصہ آتے ہی ایک شعوری وقفہ اپنایا جائے: اعوذ باللہ پڑھنا، غصے میں میسج یا چیخنے سے رک جانا، بیٹھ جانا یا وضو کر کے ٹھنڈے ذہن سے بات کرنا۔",
+          "طویل آزمائشوں—مثلاً بیماری، بے روزگاری یا کسی عزیز کی جدائی—میں نبوی صبر ہمیں سکھاتا ہے کہ جائز علاج اور تدبیر اختیار کی جائے اور دل کو إنا للہ وإنا إلیہ راجعون، نماز اور اللہ کی رحمت پر اعتماد سے مضبوط رکھا جائے۔"
+        ],
+        "ar": [
+          "تُكثر ضغوط الحياة السريعة والمنصات الرقمية اليوم من مثيرات الغضب في الطرق والعمل والخلافات الأسرية والتعليقات المستفزة. وتطبيق الهدي النبوي يعني اعتماد قاعدة التوقف الواعي عند الغضب: الاستعاذة، وتأجيل الرد والرسائل، وتغيير الوضعية، والوضوء قبل الحوار.",
+          "وفي الابتلاءات الطويلة كالمرض أو فقد الأحبة أو ضيق الرزق، يجمع الصبر النبوي بين الأخذ بالأسباب الطبية والعملية وبين استحضار إنا لله وإنا إليه راجعون واليقين بالأجر العظيم."
+        ],
+        "hi": [
+          "आज के तेज़ रफ़्तार डिजिटल जीवन में ट्रैफ़िक, कार्य-तनाव, पारिवारिक मतभेद और भड़काऊ ऑनलाइन टिप्पणियाँ लगातार क्रोध को उकसाती हैं। पैग़म्बरी सुन्नत अपनाने का अर्थ है क्रोध आते ही सचेत विराम लेना: ईश्वर की शरण माँगना, आवेश में संदेश भेजने या ऊँची आवाज़ में बोलने से रुकना, बैठ जाना या वुज़ू कर लेना, और शांत होने पर ही संवाद करना।",
+          "बीमारी, आर्थिक कठिनाई या शोक जैसी दीर्घकालिक परीक्षाओं में पैग़म्बरी धैर्य सिखाता है कि हम उचित चिकित्सा और व्यावहारिक उपाय अपनाते हुए हृदय को प्रार्थना और ईश्वर पर भरोसे में स्थिर रखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6115 (Seeking refuge in Allah as an immediate remedy for anger)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6115"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith cited in this chapter are verifiable online via Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah. Historical narratives of Makkah, Shi'b Abi Talib, Uhud, and Madinah are documented in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. For an extended classical monograph dedicated specifically to patience and gratitude, readers may consult Imam Ibn al-Qayyim's Uddat as-Sabirin wa Dhakhirat ash-Shakirin in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ میں براہِ راست دیکھی جا سکتی ہیں۔ تاریخی تفصیلات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں محفوظ ہیں۔ صبر و شکر پر مستقل کلاسیکی کتاب کے لیے امام ابن القیم کی 'عدۃ الصابرین وذخیرۃ الشاکرین' کے مستند مطبوعہ نسخے کا مطالعہ نہایت مفید ہے۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة في هذا الفصل قابلة للتحقق عبر Quran.com وSunnah.com في صحيح البخاري وصحيح مسلم والشمائل المحمدية، وتوثق كتب السيرة المعتمدة تفاصيلها التاريخية، ولمن أراد التوسع في فقه الصبر يُرجع إلى عدة الصابرين وذخيرة الشاكرين لابن القيم في طبعاته المحققة."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सीधे सत्यापित की जा सकती हैं। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Uddat as-Sabirin wa Dhakhirat ash-Shakirin",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Classical treatise on patience, forbearance, and gratitude (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Baqarah 2:155–157, Surah Aal Imran 3:134, Surah az-Zumar 39:10, Surah ash-Shura 42:43",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/2/155-157"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 240, 1283, 1303, 1469, 3149, 3150, 3612, 3856, 5809, 6114, 6115, 6116, and 6126",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:6114"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 17, 2328, 2609, and 2999 on forbearance, self-control, and resilient patience",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2609"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Narrations on the Prophet's calm temperament and forbearance",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic guidance during affliction, grief, and provocation",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+      "author": "Abd al-Malik ibn Hisham",
+      "referenceDetail": "Makkan persecution, the boycott, and the Year of Sorrow",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Biographical record of prophetic patience across Makkah and Madinah",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Chronological overview of trials and prophetic perseverance",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

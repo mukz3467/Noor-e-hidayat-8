@@ -4,8 +4,10 @@ import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
@@ -49,6 +51,9 @@ fun ProphetDetailScreen(
     isBookmarked: Boolean,
     isQuizCompleted: Boolean,
     summaryMode: Boolean,
+    readBookPagesCount: Int = 0,
+    onOpenBook: (Int) -> Unit = {},
+    onOpenSeerah: (() -> Unit)? = null,
     onToggleSummaryMode: (Boolean) -> Unit,
     onToggleRead: () -> Unit,
     onToggleBookmark: () -> Unit,
@@ -203,7 +208,7 @@ fun ProphetDetailScreen(
                         )
                         Row(
                             horizontalArrangement = Arrangement.spacedBy(8.dp),
-                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp)
+                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
                         ) {
                             FilterChip(
                                 selected = !summaryMode,
@@ -237,6 +242,48 @@ fun ProphetDetailScreen(
                                 colors = noorSelectableChipColors(),
                                 modifier = Modifier.minimumInteractiveComponentSize().testTag("prophets_mode_toggle")
                             )
+                        }
+                        Column(
+                            verticalArrangement = Arrangement.spacedBy(6.dp),
+                            modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 12.dp)
+                        ) {
+                            Button(
+                                onClick = { onOpenBook(1) },
+                                modifier = Modifier.fillMaxWidth().height(48.dp).testTag("prophets_detail_open_book_btn")
+                            ) {
+                                Icon(Icons.Default.MenuBook, contentDescription = null, modifier = Modifier.size(18.dp))
+                                Spacer(modifier = Modifier.width(6.dp))
+                                Text("${ProphetAcademyStrings.openBookBtn(language)} ($readBookPagesCount/20)")
+                            }
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())
+                            ) {
+                                listOf(
+                                    1 to ProphetAcademyStrings.t(language, "P.1 Intro", "ص1 تعارف", "ص1 مقدمة", "पृ.1 परिचय"),
+                                    5 to ProphetAcademyStrings.t(language, "P.5 Events", "ص5 واقعات", "ص5 أحداث", "पृ.5 घटनाएँ"),
+                                    9 to ProphetAcademyStrings.t(language, "P.9 Miracles", "ص9 معجزات", "ص9 معجزات", "पृ.9 चमत्कार"),
+                                    13 to ProphetAcademyStrings.t(language, "P.13 Verses", "ص13 آیات", "ص13 آيات", "पृ.13 आयतें"),
+                                    19 to ProphetAcademyStrings.t(language, "P.19 Q&A", "ص19 سوالات", "ص19 أسئلة", "पृ.19 प्रश्नोत्तर"),
+                                    20 to ProphetAcademyStrings.t(language, "P.20 Quiz", "ص20 جائزہ", "ص20 اختبار", "पृ.20 क्विज़")
+                                ).forEach { (pg, lbl) ->
+                                    AssistChip(
+                                        onClick = { onOpenBook(pg) },
+                                        label = { Text(lbl) },
+                                        modifier = Modifier.minimumInteractiveComponentSize().testTag("prophets_detail_jump_p$pg")
+                                    )
+                                }
+                            }
+                            if (story.id == "muhammad" && onOpenSeerah != null) {
+                                OutlinedButton(
+                                    onClick = onOpenSeerah,
+                                    modifier = Modifier.fillMaxWidth().height(48.dp).testTag("prophets_detail_open_seerah_btn")
+                                ) {
+                                    Icon(Icons.Default.MenuBook, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text(ProphetAcademyStrings.openSeerahBtn(language))
+                                }
+                            }
                         }
                     }
                 }

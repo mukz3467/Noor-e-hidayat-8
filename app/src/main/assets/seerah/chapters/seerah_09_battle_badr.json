@@ -1,0 +1,577 @@
+{
+  "articleId": "seerah_09_battle_badr",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter relies directly on the Noble Quran (Surah al-Anfal 8:9-11, 8:41; Surah Al Imran 3:123) and Tier-1 Sahih Hadith (Sahih al-Bukhari 3952, 3957, 3976, 3992; Sahih Muslim 1763), combined with classical historical sources in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. Slight numerical variations in army counts (313–319 Muslims; 950–1,000 Quraysh) and tactical details are reported transparently.",
+    "ur": "یہ باب بنیادی قرآنی آیات (سورۃ الانفال 8:9-11، 8:41؛ سورۃ آل عمران 3:123) اور صحیح بخاری و مسلم کی درجہ اول احادیث (بخاری 3952، 3957، 3976، 3992؛ مسلم 1763) کو سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کے مستند تاریخی بیانات کے ساتھ یکجا کرتا ہے۔ لشکر کی تعداد میں معمولی روایتی فرق (313 تا 319 مجاہدین، 950 تا 1000 قریش) کو دیانت داری سے بیان کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل إلى النصوص القرآنية (الأنفال 8:9-11، 8:41؛ آل عمران 3:123) وأحاديث الصحيحين (البخاري 3952، 3957، 3976، 3992؛ ومسلم 1763) مع سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، ويعرض الفروق العددية اليسيرة بأمانة علمية.",
+    "hi": "यह अध्याय मूल कुरआनी आयतों (सूरह अल-अनफ़ाल 8:9-11, 8:41; आल इमरान 3:123) और प्रथम-श्रेणी सहीह हदीसों (सहीह अल-बुख़ारी 3952, 3957, 3976, 3992; सहीह मुस्लिम 1763) को सीरत इब्न हिशाम, अल-बिदायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम के साथ प्रस्तुत करता है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Confiscated Property, Military Threats & the Right of Self-Defense",
+        "ur": "1. تاریخی پس منظر: ضبط شدہ اموال، عسکری خطرات اور حقِ دفاع کا آغاز",
+        "ar": "1. الخلفية التاريخية: مصادرة أموال المهاجرين وتهديد المدينة والإذن بالدفاع",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: छीनी गई संपत्ति, सैन्य ख़तरे और आत्मरक्षा का अधिकार"
+      },
+      "paragraphs": {
+        "en": [
+          "Following the Hijrah to Madinah, Quraysh did not leave the believers in peace. They confiscated the homes, savings, and commercial goods of the Makkan Muhajirun, threatened the leaders of Madinah by letter to expel or fight the Prophet ﷺ, and raided Madinan pastures. It was in this context of existential aggression that Allah revealed Surah al-Hajj (22:39): 'Permission [to fight] has been given to those who are being fought, because they were wronged.'",
+          "When news reached Madinah in Ramadan 2 AH (March 624 CE) that Abu Sufyan was leading a massive Quraysh trade caravan returning from Syria laden with wealth largely financed from confiscated Muslim property, the Prophet ﷺ marched out with just over three hundred lightly armed Companions aiming to intercept the caravan—not expecting a pitched battle against a full Makkan army."
+        ],
+        "ur": [
+          "ہجرتِ مدینہ کے بعد قریش نے مسلمانوں کو چین سے نہ بیٹھنے دیا۔ انہوں نے مہاجرین کے مکی گھروں اور اموال پر قبضہ کر لیا، مدینہ کے سرداروں کو دھمکی آمیز خطوط لکھے اور مدینہ کی چراگاہوں پر چھاپے مارے۔ اس کھلی جارحیت کے پس منظر میں اللہ تعالیٰ نے سورۃ الحج (22:39) میں دفاع کی اجازت نازل فرمائی: 'جن لوگوں سے جنگ کی جا رہی ہے انہیں قتال کی اجازت دے دی گئی ہے کیونکہ ان پر ظلم کیا گیا ہے۔'",
+          "رمضان 2 ہجری (مارچ 624ء) میں جب اطلاع ملی کہ ابو سفیان شام سے قریش کا بڑا تجارتی قافلہ لے کر لوٹ رہا ہے، تو نبی اکرم ﷺ تین سو سے کچھ زائد کم مسلح صحابہؓ کے ساتھ قافلے کو روکنے کے لیے نکلے؛ اس وقت مکمل لشکر سے باقاعدہ جنگ کا ارادہ نہ تھا۔"
+        ],
+        "ar": [
+          "لم تترك قريش المسلمين في سلام بعد الهجرة؛ بل صادرت أموال المهاجرين ودورهم، وهددت أهل المدينة، وأغارت على مراعيها، فنزل الإذن الإلهي بالدفاع في سورة الحج (22:39): «أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا».",
+          "وفي رمضان سنة 2 هـ (مارس 624م) خرج النبي ﷺ في نحو ثلاثمئة وثلاثة عشر صحابياً بعتاد يسير لاعتراض قافلة قريش العائدة من الشام بقيادة أبي سفيان، دون قصد لخوض معركة كبرى."
+        ],
+        "hi": [
+          "हिजरत के बाद भी क़ुरैश ने विश्वासियों को शांति से नहीं रहने दिया; उन्होंने मुहाजिरीन के घर और संपत्ति हड़प लिए और मदीना को धमकियाँ भेजीं। तब सूरह अल-हज्ज (22:39) में आत्मरक्षा की अनुमति अवतरित हुई।",
+          "रमज़ान 2 हिजरी (मार्च 624 ई.) में जब शाम से लौट रहे अबू सुफ़ियान के व्यापारिक क़ाफ़िले की सूचना मिली, तो पैग़ंबर ﷺ तीन सौ से कुछ अधिक हल्के शस्त्रधारी सहाबा के साथ उसे रोकने निकले, न कि किसी विशाल सेना से युद्ध करने।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Hajj 22:39 (Permission to defend against oppression)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/22/39"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Preceding Crisis: The Escaped Caravan, Quraysh's 1,000-Strong Army & Shura",
+        "ur": "2. پیشگی مرحلہ: قافلے کا بچ نکلنا، قریش کا ایک ہزار کا لشکر اور شوریٰ",
+        "ar": "2. التمهيد للمعركة: نجاة القافلة وزحف جيش قريش وشورى القادة",
+        "hi": "2. पूर्ववर्ती संकट: क़ाफ़िले का बच निकलना, क़ुरैश की हज़ार सैनिकों की सेना और परामर्श (शूरा)"
+      },
+      "paragraphs": {
+        "en": [
+          "Sensing danger, Abu Sufyan diverted the caravan rapidly toward the Red Sea coast and dispatched a frantic courier to Makkah. Even after Abu Sufyan sent word that the caravan was safe and urged the Makkan army to return home, Abu Jahl arrogantly insisted on marching all the way to the wells of Badr with roughly 950–1,000 heavily armed warriors, 100 horses, and 700 camels to feast, drink wine, and intimidate all of Arabia.",
+          "Suddenly facing a formidable professional army three times their size with only two horses and seventy shared camels, the Prophet ﷺ convened a historic consultation (shura). After Abu Bakr and Umar (RA) spoke firmly, al-Miqdad ibn Amr (RA) pledged for the Muhajirun: 'O Messenger of Allah, we will never say to you what the Children of Israel said to Musa (Go you and your Lord and fight); rather we will fight on your right, your left, before you, and behind you!' (Sahih al-Bukhari 3952). Still seeking the consent of the Madinan Ansar—whose Aqabah pledge had focused on defending Madinah—the Prophet ﷺ asked for advice until Sa'd ibn Mu'adh (RA) rose and vowed total loyalty even if ordered to plunge into the sea. The Prophet's ﷺ face shone with joy."
+        ],
+        "ur": [
+          "خطرہ بھانپ کر ابو سفیان قافلے کو ساحلِ سمندر کی طرف موڑ کر محفوظ نکل گیا اور مکی لشکر کو واپس لوٹ جانے کا پیغام بھیجا، مگر ابو جہل نے تکبر کے ساتھ اصرار کیا کہ تقریباً 950 تا 1000 مسلح جنگجوؤں، 100 گھوڑوں اور 700 اونٹوں کے ساتھ بدر پہنچ کر جشن منایا جائے اور پورے عرب پر رعب ڈالا جائے۔",
+          "اچانک تین گنا بڑے مسلح لشکر کے مقابلے میں—جبکہ مسلمانوں کے پاس صرف دو گھوڑے اور ستر اونٹ تھے—نبی اکرم ﷺ نے تاریخی شوریٰ منعقد فرمائی۔ حضرت ابو بکر و عمرؓ کے بعد حضرت مقداد بن عمروؓ نے مہاجرین کی طرف سے کہا: 'ہم ہرگز بنی اسرائیل کی طرح یہ نہیں کہیں گے کہ آپ اور آپ کا رب جا کر لڑیں، بلکہ ہم آپ کے دائیں بائیں اور آگے پیچھے لڑیں گے!' (بخاری 3952)۔ پھر انصار کی رائے کے لیے حضرت سعد بن معاذؓ اٹھے اور سمندر میں کود جانے تک کی غیر مشروط وفاداری کا اعلان کیا، جس پر آپ ﷺ کا چہرہ مبارک خوشی سے دمک اٹھا۔"
+        ],
+        "ar": [
+          "استطاع أبو سفيان النجاة بالقافلة عبر الساحل وأرسل إلى جيش مكة بالرجوع، لكن أبا جهل أصرّ استكباراً على المسير بنحو ألف مقاتل ومئة فرس وسبعمئة بعير إلى بدر للاستعراض والبطش.",
+          "فاستشار النبي ﷺ أصحابه؛ فقال المقداد بن عمرو رضي الله عنه: لا نقول لك كما قالت بنو إسرائيل لموسى، ولكن نقاتل عن يمينك وعن شمالك وبين يديك وخلفك (البخاري 3952)، ثم نهض سعد بن معاذ عن الأنصار معلناً الولاء التام ولو خاض بهم البحر، فسرّ النبي ﷺ سروراً عظيماً."
+        ],
+        "hi": [
+          "ख़तरा भाँपकर अबू सुफ़ियान तटीय मार्ग से क़ाफ़िला सुरक्षित निकाल ले गया और मक्का की सेना को लौटने का संदेश भेजा, पर अबू जहल ने अहंकार में लगभग 1,000 सुसज्जित सैनिकों के साथ बद्र तक बढ़ने की ज़िद की।",
+          "अचानक तीन गुना बड़ी सेना के सामने आने पर पैग़ंबर ﷺ ने ऐतिहासिक परामर्श (शूरा) किया। मुहाजिरीन की ओर से मिक़दाद (बुख़ारी 3952) और अंसार की ओर से सअद इब्न मुआज़ (रज़ि.) ने समुद्र में कूदने तक की अटूट निष्ठा व्यक्त की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3952 (Al-Miqdad ibn Amr's speech during the Shura before Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3952"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Chronological Account: Al-Hubab's Strategy, Night of Dua & the Decisive Day of Furqan",
+        "ur": "3. ترتیب وار تفصیل: حباب بن منذرؓ کا مشورہ، شبِ دعا اور فیصلہ کن یومِ فرقان",
+        "ar": "3. السرد التاريخي: مشورة الحباب وليلة الدعاء ويوم الفرقان الحاسم",
+        "hi": "3. कालानुक्रमिक विवरण: हुबाब की रणनीति, प्रार्थना की रात और निर्णायक यौम अल-फ़ुरक़ान"
+      },
+      "paragraphs": {
+        "en": [
+          "Upon reaching the valley of Badr, the Prophet ﷺ initially halted at the nearest well. A perceptive Ansari soldier, al-Hubab ibn al-Mundhir (RA), respectfully asked: 'O Messenger of Allah, is this position chosen by divine revelation, or is it military strategy and counsel?' When the Prophet ﷺ answered, 'It is strategy and counsel,' al-Hubab suggested advancing to the well closest to the enemy, building a water reservoir for the Muslim army, and controlling water access—a brilliant tactical recommendation the Prophet ﷺ immediately adopted.",
+          "On the night before 17 Ramadan 2 AH (13 March 624 CE), Allah sent down a gentle, refreshing rain that firmed the loose sand beneath Muslim feet while turning the Makkan slope into heavy mud, and granted the believers deep restorative sleep (Surah al-Anfal 8:11). Meanwhile, the Prophet ﷺ spent nearly the entire night in tearful, impassioned supplication in his command shelter, stretching his hands toward heaven until his cloak slipped from his shoulders: 'O Allah, fulfill for me what You have promised me! O Allah, if this small band of Muslims perishes today, You will not be worshipped on earth!' Abu Bakr (RA) gently embraced him from behind, reassuring him that Allah would surely fulfill His promise (Sahih Muslim 1763).",
+          "At dawn on Friday, 17 Ramadan 2 AH, the Prophet ﷺ arranged his ~313 men in disciplined, tight ranks—a striking novelty compared to chaotic tribal skirmishing. Single combat opened between three champions of Banu Hashim (Hamzah, Ali, and Ubaydah ibn al-Harith RA) and three Quraysh chiefs (Utbah, Shaybah, and al-Walid ibn Utbah), ending in a decisive Muslim triumph. As the general engagement erupted, Allah reinforced the believers with angels led by Jibril (AS) (Surah al-Anfal 8:9; Sahih al-Bukhari 3992). By midday, the Makkan army broke and fled: roughly seventy Quraysh warriors—including Abu Jahl, Umayyah ibn Khalaf, and Utbah—were slain, and seventy were captured, while fourteen Muslims attained martyrdom."
+        ],
+        "ur": [
+          "وادیِ بدر پہنچ کر جب نبی اکرم ﷺ ابتدائی کنویں پر رکے تو ذہین انصاری صحابی حباب بن منذرؓ نے ادب سے پوچھا: 'یا رسول اللہ! کیا یہ پڑاؤ وحی کا حکم ہے یا جنگی تدبیر و مشورہ؟' جب آپ ﷺ نے فرمایا کہ یہ تدبیر و مشورہ ہے تو انہوں نے دشمن کے قریب ترین کنویں پر حوض بنا کر پانی پر قبضہ کرنے کا مشورہ دیا، جسے آپ ﷺ نے فوراً قبول فرما لیا۔",
+          "17 رمضان 2 ہجری (13 مارچ 624ء) کی شب اللہ تعالیٰ نے ہلکی بارش برسائی جس سے مسلمانوں کے قدموں تلے ریت جم گئی اور مشرکین کی جانب کیچڑ ہو گئی، نیز مسلمانوں پر پُرسکون اونگھ طاری فرمائی (سورۃ الانفال 8:11)۔ ادھر نبی اکرم ﷺ تقریباً پوری رات اپنے عریش میں گریہ و زاری سے دعا فرماتے رہے یہاں تک کہ چادر مبارک شانوں سے گر گئی: 'اے اللہ! اگر آج اہلِ اسلام کی یہ مختصر جماعت ہلاک ہو گئی تو زمین پر تیری عبادت کرنے والا کوئی نہ رہے گا!' حضرت ابو بکرؓ نے چادر درست کر کے تسلی دی کہ اللہ اپنا وعدہ ضرور پورا فرمائے گا (صحیح مسلم 1763)۔",
+          "جمعہ 17 رمضان کی صبح آپ ﷺ نے اپنے تقریباً 313 مجاہدین کو منظم صفوں میں ترتیب دیا۔ انفرادی مبارزت میں حضرت حمزہؓ، علیؓ اور عبیدہ بن حارثؓ نے عتبہ، شیبہ اور ولید کو شکست دی۔ عام معرکہ شروع ہوا تو اللہ نے حضرت جبریلؑ سمیت فرشتوں کی مدد نازل فرمائی (الانفال 8:9، بخاری 3992)۔ دوپہر تک قریش کا لشکر بکھر گیا: ابو جہل، امیہ بن خلف اور عتبہ سمیت تقریباً ستر سردار و جنگجو مارے گئے، ستر قید ہوئے، اور چودہ صحابہؓ نے جامِ شہادت نوش کیا۔"
+        ],
+        "ar": [
+          "لما نزل المسلمون أدنى ماء بدر سأل الحباب بن المنذر رضي الله عنه: أهذا منزل أنزلكه الله أم هو الرأي والحرب والمكيدة؟ فلما قال ﷺ: «بل هو الرأي والحرب والمكيدة»، أشار بالتقدم إلى أقرب ماء من العدو وتأمين الحوض، فأخذ النبي ﷺ برأيه فوراً.",
+          "وفي ليلة السابع عشر من رمضان سنة 2 هـ أنزل الله مطراً ثبّت به أقدام المسلمين وألقى عليهم النعاس أمنةً منه (الأنفال 8:11)، بينما بات النبي ﷺ في العريش يناشد ربه بضراعة حتى سقط رداؤه: «اللهم إن تهلك هذه العصابة من أهل الإسلام لا تُعبد في الأرض» (مسلم 1763).",
+          "وصباح الجمعة صفّ النبي ﷺ أصحابه صفوفاً متراصة، وبدأت المبارزة بانتصار حمزة وعلي وعبيدة بن الحارث رضي الله عنهم، ثم التحم الجيشان وأمدّ الله المؤمنين بالملائكة (الأنفال 8:9، البخاري 3992)، فانتهى اليوم بانتصار تاريخي حاسم: قُتل نحو سبعين من قريش بينهم أبو جهل وأمية بن خلف وأُسر سبعون، واستشهد أربعة عشر من المسلمين."
+        ],
+        "hi": [
+          "बद्र पहुँचने पर बुद्धिमान अंसारी हुबाब इब्न अल-मुंज़िर (रज़ि.) ने विनम्रता से पूछा कि क्या पड़ाव का स्थान दिव्य आदेश है या सैन्य रणनीति। रणनीति जानकर उन्होंने शत्रु के निकटतम कुएँ पर जल-नियंत्रण का सुझाव दिया, जिसे पैग़ंबर ﷺ ने तुरंत स्वीकार किया।",
+          "17 रमज़ान 2 हिजरी की रात को हल्की वर्षा ने मुस्लिमों के पैरों के नीचे की रेत को मज़बूत बना दिया और उन्हें गहरी शांतिपूर्ण नींद मिली (सूरह अल-अनफ़ाल 8:11), जबकि पैग़ंबर ﷺ पूरी रात आँसुओं के साथ प्रार्थना करते रहे (सहीह मुस्लिम 1763)।",
+          "प्रातःकाल आपने अपने ~313 सैनिकों को अनुशासित पंक्तियों में खड़ा किया। द्वंद्व युद्ध में हम्ज़ा, अली और उबैदा (रज़ि.) विजयी हुए, और मुख्य संग्राम में ईश्वरीय सहायता व फ़रिश्तों के समर्थन से (सूरह अल-अनफ़ाल 8:9, बुख़ारी 3992) दोपहर तक क़ुरैश की सेना परास्त हो गई—अबू जहल सहित लगभग सत्तर विरोधी मारे गए, सत्तर बंदी हुए, और चौदह मुसलमान शहीद हुए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1763 (Umar's narration of the Prophet's ﷺ supplication on the night of Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1763"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3992 (Angel Jibril at Badr) & Hadith 3976 (Account of Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3992"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Key Figures of the Battle of Badr",
+        "ur": "4. غزوہ بدر کی نمایاں شخصیات",
+        "ar": "4. أبرز شخصيات غزوة بدر الكبرى",
+        "hi": "4. बद्र युद्ध के प्रमुख व्यक्तित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "The heroes of Badr (Ahl al-Badr) hold the highest station among all Companions after the Prophet ﷺ: Abu Bakr as-Siddiq (RA) shielding the Prophet ﷺ in the command shelter; Hamzah, Ali, and Ubaydah ibn al-Harith (RA) in opening single combat; al-Miqdad ibn Amr, Sa'd ibn Mu'adh, and al-Hubab ibn al-Mundhir (RA) in Shura and strategy; the two brave teenage Ansari brothers Mu'adh and Mu'awwidh ibn Afra' (RA) who struck down Abu Jahl (Sahih al-Bukhari 3141); Bilal ibn Rabah (RA) confronting his former torturer Umayyah ibn Khalaf; and the fourteen martyrs led by Ubaydah ibn al-Harith and Umayr ibn Abi Waqqas (RA)."
+        ],
+        "ur": [
+          "اصحابِ بدرؓ کو صحابہ کرامؓ میں بلند ترین مقام حاصل ہے: عریش میں رفیق حضرت ابو بکر صدیقؓ، مبارزت میں حضرت حمزہ و علی و عبیدہ بن حارثؓ، شوریٰ و حکمت میں حضرت مقداد، سعد بن معاذ اور حباب بن منذرؓ، ابو جہل کو گرانے والے دو کمسن انصاری بھائی معاذ اور معوذ بن عفراءؓ (بخاری 3141)، حضرت بلالؓ، اور چودہ شہدائے بدرؓ۔"
+        ],
+        "ar": [
+          "لأهل بدر أعلى منزلة بين الصحابة: أبو بكر الصديق في العريش، وحمزة وعلي وعبيدة في المبارزة، والمقداد وسعد بن معاذ والحباب في الشورى والتخطيط، والفتيان معاذ ومعوذ ابنا عفراء اللذان قتلا أبا جهل (البخاري 3141)، وبلال بن رباح، وشهداء بدر الأربعة عشر رضي الله عنهم."
+        ],
+        "hi": [
+          "अहल-ए-बद्र को सहाबा में सर्वोच्च सम्मान प्राप्त है: अबू बक्र (रज़ि.), हम्ज़ा, अली व उबैदा (रज़ि.), शूरा में मिक़दाद, सअद इब्न मुआज़ व हुबाब (रज़ि.), अबू जहल को परास्त करने वाले दो युवा अंसारी भाई मुआज़ और मुअव्विज़ (बुख़ारी 3141), तथा चौदह शहीद।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3141 (Mu'adh and Mu'awwidh striking down Abu Jahl at Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3141"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Geographic Context: The Valley & Wells of Badr",
+        "ur": "5. جغرافیائی تناظر: وادیِ بدر اور اس کے کنویں",
+        "ar": "5. السياق الجغرافي: وادي بدر وآباره والعدوة الدنيا والقصوى",
+        "hi": "5. भौगोलिक संदर्भ: बद्र की घाटी और उसके कुएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Badr sits about 130–150 kilometers southwest of Madinah at a strategic junction of the Makkah–Syria caravan road and the route from Madinah to the Red Sea. The Quran itself (Surah al-Anfal 8:42) describes the exact terrain: the Muslims camped on the nearer bank (al-udwat ad-dunya, closer to Madinah) on sandy ground firmed by rain, while Quraysh camped on the farther bank (al-udwat al-quswa, toward Makkah), with the caravan escaping along the lower coastal plain below them."
+        ],
+        "ur": [
+          "بدر مدینہ منورہ سے تقریباً 130 تا 150 کلومیٹر جنوب مغرب میں مکہ و شام کی تجارتی شاہراہ کے اہم سنگم پر واقع ہے۔ خود قرآن مجید (سورۃ الانفال 8:42) نے اس میدان کا دقیق نقشہ کھینچا: مسلمان مدینہ کی طرف قریبی کنارے (عدوۃ الدنیا) پر تھے، قریش مکہ کی طرف دور والے کنارے (عدوۃ القصویٰ) پر، اور قافلہ ان سے نیچے ساحلی راستے پر گزر گیا۔"
+        ],
+        "ar": [
+          "تقع بدر على بعد نحو 130–150 كم جنوب غرب المدينة عند ملتقى طرق القوافل، وقد وصف القرآن تضاريسها بدقة في سورة الأنفال (8:42): المسلمون بالعدوة الدنيا وقريش بالعدوة القصوى والركب أسفل منهم نحو الساحل."
+        ],
+        "hi": [
+          "बद्र मदीना से लगभग 130–150 किलोमीटर दक्षिण-पश्चिम में मक्का-शाम व्यापारिक मार्ग के संधि-स्थल पर स्थित है। स्वयं कुरआन (सूरह अल-अनफ़ाल 8:42) इस घाटी की दोनों ओर की भौगोलिक स्थिति का सटीक वर्णन करता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Anfal 8:42 (Exact topography of Badr)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/8/42"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Primary Quranic Evidence: Surah al-Anfal & Yawm al-Furqan",
+        "ur": "6. قرآنی دلائل: سورۃ الانفال اور یومِ فرقان",
+        "ar": "6. الأدلة القرآنية: سورة الأنفال ويوم الفرقان",
+        "hi": "6. प्रमुख कुरआनी प्रमाण: सूरह अल-अनफ़ाल और यौम अल-फ़ुरक़ान"
+      },
+      "paragraphs": {
+        "en": [
+          "Nearly the entire Surah al-Anfal was revealed directly about Badr, naming it Yawm al-Furqan (The Day of Criterion, 8:41) when truth was visibly separated from falsehood. Surah al-Anfal (8:9-11) records Allah's answer to the Prophet's ﷺ supplication with angelic reinforcement, calming slumber, and purifying rain, while Surah Al Imran (3:123) reminds believers for all time: 'And indeed Allah gave you victory at Badr when you were weak and outnumbered; so be mindful of Allah that you may be grateful.'"
+        ],
+        "ur": [
+          "تقریباً پوری سورۃ الانفال غزوہ بدر کے تناظر میں نازل ہوئی جس نے اس دن کو 'یومِ فرقان' (حق و باطل میں فیصلہ کرنے والا دن، 8:41) قرار دیا۔ سورۃ الانفال (8:9-11) فرشتوں کی مدد، سکون کی اونگھ اور بارش کا بیان کرتی ہے، اور سورۃ آل عمران (3:123) یاد دلاتی ہے: 'اور بے شک اللہ نے بدر میں تمہاری مدد فرمائی جبکہ تم کمزور تھے، پس اللہ سے ڈرو تاکہ تم شکر گزار بنو۔'"
+        ],
+        "ar": [
+          "نزلت سورة الأنفال في غزوة بدر وسمّتها «يوم الفرقان» (8:41)، ووثّقت في (8:9-11) استجابة الدعاء وإمداد الملائكة والنعاس والمطر، وذكّرت سورة آل عمران (3:123) المؤمنين بأن النصر كان من عند الله وحده وهم أذلة قليلو العدد."
+        ],
+        "hi": [
+          "लगभग संपूर्ण सूरह अल-अनफ़ाल बद्र के संदर्भ में अवतरित हुई और इस दिन को 'यौम अल-फ़ुरक़ान' (सत्य और असत्य के निर्णय का दिन, 8:41) कहा गया। सूरह आल इमरान (3:123) सदैव स्मरण कराती है कि अल्लाह ने बद्र में तुम्हारी सहायता तब की जब तुम संख्या और साधनों में कमज़ोर थे।"
+        ]
+      },
+      "arabicQuote": "وَلَقَدْ نَصَرَكُمُ اللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ ۖ فَاتَّقُوا اللَّهَ لَعَلَّكُمْ تَشْكُرُونَ",
+      "quoteTranslation": {
+        "en": "And indeed Allah gave you victory at Badr when you were weak and outnumbered; so be mindful of Allah that you may be grateful. (Surah Al Imran 3:123)",
+        "ur": "اور بے شک اللہ نے بدر میں تمہاری مدد فرمائی جبکہ تم بے سروسامان تھے، پس اللہ سے ڈرو تاکہ تم شکر گزار بنو۔ (سورۃ آل عمران 3:123)",
+        "ar": "القرآن الكريم — سورة آل عمران، الآية 123: التذكير بنصر الله يوم بدر.",
+        "hi": "और निःसंदेह अल्लाह ने बद्र में तुम्हारी सहायता की जब तुम निर्बल थे; अतः अल्लाह के प्रति सचेत रहो ताकि तुम कृतज्ञ बनो। (सूरह आल इमरान 3:123)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Al Imran 3:123 & Surah al-Anfal 8:9-11, 8:41-42",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/123"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Supplication, Angelic Support & Excellence of Ahl al-Badr",
+        "ur": "7. صحیح احادیث کے دلائل: شبِ بدر کی دعا، فرشتوں کی نصرت اور اصحابِ بدر کی فضیلت",
+        "ar": "7. الأدلة من الصحيحين: دعاء بدر والملائكة وفضل أهل بدر",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: बद्र की प्रार्थना, फ़रिश्तों की सहायता और अहल-ए-बद्र का सम्मान"
+      },
+      "paragraphs": {
+        "en": [
+          "Sahih Muslim (1763) preserves the Prophet's ﷺ raw, tearful night supplication before battle; Sahih al-Bukhari (3952) records al-Miqdad's pledge; Sahih al-Bukhari (3992) records Angel Jibril asking the Prophet ﷺ how he regarded the veterans of Badr ('Among the very best of Muslims') and declaring that the angels who attended Badr hold the same supreme honor among angels; and Sahih al-Bukhari (3007) records Allah's special forgiveness upon the veterans of Badr."
+        ],
+        "ur": [
+          "صحیح مسلم (1763) میں شبِ بدر کی رقت انگیز دعا، صحیح بخاری (3952) میں حضرت مقدادؓ کا عہد، صحیح بخاری (3992) میں حضرت جبریلؑ کی گواہی کہ بدر میں شریک فرشتے بھی فرشتوں میں افضل ہیں، اور بخاری (3007) میں اصحابِ بدرؓ کے لیے خصوصی مغفرت کی بشارت محفوظ ہے۔"
+        ],
+        "ar": [
+          "يوثق مسلم (1763) دعاء النبي ﷺ ليلة بدر، والبخاري (3952) شجاعة المقداد، والبخاري (3992) شهادة جبريل بفضل أهل بدر من الصحابة والملائكة، والبخاري (3007) بشارة المغفرة لأهل بدر."
+        ],
+        "hi": [
+          "सहीह मुस्लिम (1763) बद्र की रात की प्रार्थना, बुख़ारी (3952) मिक़दाद की निष्ठा, बुख़ारी (3992) जिब्रील द्वारा अहल-ए-बद्र के सम्मान और बुख़ारी (3007) उनकी विशेष क्षमा की पुष्टि करती है।"
+        ]
+      },
+      "arabicQuote": "اللَّهُمَّ أَنْجِزْ لِي مَا وَعَدْتَنِي، اللَّهُمَّ آتِ مَا وَعَدْتَنِي، اللَّهُمَّ إِنْ تَهْلِكْ هَذِهِ الْعِصَابَةُ مِنْ أَهْلِ الْإِسْلَامِ لَا تُعْبَدْ فِي الْأَرْضِ",
+      "quoteTranslation": {
+        "en": "O Allah, fulfill for me what You have promised me! O Allah, grant what You have promised me! O Allah, if this small band of Muslims perishes today, You will not be worshipped on earth! (Sahih Muslim 1763)",
+        "ur": "اے اللہ! مجھ سے جو وعدہ فرمایا ہے اسے پورا فرما! اے اللہ! اگر آج اہلِ اسلام کی یہ مختصر جماعت ہلاک ہو گئی تو زمین پر تیری عبادت نہیں کی جائے گی! (صحیح مسلم 1763)",
+        "ar": "صحيح مسلم (1763) — دعاء النبي ﷺ المأثور في غزوة بدر الكبرى.",
+        "hi": "हे अल्लाह, तूने मुझसे जो वचन किया है उसे पूरा कर! हे अल्लाह, यदि आज इस्लाम के अनुयायियों का यह छोटा समूह मिट गया तो धरती पर तेरी उपासना नहीं की जाएगी! (सहीह मुस्लिम 1763)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1763 (Supplication at Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1763"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3992 & Hadith 3007 (Virtue of Ahl al-Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3992"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Consultation, Humility in Victory & Humane Ransom",
+        "ur": "8. علماء کی تشریحات: شوریٰ، فتح میں عاجزی اور قیدیوں سے انسانی سلوک",
+        "ar": "8. شروح العلماء: الشورى والتواضع عند النصر والرحمة بالأسرى",
+        "hi": "8. विद्वानों की व्याख्याएँ: परामर्श, विजय में विनम्रता और मानवीय फिरौती"
+      },
+      "paragraphs": {
+        "en": [
+          "Ibn al-Qayyim in Zad al-Ma'ad derived enduring governance principles from Badr: a leader consults his people before momentous decisions (Shura with Muhajirun and Ansar), listens humbly to a junior soldier's tactical improvement (al-Hubab's water strategy), never mistakes numerical victory for personal pride (attributing triumph solely to Allah), and pioneers humane treatment of prisoners—ordering captives fed generously and allowing literate captives to earn freedom by teaching ten Madinan children to read and write."
+        ],
+        "ur": [
+          "علامہ ابن قیمؒ (زاد المعاد) نے غزوہ بدر سے قیادت کے عظیم اصول مستنبط کیے: بڑے فیصلوں سے پہلے شوریٰ، ایک عام سپاہی (حباب بن منذرؓ) کے بہتر عسکری مشورے کو کھلے دل سے قبول کرنا، فتح کو صرف اللہ کی عطا ماننا، اور قیدیوں کو کھانا کھلا کر و بچوں کو تعلیم دلوا کر رہائی کا بے مثال انسانی راستہ نکالنا۔"
+        ],
+        "ar": [
+          "استخلص ابن القيم في زاد المعاد من غزوة بدر قواعد راسخة للقيادة: الشورى الحقيقية، وقبول الرأي الأصوب من أي جندي (الحباب بن المنذر)، ورد الفضل لله وحده، وتحويل فداء الأسرى إلى تعليم القراءة والكتابة."
+        ],
+        "hi": [
+          "इब्न अल-क़य्यिम ने ज़ाद अल-मआद में बद्र से नेतृत्व के स्थायी सिद्धांत निकाले: महत्वपूर्ण निर्णयों में परामर्श, किसी सामान्य सैनिक के बेहतर सुझाव को विनम्रता से अपनाना, विजय का श्रेय केवल ईश्वर को देना और बंदियों की फिरौती को साक्षरता अभियान में बदलना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Chapter on the Battle of Badr and its legal & strategic lessons",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Source Verification Across Quran, Sahih Hadith & Classical Maghazi",
+        "ur": "9. قرآن، صحیح احادیث اور کتبِ مغازی میں مصادر کی توثیق",
+        "ar": "9. توثيق المصادر بين القرآن والصحيحين وكتب المغازي",
+        "hi": "9. कुरआन, सहीह हदीस और मग़ाज़ी ग्रंथों में स्रोत सत्यापन"
+      },
+      "paragraphs": {
+        "en": [
+          "Badr is one of the best-documented battles of antiquity: anchored in Surah al-Anfal (8:1-75) and Surah Al Imran (3:123), detailed across dozens of Tier-1 narrations in Sahih al-Bukhari's Book of Maghazi (3951–4025) and Sahih Muslim (1763), and chronologically woven together in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "غزوہ بدر قدیم تاریخ کی مستند ترین جنگوں میں سے ہے جو سورۃ الانفال، صحیح بخاری کی کتاب المغازی (3951-4025)، صحیح مسلم (1763) اور سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں مکمل تفصیل سے محفوظ ہے۔"
+        ],
+        "ar": [
+          "تعد غزوة بدر من أوثق المعارك توثيقاً في التاريخ عبر سورة الأنفال، وعشرات الأحاديث في كتاب المغازي بصحيح البخاري وصحيح مسلم، وكتب السيرة الكلاسيكية المعتمدة."
+        ],
+        "hi": [
+          "बद्र प्राचीन इतिहास के सर्वाधिक प्रमाणित युद्धों में से एक है, जो सूरह अल-अनफ़ाल, सहीह अल-बुख़ारी की किताब अल-मग़ाज़ी, सहीह मुस्लिम तथा शास्त्रीय सीरत ग्रंथों में पूर्ण रूप से दर्ज है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Military Expeditions (Kitab al-Maghazi — Battle of Badr, 3951–4025)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3957"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Differences Explained Transparently",
+        "ur": "10. تاریخی اختلافات کی دیانت دارانہ وضاحت",
+        "ar": "10. الاختلافات التاريخية وبيانها بأمانة",
+        "hi": "10. ऐतिहासिक मतभेदों का पारदर्शी स्पष्टीकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Two minor variations are noted clearly by classical scholars. First, the exact headcount of Muslim participants ranges from 313 to 317 (or 319 in some lists) in Sahih al-Bukhari (3957–3959) because historians differed on whether to count eight Companions whom the Prophet ﷺ officially assigned to Madinan duties or scouting (such as Uthman ibn Affan RA who stayed to nurse his gravely ill wife Ruqayyah RA, and Talhah & Sa'id ibn Zayd who scouted Syria) yet granted a full Badr share and reward. Second, regarding the Badr captives, Surah al-Anfal (8:67) famously discussed the consultation between Abu Bakr's (RA) counsel for ransom and Umar's (RA) counsel for firmer deterrence, after which Surah al-Anfal (8:69) explicitly validated the lawful use of the ransom."
+        ],
+        "ur": [
+          "کلاسیکی علماء نے دو معمولی نکات کی وضاحت کی ہے۔ اول، صحابہؓ کی تعداد صحیح بخاری (3957-3959) میں 313 سے 317 (یا 319) کے درمیان بیان ہوئی ہے کیونکہ بعض مؤرخین نے ان آٹھ صحابہؓ کو بھی شمار کیا جنہیں آپ ﷺ نے مدینہ کی ذمہ داری یا جاسوسی کے لیے مقرر فرمایا (مثلاً حضرت عثمانؓ جو بیمار اہلیہ حضرت رقیہؓ کی تیمارداری پر مامور تھے) اور انہیں بدر کا مکمل اجر و حصہ عطا فرمایا۔ دوم، قیدیوں کے فدیے پر حضرت ابو بکرؓ و عمرؓ کے مشوروں اور سورۃ الانفال (8:67-69) میں اس کی حلت کا تذکرہ محفوظ ہے۔"
+        ],
+        "ar": [
+          "يذكر المحققون فارقين يسيرين: أولاً تراوح عدد أهل بدر في البخاري (3957-3959) بين 313 و317 (أو 319) لاختلاف العد فيمن ضرب لهم النبي ﷺ بسهم وأجر ولم يشهدوا القتال لعذر شرعي كعثمان بن عفان رضي الله عنه. ثانياً مشاورة الأسرى بين رأي أبي بكر وعمر وما نزل فيها في سورة الأنفال (8:67-69)."
+        ],
+        "hi": [
+          "विद्वानों ने दो सूक्ष्म बिंदु स्पष्ट किए हैं: प्रथम, सहीह अल-बुख़ारी (3957-3959) में मुस्लिम संख्या 313 से 317 (या 319) इसलिए मिलती है क्योंकि कुछ गणनाओं में उन आठ सहाबा को भी शामिल किया गया जिन्हें पैग़ंबर ﷺ ने अन्य दायित्व सौंपे थे पर बद्र का पूर्ण सम्मान व हिस्सा दिया (जैसे उस्मान रज़ि.)। द्वितीय, बंदियों की फिरौती पर अबू बक्र व उमर (रज़ि.) के परामर्श और सूरह अल-अनफ़ाल (8:67-69) का विवरण स्पष्ट है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3957–3959 (Count of Companions at Badr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3957"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences: Recognition of Madinah Across Arabia",
+        "ur": "11. تاریخی نتائج: پورے عرب میں مدینہ کی اخلاقی و سیاسی شناخت",
+        "ar": "11. الآثار التاريخية: ترسيخ مكانة المدينة في الجزيرة العربية",
+        "hi": "11. ऐतिहासिक परिणाम: संपूर्ण अरब में मदीना की प्रतिष्ठा"
+      },
+      "paragraphs": {
+        "en": [
+          "The shock victory at Badr transformed the political landscape of Arabia overnight. Quraysh lost its most aggressive leadership (including Abu Jahl, Utbah, and Umayyah), Madinah emerged as a resilient, disciplined polity that could no longer be crushed at will, and the literacy-for-ransom program initiated a wave of education in Madinah that trained future scribes of revelation like Zayd ibn Thabit (RA)."
+        ],
+        "ur": [
+          "غزوہ بدر کی حیران کن فتح نے راتوں رات عرب کا سیاسی منظرنامہ بدل دیا۔ قریش کی سب سے متعصب قیادت ختم ہو گئی، مدینہ ایک مضبوط و منظم طاقت کے طور پر ابھرا، اور قیدیوں کے فدیے سے تعلیم کی مہم نے حضرت زید بن ثابتؓ جیسے مستقبل کے کاتبینِ وحی کی نسل کو خواندہ بنایا۔"
+        ],
+        "ar": [
+          "غيّر نصر بدر خريطة الجزيرة العربية؛ إذ فقدت قريش أعتى قادتها، ورسخت مكانة المدينة قوةً منظمة، كما أطلقت مبادرة تعليم القراءة والكتابة عبر فداء الأسرى نهضة معرفية مبكرة."
+        ],
+        "hi": [
+          "बद्र की अप्रत्याशित विजय ने अरब का परिदृश्य बदल दिया: क़ुरैश ने अपना सबसे आक्रामक नेतृत्व खो दिया, मदीना एक सुदृढ़ राज्य के रूप में स्थापित हुआ और बंदियों द्वारा शिक्षण अभियान ने मदीना में साक्षरता का प्रसार किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Strategic and moral aftermath of the Battle of Badr",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons: Discipline, Humility & Reliance on Allah Over Numbers",
+        "ur": "12. دائمی اسباق: نظم و ضبط، تواضع اور کثرت کے بجائے اللہ پر بھروسا",
+        "ar": "12. الدروس الخالدة: الانضباط والتواضع والاعتماد على الله لا على الكثرة",
+        "hi": "12. शाश्वत शिक्षाएँ: अनुशासन, विनम्रता और संख्या से अधिक ईश्वर पर भरोसा"
+      },
+      "paragraphs": {
+        "en": [
+          "First, moral discipline, unity, and sincere prayer outweigh triple the material firepower. Second, leaders who welcome constructive advice from any member of their team (as the Prophet ﷺ welcomed al-Hubab's counsel) unlock collective wisdom. Third, victory must never breed cruelty—feeding captives well and valuing literacy over vengeance showcased Islam's highest ethics."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ اخلاقی نظم، اتحاد اور خالص دعا تین گنا مادی طاقت پر بھاری ہوتی ہے۔ دوسرا سبق یہ کہ اپنے ماتحت کے بہتر مشورے کو قبول کرنا عظیم قیادت کی علامت ہے۔ تیسرا سبق یہ کہ فتح کبھی سفاکی نہیں بلکہ عدل، انسانیت اور علم کے فروغ کا سبب ہونی چاہیے۔"
+        ],
+        "ar": [
+          "أول الدروس أن الصدق والانضباط والدعاء تغلب الكثرة المادية؛ وثانيها قبول القائد للمشورة السديدة من أي فرد؛ وثالثها أن النصر يُتوج بالرحمة ونشر العلم لا بالبطش."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि नैतिक अनुशासन, एकता और सच्ची प्रार्थना बड़ी संख्या से अधिक शक्तिशाली होती है। दूसरी शिक्षा टीम के किसी भी सदस्य के उत्तम सुझाव को स्वीकारना है, और तीसरी शिक्षा विजय में करुणा व ज्ञान को वरीयता देना है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Al Imran 3:123 (Gratitude and humility in victory)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/123"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Practical Application Today: Consultative Leadership, Discipline & Education",
+        "ur": "13. آج کے دور میں عملی تطبیق: مشاورتی قیادت، نظم اور تعلیم کو ترجیح",
+        "ar": "13. التطبيق العملي اليوم: القيادة التشاركية والانضباط وتعظيم التعليم",
+        "hi": "13. आज के जीवन में व्यावहारिक अनुप्रयोग: सहभागितापूर्ण नेतृत्व, अनुशासन और शिक्षा"
+      },
+      "paragraphs": {
+        "en": [
+          "In organizations, families, and communities today, Badr teaches us to practice real Shura where junior voices can improve plans freely, combine thorough strategic preparation with humble prayer before major challenges, and always invest our victories in education, justice, and human uplift."
+        ],
+        "ur": [
+          "آج کے اداروں، خاندانوں اور معاشروں میں بدر ہمیں حقیقی شوریٰ کا درس دیتا ہے جہاں جونیئر افراد بھی آزادانہ بہتر مشورہ دے سکیں، بڑے چیلنجز سے پہلے بہترین تیاری کے ساتھ عاجزانہ دعا کی جائے، اور کامیابیوں کو تعلیم اور انسانی فلاح پر لگایا جائے۔"
+        ],
+        "ar": [
+          "يعلمنا بدر اليوم ممارسة الشورى الحقيقية في المؤسسات والأسر، والجمع بين الإعداد المتقن والدعاء الصادق، وتوظيف النجاحات في خدمة التعليم والإنسان."
+        ],
+        "hi": [
+          "आज के संस्थानों और परिवारों में बद्र हमें वास्तविक परामर्श (शूरा) अपनाने, ठोस तैयारी के साथ विनम्र प्रार्थना करने और अपनी सफलताओं को शिक्षा व मानव उत्थान में लगाने की प्रेरणा देता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1763 (Combining preparation with heartfelt supplication)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1763"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. Verified References & Further Reading",
+        "ur": "14. مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "14. المراجع الموثقة ومصادر التوسع",
+        "hi": "14. प्रमाणित संदर्भ एवं अतिरिक्त पठन"
+      },
+      "paragraphs": {
+        "en": [
+          "Verify all primary verses and Sahih narrations online via Quran.com (Surah al-Anfal 8:9-11, 8:41-42; Surah Al Imran 3:123) and Sunnah.com (Sahih al-Bukhari 3007, 3141, 3952, 3957, 3992; Sahih Muslim 1763), and consult the classical histories below."
+        ],
+        "ur": [
+          "تمام بنیادی آیات اور صحیح احادیث کا مطالعہ Quran.com اور Sunnah.com پر کریں اور تفصیلی تاریخی مطالعے کے لیے ذیل میں درج مستند کتب سے رجوع کریں۔"
+        ],
+        "ar": [
+          "تُراجع النصوص الأساسية مباشرة على Quran.com وSunnah.com، وكتب السيرة الموثقة أدناه."
+        ],
+        "hi": [
+          "सभी प्राथमिक प्रमाण Quran.com और Sunnah.com पर सीधे देखे जा सकते हैं, तथा विस्तृत अध्ययन हेतु नीचे दिए गए संदर्भ देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Anfal 8:9-11, 8:41-42 & Surah Al Imran 3:123",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/8/9-11"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3007, 3141, 3952, 3957, and 3992",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3952"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah al-Anfal & Surah Al Imran 3:123",
+      "author": "Divine Revelation",
+      "referenceDetail": "Primary Quranic revelation on Yawm al-Furqan (Battle of Badr)",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/8/41"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Kitab al-Maghazi (Battle of Badr)",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 3007, 3141, 3952, 3957, and 3992",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3952"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Book of Jihad and Expeditions",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadith 1763 (Supplication of the Prophet ﷺ at Badr)",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1763"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham (d. 218 AH)",
+      "referenceDetail": "Detailed chronicle of the Battle of Badr",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+      "referenceDetail": "Strategic and juristic analysis of Badr",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir (d. 774 AH)",
+      "referenceDetail": "Year 2 AH — Battle of Badr",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "The Battle of Badr — First Decisive Battle in Islam",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

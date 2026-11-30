@@ -52,4 +52,36 @@ interface BusinessDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertStartupProjectStep(step: BusinessStartupProjectEntity)
+
+    // --- Page-wise 20-page book reading progress, page bookmarks, and page notes ---
+
+    @Query("SELECT * FROM business_page_progress ORDER BY updatedAt DESC")
+    fun observeAllPageProgress(): Flow<List<BusinessPageProgressEntity>>
+
+    @Query("SELECT * FROM business_page_progress WHERE itemId = :itemId LIMIT 1")
+    suspend fun getPageProgressById(itemId: String): BusinessPageProgressEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertPageProgress(entry: BusinessPageProgressEntity)
+
+    @Query("SELECT * FROM business_page_bookmarks ORDER BY createdAt DESC")
+    fun observeAllPageBookmarks(): Flow<List<BusinessPageBookmarkEntity>>
+
+    @Query("SELECT * FROM business_page_bookmarks WHERE bookmarkKey = :bookmarkKey LIMIT 1")
+    suspend fun getPageBookmarkByKey(bookmarkKey: String): BusinessPageBookmarkEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertPageBookmark(bookmark: BusinessPageBookmarkEntity)
+
+    @Query("DELETE FROM business_page_bookmarks WHERE bookmarkKey = :bookmarkKey")
+    suspend fun deletePageBookmarkByKey(bookmarkKey: String)
+
+    @Query("SELECT * FROM business_page_notes ORDER BY updatedAt DESC")
+    fun observeAllPageNotes(): Flow<List<BusinessPageNoteEntity>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertPageNote(note: BusinessPageNoteEntity)
+
+    @Query("DELETE FROM business_page_notes WHERE noteKey = :noteKey")
+    suspend fun deletePageNoteByKey(noteKey: String)
 }

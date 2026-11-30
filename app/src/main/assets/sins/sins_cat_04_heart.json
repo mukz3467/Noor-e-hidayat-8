@@ -1,0 +1,1145 @@
+{
+  "version": 1,
+  "categoryId": "heart_sins",
+  "entries": [
+    {
+      "id": "arrogance_kibr",
+      "arabicName": "الكبر والغطرسة",
+      "urduName": "تکبر اور غرور کرنا",
+      "englishName": "Arrogance & Pride (Kibr)",
+      "hindiName": "तकब्बुर (अहंकार और घमंड)",
+      "categoryId": "heart_sins",
+      "subcategoryId": "pride_vanity",
+      "subcategoryLabel": { "ur": "غرور اور خود پسندی کی بیماریاں", "en": "Diseases of Pride & Vanity", "ar": "أمراض الكبر والعجب", "hi": "अहंकार और आत्ममुग्धता" },
+      "definition": {
+        "ur": "حق بات کو ٹھکرانا اور خود کو دوسروں سے برتر سمجھ کر لوگوں کو حقیر جاننا (صحیح مسلم 91a)۔",
+        "en": "Rejecting the truth and looking down upon other people with contempt (Sahih Muslim 91a).",
+        "ar": "بطر الحق وغمط الناس، أي ردّ الحق واحتقار الخلق (مسلم 91a).",
+        "hi": "सत्य को ठुकराना और स्वयं को बड़ा समझकर दूसरों को तुच्छ जानना (सहीह मुस्लिम 91a)।"
+      },
+      "explanation": {
+        "ur": "تکبر دل کے سنگین ترین گناہوں میں سے ہے جو ابلیس کی نافرمانی کی بنیاد بنا۔ قرآن (17:37، 31:18) میں زمین پر اکڑ کر چلنے اور غرور سے منہ پھیرنے سے منع کیا گیا ہے، اور صحیح مسلم (91a) میں فرمایا گیا کہ جس کے دل میں رائی کے دانے کے برابر بھی تکبر ہو وہ جنت میں داخل نہیں ہوگا۔ واضح رہے کہ دل میں غیر اختیاری طور پر گزرنے والا خیال (خاطرہ) گناہ نہیں جب تک انسان اسے دل میں جگہ دے کر حق نہ ٹھکرائے یا دوسروں کو حقیر نہ سمجھے۔",
+        "en": "Arrogance is among the gravest spiritual diseases of the heart. The Quran (17:37, 31:18) forbids walking insolently or turning one's cheek in pride, and Sahih Muslim (91a) warns that whoever has an atom's weight of Kibr will not enter Paradise. Note: fleeting involuntary thoughts of self-importance are not sinful if immediately rejected; sin arises from deliberately entertaining arrogance, rejecting truth, or despising others.",
+        "ar": "الكبر من أخطر أمراض القلوب؛ نهى القرآن عن المشي مرحاً (17:37) وورد في مسلم (91a): لا يدخل الجنة من كان في قلبه مثقال ذرة من كبر. ولا يؤاخذ الإنسان بالخواطر العابرة غير المقصودة ما لم يستقر عليها قلبه.",
+        "hi": "तकब्बुर दिल के सबसे गंभीर गुनाहों में है (क़ुरआन 17:37, 31:18; मुस्लिम 91a)। अचानक मन में आने वाला अनैच्छिक विचार गुनाह नहीं है, बल्कि उसे जानबूझकर पालना और दूसरों को तुच्छ समझना गुनाह है।"
+      },
+      "examples": {
+        "ur": ["غلطی واضح ہونے کے باوجود محض انا کی خاطر حق بات قبول نہ کرنا۔", "دولت، علم، حسب نسب یا عہدے کی وجہ سے غریبوں کو حقیر سمجھنا۔", "اکڑ کر چلنا اور لوگوں سے تفاخر کے ساتھ پیش آنا۔"],
+        "en": ["Refusing to accept the truth when proven wrong purely out of ego.", "Looking down on poorer or less-educated people due to wealth, lineage, or status.", "Speaking and walking with haughty superiority."],
+        "ar": ["ردّ الحق عند ظهوره حفاظاً على الأنا.", "احتقار الناس بسبب المال أو النسب أو المنصب.", "الاختيال في المشي والكلام."],
+        "hi": ["ग़लती साबित होने पर भी अहंकार के कारण सच न मानना।", "धन, पद या वंश के कारण ग़रीबों को नीचा समझना।", "घमंड से चलना और बात करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ کبریائی اور عظمت صرف اللہ کے لائق ہے؛ کمزور مخلوق کا تکبر کرنا خالق کے حق میں مداخلت ہے۔",
+        "en": "Because absolute majesty belongs to Allah alone; arrogance from a dependent creature contradicts servitude.",
+        "ar": "لأن الكبرياء رداء الله وحده، وتكبر المخلوق الضعيف ينافي العبودية.",
+        "hi": "क्योंकि महानता केवल अल्लाह का अधिकार है; कमज़ोर इंसान का अहंकार बंदगी के विरुद्ध है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (17:37، 31:18) اور صحیح مسلم (91a) میں جنت سے محرومی کی صریح وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on Quran (17:37, 31:18) and the severe warning in Sahih Muslim (91a).",
+        "ar": "كبيرة بالإجماع بنص القرآن (17:37، 31:18) وصحيح مسلم (91a).",
+        "hi": "क़ुरआन (17:37, 31:18) और सहीह मुस्लिम (91a) से सर्वसम्मति से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 17, "startAyah": 37, "endAyah": 37, "contextNote": { "ur": "زمین پر اکڑ کر نہ چلو۔", "en": "Do not walk upon the earth exultantly.", "ar": "ولا تمش في الأرض مرحاً.", "hi": "धरती पर अकड़कर न चलो।" } },
+        { "surahNumber": 31, "startAyah": 18, "endAyah": 18, "contextNote": { "ur": "اللہ کسی تکبر کرنے والے اور فخر جتانے والے کو پسند نہیں کرتا۔", "en": "Allah does not like everyone self-deluded and boastful.", "ar": "إن الله لا يحب كل مختال فخور.", "hi": "अल्लाह किसी घमंडी और शेख़ी मारने वाले को पसंद नहीं करता।" } }
+      ],
+      "hadithIds": ["muslim_91a"],
+      "worldlyConsequences": {
+        "ur": "لوگوں کی نفرت، ہدایت و نصیحت سے محرومی اور ذہنی تنہائی۔",
+        "en": "Alienates people, blinds a person to sincere advice, and leads to spiritual stagnation.",
+        "ar": "بغض الناس والحرمان من قبول النصح والهداية.",
+        "hi": "लोगों की नाराज़गी, सही सलाह से वंचित होना और अकेलापन।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جنت میں داخلے سے محرومی اور اللہ کی ناراضی کی شدید وعید (مسلم 91a)۔",
+        "en": "Severe warning of exclusion from Paradise and divine displeasure (Muslim 91a).",
+        "ar": "الوعيد بالحرمان من الجنة وبغض الله (مسلم 91a).",
+        "hi": "जन्नत से वंचित होने और अल्लाह की नाराज़गी की कठोर चेतावनी (मुस्लिम 91a)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "طبقاتی امتیاز، ظلم اور خاندانی و معاشرتی ٹوٹ پھوٹ کو جنم دیتا ہے۔",
+        "en": "Fuels classism, oppression, and fractures within families and communities.",
+        "ar": "يُشيع الطبقية والظلم وتفكك العلاقات.",
+        "hi": "वर्गभेद, अन्याय और पारिवारिक व सामाजिक बिखराव को बढ़ावा देता है।"
+      },
+      "preventionSteps": {
+        "ur": ["اپنی تخلیق کی ابتدا (مٹی اور نطفے) اور موت کو یاد رکھیں۔", "سلام میں پہل کریں اور کمزور و غریب لوگوں سے محبت سے ملیں۔", "خوش پوشاکی کو تکبر نہیں سمجھیں، بلکہ دل میں تواضع اور حق کی قبولیت رکھیں۔"],
+        "en": ["Reflect on your humble human origin and ultimate return to Allah.", "Initiate greetings warmly and sit humbly with the poor and vulnerable.", "Distinguish clean dressing from pride—cultivate humility and openness to truth."],
+        "ar": ["تذكر أصل الخلقة والموت.", "البدء بالسلام ومجالسة الفقراء بتواضع.", "قبول الحق من أي إنسان."],
+        "hi": ["अपनी मानव उत्पत्ति और मृत्यु को याद रखें।", "सलाम में पहल करें और ग़रीबों से विनम्रता से मिलें।", "सत्य को तुरंत स्वीकार करने की आदत डालें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ کے حضور عاجزی سے سجدہ و استغفار کریں۔", "جن لوگوں کو حقیر سمجھا یا جن کا حق ٹھکرایا ہو ان سے تواضع کے ساتھ معذرت کریں۔"],
+        "en": ["Humble yourself before Allah in sincere repentance and prostration.", "Apologize humbly to anyone you looked down upon or dismissed."],
+        "ar": ["التوبة والتذلل لله.", "الاعتذار بتواضع لمن احتقرته أو رددت عليه الحق."],
+        "hi": ["अल्लाह के सामने विनम्रता से तौबा करें और जिनका अपमान किया हो उनसे क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر تکبر کی وجہ سے کسی کی توہین کی ہو یا اس کا حق روکا ہو تو معذرت اور حق کی ادائیگی لازم ہے۔",
+        "en": "Apologize to anyone insulted out of pride and return any right withheld.",
+        "ar": "الاعتذار لمن أهنته ورد أي حق جحدته كبراً.",
+        "hi": "घमंड में किसी का अपमान या हक़ रोका हो तो माफ़ी माँगकर हक़ लौटाएँ।"
+      },
+      "scholarlyNotes": {
+        "ur": "صحیح مسلم (91a) میں خود نبی کریم ﷺ نے واضح فرما دیا کہ اچھا لباس اور اچھا جوتا پہننا تکبر نہیں، بلکہ تکبر حق کا انکار اور لوگوں کی تحقیر ہے۔",
+        "en": "In Sahih Muslim (91a), the Prophet ﷺ clarified that wearing nice clothes and shoes is NOT arrogance ('Allah is Beautiful and loves beauty'); true Kibr is rejecting truth and despising people.",
+        "ar": "بيّن النبي ﷺ في مسلم (91a) أن جمال الثوب والنعل ليس من الكبر، بل الكبر بطر الحق وغمط الناس.",
+        "hi": "सहीह मुस्लिम (91a) में नबी ﷺ ने स्पष्ट किया कि अच्छे कपड़े पहनना घमंड नहीं है, बल्कि सत्य ठुकराना और लोगों को तुच्छ समझना घमंड है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 17:37", "url": "https://quran.com/17/37" },
+        { "title": "Quran 31:18", "url": "https://quran.com/31/18" },
+        { "title": "Sahih Muslim 91a", "url": "https://sunnah.com/muslim:91a" }
+      ],
+      "relatedSinIds": ["self_admiration_ujb", "garment_dragging_arrogance_isbal", "mocking_ridiculing_people"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "envy_hasad",
+      "arabicName": "الحسد",
+      "urduName": "حسد کرنا (دوسروں کی نعمت کے زوال کی تمنا)",
+      "englishName": "Envy & Jealousy (Hasad)",
+      "hindiName": "हसद (ईर्ष्या — दूसरों की नेमत छिनने की कामना)",
+      "categoryId": "heart_sins",
+      "subcategoryId": "hostility_heart",
+      "subcategoryLabel": { "ur": "دل کا کینہ، حسد اور بدگمانی", "en": "Envy, Malice & Suspicion", "ar": "أمراض الحسد والحقد وسوء الظن", "hi": "ईर्ष्या, द्वेष और बुरा गुमान" },
+      "definition": {
+        "ur": "کسی دوسرے کو ملی ہوئی اللہ کی نعمت پر دل میں جلن رکھنا اور یہ خواہش کرنا کہ وہ نعمت اس سے چھن جائے۔",
+        "en": "Resenting a blessing Allah granted to another person and wishing for that blessing to be taken away from them.",
+        "ar": "تمنّي زوال النعمة عن الغير وكراهة ما أنعم الله به عليه.",
+        "hi": "किसी अन्य को मिली अल्लाह की नेमत से जलन रखना और यह चाहना कि वह उससे छिन जाए।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (4:54، 113:5) میں حسد کی مذمت اور حاسد کے شر سے پناہ مانگنے کی تعلیم ہے، اور صحیحین (بخاری 6065، مسلم 2563) میں صریح حکم ہے: آپس میں حسد نہ کرو۔ اہم علمی فرق: اگر کسی کی نعمت دیکھ کر دل میں بے اختیار ہلکی سی چبھن (خاطرہ) گزرے اور بندہ اسے فوراً جھٹک کر اس کے لیے برکت کی دعا کرے تو گناہ نہیں؛ گناہ اس وقت ہے جب حسد کو دل میں پالا جائے یا زبان و عمل سے نقصان پہنچایا جائے۔",
+        "en": "The Quran (4:54, 113:5) condemns envy and teaches seeking refuge from its evil, while Bukhari (6065) and Muslim (2563) explicitly command: 'Do not envy one another.' Key distinction: a fleeting involuntary pang of jealousy that you immediately resist and replace with prayer for their blessing is NOT sinful; sin occurs when envy is willfully nurtured or acted upon.",
+        "ar": "نهى الصحيحان عن التحاسد (البخاري 6065، مسلم 2563) وأمر القرآن بالاستعاذة من شر حاسد إذا حسد (113:5). ولا إثم في مجرد الخاطر العابر الذي يدفعه العبد ويدعو لصاحب النعمة بالبركة، وإنما الإثم في إقراره أو العمل به.",
+        "hi": "क़ुरआन (4:54, 113:5) और बुख़ारी (6065) व मुस्लिम (2563) में हसद से मना किया गया है। अनैच्छिक क्षणिक विचार को तुरंत दबाकर दुआ देना गुनाह नहीं है; उसे दिल में पालना या नुक़सान पहुँचाना गुनाह है।"
+      },
+      "examples": {
+        "ur": ["کسی رشتہ دار، پڑوسی یا ساتھی کی ترقی دیکھ کر اس کے زوال کی تمنا کرنا۔", "حسد کی وجہ سے کسی کی کامیابی کے راستے میں رکاوٹ ڈالنا یا اس کی غیبت کرنا۔", "دوسروں کو نقصان پہنچنے پر دل میں خوشی محسوس کرنا۔"],
+        "en": ["Wishing a relative, neighbor, or colleague loses their success or wealth.", "Sabotaging someone's progress or spreading rumors out of jealousy.", "Feeling secret delight when a rival suffers misfortune."],
+        "ar": ["تمنّي خسارة قريب أو زميل في عمله.", "وضع العراقيل أو الاغتياب بدافع الحسد.", "الفرح بمصيبة المحسود."],
+        "hi": ["किसी रिश्तेदार या सहकर्मी की तरक़्क़ी पर उसके नुक़सान की कामना करना।", "जलन के कारण किसी के काम में रुकावट डालना।", "दूसरों के दुख पर मन में ख़ुश होना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ حسد اللہ کی تقسیم اور حکمت پر ناراضی ہے، اور دلوں میں کینہ، جھوٹ، غیبت اور ظلم کو جنم دیتا ہے۔",
+        "en": "Because envy objects to Allah's decree and wisdom, and drives people toward malice, gossip, and harm.",
+        "ar": "لأنه اعتراض على قسمة الله وحكمته، ويجرّ إلى البغضاء والأذى.",
+        "hi": "क्योंकि ईर्ष्या अल्लाह के बँटवारे पर असंतोष है और द्वेष, ग़ीबत तथा अन्याय को जन्म देती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:54، 113:5) اور بخاری (6065) و مسلم (2563)؛ جان بوجھ کر دل میں حسد پالنا اور اس کے مطابق عمل کرنا کبیرہ گناہوں میں شمار ہوتا ہے۔",
+        "en": "Grounded in Quran (4:54, 113:5), Bukhari (6065), and Muslim (2563); deliberately harbored or acted-upon envy is classified among major sins of the heart.",
+        "ar": "ثابت بالقرآن (4:54، 113:5) والصحيحين، ويعدّه العلماء من كبائر القلوب إذا استقر وأُعمل.",
+        "hi": "क़ुरआन (4:54, 113:5) और बुख़ारी (6065) व मुस्लिम (2563) के अनुसार जानबूझकर पाला गया हसद बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 54, "endAyah": 54, "contextNote": { "ur": "کیا یہ لوگوں سے اس بات پر حسد کرتے ہیں جو اللہ نے انہیں اپنے فضل سے عطا کی ہے؟", "en": "Or do they envy people for what Allah has given them of His bounty?", "ar": "أم يحسدون الناس على ما آتاهم الله من فضله.", "hi": "क्या वे लोगों से उस चीज़ पर ईर्ष्या करते हैं जो अल्लाह ने उन्हें अपने फ़ज़्ल से दी है?" } },
+        { "surahNumber": 113, "startAyah": 5, "endAyah": 5, "contextNote": { "ur": "حسد کرنے والے کے شر سے پناہ جب وہ حسد کرے۔", "en": "Seeking refuge from the evil of an envier when he envies.", "ar": "ومن شر حاسد إذا حسد.", "hi": "ईर्ष्यालु की बुराई से पनाह जब वह ईर्ष्या करे।" } }
+      ],
+      "hadithIds": ["bukhari_6065", "muslim_2563"],
+      "worldlyConsequences": {
+        "ur": "حاسد خود مستقل ذہنی جلن، بے چینی اور ناشکری کی آگ میں جلتا رہتا ہے جبکہ محسود کی نعمت زائل نہیں ہوتی۔",
+        "en": "Consumes the envious person with constant inner bitterness, anxiety, and ingratitude.",
+        "ar": "همّ دائم وغمّ في صدر الحاسد ونزع البركة من راحته.",
+        "hi": "ईर्ष्यालु व्यक्ति स्वयं निरंतर मानसिक जलन और बेचैनी में रहता है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "نبوی ممانعت کی مخالفت اور حسد کے باعث کیے گئے ظلم و غیبت کا سخت حساب ہوگا۔",
+        "en": "Violating the Prophetic prohibition and harming others out of envy incurs grave accountability.",
+        "ar": "الإثم بمخالفة النهي النبوي وتحمّل تبعات الأذى الناشئ عن الحسد.",
+        "hi": "नबवी मनाही के उल्लंघन और हसद के कारण किए गए नुक़सान का कड़ा हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بھائیوں، رشتہ داروں اور ساتھیوں کے درمیان دشمنی اور سازشوں کا ماحول پیدا ہوتا ہے۔",
+        "en": "Sows division, rivalry, and sabotage among siblings, relatives, and coworkers.",
+        "ar": "يزرع العداوة والمكائد بين الإخوة والأقارب والزملاء.",
+        "hi": "भाइयों, रिश्तेदारों और सहकर्मियों के बीच दुश्मनी और साज़िशें बढ़ती हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["کسی کی نعمت دیکھتے ہی 'ماشاء اللہ لا قوۃ الا باللہ' اور اس کے لیے برکت کی دعا کہیں۔", "اپنی نعمتوں پر شکر اور اللہ کی تقسیم پر رضا پیدا کریں۔", "حسد کے بجائے 'غبطہ' (بغیر کسی کے زوال کی تمنا کے خیر میں مسابقت) اختیار کریں۔"],
+        "en": ["Immediately say 'Masha'Allah' and pray for Allah to bless the other person.", "Practice gratitude for your own blessings and contentment with Allah's decree.", "Channel feelings into Ghibtah—wishing for good yourself without wanting anyone else to lose theirs."],
+        "ar": ["الدعاء لصاحب النعمة بالبركة وقول ما شاء الله.", "الرضا بقسمة الله وشكر نعمه.", "التحول من الحسد إلى الغبطة المشروعة."],
+        "hi": ["किसी की नेमत देखकर तुरंत 'माशाअल्लाह' कहें और उसके लिए बरकत की दुआ करें।", "अपनी नेमतों का शुक्र अदा करें।", "बिना किसी के नुक़सान की चाह के भलाई की प्रेरणा लें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے توبہ کریں اور دل کی صفائی کی دعا مانگیں (59:10)۔", "جس شخص سے حسد کیا ہو اس کے لیے خیر و برکت کی دعا کریں۔", "اگر حسد میں اسے کوئی زبانی یا عملی نقصان پہنچایا ہو تو تلافی اور معافی مانگیں۔"],
+        "en": ["Repent to Allah and supplicate for a clean heart (59:10).", "Actively pray for good and blessings for the person you envied.", "Repair any harm and seek forgiveness if you spoke or acted against them."],
+        "ar": ["التوبة والدعاء بسلامة الصدر.", "الدعاء للمحسود بالخير والبركة.", "رد الحق والاعتذار إن وقع منه أذى."],
+        "hi": ["अल्लाह से तौबा करें, उस व्यक्ति के लिए भलाई की दुआ करें और कोई नुक़सान पहुँचाया हो तो माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر حسد صرف دل تک رہا ہو تو توبہ و خیرخواہی کافی ہے؛ اگر زبان یا عمل سے نقصان پہنچایا ہو تو معذرت اور ازالہ لازم ہے۔",
+        "en": "If envy stayed inside, repentance and praying for the person suffice; if acted upon, apologize and undo any harm.",
+        "ar": "إن لم يتعدَّ القلب كفت التوبة والدعاء له، وإن وقع أذى لزم الاستحلال والتعويض.",
+        "hi": "यदि हसद केवल दिल तक रहा तो तौबा और दुआ पर्याप्त है; यदि कोई नुक़सान पहुँचाया हो तो भरपाई व माफ़ी आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علماء نے غبطہ (رشک) کو جائز قرار دیا ہے یعنی یہ تمنا کرنا کہ اللہ مجھے بھی ویسی نیکی یا نعمت عطا کرے بغیر اس کے کہ دوسرے سے زائل ہو۔",
+        "en": "Scholars distinguish prohibited Hasad from permissible Ghibtah (admiration): wishing Allah grants you a similar blessing without wishing it removed from the other person.",
+        "ar": "يفرق العلماء بين الحسد المحرم والغبطة الجائزة وهي تمني مثل النعمة دون تمني زوالها عن صاحبها.",
+        "hi": "विद्वान हराम हसद और जायज़ रश्क (ग़िबता) में अंतर करते हैं—दूसरे से छीने बिना वैसी ही नेमत की दुआ करना जायज़ है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:54", "url": "https://quran.com/4/54" },
+        { "title": "Quran 113:5", "url": "https://quran.com/113/5" },
+        { "title": "Sahih al-Bukhari 6065", "url": "https://sunnah.com/bukhari:6065" },
+        { "title": "Sahih Muslim 2563", "url": "https://sunnah.com/muslim:2563" }
+      ],
+      "relatedSinIds": ["malice_grudge_bughz", "evil_suspicion_su_al_zann", "backbiting_gheebah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "showing_off_riya",
+      "arabicName": "الرياء والسمعة",
+      "urduName": "ریاکاری اور دکھاوا کرنا",
+      "englishName": "Showing Off in Worship (Riya)",
+      "hindiName": "रियाकारी (इबादत में दिखावा करना)",
+      "categoryId": "heart_sins",
+      "subcategoryId": "sincerity_violations",
+      "subcategoryLabel": { "ur": "اخلاص اور نیت کی خرابیاں", "en": "Violations of Sincerity & Intention", "ar": "نواقض الإخلاص وصحة النية", "hi": "इख़लास और नीयत के दोष" },
+      "definition": {
+        "ur": "عبادت یا نیک عمل اللہ کی رضا کے بجائے لوگوں کو دکھانے، ان کی تعریف پانے یا شہرت حاصل کرنے کے لیے کرنا۔",
+        "en": "Performing acts of worship or charity to be seen, praised, or admired by people rather than sincerely for Allah alone.",
+        "ar": "إظهار العبادة والعمل الصالح ليرى الناس ذلك فيحمدوا صاحبه لا خالصاً لله.",
+        "hi": "इबादत या नेक काम अल्लाह की प्रसन्नता के बजाय लोगों को दिखाने और प्रशंसा पाने के लिए करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (107:4-6، 18:110) میں دکھاوے کی نماز پر وعید اور عبادت میں کسی کو شریک نہ ٹھہرانے کا حکم ہے۔ صحیحین (بخاری 6499، مسلم 2985) میں ریاکار کے عمل کے رد ہونے اور قیامت کے دن رسوائی کی سخت خبر دی گئی ہے۔ واضح رہے کہ عمل کے بعد لوگوں کی غیر مطلوب تعریف یا عمل کے دوران آنے والے وسوسے (جنہیں بندہ فوراً جھٹک دے) ریاکاری نہیں بنتے۔",
+        "en": "The Quran (107:4-6, 18:110) condemns showing off in worship and demands exclusive sincerity to Allah. Bukhari (6499) and Muslim (2985) warn that Allah rejects deeds performed for others alongside Him and exposes those who seek fame. Important nuance: involuntary passing thoughts of pride resisted during worship, or unasked-for praise after a sincere act, do NOT constitute Riya.",
+        "ar": "توعّد القرآن المرائين (107:4-6) وأمر بالإخلاص (18:110)، وجاء في مسلم (2985) أن الله أغنى الشركاء عن الشرك فيترك عمل المرائي وشركه. أما الخواطر العابرة التي يجاهدها العبد فلا تضر عمله.",
+        "hi": "क़ुरआन (107:4-6, 18:110) और सहीह बुख़ारी (6499) व मुस्लिम (2985) में दिखावे की इबादत के रद्द होने की चेतावनी है। अनैच्छिक वसवसे जिन्हें तुरंत दबा दिया जाए, रियाकारी नहीं होते।"
+      },
+      "examples": {
+        "ur": ["لوگوں کے سامنے نماز لمبی اور خوبصورت پڑھنا اور تنہائی میں جلدی ٹرخا دینا۔", "شہرت اور واہ واہ کے لیے صدقہ، عمرہ یا تلاوت کی نمائش کرنا۔", "اپنی پوشیدہ عبادات جان بوجھ کر لوگوں کو سنانا (سمعہ)۔"],
+        "en": ["Beautifying prayer in front of observers while rushing carelessly in private.", "Publicizing charity, Umrah, or piety solely for likes, praise, and fame.", "Deliberately recounting secret good deeds to make people admire you (Sum'ah)."],
+        "ar": ["تحسين الصلاة أمام الناس وإهمالها في الخلوة.", "التصوير والنشر للعبادات والصدقات طلباً للمدح.", "التحدث بالعبادات الخفية ليُمدح (السمعة)."],
+        "hi": ["लोगों के सामने नमाज़ सँवारकर पढ़ना और अकेले में जल्दबाज़ी करना।", "प्रशंसा व शोहरत के लिए सदक़ा या इबादत का दिखावा करना।", "तारीफ़ पाने के लिए अपनी नेकियाँ सुनाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ ریاکاری عبادت کے اصل مقصد (اخلاص) کو ختم کر دیتی ہے اور علماء اسے 'شرکِ اصغر' (خفیہ شرک) قرار دیتے ہیں۔",
+        "en": "Because Riya destroys sincerity—the soul of worship—and is classified by scholars as Minor Shirk (hidden polytheism).",
+        "ar": "لأنه يفسد الإخلاص ويحبط العمل ويُعدّ من الشرك الأصغر.",
+        "hi": "क्योंकि दिखावा इबादत की आत्मा (इख़लास) को नष्ट कर देता है और इसे शिर्क-ए-असग़र कहा जाता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (107:4-6، 18:110) اور بخاری (6499) و مسلم (2985)؛ ریاکاری کو شرکِ اصغر اور دل کے کبیرہ گناہوں میں شمار کیا جاتا ہے۔",
+        "en": "Established by Quran (107:4-6, 18:110), Bukhari (6499), and Muslim (2985); classified as Minor Shirk and a major sin of the heart.",
+        "ar": "من كبائر القلوب والشرك الأصغر بنص القرآن (107:4-6) ومسلم (2985).",
+        "hi": "क़ुरआन (107:4-6, 18:110) और मुस्लिम (2985) के अनुसार यह शिर्क-ए-असग़र और बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 107, "startAyah": 4, "endAyah": 6, "contextNote": { "ur": "ان نمازیوں کے لیے تباہی ہے جو دکھاوے کے لیے عمل کرتے ہیں۔", "en": "Woe to those who pray merely to be seen by people.", "ar": "الذين هم يراءون.", "hi": "उन लोगों के लिए बर्बादी है जो केवल दिखावे के लिए नमाज़ पढ़ते हैं।" } },
+        { "surahNumber": 18, "startAyah": 110, "endAyah": 110, "contextNote": { "ur": "اپنے رب کی عبادت میں کسی کو شریک نہ ٹھہرائے۔", "en": "And not associate anyone in the worship of his Lord.", "ar": "ولا يشرك بعبادة ربه أحداً.", "hi": "अपने रब की इबादत में किसी को साझी न बनाए।" } }
+      ],
+      "hadithIds": ["bukhari_6499", "muslim_2985"],
+      "worldlyConsequences": {
+        "ur": "عبادت کی برکت و لذت سے محرومی اور لوگوں کی تعریف کا غلام بن جانا۔",
+        "en": "Empties worship of inner peace and enslaves the heart to people's approval.",
+        "ar": "فقدان لذة الطاعة والتعلق بمدح الناس وذمهم.",
+        "hi": "इबादत के सुकून से वंचित रहना और लोगों की प्रशंसा का ग़ुलाम बन जाना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "ریاکاری والا عمل اللہ رد فرما دیتا ہے اور قیامت کے دن دکھاوے باز کو رسوا کیے جانے کی وعید ہے (مسلم 2985، بخاری 6499)۔",
+        "en": "Allah rejects deeds tainted by showing off and exposes those who acted for human fame on Judgment Day (Muslim 2985, Bukhari 6499).",
+        "ar": "ردّ العمل وفضح المرائي على رؤوس الأشهاد يوم القيامة (مسلم 2985).",
+        "hi": "अल्लाह दिखावे का अमल रद्द कर देता है और क़यामत के दिन अपमान की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دینی اعمال رسمی اور کھوکھلے ہو جاتے ہیں اور معاشرے میں ظاہرداری فروغ پاتی ہے۔",
+        "en": "Reduces religion to hollow outward display and breeds superficial religiosity.",
+        "ar": "يحوّل التدين إلى مظاهر جوفاء ويفقد الأعمال روحها.",
+        "hi": "धार्मिक कार्य खोखले प्रदर्शन में बदल जाते हैं और समाज में बाहरी आडंबर बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["خفیہ نیکیاں (تہجد، پوشیدہ صدقہ، تنہائی کا ذکر) کی عادت بنائیں۔", "ہر عمل سے پہلے، دوران اور بعد میں اپنی نیت اللہ کے لیے خالص کریں۔", "دکھاوے کے ڈر سے نیکی نہ چھوڑیں بلکہ نیت درست کر کے نیکی جاری رکھیں۔"],
+        "en": ["Cultivate secret good deeds—private charity, night prayer, and quiet remembrance.", "Renew your intention purely for Allah before, during, and after deeds.", "Never abandon good deeds out of fear of Riya; instead correct your intention and keep doing good."],
+        "ar": ["الإكثار من خبايا الأعمال الصالحة.", "تجديد النية قبل العمل وأثناءه وبعده.", "عدم ترك العمل خوف الرياء بل مجاهدة النفس على الإخلاص."],
+        "hi": ["छिपी हुई नेकियाँ (गुप्त दान, अकेले में ज़िक्र) बढ़ाएँ।", "हर काम से पहले और दौरान नीयत केवल अल्लाह के लिए साफ़ करें।", "दिखावे के डर से नेकी न छोड़ें, बल्कि नीयत सुधारें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ کے حضور خفیہ شرک اور ریاکاری سے سچی توبہ و استغفار کریں۔", "آئندہ عبادات کو صرف اللہ کی رضا کے لیے خالص کرنے کا عہد کریں۔"],
+        "en": ["Repent sincerely to Allah from hidden showing off and seek His protection.", "Commit to purifying future acts of worship strictly for Allah's pleasure."],
+        "ar": ["التوبة الصادقة والاستعاذة من الشرك الأصغر.", "تصفية النية في الأعمال القادمة."],
+        "hi": ["अल्लाह से सच्ची तौबा करें और भविष्य की इबादतों को केवल उसकी प्रसन्नता के लिए शुद्ध करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ خالصتاً اللہ کا حق ہے؛ سچی توبہ اور اخلاص کی تجدید کافی ہے (البتہ فرض عبادت جیسے فرض نماز اگر اصلاً ریاکاری سے ہو تو فقہاء کے نزدیک توبہ و اصلاح کا اہتمام لازم ہے)۔",
+        "en": "This concerns Allah's right alone; sincere repentance, renewing purity of intention, and safeguarding obligatory acts suffice.",
+        "ar": "حق خالص لله تُصلحه التوبة النصوح وتجديد الإخلاص.",
+        "hi": "यह केवल अल्लाह का हक़ है; सच्ची तौबा और इख़लास का नवीनीकरण पर्याप्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "عوام کی ترغیب کے لیے نیکی کو ظاہر کرنا (جیسے مسجد میں جماعت یا تعلیمی مقصد) اگر خالص اللہ کی رضا کے لیے ہو تو ریاکاری نہیں۔",
+        "en": "Openly performing good deeds to inspire others or fulfill public duties (like congregational prayer) is NOT Riya if the heart sincerely seeks Allah's pleasure.",
+        "ar": "إظهار الطاعة بقصد الاقتداء والدعوة مع صدق النية لله لا يُعدّ رياءً.",
+        "hi": "सच्ची नीयत से दूसरों को प्रेरित करने के लिए नेकी प्रकट करना रियाकारी नहीं है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 107:4-6", "url": "https://quran.com/107/4-6" },
+        { "title": "Quran 18:110", "url": "https://quran.com/18/110" },
+        { "title": "Sahih al-Bukhari 6499", "url": "https://sunnah.com/bukhari:6499" },
+        { "title": "Sahih Muslim 2985", "url": "https://sunnah.com/muslim:2985" }
+      ],
+      "relatedSinIds": ["corrupt_intention_niyyah", "seeking_worldly_gain_via_worship", "shirk_akbar"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "malice_grudge_bughz",
+      "arabicName": "البغض والحقد والشحناء",
+      "urduName": "دل میں بغض، کینہ اور دشمنی پالنا",
+      "englishName": "Harboring Malice, Grudges & Hatred",
+      "hindiName": "दिल में द्वेष, कीना और दुश्मनी पालना",
+      "categoryId": "heart_sins",
+      "subcategoryId": "hostility_heart",
+      "subcategoryLabel": { "ur": "دل کا کینہ، حسد اور بدگمانی", "en": "Envy, Malice & Suspicion", "ar": "أمراض الحسد والحقد وسوء الظن", "hi": "ईर्ष्या, द्वेष और बुरा गुमान" },
+      "definition": {
+        "ur": "مسلمانوں کے خلاف دل میں مستقل نفرت، انتقام کی آگ اور دشمنی (شحناء) بٹھائے رکھنا۔",
+        "en": "Willfully nursing ongoing hatred, resentment, and vengeful grudges against fellow believers in the heart.",
+        "ar": "إضمار العداوة والغلّ والرغبة في الانتقام من المسلمين في القلب.",
+        "hi": "दिल में दूसरों के प्रति निरंतर नफ़रत, रंजिश और बदले की भावना पाले रखना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الحشر 59:10) میں مومنوں کی دعا سکھائی گئی ہے کہ 'ہمارے دلوں میں ایمان والوں کے لیے کوئی کینہ نہ رکھ'۔ صحیح مسلم (2565) میں بتایا گیا کہ پیر اور جمعرات کو جنت کے دروازے کھلتے ہیں اور مغفرت ہوتی ہے سوائے ان دو اشخاص کے جن کے درمیان کینہ و دشمنی (شحناء) ہو۔ واضح رہے کہ کسی کے ظلم پر فطری رنج یا تکلیف محسوس ہونا گناہ نہیں، بلکہ ناجائز دشمنی، انتقام اور صلح سے انکار کو دل میں پالنا گناہ ہے۔",
+        "en": "The Quran (59:10) teaches believers to pray: 'Do not place in our hearts any resentment toward those who have believed.' Sahih Muslim (2565) warns that forgiveness is deferred on Mondays and Thursdays for two people harboring mutual animosity until they reconcile. Note: feeling natural hurt when wronged is human and not sinful; nursing vengeful malice and refusing peace is what is condemned.",
+        "ar": "علّمنا القرآن الدعاء: ولا تجعل في قلوبنا غلاً للذين آمنوا (59:10)، وفي مسلم (2565) تؤجّل المغفرة للمتشاحنين حتى يصطلحا. والشعور الطبيعي بالألم عند الظلم لا إثم فيه، بخلاف إضمار الحقد والانتقام.",
+        "hi": "क़ुरआन (59:10) और सहीह मुस्लिम (2565) में आपसी रंजिश व द्वेष के कारण मग़फ़िरत रुकने की चेतावनी है। अन्याय पर स्वाभाविक दुख गुनाह नहीं है, बल्कि बदले की नफ़रत पालना गुनाह है।"
+      },
+      "examples": {
+        "ur": ["سالوں پرانی معمولی رنجش دل میں رکھ کر صلح سے انکار کرنا۔", "کسی کی مصیبت یا نقصان پر خوش ہونا اور بددعا کرنا۔", "بغض کی وجہ سے کسی کے ساتھ ناانصافی یا قطع تعلق کرنا۔"],
+        "en": ["Holding onto years-old petty grudges and refusing reconciliation.", "Rejoicing at someone's hardship and wishing them harm.", "Treating someone unfairly or cutting ties out of spite."],
+        "ar": ["الإصرار على القطيعة لخلاف قديم ورفض الصلح.", "الشماتة بمصيبة أخيه.", "الظلم أو الجور بدافع الحقد."],
+        "hi": ["पुरानी छोटी बातों की रंजिश सालों तक पाले रखना और सुलह से इनकार करना।", "किसी की मुसीबत पर ख़ुश होना।", "द्वेष के कारण किसी के साथ अन्याय करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ کینہ و شحناء مغفرت کے راستے میں رکاوٹ بنتے ہیں (مسلم 2565) اور اسلامی اخوت کی جڑ کاٹ دیتے ہیں۔",
+        "en": "Because harboring grudges blocks divine forgiveness (Muslim 2565) and destroys Islamic brotherhood.",
+        "ar": "لأن الشحناء تمنع المغفرة وتقضي على الأخوة الإيمانية.",
+        "hi": "क्योंकि द्वेष और रंजिश अल्लाह की माफ़ी में रुकावट बनते हैं (मुस्लिम 2565) और भाईचारे को नष्ट करते हैं।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (59:10) اور صحیح بخاری (6065) و صحیح مسلم (2565) میں مغفرت رکنے کی سخت وعید کی بنا پر مستقل بغض و شحناء دل کے کبیرہ گناہوں میں سے ہے۔",
+        "en": "Grounded in Quran (59:10), Bukhari (6065), and the severe warning in Muslim (2565) delaying forgiveness; persistent malice and grudge-holding are major sins of the heart.",
+        "ar": "ثابت النهي عنه والوعيد فيه في مسلم (2565) والبخاري (6065) والقرآن (59:10).",
+        "hi": "क़ुरआन (59:10) और सहीह मुस्लिम (2565) में मग़फ़िरत रुकने की कड़ी चेतावनी के आधार पर यह गंभीर गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 59, "startAyah": 10, "endAyah": 10, "contextNote": { "ur": "اے ہمارے رب! ہمارے دلوں میں ایمان والوں کے لیے کوئی کینہ نہ رکھ۔", "en": "Our Lord, do not put in our hearts any resentment toward those who have believed.", "ar": "ولا تجعل في قلوبنا غلاً للذين آمنوا.", "hi": "ऐ हमारे रब! हमारे दिलों में ईमान वालों के प्रति कोई द्वेष न रख।" } }
+      ],
+      "hadithIds": ["muslim_2565", "bukhari_6065"],
+      "worldlyConsequences": {
+        "ur": "ذہنی دباؤ، دل کی سختی اور خاندانی سکون کی بربادی۔",
+        "en": "Emotional exhaustion, bitterness, and loss of family peace.",
+        "ar": "ضيق الصدر وقسوة القلب وتوتر الأسرة.",
+        "hi": "मानसिक तनाव, दिल की सख़्ती और पारिवारिक शांति की हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "آپسی کینہ اور شحناء رکھنے والوں کی مغفرت صلح ہونے تک مؤخر کر دی جاتی ہے (مسلم 2565)۔",
+        "en": "Forgiveness is postponed for those holding mutual malice until they reconcile (Muslim 2565).",
+        "ar": "تأخير المغفرة للمتشاحنين حتى يصطلحا (مسلم 2565).",
+        "hi": "सुलह होने तक आपसी रंजिश रखने वालों की माफ़ी रोक दी जाती है (मुस्लिम 2565)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "نسل در نسل چلنے والی دشمنیاں، خاندانی بائیکاٹ اور معاشرتی تقسیم پیدا ہوتی ہے۔",
+        "en": "Creates generational family feuds, social boycotts, and fractured communities.",
+        "ar": "يورث العداوات المزمنة والقطيعة بين الأسر.",
+        "hi": "पीढ़ी-दर-पीढ़ी चलने वाली दुश्मनी और सामाजिक विभाजन पैदा होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["غلط فہمیوں کو فوراً نرمی سے گفتگو کر کے حل کر لیں۔", "درگزر اور معافی کو اللہ کی رضا کے لیے اپنا شعار بنائیں۔", "قرآنی دعا (59:10) کثرت سے پڑھیں۔"],
+        "en": ["Clear up misunderstandings early through calm conversation.", "Practice forgiving others for Allah's sake to gain His forgiveness.", "Recite the Quranic prayer (59:10) regularly for purity of heart."],
+        "ar": ["معالجة الخلافات مبكراً بالحوار الهادئ.", "العفو والصفح ابتغاء مغفرة الله.", "الإكثار من دعاء سلامة الصدر (59:10)."],
+        "hi": ["ग़लतफ़हमियों को शांतिपूर्ण बातचीत से तुरंत सुलझाएँ।", "अल्लाह की ख़ातिर माफ़ करने की आदत डालें।", "क़ुरआन (59:10) की दुआ नियमित पढ़ें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["دل کی سختی اور کینے پر اللہ سے توبہ کریں۔", "صلح میں پہل کریں اور کم از کم سلام بحال کریں۔", "اس شخص کے حق میں خیر کی دعا کریں۔"],
+        "en": ["Repent to Allah for harboring resentment.", "Take the first step toward peace—at minimum restoring Salam.", "Pray for good for the person you resented."],
+        "ar": ["التوبة والاستغفار من الغل.", "المبادرة بالصلح أو رد السلام.", "الدعاء بالخير لمن كان بينك وبينه شحناء."],
+        "hi": ["अल्लाह से तौबा करें, सुलह की पहल करें और सामने वाले के लिए भलाई की दुआ करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "صلح کی کوشش اور اگر بغض میں کسی کا حق مارا یا برائی کی ہو تو معذرت اور تلافی لازم ہے۔",
+        "en": "Seek reconciliation and restore any right violated or harm spoken out of spite.",
+        "ar": "السعي في الصلح والاعتذار عمّا بدر من أذى أو ظلم.",
+        "hi": "सुलह का प्रयास करें और द्वेष में किए गए किसी भी अन्याय की भरपाई करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر کسی شخص سے حقیقی نقصان یا ظلم کا خطرہ ہو تو خود کو محفوظ رکھنے کے لیے فاصلہ رکھنا (بغیر کینہ و انتقام کے) جائز ہے، نیز قانونی حق مانگنا بغض نہیں کہلاتا۔",
+        "en": "Maintaining healthy boundaries for safety from an ongoing abuser—or pursuing lawful justice without spite—is permissible and not the sinful malice condemned here.",
+        "ar": "اتخاذ مسافة للحماية من أذى محقق أو المطالبة بالحق قضائياً بإنصاف لا يدخل في الشحناء المحرّمة.",
+        "hi": "वास्तविक नुक़सान से सुरक्षा के लिए उचित दूरी रखना या क़ानूनी हक़ माँगना गुनाह वाला द्वेष नहीं है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 59:10", "url": "https://quran.com/59/10" },
+        { "title": "Sahih Muslim 2565", "url": "https://sunnah.com/muslim:2565" },
+        { "title": "Sahih al-Bukhari 6065", "url": "https://sunnah.com/bukhari:6065" }
+      ],
+      "relatedSinIds": ["envy_hasad", "unjustified_boycott_desertion", "severing_family_ties"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "evil_suspicion_su_al_zann",
+      "arabicName": "سوء الظن بالمسلمين",
+      "urduName": "بدگمانی کرنا (بغیر ثبوت برا گمان رکھنا)",
+      "englishName": "Evil Suspicion (Su' al-Zann)",
+      "hindiName": "बदगुमानी (बिना सबूत बुरा संदेह करना)",
+      "categoryId": "heart_sins",
+      "subcategoryId": "hostility_heart",
+      "subcategoryLabel": { "ur": "دل کا کینہ، حسد اور بدگمانی", "en": "Envy, Malice & Suspicion", "ar": "أمراض الحسد والحقد وسوء الظن", "hi": "ईर्ष्या, द्वेष और बुरा गुमान" },
+      "definition": {
+        "ur": "بغیر کسی قطعی دلیل اور ثبوت کے نیک یا عام لوگوں کی نیتوں اور اعمال پر برا شک و گمان جما لینا۔",
+        "en": "Forming negative assumptions or accusing people's intentions and actions without solid evidence.",
+        "ar": "اتهام الناس وإساءة الاعتقاد في نياتهم وأفعالهم بغير بيّنة قاطعة.",
+        "hi": "बिना किसी पक्के सबूत के लोगों की नीयत और कामों पर बुरा शक जमा लेना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الحجرات 49:12) میں بہت سے گمانوں سے بچنے کا حکم ہے کیونکہ بعض گمان گناہ ہوتے ہیں، اور صحیحین (بخاری 6064، مسلم 2563) میں فرمایا گیا کہ بدگمانی سے بچو کیونکہ بدگمانی سب سے جھوٹی بات ہے۔ واضح رہے کہ غیر اختیاری شک (وسوسہ) جو دل میں آئے اور انسان اسے فوراً رد کر دے، گناہ نہیں؛ گناہ اس وقت ہے جب انسان اس پر دل جما لے یا اس کی بنیاد پر ٹوہ اور الزام تراشی کرے۔",
+        "en": "The Quran (49:12) commands avoiding much suspicion because some suspicion is sin, and Bukhari (6064) and Muslim (2563) call unfounded suspicion the most untruthful of speech. Key distinction: involuntary passing doubts that you dismiss are not sinful; holding onto suspicion as truth or acting on it is the sin.",
+        "ar": "أمر الله باجتناب كثير من الظن (49:12)، وحذّر الصحيحان: إياكم والظن فإن الظن أكذب الحديث (البخاري 6064). ولا إثم في الخاطر العابر الذي لا يستقر ولا يُعمل به.",
+        "hi": "क़ुरआन (49:12) और बुख़ारी (6064) व मुस्लिम (2563) में बिना आधार बुरे शक से बचने का आदेश है। अचानक आने वाले अनैच्छिक विचार को तुरंत हटा देना गुनाह नहीं है; उस पर यक़ीन जमा लेना गुनाह है।"
+      },
+      "examples": {
+        "ur": ["کسی کے معمولی عمل یا تاخیر کی منفی نیت اور سازش گھڑ لینا۔", "شریکِ حیات یا دوست پر بغیر ثبوت بے وفائی یا دھوکے کا شک کرنا۔", "کسی کی نیکی کو بلا دلیل دکھاوا قرار دینا۔"],
+        "en": ["Assuming hostile motives behind an innocent mistake or delayed reply.", "Suspecting a spouse or friend of betrayal without any real evidence.", "Judging someone's good deed as insincere without proof."],
+        "ar": ["تفسير تصرفات الناس على أسوأ محمل بلا دليل.", "اتهام الزوج أو الصديق بالخيانة لمجرد الوهم.", "الطعن في نيات المحسنين."],
+        "hi": ["किसी की साधारण भूल के पीछे बुरी साज़िश मान लेना।", "बिना सबूत जीवनसाथी या दोस्त पर शक करना।", "किसी की नेकी को बिना प्रमाण दिखावा कहना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ بدگمانی ٹوہ (تجسس)، غیبت، بہتان اور گھروں کی بربادی کا سب سے پہلا دروازہ ہے۔",
+        "en": "Because suspicion is the direct gateway to spying, gossip, slander, and broken homes.",
+        "ar": "لأنه بوابة التجسس والغيبة وتخريب البيوت والظلم.",
+        "hi": "क्योंकि बदगुमानी जासूसी, ग़ीबत, झूठे आरोप और घरों के टूटने का पहला कारण बनती है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (49:12) اور بخاری (6064) و مسلم (2563) کی رو سے بلا دلیل بدگمانی حرام ہے؛ بعض علماء اسے صغیرہ اور جب یہ الزام و تجسس یا اللہ کے بارے میں بدگمانی تک پہنچے تو کبیرہ قرار دیتے ہیں۔",
+        "en": "Prohibited by Quran (49:12), Bukhari (6064), and Muslim (2563). Unfounded suspicion of people is a sin that escalates to major sin when acted upon to harm/accuse or when directed toward Allah.",
+        "ar": "حرام بنص القرآن (49:12) والصحيحين، ويشتد إثمه إذا اقترن بالتجسس أو الاتهام، وأعظمه سوء الظن بالله.",
+        "hi": "क़ुरआन (49:12) और बुख़ारी (6064) से यह हराम है; आरोप व जासूसी जुड़ने पर यह और गंभीर हो जाता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 49, "startAyah": 12, "endAyah": 12, "contextNote": { "ur": "بہت سے گمانوں سے بچو، بے شک بعض گمان گناہ ہوتے ہیں۔", "en": "Avoid much negative assumption; indeed, some assumption is sin.", "ar": "اجتنبوا كثيراً من الظن إن بعض الظن إثم.", "hi": "बहुत से संदेहों से बचो, निश्चय ही कुछ संदेह गुनाह होते हैं।" } }
+      ],
+      "hadithIds": ["bukhari_6064", "muslim_2563"],
+      "worldlyConsequences": {
+        "ur": "دائمی ذہنی بے سکونی، گھریلو جھگڑے اور قریبی رشتوں کا ٹوٹنا۔",
+        "en": "Persistent paranoia, marital conflict, and loss of close friendships.",
+        "ar": "قلق نفسي دائم وتوتر في البيت وضياع الأصدقاء.",
+        "hi": "निरंतर मानसिक बेचैनी, घरेलू कलह और क़रीबी रिश्तों का टूटना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآن میں اسے گناہ اور حدیث میں سب سے جھوٹی بات قرار دیا گیا ہے، اور بے قصور پر تہمت کی صورت میں سخت مؤاخذہ ہے۔",
+        "en": "Named a sin in the Quran and the falsest speech in Hadith, bringing severe accountability if it harms the innocent.",
+        "ar": "الإثم بنص القرآن والمحاسبة على ظلم الأبرياء.",
+        "hi": "क़ुरआन में इसे गुनाह बताया गया है और निर्दोष को हानि पहुँचाने पर कठोर हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھروں اور معاشروں سے اعتماد، سکون اور محبت کی فضا ختم ہو جاتی ہے۔",
+        "en": "Destroys trust, serenity, and warmth across families and communities.",
+        "ar": "ينزع الثقة والأمان من البيوت والمجتمع.",
+        "hi": "घरों और समाज से विश्वास, शांति और स्नेह समाप्त हो जाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کسی کے قول و فعل کے لیے اچھا عذر تلاش کریں۔", "دل میں شک آئے تو اس کے پیچھے ٹوہ نہ لگائیں بلکہ اعوذ باللہ پڑھ کر جھٹک دیں۔", "شک کی صورت میں سیدھے اور نرمی سے تصدیق کر لیں۔"],
+        "en": ["Look for the best plausible explanation for a believer's words or actions.", "Dismiss passing doubts instead of spying or investigating.", "Clarify misunderstandings directly and kindly rather than guessing."],
+        "ar": ["حمل كلام الناس وأفعالهم على أحسن المحامل.", "دفع الوساوس وعدم التجسس.", "التثبت بهدوء ووضوح عند الحاجة."],
+        "hi": ["दूसरों की बातों का अच्छा अर्थ निकालें।", "संदेह आने पर जासूसी न करें बल्कि उसे मन से हटाएँ।", "ज़रूरत हो तो विनम्रता से सीधी बात कर लें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے استغفار کریں اور حسنِ ظن اختیار کریں۔", "اگر بدگمانی کا اظہار زبان یا عمل سے کیا ہو تو متاثرہ شخص سے معافی مانگیں۔"],
+        "en": ["Seek Allah's forgiveness and rebuild a habit of thinking well of people.", "Apologize to anyone you accused or treated poorly due to suspicion."],
+        "ar": ["الاستغفار وتعويد القلب على حسن الظن.", "الاعتذار لمن أُسِيء الظن به وظُلم."],
+        "hi": ["अल्लाह से माफ़ी माँगें और यदि किसी पर शक प्रकट किया हो तो उनसे क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر بدگمانی دل تک رہی تو توبہ کافی ہے؛ اگر کسی کے سامنے بیان کی ہو تو تردید اور معذرت لازم ہے۔",
+        "en": "If kept inside, repentance suffices; if voiced to others or the person, retract it and apologize.",
+        "ar": "إن لم يتكلم به كفت التوبة، وإن أظهره وجب التكذيب والاعتذار.",
+        "hi": "यदि शक केवल मन में रहा तो तौबा पर्याप्त है; दूसरों से कहा हो तो खंडन और माफ़ी अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "مناسب احتیاط (جیسے کاروبار میں معاہدہ لکھنا یا مشکوک دھوکے باز سے حفاظتی تدبیر کرنا) بدگمانی نہیں بلکہ حکمت و احتیاط ہے۔",
+        "en": "Reasonable prudence—such as documenting contracts or taking safety precautions against known fraud—is wisdom, not sinful suspicion.",
+        "ar": "الاحتياط المشروع وتوثيق الحقوق والحذر من المعروف بالغش ليس من سوء الظن المحرّم.",
+        "hi": "व्यापार में लिखित समझौता करना या ज्ञात धोखे से सावधानी बरतना बुद्धिमानी है, बदगुमानी नहीं।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 49:12", "url": "https://quran.com/49/12" },
+        { "title": "Sahih al-Bukhari 6064", "url": "https://sunnah.com/bukhari:6064" },
+        { "title": "Sahih Muslim 2563", "url": "https://sunnah.com/muslim:2563" }
+      ],
+      "relatedSinIds": ["spying_prying_tajassus", "backbiting_gheebah", "malice_grudge_bughz"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "self_admiration_ujb",
+      "arabicName": "العُجب وتزكية النفس",
+      "urduName": "خود پسندی اور اپنی نیکیوں پر اترانا (عُجب)",
+      "englishName": "Self-Admiration & Conceit (Ujb)",
+      "hindiName": "आत्ममुग्धता और अपनी नेकियों पर इतराना (उज्ब)",
+      "categoryId": "heart_sins",
+      "subcategoryId": "pride_vanity",
+      "subcategoryLabel": { "ur": "غرور اور خود پسندی کی بیماریاں", "en": "Diseases of Pride & Vanity", "ar": "أمراض الكبر والعجب", "hi": "अहंकार और आत्ममुग्धता" },
+      "definition": {
+        "ur": "اپنی عبادت، علم، عقل یا خوبی کو اپنا ذاتی کمال سمجھ کر اس پر اترانا اور یہ بھول جانا کہ یہ سب محض اللہ کی توفیق ہے۔",
+        "en": "Being dazzled by one's own piety, knowledge, or achievements as personal merit while forgetting they are solely gifts from Allah.",
+        "ar": "استعظام النعمة أو الطاعة والركون إليها مع نسيان نسبتها إلى فضل الله وتوفيقه.",
+        "hi": "अपनी इबादत, ज्ञान या योग्यता को अपना कमाल मानकर इतराना और अल्लाह के एहसान को भूल जाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (53:32) میں خود کو پاکیزہ قرار دینے سے منع کیا گیا ہے اور غزوۂ حنین (9:25) کے حوالے سے کثرت پر اترانے کے نقصان کی تنبیہ کی گئی ہے۔ تکبر میں دوسروں کو حقیر جاننا ہوتا ہے جبکہ عجب تنہائی میں بھی ہو سکتا ہے جب بندہ خود کو بڑا سمجھ لے۔ البتہ اللہ کی دی ہوئی نیکی کی توفیق پر عاجزانہ خوشی اور شکر گناہ نہیں بلکہ محمود ہے؛ مذمت صرف خود پسندی اور غرور کی ہے۔",
+        "en": "The Quran (53:32) commands: 'Do not claim yourselves to be pure,' and recalls how self-admiration in numbers at Hunayn failed to avail them (9:25). Unlike Kibr (which compares oneself against others), Ujb can happen even in solitude. Note: humble gratitude and joy at Allah's grace in guiding you to good is praiseworthy; conceit that forgets Allah's favor is the sin.",
+        "ar": "نهى الله عن تزكية النفس (53:32) وذكّر بيوم حنين إذ أعجبتهم كثرتهم (9:25). والفرح المتواضع بتوفيق الله مع الشكر محمود، أما العجب المذموم فهو نسيان فضل الله والاغترار بالنفس.",
+        "hi": "क़ुरआन (53:32, 9:25) में स्वयं को पाक बताने और अपनी शक्ति पर इतराने से रोका गया है। अल्लाह की तौफ़ीक़ पर विनम्र शुक्र अच्छा है; पर घमंडी आत्ममुग्धता गुनाह है।"
+      },
+      "examples": {
+        "ur": ["اپنی نمازوں، روزوں یا علم کو دیکھ کر خود کو دوسروں سے اعلیٰ اور محفوظ سمجھنا۔", "بار بار اپنی نیکیوں اور خدمات کا تذکرہ کر کے خود کو پارسا ظاہر کرنا۔", "کسی گناہگار کو دیکھ کر دل میں فخر کرنا کہ 'میں اس جیسا نہیں ہوں۔'"],
+        "en": ["Viewing one's prayers, charity, or knowledge as a guarantee of spiritual superiority.", "Constantly advertising one's own righteousness and achievements.", "Seeing a struggling sinner and feeling smugly superior instead of compassionate."],
+        "ar": ["الاغترار بكثرة الطاعات وظن الأمان عند الله.", "الإكثار من مدح النفس وتزكيتها.", "النظر إلى العصاة بازدراء وإعجاب بالنفس."],
+        "hi": ["अपनी इबादत या ज्ञान के कारण स्वयं को श्रेष्ठ और सुरक्षित समझना।", "बार-बार अपनी नेकियों का बखान करना।", "किसी गुनहगार को देखकर घमंड करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ خود پسندی انسان کو اپنے عیوب سے اندھا کر دیتی ہے، توبہ و عاجزی ختم کرتی ہے اور تکبر کی طرف لے جاتی ہے۔",
+        "en": "Because conceit blinds a person to their own faults, kills humility and repentance, and leads straight into arrogance.",
+        "ar": "لأنه يعمي العبد عن عيوبه ويُذهب الخوف والانكسار ويقود إلى الكبر.",
+        "hi": "क्योंकि यह इंसान को अपनी कमियों से अंधा कर देती है, विनम्रता समाप्त करती है और अहंकार की ओर ले जाती है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (53:32، 9:25) اور صحیح مسلم (91a) کے اصولِ کبر کی روشنی میں، امام غزالیؒ و دیگر علماء اسے مہلک امراضِ قلب میں شمار کرتے ہیں اور جب یہ غرور و تکبر تک پہنچے تو کبیرہ گناہ بنتا ہے۔",
+        "en": "Grounded in Quran (53:32, 9:25) and the Kibr framework (Muslim 91a). Classical scholars classify Ujb among destructive spiritual diseases that become a major sin as it hardens into conceit and pride.",
+        "ar": "عدّه العلماء من المهلكات وأمراض القلوب الخطيرة المؤدية للكبر (53:32، 9:25).",
+        "hi": "क़ुरआन (53:32, 9:25) के आधार पर विद्वान इसे घातक आध्यात्मिक रोग और गंभीर गुनाह मानते हैं।"
+      },
+      "quranReferences": [
+        { "surahNumber": 53, "startAyah": 32, "endAyah": 32, "contextNote": { "ur": "پس خود کو پاکیزہ نہ ٹھہراؤ، وہ بہتر جانتا ہے کہ کون زیادہ متقی ہے۔", "en": "So do not claim yourselves to be pure; He is most knowing of who fears Him.", "ar": "فلا تزكوا أنفسكم هو أعلم بمن اتقى.", "hi": "अतः स्वयं को पवित्र न बताओ, वही सबसे बेहतर जानता है कि कौन परहेज़गार है।" } },
+        { "surahNumber": 9, "startAyah": 25, "endAyah": 25, "contextNote": { "ur": "حنین کے دن جب تمہاری کثرت نے تمہیں خود پسندی میں مبتلا کیا تو وہ تمہارے کچھ کام نہ آئی۔", "en": "On the day of Hunayn, when your great number pleased you, but it did not avail you at all.", "ar": "ويوم حنين إذ أعجبتكم كثرتكم فلم تغن عنكم شيئاً.", "hi": "हुनैन के दिन जब तुम्हारी बड़ी संख्या ने तुम्हें इतराने पर मजबूर किया, तो वह कुछ काम न आई।" } }
+      ],
+      "hadithIds": ["muslim_91a"],
+      "worldlyConsequences": {
+        "ur": "عمل کی اصلاح رک جانا، نصیحت قبول نہ کرنا اور روحانی زوال۔",
+        "en": "Halts self-improvement, blocks growth through advice, and invites spiritual downfall.",
+        "ar": "توقف النمو الروحي ورفض النصح والوقوع في الغرور.",
+        "hi": "आत्म-सुधार रुकना, सलाह न मानना और आध्यात्मिक पतन।"
+      },
+      "afterlifeWarnings": {
+        "ur": "خود پسندی نیکیوں کی قبولیت کے لیے خطرہ ہے اور تکبر کی صورت میں شدید وعید کا سبب بنتی ہے۔",
+        "en": "Endangers the acceptance of good deeds and exposes the heart to the warnings against pride.",
+        "ar": "يُخشى أن يُفسد ثواب الأعمال ويُدخل صاحبه في وعيد الكبر.",
+        "hi": "यह नेकियों की क़बूलियत के लिए ख़तरा है और अहंकार की चेतावनी की ओर ले जाता है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "دینی حلقوں اور گھروں میں خود ستائی اور دوسروں پر برتری جتانے کی فضا پیدا ہوتی ہے۔",
+        "en": "Breeds self-righteousness and judgmentalism in homes and religious circles.",
+        "ar": "ينشر التعالي الديني والانتقاص من الآخرين.",
+        "hi": "घरों और धार्मिक समूहों में स्वयं को श्रेष्ठ समझने और दूसरों को आँकने की प्रवृत्ति बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["ہر نیکی کے بعد 'الحمد للہ' کہیں اور اسے صرف اللہ کا فضل مانیں۔", "اپنے ماضی کے گناہوں اور عبادات کی کمیوں پر نظر رکھیں۔", "نیکی کے بعد قبولیت کی دعا کریں (جیسے حضرت ابراہیمؑ نے کی: ربنا تقبل منا)۔"],
+        "en": ["Attribute every good deed immediately to Allah's grace alone.", "Stay mindful of your own shortcomings and past sins.", "Pray humbly for acceptance after every deed rather than assuming it is accepted."],
+        "ar": ["نسبة كل توفيق لله وحده.", "استحضار التقصير والذنوب.", "الدعاء بالقبول بعد الطاعة كدعاء إبراهيم عليه السلام."],
+        "hi": ["हर नेकी को केवल अल्लाह का एहसान मानें।", "अपनी कमियों और पुराने गुनाहों को याद रखें।", "हर इबादत के बाद क़बूलियत की दुआ करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["خود پسندی پر اللہ سے استغفار کریں اور عاجزی کی دعا مانگیں۔", "اپنے اعمال پر بھروسے کے بجائے اللہ کی رحمت پر امید رکھیں۔"],
+        "en": ["Repent to Allah for self-admiration and ask for true humility.", "Place your hope in Allah's mercy rather than relying on your own deeds."],
+        "ar": ["الاستغفار والتبرؤ من الحول والقوة إلا بالله.", "الاعتماد على رحمة الله لا على العمل."],
+        "hi": ["आत्ममुग्धता से तौबा करें और अपने अमल के बजाय अल्लाह की रहमत पर भरोसा रखें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ قلبی بیماری ہے؛ سچی توبہ، شکر گزاری اور اگر خود پسندی میں کسی کو نیچا دکھایا ہو تو معذرت لازم ہے۔",
+        "en": "Primarily a heart sin cured by repentance and humility; apologize if you spoke condescendingly to anyone.",
+        "ar": "علاجه التوبة والتواضع، والاعتذار إن ترفع على أحد بالقول.",
+        "hi": "इसका उपचार तौबा और विनम्रता है; यदि किसी को नीचा दिखाया हो तो माफ़ी माँगें।"
+      },
+      "scholarlyNotes": {
+        "ur": "شرعی ضرورت کے تحت اپنی اہلیت بیان کرنا (جیسے ملازمت یا عوامی خدمت کے لیے سچا تعارف، جیسا کہ سورہ یوسف 12:55 میں ہے) اگر غرور سے پاک ہو تو عجب نہیں۔",
+        "en": "Truthfully stating qualifications when needed for public trust or employment (without arrogance) is not sinful conceit.",
+        "ar": "بيان الأهلية عند الحاجة والمصلحة بصدق وتواضع لا يدخل في العجب المذموم.",
+        "hi": "आवश्यकता पड़ने पर विनम्रता से अपनी सच्ची योग्यता बताना आत्ममुग्धता नहीं है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 53:32", "url": "https://quran.com/53/32" },
+        { "title": "Quran 9:25", "url": "https://quran.com/9/25" },
+        { "title": "Sahih Muslim 91a", "url": "https://sunnah.com/muslim:91a" }
+      ],
+      "relatedSinIds": ["arrogance_kibr", "showing_off_riya", "feeling_secure_allah_punishment"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "excessive_love_of_dunya",
+      "arabicName": "حبّ الدنيا والانشغال بها عن الآخرة",
+      "urduName": "دنیا کی محبت اور حرص میں حد سے بڑھنا",
+      "englishName": "Excessive Love of Worldly Wealth & Greed",
+      "hindiName": "दुनिया के प्रेम और लालच में हद से बढ़ना",
+      "categoryId": "heart_sins",
+      "subcategoryId": "greed_attachment",
+      "subcategoryLabel": { "ur": "حرص، بخل اور دنیوی غفلت", "en": "Greed, Miserliness & Worldly Attachment", "ar": "الحرص والبخل والتعلق بالدنيا", "hi": "लालच, कंजूसी और सांसारिक मोह" },
+      "definition": {
+        "ur": "مال، عہدے اور دنیوی آسائشوں کی ایسی شدید محبت و حرص جو انسان کو اللہ کے ذکر، فرائض اور حلال و حرام کی تمیز سے غافل کر دے۔",
+        "en": "Obsessive attachment to wealth, status, and worldly luxury that diverts a person from Allah, obligations, and lawful boundaries.",
+        "ar": "التعلق المفرط بالمال والجاه والملذات بحيث يشغل عن طاعة الله ويوقع في الحرام.",
+        "hi": "धन, पद और सांसारिक सुखों का ऐसा अत्यधिक मोह जो इंसान को अल्लाह, कर्तव्यों और हलाल-हराम की सीमा से ग़ाफ़िल कर दे।"
+      },
+      "explanation": {
+        "ur": "رزقِ حلال کمانا اور جائز نعمتوں سے لطف اندوز ہونا اسلام میں بالکل جائز بلکہ مستحسن ہے؛ مذمت صرف اس 'تکاثر' اور حرص کی ہے (102:1-2، 57:20) جو قبر تک انسان کو آخرت سے غافل رکھے۔ صحیح بخاری (6436) میں بیان ہے کہ ابنِ آدم کے پاس دو وادیاں مال کی ہوں تب بھی وہ تیسری چاہے گا، اور صحیح مسلم (1048) میں بتایا گیا کہ اصل غنا دل کی بے نیازی ہے۔",
+        "en": "Earning lawful livelihood and enjoying halal blessings is encouraged in Islam; what is condemned is obsessive greed (102:1-2, 57:20) that blinds the heart to the Hereafter. Bukhari (6436) notes human insatiability for wealth, while Muslim (1048) teaches that true richness is contentment of the soul.",
+        "ar": "الكسب الحلال والتمتع بالطيبات مشروع، وإنما المذموم التكاثر والحرص الذي يُلهي عن الآخرة (102:1-2) ويوقع في الحرام، والغنى الحقيقي غنى النفس (مسلم 1048).",
+        "hi": "हलाल कमाई करना इस्लाम में प्रशंसनीय है; केवल वह अत्यधिक लालच निंदनीय है जो आख़िरत से ग़ाफ़िल कर दे और हराम की ओर ले जाए (क़ुरआन 102:1-2, बुख़ारी 6436)।"
+      },
+      "examples": {
+        "ur": ["مال جمع کرنے کی دوڑ میں حلال و حرام کی پرواہ چھوڑ دینا۔", "کاروبار اور دولت کی خاطر نماز، زکوٰۃ اور خاندانی حقوق نظر انداز کرنا۔", "دوسروں سے زیادہ دولت اور اسٹیٹس دکھانے کی مستقل حسرت میں جینا۔"],
+        "en": ["Ignoring Halal and Haram boundaries in the race to accumulate wealth.", "Neglecting Salah, Zakat, or family rights for extra money or status.", "Living in constant anxiety to outdo others in luxury and possessions."],
+        "ar": ["عدم المبالاة بالحلال والحرام في جمع المال.", "تضييع الصلاة والزكاة وحقوق الأهل لأجل الدنيا.", "التفاخر والتكاثر الدائم بالمظاهر."],
+        "hi": ["धन जमा करने की होड़ में हलाल-हराम भूल जाना।", "दौलत के लिए नमाज़, ज़कात और परिवार के हक़ छोड़ना।", "दिखावे और मुक़ाबले की निरंतर चिंता में जीना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ بے لگام حرص سود، رشوت، چوری، بخل اور فرائض سے غفلت سمیت بے شمار گناہوں کا سرچشمہ ہے۔",
+        "en": "Because unchecked greed is the root behind riba, bribery, fraud, miserliness, and spiritual heedlessness.",
+        "ar": "لأن الحرص الجامح أصل لكثير من المحرمات كالربا والرشوة والبخل والغفلة.",
+        "hi": "क्योंकि अनियंत्रित लालच सूद, रिश्वत, धोखाधड़ी, कंजूसी और इबादत से लापरवाही की जड़ है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (102:1-2، 57:20) اور بخاری (6436) و مسلم (1048)؛ فطری محبتِ مال گناہ نہیں، لیکن جب یہ حرص فرائض کے ترک یا حرام کمائی تک لے جائے تو یہ گناہ و کبیرہ کی طرف دھکیل دیتی ہے۔",
+        "en": "Based on Quran (102:1-2, 57:20), Bukhari (6436), and Muslim (1048). Natural appreciation of provision is lawful; sinful excess arises when greed causes neglect of obligations or pursuit of Haram.",
+        "ar": "الميل الفطري للمال غير مذموم، وإنما يأثم إذا طغى حب الدنيا فألهى عن الواجبات أو أوقع في الحرام.",
+        "hi": "धन का स्वाभाविक उपयोग जायज़ है; जब लालच फ़र्ज़ छुड़वा दे या हराम की ओर ले जाए तो यह गंभीर गुनाह बनता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 102, "startAyah": 1, "endAyah": 2, "contextNote": { "ur": "زیادہ مال کی حرص نے تمہیں غافل کر دیا یہاں تک کہ تم قبروں میں جا پہنچے۔", "en": "Competition in worldly increase diverts you until you visit the graveyards.", "ar": "ألهاكم التكاثر حتى زرتم المقابر.", "hi": "अधिक धन की होड़ ने तुम्हें ग़ाफ़िल कर दिया यहाँ तक कि तुम क़ब्रों तक जा पहुँचे।" } },
+        { "surahNumber": 57, "startAyah": 20, "endAyah": 20, "contextNote": { "ur": "دنیا کی زندگی محض دھوکے کا سامان ہے جب آخرت کو بھلا دیا جائے۔", "en": "Worldly life is only enjoyment of delusion when the Hereafter is forgotten.", "ar": "وما الحياة الدنيا إلا متاع الغرور.", "hi": "दुनिया का जीवन केवल धोखे की सामग्री है जब आख़िरत को भुला दिया जाए।" } }
+      ],
+      "hadithIds": ["bukhari_6436", "muslim_1048"],
+      "worldlyConsequences": {
+        "ur": "بے اطمینانی، کبھی ختم نہ ہونے والی مالی بے چینی اور قناعت سے محرومی۔",
+        "en": "Perpetual restlessness, anxiety, and inability to feel satisfied regardless of wealth.",
+        "ar": "فقر النفس وقلق دائم وانعدام القناعة.",
+        "hi": "निरंतर बेचैनी, असंतोष और मन की शांति की कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ التکاثر میں نعمتوں کے حساب اور غفلت کے انجام کی سخت تنبیہ ہے۔",
+        "en": "Surah al-Takathur warns sternly of reckoning over every worldly indulgence and the consequence of heedlessness.",
+        "ar": "الوعيد بالسؤال عن النعيم وحسرة التفريط في الآخرة.",
+        "hi": "सूरह अत-तकासुर में नेमतों के हिसाब और लापरवाही के अंजाम की कड़ी चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشی استحصال، رشتوں میں مادہ پرستی اور غریبوں سے بے حسی بڑھتی ہے۔",
+        "en": "Promotes materialism, economic exploitation, and indifference toward the needy.",
+        "ar": "ينشر المادية والطمع والجشع وضعف التكافل.",
+        "hi": "भौतिकवाद, आर्थिक शोषण और ग़रीबों के प्रति उदासीनता बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["دنیاوی معاملات میں اپنے سے کم تر لوگوں کو دیکھیں تاکہ شکر پیدا ہو۔", "کثرت سے صدقہ دیں تاکہ دل سے مال کی غلامی ٹوٹے۔", "قبرستان کی زیارت اور آخرت کی یاد تازہ رکھیں۔"],
+        "en": ["Look at those with fewer worldly comforts to cultivate gratitude.", "Give regular charity to break the heart's attachment to wealth.", "Remember death and the permanence of the Hereafter."],
+        "ar": ["النظر إلى من هو دونك في الدنيا.", "كثرة الصدقة لكسر شح النفس.", "تذكر الموت والآخرة."],
+        "hi": ["दुनियावी मामलों में अपने से कम संसाधन वालों को देखकर शुक्र करें।", "नियमित सदक़ा दें ताकि लालच टूटे।", "आख़िरत को याद रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["غفلت اور حرص پر استغفار کریں۔", "اپنی آمدنی کا جائزہ لے کر ہر حرام ذرائع کو ترک کریں اور زکوٰۃ و صدقات ادا کریں۔"],
+        "en": ["Repent for worldly obsession and heedlessness.", "Audit your income to remove any unlawful earnings and fulfill Zakat and charity."],
+        "ar": ["الاستغفار والتوبة من الغفلة.", "تطهير الكسب من الحرام وأداء الزكاة والصدقات."],
+        "hi": ["लापरवाही व लालच से तौबा करें, अपनी कमाई से हर हराम स्रोत हटाएँ और ज़कात व सदक़ा अदा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر حرص میں کسی کا حق دبایا یا حرام کمایا ہو تو اس کی واپسی لازم ہے؛ ورنہ توبہ اور قناعت اختیار کرنا کافی ہے۔",
+        "en": "Return any wealth acquired unlawfully through greed; otherwise repentance and contentment suffice.",
+        "ar": "رد أي مال أُخذ بحرام، وإلا كفت التوبة والزهد القلبي.",
+        "hi": "लालच में किसी का हक़ लिया हो तो उसे लौटाएँ; अन्यथा तौबा और संतोष पर्याप्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "دولت کو ہاتھ میں رکھنا (اور خیر میں خرچ کرنا) عیب نہیں؛ عیب دولت کو دل میں بسا کر آخرت پر ترجیح دینا ہے۔",
+        "en": "Scholars summarize: wealth in the hand (used for lawful provision and charity) is a blessing; wealth ruling the heart above Allah is the disease.",
+        "ar": "قال العلماء: العبرة بجعل الدنيا في اليد لا في القلب، فالمال الصالح للرجل الصالح نعمة.",
+        "hi": "विद्वान कहते हैं: धन हाथ में होना (और नेकी में ख़र्च होना) अच्छा है, पर दिल पर क़ब्ज़ा कर लेना रोग है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 102:1-2", "url": "https://quran.com/102/1-2" },
+        { "title": "Quran 57:20", "url": "https://quran.com/57/20" },
+        { "title": "Sahih al-Bukhari 6436", "url": "https://sunnah.com/bukhari:6436" },
+        { "title": "Sahih Muslim 1048", "url": "https://sunnah.com/muslim:1048" }
+      ],
+      "relatedSinIds": ["miserliness_bukhl", "unlawful_earnings_haram_income", "seeking_worldly_gain_via_worship"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "despair_of_allah_mercy",
+      "arabicName": "اليأس والقنوط من رحمة الله",
+      "urduName": "اللہ کی رحمت سے مایوس ہونا (قنوط)",
+      "englishName": "Despairing of Allah's Mercy (Qunut)",
+      "hindiName": "अल्लाह की रहमत से निराश होना",
+      "categoryId": "heart_sins",
+      "subcategoryId": "faith_balance_heart",
+      "subcategoryLabel": { "ur": "خوف و رجا کا توازن", "en": "Balance of Hope & Fear of Allah", "ar": "توازن الخوف والرجاء", "hi": "आशा और भय का संतुलन" },
+      "definition": {
+        "ur": "گناہوں کی کثرت یا مصائب کی وجہ سے یہ عقیدہ بنا لینا کہ اللہ مجھے کبھی معاف نہیں کرے گا یا میری مشکل کبھی دور نہیں فرمائے گا۔",
+        "en": "Convincing oneself—due to past sins or hardships—that Allah will never forgive you or grant relief.",
+        "ar": "قطع الرجاء في مغفرة الله وعفوه أو فرجه بسبب كثرة الذنوب أو الشدائد.",
+        "hi": "गुनाहों की अधिकता या मुसीबतों के कारण यह मान लेना कि अल्लाह कभी माफ़ नहीं करेगा या राहत नहीं देगा।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الزمر 39:53) میں اللہ کی عظیم بشارت ہے: اے میرے بندو جنہوں نے اپنی جانوں پر زیادتی کی، اللہ کی رحمت سے مایوس نہ ہو، بے شک اللہ تمام گناہ معاف کر دیتا ہے۔ اور (12:87) میں مایوسی کو کافروں کا شیوہ بتایا گیا ہے۔ حدیثِ قدسی (بخاری 7405) میں اللہ فرماتا ہے: میں اپنے بندے کے گمان کے مطابق ہوں۔ اہم فرق: مصیبت میں عارضی اداسی یا گھبراہٹ انسانی فطرت ہے اور گناہ نہیں؛ گناہ اللہ کی قدرت و رحمت سے مستقل ناامیدی اختیار کرنا ہے۔",
+        "en": "The Quran (39:53) proclaims hope: 'Do not despair of the mercy of Allah. Indeed, Allah forgives all sins,' and (12:87) warns that only disbelievers despair of Allah's relief. In Hadith Qudsi (Bukhari 7405), Allah says: 'I am as My servant expects of Me.' Important distinction: temporary sadness, grief, or clinical depression are NOT sinful despair; despairing of Allah's ability and willingness to forgive is what is forbidden.",
+        "ar": "قال تعالى: لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعاً (39:53)، ولا ييأس من روح الله إلا القوم الكافرون (12:87)، وفي البخاري (7405): أنا عند ظن عبدي بي. والحزن البشري المؤقت أو المرض النفسي ليس من اليأس المحرّم.",
+        "hi": "क़ुरआन (39:53, 12:87) और बुख़ारी (7405) में अल्लाह की रहमत से निराश होने से सख़्त मनाही है। मुसीबत में स्वाभाविक उदासी या मानसिक अवसाद गुनाह नहीं, बल्कि अल्लाह की माफ़ी से स्थायी निराशा गुनाह है।"
+      },
+      "examples": {
+        "ur": ["یہ کہہ کر توبہ چھوڑ دینا کہ 'میرے گناہ اتنے زیادہ ہیں کہ معافی ممکن نہیں۔'", "کسی دوسرے گناہگار سے کہنا کہ 'اللہ تمہیں کبھی معاف نہیں کرے گا۔'", "مصیبت میں اللہ کی رحمت اور کشادگی سے مکمل ناامید ہو کر غلط قدم اٹھانا۔"],
+        "en": ["Giving up on repentance by thinking 'my sins are too many to be forgiven.'", "Telling another sinner 'Allah will never forgive you.'", "Losing all hope in Allah's relief during hardship and turning to despair or self-harm."],
+        "ar": ["ترك التوبة بحجة كثرة الذنوب.", "الحكم على غيره بأن الله لن يغفر له.", "الاستسلام لليأس وترك الدعاء عند الشدائد."],
+        "hi": ["'मेरे गुनाह बहुत अधिक हैं' कहकर तौबा छोड़ देना।", "किसी दूसरे से कहना कि 'अल्लाह तुम्हें कभी माफ़ नहीं करेगा।'", "मुसीबत में दुआ और उम्मीद पूरी तरह छोड़ देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ مایوسی اللہ کی صفتِ رحمت و مغفرت کے بارے میں بدگمانی ہے اور انسان کو توبہ و اصلاح سے روک دیتی ہے۔",
+        "en": "Because despair thinks ill of Allah's boundless mercy and blocks the door to repentance and reform.",
+        "ar": "لأنه سوء ظن برحمة الله ومغفرته، وصدٌّ للنفس عن التوبة.",
+        "hi": "क्योंकि निराशा अल्लाह की असीम रहमत पर बुरा संदेह है और इंसान को तौबा से रोकती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (12:87، 39:53) اور صحیح بخاری (7405) کی رو سے اللہ کی رحمت سے مایوس ہونا بالاتفاق کبیرہ گناہوں میں سے ہے۔",
+        "en": "Unanimously classified as a major sin based on Quran (12:87, 39:53) and Bukhari (7405).",
+        "ar": "من كبائر الذنوب بالإجماع بنص القرآن (12:87، 39:53) والحديث القدسي (البخاري 7405).",
+        "hi": "क़ुरआन (12:87, 39:53) और सहीह बुख़ारी (7405) के अनुसार यह सर्वसम्मति से बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 12, "startAyah": 87, "endAyah": 87, "contextNote": { "ur": "اللہ کی رحمت سے صرف کافر لوگ ہی مایوس ہوتے ہیں۔", "en": "Indeed, no one despairs of relief from Allah except the disbelieving people.", "ar": "إنه لا ييأس من روح الله إلا القوم الكافرون.", "hi": "अल्लाह की रहमत से केवल काफ़िर लोग ही निराश होते हैं।" } },
+        { "surahNumber": 39, "startAyah": 53, "endAyah": 53, "contextNote": { "ur": "اللہ کی رحمت سے مایوس نہ ہو، بے شک اللہ سارے گناہ معاف فرما دیتا ہے۔", "en": "Do not despair of the mercy of Allah; indeed Allah forgives all sins.", "ar": "لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعاً.", "hi": "अल्लाह की रहमत से निराश न हो, निश्चय ही अल्लाह सारे गुनाह माफ़ कर देता है।" } }
+      ],
+      "hadithIds": ["bukhari_7405"],
+      "worldlyConsequences": {
+        "ur": "گناہوں میں مزید ڈوب جانا، ڈپریشن، عبادت سے دوری اور خودکشی جیسے خطرات۔",
+        "en": "Leads to falling deeper into sin, spiritual paralysis, and hopelessness.",
+        "ar": "التمادي في الذنوب وترك الطاعة وانهيار الأمل.",
+        "hi": "गुनाहों में और डूब जाना, इबादत से दूरी और गहरी हताशा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ کے بارے میں بدگمانی اور توبہ کے بغیر مرنے کی صورت میں شدید خسارہ۔",
+        "en": "Harboring ill assumptions about Allah and dying without turning back in hope incurs grave spiritual loss.",
+        "ar": "سوء الظن بالله والحرمان من التوبة قبل الموت.",
+        "hi": "अल्लाह के प्रति बुरा संदेह और बिना तौबा मृत्यु भारी हानि का कारण है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مایوس شخص اپنے اردگرد بھی ناامیدی پھیلاتا ہے اور معاشرے میں اصلاح کی امید کمزور پڑتی ہے۔",
+        "en": "Spreads hopelessness to loved ones and discourages people seeking to reform their lives.",
+        "ar": "يُشيع الإحباط ويُضعف الأمل في الإصلاح والتوبة.",
+        "hi": "निराश व्यक्ति आसपास भी हताशा फैलाता है और सुधार की उम्मीद घटती है।"
+      },
+      "preventionSteps": {
+        "ur": ["اللہ کے اسماءِ حسنیٰ (الرحمن، الرحیم، الغفور، التواب) پر غور کریں۔", "سورۃ الزمر آیت 53 اور توبہ کی بشارتیں بار بار پڑھیں۔", "مایوس کن صحبت کے بجائے امید دلانے والے نیک ماحول اور ضرورت پر طبی/نفسیاتی مدد سے رجوع کریں۔"],
+        "en": ["Reflect deeply on Allah's Names: Most Merciful, All-Forgiving, Ever-Accepting of Repentance.", "Read Quran 39:53 and Hadith on Allah's joy at a servant's repentance.", "Seek uplifting righteous company—and professional healthcare if struggling with clinical depression."],
+        "ar": ["التأمل في أسماء الله: الرحمن الغفور التواب.", "قراءة آيات الرجاء (39:53).", "الصحبة الصالحة وطلب الدعم الطبي عند الاكتئاب المرضي."],
+        "hi": ["अल्लाह के रहमान, रहीम और ग़फ़ूर नामों पर चिंतन करें।", "क़ुरआन 39:53 बार-बार पढ़ें।", "सकारात्मक संगत अपनाएँ और मानसिक अवसाद होने पर चिकित्सीय सहायता लें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اللہ کے بارے میں اچھا گمان (حسنِ ظن) قائم کریں اور استغفار کریں۔", "توبہ کا دروازہ موت سے پہلے ہر لمحہ کھلا ہے؛ آج ہی نئی شروعات کریں۔"],
+        "en": ["Renew good expectations of Allah immediately and turn to Him in repentance.", "Remember the door of Tawbah remains wide open before death—begin fresh right now."],
+        "ar": ["تحسين الظن بالله والمبادرة بالتوبة.", "استئناف الطاعة بروح الأمل والرجاء."],
+        "hi": ["तुरंत अल्लाह पर अच्छा भरोसा रखें और आज ही नई शुरुआत करते हुए तौबा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی دوسرے کو اللہ کی رحمت سے مایوس کیا ہو تو اسے فوراً بشارتِ توبہ سنا کر اصلاح کریں۔",
+        "en": "If you ever discouraged someone else from repenting, reassure them immediately of Allah's vast mercy.",
+        "ar": "إن أيأست أحداً من رحمة الله فبشّره فوراً بسعة مغفرة الله.",
+        "hi": "यदि आपने किसी और को अल्लाह की रहमत से निराश किया हो तो तुरंत उसे तौबा की ख़ुशख़बरी सुनाएँ।"
+      },
+      "scholarlyNotes": {
+        "ur": "مومن خوف اور امید کے دو پروں کے درمیان چلتا ہے؛ نہ اتنا مایوس کہ توبہ چھوڑ دے، اور نہ اتنا بے خوف کہ گناہوں پر دلیر ہو جائے۔",
+        "en": "A believer journeys between two wings—hope in Allah's mercy and reverent awe of His justice—never falling into either despair or reckless complacency.",
+        "ar": "يسير المؤمن إلى الله بين جناحي الخوف والرجاء، فلا يقنط من رحمته ولا يأمن مكره.",
+        "hi": "मोमिन डर और उम्मीद के बीच संतुलन रखता है—न निराश होकर तौबा छोड़ता है, न निडर होकर गुनाह करता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 12:87", "url": "https://quran.com/12/87" },
+        { "title": "Quran 39:53", "url": "https://quran.com/39/53" },
+        { "title": "Sahih al-Bukhari 7405", "url": "https://sunnah.com/bukhari:7405" }
+      ],
+      "relatedSinIds": ["feeling_secure_allah_punishment", "suicide_self_harm", "unjust_takfir_calling_kafir"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "feeling_secure_allah_punishment",
+      "arabicName": "الأمن من مكر الله",
+      "urduName": "اللہ کے عذاب اور پکڑ سے بے خوف ہو جانا",
+      "englishName": "Feeling Secure from Allah's Plan & Punishment",
+      "hindiName": "अल्लाह के अज़ाब और पकड़ से निडर हो जाना",
+      "categoryId": "heart_sins",
+      "subcategoryId": "faith_balance_heart",
+      "subcategoryLabel": { "ur": "خوف و رجا کا توازن", "en": "Balance of Hope & Fear of Allah", "ar": "توازن الخوف والرجاء", "hi": "आशा और भय का संतुलन" },
+      "definition": {
+        "ur": "مسلسل گناہوں اور نافرمانی کے باوجود اللہ کی پکڑ اور عذاب سے بے فکر ہو جانا اور نعمتوں کی مہلت کو اپنی مقبولیت سمجھ بیٹھنا۔",
+        "en": "Continuing recklessly in sin while feeling safe from Allah's accountability, mistaking worldly respite for divine approval.",
+        "ar": "التمادي في المعاصي مع الاطمئنان والغفلة عن عقوبة الله والاغترار بالإمهال.",
+        "hi": "लगातार गुनाह करने के बावजूद अल्लाह की पकड़ से बेफिक्र हो जाना और दुनियावी मोहलत को उसकी रज़ा समझ बैठना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاعراف 7:99) میں صریح اعلان ہے کہ اللہ کی تدبیر (پکڑ) سے صرف خسارہ پانے والے لوگ ہی بے خوف ہوتے ہیں۔ اللہ کی رحمت سے امید رکھنا عبادت ہے، لیکن توبہ کے بغیر گناہوں پر دلیر رہنا اور کہنا 'اللہ بخش دے گا' درحقیقت دھوکہ اور بے خوفی ہے۔",
+        "en": "The Quran (7:99) declares: 'None feels secure from the plan of Allah except the losing people.' True hope motivates obedience and repentance, whereas brazenly sinning while saying 'Allah will just forgive me anyway' is self-deception and complacency.",
+        "ar": "قال تعالى: فلا يأمن مكر الله إلا القوم الخاسرون (7:99). فالرجاء الصحيح يدفع للعمل والتوبة، أما التمادي في الذنوب اتكالاً على المغفرة فغرور وأمن من مكر الله.",
+        "hi": "क़ुरआन (7:99) में स्पष्ट है कि अल्लाह की पकड़ से केवल घाटा उठाने वाले लोग ही निडर होते हैं। सच्ची उम्मीद नेकी की ओर ले जाती है, गुनाह पर निडरता की ओर नहीं।"
+      },
+      "examples": {
+        "ur": ["مسلسل گناہ کرتے رہنا اور کہنا کہ ابھی عمر پڑی ہے، بڑھاپے میں توبہ کر لوں گا۔", "نافرمانی کے باوجود ملنے والی دولت و صحت کو اللہ کی رضا کی دلیل سمجھ کر مزید بے باک ہونا۔", "آخرت کے حساب اور موت کی تیاری سے بالکل غافل رہنا۔"],
+        "en": ["Persisting in sins while saying 'I am still young; I will repent in old age.'", "Seeing worldly wealth despite disobedience as proof of safety (Istidraj) and sinning more boldly.", "Ignoring all reminders of death and accountability."],
+        "ar": ["تسويف التوبة بدعوى صغر السن.", "الاغترار باستمرار النعم مع المعصية (الاستدراج).", "الغفلة التامة عن الحساب والآخرة."],
+        "hi": ["'बुढ़ापे में तौबा कर लूँगा' कहकर गुनाह जारी रखना।", "नाफ़रमानी के बावजूद धन-दौलत को अल्लाह की रज़ा मानकर और निडर होना।", "मौत और हिसाब की याद से पूरी तरह ग़ाफ़िल रहना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ اللہ کی عظمت، عدل اور جلال سے غفلت ہے اور انسان کو اچانک پکڑ اور برے خاتمے کے خطرے میں ڈال دیتی ہے۔",
+        "en": "Because it disregards Allah's justice and majesty and leaves a person unprepared for sudden death and reckoning.",
+        "ar": "لأنه غفلة عن عدل الله وجلاله ويعرّض صاحبه لسوء الخاتمة.",
+        "hi": "क्योंकि यह अल्लाह के न्याय की अनदेखी है और इंसान को अचानक मौत के लिए बेख़बर छोड़ देती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآنِ مجید (7:99) میں صراحتاً خسارہ پانے والوں کی صفت قرار دی گئی ہے؛ حضرت ابنِ مسعودؓ و جمہور علماء نے اسے کبیرہ گناہوں میں شمار کیا ہے۔",
+        "en": "Explicitly condemned in Quran (7:99) as the trait of the losers; unanimously listed among major sins by Ibn Mas'ud and classical scholars.",
+        "ar": "كبيرة بالإجماع بنص القرآن (7:99) وأقوال الصحابة والعلماء كالذهبي.",
+        "hi": "क़ुरआन (7:99) और विद्वानों की सर्वसम्मति से यह कबीरा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 7, "startAyah": 99, "endAyah": 99, "contextNote": { "ur": "کیا وہ اللہ کی تدبیر سے بے خوف ہو گئے؟ اللہ کی تدبیر سے صرف خسارہ پانے والے ہی بے خوف ہوتے ہیں۔", "en": "Did they feel secure from the plan of Allah? None feels secure from the plan of Allah except the losing people.", "ar": "أفأمنوا مكر الله فلا يأمن مكر الله إلا القوم الخاسرون.", "hi": "क्या वे अल्लाह की पकड़ से निडर हो गए? अल्लाह की पकड़ से केवल घाटा उठाने वाले ही निडर होते हैं।" } }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "استدراج (مہلت میں دھوکہ کھانا)، دل کی سختی اور توبہ کی توفیق سے محرومی کا خطرہ۔",
+        "en": "Gradual spiritual blindness (Istidraj), hardened heart, and danger of dying unrepentant.",
+        "ar": "الوقوع في الاستدراج وقسوة القلب وتأخير التوبة.",
+        "hi": "धोखे में पड़ना (इस्तिदराज), दिल सख़्त होना और तौबा से वंचित होने का ख़तरा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآن (7:99) میں ایسے لوگوں کو 'خاسرون' (خسارہ پانے والے) قرار دے کر سخت انجام کی خبر دی گئی ہے۔",
+        "en": "Quran (7:99) labels those who feel secure from Allah's reckoning as 'the losers.'",
+        "ar": "وصفهم القرآن بالقوم الخاسرين لشدة عاقبة الغرور.",
+        "hi": "क़ुरआन (7:99) में ऐसे लोगों को 'घाटा उठाने वाले' कहकर कठोर अंजाम की चेतावनी दी गई है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گناہوں پر جرات بڑھتی ہے، دینی حدود کا احترام ختم ہوتا ہے اور معاشرہ اخلاقی زوال کا شکار ہوتا ہے۔",
+        "en": "Emboldens open sinning, erodes reverence for moral boundaries, and accelerates social decay.",
+        "ar": "يزيد الجرأة على المحرمات ويُضعف هيبة الشرع في المجتمع.",
+        "hi": "गुनाहों पर निडरता बढ़ती है और समाज में नैतिक गिरावट आती है।"
+      },
+      "preventionSteps": {
+        "ur": ["موت کے اچانک آنے اور قیامت کے حساب کا استحضار رکھیں۔", "قرآن میں رحمت کی آیات کے ساتھ عذاب اور پچھلی امتوں کے عبرت ناک واقعات بھی پڑھیں۔", "دل میں خوفِ الٰہی اور امید دونوں کا توازن قائم رکھیں۔"],
+        "en": ["Reflect regularly on the suddenness of death and standing before Allah.", "Read both verses of mercy and verses of warning in the Quran.", "Maintain a balanced heart combining loving hope with reverent awe."],
+        "ar": ["تذكر فجأة الموت والحساب.", "تدبر آيات الوعد والوعيد معاً.", "الجمع بين الخوف والرجاء في القلب."],
+        "hi": ["मौत की अनिश्चितता और हिसाब को याद रखें।", "क़ुरआन में रहमत और चेतावनी दोनों आयतों पर चिंतन करें।", "आशा और भय का संतुलन बनाए रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["غفلت اور بے باکی پر فوراً توبہ کریں اور ٹال مٹول (تسویف) ترک کریں۔", "آج ہی سے چھوڑے ہوئے فرائض اور گناہوں کی اصلاح شروع کریں۔"],
+        "en": ["Repent immediately for complacency and abandon procrastination.", "Begin reforming neglected duties and habits today without waiting."],
+        "ar": ["المبادرة بالتوبة وترك التسويف.", "إصلاح ما فُرض من الواجبات فوراً."],
+        "hi": ["लापरवाही और टालमटोल छोड़कर तुरंत आज ही सच्ची तौबा और सुधार शुरू करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ قلبی رویہ ہے؛ سچی توبہ اور عملی اصلاح کے ساتھ اگر بے باکی میں کسی کا حق مارا ہو تو اسے ادا کریں۔",
+        "en": "Cure it with sincere repentance and obedience, plus restoring any human rights violated during reckless periods.",
+        "ar": "التوبة والعمل الصالح ورد أي حقوق ضُيّعت أيام الغفلة.",
+        "hi": "सच्ची तौबा और सुधार के साथ यदि किसी का हक़ मारा हो तो उसे लौटाएँ।"
+      },
+      "scholarlyNotes": {
+        "ur": "صحیح بخاری یا مسلم کی الگ مستقیم حدیث درج نہ ہونے کی وجہ سے یہاں صرف قطعی قرآنی آیت (7:99) کو بنیاد بنایا گیا ہے۔ مومن کو امید کے ساتھ حسنِ خاتمہ کی دعا کرتے رہنا چاہیے۔",
+        "en": "Relying directly on the decisive Quranic verse (7:99) without adding unverified narrations. Believers combine hope in Allah with constant prayer for a good ending (Husn al-Khatimah).",
+        "ar": "اعتُمد هنا على النص القرآني القطعي (7:99)، والمؤمن يجمع بين الرجاء وسؤال الله حسن الخاتمة.",
+        "hi": "यहाँ सीधे क़ुरआन की आयत (7:99) को आधार बनाया गया है। मोमिन उम्मीद के साथ अच्छे अंजाम की दुआ करता रहता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 7:99", "url": "https://quran.com/7/99" }
+      ],
+      "relatedSinIds": ["despair_of_allah_mercy", "persistence_on_minor_sins", "belittling_sins"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": false, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "corrupt_intention_niyyah",
+      "arabicName": "فساد النية وسوء القصد",
+      "urduName": "نیت میں خرابی اور برے ارادے پر عزم",
+      "englishName": "Corrupt Intention & Deliberate Sinful Resolve",
+      "hindiName": "नीयत में ख़राबी और बुरे इरादे पर अडिग रहना",
+      "categoryId": "heart_sins",
+      "subcategoryId": "sincerity_violations",
+      "subcategoryLabel": { "ur": "اخلاص اور نیت کی خرابیاں", "en": "Violations of Sincerity & Intention", "ar": "نواقض الإخلاص وصحة النية", "hi": "इख़लास और नीयत के दोष" },
+      "definition": {
+        "ur": "عبادت میں غیر اللہ کا ارادہ رکھنا یا کسی حرام و ظلم کے کام پر دل سے پختہ عزم اور منصوبہ بندی کرنا۔",
+        "en": "Tainting worship with worldly/selfish motives, or forming a firm, deliberate resolve in the heart to commit sin or harm.",
+        "ar": "إرادة غير وجه الله بالعمل الصالح، أو العزم الجازم المقصود على فعل المعصية والضرر.",
+        "hi": "इबादत में अल्लाह के अलावा किसी और उद्देश्य को रखना, या किसी गुनाह व नुक़सान का पक्का इरादा बना लेना।"
+      },
+      "explanation": {
+        "ur": "قرآن (98:5) میں دین کو اللہ کے لیے خالص کرنے کا حکم ہے اور (2:264) میں بری نیت (احسان جتانے اور دکھاوے) سے صدقہ ضائع ہونے کی خبر ہے۔ صحیح بخاری (1) میں اعلان ہے کہ اعمال کا دارومدار نیتوں پر ہے۔ نہایت اہم فقہی و روحانی فرق: (1) غیر اختیاری وسوسے اور گزرنے والے خیالات پر کوئی گناہ نہیں؛ (2) نفس کی خواہش آنا اور اللہ کے خوف سے رک جانا نیکی کا باعث ہے؛ (3) گناہ پر پختہ عزم کر کے اس کے اسباب اختیار کرنا گناہِ قلب ہے۔",
+        "en": "The Quran (98:5) commands pure devotion to Allah and warns (2:264) that corrupt motives invalidate charity, while Bukhari (1) establishes that deeds are judged by intentions. Vital three-level distinction: (1) involuntary passing thoughts carry ZERO sin; (2) feeling temptation yet resisting for Allah's sake earns REWARD; (3) willfully settling on sin and taking steps toward it is sinful corrupt resolve.",
+        "ar": "قال تعالى: وما أمروا إلا ليعبدوا الله مخلصين له الدين (98:5)، وفي البخاري (1): إنما الأعمال بالنيات. والفرق دقيق: فالخواطر غير المقصودة لا إثم فيها، وهمّ المعصية إذا تركه لله يُكتب حسنة، أما العزم الجازم والسعي في الإثم فمؤاخَذ عليه.",
+        "hi": "क़ुरआन (98:5) और बुख़ारी (1) के अनुसार कर्मों का दारोमदार नीयत पर है। महत्वपूर्ण अंतर: अनैच्छिक विचार गुनाह नहीं हैं; इच्छा आकर अल्लाह के डर से रुकना नेकी है; गुनाह का पक्का इरादा और प्रयास गुनाह है।"
+      },
+      "examples": {
+        "ur": ["کسی کی مدد یا صدقہ محض دنیاوی غرض، احسان جتانے یا لوگوں کو دکھانے کے لیے کرنا۔", "قرض لیتے وقت ہی واپس نہ کرنے کی نیت رکھنا۔", "کسی کو نقصان پہنچانے یا حرام کام کرنے کا پختہ ارادہ اور منصوبہ بنانا۔"],
+        "en": ["Giving charity purely to boast, manipulate, or gain worldly favors.", "Borrowing money with the hidden intention of never paying it back.", "Deliberately plotting harm or taking steps toward a sin even if thwarted."],
+        "ar": ["الصدقة بقصد المنّ أو المصلحة الدنيوية فقط.", "أخذ الدين بنية عدم سداده.", "التخطيط والعزم على الإضرار بالناس أو فعل المحرم."],
+        "hi": ["दिखावे या स्वार्थ के लिए दान देना।", "लौटाने की नीयत के बिना क़र्ज़ लेना।", "किसी को नुक़सान पहुँचाने की जानबूझकर योजना बनाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ نیت عمل کی روح ہے؛ نیت خراب ہو تو بڑی سے بڑی عبادت ضائع ہو جاتی ہے اور حرام عزم دل کو فاسد کر دیتا ہے۔",
+        "en": "Because intention is the soul of every act; corrupt intention voids worship and deliberate sinful resolve corrupts the heart.",
+        "ar": "لأن النية روح العمل؛ ففسادها يُحبط الطاعة والعزم على السوء يُفسد القلب.",
+        "hi": "क्योंकि नीयत कर्म की आत्मा है; इसके बिगड़ने से नेकी व्यर्थ हो जाती है और दिल भ्रष्ट होता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (98:5، 2:264) اور صحیح بخاری (1)؛ اس کی شدت نیت کے موضوع پر منحصر ہے—عبادت میں ریاکاری یا بڑے گناہ پر پختہ عزم کبیرہ، جبکہ ہلکے معاملات میں صغیرہ درجے میں آتا ہے۔",
+        "en": "Grounded in Quran (98:5, 2:264) and Bukhari (1); severity depends on the nature of the corrupt intent (ranging from minor lapses to major sins like Riya or resolved intent to defraud/harm).",
+        "ar": "ثابت بالقرآن (98:5) والبخاري (1)، وتتفاوت شدته بحسب نوع القصد الفاسد بين الكبيرة والصغيرة.",
+        "hi": "क़ुरआन (98:5) और बुख़ारी (1) के आधार पर इसकी गंभीरता ग़लत इरादे के स्तर पर निर्भर करती है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 98, "startAyah": 5, "endAyah": 5, "contextNote": { "ur": "انہیں یہی حکم دیا گیا کہ اللہ کی عبادت دین کو اسی کے لیے خالص کر کے کریں۔", "en": "They were commanded only to worship Allah, sincere to Him in religion.", "ar": "وما أمروا إلا ليعبدوا الله مخلصين له الدين.", "hi": "उन्हें यही आदेश दिया गया कि केवल अल्लाह के लिए धर्म को शुद्ध करके उसकी इबादत करें।" } },
+        { "surahNumber": 2, "startAyah": 264, "endAyah": 264, "contextNote": { "ur": "احسان جتا کر اور دکھاوے سے اپنے صدقات برباد نہ کرو۔", "en": "Do not invalidate your charities with reminders or injury or showing off.", "ar": "لا تبطلوا صدقاتكم بالمن والأذى كالذي ينفق ماله رئاء الناس.", "hi": "एहसान जताकर और दिखावे से अपने सदक़े बर्बाद न करो।" } }
+      ],
+      "hadithIds": ["bukhari_1"],
+      "worldlyConsequences": {
+        "ur": "اعمال کی برکت ختم ہونا اور دل میں بے سکونی و دوغلا پن۔",
+        "en": "Robs actions of blessing and fosters inner hypocrisy and restlessness.",
+        "ar": "ذهاب البركة والشعور بالازدواجية وعدم الرضا.",
+        "hi": "कर्मों की बरकत समाप्त होना और मन में बेचैनी व दोहरापन।"
+      },
+      "afterlifeWarnings": {
+        "ur": "خراب نیت والے اعمال قیامت کے دن بے وزن اور ضائع ہو جاتے ہیں (2:264، بخاری 1)۔",
+        "en": "Actions driven by corrupt intentions lose all reward on the Day of Judgment (2:264, Bukhari 1).",
+        "ar": "حبوط ثواب الأعمال الفاسدة النية يوم القيامة.",
+        "hi": "ख़राब नीयत वाले कर्म क़यामत के दिन निष्फल हो जाते हैं।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "تعلقات مصلحت اور دھوکے پر مبنی ہو جاتے ہیں اور مخلصانہ خدمت کا جذبہ ختم ہوتا ہے۔",
+        "en": "Turns relationships transactional and erodes genuine selfless service.",
+        "ar": "يحوّل العلاقات إلى مصالح نفعية ويُضعف الإخلاص الاجتماعي.",
+        "hi": "रिश्ते स्वार्थ पर आधारित हो जाते हैं और निस्वार्थ सेवा की भावना समाप्त होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["ہر اہم کام سے پہلے خود سے پوچھیں: میں یہ کس کی رضا کے لیے کر رہا ہوں؟", "وسوسوں سے پریشان نہ ہوں بلکہ انہیں جھٹک کر اللہ کی طرف متوجہ رہیں۔", "اخلاص کی دعا کثرت سے مانگیں۔"],
+        "en": ["Pause before important actions and ask: 'Whose pleasure am I seeking?'", "Do not panic over involuntary thoughts—dismiss them and keep focused on Allah.", "Supplicate constantly for sincerity of heart."],
+        "ar": ["سؤال النفس قبل العمل: لمن أعمل هذا؟", "عدم الالتفات للخواطر العابرة.", "الدعاء الدائم بالإخلاص."],
+        "hi": ["हर बड़े काम से पहले स्वयं से पूछें कि यह किसकी प्रसन्नता के लिए है।", "अनैच्छिक विचारों से न घबराएँ बल्कि उन्हें हटाकर अल्लाह की ओर ध्यान दें।", "इख़लास की दुआ करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["بری نیت اور برے ارادے پر اللہ سے استغفار کریں۔", "گناہ کا ارادہ فوراً ترک کر کے نیکی کی سچی نیت قائم کریں۔"],
+        "en": ["Seek Allah's forgiveness for corrupt motives or harmful intentions.", "Abandon the sinful plan immediately and replace it with sincere intention."],
+        "ar": ["الاستغفار وتصحيح النية فوراً.", "العدول عن العزم السيئ إلى نية صالحة."],
+        "hi": ["बुरे इरादे से तुरंत तौबा करें और सच्ची नीयत अपनाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر بری نیت ابھی عمل تک نہ پہنچی ہو تو توبہ و اصلاحِ نیت کافی ہے؛ اگر عمل سے کسی کو نقصان پہنچایا ہو تو تلافی لازم ہے۔",
+        "en": "If not yet acted upon, repentance and purifying intention suffice; if someone was harmed, make restitution.",
+        "ar": "إن لم يقع ضرر على الغير كفت التوبة وتصحيح القصد، وإلا لزم جبر الضرر.",
+        "hi": "यदि किसी को नुक़सान न हुआ हो तो तौबा और नीयत सुधार पर्याप्त है; नुक़सान होने पर भरपाई आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "محدثین نے واضح کیا ہے کہ محض دل میں گناہ کا خیال آ جانا (حدیثِ نفس) معاف ہے جب تک انسان اس پر عمل یا کلام نہ کرے یا پختہ ارادہ کر کے اسباب نہ اپنائے۔",
+        "en": "Hadith scholars emphasize Allah's immense mercy: passing thoughts (Hadith al-Nafs) are completely forgiven as long as one does not speak or act upon them.",
+        "ar": "أجمع العلماء على العفو عن حديث النفس والخواطر العابرة ما لم يتكلم بها أو يعمل أو يعزم مع أسباب الفعل.",
+        "hi": "विद्वानों के अनुसार मन में आने वाले अनैच्छिक विचार पूरी तरह माफ़ हैं जब तक उन पर अमल या बोल न किया जाए।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 98:5", "url": "https://quran.com/98/5" },
+        { "title": "Quran 2:264", "url": "https://quran.com/2/264" },
+        { "title": "Sahih al-Bukhari 1", "url": "https://sunnah.com/bukhari:1" }
+      ],
+      "relatedSinIds": ["showing_off_riya", "seeking_worldly_gain_via_worship", "willful_debt_default"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "ingratitude_kufran_niamah",
+      "arabicName": "كفران النعمة",
+      "urduName": "اللہ کی نعمتوں اور احسانات کی ناشکری کرنا",
+      "englishName": "Ingratitude for Allah's Blessings & Kindness",
+      "hindiName": "अल्लाह की नेमतों और एहसानों की नाशुक्री करना",
+      "categoryId": "heart_sins",
+      "subcategoryId": "greed_attachment",
+      "subcategoryLabel": { "ur": "حرص، بخل اور دنیوی غفلت", "en": "Greed, Miserliness & Worldly Attachment", "ar": "الحرص والبخل والتعلق بالدنيا", "hi": "लालच, कंजूसी और सांसारिक मोह" },
+      "definition": {
+        "ur": "اللہ تعالیٰ کی بے شمار نعمتوں کا شکر ادا نہ کرنا، انہیں گناہ میں استعمال کرنا یا احسان کرنے والوں کے احسان کا انکار کرنا۔",
+        "en": "Failing to appreciate Allah's blessings, misusing them in disobedience, or denying the kindness shown by people (such as a spouse or parents).",
+        "ar": "جحود نعم الله وعدم شكرها أو صرفها في المعاصي، وإنكار معروف المحسنين.",
+        "hi": "अल्लाह की नेमतों का शुक्र न करना, उनका गुनाह में दुरुपयोग करना या उपकार करने वालों के एहसान को नकारना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (ابراہیم 14:7) میں واضح اصول ہے کہ شکر کرنے پر اللہ نعمت بڑھاتا ہے اور ناشکری پر اس کا عذاب سخت ہے، اور (16:83) میں نعمت پہچان کر انکار کرنے والوں کی مذمت ہے۔ صحیحین (بخاری 29، مسلم 907) میں احسان فراموشی (خصوصاً شریکِ حیات کے طویل احسانات کا انکار) پر سخت تنبیہ آئی ہے۔",
+        "en": "The Quran (14:7) declares: 'If you are grateful, I will surely increase you; but if you are ungrateful, indeed My punishment is severe,' and (16:83) censures recognizing Allah's favors yet denying them. Bukhari (29) and Muslim (907) strongly warn against denying a lifetime of kindness (Kufran al-Ashir).",
+        "ar": "قال تعالى: لئن شكرتم لأزيدنكم ولئن كفرتم إن عذابي لشديد (14:7)، وحذّر الصحيحان (البخاري 29، مسلم 907) من كفران العشير وجحود الإحسان.",
+        "hi": "क़ुरआन (14:7, 16:83) में शुक्र पर नेमत बढ़ने और नाशुक्री पर कठोर अज़ाब की चेतावनी है, और बुख़ारी (29) व मुस्लिम (907) में एहसान-फ़रामोशी से रोका गया है।"
+      },
+      "examples": {
+        "ur": ["صحت، رزق اور امن کے باوجود ہر وقت شکوہ و شکایت کرتے رہنا۔", "اللہ کی عطا کردہ دولت، آنکھ یا زبان کو اللہ کی نافرمانی میں استعمال کرنا۔", "کسی ایک معمولی ناگواری پر والدین یا شریکِ حیات کے برسوں کے احسانات کا انکار کر دینا۔"],
+        "en": ["Constantly complaining despite enjoying health, food, and safety.", "Using God-given wealth, sight, or speech in disobedience to Him.", "Erasing years of kindness from a spouse or parent over a single disagreement."],
+        "ar": ["التذمر الدائم رغم كثرة النعم.", "استخدام المال والصحة في معصية المنعم.", "إنكار إحسان الزوج أو الوالدين عند أول خلاف."],
+        "hi": ["स्वास्थ्य और संसाधन होते हुए भी हर समय शिकायत करते रहना।", "अल्लाह की दी हुई नेमतों को गुनाह में इस्तेमाल करना।", "एक छोटी अनबन पर माता-पिता या जीवनसाथी के वर्षों के एहसान भुला देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ ناشکری اللہ کے احسان کی ناقدری ہے، نعمتوں کے زوال کا سبب بنتی ہے اور رشتوں میں تلخی پیدا کرتی ہے۔",
+        "en": "Because ingratitude disrespects the Giver of all blessings, invites the removal of favors, and damages human bonds.",
+        "ar": "لأنه جحود لفضل المنعم وسبب لزوال النعم وتنافر القلوب.",
+        "hi": "क्योंकि यह अल्लाह के एहसान की नाक़द्री है, नेमतों के छिनने का कारण है और रिश्तों में कड़वाहट लाती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (14:7، 16:83) میں سخت عذاب کی وعید اور صحیح بخاری (29) و مسلم (907) کی تنبیہ کی بنا پر مستقل کفرانِ نعمت و احسان فراموشی سنگین و کبیرہ گناہ ہے۔",
+        "en": "Based on the severe Quranic warning (14:7, 16:83) and Bukhari (29) / Muslim (907); habitual ingratitude toward Allah and denying kindness are grave sins.",
+        "ar": "ثابت وعيده الشديد في القرآن (14:7) والصحيحين (البخاري 29، مسلم 907).",
+        "hi": "क़ुरआन (14:7) और बुख़ारी (29) व मुस्लिम (907) की कड़ी चेतावनी के अनुसार यह गंभीर गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 14, "startAyah": 7, "endAyah": 7, "contextNote": { "ur": "اگر تم شکر کرو گے تو میں ضرور زیادہ دوں گا اور اگر ناشکری کرو گے تو میرا عذاب سخت ہے۔", "en": "If you are grateful, I will surely increase you; but if you deny, indeed My punishment is severe.", "ar": "لئن شكرتم لأزيدنكم ولئن كفرتم إن عذابي لشديد.", "hi": "यदि तुम शुक्र करोगे तो मैं और बढ़ाऊँगा, और यदि नाशुक्री करोगे तो मेरा अज़ाब कठोर है।" } },
+        { "surahNumber": 16, "startAyah": 83, "endAyah": 83, "contextNote": { "ur": "وہ اللہ کی نعمت کو پہچانتے ہیں پھر اس کا انکار کرتے ہیں۔", "en": "They recognize the favor of Allah; then they deny it.", "ar": "يعرفون نعمة الله ثم ينكرونها.", "hi": "वे अल्लाह की नेमत को पहचानते हैं फिर उसका इनकार करते हैं।" } }
+      ],
+      "hadithIds": ["bukhari_29", "muslim_907"],
+      "worldlyConsequences": {
+        "ur": "نعمتوں سے برکت کا اٹھ جانا، دائمی بے سکونی اور رشتوں میں سرد مہری۔",
+        "en": "Loss of contentment and blessings, along with coldness in family relationships.",
+        "ar": "زوال بركة النعم وضيق الصدر وجفاء العلاقات.",
+        "hi": "नेमतों की बरकत समाप्त होना, असंतोष और रिश्तों में दूरी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرآن (14:7) میں شدید عذاب اور بخاری (29) میں احسان فراموشی پر جہنم کی وعید ہے۔",
+        "en": "Severe warning of punishment in Quran (14:7) and Bukhari (29) for persistent ingratitude.",
+        "ar": "الوعيد الشديد بالعذاب في القرآن (14:7) والحديث (البخاري 29).",
+        "hi": "क़ुरआन (14:7) और बुख़ारी (29) में लगातार नाशुक्री पर कठोर अज़ाब की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "ازدواجی اور خاندانی سکون تباہ ہوتا ہے اور معاشرے میں بے صبری و شکوہ عام ہو جاتا ہے۔",
+        "en": "Destroys marital harmony and fosters a culture of entitlement and chronic complaining.",
+        "ar": "يُفسد المودة الزوجية والأسرية وينشر ثقافة التذمر.",
+        "hi": "वैवाहिक व पारिवारिक सुख नष्ट होता है और समाज में शिकायत की प्रवृत्ति बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["روزانہ صبح و شام اللہ کی نعمتوں پر 'الحمد للہ' کہنے کی عادت ڈالیں۔", "لوگوں (خصوصاً والدین اور شریکِ حیات) کی چھوٹی سے چھوٹی بھلائی پر بھی شکریہ ادا کریں۔", "ہر نعمت کو اللہ کی اطاعت اور جائز کاموں میں استعمال کریں۔"],
+        "en": ["Express 'Alhamdulillah' daily while naming specific blessings.", "Thank your spouse, parents, and helpers openly for every kindness.", "Use your health, wealth, and abilities in ways pleasing to Allah."],
+        "ar": ["الإكثار من الحمد والشكر يومياً.", "شكر الناس لا سيما الوالدين والزوجين.", "صرف النعم في طاعة الله."],
+        "hi": ["प्रतिदिन अल्लाह की नेमतों के लिए 'अल्हम्दुलिल्लाह' कहें।", "माता-पिता, जीवनसाथी और सहयोगियों का दिल से धन्यवाद करें।", "नेमतों का उपयोग नेक कामों में करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["ناشکری اور شکوے کی عادت پر اللہ سے توبہ کریں۔", "جن محسنوں کے احسان کا انکار کیا ہو ان سے معذرت کر کے شکرگزاری کا اظہار کریں۔"],
+        "en": ["Repent to Allah for ingratitude and chronic complaining.", "Apologize to anyone whose kindness you dismissed and acknowledge their goodness."],
+        "ar": ["التوبة والاستغفار من جحود النعمة.", "الاعتذار لمن أنكرت معروفه والاعتراف بفضله."],
+        "hi": ["नाशुक्री से तौबा करें और जिनके एहसान को नकारा हो उनसे माफ़ी माँगकर कृतज्ञता व्यक्त करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اللہ سے توبہ، نعمت کا عملی شکر (اطاعت و صدقہ)، اور جس انسان کا احسان جھٹلایا ہو اس سے معذرت و قدردانی۔",
+        "en": "Repent to Allah, show practical gratitude through obedience and charity, and appreciate those whose kindness you denied.",
+        "ar": "التوبة والشكر العملي والاعتراف بفضل من أحسن إليك.",
+        "hi": "तौबा, नेक अमल के ज़रिए व्यावहारिक शुक्र और उपकार करने वालों का सम्मान करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "بخاری (29) میں 'کفرانِ عشیر' سے مراد کفرِ اکبر نہیں بلکہ احسان فراموشی (کفرانِ نعمت) ہے، اور یہ مردوں اور عورتوں دونوں کے لیے یکساں اخلاقی تنبیہ ہے کہ شریکِ حیات کے احسان کا انکار نہ کریں۔",
+        "en": "Scholars clarify that 'Kufran al-Ashir' in Bukhari (29) means ingratitude—not disbelief in Allah—and serves as a moral reminder for both spouses never to erase each other's kindness.",
+        "ar": "المراد بالكفران هنا كفران النعمة لا الكفر المخرج من الملة، والتحذير يشمل كل من يجحد معروف صاحبه.",
+        "hi": "विद्वान स्पष्ट करते हैं कि बुख़ारी (29) में 'कुफ़्रान' से तात्पर्य एहसान-फ़रामोशी है, धर्म से बाहर होना नहीं; यह पति-पत्नी दोनों के लिए शिक्षा है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 14:7", "url": "https://quran.com/14/7" },
+        { "title": "Quran 16:83", "url": "https://quran.com/16/83" },
+        { "title": "Sahih al-Bukhari 29", "url": "https://sunnah.com/bukhari:29" },
+        { "title": "Sahih Muslim 907", "url": "https://sunnah.com/muslim:907" }
+      ],
+      "relatedSinIds": ["miserliness_bukhl", "excessive_love_of_dunya", "violating_husbands_rights"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "miserliness_bukhl",
+      "arabicName": "الشحّ والبخل",
+      "urduName": "بخل اور کنجوسی (واجب حقوق روکنا)",
+      "englishName": "Miserliness & Stinginess (Bukhl & Shuhh)",
+      "hindiName": "कंजूसी और बख़ीली (वाजिब ख़र्च रोकना)",
+      "categoryId": "heart_sins",
+      "subcategoryId": "greed_attachment",
+      "subcategoryLabel": { "ur": "حرص، بخل اور دنیوی غفلت", "en": "Greed, Miserliness & Worldly Attachment", "ar": "الحرص والبخل والتعلق بالدنيا", "hi": "लालच, कंजूसी और सांसारिक मोह" },
+      "definition": {
+        "ur": "استطاعت ہونے کے باوجود وہ مالی حقوق (زکوٰۃ، اہلِ خانہ کا نان نفقہ، واجب قرض) روک رکھنا جو شریعت نے لازم کیے ہیں، اور دوسروں کے مال کی حرص رکھنا (شُح)۔",
+        "en": "Withholding obligatory financial duties—such as Zakat, family maintenance, or debts—despite having means, or harboring intense covetous stinginess (Shuhh).",
+        "ar": "منع الحقوق المالية الواجبة مع القدرة عليها كالزكاة والنفقة، والحرص الشديد على ما في أيدي الناس.",
+        "hi": "सामर्थ्य होने के बावजूद ज़कात, परिवार के भरण-पोषण या क़र्ज़ जैसे वाजिब ख़र्च रोकना और अत्यधिक लोभ रखना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (3:180، 4:37) میں بخل کرنے والوں اور دوسروں کو بخل کا مشورہ دینے والوں کے لیے سخت وعید ہے کہ بخیلی کا مال قیامت کے دن ان کے گلے کا طوق بنا دیا جائے گا۔ صحیح مسلم (2578) میں فرمایا گیا کہ شح (شدید بخل و حرص) سے بچو، اسی نے پچھلی امتوں کو ہلاک کیا یہاں تک کہ انہوں نے ناحق خون بہایا اور حرام کو حلال کر لیا۔",
+        "en": "The Quran (3:180, 4:37) warns that whatever misers hoard will encircle their necks on Judgment Day, and condemns those who withhold and urge others to be stingy. Sahih Muslim (2578) warns: 'Beware of Shuhh (covetous stinginess), for it destroyed those before you, leading them to shed blood and violate what was sacred.'",
+        "ar": "توعّد القرآن البخلاء بأن يُطوّقوا ما بخلوا به يوم القيامة (3:180)، وحذّر مسلم (2578): اتقوا الشح فإن الشح أهلك من كان قبلكم.",
+        "hi": "क़ुरआन (3:180, 4:37) में कंजूसों के लिए कठोर चेतावनी है और सहीह मुस्लिम (2578) में लोभ व कंजूसी को पिछली क़ौमों की बर्बादी का कारण बताया गया है।"
+      },
+      "examples": {
+        "ur": ["وسعت ہونے کے باوجود بیوی بچوں اور محتاج والدین کا واجب نفقہ تنگ کرنا۔", "زکوٰۃ کی ادائیگی میں حیلے بہانے کرنا یا کم ادا کرنا۔", "سخت ضرورت مند رشتہ دار یا پڑوسی کی معمولی مدد سے بھی ہاتھ روک لینا۔"],
+        "en": ["Depriving one's spouse, children, or needy parents of reasonable maintenance despite having wealth.", "Evading or underpaying obligatory Zakat.", "Refusing even basic help to a distressed relative or neighbor out of greed."],
+        "ar": ["التقتير على الزوجة والأولاد والوالدين المحتاجين مع السعة.", "التهرب من الزكاة الواجبة.", "منع المعونة اليسيرة عن القريب أو الجار المضطر."],
+        "hi": ["समर्थ होने पर भी पत्नी, बच्चों या ज़रूरतमंद माता-पिता के ख़र्च में तंगी करना।", "ज़कात देने से बचना।", "संकट में पड़े रिश्तेदार या पड़ोसी की मदद न करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ بخل اللہ پر توکل کی کمی، دوسروں کے واجب حقوق کی تلفی اور معاشرے میں غربت و نفرت پھیلانے کا سبب ہے۔",
+        "en": "Because stinginess reflects weak trust in Allah's provision, violates obligatory rights, and deepens poverty and resentment.",
+        "ar": "لأنه ضعف في التوكل على الله وتضييع للحقوق الواجبة وإضعاف للتكافل.",
+        "hi": "क्योंकि कंजूसी अल्लाह पर भरोसे की कमी है, वाजिब हक़ रोकती है और समाज में निर्धनता बढ़ाती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (3:180، 4:37) اور صحیح مسلم (2578)؛ واجب حقوق (زکوٰۃ، نفقہ، قرض) میں بخل بالاتفاق کبیرہ گناہ ہے، جبکہ نفلی صدقات میں بخل مذموم و ناپسندیدہ ہے۔",
+        "en": "Based on Quran (3:180, 4:37) and Sahih Muslim (2578). Withholding obligatory financial dues (Zakat, maintenance, debts) is a major sin, whereas stinginess in voluntary charity is blameworthy.",
+        "ar": "منع الواجبات المالية (كالزكاة والنفقة) كبيرة بالإجماع (3:180، مسلم 2578)، أما البخل بالمستحب فمذموم.",
+        "hi": "क़ुरआन (3:180, 4:37) और मुस्लिम (2578) के अनुसार वाजिब वित्तीय अधिकार रोकना बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 3, "startAyah": 180, "endAyah": 180, "contextNote": { "ur": "جنہیں اللہ نے اپنے فضل سے دیا اور وہ بخل کریں، عنقریب ان کا مال قیامت کے دن ان کے گلے کا طوق بنے گا۔", "en": "What they withheld in stinginess will be hung around their necks on the Day of Resurrection.", "ar": "سيطوقون ما بخلوا به يوم القيامة.", "hi": "जिस धन में उन्होंने कंजूसी की, क़यामत के दिन वही उनके गले का तौक़ बनाया जाएगा।" } },
+        { "surahNumber": 4, "startAyah": 37, "endAyah": 37, "contextNote": { "ur": "جو خود بخل کرتے ہیں اور دوسروں کو بھی بخل کا حکم دیتے ہیں۔", "en": "Those who are stingy and enjoin upon people stinginess.", "ar": "الذين يبخلون ويأمرون الناس بالبخل.", "hi": "जो ख़ुद कंजूसी करते हैं और दूसरों को भी कंजूसी की सीख देते हैं।" } }
+      ],
+      "hadithIds": ["muslim_2578"],
+      "worldlyConsequences": {
+        "ur": "خاندان میں تلخی، مال سے برکت کا خاتمہ اور دل کی تنگی۔",
+        "en": "Breeds resentment in the family, removes blessing from wealth, and narrows the heart.",
+        "ar": "نفور الأهل ومحْق البركة وضيق الصدر.",
+        "hi": "परिवार में तनाव, धन से बरकत का उठना और मन की संकीर्णता।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بخیلی سے روکا گیا مال قیامت کے دن عذاب کا طوق بنے گا (3:180)۔",
+        "en": "Hoarded wealth withheld from obligatory dues becomes a source of torment on the Day of Judgment (3:180).",
+        "ar": "التطويق بالمال يوم القيامة والهلاك بسبب الشح.",
+        "hi": "रोका गया धन क़यामत के दिन अज़ाब का कारण बनेगा (3:180)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشی گردش رک جاتی ہے، محتاجوں کے حقوق مارے جاتے ہیں اور معاشرتی ہمدردی ختم ہوتی ہے۔",
+        "en": "Stagnates economic circulation, hurts the poor, and weakens social solidarity.",
+        "ar": "يعطّل التكافل الاجتماعي ويزيد معاناة الفقراء.",
+        "hi": "सामाजिक सहयोग कमज़ोर होता है और ज़रूरतमंदों की कठिनाइयाँ बढ़ती हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["اللہ کے اس وعدے پر یقین رکھیں کہ صدقے سے مال کم نہیں ہوتا۔", "زکوٰۃ اور خاندان کا نفقہ خوش دلی سے وقت پر ادا کریں۔", "روزانہ یا ہفتہ وار تھوڑا بہت صدقہ نکالنے کی عادت بنائیں۔"],
+        "en": ["Trust Allah's promise that charity never decreases wealth.", "Pay Zakat and family expenses generously and cheerfully.", "Make small, consistent charitable giving a regular habit."],
+        "ar": ["اليقين بأن الصدقة لا تنقص المال.", "أداء الزكاة والنفقة بطيب نفس.", "التعود على الصدقة الدورية ولو بالقليل."],
+        "hi": ["भरोसा रखें कि सदक़े से माल कम नहीं होता।", "ज़कात और परिवार का ख़र्च ख़ुशी से समय पर अदा करें।", "नियमित थोड़ा-बहुत दान देने की आदत डालें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["بخل اور کنجوسی پر اللہ سے توبہ کریں۔", "گزشتہ روکے ہوئے واجب حقوق (زکوٰۃ، قرض، واجب نفقہ) فوراً ادا کریں۔"],
+        "en": ["Repent sincerely to Allah for stinginess.", "Immediately pay all overdue obligatory dues such as Zakat, debts, and family maintenance."],
+        "ar": ["التوبة النصوح من الشح.", "أداء الحقوق المالية الواجبة المتأخرة فوراً."],
+        "hi": ["कंजूसी से तौबा करें और बकाया ज़कात, क़र्ज़ व पारिवारिक ख़र्च तुरंत अदा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "زکوٰۃ، واجب نفقہ یا قرض کی مکمل ادائیگی اور اہلِ خانہ سے حسنِ سلوک توبہ کا لازمی تقاضا ہے۔",
+        "en": "Full settlement of overdue Zakat, maintenance, or debts is required alongside repentance.",
+        "ar": "أداء الزكاة المتأخرة والنفقة الواجبة وسداد الديون شرط لتمام التوبة.",
+        "hi": "बकाया ज़कात, भरण-पोषण और क़र्ज़ की पूरी अदायगी तौबा के साथ आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "میانہ روی اور جائز بچت بخل نہیں ہے؛ اسلام نہ اسراف پسند کرتا ہے اور نہ بخل بلکہ اعتدال (الفرقان 25:67) سکھاتا ہے۔",
+        "en": "Prudent budgeting and lawful saving are NOT miserliness; Islam praises moderation between extravagance and stinginess (25:67).",
+        "ar": "الاقتصاد والادخار المشروع ليس بخلاً، بل الإسلام يأمر بالقوام والاعتدال بين الإسراف والتقتير.",
+        "hi": "समझदारी से बचत करना कंजूसी नहीं है; इस्लाम फ़िज़ूलख़र्ची और कंजूसी के बीच संतुलन सिखाता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 3:180", "url": "https://quran.com/3/180" },
+        { "title": "Quran 4:37", "url": "https://quran.com/4/37" },
+        { "title": "Sahih Muslim 2578", "url": "https://sunnah.com/muslim:2578" }
+      ],
+      "relatedSinIds": ["refusing_zakat", "excessive_love_of_dunya", "violating_wifes_rights"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "version": 1,
+  "section": "business_academy",
+  "batchId": "business_batch_1",
+  "chapters": [
+    {
+      "lessonId": "lesson_l1_m1",
+      "section": "business_academy",
+      "title": {
+        "ur": "حلال کاروبار کی بنیادیں، کاروباری منصوبہ بندی (Business Planning) اور لین اسٹارٹ اپ منہج",
+        "en": "Foundations of Ethical Business, SBA Business Planning & ILO SIYB Entrepreneurship"
+      },
+      "subtitle": {
+        "ur": "قرآن و سنت، U.S. SBA Business Guide، OpenStax Entrepreneurship اور ILO SIYB کی مستند روشنی میں مکمل تعلیمی باب",
+        "en": "Synthesizing Islamic commercial ethics with U.S. SBA planning guides, OpenStax Entrepreneurship, and ILO SIYB frameworks"
+      },
+      "readingTimeMinutes": 11,
+      "urduWordCount": 1177,
+      "researchMethodologyNote": {
+        "ur": "یہ تحقیقی باب U.S. Small Business Administration (SBA)، OpenStax Entrepreneurship & Management، ILO SIYB، World Bank SME Finance، اور مستند قرآنی و نبوی نصوص پر مبنی ہے۔",
+        "en": "Researched directly from SBA Business Guide, OpenStax Entrepreneurship & Principles of Management, ILO SIYB, World Bank SME Finance, and verified Islamic texts."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "تعارف: کاروبار محض پیسہ کمانا نہیں بلکہ مسئلہ حل کرنا اور امانت ہے",
+            "en": "Introduction: Business as Problem-Solving & Moral Stewardship"
+          },
+          "body": {
+            "ur": "عالمی بینک (World Bank SME Finance) کے شواہد کے مطابق دنیا بھر میں چھوٹے اور درمیانے کاروبار (SMEs) تقریباً 90 فیصد کاروباری اداروں اور 50 فیصد سے زائد روزگار کا ذریعہ ہیں۔ اسلامی معاشی تصور میں حلال تجارت اور محنت کو محض دنیوی مشغلہ نہیں بلکہ عبادت اور سماجی خدمت کا درجہ دیا گیا ہے؛ سورۃ الجمعہ (62:10) میں نماز کے بعد زمین میں پھیل کر اللہ کا فضل (حلال رزق) تلاش کرنے کی ترغیب دی گئی، اور صحیح بخاری (2072) میں اپنے ہاتھ کی کمائی کو بہترین غذا قرار دیا گیا۔ تاہم محض نیک نیت کافی نہیں—جدید معاشی اداروں جیسے U.S. Small Business Administration (SBA) اور انٹرنیشنل لیبر آرگنائزیشن (ILO) کے «Start and Improve Your Business (SIYB)» پروگرام کے مطابق کامیاب کاروبار کے لیے ایک واضح «ویلیو پروپوزیشن» (صارف کی کس حقیقی ضرورت کو آپ بہتر طریقے سے حل کر رہے ہیں)، ٹھوس منصوبہ بندی اور مالیاتی نظم و ضبط ناگزیر ہے۔",
+            "en": "According to World Bank SME Finance data, small and medium enterprises represent roughly 90% of all businesses and over 50% of employment worldwide. In Islamic ethics, lawful commerce is an honored form of stewardship (Surah Al-Jumu'ah 62:10; Sahih al-Bukhari 2072). Yet good intentions alone cannot sustain a venture: frameworks like the U.S. SBA Business Guide and the ILO 'Start and Improve Your Business' (SIYB) program demonstrate that sustainable ventures rest on solving a verified customer problem, disciplined business planning, and structured financial controls."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "ILO SIYB کے تین مراحل: خیال کی تخلیق (GYB)، آغاز (SYB) اور ترقی (IYB)",
+            "en": "The ILO SIYB Three-Stage Enterprise Roadmap (GYB, SYB, IYB)"
+          },
+          "body": {
+            "ur": "انٹرنیشنل لیبر آرگنائزیشن (ILO) نے ترقی پذیر ممالک کے نئے اور چھوٹے کاروباری افراد کے لیے جو عالمی سطح پر آزمودہ تربیتی ڈھانچہ «SIYB» تیار کیا ہے، وہ ہر کاروباری سفر کو تین واضح مراحل میں تقسیم کرتا ہے:",
+            "en": "The International Labour Organization's globally validated SIYB curriculum structures small-business development into three practical phases:"
+          },
+          "bullets": {
+            "ur": [
+              "مرحلہ 1 — کاروباری خیال کی تخلیق (Generate Your Business Idea — GYB): اندھا دھند دوسروں کی نقل کرنے کے بجائے اپنے ہنر، مقامی وسائل اور محلے یا شہر کی غیر پوری شدہ ضروریات کا جائزہ لے کر 3 تا 5 قابلِ عمل خیالات کی فہرست بنانا اور ان میں سے ایک موزوں ترین خیال کا انتخاب کرنا۔",
+              "مرحلہ 2 — کاروبار کا آغاز (Start Your Business — SYB): منتخب خیال کو عملی بزنس پلان میں ڈھالنا، گاہکوں کی طلب کی جانچ کرنا، ابتدائی سرمایہ (Startup Costs) اور ورکنگ کیپیٹل کا حساب لگانا، قانونی رجسٹریشن مکمل کرنا، اور پہلے 12 ماہ کی فروخت و نقدی (Cash Flow) کا اندازہ لگانا۔",
+              "مرحلہ 3 — کاروبار کی بہتری (Improve Your Business — IYB): کاروبار شروع ہونے کے بعد باقاعدہ حساب کتاب (Record Keeping)، اسٹاک کنٹرول، لاگت کی نگرانی (Costing)، مارکیٹنگ اور ملازمین کی تربیت کے ذریعے کاروبار کو مستحکم اور منافع بخش بنانا۔"
+            ],
+            "en": [
+              "Stage 1 — GYB (Generate Your Business Idea): Identify unmet local demand aligned with your skills and resources rather than copying saturated competitors.",
+              "Stage 2 — SYB (Start Your Business): Translate the idea into a structured feasibility and business plan covering startup costs, working capital, legal compliance, and 12-month cash flow.",
+              "Stage 3 — IYB (Improve Your Business): Strengthen ongoing operations through bookkeeping, costing, inventory control, marketing, and people management."
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "بزنس پلان کی دو مستند اقسام (SBA Business Guide & OpenStax)",
+            "en": "Two Proven Business Plan Formats (SBA & OpenStax Entrepreneurship)"
+          },
+          "body": {
+            "ur": "SBA Business Guide اور OpenStax Entrepreneurship (باب 11.4) کے مطابق نیا کاروباری فرد اپنے مقصد کے لحاظ سے بزنس پلان کی دو اقسام میں سے ایک منتخب کرتا ہے:\n1. لین اسٹارٹ اپ پلان (Lean Startup Plan): یہ ایک صفحے پر مشتمل تیز رفتار اور جامع نقشہ ہوتا ہے جو صرف بنیادی عناصر پر مرکوز رہتا ہے: کلیدی شراکت دار (Key Partnerships)، کلیدی سرگرمیاں (Key Activities)، منفرد قدر (Value Proposition)، صارف کے طبقات (Customer Segments)، ذرائعِ ترسیل (Channels)، لاگت کا ڈھانچہ (Cost Structure) اور آمدنی کے ذرائع (Revenue Streams)۔ یہ چھوٹے کاروبار، دکان، فری لانسنگ یا ای کامرس کو تیزی سے ٹیسٹ کرنے کے لیے بہترین ہے۔\n2. روایتی تفصیلی بزنس پلان (Traditional Business Plan): یہ ایک مکمل دستاویز ہوتی ہے جو شراکت داروں، اسلامی بینکوں یا سرمایہ کاروں کے سامنے پیش کی جاتی ہے۔ اس میں ایگزیکٹو سمری، کمپنی کا تعارف، مارکیٹ کا تجزیہ، انتظامی ڈھانچہ، مصنوعات/خدمات کی تفصیل، مارکیٹنگ پلان اور 3 سالہ مالیاتی تخمینے (آمدنی، کیش فلو، بریک ایون) شامل ہوتے ہیں۔",
+            "en": "Both the SBA Business Guide and OpenStax Entrepreneurship (Section 11.4) highlight two primary formats:\n1. Lean Startup Plan: A concise one-page strategic blueprint summarizing key partnerships, activities, value proposition, target customer segments, channels, cost structure, and revenue streams—ideal for rapid validation of small businesses.\n2. Traditional Business Plan: A comprehensive multi-section document required for partners, Islamic banks, or investors, detailing executive summary, company description, market analysis, organization, product line, marketing strategy, and financial projections (income statement, cash-flow forecast, break-even)."
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "ابتدائی لاگت (Startup Costs) کا عملی حساب — فرضی تعلیمی مثال",
+            "en": "Calculating Startup Costs — Worked Hypothetical Teaching Example"
+          },
+          "body": {
+            "ur": "SBA کے رہنما اصول کے مطابق اکثر نئے کاروبار پہلے سال اس لیے بند ہو جاتے ہیں کہ مالک صرف دکان کی سجاوٹ یا مشینری کی قیمت گنتا ہے اور پہلے 3 تا 6 ماہ کے کرایہ، بجلی، تنخواہ اور خام مال (Working Capital) کے لیے الگ رقم محفوظ نہیں رکھتا۔ ذیل میں ایک **فرضی تعلیمی مثال** (ایک چھوٹا گھریلو/محلہ بیکری یا ٹیلرنگ یونٹ، پاکستان کے تناظر میں محض سکھانے کے لیے فرضی اعداد) سے واضح کیا جا رہا ہے کہ صحیح تخمینہ کیسے لگایا جاتا ہے:",
+            "en": "Per SBA startup-cost guidance, new ventures frequently fail when founders budget only for equipment and ignore 3–6 months of operating working capital. Below is an explicitly **hypothetical teaching example** illustrating a disciplined startup budget:"
+          },
+          "highlightBox": {
+            "ur": "فرضی تعلیمی مثال — چھوٹا اسٹارٹ اپ بجٹ شیٹ (تمام اعداد محض تعلیمی مثال ہیں):\n• یک وقتی اخراجات (One-Time Fixed Setup):\n  - آلات/مشینری: PKR 180,000\n  - دکان کا ایڈوانس/سیکیورٹی و بنیادی سیٹ اپ: PKR 100,000\n  - رجسٹریشن، سائن بورڈ اور ابتدائی پیکیجنگ: PKR 30,000\n  - کل یک وقتی لاگت = PKR 310,000\n• ماہانہ جاری اخراجات (Monthly Operating Costs):\n  - کرایہ و یوٹیلیٹیز (بجلی/گیس/انٹرنیٹ): PKR 45,000\n  - معاون ملازم کی تنخواہ: PKR 35,000\n  - خام مال / ابتدائی اسٹاک: PKR 60,000\n  - کل ماہانہ لاگت = PKR 140,000\n• حفاظتی ریزرو (3 ماہ کا ورکنگ کیپیٹل): 3 × 140,000 = PKR 420,000\n• کل محفوظ ابتدائی سرمایہ = 310,000 + 420,000 = PKR 730,000\nنتیجہ: اگر کسی کے پاس کل PKR 350,000 ہوں تو اسے پوری رقم دکان کے سیٹ اپ میں جھونکنے کے بجائے چھوٹے پیمانے (مثلاً گھر سے یا کم کرایہ والے ماڈل) سے آغاز کرنا چاہیے تاکہ ورکنگ کیپیٹل محفوظ رہے۔",
+            "en": "Hypothetical Teaching Example — Disciplined Startup Cost Worksheet (Illustrative Figures Only):\n• One-Time Setup Costs: Equipment (180,000) + Security/Fixtures (100,000) + Registration/Packaging (30,000) = PKR 310,000\n• Monthly Operating Costs: Rent/Utilities (45,000) + Staff Wage (35,000) + Materials/Stock (60,000) = PKR 140,000/month\n• 3-Month Working Capital Runway: 3 × 140,000 = PKR 420,000\n• Safe Total Launch Capital = PKR 730,000\nKey Lesson: Never spend 90% of capital on décor/equipment leaving zero runway for initial slow months."
+          }
+        },
+        {
+          "number": 5,
+          "heading": {
+            "ur": "شرعی اسکریننگ، عام غلطیاں اور کاروبار شروع کرنے سے پہلے کی چیک لسٹ",
+            "en": "Shariah Screening, Common Pitfalls & Pre-Launch Action Checklist"
+          },
+          "body": {
+            "ur": "کاروبار کی عمارت کھڑی کرنے سے پہلے چار نکات پر حلال و حرام کی جانچ (Shariah Screening) کر لینا لازم ہے: (1) مصنوعات یا خدمت خود حلال و نفع بخش ہو (شراب، جوا، فحاشی یا نقصان دہ اشیاء نہ ہوں)؛ (2) سرمایہ کاری کا ذریعہ سود (ربا) سے پاک ہو (ذاتی بچت، قرضِ حسنہ یا مضاربہ/مشارکہ)؛ (3) تمام معاہدے تحریری اور واضح ہوں (البقرہ 2:282) تاکہ غرر (ابہام) نہ رہے؛ اور (4) ذاتی گھر کا خرچ اور کاروباری کھاتہ پہلے دن سے الگ رکھا جائے۔",
+            "en": "Before launching, complete a four-point ethical and Shariah check: (1) lawful, beneficial product/service, (2) riba-free financing (personal savings, Qard Hasan, or Mudarabah/Musharakah), (3) clear written agreements eliminating ambiguity/gharar (Surah Al-Baqarah 2:282), and (4) strict separation between personal household cash and business cash from Day 1."
+          },
+          "bullets": {
+            "ur": [
+              "عام غلطی 1: گاہکوں سے پوچھے بغیر بھاری مقدار میں سامان خرید کر پھنس جانا — اصلاح: پہلے چھوٹے پائلٹ بیچ (MVP) سے حقیقی ادائیگی کرنے والے گاہکوں پر آزمائش کریں۔",
+              "عام غلطی 2: ذاتی جیب اور دکان کے گلے کو ایک کر دینا — اصلاح: الگ رجسٹر یا بینک اکاؤنٹ رکھیں اور مالک خود اپنی مقررہ معقول تنخواہ لے۔",
+              "عام غلطی 3: کاروبار کے پہلے ماہ ہی قرض پر انحصار کرنا — اصلاح: سودی قرض سے بچیں اور پہلے کیش فلو مستحکم کریں۔"
+            ],
+            "en": [
+              "Mistake 1: Buying heavy inventory before validating demand — Fix: Launch a small minimum viable batch to real paying customers first.",
+              "Mistake 2: Mixing personal wallet with shop cash — Fix: Maintain separate books and pay yourself a fixed modest owner salary.",
+              "Mistake 3: Taking interest-bearing debt at launch — Fix: Start lean within lawful capital and stabilize positive cash flow first."
+            ]
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "لین اسٹارٹ اپ بزنس پلان (Lean Plan) اور روایتی بزنس پلان (Traditional Plan) میں کب کون سا بہتر ہوتا ہے؟",
+            "en": "When is a Lean Startup Plan preferable versus a Traditional Business Plan?"
+          },
+          "modelAnswer": {
+            "ur": "جب آپ ایک چھوٹا کاروبار تیزی سے آزمانا اور شروع کرنا چاہتے ہوں تو ایک صفحے کا لین پلان بہتر ہوتا ہے۔ جب آپ کو شراکت داروں، اسلامی بینکوں یا رسمی سرمایہ کاروں کے سامنے تفصیلی مالیاتی و قانونی فزیبلٹی پیش کرنی ہو تو روایتی تفصیلی بزنس پلان ضروری ہوتا ہے۔",
+            "en": "A one-page Lean Plan is ideal for rapidly testing and launching a small venture with minimal complexity, whereas a comprehensive Traditional Business Plan is needed when seeking formal investors, partners, or Islamic bank financing."
+          }
+        },
+        {
+          "question": {
+            "ur": "ابتدائی لاگت (Startup Costs) گنتے وقت کم از کم 3 ماہ کا ورکنگ کیپیٹل الگ رکھنا کیوں ضروری ہے؟",
+            "en": "Why must founders reserve at least 3 months of working capital when estimating startup costs?"
+          },
+          "modelAnswer": {
+            "ur": "کیونکہ نئے کاروبار کو گاہک بنانے اور منافع کے نقطے (Break-Even) تک پہنچنے میں چند ماہ لگتے ہیں؛ اگر کرایہ، بجلی، تنخواہ اور نئے اسٹاک کے لیے ورکنگ کیپیٹل موجود نہ ہو تو اچھا کاروبار بھی نقدی ختم ہونے کی وجہ سے بند ہو جاتا ہے۔",
+            "en": "New ventures typically take several months to build steady customer revenue and reach break-even. Without reserved working capital for rent, utilities, wages, and stock replenishment, even a strong business collapses from a cash crunch."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Write Your Business Plan — Lean vs. Traditional Formats",
+          "publisher": "U.S. Small Business Administration (SBA)",
+          "url": "https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan",
+          "sourceType": "official_guide",
+          "note": "Official guide to structuring lean and traditional business plans"
+        },
+        {
+          "title": "Calculate Your Startup Costs — Expenses & Working Capital",
+          "publisher": "U.S. Small Business Administration (SBA)",
+          "url": "https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs",
+          "sourceType": "official_guide",
+          "note": "Framework for separating one-time setup and ongoing operating costs"
+        },
+        {
+          "title": "Start and Improve Your Business (SIYB) Programme",
+          "publisher": "International Labour Organization (ILO)",
+          "url": "https://www.ilo.org/empent/areas/start-and-improve-your-business/lang--en/index.htm",
+          "sourceType": "international_org",
+          "note": "GYB, SYB, and IYB enterprise development methodology"
+        },
+        {
+          "title": "Small and Medium Enterprises (SME) Finance Overview",
+          "publisher": "World Bank",
+          "url": "https://www.worldbank.org/en/topic/smefinance",
+          "sourceType": "international_org",
+          "note": "Global SME economic role (~90% of businesses, >50% of employment)"
+        },
+        {
+          "title": "OpenStax Entrepreneurship — Business Planning & Feasibility",
+          "publisher": "OpenStax (Rice University)",
+          "url": "https://openstax.org/books/entrepreneurship/pages/1-introduction",
+          "sourceType": "textbook",
+          "note": "Peer-reviewed open-access entrepreneurship textbook"
+        },
+        {
+          "title": "Sahih al-Bukhari 2072 — Excellence of Lawful Earnings by One's Own Hands",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:2072",
+          "sourceType": "hadith",
+          "note": "Primary Prophetic text honoring productive work and trade"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_l1_m4",
+      "section": "business_academy",
+      "title": {
+        "ur": "مارکیٹ ریسرچ، ہدفِ صارف (STP)، قیمت کا تعین (Pricing) اور دیانت دارانہ مارکیٹنگ",
+        "en": "Market Research, Segmentation (STP), Pricing Strategy & Ethical Marketing"
+      },
+      "subtitle": {
+        "ur": "OpenStax Principles of Marketing، SBA Competitive Analysis اور اسلامی اصولِ صدق و امانت کا عملی امتزاج",
+        "en": "Integrating OpenStax Principles of Marketing and SBA Competitive Analysis with Islamic honesty and defect disclosure"
+      },
+      "readingTimeMinutes": 11,
+      "urduWordCount": 785,
+      "researchMethodologyNote": {
+        "ur": "یہ باب OpenStax Principles of Marketing، OpenStax Business Ethics، U.S. SBA Market Research Guide اور صحیح بخاری (2079) و صحیح مسلم (102) کے تجارتی اصولوں پر مرتب ہے۔",
+        "en": "Researched from OpenStax Principles of Marketing & Business Ethics, SBA Market Research Guide, Sahih al-Bukhari (2079), and Sahih Muslim (102)."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "مارکیٹ ریسرچ اور حریف کا تجزیہ (SBA Framework)",
+            "en": "Market Research & Competitive Analysis (SBA Guide)"
+          },
+          "body": {
+            "ur": "SBA Market Research Guide کے مطابق مارکیٹ ریسرچ دو چیزوں—صارفین کے رویے اور مقامی معاشی رجحانات—کو ملا کر آپ کے کاروباری فیصلے کا خطرہ کم کرتی ہے۔ کوئی بھی پروڈکٹ متعارف کرانے سے پہلے دو قسم کا ڈیٹا جمع کیا جاتا ہے: (1) پرائمری ریسرچ (Primary Research) یعنی خود 20 تا 30 ممکنہ گاہکوں سے مختصر سوالات کرنا، دکانداروں سے بات کرنا اور حقیقی شکایات نوٹ کرنا؛ اور (2) سیکنڈری ریسرچ (Secondary Research) یعنی سرکاری اعداد و شمار، SMEDA رپورٹس اور آن لائن ریویوز کا مطالعہ۔ اسی کے ساتھ «حریف کا تجزیہ» (Competitive Analysis) کیا جاتا ہے: آپ کے علاقے میں 3 سے 5 موجودہ دکاندار یا برانڈز کیا بیچ رہے ہیں، ان کی قیمت کیا ہے، ان کی مضبوطی کیا ہے، اور گاہک ان سے کس بات پر ناخوش ہیں؟ یہی خلا (Gap) آپ کا حقیقی «مسابقتی فائدہ» (Competitive Advantage) بنتا ہے۔",
+            "en": "Per the SBA Market Research Guide, market research combines consumer behavior and economic trends to reduce business risk. It pairs Primary Research (directly interviewing 20–30 prospective buyers and inspecting local complaints) with Secondary Research (official sector reports, public statistics, and reviews). Competitive Analysis evaluates 3–5 local competitors on product quality, pricing, delivery speed, and customer pain points to uncover your sustainable Competitive Advantage."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "مارکیٹ سیگمنٹیشن اور مارکیٹنگ مکس (OpenStax Principles of Marketing)",
+            "en": "Market Segmentation (STP) & The 4Ps Marketing Mix (OpenStax)"
+          },
+          "body": {
+            "ur": "OpenStax Principles of Marketing کے مطابق «ہر شخص میرا گاہک ہے» کہنا سب سے بڑی مارکیٹنگ غلطی ہے۔ کامیاب کاروبار پہلے مارکیٹ کو چار بنیادوں پر حصوں (Segments) میں بانٹتے ہیں: (1) جغرافیائی (شہر، علاقہ، موسم)، (2) آبادیاتی (عمر، آمدنی، پیشہ، خاندان کا حجم)، (3) نفسیاتی/طرزِ زندگی (معیار پسند، بچت پسند، صحت مند غذا کے خواہشمند)، اور (4) رویے/ضرورت پر مبنی (تعددِ خرید، استعمال کا موقع)۔ پھر سب سے موزوں طبقے (Target Market) کا انتخاب کر کے 4Ps ترتیب دیے جاتے ہیں: Product (پائیدار معیاری شے)، Price (منصفانہ و منافع بخش قیمت)، Place (دکان، ہوم ڈیلیوری یا آن لائن چینل)، اور Promotion (سچا اور مؤثر تعارف)۔",
+            "en": "OpenStax Principles of Marketing emphasizes that 'everyone is my customer' leads to wasted marketing budgets. Effective businesses segment markets across four dimensions—Geographic, Demographic, Psychographic, and Behavioral—select a focused Target Segment, and align the 4Ps: Product (real quality), Price (fair profitable value), Place (accessible physical/online channels), and Promotion (truthful persuasion)."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "قیمت کا تعین (Pricing Strategies) اور مارجن کا حساب — فرضی مثال",
+            "en": "Pricing Frameworks & Margin Math — Worked Hypothetical Example"
+          },
+          "body": {
+            "ur": "OpenStax Principles of Marketing (باب 12) میں قیمت مقرر کرنے کے تین بنیادی طریقے بیان کیے گئے ہیں: (1) لاگت جمع منافع (Cost-Plus Pricing)، (2) مسابقتی قیمت (Competitive Pricing)، اور (3) قدر پر مبنی قیمت (Value-Based Pricing)۔ نیز نئی مصنوعات کے لیے «پینٹریشن پرائسنگ» (شروع میں کم منافع پر زیادہ گاہک بنانا) اور «اسکمنگ پرائسنگ» (منفرد جدید شے پر شروع میں بلند قیمت رکھنا) کی حکمتِ عملیاں استعمال ہوتی ہیں۔ چھوٹے کاروباری اکثر «مارک اپ» (Markup) اور «مارجن» (Gross Margin) میں فرق نہ کر کے نقصان اٹھا بیٹھتے ہیں:",
+            "en": "OpenStax Principles of Marketing (Chapter 12) details Cost-Plus, Competitive, and Value-Based pricing, alongside penetration vs. skimming strategies for new products. Many small traders confuse Markup with Gross Margin, mispricing discounts:"
+          },
+          "highlightBox": {
+            "ur": "فرضی تعلیمی مثال — مارجن بمقابلہ مارک اپ اور ڈسکاؤنٹ کا اثر (محض سکھانے کے لیے):\nفرض کریں ایک کپڑے کے سوٹ کی کل خرید و پیکیجنگ لاگت = PKR 2,000 ہے، اور آپ اسے PKR 2,500 میں فروخت کرتے ہیں:\n• مجموعی نفع (Gross Profit) = 2,500 − 2,000 = PKR 500\n• مارک اپ (لاگت پر فیصد) = (500 ÷ 2,000) × 100 = 25%\n• گراس مارجن (فروخت پر فیصد) = (500 ÷ 2,500) × 100 = 20%\nاحتیاط: اگر آپ نے سوچا کہ «میرا نفع 25% ہے، چلو سیل میں 20% ڈسکاؤنٹ دے دیتا ہوں» تو 2,500 پر 20% ڈسکاؤنٹ = PKR 500 کم ہو کر قیمت PKR 2,000 رہ جائے گی—یعنی آپ کا گراس منافع صفر اور دکان کا کرایہ جیب سے جائے گا!",
+            "en": "Hypothetical Teaching Example — Markup vs. Gross Margin:\nSuppose a garment costs PKR 2,000 (landed) and sells for PKR 2,500:\n• Gross Profit = PKR 500\n• Markup (on Cost) = 500 / 2,000 = 25%\n• Gross Margin (on Selling Price) = 500 / 2,500 = 20%\nTrap to Avoid: Offering a 20% discount off PKR 2,500 drops the price to PKR 2,000—wiping out 100% of gross profit before rent or salaries!"
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "اسلامی تجارتی اخلاقیات: عیب کی وضاحت، جھوٹی تعریف اور دھوکے کی حرمت",
+            "en": "Islamic Marketing Ethics: Full Defect Disclosure & Zero Deception"
+          },
+          "body": {
+            "ur": "جدید Business Ethics (OpenStax Business Ethics) اور اسلامی تجارتی اخلاقیات اس نکتے پر متفق ہیں کہ طویل مدتی برانڈ کی سب سے بڑی پونجی «اعتماد» (Trust) ہے۔ صحیح بخاری (2079) میں رسول اللہ ﷺ نے ارشاد فرمایا: «خریدنے اور بیچنے والے اگر سچ بولیں اور (مال کا حال/عیب) واضح کر دیں تو ان کے سودے میں برکت ڈال دی جاتی ہے، اور اگر چھپائیں اور جھوٹ بولیں تو ان کے سودے کی برکت مٹا دی جاتی ہے»۔ اور صحیح مسلم (102) میں جب آپ ﷺ نے غلے کی ڈھیری کے اندر نمی پائی تو فرمایا: «مَنْ غَشَّ فَلَيْسَ مِنِّي» (جس نے دھوکہ دیا وہ مجھ سے نہیں)۔ چنانچہ آن لائن اشتہارات میں جعلی ریویوز خریدنا، جعلی «آخری 2 پیس باقی» کی گھڑی لگانا، یا تصویر کچھ دکھا کر معیار کمتر بھیجنا شرعاً حرام اور کاروباری خودکشی ہے۔",
+            "en": "Both OpenStax Business Ethics and Islamic commercial jurisprudence affirm that trust is the bedrock of enduring commerce. In Sahih al-Bukhari (2079), the Prophet ﷺ taught that when buyer and seller speak truthfully and disclose defects openly, their transaction is blessed; when they conceal and lie, its blessing is erased. In Sahih Muslim (102), after discovering damp grain hidden beneath dry grain, he declared: 'Whoever deceives is not of me.' Fake online reviews, fabricated scarcity timers, and misleading product photos are both unlawful and commercially self-destructive."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "اگر کسی چیز کی لاگت 1,000 روپے اور فروخت کی قیمت 1,250 روپے ہو تو مارک اپ اور گراس مارجن کتنا ہوگا؟",
+            "en": "If an item costs 1,000 and sells for 1,250, what are the markup percentage and the gross margin percentage?"
+          },
+          "modelAnswer": {
+            "ur": "مجموعی نفع 250 روپے ہے۔ مارک اپ (لاگت پر) = 250 ÷ 1,000 = 25%؛ اور گراس مارجن (قیمتِ فروخت پر) = 250 ÷ 1,250 = 20%۔",
+            "en": "Gross profit is 250. Markup = 250 / 1,000 = 25%; Gross Margin = 250 / 1,250 = 20%."
+          }
+        },
+        {
+          "question": {
+            "ur": "صحیح بخاری (2079) کے مطابق خرید و فروخت میں برکت کس شرط سے مشروط ہے؟",
+            "en": "According to Sahih al-Bukhari (2079), what condition brings blessing (barakah) to a sale?"
+          },
+          "modelAnswer": {
+            "ur": "دونوں فریقوں کا سچ بولنا اور شے کے تمام اوصاف و عیوب کو دیانت داری سے واضح کر دینا۔",
+            "en": "Both buyer and seller speaking truthfully and transparently disclosing all qualities and defects of the item."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Market Research and Competitive Analysis",
+          "publisher": "U.S. Small Business Administration (SBA)",
+          "url": "https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis",
+          "sourceType": "official_guide",
+          "note": "Primary/secondary market research and competitor assessment steps"
+        },
+        {
+          "title": "OpenStax Principles of Marketing — Segmentation & Pricing",
+          "publisher": "OpenStax (Rice University)",
+          "url": "https://openstax.org/books/principles-marketing/pages/1-unit-introduction",
+          "sourceType": "textbook",
+          "note": "STP segmentation, marketing mix (4Ps), and pricing strategies"
+        },
+        {
+          "title": "OpenStax Business Ethics — Consumer Trust & Fair Marketing",
+          "publisher": "OpenStax (Rice University)",
+          "url": "https://openstax.org/books/business-ethics/pages/1-introduction",
+          "sourceType": "textbook",
+          "note": "Ethical obligations in advertising, pricing, and product transparency"
+        },
+        {
+          "title": "Sahih al-Bukhari 2079 — Truthfulness & Disclosure Bring Blessing",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:2079",
+          "sourceType": "hadith",
+          "note": "Narrated by Hakim ibn Hizam (RA)"
+        },
+        {
+          "title": "Sahih Muslim 102 — Prohibition of Commercial Fraud (Ghish)",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/muslim:102",
+          "sourceType": "hadith",
+          "note": "Narrated by Abu Hurairah (RA)"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_l2_m9",
+      "section": "business_academy",
+      "title": {
+        "ur": "سود (ربا) کی حرمت، انواع اور اسٹیٹ بینک آف پاکستان (SBP) کے مستند اسلامی مالیاتی عقود",
+        "en": "Prohibition of Riba vs. Asset-Backed Islamic Financing Under SBP Shariah Standards"
+      },
+      "subtitle": {
+        "ur": "سورۃ البقرہ 2:275-279، صحیح مسلم 1598 اور اسٹیٹ بینک کے مرابحہ، مشارکہ، مضاربہ و اجارہ اصولوں کا تحقیقی مطالعہ",
+        "en": "Examining Quran 2:275–279, Sahih Muslim 1598, and State Bank of Pakistan (SBP) Essentials of Islamic Modes of Financing"
+      },
+      "readingTimeMinutes": 11,
+      "urduWordCount": 947,
+      "researchMethodologyNote": {
+        "ur": "یہ تحقیقی باب سورۃ البقرہ (2:275-279)، صحیح مسلم (1598) اور State Bank of Pakistan (SBP) کے Islamic Banking Department کے Essentials of Islamic Modes of Financing پر مبنی ہے۔",
+        "en": "Grounded in Surah Al-Baqarah (2:275–279), Sahih Muslim (1598), and the State Bank of Pakistan's Islamic Banking Department (IBD) regulatory guidelines."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "تجارت (بیع) اور سود (ربا) کے درمیان بنیادی معاشی و شرعی فرق",
+            "en": "The Structural & Legal Distinction Between Trade (Bay') and Usury (Riba)"
+          },
+          "body": {
+            "ur": "سورۃ البقرہ (2:275) میں اللہ تعالیٰ نے اس اعتراض کا حتمی جواب دیا کہ تجارت اور سود ایک جیسے ہیں: «وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا» (اللہ نے تجارت کو حلال اور سود کو حرام کیا ہے)۔ بہت سے طلبہ سوال کرتے ہیں کہ اگر ایک تاجر ادھار سامان پر نفع لیتا ہے اور بینک قرض پر سود لیتا ہے تو دونوں میں حقیقی فرق کیا ہے؟ اس کا سائنسی و فقہی جواب تین بنیادوں پر قائم ہے:\n1. حقیقی اثاثے اور ملکیت کا تبادلہ: تجارت میں پیسہ خود بکنے والی شے نہیں بلکہ ایک حقیقی مال یا خدمت کی ملکیت خریدار کو منتقل ہوتی ہے؛ جبکہ سودی قرض میں پیسے کے بدلے محض وقت گزرنے پر زائد پیسہ وصول کیا جاتا ہے، بغیر کسی حقیقی پیداواری اثاثے کے۔\n2. خطرے کی شرکت (Risk Bearing — الضمان): تجارت میں فروخت کنندہ مال خرید کر پہلے اپنے قبضے اور رسک (ضمان) میں لاتا ہے (اگر مال فروخت سے پہلے تباہ ہو جائے تو نقصان بیچنے والے کا ہوتا ہے)۔ سودی قرض خواہ کوئی تجارتی خطرہ مول لیے بغیر یقینی اضافے کا مطالبہ کرتا ہے۔\n3. تاخیر پر جرمانہ: ادھار تجارت (مرابحہ) میں ایک بار قیمت طے ہو جائے تو ادائیگی میں تاخیر پر قیمت بڑھائی نہیں جا سکتی، جبکہ سودی قرض میں تاخیر کے ساتھ سود مرکب (Compound Interest) ہو کر قرض دار کو تباہ کر دیتا ہے۔",
+            "en": "Surah Al-Baqarah (2:275) draws an absolute boundary: 'Allah has permitted trade and has forbidden riba.' Three concrete economic realities separate lawful trade from riba:\n1. Real Asset Exchange: Trade transfers ownership of a tangible asset or lawful service; interest charges money for money solely over time.\n2. Risk & Liability (Daman): A merchant first owns and bears risk over goods before selling them, whereas an interest lender demands guaranteed return without sharing asset or business risk.\n3. Fixed Price Ceiling: Once a deferred-sale price is agreed in Murabaha, it can NEVER increase due to late payment; interest compounds endlessly upon default."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "ربا کی دو اقسام اور صحیح مسلم (1598) کی جامع وعید",
+            "en": "Types of Riba & Scope of the Prohibition (Sahih Muslim 1598)"
+          },
+          "body": {
+            "ur": "فقہاءِ اسلام نے نصوص کی روشنی میں ربا کی دو بنیادی صورتیں بیان کی ہیں:\n• ربا النسیئہ / ربا القرض (قرض پر مشروط اضافہ): کسی بھی قرض میں وقت کی مہلت کے بدلے اصل رقم سے زیادہ لینا یا دینا (جیسے روایتی بینک کا سودی قرض، کریڈٹ کارڈ کا سودی جرمانہ، یا نجی سود خوری)۔\n• ربا الفضل (ہم جنس ربوی اشیاء کے تبادلے میں کمی بیشی): چھ مخصوص اشیاء (سونا، چاندی، گندم، جو، کھجور، نمک—اور جدید کرنسی) کا اپنی ہی جنس کے ساتھ تبادلہ کرتے وقت کمی بیشی یا ادھار کرنا (صحیح مسلم 1587)۔\nصحیح مسلم (1598) میں حضرت جابرؓ روایت کرتے ہیں کہ رسول اللہ ﷺ نے سود کھانے والے، سود کھلانے والے، اس کے لکھنے والے اور اس کے دو گواہوں سب پر لعنت فرمائی اور فرمایا کہ وہ سب گناہ میں برابر ہیں۔",
+            "en": "Classical jurisprudence identifies two categories: (1) Riba al-Nasi'ah / Riba al-Qard—any stipulated excess over principal in a loan in exchange for time (conventional bank interest, credit card interest, loan sharking); and (2) Riba al-Fadl—unequal or deferred exchange of identical ribawi commodities or currencies (Sahih Muslim 1587). In Sahih Muslim (1598), the Prophet ﷺ warned that the taker, payer, recorder, and witnesses of riba share in the prohibition."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "اسٹیٹ بینک آف پاکستان (SBP) کے مستند اسلامی مالیاتی عقود (Essentials of Islamic Modes)",
+            "en": "Asset-Backed Islamic Financing Modes Under SBP Shariah Standards"
+          },
+          "body": {
+            "ur": "اسٹیٹ بینک آف پاکستان (SBP) کے اسلامک بینکنگ ڈیپارٹمنٹ اور شریعہ بورڈ نے تمام اسلامی بینکوں کے لیے باقاعدہ «Essentials of Islamic Modes of Financing» اور ماڈل ایگریمنٹس جاری کر رکھے ہیں تاکہ کاروباری افراد اور SMEs سود کے بغیر حقیقی اثاثوں پر مبنی فنانسنگ حاصل کر سکیں:",
+            "en": "The State Bank of Pakistan (SBP) Shariah Board publishes binding 'Essentials of Islamic Modes of Financing' and standardized agreements enabling businesses and SMEs to finance operations through real asset-backed contracts:"
+          },
+          "highlightBox": {
+            "ur": "SBP کے چار کلیدی اسلامی کاروباری عقود ایک نظر میں:\n1. مرابحہ (Murabaha — لاگت + معلوم نفع پر بیع): بینک پہلے خود سپلائر سے خام مال یا مشینری خرید کر حقیقی یا حکمی قبضے (Ownership & Risk) میں لیتا ہے، پھر شفاف لاگت اور متفقہ نفع بتا کر کاروبار کو ادھار بیچتا ہے۔ (نقد رقم ہرگز نہیں دی جاتی!)\n2. مشارکہ و متناقصہ مشارکہ (Musharakah & Diminishing Musharakah): دونوں فریق سرمایہ ملاتے ہیں؛ نفع باہمی طے شدہ تناسب سے اور نقصان لازماً سرمائے کے تناسب سے برداشت ہوتا ہے۔ متناقصہ مشارکہ میں گاہک بینک کے حصے بتدریج خرید کر مکمل مالک بن جاتا ہے (مکان، گاڑی یا فیکٹری کے لیے)۔\n3. مضاربہ (Mudarabah): ایک فریق سرمایہ (ربُّ المال) اور دوسرا مہارت و محنت (مضارب) لگاتا ہے؛ منافع طے شدہ فیصد سے تقسیم ہوتا ہے، اور غیر غفلت کے مالی نقصان کی ذمہ داری سرمایہ کار پر جبکہ محنت کا نقصان مضارب پر ہوتا ہے۔\n4. اجارہ (Ijarah): بینک مشینری یا گاڑی خرید کر مالک رہتے ہوئے کاروبار کو متعین کرایے پر دیتا ہے؛ ملکیت سے جڑے بڑے اخراجات اور تکافل مالک (بینک) کے ذمے ہوتے ہیں۔",
+            "en": "Four Core SBP-Regulated Islamic Modes:\n1. Murabaha: The bank genuinely purchases and assumes risk over the requested raw materials/machinery from the vendor, then sells them to the business at disclosed cost plus agreed fixed markup (never a cash loan).\n2. Musharakah / Diminishing Musharakah: Joint equity partnership where profit ratio is agreed mutually while losses are strictly proportional to capital share.\n3. Mudarabah: Investor (Rab-ul-Maal) supplies capital and manager (Mudarib) supplies skill; profit is shared by agreed ratio, while financial loss (absent negligence) falls on capital.\n4. Ijarah: Operating lease where the bank retains ownership and asset-ownership risks while leasing machinery/vehicles for agreed rent."
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "حقیقی اسلامی عقد بمقابلہ «نام کا مرابحہ» — تاجر کے لیے لازمی احتیاطیں",
+            "en": "Genuine Islamic Contracts vs. Improper Practice — Due Diligence Checklist"
+          },
+          "body": {
+            "ur": "کوئی بھی اسلامی مالیاتی معاہدہ صرف اسی وقت حلال رہتا ہے جب اس کے تمام شرعی مراحل حقیقی ترتیب سے پورے کیے جائیں۔ اگر کوئی شخص پہلے خود سامان خرید چکا ہو اور بعد میں محض کاغذی کارروائی کر کے نقد رقم حاصل کرے تو یہ مرابحہ نہیں بلکہ سودی قرض بن جاتا ہے۔ لہٰذا کسی بھی بینک یا سرمایہ کار سے معاہدے سے قبل ان چار باتوں کی تصدیق کریں: (1) ملکیت و رسک کی حقیقی منتقلی، (2) تاخیر پر جرمانہ بینک کی آمدنی نہ ہو (بلکہ شریعہ بورڈ کی نگرانی میں صدقہ/چیرٹی اکاؤنٹ میں جائے)، (3) معاہدے کی تحریری کاپی کا مطالعہ، اور (4) پیچیدہ معاملے میں مستند مفتی یا شریعہ ایڈوائزر سے مشورہ۔",
+            "en": "An Islamic financing contract remains valid only when its real sequence of ownership and risk is honored—not as a paper disguise for cash lending. Always verify: (1) genuine vendor purchase and risk transfer prior to resale, (2) zero late-payment penalty entering lender income (charity-only deterrence under Shariah governance), (3) full written contract review, and (4) qualified Shariah scholar consultation for complex corporate structures."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "مرابحہ (ادھار بیع) اور سودی قرض میں کم از کم دو بنیادی عملی فرق بیان کریں۔",
+            "en": "State two fundamental practical differences between a valid Murabaha sale and an interest-bearing loan."
+          },
+          "modelAnswer": {
+            "ur": "(1) مرابحہ میں نقد رقم نہیں دی جاتی بلکہ فروخت کنندہ پہلے حقیقی اثاثہ خرید کر اس کی ملکیت و رسک اپنے ذمے لیتا ہے اور پھر معلوم نفع پر بیچتا ہے؛ (2) ایک بار قیمت طے ہونے کے بعد ادائیگی میں تاخیر پر قیمت میں سود کی طرح اضافہ نہیں کیا جا سکتا۔",
+            "en": "(1) Murabaha involves purchasing and assuming ownership/risk over a real asset rather than lending cash; (2) once fixed, the deferred sale price can never compound or increase upon payment delay."
+          }
+        },
+        {
+          "question": {
+            "ur": "مشارکہ (Partnership) میں نفع اور نقصان کی تقسیم کا شرعی اصول کیا ہے؟",
+            "en": "What is the binding Islamic rule for sharing profit versus loss in a Musharakah partnership?"
+          },
+          "modelAnswer": {
+            "ur": "نفع (Profit) باہمی رضامندی سے کسی بھی واضح فیصد تناسب پر طے کیا جا سکتا ہے، لیکن مالی نقصان (Loss) لازماً ہر شریک کے لگائے گئے سرمائے کے عین تناسب سے برداشت کرنا ضروری ہے۔",
+            "en": "Profits may be distributed according to any mutually agreed percentage ratio, whereas financial losses must strictly be borne in exact proportion to each partner's capital contribution."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Baqarah 2:275-279 — Trade Permitted & Riba Strictly Prohibited",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/2/275-279",
+          "sourceType": "quran",
+          "note": "Primary Quranic legislation separating commerce from usury"
+        },
+        {
+          "title": "Sahih Muslim 1598 — Comprehensive Prohibition of Participating in Riba",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/muslim:1598",
+          "sourceType": "hadith",
+          "note": "Narrated by Jabir ibn Abdullah (RA)"
+        },
+        {
+          "title": "Islamic Banking Department — Shariah Standards & Essentials of Modes of Financing",
+          "publisher": "State Bank of Pakistan (SBP)",
+          "url": "https://www.sbp.org.pk/ibd/index.asp",
+          "sourceType": "regulator",
+          "note": "Official SBP Shariah Board guidelines for Murabaha, Musharakah, Mudarabah, Ijarah"
+        },
+        {
+          "title": "SME Finance Department — Prudential Regulations for SME Financing",
+          "publisher": "State Bank of Pakistan (SBP)",
+          "url": "https://www.sbp.org.pk/smefd/index.asp",
+          "sourceType": "regulator",
+          "note": "Official Pakistan SME finance regulatory framework"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_l2_m11",
+      "section": "business_academy",
+      "title": {
+        "ur": "بریک ایون تجزیہ (Break-Even)، کیش فلو، شراکت داری حساب کتاب اور مالیاتی نظم",
+        "en": "Break-Even Analysis (CVP), Cash-Flow Management & Partnership Accounting"
+      },
+      "subtitle": {
+        "ur": "OpenStax Managerial Accounting، SBA Financial Tools اور اسلامی شراکتی اصولوں کے ساتھ عملی حسابی مثالیں",
+        "en": "Practical worked formulas from OpenStax Managerial Accounting and SBA combined with Islamic profit-loss sharing rules"
+      },
+      "readingTimeMinutes": 12,
+      "urduWordCount": 817,
+      "researchMethodologyNote": {
+        "ur": "یہ باب OpenStax Principles of Managerial Accounting (CVP/Break-Even Analysis)، U.S. SBA Financial Guide اور سورۃ البقرہ (2:282) کے تحریری حساب کتاب کے اصولوں پر مرتب ہے۔",
+        "en": "Grounded in OpenStax Principles of Managerial Accounting (CVP/Break-Even), SBA Financial Planning, and Surah Al-Baqarah (2:282) documentation principles."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "فکسڈ لاگت، ویری ایبل لاگت اور بریک ایون پوائنٹ (OpenStax Managerial Accounting)",
+            "en": "Fixed Costs, Variable Costs & Break-Even Analysis (OpenStax CVP)"
+          },
+          "body": {
+            "ur": "OpenStax Principles of Managerial Accounting (Cost-Volume-Profit Analysis) کے مطابق ہر کاروباری فرد کو اپنے تمام اخراجات کو دو صاف حصوں میں تقسیم کرنا چاہیے:\n• مقررہ اخراجات (Fixed Costs): وہ اخراجات جو ماہانہ ہر حال میں ادا کرنے پڑتے ہیں چاہے ایک چیز بھی نہ بکے—جیسے دکان کا کرایہ، مستقل عملے کی تنخواہیں، انٹرنیٹ، سیکیورٹی۔\n• متغیر اخراجات (Variable Costs): وہ اخراجات جو ہر ایک یونٹ کی تیاری یا فروخت کے ساتھ بڑھتے ہیں—جیسے خام مال، پروڈکٹ کی خرید قیمت، پیکیجنگ بیگ، ڈیلیوری چارجز۔\n• کنٹری بیوشن مارجن (Contribution Margin per Unit) = فی یونٹ فروخت قیمت − فی یونٹ ویری ایبل لاگت۔\n• بریک ایون پوائنٹ (Break-Even Units) = کل ماہانہ فکسڈ اخراجات ÷ فی یونٹ کنٹری بیوشن مارجن۔ یہ وہ کم از کم تعداد ہے جس کے بکنے پر کاروبار «نہ نفع، نہ نقصان» کے نقطے پر پہنچتا ہے؛ اس کے بعد بکنے والا ہر یونٹ خالص منافع لاتا ہے!",
+            "en": "OpenStax Principles of Managerial Accounting divides all business expenses into Fixed Costs (rent, salaried staff, utilities paid regardless of sales volume) and Variable Costs (materials, wholesale unit cost, packaging, per-order delivery). Contribution Margin per Unit = Selling Price − Variable Cost per Unit. Break-Even Point (Units) = Total Fixed Costs ÷ Contribution Margin per Unit. Every unit sold above break-even generates net operating profit."
+          },
+          "highlightBox": {
+            "ur": "فرضی تعلیمی مثال — بریک ایون اور منافع کا مکمل حساب (محض تعلیمی مثال):\nفرض کریں آپ ایک چھوٹا جوتوں کا اسٹال یا آن لائن اسٹور چلاتے ہیں:\n• ماہانہ فکسڈ اخراجات (کرایہ + بجلی + عملہ + اشتہار) = PKR 120,000\n• ایک جوڑے کی خرید و پیکیجنگ (Variable Cost) = PKR 1,200\n• ایک جوڑے کی فروخت قیمت (Selling Price) = PKR 2,000\n• فی جوڑا کنٹری بیوشن مارجن = 2,000 − 1,200 = PKR 800\n• بریک ایون (کم از کم جوڑے ماہانہ) = 120,000 ÷ 800 = 150 جوڑے ماہانہ (یعنی اوسطاً 5 جوڑے روزانہ)!\n• اگر آپ ماہانہ 200 جوڑے بیچیں تو: اضافی 50 جوڑے × 800 = PKR 40,000 خالص ماہانہ منافع!\n• لیکن اگر صرف 100 جوڑے بکیں تو: (100 × 800) − 120,000 = −PKR 40,000 (ماہانہ نقصان)۔",
+            "en": "Hypothetical Teaching Example — Break-Even & Profit Math (Illustrative Only):\n• Monthly Fixed Costs = PKR 120,000\n• Variable Cost per Pair = PKR 1,200 | Selling Price = PKR 2,000\n• Contribution Margin = PKR 800/pair\n• Break-Even Volume = 120,000 ÷ 800 = 150 pairs/month (5 pairs/day)\n• At 200 pairs sold → 50 pairs above break-even × 800 = PKR 40,000 Net Profit.\n• At 100 pairs sold → PKR 80,000 contribution − 120,000 fixed = −PKR 40,000 Net Loss."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "نفع (Profit) بمقابلہ نقدی کا بہاؤ (Cash Flow) — کیوں منافع بخش کاروبار بھی بند ہو جاتے ہیں؟",
+            "en": "Profit vs. Cash Flow — Why Profitable Businesses Still Run Out of Cash"
+          },
+          "body": {
+            "ur": "کاروباری تعلیم کا سب سے اہم سبق یہ ہے کہ کاغذی «نفع» (Profit) اور جیب میں موجود «نقد رقم» (Cash Flow) دو الگ چیزیں ہیں۔ فرض کریں (تعلیمی مثال) ایک ہول سیل تاجر نے 500,000 روپے کا مال ادھار پر 600,000 روپے میں بیچ دیا۔ رجسٹر میں 100,000 روپے نفع لکھا جا چکا ہے، لیکن اگر گاہک 90 دن بعد پیسے دیں اور سپلائر و مکان مالک کو 30 دن میں ادائیگی کرنی ہو تو تاجر کا کاروبار «کیش فلو کرائسز» کی وجہ سے بند ہو جائے گا۔ اس کا حل سادہ «کیش فلو لیجر» ہے: ہر ہفتے نوٹ کریں کہ حقیقت میں کتنا کیش اندر آیا (Cash In) اور کتنا باہر گیا (Cash Out)، ادھار (Credit Sales) کی سخت حد مقرر کریں، اور کم از کم 15–20% خالص نفع ہنگامی ریزرو میں محفوظ کریں۔",
+            "en": "Profit on paper does not pay Friday's rent if customer cash hasn't arrived. In our illustrative scenario, selling PKR 500,000 of inventory on 90-day credit for PKR 600,000 records PKR 100,000 profit—yet creates a cash crisis if suppliers and rent are due in 30 days. Protect liquidity by maintaining a weekly Cash-In vs. Cash-Out ledger, capping credit sales, and retaining 15–20% of net profits in a cash reserve."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "شراکت داری (Musharakah) میں سرمایہ، نفع و نقصان اور اخراج (Exit) کا عادلانہ حساب",
+            "en": "Fair Capital Valuation, Profit/Loss Sharing & Exit Accounting in Partnerships"
+          },
+          "body": {
+            "ur": "پاکستان اور مسلم معاشروں میں اکثریتی شراکت داریاں زبانی وعدوں اور ناقص حساب کتاب کی وجہ سے ٹوٹتی ہیں، حالانکہ سورۃ البقرہ (2:282) نے واضح تحریری حساب کتاب اور گواہی کی تعلیم دی ہے۔ ایک مستحکم شرعی شراکت (مشارکہ) میں چار مالیاتی نکات معاہدے کے پہلے دن تحریری طے کیے جائیں:\n1. سرمائے کی قدر (Capital Valuation): اگر ایک شریک نقد رقم اور دوسرا مشینری یا دکان کا مال لگائے تو آغاز کے دن بازاری قیمت (Market Valuation) تحریری طے کر لی جائے۔\n2. نفع بمقابلہ نقصان کا اصول: فعال شریک (جو پورا دن دکان چلاتا ہے) کے لیے باہمی رضامندی سے نفع کا فیصد زیادہ طے کیا جا سکتا ہے (مثلاً 60%/40% حالانکہ سرمایہ 50%/50% ہو)، مگر اگر نقصان ہو تو وہ لازماً سرمائے کے تناسب (50%/50%) سے ہی تقسیم ہوگا۔\n3. ماہانہ حساب کتاب اور آڈٹ: ہر ماہ کی آخری تاریخ کو سیلز، اخراجات، اسٹاک اور بقایاجات کی شیٹ تمام شرکاء کے ساتھ شیئر ہو۔\n4. اخراج کا طریقہ (Exit Clause): اگر کوئی شریک الگ ہونا چاہے تو کم از کم 30–60 دن کا نوٹس، موجودہ اسٹاک و واجبات کی منصفانہ بازاری تقویم (Valuation) اور ادائیگی کا شیڈول پہلے سے طے ہو۔",
+            "en": "Most informal partnerships fracture over undocumented finances—the exact hazard addressed by Surah Al-Baqarah (2:282). Write four clauses on Day 1: (1) verified market valuation of any non-cash capital, (2) agreed profit ratio (which may reward an active managing partner) paired with mandatory capital-proportional loss sharing, (3) transparent monthly closing statements reviewed by all partners, and (4) an explicit exit/buyout valuation procedure."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "اگر ماہانہ فکسڈ اخراجات 90,000 روپے ہوں اور ہر پروڈکٹ پر کنٹری بیوشن مارجن 300 روپے ہو تو بریک ایون پوائنٹ کتنے یونٹس ہوگا؟",
+            "en": "If monthly fixed costs are 90,000 and contribution margin per unit is 300, what is the monthly break-even volume?"
+          },
+          "modelAnswer": {
+            "ur": "بریک ایون یونٹس = فکسڈ اخراجات ÷ کنٹری بیوشن مارجن = 90,000 ÷ 300 = 300 یونٹس ماہانہ۔",
+            "en": "Break-Even Units = 90,000 ÷ 300 = 300 units per month."
+          }
+        },
+        {
+          "question": {
+            "ur": "ایک شریک نے 70% سرمایہ اور دوسرے نے 30% سرمایہ لگایا، اور نفع 50%/50% طے کیا۔ اگر کاروبار کو 100,000 روپے کا خالص نقصان ہو تو ہر شریک کتنا نقصان برداشت کرے گا؟",
+            "en": "Partner A contributes 70% capital and Partner B 30%, agreeing on a 50/50 profit split. If the business incurs a 100,000 net loss, how is it allocated under Islamic Musharakah law?"
+          },
+          "modelAnswer": {
+            "ur": "شرعی اصول کے مطابق نقصان ہمیشہ سرمائے کے تناسب سے ہوتا ہے: پہلا شریک 70,000 روپے (70%) اور دوسرا شریک 30,000 روپے (30%) نقصان برداشت کرے گا۔",
+            "en": "Losses strictly follow capital ratios: Partner A bears 70,000 (70%) and Partner B bears 30,000 (30%)."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Principles of Managerial Accounting — Cost-Volume-Profit & Break-Even Analysis",
+          "publisher": "OpenStax (Rice University)",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters",
+          "sourceType": "textbook",
+          "note": "Authoritative textbook formulas for fixed/variable costs, contribution margin, and break-even"
+        },
+        {
+          "title": "Calculate Your Startup Costs & Break-Even Analysis",
+          "publisher": "U.S. Small Business Administration (SBA)",
+          "url": "https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs",
+          "sourceType": "official_guide",
+          "note": "Practical small-business break-even and cash-flow guidelines"
+        },
+        {
+          "title": "Surah Al-Baqarah 2:282 — Documentation of Financial Agreements & Accounts",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/2/282",
+          "sourceType": "quran",
+          "note": "Longest Quranic verse establishing written financial accountability"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_l4_m16",
+      "section": "business_academy",
+      "title": {
+        "ur": "کاروباری زکوٰۃ (عروضِ تجارت) کا مکمل عملی و حسابی نصاب: اسٹاک، واجب الوصول رقوم اور قرض کی کٹوتی",
+        "en": "Practical Business Zakat Accounting: Trade Inventory, Receivables, Fixed Assets & Liabilities"
+      },
+      "subtitle": {
+        "ur": "قرآن و سنت اور کلاسیکی و معاصر فقہی اصولوں کی روشنی میں کاروباری بیلنس شیٹ پر زکوٰۃ کا قدم بہ قدم حساب",
+        "en": "Step-by-step calculation of annual 2.5% Zakat on business balance sheets with worked hypothetical examples"
+      },
+      "readingTimeMinutes": 11,
+      "urduWordCount": 787,
+      "researchMethodologyNote": {
+        "ur": "یہ نصاب سورۃ البقرہ (2:267)، صحیح بخاری (1395) اور جمہور فقہائے کرام کے متفقہ اصولِ زکوٰۃِ تجارت (2.5% قمری سال پر) کی روشنی میں مرتب ہے؛ جہاں فقہی اختلاف ہے وہاں واضح کیا گیا ہے۔",
+        "en": "Grounded in Surah Al-Baqarah (2:267), Sahih al-Bukhari (1395), and recognized Sunni juristic principles for commercial Zakat (2.5% per lunar year), noting valid scholarly differences."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "کاروباری اثاثوں کی دو اقسام: قابلِ زکوٰۃ بمقابلہ غیر قابلِ زکوٰۃ (Fixed Assets)",
+            "en": "Distinguishing Zakatable Current Assets vs. Exempt Fixed Business Assets"
+          },
+          "body": {
+            "ur": "بہت سے تاجر یہ سمجھنے میں الجھن کا شکار ہوتے ہیں کہ آیا دکان کی عمارت، فرنیچر، کمپیوٹر یا فیکٹری کی مشینری پر بھی زکوٰۃ ہے یا نہیں؟ شرعی اصول بالکل واضح اور سادہ ہے:\n• غیر قابلِ زکوٰۃ مستقل اثاثے (Fixed Operating Assets): وہ تمام چیزیں جو بیچنے کے لیے نہیں بلکہ کاروبار چلانے کے آلات کے طور پر رکھی گئی ہیں—جیسے دکان/فیکٹری کی زمین و عمارت، شیلف، فریزر، سلائی مشینیں، ڈیلیوری وین، کمپیوٹر—ان کی قیمت پر زکوٰۃ فرض نہیں ہوتی۔ البتہ ان سے کمایا ہوا جو نقد منافع سال گزرنے پر بچا ہو، وہ زکوٰۃ میں شامل ہوتا ہے۔\n• قابلِ زکوٰۃ اثاثے (Zakatable Assets): (1) نقدی اور کاروباری بینک بیلنس، (2) تمام «عروضِ تجارت» یعنی وہ مال جو فروخت کرنے کی نیت سے خریدا یا تیار کیا گیا ہو (تجارتی اسٹاک، تیار مال، اور تیار ہونے والا خام مال)، (3) سونا/چاندی، اور (4) مضبوط واجب الوصول رقوم (Strong Trade Receivables جو گاہکوں سے ملنے کی قوی امید ہو)۔",
+            "en": "Business owners frequently ask whether shop buildings, machinery, computers, or delivery vans are zakatable. Islamic jurisprudence draws a crystal-clear line:\n• Exempt Fixed Assets: Productive assets used to operate the business—land, factory buildings, shelves, machinery, laptops, delivery vehicles—are NOT subject to Zakat (only net profits saved from them are).\n• Zakatable Assets: (1) Cash on hand and business bank balances, (2) Trade inventory held for resale (finished goods, work-in-progress, and direct raw materials entering the sold product), (3) Gold/silver reserves, and (4) Recoverable customer receivables."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "بیلنس شیٹ پر کاروباری زکوٰۃ نکالنے کا 5 مرحلہ فارمولا — فرضی تعلیمی مثال",
+            "en": "5-Step Business Zakat Formula — Worked Hypothetical Teaching Example"
+          },
+          "body": {
+            "ur": "ہر سال اپنی مقررہ قمری زکوٰۃ تاریخ (حول) پر اپنے کاروبار کی موجودہ بازاری قیمت (Current Market Value) پر زکوٰۃ کا حساب لگائیں۔ (یاد رہے کہ قمری سال پر شرح 2.5% ہے؛ اگر کوئی ادارہ شمسی سال کے حساب سے نکالے تو فقہاء احتیاطاً 2.5775% کی شرح بتاتے ہیں کیونکہ شمسی سال 11 دن بڑا ہوتا ہے، تاہم افضل قمری تاریخ مقرر کرنا ہے۔) ذیل میں ایک **فرضی تعلیمی مثال** ملاحظہ کریں:",
+            "en": "On your fixed annual lunar Zakat date (Hawl), value zakatable inventory at current market value and apply 2.5%. Below is a complete **hypothetical teaching example**:"
+          },
+          "highlightBox": {
+            "ur": "فرضی تعلیمی مثال — جنرل اسٹور / ٹریڈنگ کاروبار کا سالانہ زکوٰۃ حساب:\n[الف] قابلِ زکوٰۃ اثاثے (زکوٰۃ کی تاریخ پر):\n1. دکان کی نقدی + کاروباری بینک بیلنس = PKR 350,000\n2. فروخت کے لیے موجود اسٹاک کی موجودہ بازاری قیمت = PKR 1,400,000\n3. گاہکوں کے ذمے قابلِ وصول ادھار (Good Receivables) = PKR 250,000\n• کل قابلِ زکوٰۃ اثاثے = 350,000 + 1,400,000 + 250,000 = PKR 2,000,000\n(نوٹ: دکان کے ریک، فریزر اور کمپیوٹر مالیت PKR 450,000 شامل نہیں کیے جائیں گے کیونکہ یہ Fixed Assets ہیں)\n\n[ب] فوری واجب الادا قرض و بل (Deductible Current Liabilities):\n1. سپلائرز کے واجب الادا بل = PKR 320,000\n2. موجودہ ماہ کی بقایا تنخواہیں اور بجلی/کرایہ بل = PKR 80,000\n• کل قابلِ کٹوتی واجبات = PKR 400,000\n\n[ج] خالص قابلِ زکوٰۃ مالیت = 2,000,000 − 400,000 = PKR 1,600,000\n• چونکہ یہ رقم نصاب سے زائد ہے، لہٰذا واجب زکوٰۃ (2.5%) = 1,600,000 × 0.025 = PKR 40,000۔",
+            "en": "Hypothetical Teaching Example — Annual Business Zakat Calculation:\n[A] Zakatable Assets on Hawl Date:\n1. Cash & Business Bank Balance = PKR 350,000\n2. Resale Inventory (Current Market Value) = PKR 1,400,000\n3. Recoverable Customer Receivables = PKR 250,000\n• Total Zakatable Assets = PKR 2,000,000 (Fixed assets like shelving/freezers worth 450,000 are excluded)\n\n[B] Immediate Deductible Liabilities:\n1. Supplier Payables = PKR 320,000\n2. Accrued Salaries & Current Utility/Rent Bills = PKR 80,000\n• Total Immediate Liabilities = PKR 400,000\n\n[C] Net Zakatable Base = 2,000,000 − 400,000 = PKR 1,600,000\n• Zakat Due (2.5%) = PKR 40,000."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "اہم فقہی نکات: اسٹاک کی قیمت، طویل مدتی قرض اور مشکوک ادھار",
+            "en": "Key Scholarly Nuances: Valuation Basis, Long-Term Debts & Bad Debts"
+          },
+          "body": {
+            "ur": "تجارتی زکوٰۃ کے تین باریک مسائل میں علمائے کرام کی رہنمائی بہت واضح اور مددگار ہے:\n• اسٹاک کی تقویم (Valuation): جمہور علماء کے نزدیک اسٹاک کی موجودہ «تھوک/بازاری قیمت» (جس پر وہ اس دن فروخت یا متبادل خریدا جا سکے) معتبر ہے، نہ کہ پرانی خرید قیمت جو مہنگائی سے بدل چکی ہو۔\n• ڈوبے ہوئے یا غیر یقینی قرضے (Bad/Doubtful Receivables): وہ ادھار جن کی وصولی کی امید نہ ہو، جب تک وصول نہ ہو جائیں ان پر زکوٰۃ لازم نہیں؛ جس سال وصول ہوں، بعض علماء کے نزدیک صرف اس ایک سال کی (مالکی/معاصر ترجیح) اور حنفی فقہ میں گزشتہ سالوں کے حساب کی تفصیلات ہیں (مقامی مفتی سے صورتِ حال کے مطابق رہنمائی لیں)۔\n• طویل مدتی اقساطی واجبات (Long-Term Liabilities): اگر کاروبار نے کسی اسلامی بینک سے 5 سالہ مرابحہ یا متناقصہ مشارکہ لیا ہو تو معاصر فقہاء و شریعہ معیارات کے نزدیک پورے 5 سال کا کل قرض منہا نہیں کیا جاتا بلکہ صرف موجودہ ایک سال کی واجب الادا اقساط (Current Portion) منہا کی جاتی ہیں۔",
+            "en": "Three practical nuances require attention: (1) Value trade inventory at current market value rather than outdated historical cost; (2) Doubtful/bad debts unlikely to be collected are excluded until actually received (consult a scholar regarding past-year rules upon eventual recovery); (3) For multi-year financing contracts, contemporary standards generally deduct only the current 12-month payable installment portion rather than wiping out the entire Zakat base with a 5-year balance."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "کیا فیکٹری کی مشینری، کمپیوٹر اور دکان کے فرنیچر پر زکوٰۃ فرض ہوتی ہے؟",
+            "en": "Is Zakat obligatory on factory machinery, office computers, and shop shelving?"
+          },
+          "modelAnswer": {
+            "ur": "نہیں، یہ مستقل پیداواری اثاثے (Fixed Assets) ہیں جو فروخت کے لیے نہیں بلکہ کاروبار چلانے کے لیے ہیں، اس لیے ان کی مالیت پر زکوٰۃ نہیں۔ البتہ ان سے تیار شدہ فروخت کا مال اور بچت شدہ نقد منافع زکوٰۃ میں شامل ہوتا ہے۔",
+            "en": "No. Productive fixed assets used to operate the business are exempt from Zakat; only inventory held for sale and saved cash profits are zakatable."
+          }
+        },
+        {
+          "question": {
+            "ur": "اگر کسی تاجر کے قابلِ زکوٰۃ اثاثے 1,000,000 روپے اور فوری واجب الادا سپلائر بل 200,000 روپے ہوں تو 2.5% کے حساب سے کتنی زکوٰۃ واجب ہوگی؟",
+            "en": "If zakatable assets total 1,000,000 and immediate supplier payables are 200,000, how much Zakat is due at 2.5%?"
+          },
+          "modelAnswer": {
+            "ur": "خالص قابلِ زکوٰۃ مالیت = 1,000,000 − 200,000 = 800,000 روپے۔ واجب زکوٰۃ = 800,000 × 2.5% = 20,000 روپے۔",
+            "en": "Net zakatable base = 800,000. Zakat at 2.5% = 20,000."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Baqarah 2:267 — Giving From Lawful Earnings",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/2/267",
+          "sourceType": "quran",
+          "note": "Primary Quranic basis for charity and Zakat from lawful trade earnings"
+        },
+        {
+          "title": "Sahih al-Bukhari 1395 — Obligation of Zakat From Wealthy to the Poor",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:1395",
+          "sourceType": "hadith",
+          "note": "Prophetic instruction to Mu'adh ibn Jabal (RA)"
+        },
+        {
+          "title": "Islamic Zakat Principles on Trade Goods (Urud al-Tijarah)",
+          "publisher": "IslamQA",
+          "url": "https://islamqa.info/en",
+          "sourceType": "scholarly_reference",
+          "note": "Classical and contemporary scholarly guidelines on commercial Zakat valuation"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_l4_m24",
+      "section": "business_academy",
+      "title": {
+        "ur": "پاکستان میں کاروبار کی قانونی رجسٹریشن (SECP، FBR NTN)، SMEDA فزیبلٹی اور عملی لانچ بلیو پرنٹ",
+        "en": "Pakistan Business Registration (SECP & FBR NTN), SMEDA Pre-Feasibility & Complete Launch Blueprint"
+      },
+      "subtitle": {
+        "ur": "SECP eServices، SMEDA Pre-Feasibility Studies، SBP SME اور اخلاقی لانچ چیک لسٹ کا جامع رہنما",
+        "en": "Official step-by-step roadmap covering Sole Proprietorship, SMC, Private Limited registration via SECP, FBR NTN, and SMEDA studies"
+      },
+      "readingTimeMinutes": 11,
+      "urduWordCount": 809,
+      "researchMethodologyNote": {
+        "ur": "یہ رہنما باب Securities and Exchange Commission of Pakistan (SECP)، Small and Medium Enterprises Development Authority (SMEDA) اور SBA Launch Guide کے مستند طریقہ کار پر مبنی ہے۔ (قانونی فیس اور ٹیکس قوانین وقت کے ساتھ تبدیل ہو سکتے ہیں؛ حتمی فائلنگ سے قبل آفیشل پورٹل دیکھیں۔)",
+        "en": "Based on official procedures of SECP, SMEDA, and SBA Business Guide. Statutory fees and tax rules update periodically—always verify current schedules on official portals before filing."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "پاکستان میں کاروبار کی چار قانونی صورتیں — آپ کے لیے کون سی موزوں ہے؟",
+            "en": "Four Legal Business Structures in Pakistan — Choosing the Right Fit"
+          },
+          "body": {
+            "ur": "کاروبار کو غیر رسمی رکھنے سے آپ کو کارپوریٹ گاہکوں، بینک اکاؤنٹس، برآمدات (Exports) اور قانونی تحفظ سے محروم ہونا پڑتا ہے۔ پاکستان میں کاروبار کی چار معروف قانونی ساختیں ہیں:\n1. واحد ملکیت (Sole Proprietorship): سب سے سادہ اور کم خرچ صورت۔ ایک فرد مالک ہوتا ہے؛ FBR سے کاروباری NTN بنوا کر اور لیٹر ہیڈ/مہر کے ساتھ کاروباری بینک اکاؤنٹ کھولا جا سکتا ہے۔ (نقصان کی ذمہ داری مالک پر ذاتی ہوتی ہے۔)\n2. شراکت داری فرم (Partnership / AOP): دو یا زائد افراد تحریری پارٹنرشپ ڈیڈ بنا کر رجسٹرار آف فرمز (Registrar of Firms) اور FBR میں رجسٹر کرواتے ہیں۔\n3. سنگل ممبر کمپنی (SMC-Pvt Ltd — SECP): اکیلے کاروباری فرد یا فری لانسر/ایجنسی مالک کے لیے بہترین کارپوریٹ ڈھانچہ، جس میں صرف ایک ڈائریکٹر کے باوجود کمپنی کو الگ قانونی شخصیت اور «محدود ذمہ داری» (Limited Liability) ملتی ہے۔\n4. پرائیویٹ لمیٹڈ کمپنی (Pvt Ltd — SECP): کم از کم 2 ڈائریکٹرز/شیئر ہولڈرز کے ساتھ SECP کے تحت Companies Act کے مطابق رجسٹرڈ کمپنی۔ سرمایہ کاری، سرکاری ٹینڈرز اور بڑے کارپوریٹ معاہدوں کے لیے سب سے معتبر ساخت۔",
+            "en": "Formalizing your business unlocks corporate clients, bank accounts, export channels, and legal protection. Pakistan offers four primary structures:\n1. Sole Proprietorship: Simplest structure using a business FBR NTN (unlimited personal liability).\n2. Partnership (AOP): Two or more partners via a written Partnership Deed registered with the Registrar of Firms and FBR.\n3. Single Member Company (SMC-Pvt Ltd via SECP): Designed for solo founders wanting corporate status and limited liability with one director.\n4. Private Limited Company (Pvt Ltd via SECP): Minimum two shareholders/directors under the Companies Act—highest credibility for scaling, tenders, and investors."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "SECP آن لائن رجسٹریشن اور FBR NTN کے 4 عملی مراحل",
+            "en": "Four-Step SECP Online Incorporation & FBR Integration Process"
+          },
+          "body": {
+            "ur": "سیکیورٹیز اینڈ ایکسچینج کمیشن آف پاکستان (SECP) کے آن لائن پورٹل (eServices) کے ذریعے کمپنی رجسٹریشن مکمل طور پر ڈیجیٹل ہو چکی ہے:",
+            "en": "Company incorporation through SECP's official eServices portal follows four streamlined digital steps:"
+          },
+          "bullets": {
+            "ur": [
+              "مرحلہ 1 — نام کی منظوری (Name Reservation): SECP پورٹل پر اکاؤنٹ بنا کر اپنے مجوزہ کمپنی نام کی دستیابی چیک کریں اور نام محفوظ کروائیں (نام پہلے سے رجسٹرڈ یا ممنوع نہ ہو)۔",
+              "مرحلہ 2 — دستاویزات کی تیاری (MoA & AoA): Memorandum of Association (کاروبار کا بنیادی دائرہ کار) اور Articles of Association (اندرونی قواعد) SECP کے خودکار ٹیمپلیٹس یا قانونی مشیر کی مدد سے مکمل کریں۔",
+              "مرحلہ 3 — آن لائن درخواست اور سرکاری فیس کی ادائیگی: ڈائریکٹرز کے شناختی کارڈز اور تفصیلات اپ لوڈ کر کے Authorised Capital کے مطابق سرکاری فیس بینک/آن لائن چالان سے جمع کرائیں۔",
+              "مرحلہ 4 — سرٹیفکیٹ آف انکارپوریشن اور خودکار FBR NTN: تصدیق مکمل ہونے پر SECP ڈیجیٹل Certificate of Incorporation (مع CUIN نمبر) جاری کرتا ہے اور FBR کے ساتھ انضمام کے ذریعے کمپنی کا NTN حاصل ہو جاتا ہے، جس کی بنیاد پر اسلامی کارپوریٹ بینک اکاؤنٹ کھولا جا سکتا ہے۔"
+            ],
+            "en": [
+              "Step 1 — Name Reservation: Search availability on the SECP eServices portal and reserve a unique compliant company name.",
+              "Step 2 — Draft MoA & AoA: Complete the Memorandum of Association (principal line of business) and Articles of Association (governance rules) using SECP templates.",
+              "Step 3 — Digital Filing & Fee Payment: Submit incorporation forms with director CNICs and pay the statutory fee scaled to authorized share capital.",
+              "Step 4 — Certificate of Incorporation & FBR NTN: Receive digital incorporation certificate with CUIN and integrated FBR NTN to open a dedicated corporate bank account."
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "SMEDA کی مفت پری فزیبلٹی اسٹڈیز (Pre-Feasibility Studies) سے فائدہ اٹھانے کا طریقہ",
+            "en": "Leveraging Free SMEDA Sector Pre-Feasibility Studies Before Investing"
+          },
+          "body": {
+            "ur": "پاکستان کے ادارے Small and Medium Enterprises Development Authority (SMEDA) کی آفیشل ویب سائٹ (smeda.org) پر درجنوں شعبوں—مثلاً ڈیری فارمنگ، کولڈ اسٹوریج، ٹیکسٹائل، فوڈ پروسیسنگ، آئی ٹی/سافٹ ویئر ہاؤس، ای کامرس، سولر سسٹم، اور چھوٹی مینوفیکچرنگ—کی مفت ڈاؤن لوڈ ہونے والی Pre-Feasibility رپورٹس دستیاب ہیں۔ ان رپورٹس میں پراجیکٹ کا خاکہ، درکار مشینری و جگہ، انسانی وسائل، ابتدائی سرمایہ، ورکنگ کیپیٹل، آمدنی و کیش فلو کا تخمینہ، اور متعلقہ لائسنس (مثلاً صوبائی فوڈ اتھارٹی یا ٹریڈ مارک) کی جامع تفصیل ملتی ہے۔ نوٹ: چونکہ مہنگائی کے ساتھ مشینری اور کرایے کی قیمتیں بدلتی رہتی ہیں، اس لیے SMEDA رپورٹ کے ڈھانچے کو بنیاد بنا کر اپنی مقامی مارکیٹ کی تازہ قیمتیں (Live Quotes) ضرور اپ ڈیٹ کریں۔",
+            "en": "SMEDA's official portal (smeda.org) publishes free downloadable Pre-Feasibility Studies covering agriculture, food processing, retail, textiles, IT/software, e-commerce, and light manufacturing. Each report outlines technical layout, equipment, staffing, capital/working-capital structure, projected financials, and sector licenses. Always update SMEDA's cost tables with fresh live vendor quotes for your city before committing funds."
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "حتمی لانچ بلیو پرنٹ: پہلے 90 دن کا عملی روڈ میپ",
+            "en": "Final Capstone Launch Blueprint: Your First 90-Day Roadmap"
+          },
+          "body": {
+            "ur": "کامیاب کاروباری سفر کے پہلے 90 دن کو تین منظم مہینوں میں تقسیم کریں: پہلے 30 دن میں شرعی اسکریننگ، مارکیٹ ریسرچ، 20 گاہکوں کے انٹرویوز، بریک ایون حساب اور پائلٹ پروڈکٹ کی تیاری مکمل کریں؛ دوسرے 30 دن میں قانونی رجسٹریشن (NTN/SECP)، اسلامی بینک اکاؤنٹ، ابتدائی 10 تا 25 حقیقی ادائیگی کرنے والے گاہکوں کو فروخت اور ان کا فیڈبیک جمع کریں؛ اور تیسرے 30 دن میں فیڈبیک کی روشنی میں معیار بہتر بنائیں، پہلا ماہانہ نفع و نقصان اور کیش فلو کلوز کریں، اور سالانہ زکوٰۃ کی قمری تاریخ نوٹ کر لیں۔",
+            "en": "Divide launch into three focused 30-day sprints: Days 1–30 (Shariah screening, 20 customer interviews, break-even model, pilot batch); Days 31–60 (legal registration, Islamic business bank account, first 10–25 paying customers, structured feedback); Days 61–90 (product refinement, first monthly P&L and cash-flow close, recording your lunar Hawl date for Zakat)."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "اکیلے کاروباری فرد کے لیے Sole Proprietorship اور Single Member Company (SMC) میں بنیادی قانونی فرق کیا ہے؟",
+            "en": "What is the key legal difference between a Sole Proprietorship and a Single Member Company (SMC) for a solo founder?"
+          },
+          "modelAnswer": {
+            "ur": "Sole Proprietorship میں کاروبار اور مالک ایک ہی قانونی حیثیت رکھتے ہیں اور مالک کی ذاتی ذمہ داری لامحدود (Unlimited Liability) ہوتی ہے؛ جبکہ SECP میں رجسٹرڈ SMC کی الگ کارپوریٹ قانونی شناخت اور محدود ذمہ داری (Limited Liability) ہوتی ہے۔",
+            "en": "A Sole Proprietorship has no separate legal personality and carries unlimited personal liability, whereas an SECP-registered SMC creates a distinct corporate entity with limited liability."
+          }
+        },
+        {
+          "question": {
+            "ur": "SMEDA کی Pre-Feasibility Study استعمال کرتے وقت کون سی اہم احتیاط ضروری ہے؟",
+            "en": "What critical precaution must an entrepreneur take when using a SMEDA Pre-Feasibility Study?"
+          },
+          "modelAnswer": {
+            "ur": "رپورٹ کے ڈھانچے، مشینری اور قانونی مراحل سے ضرور رہنمائی لیں، مگر قیمتوں اور کرایوں کے اعداد و شمار کو جوں کا توں ماننے کے بجائے اپنی مقامی مارکیٹ کی تازہ قیمتوں (Live Market Quotes) کے مطابق اپ ڈیٹ کریں۔",
+            "en": "Use the report's operational blueprint and regulatory guidance, but always refresh all machinery, raw-material, and rent figures with current live local market quotes."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Securities and Exchange Commission of Pakistan (SECP) — Official Portal",
+          "publisher": "SECP",
+          "url": "https://www.secp.gov.pk/",
+          "sourceType": "regulator",
+          "note": "Official portal for company name reservation, SMC/Pvt Ltd incorporation, and corporate compliance"
+        },
+        {
+          "title": "SMEDA — Free Sector Pre-Feasibility Studies & SME Advisory",
+          "publisher": "SMEDA Pakistan",
+          "url": "https://smeda.org/",
+          "sourceType": "official_guide",
+          "note": "Official Pakistani authority offering free pre-feasibility studies across sectors"
+        },
+        {
+          "title": "U.S. SBA Business Guide — Plan, Launch & Manage",
+          "publisher": "U.S. Small Business Administration (SBA)",
+          "url": "https://www.sba.gov/business-guide",
+          "sourceType": "official_guide",
+          "note": "Comprehensive launch checklist and operational management framework"
+        },
+        {
+          "title": "OpenStax Principles of Management — Organizational Structure & Planning",
+          "publisher": "OpenStax (Rice University)",
+          "url": "https://openstax.org/books/principles-management/pages/1-introduction",
+          "sourceType": "textbook",
+          "note": "Foundational management planning, governance, and execution concepts"
+        }
+      ]
+    },
+    {
+      "lessonId": "contract_murabaha",
+      "section": "business_academy",
+      "title": {
+        "ur": "عقدِ مرابحہ (Murabaha) کا مکمل فقہی و عملی مطالعہ: شرائط، مراحل اور حقیقی بمقابلہ ناجائز ڈھانچہ",
+        "en": "Deep Guide to Murabaha (Cost-Plus Sale): Shariah Conditions, Step-by-Step Execution & Invalid Pitfalls"
+      },
+      "subtitle": {
+        "ur": "قرآن 2:275، SBP Essentials of Islamic Modes of Financing اور عملی حسابی مثال کے ساتھ مکمل رہنما",
+        "en": "Verified against Surah Al-Baqarah 2:275 and State Bank of Pakistan Murabaha model guidelines"
+      },
+      "readingTimeMinutes": 10,
+      "urduWordCount": 629,
+      "researchMethodologyNote": {
+        "ur": "یہ باب سورۃ البقرہ (2:275)، سورۃ النساء (4:29) اور State Bank of Pakistan کے Essentials of Murabaha کی روشنی میں تیار کیا گیا ہے۔",
+        "en": "Researched from Quran 2:275, 4:29, and State Bank of Pakistan's Shariah Board Essentials of Murabaha."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "مرابحہ کی اصل تعریف اور بنیادی فلسفہ",
+            "en": "Exact Definition & Purpose of Murabaha"
+          },
+          "body": {
+            "ur": "فقہِ اسلامی میں «مرابحہ» بنیادی طور پر ایک خاص قسم کی «بیع» (خرید و فروخت) ہے، قرض نہیں۔ عام بیع (مساومہ) میں فروخت کنندہ اپنی خرید قیمت بتائے بغیر قیمت طے کرتا ہے، جبکہ «مرابحہ» میں فروخت کنندہ خریدار کے سامنے ایمانداری سے اپنی اصل خرید لاگت (Cost) اور اس پر اپنا معلوم نفع (Agreed Profit) دونوں شفاف طور پر بیان کر کے شے فروخت کرتا ہے۔ جب یہی بیع ادھار (Deferred Payment) پر ہو تو اسے «مرابحہ مؤجلہ» کہا جاتا ہے، جسے آج اسلامی بینک کاروباروں کو خام مال، مشینری یا تجارتی اسٹاک فراہم کرنے کے لیے استعمال کرتے ہیں۔",
+            "en": "In Islamic commercial law, Murabaha is strictly a transparent sale contract—not a financing loan. Unlike regular negotiated sale (Musawamah), the seller explicitly discloses exact acquisition cost plus an agreed fixed profit margin. When paid on deferred installments, it enables Shariah-compliant working capital and equipment procurement."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "مرابحہ کے صحیح اور حلال ہونے کی 7 لازمی شرائط (SBP Standards)",
+            "en": "Seven Mandatory Conditions for a Valid Murabaha (SBP Framework)"
+          },
+          "body": {
+            "ur": "اسٹیٹ بینک آف پاکستان کے شریعہ معیارات کے مطابق مرابحہ اسی وقت حلال رہتا ہے جب درج ذیل شرائط پوری ترتیب سے ادا کی جائیں:",
+            "en": "Under SBP Shariah guidelines, Murabaha is valid only when every step occurs in exact legal sequence:"
+          },
+          "bullets": {
+            "ur": [
+              "1. شے کا وجود اور حلال ہونا: فروخت ہونے والی چیز حقیقی، موجود اور شرعاً حلال اثاثہ ہو (نقد رقم یا سونے چاندی/کرنسی پر ادھار مرابحہ جائز نہیں)۔",
+              "2. بیع سے قبل فروخت کنندہ کی ملکیت: بینک یا تاجر گاہک کو بیچنے سے پہلے خود سپلائر سے شے خرید کر اس کا مالک بن چکا ہو۔",
+              "3. حقیقی یا حکمی قبضہ و رسک (Possession & Risk): فروخت سے پہلے شے بینک/بائع کے ضمان (Risk) میں آ چکی ہو—اگر اس دوران آگ یا حادثے سے مال تباہ ہو جائے تو نقصان بائع کا ہو، گاہک کا نہیں۔",
+              "4. اصل لاگت کا شفاف بیان: بائع صرف حقیقی خرید قیمت اور مال لانے کے براہِ راست جائز اخراجات (جیسے فریٹ/کسٹم) بتائے؛ خرید قیمت میں جھوٹ بولنا حرام ہے۔",
+              "5. متعین اور حتمی قیمت: کل قیمت اور ادائیگی کی تاریخیں عقد کے وقت قطعی متعین ہوں۔",
+              "6. تاخیر پر قیمت میں کوئی اضافہ نہیں: ادائیگی میں تاخیر کی صورت میں طے شدہ قیمت پر ایک روپیہ بھی اضافی منافع/سود نہیں لگایا جا سکتا۔",
+              "7. شے پہلے سے خریدار کی ملکیت نہ ہو: گاہک جو مال پہلے ہی خرید کر اپنے گودام میں لا چکا ہو اس پر «مرابحہ» (Buy-Back / Eina) کرنا باطل ہے۔"
+            ],
+            "en": [
+              "1. Tangible, lawful asset (never cash or deferred currency/gold).",
+              "2. Seller must actually own the asset BEFORE selling it to the customer.",
+              "3. Physical or constructive possession and risk must rest on the seller prior to resale.",
+              "4. Honest, transparent disclosure of exact acquisition cost and direct costs.",
+              "5. Fixed total price and clear payment schedule agreed at contract execution.",
+              "6. Absolute zero price escalation upon late payment (any deterrence charity goes strictly to charity, never seller revenue).",
+              "7. Asset cannot already belong to the buyer prior to the seller's purchase."
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "عملی حسابی مثال — ایک فیکٹری کے لیے خام مال کا مرابحہ (فرضی تعلیمی مثال)",
+            "en": "Worked Hypothetical Example — Raw Material Murabaha Transaction"
+          },
+          "body": {
+            "ur": "ذیل کی فرضی مثال میں دیکھیں کہ ایک ٹیکسٹائل یونٹ کیسے سود کے بغیر خام سوت (Yarn) حاصل کرتا ہے:",
+            "en": "This illustrative example traces the exact sequence of a compliant Murabaha purchase:"
+          },
+          "highlightBox": {
+            "ur": "فرضی تعلیمی مثال (محض سکھانے کے لیے):\n• مرحلہ 1 (وعدۂ خرید): فیکٹری مالک اسلامی بینک کو درخواست دیتا ہے کہ اسے سپلائر سے PKR 2,000,000 کا سوت درکار ہے۔\n• مرحلہ 2 (حقیقی خریداری و رسک): بینک براہِ راست سپلائر کو PKR 2,000,000 ادا کر کے سوت خریدتا ہے اور انوائس/ڈلیوری کے ذریعے سوت بینک کی ملکیت و رسک میں آتا ہے۔\n• مرحلہ 3 (ایجاب و قبولِ مرابحہ): ملکیت و قبضہ ثابت ہونے کے بعد بینک فیکٹری مالک کو تحریری پیشکش کرتا ہے: لاگت PKR 2,000,000 + متفقہ نفع PKR 160,000 = کل قیمت PKR 2,160,000 (ادائیگی 6 ماہ بعد)۔ فیکٹری مالک قبول کرتا ہے۔\n• نتیجہ: اگر 6 ماہ بعد فیکٹری مالک مالی تنگی سے 15 دن تاخیر کر دے تب بھی قیمت PKR 2,160,000 ہی رہے گی—بینک اس میں ایک روپیہ اپنا منافع نہیں بڑھا سکتا!",
+            "en": "Hypothetical Teaching Example:\n• Step 1: Factory submits purchase requisition for PKR 2,000,000 yarn from supplier.\n• Step 2: Bank pays supplier directly and takes genuine ownership/risk of the yarn.\n• Step 3: After possession, bank executes Murabaha sale: Cost PKR 2,000,000 + Fixed Profit PKR 160,000 = PKR 2,160,000 due in 6 months.\n• Key Safeguard: Even if paid late, the bank's sale price stays locked at PKR 2,160,000 forever—never compounding."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "اگر بینک خام مال خریدے بغیر براہِ راست گاہک کے اکاؤنٹ میں نقد رقم منتقل کر دے اور 10% زیادہ واپس مانگے تو کیا یہ مرابحہ ہوگا؟",
+            "en": "If a lender transfers cash directly to a buyer's account without purchasing any asset and asks for 10% more back, is that Murabaha?"
+          },
+          "modelAnswer": {
+            "ur": "ہرگز نہیں! یہ مرابحہ نہیں بلکہ صریح سود (ربا) ہے۔ مرابحہ کے لیے حقیقی شے کی خریداری، ملکیت اور قبضہ/رسک کا ہونا بنیادی شرط ہے۔",
+            "en": "Absolutely not—that is explicit Riba (interest). Valid Murabaha requires genuine acquisition, ownership, and risk over a real lawful asset prior to resale."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Baqarah 2:275 — Legality of Sale vs. Prohibition of Riba",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/2/275",
+          "sourceType": "quran",
+          "note": "Foundational legal distinction"
+        },
+        {
+          "title": "State Bank of Pakistan — Islamic Banking Shariah Standards & Model Agreements",
+          "publisher": "State Bank of Pakistan (SBP)",
+          "url": "https://www.sbp.org.pk/ibd/index.asp",
+          "sourceType": "regulator",
+          "note": "Official SBP Essentials of Murabaha and Shariah compliance framework"
+        }
+      ]
+    }
+  ]
+}

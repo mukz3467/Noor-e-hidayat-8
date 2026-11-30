@@ -48,3 +48,52 @@ data class BusinessStartupProjectEntity(
     val isCompleted: Boolean = false,
     val updatedAt: Long = System.currentTimeMillis()
 )
+
+/**
+ * Page-wise reading progress for 20-page books (persists resume page and reading percentage).
+ */
+@Entity(tableName = "business_page_progress")
+data class BusinessPageProgressEntity(
+    @PrimaryKey val itemId: String,
+    val itemType: String,
+    val lastReadPage: Int = 1,
+    val highestPageReached: Int = 1,
+    val pagesReadCsv: String = "1",
+    val totalPages: Int = 20,
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    fun pagesReadSet(): Set<Int> =
+        pagesReadCsv.split(",").mapNotNull { it.trim().toIntOrNull() }.toSet()
+
+    fun progressPercent(): Int {
+        if (totalPages <= 0) return 0
+        val count = pagesReadSet().size.coerceIn(0, totalPages)
+        return ((count * 100f) / totalPages).toInt().coerceIn(0, 100)
+    }
+}
+
+/**
+ * Individual page bookmarks inside any 20-page book (key = "$itemId:$pageNumber").
+ */
+@Entity(tableName = "business_page_bookmarks")
+data class BusinessPageBookmarkEntity(
+    @PrimaryKey val bookmarkKey: String,
+    val itemId: String,
+    val itemType: String,
+    val pageNumber: Int,
+    val pageTitleSnapshot: String,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+/**
+ * Personal study notes attached to an individual page of any 20-page book (key = "$itemId:$pageNumber").
+ */
+@Entity(tableName = "business_page_notes")
+data class BusinessPageNoteEntity(
+    @PrimaryKey val noteKey: String,
+    val itemId: String,
+    val itemType: String,
+    val pageNumber: Int,
+    val noteText: String,
+    val updatedAt: Long = System.currentTimeMillis()
+)

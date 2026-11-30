@@ -1,0 +1,584 @@
+{
+  "articleId": "seerah_30_char_neighbors",
+  "estimatedPages": 14,
+  "readingTimeMinutes": 24,
+  "methodologyNote": {
+    "en": "This chapter explores the Prophet's ﷺ comprehensive social ethic regarding neighbors (al-Jar) and community harmony—covering Muslim and non-Muslim neighbors alike, sharing food, protecting privacy and safety, and resolving local friction peacefully. Primary evidence is anchored in the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Imam al-Bukhari's Al-Adab al-Mufrad (clearly distinguished from the Sahih), alongside Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum.",
+    "ur": "یہ باب پڑوسیوں کے حقوق (حقوق الجار) اور معاشرتی ہم آہنگی سے متعلق نبی کریم ﷺ کی جامع تعلیمات کا مطالعہ پیش کرتا ہے—جس میں مسلم و غیر مسلم پڑوسیوں کے ساتھ حسنِ سلوک، کھانا بانٹنا، تحفظ و رازداری اور باہمی تنازعات کا پُرامن حل شامل ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری اور صحیح مسلم سے اخذ کیے گئے ہیں، جبکہ تشریح و سیاق کے لیے زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم سے مدد لی گئی ہے۔",
+    "ar": "يدرس هذا الفصل منهج النبي ﷺ في حقوق الجار وبناء التآلف المجتمعي، شاملاً الجار المسلم وغير المسلم، وتبادل الطعام، وكف الأذى، وحفظ الخصوصية، وحل الخلافات اليومية، استناداً إلى القرآن الكريم وصحيح البخاري وصحيح مسلم وزاد المعاد والبداية والنهاية والرحيق المختوم.",
+    "hi": "यह अध्याय पड़ोसियों के अधिकारों (हुक़ूक़ अल-जार) और सामुदायिक सद्भाव पर पैग़म्बर मुहम्मद ﷺ की व्यापक शिक्षाओं का अध्ययन प्रस्तुत करता है—जिसमें मुस्लिम और गैर-मुस्लिम पड़ोसियों से सद्भाव, भोजन साझा करना, सुरक्षा व निजता की रक्षा और विवादों का शांतिपूर्ण समाधान शामिल है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी और सहीह मुस्लिम पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: From Clan Exclusivism to Neighborhood Solidarity in Madinah",
+        "ur": "1. تاریخی پس منظر: قبائلی عصبیت سے مدینہ کے محلے داری اور اخوت کے نظام تک",
+        "ar": "1. الخلفية التاريخية: التحول من العصبية القبلية إلى أخوة الجوار في المدينة",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: क़बीलाई अलगाव से मदीना की पड़ोस-सद्भावना तक"
+      },
+      "paragraphs": {
+        "en": [
+          "Before Islam, Arabian loyalties were organized almost exclusively along bloodlines. A resident belonging to another clan or living as a newcomer without tribal protection enjoyed little automatic security or warmth from adjacent households. When the Prophet Muhammad ﷺ migrated to Madinah in 1 AH (622 CE), the city abruptly became a densely intertwined, pluralistic neighborhood: Muhajirun immigrants from Makkah settled alongside Aws and Khazraj clans—who had fought bitter wars just years earlier—as well as Jewish tribes, Bedouin newcomers, and visiting merchants.",
+          "To weave these diverse households into a peaceful civic fabric, the Prophet ﷺ placed neighborhood ethics right alongside worship of Allah and honoring parents. Good neighborliness became a direct benchmark of genuine faith (Iman)—transcending bloodline, wealth, and even religious boundaries."
+        ],
+        "ur": [
+          "قبل از اسلام عرب میں وفاداری کا دائرہ تقریباً مکمل طور پر خونی و قبائلی رشتوں تک محدود تھا۔ کسی دوسرے قبیلے یا نووارد فرد کو محض ہمسایہ ہونے کی بنا پر کوئی مستقل تحفظ یا اپنائیت میسر نہ ہوتی تھی۔ جب 1 ہجری (622ء) میں نبی کریم ﷺ نے مدینہ ہجرت فرمائی تو یہ شہر اچانک ایک گنجان اور متنوع معاشرے میں تبدیل ہو گیا: مکہ کے مہاجرین، برسوں باہم برسرِ پیکار رہنے والے اوس و خزرج، یہودی قبائل اور نووارد مسافر سب ایک دوسرے کے پڑوس میں آباد تھے۔",
+          "ان متنوع گھرانوں کو پُرامن شہری وحدت میں پرونے کے لیے نبی کریم ﷺ نے پڑوسی کے حقوق کو عبادتِ الٰہی اور والدین کی خدمت کے ساتھ جوڑ دیا۔ حسنِ جوار (اچھی ہمسائیگی) کو حقیقی ایمان کی کسوٹی قرار دیا گیا جو نسب، دولت اور مذہبی اختلاف سے بالاتر تھی۔"
+        ],
+        "ar": [
+          "قبل الإسلام كانت روابط التكافل في الجزيرة العربية محصورةً في الدم والعصبية القبلية. وعندما هاجر النبي ﷺ إلى المدينة سنة 1 هـ تحوّل المجتمع إلى نسيج متنوع متجاور يضم المهاجرين والأوس والخزرج بعد حروب طويلة، إلى جانب القبائل اليهودية والوافدين الجدد.",
+          "ولتحويل هذا التنوع إلى سلم اجتماعي متين، قرن النبي ﷺ حق الجار بعبادة الله وبر الوالدين، وجعل الإحسان إلى الجار وكف الأذى عنه علامةً فاصلةً على صدق الإيمان تتجاوز حدود النسب والطبقة والمذهب."
+        ],
+        "hi": [
+          "इस्लाम से पहले अरब में एकजुटता लगभग पूरी तरह रक्त-संबंध और क़बीले तक सीमित थी। जब 1 हिजरी (622 ई.) में पैग़म्बर मुहम्मद ﷺ ने मदीना हिजरत की, तो शहर अचानक एक विविध पड़ोस बन गया जहाँ मक्का के मुहाजिर, पूर्व में युद्धरत औस व ख़ज़रज और यहूदी क़बीले एक-दूसरे के पड़ोस में निवास करते थे।",
+          "इस विविध समाज को शांतिपूर्ण एकता में बाँधने के लिए पैग़म्बर ﷺ ने पड़ोसी के अधिकारों को ईश्वर की उपासना और माता-पिता के सम्मान के साथ जोड़ा—और अच्छी पड़ोसी-भावना को सच्चे ईमान की प्रत्यक्ष कसौटी बना दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa 4:36 (Commanding excellence toward both kin-neighbors and non-kin neighbors)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/36"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Early Roots: Neighborly Loyalty in Makkah and the Madinan Transformation",
+        "ur": "2. ابتدائی بنیادیں: مکہ میں پڑوسیوں کی وفاداری اور مدینہ کا سماجی انقلاب",
+        "ar": "2. الجذور المبكرة: حرمة الجوار في مكة وتوسيعها في المدينة",
+        "hi": "2. आरंभिक जड़ें: मक्का में पड़ोस की मर्यादा और मदीना का सामाजिक रूपांतरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Even during the bleakest Makkan persecution, the Prophet ﷺ honored the sacred trust of neighborhood life—continuing to guard his Makkan neighbors' valuables faithfully until the night of the Hijrah, and never retaliating in kind against hostile neighbors such as Abu Lahab and Uqbah ibn Abi Mu'ayt who lived adjacent to his home and cast thorns and filth near his doorstep.",
+          "Once settled in Madinah, revelation—conveyed repeatedly by Archangel Jibril (AS)—elevated the status of neighbors to an unprecedented level. As the Prophet ﷺ himself marveled in Sahih al-Bukhari (6014 and 6015), Jibril kept emphasizing the rights of the neighbor with such frequency and insistence that the Prophet ﷺ genuinely thought Allah was about to assign neighbors a fixed legal share of inheritance!"
+        ],
+        "ur": [
+          "مکہ کے سخت ترین دورِ ابتلا میں بھی نبی کریم ﷺ نے ہمسائیگی کی حرمت کو برقرار رکھا—مخالف پڑوسیوں کی امانتیں محفوظ رکھیں اور ابولہب و عقبہ بن ابی معیط جیسے بدسلوک پڑوسیوں کی اذیتوں کا جواب کبھی گالی یا جوابی گندگی سے نہیں دیا۔",
+          "مدینہ میں سکونت کے بعد حضرت جبرائیل علیہ السلام نے وحی کے ذریعے پڑوسی کے حقوق پر اتنی بار تاکید کی کہ صحیح البخاری (6014 اور 6015) کے مطابق خود نبی کریم ﷺ نے فرمایا: 'جبرائیل مجھے پڑوسی کے بارے میں مسلسل وصیت کرتے رہے یہاں تک کہ مجھے گمان ہوا کہ شاید اسے وارث بنا دیں گے!'"
+        ],
+        "ar": [
+          "حتى في أحلك سنوات الاضطهاد بمكة، حفظ النبي ﷺ حرمة الجوار، فصان ودائع جيرانه ولم يقابل أذى جيران السوء كأبي لهب وعقبة بن أبي معيط بمثله.",
+          "وبعد الاستقرار في المدينة توالت وصايا جبريل عليه السلام بالجار حتى قال ﷺ في صحيح البخاري (6014 و6015): ما زال يوصيني جبريل بالجار حتى ظننت أنه سيورثه."
+        ],
+        "hi": [
+          "मक्का के सबसे कठिन उत्पीड़न के दौर में भी पैग़म्बर ﷺ ने पड़ोस की मर्यादा का पालन किया—विरोधी पड़ोसियों की अमानतें सुरक्षित रखीं और अबू लहब जैसे शत्रु पड़ोसियों के दुर्व्यवहार का उत्तर कभी कटुता से नहीं दिया।",
+          "मदीना बसने के बाद फ़रिश्ते जिब्रील ने पड़ोसी के अधिकारों की इतनी बार ताकीद की कि सहीह अल-बुख़ारी (6014 और 6015) के अनुसार पैग़म्बर ﷺ ने स्वयं कहा: 'जिब्रील मुझे पड़ोसी के बारे में निरंतर उपदेश देते रहे, यहाँ तक कि मुझे लगा कि वे उसे उत्तराधिकारी बना देंगे!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6014 & 6015 (Jibril's repeated counsel on the neighbor until the Prophet thought he would inherit)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6014"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Practical Prophetic Teachings: Sharing Broth, Humble Gifts, Property Courtesy, and Non-Muslim Neighbors",
+        "ur": "3. عملی نبوی ہدایات: شوربے میں پانی بڑھانا، معمولی تحفے کی قدر، دیوار میں تعاون اور غیر مسلم پڑوسی",
+        "ar": "3. تطبيقات نبوية عملية: إكثار المرق، والهدية اليسيرة، والتيسير في المرافق، وإكرام الجار غير المسلم",
+        "hi": "3. व्यावहारिक पैग़म्बरी शिक्षाएँ: भोजन साझा करना, छोटे उपहार का सम्मान, दीवार में सहयोग और गैर-मुस्लिम पड़ोसी"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet ﷺ translated neighborliness into remarkably down-to-earth daily habits achievable even by impoverished households. In Sahih Muslim (2625), he advised Abu Dharr (RA): 'O Abu Dharr, when you cook stew (maraqah), increase its broth (water) and look after your neighbors (ta'ahhad jiranak).' He also dismantled social embarrassment over modest gifts, instructing women in Sahih al-Bukhari (2566 and 6017): 'O Muslim women, never look down upon a gift from or for a neighbor, even if it is only a sheep's trotter (firsin shah)!' When Aishah (RA) asked which of her two neighbors should receive a single gift she had on hand, the Prophet ﷺ gave a practical rule in Sahih al-Bukhari (6020): 'To the one whose door is nearest to yours.'",
+          "Beyond food and gifts, the Prophet ﷺ legislated everyday civic courtesy between adjacent homeowners. In Sahih al-Bukhari (2463) and Sahih Muslim (1609), he instructed: 'None of you should prevent his neighbor from fixing a wooden beam into his wall'—preventing petty boundary quarrels when assisting a neighbor causes no genuine structural harm. When a neighbor had a right of preemption (shuf'ah) over an adjacent shared property, Islamic law honored that proximity (Sahih al-Bukhari 2258).",
+          "Crucially, these rights embraced non-Muslim neighbors without hesitation. The Prophet ﷺ personally visited his sick Jewish young neighbor in Madinah (Sahih al-Bukhari 1356), traded honorably with Jewish neighbors—even mortgaging his iron armor with one for household barley (Sahih al-Bukhari 2916)—and his senior companion Abdullah ibn Amr ibn al-As (RA) famously asked his household upon slaughtering a sheep (recorded in Jami' at-Tirmidhi and Al-Adab al-Mufrad): 'Have you gifted a portion to our Jewish neighbor?' repeating the question three times while citing Jibril's advice on the neighbor."
+        ],
+        "ur": [
+          "نبی کریم ﷺ نے ہمسائیگی کو نہایت سادہ اور عملی روزمرہ عادات میں ڈھالا جن پر غریب ترین گھرانا بھی عمل کر سکتا ہے۔ صحیح مسلم (2625) میں آپ نے حضرت ابوذر رضی اللہ عنہ کو نصیحت فرمائی: 'اے ابوذر! جب تم سالن پکاؤ تو اس کا شوربا بڑھا لو اور اپنے پڑوسیوں کا خیال رکھو۔' معمولی تحفے پر شرمندگی ختم کرتے ہوئے صحیح البخاری (2566 اور 6017) میں فرمایا: 'اے مسلمان عورتو! کوئی پڑوسن اپنی پڑوسن کے لیے کسی تحفے کو حقیر نہ سمجھے خواہ بکری کا کھر ہی کیوں نہ ہو!' اور جب حضرت عائشہ رضی اللہ عنہا نے پوچھا کہ دو پڑوسیوں میں سے ہدیہ کسے پہلے بھیجوں تو صحیح البخاری (6020) میں فرمایا: 'جس کا دروازہ تم سے زیادہ قریب ہو۔'",
+          "کھانے اور تحائف سے آگے بڑھ کر آپ نے پڑوسیوں کے درمیان تعمیراتی و شہری تعاون کا قانون مقرر فرمایا: صحیح البخاری (2463) اور صحیح مسلم (1609) میں فرمایا کہ کوئی شخص اپنے پڑوسی کو اپنی دیوار میں شہتیر گاڑنے سے نہ روکے (بشرطیکہ نقصان نہ ہو)، اور حقِ شفعہ (صحیح البخاری 2258) کے ذریعے پڑوسی کی سہولت کا لحاظ رکھا۔",
+          "یہ حقوق غیر مسلم پڑوسیوں کو بھی پوری طرح شامل تھے۔ آپ خود بیمار یہودی نوجوان کی عیادت کو تشریف لے گئے (صحیح البخاری 1356)، یہودی پڑوسی سے باعزت معاملات رکھے (صحیح البخاری 2916)، اور حضرت عبداللہ بن عمرو بن عاص رضی اللہ عنہما بکری ذبح ہونے پر تین بار پوچھتے تھے: 'کیا تم نے ہمارے یہودی پڑوسی کو حصہ بھیجا؟' اور دلیل میں پڑوسی کے متعلق حضرت جبرائیل کی وصیت سناتے تھے۔"
+        ],
+        "ar": [
+          "حوّل النبي ﷺ حق الجوار إلى ممارسات يومية ميسرة في متناول الغني والفقير؛ فأوصى أبا ذر في صحيح مسلم (2625): إذا طبخت مرقة فأكثر ماءها وتعاهد جيرانك. وأزال الحرج عن الهدية اليسيرة في صحيح البخاري (2566 و6017): يا نساء المسلمات لا تحقرن جارة لجارتها ولو فرسن شاة. ولما سألته عائشة عن أولى جارين بهدية قال في صحيح البخاري (6020): إلى أقربهما منك باباً.",
+          "ونظّم التيسير العمراني بين الجيران في صحيح البخاري (2463) وصحيح مسلم (1609): لا يمنع جار جاره أن يغرز خشبه في جداره، وأقر حق الشفعة دفعاً للضرر.",
+          "وشملت هذه الحقوق الجار غير المسلم؛ فعاد النبي ﷺ غلاماً يهودياً مريضاً (البخاري 1356)، وتعامل بأمانة مع جيرانه اليهود (البخاري 2916)، وكان عبد الله بن عمرو رضي الله عنهما إذا ذُبحت له شاة سأل أهله مراراً: أهديتم لجارنا اليهودي؟ مستدلاً بوصية جبريل بالجار."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ ने पड़ोसी-धर्म को अत्यंत सरल दैनिक आदतों में ढाला। सहीह मुस्लिम (2625) में उन्होंने अबू ज़र (रज़ि.) को उपदेश दिया: 'जब तुम सालन पकाओ तो उसमें शोरबा बढ़ा दो और अपने पड़ोसियों को भी बाँटो।' छोटे उपहार के संकोच को मिटाते हुए सहीह अल-बुख़ारी (2566 व 6017) में कहा कि कोई पड़ोसी किसी उपहार को तुच्छ न समझे, चाहे वह बकरी का छोटा-सा हिस्सा ही क्यों न हो। और आयशा (रज़ि.) को बताया (सहीह अल-बुख़ारी 6020) कि जिसका दरवाज़ा सबसे निकट हो, पहले उसे भेंट दो।",
+          "सहीह अल-बुख़ारी (2463) और सहीह मुस्लिम (1609) में उन्होंने आपसी सहयोग सिखाया कि यदि नुकसान न हो तो कोई अपने पड़ोसी को अपनी दीवार में शहतीर लगाने से न रोके।",
+          "इन अधिकारों में गैर-मुस्लिम पड़ोसी भी पूर्णतः सम्मिलित थे। पैग़म्बर ﷺ स्वयं बीमार यहूदी बालक का हालचाल पूछने गए (सहीह अल-बुख़ारी 1356), यहूदी पड़ोसी से ईमानदार लेन-देन रखा (सहीह अल-बुख़ारी 2916), और उनके साथी अब्दुल्लाह बिन अम्र (रज़ि.) बकरी ज़बह होने पर बार-बार पूछते थे: 'क्या हमारे यहूदी पड़ोसी को हिस्सा भेजा गया?'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2625 (Increasing broth to share with neighbors) and Hadith 1609 (Allowing a neighbor to fix a beam in one's wall)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2625"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6017 (Never belittling a small neighborly gift), Hadith 6020 (Nearest door first), and Hadith 2463 (Wall-beam courtesy)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6017"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. People Involved: Companions Who Exemplified Neighborly Care",
+        "ur": "4. متعلقہ شخصیات: حسنِ جوار کے علمبردار صحابہ",
+        "ar": "4. الشخصيات المرتبطة: نماذج الصحابة في رعاية حق الجار",
+        "hi": "4. प्रमुख व्यक्तित्व: पड़ोसी-धर्म का आदर्श प्रस्तुत करने वाले साथी"
+      },
+      "paragraphs": {
+        "en": [
+          "The prophetic teachings on neighbors were transmitted and lived vigorously by Aishah (RA), Abdullah ibn Umar (RA), Abu Hurayrah (RA), Abu Dharr al-Ghifari (RA), Abu Shurayh al-Khuza'i (RA), and Abdullah ibn Amr ibn al-As (RA). Each embodied neighborliness differently: Aishah (RA) sought precision on how to prioritize nearby households; Abu Dharr (RA) carried the prophetic broth principle to impoverished families; Abdullah ibn Amr (RA) demonstrated unhesitating generosity toward his Jewish neighbor; and Abu Hurayrah (RA) transmitted the strongest prophetic warnings tying faith directly to honoring and protecting neighbors.",
+          "Through their conduct, the earliest Muslim neighborhoods became places where widows, orphans, travelers, and elderly residents never felt abandoned behind closed doors."
+        ],
+        "ur": [
+          "پڑوسیوں کے حقوق کی یہ تعلیمات حضرت عائشہ، حضرت عبداللہ بن عمر، حضرت ابوہریرہ، حضرت ابوذر غفاری، حضرت ابوشریح خزاعی اور حضرت عبداللہ بن عمرو بن عاص رضی اللہ عنہم نے روایت بھی کیں اور عملاً برت کر دکھائیں۔ حضرت عائشہ نے قریبی دروازے کی ترجیح سیکھی، حضرت ابوذر نے غریب پڑوسیوں میں کھانا بانٹنے کا پیغام عام کیا، اور حضرت عبداللہ بن عمرو نے یہودی پڑوسی کے حق کی عملی مثال قائم کی۔",
+          "ان کے عملی کردار نے ابتدائی مسلم محلوں کو ایسی پناہ گاہ بنا دیا جہاں کوئی بیوہ، یتیم، مسافر یا بزرگ خود کو تنہا اور بے یارومددگار محسوس نہیں کرتا تھا۔"
+        ],
+        "ar": [
+          "نقل هذه التعاليم وطبقها عملياً كبار الصحابة كعائشة وابن عمر وأبي هريرة وأبي ذر وأبي شريح وعبد الله بن عمرو رضي الله عنهم؛ فجعلوا الأحياء المسلمة الأولى بيئات متماسكة لا يشعر فيها اليتيم أو الأرملة أو المسن بالعزلة والخذلان."
+        ],
+        "hi": [
+          "पड़ोसियों के अधिकारों की इन शिक्षाओं को आयशा, इब्न उमर, अबू हुरैरा, अबू ज़र और अब्दुल्लाह बिन अम्र (रज़ि.) ने न केवल संकलित किया बल्कि अपने जीवन में उतारा—जिससे आरंभिक मुस्लिम बस्तियाँ ऐसी सुरक्षित जगह बनीं जहाँ कोई विधवा, अनाथ या वृद्ध अकेला महसूस नहीं करता था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6016 (Narrated by Abu Shurayh al-Khuza'i — faith tied to neighbor's safety)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6016"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Urban Context: Close-Knit Courtyards and Shared Alleyways of Madinah",
+        "ur": "5. مقامات اور شہری ماحول: مدینہ کی متصل بستیاں اور مشترکہ گلیاں",
+        "ar": "5. الأماكن والسياق العمراني: الدور المتلاصقة والأزقة المشتركة في المدينة",
+        "hi": "5. स्थान और नगरीय संदर्भ: मदीना के सटे हुए घर और साझा गलियाँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Homes in seventh-century Madinah stood wall-to-wall along narrow sandy lanes, often sharing boundary walls, rainwater drainage, wells, and shaded courtyards. Sound, cooking aromas, smoke, livestock noise, and line-of-sight privacy crossed easily from one home to the next. That physical closeness meant that small inconsiderate actions—dumping refuse in a lane, peeking into a courtyard, blocking access, or raising a wall selfishly—immediately disrupted an entire neighborhood.",
+          "The Prophet's ﷺ neighborhood guidelines—forbidding peeking into private homes (Sahih al-Bukhari 6241), forbidding blocking or fouling public lanes, urging sharing food aromas with nearby households, and encouraging friendly greetings—directly addressed the lived realities of dense urban living, making them remarkably relevant to modern apartment buildings and city streets."
+        ],
+        "ur": [
+          "ساتویں صدی کے مدینہ کے گھر تنگ گلیوں میں دیوار سے دیوار ملا کر بنے ہوئے تھے جن کی سرحدی دیواریں، راستے، کنویں اور نالیاں اکثر مشترک ہوتیں۔ آوازیں، کھانے کی خوشبو، دھواں اور پردہ داری کے مسائل ایک گھر سے دوسرے گھر تک آسانی سے منتقل ہو جاتے تھے۔ ایسی قربت میں معمولی بے احتیاطی—گلی میں کوڑا پھینکنا، جھانکنا یا راستہ روکنا—پورے محلے کا سکون برباد کر سکتی تھی۔",
+          "نبی کریم ﷺ کی ہدایات—گھروں میں جھانکنے کی ممانعت (صحیح البخاری 6241)، راستوں کی صفائی، کھانے میں پڑوسیوں کی شرکت اور سلام کو عام کرنا—گنجان شہری زندگی کے عملی مسائل کا براہِ راست حل تھیں، جو آج کے فلیٹوں اور شہروں میں بھی اتنی ہی برمحل ہیں۔"
+        ],
+        "ar": [
+          "كانت دور المدينة متلاصقة في أزقة ضيقة تشترك غالباً في الجدران والطرقات والآبار، فكانت الأصوات والروائح والخصوصية أموراً يومية حساسة. ومن ثمّ جاءت التوجيهات النبوية—كالنهي عن التطلع في بيوت الآخرين (البخاري 6241)، وكف الأذى عن الطريق، وتبادل الطعام، وإفشاء السلام—علاجاً عملياً دقيقاً لواقع السكن المتقارب، وهو ما يجعلها حاضرة بقوة في الشقق والمدن الحديثة."
+        ],
+        "hi": [
+          "सातवीं सदी के मदीना में घर सँकरी गलियों में दीवार से दीवार सटाकर बने थे। ध्वनि, भोजन की सुगंध और निजता आसानी से एक घर से दूसरे घर तक पहुँचती थी। पैग़म्बर ﷺ के नियम—दूसरों के घरों में झाँकने की मनाही (सहीह अल-बुख़ारी 6241), गली साफ़ रखना, भोजन बाँटना और अभिवादन करना—घनी शहरी बसावट की वास्तविक चुनौतियों का समाधान थे, जो आज के अपार्टमेंट और शहरों में भी उतने ही प्रासंगिक हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6241 (Strict sanctity of household privacy against peeking)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6241"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: The Three Tiers of Neighbors in Surah an-Nisa (4:36)",
+        "ur": "6. قرآنی دلائل: سورۃ النساء (4:36) میں پڑوسیوں کے تین درجات",
+        "ar": "6. الأدلة القرآنية: أصناف الجيران الثلاثة في سورة النساء (4:36)",
+        "hi": "6. क़ुरआनी प्रमाण: सूरह अन-निसा (4:36) में पड़ोसियों की तीन श्रेणियाँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Surah an-Nisa (4:36) provides the grand constitutional charter of Islamic social ethics, moving seamlessly from monotheism to human solidarity: 'Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor (al-jar dhil-qurba), the distant/stranger neighbor (al-jar al-junub), the companion at your side (as-sahib bil-janb), the traveler, and those under your care.'",
+          "Classical exegetes such as Ibn Kathir explain the richness of these three neighbor categories: (1) al-jar dhil-qurba refers to a neighbor who shares kinship or faith with you; (2) al-jar al-junub refers to a neighbor unrelated by blood or faith (including non-Muslim neighbors); and (3) as-sahib bil-janb encompasses the person temporarily beside you—a travel companion, a coworker at the next desk, a fellow student, or a spouse. All three are owed Ihsan (active excellence and kindness) directly by Quranic command."
+        ],
+        "ur": [
+          "سورۃ النساء (4:36) اسلامی معاشرت کا جامع آئین پیش کرتی ہے جس میں توحیدِ الٰہی کے فوراً بعد انسانی حقوق بیان ہوئے: 'اللہ کی عبادت کرو اور اس کے ساتھ کسی کو شریک نہ ٹھہراؤ، اور والدین، رشتہ داروں، یتیموں، مسکینوں، قرابت دار پڑوسی (الجار ذی القربیٰ)، اجنبی پڑوسی (الجار الجنب)، پاس بیٹھنے والے ساتھی (الصاحب بالجنب) اور مسافر کے ساتھ احسان کرو۔'",
+          "امام ابن کثیر سمیت مفسرین ان تینوں اصطلاحات کی وسعت بیان کرتے ہیں: قرابت دار پڑوسی، غیر قرابت دار یا غیر مسلم پڑوسی، اور پاس کا ساتھی یعنی ہم سفر، ہم کار یا ہم جماعت—ان سب کے ساتھ حسنِ سلوک براہِ راست قرآنی فریضہ ہے۔"
+        ],
+        "ar": [
+          "تضع سورة النساء (4:36) الميثاق الاجتماعي الجامع للأخلاق الإسلامية بقرن التوحيد بالإحسان إلى الوالدين والأقارب واليتامى والمساكين والجار ذي القربى والجار الجنب والصاحب بالجنب وابن السبيل.",
+          "ويوضح المفسرون كابن كثير شمول هذه الأوصاف للجار القريب في النسب أو الدين، والجار الأجنبي أو غير المسلم، والرفيق الملازم في السفر أو العمل أو المجلس؛ فلكل منهم حق الإحسان بنص القرآن."
+        ],
+        "hi": [
+          "सूरह अन-निसा (4:36) इस्लामी सामाजिक नैतिकता का महान चार्टर है, जो एकेश्वरवाद के तुरंत बाद माता-पिता, संबंधियों, अनाथों, निर्धनों के साथ तीन प्रकार के पड़ोसियों से भलाई (इहसान) का आदेश देती है: (1) संबंधी पड़ोसी (अल-जार ज़िल-क़ुर्बा), (2) गैर-संबंधी या भिन्न धर्म वाला पड़ोसी (अल-जार अल-जुनुब), और (3) बगल का साथी (अस-साहिब बिल-जंब—जैसे सहयात्री या सहकर्मी)।"
+        ]
+      },
+      "arabicQuote": "وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا وَبِذِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينِ وَالْجَارِ ذِي الْقُرْبَىٰ وَالْجَارِ الْجُنُبِ وَالصَّاحِبِ بِالْجَنبِ",
+      "quoteTranslation": {
+        "en": "Worship Allah and associate nothing with Him, and do good to parents, relatives, orphans, the needy, the near neighbor, the distant neighbor, and the companion at your side. (Surah an-Nisa 4:36)",
+        "ur": "اللہ کی عبادت کرو اور اس کے ساتھ کسی کو شریک نہ کرو، اور والدین، قرابت داروں، یتیموں، مسکینوں، رشتہ دار پڑوسی، اجنبی پڑوسی اور پاس کے ساتھی کے ساتھ احسان کرو۔ (سورۃ النساء 4:36)",
+        "ar": "سورة النساء (4:36): اقتران الإحسان إلى الجار بأصنافه الثلاثة بأعظم أصل وهو التوحيد.",
+        "hi": "अल्लाह की उपासना करो और उसके साथ किसी को साझी न ठहराओ, तथा माता-पिता, संबंधियों, अनाथों, निर्धनों, निकट पड़ोसी, दूर के पड़ोसी और बगल के साथी से भलाई करो। (सूरह अन-निसा 4:36)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa 4:36 (Divine mandate of excellence toward all categories of neighbors)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/36"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Faith Cannot Coexist with Harming One's Neighbor",
+        "ur": "7. مستند احادیث: پڑوسی کو ایذا دینا اور کامل ایمان ایک ساتھ جمع نہیں ہو سکتے",
+        "ar": "7. الأدلة من الحديث الصحيح: نفي كمال الإيمان عمن يؤذي جاره",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: पड़ोसी को पीड़ा देना और सच्चा ईमान साथ नहीं रह सकते"
+      },
+      "paragraphs": {
+        "en": [
+          "Few ethical warnings in the entire Hadith corpus carry greater gravity than the Prophet's ﷺ solemn triple oath in Sahih al-Bukhari (6016): 'By Allah, he does not believe! By Allah, he does not believe! By Allah, he does not believe!' Alarmed, the companions asked: 'Who, O Messenger of Allah?' He answered: 'The one whose neighbor is not safe from his harm and misconduct (alladhi la ya'manu jaruhu bawa'iqahu).' Similarly, Sahih Muslim (46) warns starkly: 'He will not enter Paradise whose neighbor is not safe from his harm.'",
+          "Positively, Sahih al-Bukhari (6018) and Sahih Muslim (47) connect active generosity to faith in Allah and the Last Day: 'Whoever believes in Allah and the Last Day, let him speak good or remain silent; whoever believes in Allah and the Last Day, let him honor his neighbor (fal-yukrim jarahu); and whoever believes in Allah and the Last Day, let him honor his guest.' And in Musnad Ahmad and Al-Adab al-Mufrad (authenticated by Hadith scholars), the Prophet ﷺ clarified that abundant voluntary night prayer and fasting cannot rescue a person who abuses neighbors with a sharp tongue, whereas modest obligatory worship paired with harmlessness and kindness toward neighbors leads to Paradise."
+        ],
+        "ur": [
+          "ذخیرۂ حدیث میں چند ہی تنبیہات اتنی سخت ہیں جتنی صحیح البخاری (6016) میں نبی کریم ﷺ کی تین بار قسم ہے: 'اللہ کی قسم وہ مومن نہیں! اللہ کی قسم وہ مومن نہیں! اللہ کی قسم وہ مومن نہیں!' صحابہ نے گھبرا کر پوچھا: کون یا رسول اللہ؟ فرمایا: 'وہ شخص جس کا پڑوسی اس کی شرارتوں اور ایذا سے محفوظ نہ ہو۔' اسی طرح صحیح مسلم (46) میں سخت وعید ہے: 'وہ شخص جنت میں داخل نہ ہوگا جس کا پڑوسی اس کی تکلیف سے محفوظ نہ ہو۔'",
+          "مثبت پہلو سے صحیح البخاری (6018) اور صحیح مسلم (47) میں ایمان باللہ اور یومِ آخرت کا براہِ راست تقاضا بیان فرمایا: 'جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے اسے چاہیے کہ اپنے پڑوسی کا اکرام کرے۔' اور مسند احمد و الادب المفرد کی معروف مستند روایت میں واضح فرمایا کہ کثرتِ نوافل و روزے اس شخص کو نہیں بچا سکتے جو اپنی زبان سے پڑوسیوں کو ستاتا ہو۔"
+        ],
+        "ar": [
+          "من أشد التحذيرات الأخلاقية في السنة قسم النبي ﷺ ثلاثاً في صحيح البخاري (6016): والله لا يؤمن، والله لا يؤمن، والله لا يؤمن! قيل: من يا رسول الله؟ قال: الذي لا يأمن جاره بوائقه. وفي صحيح مسلم (46): لا يدخل الجنة من لا يأمن جاره بوائقه.",
+          "ومن الجانب الإيجابي ربط الإيمان بإكرام الجار في صحيح البخاري (6018) وصحيح مسلم (47): من كان يؤمن بالله واليوم الآخر فليكرم جاره. وبيّن في مسند أحمد والأدب المفرد أن كثرة نوافل الصلاة والصيام لا تشفع لمن يؤذي جيرانه بلسانه."
+        ],
+        "hi": [
+          "हदीस-साहित्य की सबसे गंभीर चेतावनियों में से एक सहीह अल-बुख़ारी (6016) में पैग़म्बर ﷺ की तीन बार की शपथ है: 'अल्लाह की क़सम, वह ईमान वाला नहीं! अल्लाह की क़सम, वह ईमान वाला नहीं! अल्लाह की क़सम, वह ईमान वाला नहीं!' साथियों के पूछने पर उन्होंने उत्तर दिया: 'वह व्यक्ति जिसका पड़ोसी उसकी शरारतों और पीड़ा से सुरक्षित न हो।' सहीह मुस्लिम (46) में चेतावनी है: 'वह जन्नत में प्रवेश नहीं करेगा जिसका पड़ोसी उसकी पीड़ा से सुरक्षित न हो।'",
+          "सकारात्मक रूप से सहीह अल-बुख़ारी (6018) और सहीह मुस्लिम (47) में उन्होंने कहा: 'जो अल्लाह और अंतिम दिन पर ईमान रखता है, वह अपने पड़ोसी का सम्मान करे।' और मुसनद अहमद व अल-अदब अल-मुफ़रद में स्पष्ट किया कि अतिरिक्त नमाज़ें और रोज़े उस व्यक्ति को नहीं बचा सकते जो अपनी वाणी से पड़ोसियों को कष्ट देता है।"
+        ]
+      },
+      "arabicQuote": "مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ",
+      "quoteTranslation": {
+        "en": "Jibril kept advising me regarding the neighbor until I thought he would make him an heir. (Sahih al-Bukhari 6014; Sahih Muslim 2624)",
+        "ur": "جبرائیل مجھے پڑوسی کے بارے میں مسلسل وصیت کرتے رہے یہاں تک کہ مجھے گمان ہوا کہ اسے وارث بنا دیں گے۔ (صحیح البخاری 6014؛ صحیح مسلم 2624)",
+        "ar": "متفق عليه: صحيح البخاري (6014) وصحيح مسلم (2624) عن عائشة رضي الله عنها.",
+        "hi": "जिब्रील मुझे पड़ोसी के बारे में निरंतर उपदेश देते रहे, यहाँ तक कि मुझे लगा कि वे उसे उत्तराधिकारी बना देंगे। (सहीह अल-बुख़ारी 6014; सहीह मुस्लिम 2624)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6016 (Neighbor's safety from harm) and Hadith 6018 (Honoring one's neighbor as a sign of faith)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6018"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 46 (Warning against harming neighbors), Hadith 47 (Honoring neighbors), and Hadith 2624 (Jibril's counsel)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:46"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: The Four Progressive Levels of Good Neighborliness",
+        "ur": "8. علمی تشریحات: حسنِ جوار کے چار تدریجی درجات",
+        "ar": "8. الشروح العلمية: مراتب الإحسان إلى الجار الأربع عند العلماء",
+        "hi": "8. विद्वानों की व्याख्या: अच्छे पड़ोसी-धर्म के चार क्रमिक स्तर"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars such as Imam al-Ghazali, Hafiz Ibn Hajar, and Imam Ibn Abi Jamrah systematize the rights of a neighbor into four progressive stages: (1) Refraining completely from all harm (kaff al-adha)—whether noise, trash, gossip, blocking access, violating privacy, or encroachment; (2) Protecting the neighbor actively—safeguarding their home, family, and reputation when they are away; (3) Practicing proactive kindness (Ihsan)—greeting warmly, sharing meals and small gifts, visiting during illness, congratulating in joy, and consoling in bereavement; and (4) Enduring minor neighborhood inconveniences patiently (ihtimal al-adha) without escalating petty irritations into lifelong feuds.",
+          "Jurists further explain the classical hierarchy of rights: a neighbor who is a Muslim relative holds three rights (kinship, faith, and neighborhood); a non-relative Muslim neighbor holds two rights (faith and neighborhood); and a non-Muslim neighbor holds the full, binding sacred right of neighborhood—requiring safety, respect, kindness, and fair dealing."
+        ],
+        "ur": [
+          "امام غزالی اور حافظ ابن حجر جیسے علما حسنِ جوار کے چار تدریجی درجات بیان کرتے ہیں: (1) ہر قسم کی ایذا سے مکمل اجتناب—شور، کچرا، غیبت، راستہ روکنا یا پردے میں مداخلت سے بچنا؛ (2) پڑوسی کی غیر موجودگی میں اس کے گھر، خاندان اور عزت کی حفاظت؛ (3) عملی احسان—سلام، کھانا و تحفے بانٹنا، بیمار پرسی، خوشی میں مبارکباد اور غم میں تعزیت؛ اور (4) پڑوسی کی معمولی تکلیف کو صبر و تحمل سے برداشت کرنا تاکہ چھوٹی باتیں مستقل دشمنی نہ بنیں۔",
+          "فقہا یہ بھی بیان کرتے ہیں کہ رشتہ دار مسلم پڑوسی کے تین حقوق (رشتہ داری، اسلام، ہمسائیگی)، غیر رشتہ دار مسلم پڑوسی کے دو حقوق (اسلام، ہمسائیگی)، اور غیر مسلم پڑوسی کا ہمسائیگی کا مکمل اور واجب حق ہے جس میں تحفظ، احترام اور احسان شامل ہیں۔"
+        ],
+        "ar": [
+          "يرتب العلماء—كابن حجر والغزالي—الإحسان إلى الجار على أربع مراتب: كف الأذى مطلقاً، وحماية الجار في غيبته، وبذل المعروف والإحسان بالمواساة والهدية وعيادة المريض، ثم أعلى المراتب وهو احتمال أذى الجار بالصبر والحلم.",
+          "ويفصّلون أن للجار القريب المسلم ثلاثة حقوق، وللمسلم غير القريب حقين، وللجار غير المسلم حق الجوار كاملاً في الأمان والإكرام والبر."
+        ],
+        "hi": [
+          "इमाम ग़ज़ाली और हाफ़िज़ इब्न हजर जैसे विद्वान पड़ोसी-धर्म के चार स्तर बताते हैं: (1) किसी भी प्रकार की पीड़ा से पूर्ण परहेज़ (शोर, कचरा, चुगली, रास्ता रोकना या निजता भंग करना); (2) उनकी अनुपस्थिति में उनके घर और सम्मान की रक्षा; (3) सक्रिय भलाई (अभिवादन, भोजन साझा करना, बीमारी में हाल पूछना, सुख-दुख में साथ देना); और (4) छोटी-मोटी असुविधाओं को धैर्यपूर्वक सहन करना।",
+          "विद्वान स्पष्ट करते हैं कि गैर-मुस्लिम पड़ोसी का भी सुरक्षा, सम्मान और सद्भाव का पूर्ण और अनिवार्य पड़ोस-अधिकार होता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Fath al-Bari bi-Sharh Sahih al-Bukhari",
+          "author": "Hafiz Ibn Hajar al-Asqalani",
+          "referenceDetail": "Commentary on Kitab al-Adab — the four levels of neighborly ethics (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Hadith Chapters",
+        "ur": "9. متعلقہ تاریخی مآخذ اور ابوابِ حدیث",
+        "ar": "9. المصادر التاريخية وأبواب الحديث المعتمدة",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और हदीस अध्याय"
+      },
+      "paragraphs": {
+        "en": [
+          "The textual backbone of this chapter comes directly from Tier-1 sources: Surah an-Nisa (4:36), Sahih al-Bukhari (Hadiths 1356, 2258, 2463, 2566, 2916, 6014–6020, 6241), and Sahih Muslim (Hadiths 46, 47, 1609, 2624, 2625). Supporting Tier-2 works include Imam al-Bukhari's dedicated ethics compendium Al-Adab al-Mufrad, Musnad Ahmad, Jami' at-Tirmidhi, Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس باب کی علمی بنیاد براہِ راست درجہ اوّل کے مآخذ پر قائم ہے: سورۃ النساء (4:36)، صحیح البخاری (1356، 2258، 2463، 2566، 2916، 6014-6020، 6241) اور صحیح مسلم (46، 47، 1609، 2624، 2625)، جبکہ تکمیلی شواہد الادب المفرد، مسند احمد، زاد المعاد اور البدایہ والنہایہ میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تستند مادة هذا الفصل إلى سورة النساء (4:36) وصحيح البخاري (1356، 2258، 2463، 2566، 2916، 6014-6020، 6241) وصحيح مسلم (46، 47، 1609، 2624، 2625)، إلى جانب الأدب المفرد للبخاري وزاد المعاد والبداية والنهاية والرحيق المختوم."
+        ],
+        "hi": [
+          "इस अध्याय का तथ्यात्मक आधार सूरह अन-निसा (4:36), सहीह अल-बुख़ारी (1356, 2258, 2463, 2566, 2916, 6014-6020, 6241) और सहीह मुस्लिम (46, 47, 1609, 2624, 2625) पर आधारित है, और अल-अदब अल-मुफ़रद, ज़ाद अल-मआद तथा अल-बिदाया वल-निहाया से पुष्ट है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Prophetic social etiquette and community ethics in Madinah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Clarifications: Defining the Geographic Radius of a Neighbor",
+        "ur": "10. فقہی وضاحتیں: پڑوسی کی جغرافیائی حد اور عرفی دائرہ",
+        "ar": "10. التفصيلات الفقهية: تحديد نطاق الجوار الجغرافي",
+        "hi": "10. शास्त्रीय स्पष्टीकरण: पड़ोस की भौगोलिक सीमा"
+      },
+      "paragraphs": {
+        "en": [
+          "Jurists note scholarly discussion on how far the definition of 'neighbor' extends beyond the house immediately touching one's wall. While several early authorities (such as az-Zuhri and al-Awza'i) cited a classical report mentioning forty houses in every direction—front, back, right, and left—Hadith critics note that the marfu' (directly prophetic) chain for the specific number 'forty' has technical weakness, though the principle of broad community care is universally endorsed. Most jurists conclude that while the nearest doors hold the foremost right (per Sahih al-Bukhari 6020), 'neighbor' encompasses everyone living in one's immediate street, block, or apartment building according to prevailing custom (urf)."
+        ],
+        "ur": [
+          "فقہا اس نکتے پر بحث کرتے ہیں کہ دیوار سے ملے گھر کے علاوہ پڑوسی کا دائرہ کہاں تک پھیلا ہوا ہے۔ اگرچہ بعض تابعین و سلف نے چاروں اطراف چالیس گھروں تک کے قول کو نقل کیا ہے، محدثین واضح کرتے ہیں کہ متعین عدد 'چالیس' کی مرفوع سند میں فنی ضعف ہے، البتہ وسیع تر ہمدردی کی روح سب کے نزدیک مسلم ہے۔ جمہور فقہا کے نزدیک سب سے پہلا حق قریب ترین دروازے کا ہے (صحیح البخاری 6020)، اور عرف کے مطابق پوری گلی، محلے یا اپارٹمنٹ عمارت کے مکین پڑوسی کے دائرے میں آتے ہیں۔"
+        ],
+        "ar": [
+          "ناقش الفقهاء حدود الجوار الجغرافية؛ فبينما ورد في بعض الآثار تحديده بأربعين داراً من كل جهة—مع تنبيه المحدثين إلى ضعف رفعه المسند—يجمع الفقهاء على أن الأقرب باباً أولى (البخاري 6020)، وأن العرف يوسّع مفهوم الجوار ليشمل أهل الزقاق أو البناية السكنية كلها."
+        ],
+        "hi": [
+          "विद्वानों ने इस विषय पर विचार किया है कि पड़ोसी की भौगोलिक सीमा कितनी दूर तक मानी जाए। यद्यपि कुछ आरंभिक कथनों में चारों ओर चालीस घरों का उल्लेख आता है (जिसकी सीधे पैग़म्बर से जुड़ी श्रृंखला तकनीकी रूप से कमज़ोर मानी जाती है), बहुमत न्यायविदों का मत है कि सबसे निकट दरवाज़ा प्रथम अधिकार रखता है (सहीह अल-बुख़ारी 6020) और स्थानीय प्रचलन के अनुसार पूरी गली या अपार्टमेंट के निवासी पड़ोसी माने जाते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6020 (Prioritizing the neighbor whose door is nearest)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6020"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Historical Impact on Islamic Urban Civilization",
+        "ur": "11. تاریخی اثرات اور اسلامی شہری تہذیب پر نقوش",
+        "ar": "11. الآثار التاريخية والانعكاسات على العمران والمدن الإسلامية",
+        "hi": "11. ऐतिहासिक परिणाम और इस्लामी नगरीय सभ्यता पर प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ neighborhood ethic literally shaped Islamic architecture and urban design across centuries. Historic Muslim cities—from Madinah and Damascus to Fez, Cairo, Cordoba, and Lahore—were planned with staggered doorways so neighbors would not peer into each other's courtyards, shared neighborhood mosques and public fountains, legal protections against smoky workshops or noisy structures harming residences, and strong neighborhood safety nets where hunger or grief in one house was immediately shared by the entire street.",
+          "Moreover, because neighborly kindness explicitly included non-Muslims, multi-faith neighborhoods in classical Islamic cities often enjoyed centuries of practical cooperation, shared trade, and personal friendship."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے حقوقِ ہمسائیگی نے صدیوں تک اسلامی فنِ تعمیر اور شہری منصوبہ بندی کی تشکیل کی۔ مدینہ اور دمشق سے لے کر فاس، قاہرہ، قرطبہ اور لاہور تک پرانے مسلم شہروں میں گھروں کے دروازے ایک دوسرے کے بالکل سامنے نہیں بنائے جاتے تھے تاکہ پردے کا لحاظ رہے، محلوں میں مشترکہ مساجد اور سبیلیں قائم تھیں، اور رہائشی علاقوں میں شور یا دھوئیں سے بچاؤ کے قانونی ضوابط موجود تھے۔",
+          "چونکہ حسنِ جوار میں غیر مسلم پڑوسی بھی شامل تھے، اس لیے تاریخی اسلامی شہروں میں مختلف مذاہب کے پڑوسی صدیوں تک باہمی تعاون اور امن کے ساتھ رہتے تھے۔"
+        ],
+        "ar": [
+          "شكّلت تعاليم الجوار النبوية العمرانَ الإسلامي عبر القرون؛ فصُمّمت أبواب الدور متخالفةً حفظاً للخصوصية، وتأسست قوانين فقهية تمنع الضرر بالضجيج أو الدخان أو حجب الهواء والضوء، وازدهرت أحياء متعددة الأديان سادها التعايش والتراحم."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की पड़ोसी-नैतिकता ने सदियों तक इस्लामी नगर-नियोजन और वास्तुकला को आकार दिया—घरों के द्वार इस तरह बनाए जाते थे कि निजता सुरक्षित रहे, शोर और धुएँ से बचाव के नियम बने, और बहु-धार्मिक मोहल्लों में सहयोग और सद्भाव की परंपरा विकसित हुई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Formation of harmonious neighborhood life in Madinah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from Prophetic Neighborliness",
+        "ur": "12. نبوی حقوقِ ہمسائیگی سے حاصل ہونے والے اسباق",
+        "ar": "12. الدروس المستفادة من الهدي النبوي في حقوق الجوار",
+        "hi": "12. पैग़म्बरी पड़ोसी-धर्म से मिलने वाली शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, piety is hollow if it does not make our neighbors safer and happier: praying at night while making life miserable for the family next door contradicts the explicit prophetic warning in Sahih al-Bukhari (6016). Second, never let embarrassment stop simple kindness—a warm greeting, a plate of home-cooked food, or a small fruit basket breaks modern urban isolation.",
+          "Third, extend equal warmth to Muslim and non-Muslim neighbors alike, letting lived goodness speak louder than words. Fourth, resolve disputes calmly and tolerate small everyday friction with grace."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ اگر ہماری عبادت ہمارے پڑوسیوں کو محفوظ اور مطمئن نہ بنا سکے تو وہ ادھوری ہے۔ دوسرا سبق یہ ہے کہ چھوٹی سی بھلائی—مسکراہٹ، سلام یا گھر کے کھانے کی ایک پلیٹ—کو کبھی معمولی نہ سمجھیں، یہی چیز شہری اجنبیت کو توڑتی ہے۔",
+          "تیسرا سبق یہ ہے کہ مسلم اور غیر مسلم پڑوسیوں کے ساتھ یکساں خیر خواہی رکھی جائے، اور چوتھا سبق یہ ہے کہ معمولی شکایات کو تحمل اور نرمی سے حل کیا جائے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن العبادة الحقة تثمر أماناً وإحساناً للجيران. والدرس الثاني ألا نستقل الهدية اليسيرة أو التحية الصادقة. والدرس الثالث شمول البر للجار المسلم وغير المسلم، والرابع معالجة الاحتكاك اليومي بالصبر والحلم."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि यदि हमारी उपासना पड़ोसियों के लिए शांति और सुरक्षा न लाए तो वह अधूरी है। दूसरी शिक्षा यह है कि छोटे सद्भाव—मुस्कान, अभिवादन या घर के भोजन की एक प्लेट—को कभी तुच्छ न समझें। तीसरी, मुस्लिम और गैर-मुस्लिम पड़ोसियों से समान प्रेम रखें, और चौथी, दैनिक असुविधाओं को धैर्य व विनम्रता से सुलझाएँ।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6014 & 6016 (Centrality of neighbor rights to genuine faith)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6016"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Apartment Buildings, Parking, Noise, and Belonging",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: فلیٹس، پارکنگ، شور اور شہری اپنائیت",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: الشقق السكنية والمواقف والهدوء والتواصل",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: अपार्टमेंट, पार्किंग, शोर और सामुदायिक अपनत्व"
+      },
+      "paragraphs": {
+        "en": [
+          "In modern cities where people often live for years in apartment towers without even knowing the names of neighbors across the hall, reviving the Prophet's ﷺ neighborhood Sunnah is both urgent and effortless. Start by learning neighbors' names, greeting them warmly in elevators and driveways, keeping late-night noise, music, and renovations considerate, never blocking someone else's driveway or parking space, disposing of trash cleanly, and respecting balcony and window privacy.",
+          "Take proactive joy in sharing a dish during Ramadan, Eid, or ordinary weekends, checking on elderly or single neighbors during heatwaves, storms, or illness, welcoming new families moving onto the street, and bringing the same ethic of as-sahib bil-janb to coworkers at the next desk and fellow passengers on public transit."
+        ],
+        "ur": [
+          "جدید شہروں اور فلیٹوں میں—جہاں لوگ برسوں ساتھ رہ کر بھی برابر والے کا نام نہیں جانتے—نبوی سنت زندہ کرنا نہایت آسان اور ضروری ہے۔ پڑوسیوں کے نام جاننا، لفٹ اور گلی میں مسکرا کر سلام کرنا، رات کے وقت شور سے بچنا، کسی کی پارکنگ یا گیٹ کے آگے گاڑی نہ کھڑی کرنا، صفائی کا خیال رکھنا اور بالکونی و کھڑکیوں کی پردہ داری کا احترام کرنا آج کی عملی ہمسائیگی ہے۔",
+          "رمضان، عید یا عام دنوں میں کھانا بانٹنا، بزرگ یا بیمار پڑوسیوں کی خبر گیری کرنا اور نئے آنے والے خاندانوں کو خوش آمدید کہنا بے حس شہروں کو زندہ اور مہربان بستیوں میں بدل دیتا ہے۔"
+        ],
+        "ar": [
+          "في المدن الحديثة والشقق المتقاربة يعني إحياء سنة الجوار معرفة أسماء الجيران، وإفشاء السلام في المصاعد والمداخل، وتجنب الإزعاج والضوضاء ليلاً، وعدم إغلاق مواقف السيارات أو الممرات، والحفاظ على نظافة المرافق المشتركة وخصوصية النوافذ.",
+          "كما يعني مشاركة الطعام في رمضان والأعياد، وتفقد كبار السن والمرضى، والترحيب بالوافدين الجدد، وتعميم هذا الخلق مع زملاء العمل بوصفهم من الصاحب بالجنب."
+        ],
+        "hi": [
+          "आधुनिक शहरों और अपार्टमेंट में—जहाँ लोग वर्षों तक बगल के पड़ोसी का नाम तक नहीं जानते—पैग़म्बरी सुन्नत को जीना अत्यंत सरल और आवश्यक है: पड़ोसियों के नाम जानना, मुस्कान के साथ अभिवादन करना, रात में शोर से बचना, किसी की पार्किंग या रास्ता न रोकना, स्वच्छता रखना और निजता का सम्मान करना।",
+          "रमज़ान, ईद या सामान्य दिनों में पकवान साझा करना, वृद्ध या बीमार पड़ोसियों की खबर लेना और नए परिवारों का स्वागत करना आधुनिक अकेलेपन को आत्मीय समुदाय में बदल देता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2625 (Sharing everyday meals with neighbors)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2625"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith references cited in this chapter are verifiable online via Quran.com and Sunnah.com across Sahih al-Bukhari and Sahih Muslim. For a dedicated classical collection focused extensively on neighborhood ethics and social courtesy, readers may consult Imam al-Bukhari's Al-Adab al-Mufrad alongside Fath al-Bari, Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر براہِ راست قابلِ تصدیق ہیں۔ حقوقِ ہمسائیگی اور معاشرتی آداب پر مزید مطالعے کے لیے امام بخاری کی 'الادب المفرد'، فتح الباری، زاد المعاد اور الرحیق المختوم نہایت مفید ہیں۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة في هذا الفصل موثقة عبر Quran.com وSunnah.com، وللمزيد في آداب الجوار يُرجع إلى الأدب المفرد للبخاري وفتح الباري وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सीधे सत्यापित की जा सकती हैं। पड़ोसी-धर्म पर विस्तृत अध्ययन के लिए इमाम बुख़ारी की अल-अदब अल-मुफ़रद और ज़ाद अल-मआद उपयोगी हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Adab al-Mufrad",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Dedicated chapters on the rights of Muslim and non-Muslim neighbors (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah an-Nisa 4:36 (Excellence to all three tiers of neighbors)",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/4/36"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 1356, 2258, 2463, 2566, 2916, 6014–6020, and 6241 on neighbor rights and privacy",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:6014"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 46, 47, 1609, 2624, and 2625 on safety, honoring neighbors, and sharing meals",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2625"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic social ethics and Madinan communal harmony",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Social transformation of Madinan neighborhoods",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Overview of community harmony and social ethics in the Seerah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

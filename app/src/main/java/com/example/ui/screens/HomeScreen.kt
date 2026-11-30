@@ -210,11 +210,18 @@ fun HomeScreen(
                 ) {
                     Text(
                         text = AppLocalization.get("app_name", language),
-                        style = MaterialTheme.typography.headlineMedium.copy(
-                            fontWeight = FontWeight.Bold,
-                            color = Color.White,
-                            fontSize = 28.sp
-                        )
+                        style = if (language == AppLanguage.URDU) {
+                            MaterialTheme.typography.headlineMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White
+                            )
+                        } else {
+                            MaterialTheme.typography.headlineMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White,
+                                fontSize = 28.sp
+                            )
+                        }
                     )
                     Spacer(modifier = Modifier.height(4.dp))
                     Text(
@@ -489,12 +496,14 @@ private fun HomeGridBox(
             }
 
             // Crisp localized button title anchored at bottom
+            val isUrduTile = com.example.ui.theme.LocalAppSettings.current.language == AppLanguage.URDU ||
+                com.example.ui.theme.containsUrduScript(item.title)
             Text(
                 text = item.title,
                 style = MaterialTheme.typography.titleSmall.copy(
                     fontWeight = FontWeight.Bold,
-                    fontSize = 14.sp,
-                    lineHeight = 18.sp,
+                    fontSize = if (isUrduTile) 13.sp else 14.sp,
+                    lineHeight = if (isUrduTile) 24.sp else 18.sp,
                     shadow = Shadow(
                         color = Color.Black.copy(alpha = 0.80f),
                         offset = Offset(0f, 1.5f),

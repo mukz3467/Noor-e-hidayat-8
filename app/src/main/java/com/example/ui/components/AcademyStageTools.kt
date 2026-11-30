@@ -27,6 +27,7 @@ import com.example.data.model.*
 import com.example.data.repository.MediaAndLearningData
 import com.example.data.repository.QuranAudioManager
 import com.example.data.repository.QuranLearningRepository
+import com.example.ui.screens.learning.QuranLearningBookStrings
 import com.example.ui.theme.QuranNaskhFontFamily
 
 /**
@@ -63,6 +64,33 @@ fun LazyListScope.stage7QaidaWorkspace(
                     label = { Text(label, fontWeight = if (activeToolTab == idx) FontWeight.Bold else FontWeight.Normal) },
                     colors = noorSelectableChipColors(),
                     modifier = Modifier.heightIn(min = 48.dp).testTag("stage7_tab_$idx")
+                )
+            }
+        }
+    }
+
+    item(key = "stage7_hafs_riwayah_guardrail") {
+        Surface(
+            shape = RoundedCornerShape(12.dp),
+            color = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.45f),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("stage7_hafs_riwayah_notice")
+        ) {
+            Column(
+                verticalArrangement = Arrangement.spacedBy(3.dp),
+                modifier = Modifier.padding(12.dp)
+            ) {
+                Text(
+                    text = QuranLearningBookStrings.hafsRiwayahTitle(language),
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                    color = MaterialTheme.colorScheme.primary
+                )
+                Text(
+                    text = QuranLearningBookStrings.hafsRiwayahBody(language),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
         }
@@ -274,7 +302,11 @@ fun LazyListScope.stage7QaidaWorkspace(
                         }
                         Text(
                             text = exp,
-                            style = MaterialTheme.typography.bodyMedium.copy(lineHeight = 22.sp),
+                            style = if (language == AppLanguage.URDU) {
+                                MaterialTheme.typography.bodyMedium
+                            } else {
+                                MaterialTheme.typography.bodyMedium.copy(lineHeight = 22.sp)
+                            },
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Spacer(modifier = Modifier.height(10.dp))
@@ -583,7 +615,11 @@ fun LazyListScope.stage8QuranUnderstandingWorkspace(
                         }
                         Text(
                             text = asbab,
-                            style = MaterialTheme.typography.bodyMedium.copy(lineHeight = 22.sp),
+                            style = if (language == AppLanguage.URDU) {
+                                MaterialTheme.typography.bodyMedium
+                            } else {
+                                MaterialTheme.typography.bodyMedium.copy(lineHeight = 22.sp)
+                            },
                             color = MaterialTheme.colorScheme.onSurface
                         )
 
@@ -673,6 +709,33 @@ fun LazyListScope.stage9HifzWorkspace(
 
                 Spacer(modifier = Modifier.height(10.dp))
                 AudioPronunciationController(surahNumber = 112, ayahNumber = 1, language = language)
+            }
+        }
+    }
+
+    item(key = "stage9_hifz_self_report_guardrail") {
+        Surface(
+            shape = RoundedCornerShape(12.dp),
+            color = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.45f),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("stage9_hifz_honesty_notice")
+        ) {
+            Column(
+                verticalArrangement = Arrangement.spacedBy(3.dp),
+                modifier = Modifier.padding(12.dp)
+            ) {
+                Text(
+                    text = QuranLearningBookStrings.hifzSelfReportTitle(language),
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                    color = MaterialTheme.colorScheme.primary
+                )
+                Text(
+                    text = QuranLearningBookStrings.hifzSelfReportBody(language),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
             }
         }
     }

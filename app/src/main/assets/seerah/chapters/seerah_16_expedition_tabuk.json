@@ -1,0 +1,652 @@
+{
+  "articleId": "seerah_16_expedition_tabuk",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter on the Expedition of Tabuk (Ghazwat al-Usrah, Rajab 9 AH / October 630 CE) is grounded primarily in Surah at-Tawbah (9:38–42, 92, 107–108, 117–118) and Tier-1 eyewitness narrations in Sahih al-Bukhari (Kitab al-Maghazi, Chapter on Ghazwat Tabuk, Hadiths 4416–4426—including the complete autobiographical account of Ka'b ibn Malik RA in Hadith 4418) and Sahih Muslim (Hadiths 2404, 2769). Strategic context and northern border treaties are verified through Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+    "ur": "غزوہ تبوک (غزوۃ العسرۃ، رجب ۹ ہجری / اکتوبر ۶۳۰ء) پر یہ تحقیقی باب بنیادی طور پر سورۃ التوبہ (۹: ۳۸–۴۲، ۹۲، ۱۰۷–۱۰۸، ۱۱۷–۱۱۸) اور صحیح بخاری (کتاب المغازی، باب غزوۃ تبوک ۴۴۱۶–۴۴۲۶—بشمول حضرت کعب بن مالکؓ کی مکمل چشم دید روایت ۴۴۱۸) و صحیح مسلم (۲۴۰۴، ۲۷۶۹) پر استوار ہے۔ جغرافیائی تفصیلات اور شمالی سرحدی معاہدوں کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول غزوة تبوك (غزوة العسرة، رجب سنة ٩ هـ / أكتوبر ٦٣٠م) أساساً إلى سورة التوبة (٩: ٣٨-٤٢، ٩٢، ١٠٧-١٠٨، ١١٧-١١٨) والروايات الصحيحة في صحيح البخاري (كتاب المغازي، باب غزوة تبوك ٤٤١٦-٤٤٢٦، بما فيها قصة كعب بن مالك الطويلة) وصحيح مسلم (٢٤٠٤، ٢٧٦٩)، مع التوثيق التاريخي من سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "तबूक अभियान (गज़वत अल-उसरा, रजब 9 हिजरी / अक्टूबर 630 ई.) पर यह शोध-आधारित अध्याय मुख्य रूप से सूरह अत-तौबा (9:38–42, 92, 107–108, 117–118) तथा सहीह अल-बुखारी (4416–4426, जिसमें काब इब्न मालिक रज़ि. का संपूर्ण विवरण 4418 शामिल है) और सहीह मुस्लिम (2404, 2769) की प्रामाणिक हदीसों पर आधारित है। ऐतिहासिक विश्लेषण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से सत्यापित है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Northern Frontier Threat and the Hour of Hardship",
+        "ur": "تاریخی پس منظر: شمالی سرحد کا خطرہ اور ساعتِ عسرت",
+        "ar": "الخلفية التاريخية: تهديد الحدود الشمالية وساعة العسرة",
+        "hi": "ऐतिहासिक पृष्ठभूमि: उत्तरी सीमा का संकट और कठिनाई की घड़ी"
+      },
+      "paragraphs": {
+        "en": [
+          "By the autumn of 9 AH (630 CE), the Prophet Muhammad ﷺ had unified the Hijaz following the Conquest of Makkah and the Battle of Hunayn, and tribes across the Arabian Peninsula were steadily aligning with Madinah. To the north, however, lay the formidable Byzantine (Eastern Roman) Empire—the greatest superpower of the Mediterranean world—together with its Arab Christian vassal tribes along the Syrian frontier (Ghassan, Lakhm, Judham, and Amilah). Already in 8 AH, the assassination of the Prophet's ﷺ diplomatic envoy al-Harith ibn Umayr al-Azdi had triggered the fiercely contested Battle of Mu'tah.",
+          "In Rajab 9 AH, Nabataean olive-oil merchants arriving in Madinah from Syria brought urgent intelligence that Byzantine detachments and their Arab frontier allies were massing in al-Balqa' (modern Jordan) to launch a preemptive strike against the expanding Muslim polity. Rather than waiting passively for an imperial army to invade the Hijaz, the Prophet ﷺ made a bold strategic decision: he would march straight northward to meet the threat at the Syrian frontier itself.",
+          "Yet conditions could scarcely have been harsher. Arabia was gripped by blistering midsummer heat and severe drought; the date orchards of Madinah had just ripened into the crucial annual harvest; mounts and water were scarce; and Tabuk lay nearly 700 kilometers across sun-scorched desert. So intense were these combined trials that the Quran itself named this campaign 'the Hour of Hardship' (Sa'at al-Usrah, Surah at-Tawbah 9:117), and the troops became immortalized as 'the Army of Hardship' (Jaysh al-Usrah)."
+        ],
+        "ur": [
+          "۹ ہجری (۶۳۰ء) تک فتحِ مکہ اور غزوہ حنین کے بعد حجاز متحد ہو چکا تھا اور پورے جزیرۃ العرب کے قبائل مدینہ سے وابستہ ہو رہے تھے۔ تاہم شمال میں دنیا کی سب سے بڑی عالمی سپر پاور بازنطینی (رومی) سلطنت اور اس کے حلیف شامی عرب قبائل (غسان، لخم، جذام اور عاملہ) موجود تھے۔ اس سے قبل ۸ ہجری میں نبوی سفیر حضرت حارث بن عمیر ازدیؓ کے قتل کے نتیجے میں غزوہ موتہ پیش آ چکا تھا۔",
+          "رجب ۹ ہجری میں شام سے زیتون کا تیل لے کر مدینہ آنے والے نبطی تاجروں نے تشویشناک اطلاع دی کہ رومی افواج اور ان کے سرحدی عرب حلیف بلقاء (موجودہ اردن) میں مدینہ پر حملے کی تیاری کر رہے ہیں۔ حجاز کے اندر رومی لشکر کے پہنچنے کا انتظار کرنے کے بجائے نبی اکرم ﷺ نے جرات مندانہ اسٹریٹجک فیصلہ فرمایا کہ خود شمال کی سرحد پر جا کر اس خطرے کا سدِباب کیا جائے۔",
+          "تاہم حالات انتہائی کٹھن تھے: عرب میں شدید جھلسا دینے والی گرمی اور قحط سالی تھی، مدینہ کے باغات میں کھجوروں کی سالانہ فصل پک کر تیار تھی، سواریاں اور راشن نہایت کم تھے، اور تبوک تک تقریباً سات سو کلومیٹر کا تپتا صحرائی سفر درپیش تھا۔ انہی کڑی آزمائشوں کے باعث قرآن نے اسے 'ساعۃ العسرۃ' (تنگ دستی کی گھڑی، سورۃ التوبہ ۹: ۱۱۷) اور اس لشکر کو 'جیش العسرۃ' کا لقب دیا۔"
+        ],
+        "ar": [
+          "بحلول رجب سنة ٩ هـ (٦٣٠م)، كانت الجزيرة العربية تتوحد سريعاً تحت راية المدينة بعد فتح مكة وحنين. غير أن الجبهة الشمالية كانت تجاور الإمبراطورية البيزنطية العظمى وحلفاءها من قبائل غسان ولخم وجذام على تخوم الشام، وكانت غزوة مؤتة (٨ هـ) قد وقعت قبلها بسبب مقتل سفير النبي ﷺ الحارث بن عمير الأزدي.",
+          "وجاء التجار الأنباط القادمون من الشام بأخبار استنفار قوات بيزنطية وحليفة في البلقاء للتوجه نحو المدينة. فقرر النبي ﷺ بحزم استراتيجي ألا ينتظر الغزو في عقر داره بل يبادر بالمسير إلى التخوم الشمالية. وجاءت التعبئة في ظروف بالغة القسوة: حرّ لاهب، وقحط شديد، وطيب ثمار المدينة وظلالها، وبعد الشقة (نحو ٧٠٠ كيلومتر)، فسمى الله تلك اللحظة 'ساعة العسرة' (التوبة ٩: ١١٧)."
+        ],
+        "hi": [
+          "रजब 9 हिजरी (630 ई.) तक मक्का विजय और हुनैन के बाद हिजाज़ एकजुट हो चुका था। किंतु उत्तर में विश्व की सबसे बड़ी महाशक्ति बाइज़ेंटाइन (रोमन) साम्राज्य और उसके सहयोगी सीमावर्ती क़बीले थे। सीरिया से मदीना आए व्यापारियों ने सूचना दी कि रोमन सेनाएँ मदीना पर आक्रमण की तैयारी कर रही हैं।",
+          "हिजाज़ के भीतर शत्रु के आने की प्रतीक्षा करने के बजाय नबी ﷺ ने साहसिक निर्णय लिया कि वे स्वयं उत्तरी सीमा तक कूच करेंगे। परिस्थितियाँ अत्यंत कठिन थीं—भीषण गर्मी, सूखा, मदीना के बाग़ों में पकी हुई खजूर की फ़सल, सवारियों की कमी और लगभग 700 किलोमीटर का मरुस्थलीय मार्ग। इसलिए क़ुरआन ने इसे 'कठिनाई की घड़ी' (साअत अल-उसरा, सूरह अत-तौबा 9:117) कहा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah at-Tawbah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah (9:38–42, 117): Mobilization in heat and the Hour of Hardship",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/38-42"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapter on Ghazwat Tabuk: Byzantine mobilization reports and severe summer conditions",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Preparations: Unprecedented Charity, the Weeping Poor, and Ali's Appointment",
+        "ur": "تیاری کے مناظر: صحابہ کا بے مثال ایثار، البکائین کے آنسو اور حضرت علی کی نیابت",
+        "ar": "الاستعداد للغزوة: البذل الأسطوري والبكاؤون واستخلاف علي",
+        "hi": "तैयारी: सहाबा का अभूतपूर्व दान, निर्धनों के आँसू और हज़रत अली की नियुक्ति"
+      },
+      "paragraphs": {
+        "en": [
+          "Because the journey was exceptionally long and severe, the Prophet ﷺ broke with his usual operational secrecy and announced the destination publicly so every household could prepare mounts, waterskins, and provisions (Sahih al-Bukhari 4418). Calling upon the wealthy to equip the Army of Hardship, he witnessed a breathtaking outpouring of sacrifice. Uthman ibn Affan (RA) single-handedly outfitted nearly a third of the army—donating hundreds of fully provisioned camels, horses, and pouring a thousand gold dinars into the Prophet's ﷺ lap, moving the Prophet ﷺ to turn the coins over and exclaim: 'Nothing Uthman does after today can ever harm him!' (recorded by at-Tirmidhi and Ahmad). Abu Bakr as-Siddiq (RA) brought his entire personal fortune, answering when asked what he had left for his family: 'I left for them Allah and His Messenger.' Umar ibn al-Khattab (RA) brought half of all his wealth; Abdur-Rahman ibn Awf (RA) brought two hundred ounces of silver; and women contributed their personal jewelry.",
+          "Meanwhile, poor laborers worked all night drawing water to donate a single handful of dates—mocked by hypocrites whose sneers were condemned in Surah at-Tawbah (9:79). Seven destitute, deeply sincere Companions—known in history as al-Bakka'un (the Weepers)—came begging for mounts; when the Prophet ﷺ sorrowfully replied that he had nothing left to mount them on, they turned back with tears streaming down their cheeks out of grief at being unable to serve (immortalized in Surah at-Tawbah 9:92).",
+          "Before departing Madinah, the Prophet ﷺ appointed Ali ibn Abi Talib (RA) to remain behind as guardian over his family and Madinah's affairs. When hypocrites maliciously taunted Ali that he had been left behind as a burden, Ali caught up with the Prophet ﷺ at al-Jurf to ask; the Prophet ﷺ comforted him with the immortal honor preserved in Sahih al-Bukhari (4416) and Sahih Muslim (2404): 'Are you not pleased to hold the same position with me that Harun held with Musa—except that there is no Prophet after me?'"
+        ],
+        "ur": [
+          "سفر کی طوالت اور شدت کے باعث نبی اکرم ﷺ نے معمول کے برخلاف پہلی مرتبہ منزل کا کھلا اعلان فرمایا تاکہ لوگ مکمل تیاری کر سکیں (صحیح بخاری ۴۴۱۸)۔ جیش العسرۃ کی تیاری کے لیے انفاق کی اپیل پر ایثار کے تاریخ ساز مناظر سامنے آئے: حضرت عثمان بن عفانؓ نے اکیلے تقریباً ایک تہائی لشکر کا سامان—سینکڑوں ساز و سامان سے لدے اونٹ، گھوڑے اور ایک ہزار اشرفیاں نبی اکرم ﷺ کی جھولی میں ڈال دیں، جس پر آپ ﷺ نے خوشی سے فرمایا: 'آج کے بعد عثمان جو بھی عمل کریں انہیں کوئی نقصان نہ پہنچائے گا!' حضرت ابوبکر صدیقؓ اپنا کل اثاثہ لے آئے اور پوچھنے پر عرض کیا کہ اہل و عیال کے لیے اللہ اور اس کے رسول کو چھوڑ آیا ہوں۔ حضرت عمرؓ نصف مال لائے، حضرت عبدالرحمن بن عوفؓ دو سو اوقیہ چاندی لائے اور خواتین نے اپنے زیورات پیش کر دیے۔",
+          "غریب مزدور رات بھر پانی بھر کر ایک دو صاع کھجوریں لائے جن پر منافقین نے طنز کیا جس کی مذمت سورۃ التوبہ (۹: ۷۹) میں آئی۔ سات انتہائی غریب مخلص صحابہؓ—جنہیں تاریخ 'البکائین' (رونے والے) کہتی ہے—سواری مانگنے آئے؛ جب آپ ﷺ نے معذرت فرمائی کہ میرے پاس سواریاں ختم ہو چکی ہیں تو وہ اس غم میں آنسو بہاتے ہوئے لوٹے کہ وہ جہاد میں شریک نہ ہو سکے (سورۃ التوبہ ۹: ۹۲)۔",
+          "روانگی سے قبل نبی اکرم ﷺ نے حضرت علی بن ابی طالبؓ کو اپنے اہلِ بیت اور مدینہ کی نگرانی کے لیے نائب مقرر فرمایا۔ منافقین کے طعنوں پر حضرت علیؓ جرف کے مقام پر حاضر ہوئے تو نبی اکرم ﷺ نے صحیح بخاری (۴۴۱۶) اور صحیح مسلم (۲۴۰۴) کا عظیم اعزاز عطا فرمایا: 'کیا تم اس پر راضی نہیں کہ تمہارا مجھ سے وہی مقام ہو جو ہارونؑ کا موسیٰؑ سے تھا، سوائے اس کے کہ میرے بعد کوئی نبی نہیں!'"
+        ],
+        "ar": [
+          "لبعد المسافة وقسوة الظروف، جلى النبي ﷺ للناس وجهتهم لأول مرة ليتأهبوا (صحيح البخاري ٤٤١٨). وحضّ على الإنفاق فجاءت أعظم صور البذل: جهّز عثمان بن عفان رضي الله عنه ثلث الجيش بمئات الإبل والأفراس وصبّ ألف دينار في حجر النبي ﷺ فقال: 'ما ضر عثمان ما عمل بعد اليوم'. وجاء أبو بكر بماله كله وقال: أبقيت لأهلي الله ورسوله، وجاء عمر بنصف ماله، وتصدق الفقراء بأجر ليلتهم فلمزهم المنافقون فنزلت التوبة (٩: ٧٩). وجاء سبعة من الفقراء الصادقين (البكاؤون) يطلبون الظهر، فلما لم يجدوا تولوا وأعينهم تفيض من الدمع (التوبة ٩: ٩٢).",
+          "واستخلف النبي ﷺ علي بن أبي طالب رضي الله عنه على أهله بالمدينة، فلما أرجف المنافقون لحق به علي، فطيّب النبي ﷺ خاطره بالحديث المتفق عليه (البخاري ٤٤١٦ ومسلم ٢٤٠٤): 'أما ترضى أن تكون مني بمنزلة هارون من موسى، إلا أنه ليس نبي بعدي'."
+        ],
+        "hi": [
+          "यात्रा की कठिनाई के कारण नबी ﷺ ने पहली बार अभियान का गंतव्य खुले रूप से घोषित किया ताकि पूरी तैयारी हो सके (सहीह अल-बुखारी 4418)। दान की अपील पर अद्भुत त्याग के दृश्य दिखे: हज़रत उस्मान इब्न अफ़्फ़ान (रज़ि.) ने अकेले लगभग एक-तिहाई सेना का प्रबंध किया और एक हज़ार सोने के दीनार नबी ﷺ की झोली में डाल दिए। हज़रत अबू बक्र (रज़ि.) अपनी समस्त संपत्ति ले आए और हज़रत उमर (रज़ि.) ने अपनी आधी संपत्ति अर्पित की।",
+          "सात निर्धन सच्चे साथी (अल-बक्काऊन) सवारी न मिलने पर रोते हुए लौटे जिनका उल्लेख सूरह अत-तौबा (9:92) में है। प्रस्थान से पहले नबी ﷺ ने हज़रत अली (रज़ि.) को मदीना और अपने परिवार की देखरेख के लिए नियुक्त किया और कपटियों की अफ़वाहों पर उन्हें सहीह अल-बुखारी (4416) व सहीह मुस्लिम (2404) का अमर सम्मान दिया: 'क्या तुम इससे प्रसन्न नहीं कि तुम्हारा मेरे साथ वही स्थान है जो हारून (अलै.) का मूसा (अलै.) के साथ था, सिवाय इसके कि मेरे बाद कोई पैग़ंबर नहीं!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4416 (Prophet's ﷺ statement to Ali ibn Abi Talib RA before Tabuk)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4416"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Virtues of Ali ibn Abi Talib (Hadith 2404)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2404"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Chronological Account: March to Tabuk, Frontier Treaties, Masjid ad-Dirar, and Ka'b's Repentance",
+        "ur": "واقعات کا زمانی تسلسل: تبوک کا سفر، سرحدی معاہدے، مسجدِ ضرار اور حضرت کعب کی توبہ",
+        "ar": "السرد الزمني: المسير إلى تبوك ومعاهدات الشمال ومسجد الضرار وتوبة كعب",
+        "hi": "कालानुक्रमिक विवरण: तबूक की यात्रा, सीमा संधियाँ, मस्जिद-ए-ज़िरार और काब की तौबा"
+      },
+      "paragraphs": {
+        "en": [
+          "Marching out with 30,000 Companions—the largest expedition ever led by the Prophet ﷺ—the Muslims endured grueling heat and rationing so severe that two men sometimes shared a single date and eighteen men rotated on a single camel. Along the northern route, the army passed al-Hijr (Mada'in Salih), the rock-hewn ruins of ancient Thamud; the Prophet ﷺ hurried past with covered head, forbidding the use of its wells for drinking and instructing his Companions never to enter the dwellings of bygone punished peoples except in tearful humility lest similar heedlessness befall them (Sahih al-Bukhari 4419–4420).",
+          "Upon arriving at Tabuk—where the Prophet ﷺ prayed over a trickle of spring water until it flowed abundantly for all 30,000 men—the Muslims camped for roughly twenty days. Learning that 30,000 disciplined troops had crossed the scorching desert unafraid to stand directly at the Syrian gateway, the Byzantine frontier detachments and Ghassanid allies dispersed northward without risking battle. Without firing a single arrow, the Prophet ﷺ achieved complete strategic deterrence across northern Arabia.",
+          "Seizing the diplomatic momentum, the Prophet ﷺ signed written charters of peace, safety, and religious autonomy (Aman) with the Christian and Jewish border communities of northern Arabia: Yuhanna ibn Ru'bah (governor of Aylah on the Gulf of Aqaba), the towns of Jarba' and Adhruh, and the people of Maqna—guaranteeing their ships, caravans, churches, and homes safe passage across land and sea. Simultaneously, he dispatched Khalid ibn al-Walid (RA) with 420 horsemen to Dumat al-Jandal, bringing its ruler Ukaydir ibn Abd al-Malik into a peaceful treaty with Madinah.",
+          "Returning southward in Ramadan 9 AH, the Prophet ﷺ received revelation exposing a secret conspiracy inside Madinah: a faction of hypocrites had built a rival mosque at Quba—known in the Quran as Masjid ad-Dirar (the Mosque of Harm, Surah at-Tawbah 9:107–108)—as an operational center to divide believers and await foreign conspirators like Abu Amir ar-Rahib. Ordering its demolition before entering Madinah, the Prophet ﷺ protected communal unity.",
+          "Finally, back in Madinah, over eighty hypocrites fabricated smooth false excuses to justify avoiding Tabuk; the Prophet ﷺ left their hidden hearts to Allah. By contrast, three sincere, veteran believers—Ka'b ibn Malik, Murarah ibn ar-Rabi', and Hilal ibn Umayyah (RA)—who had simply procrastinated without any valid excuse stood before the Prophet ﷺ and spoke the unvarnished truth despite knowing the consequences. Ordered to await Allah's verdict, the three endured an agonizing fifty-day social boycott—during which Ka'b even received a tempting royal letter from the Ghassanid king inviting him to defect, which he promptly cast into the oven! On the fiftieth dawn, Allah revealed Surah at-Tawbah (9:117–118), immortalizing their truthfulness forever and forgiving them—bringing all of Madinah rushing out in joyous congratulations (Sahih al-Bukhari 4418)."
+        ],
+        "ur": [
+          "تیس ہزار صحابہ کرامؓ—جو نبی اکرم ﷺ کی قیادت میں سب سے بڑا لشکر تھا—سخت گرمی اور قلتِ خوراک کے عالم میں شمال کی طرف روانہ ہوئے؛ کئی مرتبہ اٹھارہ آدمی ایک اونٹ پر باری باری سوار ہوتے اور دو آدمی ایک کھجور چوس کر گزارا کرتے۔ راستے میں قومِ ثمود کی اجڑی بستی حجر (مدائنِ صالح) آئی تو آپ ﷺ نے عبرت اور خوفِ الٰہی کے ساتھ سر مبارک ڈھانپ کر تیز رفتاری سے گزرنے کا حکم دیا (صحیح بخاری ۴۴۱۹–۴۴۲۰)۔",
+          "تبوک پہنچ کر—جہاں آپ ﷺ کی دعا اور برکت سے چشمے کا معمولی پانی تیس ہزار کے لشکر کے لیے جاری ہو گیا—آپ ﷺ نے تقریباً بیس دن قیام فرمایا۔ تپتے صحرا کو چیر کر تیس ہزار کے منظم لشکر کی آمد کی خبر سن کر رومی افواج اور غسانی حلیف لڑائی کا خطرہ مول لیے بغیر پیچھے ہٹ گئے، اور بغیر ایک تیر چلائے شمالی سرحد پر اسلام کی دھاک بیٹھ گئی۔",
+          "اس سفارتی کامیابی سے فائدہ اٹھاتے ہوئے نبی اکرم ﷺ نے شمالی سرحدی بستیوں—ایلہ (عقبہ) کے عیسائی حکمران یوحنہ بن رؤبہ، جرباء، اذرح اور مقنا—کے ساتھ تحریری امان نامے اور امن معاہدے فرمائے جن میں ان کے بحری جہازوں، تجارتی قافلوں، عبادت گاہوں اور جان و مال کے تحفظ کی ضمانت دی گئی۔ ساتھ ہی حضرت خالد بن ولیدؓ کو دومۃ الجندل بھیجا گیا جہاں کے حکمران اکیدر نے بھی صلح کر لی۔",
+          "رمضان ۹ ہجری میں واپسی کے وقت وحی کے ذریعے منافقین کی اس خفیہ سازش کا پردہ فاش ہوا جس کے تحت انہوں نے قباء کے قریب 'مسجدِ ضرار' تعمیر کی تھی تاکہ مومنوں میں تفرقہ ڈالیں اور بیرونی سازشی ابو عامر راہب کے لیے اڈا بنائیں (سورۃ التوبہ ۹: ۱۰۷–۱۰۸)۔ نبی اکرم ﷺ نے مدینہ داخل ہونے سے پہلے اسے منہدم کروا کر امت کے اتحاد کو محفوظ فرمایا۔",
+          "مدینہ واپسی پر اسی سے زائد منافقین نے جھوٹے عذر تراشے، مگر تین مخلص صحابہؓ—حضرت کعب بن مالکؓ، مرارہ بن الربیعؓ اور ہلال بن امیہؓ—نے جو محض سستی کی وجہ سے پیچھے رہ گئے تھے، انجام کی پروا کیے بغیر صاف سچ بول دیا۔ اللہ کے فیصلے کے انتظار میں انہوں نے پچاس دن کا کٹھن سماجی مقاطعہ صبر و استقامت سے گزارا—حتیٰ کہ جب غسانی بادشاہ نے حضرت کعبؓ کو لالچ بھرا خط بھیجا تو انہوں نے اسے فوراً تنور میں جلا دیا! پچاسویں صبح سورۃ التوبہ (۹: ۱۱۷–۱۱۸) میں ان کی سچائی اور توبہ کی قبولیت نازل ہوئی اور پورا مدینہ انہیں مبارکباد دینے دوڑ پڑا (صحیح بخاری ۴۴۱۸)۔"
+        ],
+        "ar": [
+          "انطلق ثلاثون ألفاً من الصحابة—وهو أضخم جيش قاده النبي ﷺ—في قيظ شديد وخصاصة بالغة حتى كان النفر يتعاقبون على البعير الواحد ويمصون التمرة. ولما مرّ الجيش بديار ثمود (الحجر)، أسرع النبي ﷺ مقنّعاً رأسه وحذّر من دخول ديار المعذبين إلا باكين معتبرين (صحيح البخاري ٤٤١٩-٤٤٢٠).",
+          "وعسكر النبي ﷺ في تبوك نحو عشرين ليلة بعد أن فاضت عينها ببركته ﷺ حتى روت ثلاثين ألفاً؛ فآثرت القوات البيزنطية والغسانية الانسحاب شمالاً دون قتال، فتحقق ردع استراتيجي كامل بلا دماء. واستثمر النبي ﷺ الموقف بعقد معاهدات أمان مكتوبة مع يوحنة بن رؤبة صاحب أيلة وأهل جرباء وأذرح ومقنا، تضمن أمن سفنهم وقوافلهم وحرياتهم الدينية، كما أرسل خالد بن الوليد إلى دومة الجندل فصالح صاحبها أكيدر.",
+          "وفي طريق العودة نزل الوحي بفضح 'مسجد الضرار' الذي بناه المنافقون للتفريق والإرصاد (التوبة ٩: ١٠٧-١٠٨) فأمر النبي ﷺ بهدمه. وعند وصول المدينة اعتذر المنافقون بأعذار كاذبة، بينما صدق الثلاثة المؤمنون الذين خُلّفوا—كعب بن مالك ومرارة بن الربيع وهلال بن أمية—فاحتملوا هجراً تربوياً دام خمسين ليلة حتى ألقى كعب كتاب ملك غسان في التنور، فنزلت براءتهم وتوبتهم الخالدة في سورة التوبة (٩: ١١٧-١١٨) كما في صحيح البخاري (٤٤١٨)."
+        ],
+        "hi": [
+          "30,000 सहाबा की विशाल सेना—जो नबी ﷺ के नेतृत्व में अब तक का सबसे बड़ा अभियान था—भीषण गर्मी और सीमित रसद के साथ उत्तर की ओर बढ़ी। मार्ग में क़ौम-ए-समूद के खंडहरों (अल-हिज्र) से गुज़रते हुए नबी ﷺ ने विनम्रता और ईश्वरीय भय की शिक्षा दी (सहीह अल-बुखारी 4419–4420)।",
+          "तबूक पहुँचकर मुस्लिम सेना लगभग बीस दिन ठहरी, जहाँ नबी ﷺ की दुआ से झरने का पानी 30,000 सैनिकों के लिए पर्याप्त हो गया। इतनी अनुशासित सेना के आगमन की ख़बर से रोमन और ग़स्सानी सेनाएँ बिना लड़े पीछे हट गईं। इसके बाद नबी ﷺ ने ऐला (अक़बा) के ईसाई शासक युहन्ना इब्न रूबा, जरबा, अज़रूह और दूमात अल-जंदल के साथ लिखित सुरक्षा संधियाँ कीं, जिनमें उनके जहाज़ों, क़ाफ़िलों और धार्मिक स्वतंत्रता की गारंटी दी गई।",
+          "लौटते समय वह्य से मदीना में कपटियों द्वारा षड्यंत्र हेतु बनाई गई 'मस्जिद-ए-ज़िरार' (सूरह अत-तौबा 9:107–108) का पर्दाफ़ाश हुआ जिसे नबी ﷺ ने गिरवा दिया। मदीना में अस्सी से अधिक कपटियों ने झूठे बहाने बनाए, पर तीन सच्चे सहाबा—काब इब्न मालिक, मुरारा इब्न अर-रबी और हिलाल इब्न उमय्या (रज़ि.)—ने केवल सच बोला। पचास दिन के कठिन सामाजिक बहिष्कार को धैर्य से सहने (और ग़स्सानी राजा के प्रलोभन पत्र को भट्टी में जला देने) के बाद पचासवीं सुबह सूरह अत-तौबा (9:117–118) में उनकी तौबा क़बूल हुई और समूचा मदीना उन्हें बधाई देने उमड़ पड़ा (सहीह अल-बुखारी 4418)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadiths 4418–4420): Full account of Ka'b ibn Malik RA and passing al-Hijr",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4418"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Repentance (Hadith 2769): Complete narrative of the Three Who Stayed Behind",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2769"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Personalities Involved",
+        "ur": "اہم شخصیات اور ان کا کردار",
+        "ar": "أبرز الشخصيات المشاركة وأدوارها",
+        "hi": "प्रमुख व्यक्ति और उनकी भूमिकाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ led the most physically grueling march of his life at over sixty years of age—showing supreme moral courage, securing northern borders through peaceful diplomacy without shedding a drop of blood, and administering loving yet firm spiritual discipline.",
+          "Uthman ibn Affan (RA) became the immortal exemplar of philanthropic generosity for financing a third of the Army of Hardship. Abu Bakr as-Siddiq (RA) and Umar ibn al-Khattab (RA) competed in noble charity. Ali ibn Abi Talib (RA) faithfully guarded Madinah and received the unforgettable comparison to Prophet Harun (AS). Abu Dharr al-Ghifari (RA), left behind when his frail camel collapsed, carried his pack on foot across the scorching sands until he caught up alone at Tabuk—earning the Prophet's ﷺ moving words: 'May Allah have mercy on Abu Dharr: he walks alone, dies alone, and will be resurrected alone.'",
+          "Ka'b ibn Malik (RA), alongside Murarah ibn ar-Rabi' and Hilal ibn Umayyah (RA), became timeless icons of radical honesty—proving that telling the painful truth to Allah and His Messenger always triumphs over comfortable lies. Yuhanna ibn Ru'bah, Christian governor of Aylah, and Khalid ibn al-Walid (RA) shaped the peaceful diplomatic settlement of northern Arabia."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے ساٹھ سال سے زائد عمر میں اپنی حیاتِ طیبہ کا سب سے کٹھن صحرائی سفر قیادت کے ساتھ طے فرمایا، بغیر ایک قطرہ خون بہائے شمالی سرحدوں پر پرامن معاہدے کیے اور بے مثال روحانی تربیت فرمائی۔",
+          "حضرت عثمان بن عفانؓ ایک تہائی لشکر کی کفالت کر کے اسلامی سخاوت کی لازوال مثال بنے۔ حضرت ابوبکرؓ اور حضرت عمرؓ نے انفاق میں سبقت کا مقابلہ کیا۔ حضرت علیؓ نے مدینہ کی حفاظت کا فریضہ انجام دیا۔ حضرت ابوذر غفاریؓ کا کمزور اونٹ پیچھے رہ گیا تو وہ سامان پیٹھ پر لاد کر پیدل تپتے صحرا میں چل کر تنہا تبوک جا پہنچے، جس پر آپ ﷺ نے ان کی شان میں تاریخی دعا فرمائی۔",
+          "حضرت کعب بن مالکؓ، مرارہ بن الربیعؓ اور ہلال بن امیہؓ نے تکلیف دہ سچائی پر ڈٹ کر ثابت کیا کہ سچائی ہمیشہ جھوٹ پر غالب رہتی ہے۔ ایلہ کے عیسائی حکمران یوحنہ بن رؤبہ اور حضرت خالد بن ولیدؓ نے شمالی سرحدی معاہدوں میں اہم کردار ادا کیا۔"
+        ],
+        "ar": [
+          "قاد النبي ﷺ في سن تجاوزت الستين أشق رحلة عسكرية في السيرة، فحقق الأمن بالردع السلمي والمعاهدات الدبلوماسية دون إراقة دم.",
+          "وخلّد عثمان بن عفان اسمه بتمويل ثلث جيش العسرة، وتنافس أبو بكر وعمر في البذل، وقام علي بحراسة المدينة، ولحق أبو ذر الغفاري بالجيش ماشياً على قدميه في الصحراء. وقدّم كعب بن مالك وصاحباه أعظم نموذج في الصدق والتوبة النصوح."
+        ],
+        "hi": [
+          "नबी ﷺ ने साठ वर्ष से अधिक आयु में जीवन की सबसे कठिन मरुस्थलीय यात्रा का नेतृत्व किया और बिना रक्तपात के उत्तरी सीमा पर शांति स्थापित की।",
+          "हज़रत उस्मान (रज़ि.) अभूतपूर्व दानशीलता के प्रतीक बने, अबू बक्र व उमर (रज़ि.) ने त्याग का आदर्श रखा, हज़रत अली (रज़ि.) ने मदीना की रक्षा की, और अबू ज़र ग़िफ़ारी (रज़ि.) ऊँट थक जाने पर पैदल ही तपते रेगिस्तान को पार कर तबूक पहुँचे। काब इब्न मालिक (रज़ि.) और उनके दो साथी कठिनतम परिस्थिति में भी सत्य पर अडिग रहने के अमर प्रतीक बन गए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Accounts of Uthman's generosity, Abu Dharr al-Ghifari's solo march, Yuhanna ibn Ru'bah, and Ka'b ibn Malik",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Geographic Context of the Northern March",
+        "ur": "مقامات اور شمالی سفر کا جغرافیائی پس منظر",
+        "ar": "الأماكن والسياق الجغرافي للمسير إلى الشمال",
+        "hi": "स्थान और उत्तरी अभियान की भौगोलिक पृष्ठभूमि"
+      },
+      "paragraphs": {
+        "en": [
+          "Tabuk lies in northwestern Arabia roughly 680–700 kilometers north of Madinah along the strategic caravan corridor linking the Hijaz to Syria and Palestine. En route lies al-Hijr (modern Mada'in Salih / Hegra), the stark sandstone canyon carved by the ancient Thamud civilization. From Tabuk's natural spring—today commemorated by Masjid at-Tawbah—the Prophet's ﷺ diplomatic envoys reached Aylah (modern Aqaba on the Red Sea), Maqna, Jarba', Adhruh (in southern Jordan), and the oasis fortress of Dumat al-Jandal in the deep north, extending Madinah's peaceful sphere of treaties all the way to the border of Syria."
+        ],
+        "ur": [
+          "تبوک شمال مغربی عرب میں مدینہ منورہ سے تقریباً چھ سو اسی تا سات سو کلومیٹر شمال میں حجاز اور شام کو ملانے والی قدیم تجارتی شاہراہ پر واقع ہے۔ راستے میں حجر (مدائنِ صالح) کی تاریخی وادی آتی ہے جہاں قدیم قومِ ثمود آباد تھی۔ تبوک کے چشمے (جہاں آج مسجد التوبہ واقع ہے) سے نبی اکرم ﷺ کے سفارتی رابطے ایلہ (موجودہ عقبہ)، مقنا، جرباء، اذرح (جنوبی اردن) اور دومۃ الجندل تک پھیل گئے، اور اسلامی ریاست کی پرامن سرحدیں شام تک جا پہنچیں۔"
+        ],
+        "ar": [
+          "تقع تبوك شمال غرب الجزيرة العربية على بعد نحو ٦٨٠-٧٠٠ كيلومتر شمال المدينة على الطريق الرابط بين الحجاز والشام، ويمر الطريق بها عبر الحجر (مدائن صالح). ومن معسكر تبوك (موضع مسجد التوبة اليوم) امتدت معاهدات الأمان النبوية إلى أيلة (العقبة) ومقنا وجرباء وأذرح ودومة الجندل على تخوم الشام."
+        ],
+        "hi": [
+          "तबूक उत्तर-पश्चिमी अरब में मदीना से लगभग 680–700 किलोमीटर उत्तर में हिजाज़ और सीरिया को जोड़ने वाले प्राचीन मार्ग पर स्थित है। मार्ग में अल-हिज्र (मदाइन सालेह) की प्राचीन घाटी पड़ती है। तबूक से नबी ﷺ की शांति संधियाँ ऐला (अक़बा), मक़ना, जरबा, अज़रूह और दूमात अल-जंदल तक फैल गईं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Geography of the Tabuk march, al-Hijr, Aylah, Adhruh, and Dumat al-Jandal",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah at-Tawbah (9:38–42, 92, 107–108, 117–119)",
+        "ur": "قرآنی شواہد: سورۃ التوبہ (۹: ۳۸–۴۲، ۹۲، ۱۰۷–۱۰۸، ۱۱۷–۱۱۹)",
+        "ar": "الأدلة القرآنية: سورة التوبة (٩: ٣٨-٤٢، ٩٢، ١٠٧-١٠٨، ١١٧-١١٩)",
+        "hi": "क़ुरआनी प्रमाण: सूरह अत-तौबा (9:38–42, 92, 107–108, 117–119)"
+      },
+      "paragraphs": {
+        "en": [
+          "Nearly half of Surah at-Tawbah (Chapter 9) was revealed before, during, and after the Expedition of Tabuk—making it an extraordinarily thorough divine audit of sincerity versus hypocrisy. Verses 38–42 stir sluggish hearts clinging to comfort, verse 79 defends humble laborers giving tiny charities, verse 92 honors the tearful poor who lacked mounts, verses 107–108 expose Masjid ad-Dirar as a plot of division, and verses 117–119 crown the entire chapter with Allah's mercy upon the Prophet ﷺ, the Muhajirun, the Ansar, and the three truthful men—culminating in the universal command: 'O you who have believed, fear Allah and be with those who are true (as-Sadiqin)!'"
+        ],
+        "ur": [
+          "سورۃ التوبہ کا تقریباً نصف حصہ غزوہ تبوک سے پہلے، اس کے دوران اور اس کے بعد نازل ہوا—جو اخلاص اور نفاق کا ایک جامع قرآنی احتساب ہے۔ آیات ۳۸–۴۲ آرام طلبی پر جھنجھوڑتی ہیں، آیت ۷۹ غریب مزدوروں کے چھوٹے صدقات کا دفاع کرتی ہے، آیت ۹۲ رونے والے غریبوں (البکائین) کو خراجِ تحسین پیش کرتی ہے، آیات ۱۰۷–۱۰۸ مسجدِ ضرار کی سازش بے نقاب کرتی ہیں، اور آیات ۱۱۷–۱۱۹ نبی اکرم ﷺ، مہاجرین، انصار اور تین سچے صحابہؓ کی توبہ کے ساتھ ابدی حکم دیتی ہیں: 'اے ایمان والو! اللہ سے ڈرو اور سچے لوگوں کے ساتھ رہو!'"
+        ],
+        "ar": [
+          "نزلت نحو نصف سورة التوبة في أحداث غزوة تبوك وما أعقبها؛ فتتناول الآيات ٣٨-٤٢ التثاقل عن النفير، وتدافع الآية ٧٩ عن صدقات الفقراء، وتخلد الآية ٩٢ دموع البكائين، وتكشف الآيتان ١٠٧-١٠٨ حقيقة مسجد الضرار، وتُختتم الآيات ١١٧-١١٩ بتوبة الله على النبي والمهاجرين والأنصار والثلاثة الذين خُلفوا، متبوعةً بالنداء الخالد: {يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ}."
+        ],
+        "hi": [
+          "सूरह अत-तौबा का लगभग आधा भाग तबूक अभियान के संदर्भ में अवतरित हुआ। आयत 38–42 आलस्य से जगाती हैं, आयत 79 निर्धनों के छोटे दान का सम्मान करती है, आयत 92 सवारी से वंचित रोते साथियों की सराहना करती है, आयत 107–108 मस्जिद-ए-ज़िरार की साज़िश उजागर करती हैं, और आयत 117–119 तीन सत्यवादी साथियों की क्षमा के साथ शाश्वत संदेश देती हैं: 'ऐ ईमान वालो! अल्लाह से डरो और सच्चे लोगों के साथ रहो!'"
+        ]
+      },
+      "arabicQuote": "لَّقَد تَّابَ اللَّهُ عَلَى النَّبِيِّ وَالْمُهَاجِرِينَ وَالْأَنصَارِ الَّذِينَ اتَّبَعُوهُ فِي سَاعَةِ الْعُسْرَةِ ... وَعَلَى الثَّلَاثَةِ الَّذِينَ خُلِّفُوا ... يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ",
+      "quoteTranslation": {
+        "en": "Allah has already forgiven the Prophet and the Muhajirun and the Ansar who followed him in the hour of difficulty... And [He also forgave] the three who were left behind... O you who have believed, fear Allah and be with those who are true. (Surah at-Tawbah 9:117–119)",
+        "ur": "بے شک اللہ نے نبی اور ان مہاجرین و انصار پر مہربانی فرمائی جنہوں نے تنگ دستی کی گھڑی میں آپ کا ساتھ دیا... اور ان تینوں کی توبہ قبول فرمائی جن کا معاملہ موخر کیا گیا تھا... اے ایمان والو! اللہ سے ڈرو اور سچوں کے ساتھ رہو۔ (سورۃ التوبہ ۹: ۱۱۷–۱۱۹)",
+        "ar": "توبة الله على أهل ساعة العسرة والثلاثة الصادقين، والأمر الخالد بملازمة الصادقين. (سورة التوبة ٩: ١١٧-١١٩)",
+        "hi": "निश्चय ही अल्लाह ने नबी और उन मुहाजिरों व अंसार पर कृपा की जिन्होंने कठिनाई की घड़ी में उनका साथ दिया... और उन तीनों की तौबा भी क़बूल की... ऐ ईमान वालो! अल्लाह से डरो और सच्चे लोगों के साथ रहो। (सूरह अत-तौबा 9:117–119)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah at-Tawbah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah (9:117–119): Hour of Hardship and the Three Truthful Companions",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/117-119"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence: Sincere Intention and the Triumph of Truthfulness",
+        "ur": "مستند احادیث: خلوصِ نیت کا اجر اور سچائی کی کامیابی",
+        "ar": "الأدلة الحديثية الصحيحة: أجر النية الصادقة ونجاة الصدق",
+        "hi": "प्रामाणिक हदीसें: सच्ची नीयत का फल और सत्य की विजय"
+      },
+      "paragraphs": {
+        "en": [
+          "Returning from Tabuk, the Prophet ﷺ taught an immensely comforting principle about sincere intention recorded in Sahih al-Bukhari (4423): 'Indeed, in Madinah there are people who did not travel a single mile or cross a single valley except that they were with you [in full reward]—held back only by valid illness or genuine inability.'",
+          "And in the concluding lines of his famous autobiography in Sahih al-Bukhari (4418), Ka'b ibn Malik (RA) testified after receiving the glad tidings of Surah at-Tawbah (9:118): 'O Messenger of Allah, Allah saved me solely because of truthfulness! Part of my repentance is that I shall never speak anything but the truth for as long as I live.' He added decades later: 'By Allah, since I pledged that to the Messenger of Allah ﷺ, Allah has never tested any Muslim in truthfulness better than He tested me—I never knowingly told a single lie from that day until today!'"
+        ],
+        "ur": [
+          "تبوک سے واپسی پر نبی اکرم ﷺ نے خلوصِ نیت کا ایک بے حد تسلی بخش اصول بیان فرمایا جو صحیح بخاری (۴۴۲۳) میں محفوظ ہے: 'بے شک مدینہ میں کچھ ایسے لوگ ہیں کہ تم جتنا راستہ چلے اور جو وادی طے کی، وہ اجر و ثواب میں تمہارے ساتھ شریک رہے—انہیں صرف حقیقی عذر یا بیماری نے روک رکھا تھا۔'",
+          "اور صحیح بخاری (۴۴۱۸) کے اختتام پر حضرت کعب بن مالکؓ نے اپنی توبہ کی قبولیت پر عرض کیا: 'یا رسول اللہ! اللہ نے مجھے محض سچائی کے سبب نجات عطا فرمائی، چنانچہ میری توبہ کا حصہ یہ ہے کہ جب تک زندہ رہوں سچ کے سوا کچھ نہ بولوں گا۔' برسوں بعد وہ فرماتے تھے کہ اللہ کی قسم اس دن کے بعد میں نے کبھی جان بوجھ کر جھوٹ کا ارادہ تک نہیں کیا!"
+        ],
+        "ar": [
+          "في طريق العودة من تبوك قرر النبي ﷺ قاعدة عظيمة في أجر النية الصادقة في صحيح البخاري (٤٤٢٣): 'إن بالمدينة أقواماً ما سرتم مسيراً ولا قطعتم وادياً إلا كانوا معكم، حبسهم العذر'.",
+          "وفي ختام حديث كعب بن مالك (البخاري ٤٤١٨) قال: 'يا رسول الله، إنما نجاني الله بالصدق، وإن من توبتي ألا أحدث إلا صدقاً ما بقيت'، ثم قال لاحقاً: والله ما تعمدت كذبة منذ قلت ذلك لرسول الله ﷺ إلى يومي هذا."
+        ],
+        "hi": [
+          "तबूक से लौटते समय नबी ﷺ ने सच्ची नीयत का अत्यंत प्रेरक सिद्धांत बताया (सहीह अल-बुखारी 4423): 'मदीना में कुछ ऐसे लोग हैं कि तुमने जो भी दूरी तय की और जो भी घाटी पार की, वे पुण्य में तुम्हारे साथ भागीदार रहे—उन्हें केवल वास्तविक विवशता या बीमारी ने रोका था।'",
+          "और सहीह अल-बुखारी (4418) के अंत में काब इब्न मालिक (रज़ि.) ने कहा: 'ऐ अल्लाह के रसूल! अल्लाह ने मुझे केवल सत्य बोलने के कारण बचाया; मेरी तौबा का भाग यह है कि जब तक जीवित रहूँगा केवल सत्य ही बोलूँगा।'"
+        ]
+      },
+      "arabicQuote": "إِنَّ بِالمَدِينَةِ أَقْوَامًا، مَا سِرْتُمْ مَسِيرًا، وَلَا قَطَعْتُمْ وَادِيًا إِلَّا كَانُوا مَعَكُمْ، حَبَسَهُمُ العُذْرُ",
+      "quoteTranslation": {
+        "en": "Indeed, in Madinah there are people—you did not travel a single journey nor cross a single valley except that they were with you [in reward]; only genuine excuse held them back. (Sahih al-Bukhari 4423)",
+        "ur": "بے شک مدینہ میں ایسے لوگ موجود ہیں کہ تم نے کوئی سفر کیا نہ کوئی وادی طے کی مگر وہ (اجر میں) تمہارے ساتھ تھے، انہیں محض شرعی عذر نے روک رکھا تھا۔ (صحیح بخاری ۴۴۲۳)",
+        "ar": "قول النبي ﷺ عند رجوعه من تبوك في فضل النية الصادقة، صحيح البخاري (٤٤٢٣).",
+        "hi": "निश्चय ही मदीना में ऐसे लोग हैं कि तुमने जो भी यात्रा की या घाटी पार की, वे (पुण्य में) तुम्हारे साथ थे; उन्हें केवल वास्तविक विवशता ने रोका था। (सहीह अल-बुखारी 4423)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4423 (Reward of sincere intention) & Hadith 4418 (Ka'b ibn Malik's pledge of lifelong truthfulness)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4423"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Deterrence Without Bloodshed and Spiritual Accountability",
+        "ur": "علما کی تشریحات: بے خون دفاعی برتری اور روحانی احتساب",
+        "ar": "الشروح العلمية: الردع السلمي والتربية الإيمانية بالمحاسبة",
+        "hi": "विद्वानों की व्याख्या: रक्तहीन निवारण और आध्यात्मिक जवाबदेही"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam Ibn al-Qayyim devotes an entire celebrated treatise inside Zad al-Ma'ad to the Expedition of Tabuk and the repentance of Ka'b ibn Malik (RA). Scholars underscore three profound themes. First, Tabuk demonstrates that proactive strategic readiness and calm diplomatic engagement can secure national borders against a superpower without a single battle casualty—proving that peaceful deterrence is vastly preferable to war.",
+          "Second, the written charters granted to Yuhanna ibn Ru'bah of Aylah and neighboring Christian and Jewish towns set foundational precedents for Islamic statecraft: protecting non-Muslim citizens' commercial shipping, land caravans, property, and religious freedoms under clear written treaties.",
+          "Third, Ibn al-Qayyim illuminates why Ka'b's painful fifty-day boycott was actually an immense act of divine love: whereas the eighty lying hypocrites were left undisturbed in comfortable self-deception, the three sincere believers were purified through honest accountability until their hearts emerged radiant, unshakeable, and eternally honored in the Quran."
+        ],
+        "ur": [
+          "امام ابن القیم نے زاد المعاد میں غزوہ تبوک اور حضرت کعب بن مالکؓ کی توبہ پر ایک مستقل اور بے نظیر علمی باب تحریر فرمایا ہے۔ علما تین گہرے نکات اجاگر کرتے ہیں۔ اول، تبوک ثابت کرتا ہے کہ بروقت اسٹریٹجک تیاری اور مدبرانہ سفارت کاری ایک سپر پاور کے مقابلے میں بھی بغیر کسی جانی نقصان کے سرحدوں کو محفوظ بنا سکتی ہے۔",
+          "دوم، ایلہ کے حکمران یوحنہ بن رؤبہ اور قریبی عیسائی و یہودی بستیوں کو دیے گئے تحریری امان نامے اسلامی ریاستی نظام میں غیر مسلم اقلیتوں کے تجارتی، جانی اور مذہبی حقوق کے تحفظ کی واضح نظیریں ہیں۔",
+          "سوم، ابن القیم واضح کرتے ہیں کہ تین مخلص صحابہؓ کا پچاس روزہ تربیتی احتساب دراصل اللہ کی خصوصی رحمت تھی؛ جھوٹے منافقین کو ان کے حال پر چھوڑ دیا گیا جبکہ سچے مومنوں کو کھری سچائی کی بھٹی سے گزار کر قیامت تک قرآن میں امر کر دیا گیا۔"
+        ],
+        "ar": [
+          "أفرد ابن القيم في زاد المعاد دراسة عميقة لغزوة تبوك وتوبة كعب بن مالك، أبرز فيها ثلاثة معانٍ كبرى: أولها أن الجاهزية الاستراتيجية تحقق الردع وحماية الحدود بغير دماء؛ وثانيها أن عهود الأمان المكتوبة لأهل أيلة وأذرح تؤسس لحماية حقوق غير المسلمين وتجارتهم وحرياتهم الدينية؛ وثالثها أن الهجر التربوي للثلاثة كان اصطفاءً وتطهيراً لصدقهم بخلاف المنافقين الذين تُركوا في غفلتهم."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम ने ज़ाद अल-मआद में तबूक और काब इब्न मालिक (रज़ि.) की तौबा पर गहन विश्लेषण लिखा है। पहला, सक्रिय तैयारी और शांतिपूर्ण कूटनीति बिना एक बूँद रक्त बहाए महाशक्ति के सामने सीमाएँ सुरक्षित कर सकती है। दूसरा, ऐला व पड़ोसी ईसाई-यहूदी नगरों के लिखित सुरक्षा समझौते धार्मिक और व्यापारिक स्वतंत्रता की ऐतिहासिक मिसाल हैं। तीसरा, काब की पचास-दिवसीय परीक्षा उनके सत्य को निखारने और अमर बनाने का ईश्वरीय माध्यम थी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Extensive commentary on Ghazwat Tabuk and the jurisprudence of Ka'b ibn Malik's repentance",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Primary Tier-1 evidence comprises Surah at-Tawbah (9:38–49, 79, 92, 107–108, 117–119), Sahih al-Bukhari (Kitab al-Maghazi, Hadiths 4416–4426), and Sahih Muslim (Hadiths 2404, 2769). Tier-2 and Tier-3 classical authorities—Sirat Ibn Hisham, Ibn Sa'd's at-Tabaqat (preserving texts of the Aylah and northern treaties), Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum—provide comprehensive chronological and diplomatic records."
+        ],
+        "ur": [
+          "درجہ اول کے مآخذ میں سورۃ التوبہ، صحیح بخاری (۴۴۱۶–۴۴۲۶) اور صحیح مسلم (۲۴۰۴، ۲۷۶۹) شامل ہیں۔ درجہ دوم و سوم میں سیرت ابن ہشام، طبقاتِ ابن سعد (جن میں ایلہ اور شمالی معاہدوں کے متون محفوظ ہیں)، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم مکمل تاریخی و سفارتی ریکارڈ فراہم کرتے ہیں۔"
+        ],
+        "ar": [
+          "تقوم المصادر الأولية على سورة التوبة وصحيح البخاري (٤٤١٦-٤٤٢٦) وصحيح مسلم (٢٤٠٤، ٢٧٦٩)، وتُوثق التفاصيل التاريخية ونصوص معاهدات أيلة في سيرة ابن هشام وطبقات ابن سعد والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "प्राथमिक स्रोत सूरह अत-तौबा, सहीह अल-बुखारी (4416–4426) और सहीह मुस्लिम (2404, 2769) हैं। सीरत इब्न हिशाम, तबक़ात इब्न साद, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम संपूर्ण ऐतिहासिक विवरण देते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Ghazwat Tabuk (Hadiths 4416–4426)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4418"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Events of Rajab–Ramadan 9 AH: Tabuk campaign and frontier charters",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات",
+        "ar": "اختلافات المؤرخين والروايات التاريخية",
+        "hi": "ऐतिहासिक विवरणों के बीच विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "Historians document two transparent variations regarding Tabuk. First is the exact breakdown of Uthman ibn Affan's (RA) historic donation: classical narrations across at-Tirmidhi, Ahmad, and Ibn Hisham mention variations ranging from 300 camels plus 1,000 dinars up to 900–950 camels and 50–100 horses across successive waves of giving—which scholars easily harmonize as sequential contributions made over several days of mobilization. Second, estimates of the stay at Tabuk range from roughly fifteen to twenty nights (with the entire round trip from Madinah lasting about fifty days, spanning Rajab, Sha'ban, and early Ramadan 9 AH)."
+        ],
+        "ur": [
+          "مؤرخین تبوک کے ضمن میں دو ذیلی اختلافات ذکر کرتے ہیں۔ اول، حضرت عثمانؓ کے انفاق کی تعداد بعض روایات میں تین سو اونٹ اور ایک ہزار دینار اور بعض میں نو سو تا ساڑھے نو سو اونٹ اور پچاس تا سو گھوڑے بیان ہوئی ہے—جس کی علما نے عمدہ تطبیق کی کہ حضرت عثمانؓ نے تیاری کے مختلف مرحلوں میں یکے بعد دیگرے عطیات پیش کیے۔ دوم، تبوک میں قیام کی مدت پندرہ تا بیس دن (اور مدینہ سے آمد و رفت کا کل سفر تقریباً پچاس دن) بیان ہوئی ہے۔"
+        ],
+        "ar": [
+          "يذكر المؤرخون اختلافين طفيفين في تفاصيل تبوك: الأول في تعداد ما أنفقه عثمان بن عفان رضي الله عنه بين ثلاثمائة بعير وألف دينار إلى تسعمائة بعير ومائة فرس، ويجمع العلماء بأنه أنفق على دفعات متتالية خلال أيام التعبئة؛ والثاني في مدة الإقامة بتبوك بين خمس عشرة وعشرين ليلة ضمن رحلة إجمالية استغرقت نحو خمسين يوماً."
+        ],
+        "hi": [
+          "इतिहासकार दो छोटे अंतर दर्ज करते हैं: पहला, हज़रत उस्मान (रज़ि.) के दान में विभिन्न विवरणों में 300 से 900 ऊँटों और 1,000 दीनार का उल्लेख मिलता है, जिसे विद्वान तैयारी के दिनों में क्रमिक रूप से दिए गए दानों के रूप में समन्वित करते हैं; दूसरा, तबूक में ठहरने की अवधि लगभग 15 से 20 दिन (संपूर्ण यात्रा करीब 50 दिन) बताई गई है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Reconciling Uthman's successive contributions and the timeline of the 50-day Tabuk journey",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Strategic Impact Across Arabia and Beyond",
+        "ur": "نتائج اور جزیرۃ العرب و عالمی سطح پر اسٹریٹجک اثرات",
+        "ar": "النتائج والآثار الاستراتيجية في الجزيرة العربية وما حولها",
+        "hi": "परिणाम और अरब तथा क्षेत्रीय राजनीति पर प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "Tabuk was the final military expedition personally commanded by Prophet Muhammad ﷺ, and its bloodless triumph cemented the Islamic state as an undisputed regional power respected even on the frontier of the Byzantine Empire. Seeing the Byzantines decline confrontation while northern border principalities from Aqaba to Dumat al-Jandal signed peace treaties with Madinah, virtually every remaining tribe across Arabia sent delegations to Madinah during 9–10 AH—earning 9 AH the historic name 'the Year of Delegations' (Am al-Wufud).",
+          "Internally, Surah at-Tawbah and the demolition of Masjid ad-Dirar ended organized hypocrisy in Madinah forever; hypocrites lost all political credibility, while the sincere community stood spiritually purified and ready for the Farewell Pilgrimage."
+        ],
+        "ur": [
+          "غزوہ تبوک نبی اکرم ﷺ کی قیادت میں آخری غزوہ تھا، اور اس کی بے خون کامیابی نے اسلامی ریاست کو رومی سلطنت کی سرحدوں پر ایک ناقابلِ تسخیر قوت کے طور پر منوا لیا۔ عقبہ سے دومۃ الجندل تک شمالی ریاستوں کے پرامن معاہدوں کے بعد پورے جزیرۃ العرب کے قبائل جوق در جوق مدینہ آنے لگے—اسی لیے ۹ ہجری کو 'عام الوفود' (وفود کا سال) کہا جاتا ہے۔",
+          "اندرونی طور پر سورۃ التوبہ اور مسجدِ ضرار کے انہدام نے مدینہ میں منظم منافقت کی کمر ہمیشہ کے لیے توڑ دی اور امتِ مسلمہ روحانی پاکیزگی کے ساتھ حجۃ الوداع کے مرحلے میں داخل ہوئی۔"
+        ],
+        "ar": [
+          "كانت تبوك آخر غزوات النبي ﷺ، ورسّخ نصرها السلمي مكانة الدولة الإسلامية قوةً إقليمية مهيبة على حدود بيزنطة. وعقب معاهدات الشمال تدفقت وفود القبائل العربية إلى المدينة في 'عام الوفود' (٩ هـ)، وانتهى تنظيم النفاق الداخلي بهدم مسجد الضرار لتستعد الأمة لحجة الوداع."
+        ],
+        "hi": [
+          "तबूक नबी ﷺ के नेतृत्व में अंतिम अभियान था और इसकी रक्तहीन सफलता ने मदीना राज्य को रोमन सीमा तक एक सम्मानित क्षेत्रीय शक्ति बना दिया। इसके बाद पूरे अरब के क़बीलों के प्रतिनिधिमंडल मदीना आने लगे (9 हिजरी, 'आम अल-वुफ़ूद') और मदीना के भीतर संगठित कपट का प्रभाव हमेशा के लिए समाप्त हो गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Impact of Tabuk and transition into the Year of Delegations (9 AH)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Expedition of Tabuk",
+        "ur": "غزوہ تبوک سے حاصل ہونے والے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من غزوة تبوك",
+        "hi": "तबूक अभियान से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Radical Honesty Always Saves: Ka'b ibn Malik (RA) proved that owning a mistake truthfully—however painful the short-term consequence—wins Allah's eternal mercy, while clever excuses destroy the soul.",
+          "2. Generosity Is Measured by Heart, Not Only Amount: Allah honored both Uthman's vast fortune and the poor laborer's handful of dates—and even the tears of those who had nothing to give.",
+          "3. Sincere Intention Earns Full Reward: Those prevented from good deeds by genuine illness or poverty share fully in the reward of those who serve.",
+          "4. Unity Requires Guarding Against Divisive Schemes: The lesson of Masjid ad-Dirar warns communities never to let religious labels mask factional intrigue."
+        ],
+        "ur": [
+          "۱۔ کھری سچائی ہمیشہ نجات دلاتی ہے: حضرت کعب بن مالکؓ نے ثابت کیا کہ غلطی کا سچا اعتراف وقتی تکلیف کے باوجود ابدی رحمتِ الٰہی کا ضامن ہوتا ہے۔",
+          "۲۔ سخاوت کا پیمانہ خلوص ہے، محض مقدار نہیں: اللہ نے حضرت عثمانؓ کے کثیر عطیے، غریب مزدور کی مٹھی بھر کھجوروں اور بے سروسامان صحابہ کے آنسوؤں سب کو یکساں شرف بخشا۔",
+          "۳۔ سچی نیت پر پورا اجر ملتا ہے: حقیقی بیماری یا مجبوری کے باعث نیکی سے رہ جانے والے مخلصین اجر میں برابر کے شریک ہوتے ہیں۔",
+          "۴۔ امت کے اتحاد کا تحفظ: مسجدِ ضرار کا واقعہ خبردار کرتا ہے کہ دینی عنوانات کو کبھی تفرقے یا سازش کے لیے استعمال نہ ہونے دیا جائے۔"
+        ],
+        "ar": [
+          "١. الصدق الصريح هو طوق النجاة كما أثبتت قصة كعب بن مالك رضي الله عنه.",
+          "٢. ميزان العطاء هو الإخلاص لا الحجم، فقد قُبلت أموال عثمان ومُدّ الفقير ودموع البكائين.",
+          "٣. النية الصادقة تبلغ بصاحبها أجر العاملين عند وجود العذر.",
+          "٤. حماية وحدة الجماعة من مشاريع التفرقة تحت شعارات دينية."
+        ],
+        "hi": [
+          "1. सच्चाई सदैव रक्षा करती है: काब इब्न मालिक (रज़ि.) ने सिद्ध किया कि अपनी भूल को ईमानदारी से स्वीकार करना स्थायी सम्मान और क्षमा दिलाता है।",
+          "2. दान का मूल्य मात्रा नहीं, निष्ठा है: उस्मान (रज़ि.) की विशाल संपत्ति, मज़दूर की मुट्ठी भर खजूर और निर्धनों के आँसू—सबको समान सम्मान मिला।",
+          "3. सच्ची नीयत को पूर्ण फल मिलता है: वास्तविक विवशता के कारण पीछे रह जाने वाले भी पूर्ण पुण्य के भागी होते हैं।",
+          "4. सामुदायिक एकता की रक्षा: धार्मिक आवरण में छिपे विभाजनकारी प्रयासों से सतर्क रहना आवश्यक है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah at-Tawbah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah (9:119): 'Be with those who are truthful'",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/119"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "In everyday life—whether at work, school, or within a marriage—when we fall short of a responsibility, our first temptation is to invent polished excuses. Tabuk's greatest personal legacy is Ka'b ibn Malik's courage: admit your mistake plainly, accept accountability patiently, refuse every tempting shortcut away from your principles, and watch honesty rebuild deeper trust than before.",
+          "Equally practical is the 'Charity of Hardship' spirit: never mock or belittle small charitable contributions from people of modest means, give generously when your community faces crisis or drought, and take comfort when illness or financial limits stop you from doing all the good you wish—knowing Allah rewards every sincere intention in full."
+        ],
+        "ur": [
+          "روزمرہ زندگی—دفتر، تعلیم یا ازدواجی تعلقات—میں جب ہم سے کوئی کوتاہی ہو جائے تو پہلا میلان بہانے گھڑنے کا ہوتا ہے۔ تبوک کا سب سے بڑا ذاتی سبق حضرت کعبؓ کی جرات ہے: اپنی غلطی کا صاف اعتراف کریں، احتساب کو صبر سے قبول کریں اور اصولوں پر کبھی سمجھوتا نہ کریں۔",
+          "اسی طرح تنگ دستی میں ایثار کا سبق یہ ہے کہ کبھی کسی غریب کے چھوٹے صدقے کو حقیر نہ جانیں، مشکل وقت میں دل کھول کر خرچ کریں، اور اگر بیماری یا غربت کسی نیکی سے روک دے تو مایوس نہ ہوں کیونکہ اللہ سچی نیت پر پورا اجر عطا فرماتا ہے۔"
+        ],
+        "ar": [
+          "في حياتنا اليومية—في الأسرة أو العمل أو الدراسة—حين نقصر في واجب يغرينا اختلاق الأعذار؛ وهنا يُلهمنا كعب بن مالك بشجاعة الاعتراف الصادق وتحمل المسؤولية والثبات على المبدأ.",
+          "كما يعلّمنا تبوك ألا نحتقر القليل من الصدقة، وأن نبادر بالبذل في أوقات الأزمات، وأن نطمئن عند العجز المرضي أو المادي بأن الله يكتب للمخلص أجر نيته كاملاً."
+        ],
+        "hi": [
+          "दैनिक जीवन में—कार्यस्थल, शिक्षा या परिवार में—यदि हमसे कोई चूक हो जाए तो बहाने बनाने के बजाय काब इब्न मालिक (रज़ि.) की भाँति स्पष्ट सत्य स्वीकार करें और अपने सिद्धांतों पर डटे रहें।",
+          "साथ ही, किसी निर्धन के छोटे दान का कभी उपहास न करें, संकट के समय उदारता से सहायता करें, और यदि बीमारी या विवशता आपको किसी नेक कार्य से रोके तो निराश न हों क्योंकि सच्ची नीयत का पूरा प्रतिफल मिलता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4418 (Lifelong commitment to truthfulness) & Hadith 4423 (Reward of sincere intention)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4418"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Consult the verified Quranic passages, Sahih al-Bukhari and Sahih Muslim Hadith records, and classical Seerah books below for complete primary study of the Expedition of Tabuk."
+        ],
+        "ur": [
+          "غزوہ تبوک اور حضرت کعب بن مالکؓ کی توبہ کے مفصل مطالعے کے لیے ذیل میں درج مستند حوالہ جات سے رجوع کریں۔"
+        ],
+        "ar": [
+          "للمزيد من التوسع في دراسة غزوة تبوك ومعاهدات الشمال وتوبة الثلاثة يُنصح بمراجعة المصادر الموثقة أدناه."
+        ],
+        "hi": [
+          "तबूक अभियान और काब इब्न मालिक (रज़ि.) की तौबा के गहन अध्ययन के लिए नीचे दिए गए प्रामाणिक स्रोतों का अवलोकन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah at-Tawbah (9:117–119)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Hour of Hardship and the Three Truthful Companions",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/117-119"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Ghazwat Tabuk (Hadiths 4416–4426)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4418"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2404 (Ali RA) & Hadith 2769 (Ka'b ibn Malik RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2769"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Catalog entry on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah at-Tawbah",
+      "author": "Divine Revelation",
+      "referenceDetail": "Verses 38–42, 92, 107–108, 117–119",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/9/117-119"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Ghazwat Tabuk",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Hadiths 4416–4426",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:4418"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim",
+      "referenceDetail": "Hadiths 2404 & 2769",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2769"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Treatise on Tabuk and Ka'b's repentance",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Verified narrative of Ghazwat Tabuk",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

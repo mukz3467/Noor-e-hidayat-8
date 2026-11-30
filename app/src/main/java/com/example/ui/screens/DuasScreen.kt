@@ -826,13 +826,24 @@ fun DuaCard(
                 Spacer(modifier = Modifier.height(4.dp))
 
                 if (resolvedTranslation.isAvailable && !resolvedTranslation.text.isNullOrBlank()) {
+                    val isUrduDuaTrans = language == AppLanguage.URDU ||
+                        com.example.ui.theme.containsUrduScript(resolvedTranslation.text)
                     Text(
                         text = resolvedTranslation.text,
-                        style = MaterialTheme.typography.bodyMedium.copy(
-                            fontSize = resolvedTransSize.sp,
-                            lineHeight = (resolvedTransSize * 1.38f).sp,
-                            textDirection = if (language == AppLanguage.URDU) TextDirection.Rtl else TextDirection.Ltr
-                        ),
+                        style = if (isUrduDuaTrans) {
+                            com.example.ui.theme.urduTextStyle(
+                                base = MaterialTheme.typography.bodyMedium,
+                                fontSizeSp = resolvedTransSize,
+                                lineHeightMultiplier = 2.12f,
+                                forceRtl = true
+                            )
+                        } else {
+                            MaterialTheme.typography.bodyMedium.copy(
+                                fontSize = resolvedTransSize.sp,
+                                lineHeight = (resolvedTransSize * 1.38f).sp,
+                                textDirection = TextDirection.Ltr
+                            )
+                        },
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier
                             .fillMaxWidth()
@@ -1258,14 +1269,26 @@ fun DuaDetailBottomSheet(
                             textAlign = if (language == AppLanguage.URDU) TextAlign.End else TextAlign.Start
                         )
                         Spacer(modifier = Modifier.height(2.dp))
+                        val sheetTransText = localizedTranslation.text
+                            ?: localizedTranslation.unavailableNotice
+                            ?: AppLocalization.get("dua_translation_unavailable", language)
+                        val isUrduSheetTrans = language == AppLanguage.URDU ||
+                            com.example.ui.theme.containsUrduScript(sheetTransText)
                         Text(
-                            text = localizedTranslation.text
-                                ?: localizedTranslation.unavailableNotice
-                                ?: AppLocalization.get("dua_translation_unavailable", language),
-                            style = MaterialTheme.typography.bodyMedium.copy(
-                                textDirection = if (language == AppLanguage.URDU) TextDirection.Rtl else TextDirection.Ltr,
-                                lineHeight = if (language == AppLanguage.URDU) 22.sp else 20.sp
-                            ),
+                            text = sheetTransText,
+                            style = if (isUrduSheetTrans) {
+                                com.example.ui.theme.urduTextStyle(
+                                    base = MaterialTheme.typography.bodyMedium,
+                                    fontSizeSp = 15f,
+                                    lineHeightMultiplier = 2.12f,
+                                    forceRtl = true
+                                )
+                            } else {
+                                MaterialTheme.typography.bodyMedium.copy(
+                                    textDirection = TextDirection.Ltr,
+                                    lineHeight = 20.sp
+                                )
+                            },
                             color = MaterialTheme.colorScheme.onSurface,
                             modifier = Modifier.fillMaxWidth()
                         )

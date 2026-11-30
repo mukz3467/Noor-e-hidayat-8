@@ -1,0 +1,651 @@
+{
+  "articleId": "seerah_26_char_justice",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter analyzes the Prophet's ﷺ commitment to absolute justice (Adl), equality before the law, and impartiality in judicial, civic, and domestic affairs. Primary textual proofs are drawn from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah, supplemented by Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. Tier-1 Sahih legal precedents are clearly distinguished from Tier-2 classical Seerah narrations.",
+    "ur": "یہ باب نبی کریم ﷺ کے بے لاگ عدل و انصاف، قانون کی بالادستی اور عدالتی، سماجی و خاندانی معاملات میں غیر جانبداری کا تحقیقی مطالعہ پیش کرتا ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تاریخی سیاق کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يتناول هذا الفصل العدل النبوي المطلق وسيادة القانون والإنصاف في القضاء والشأن العام والأسرة، بالاعتماد على القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية، مع الاستئناس بسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، مع التمييز المنهجي بين النصوص الصحيحة والروايات السيرية.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ के पूर्ण न्याय (अद्ल), विधि के शासन और न्यायिक, नागरिक व पारिवारिक मामलों में निष्पक्षता का विस्तृत अध्ययन प्रस्तुत करता है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह से लिए गए हैं, तथा ऐतिहासिक संदर्भ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Tribal Partiality and Double Standards in Pre-Islamic Arabia",
+        "ur": "1. تاریخی پس منظر: قبل از اسلام عرب میں قبائلی تعصب اور دوہرا معیارِ انصاف",
+        "ar": "1. الخلفية التاريخية: العصبية القبلية وازدواجية المعايير قبل الإسلام",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: इस्लाम-पूर्व अरब में क़बीलाई पक्षपात और दोहरा मापदंड"
+      },
+      "paragraphs": {
+        "en": [
+          "In pre-Islamic Arabia, justice was deeply stratified by clan power, wealth, and lineage. Strong tribes routinely shielded their noble members from accountability while demanding harsh compensation from weaker neighbors—summed up in the tribal maxim 'Support your brother, whether he is oppressor or oppressed.' Across the wider Mediterranean and Persian empires too, legal codes formally divided citizens into aristocratic classes and lower orders subjected to vastly harsher penalties.",
+          "The Prophet Muhammad ﷺ dismantled this entire architecture of privilege. He transformed the old tribal slogan by teaching in Sahih al-Bukhari (2444): 'Support your brother whether he is oppressor or oppressed,' and when companions asked how to support an oppressor, he replied: 'By stopping him from committing oppression—that is how you help him!' Under his leadership in Madinah, neither lineage, nor friendship, nor religious affiliation, nor even head-of-state status placed anyone above objective justice."
+        ],
+        "ur": [
+          "قبل از اسلام عرب میں انصاف کا معیار قبائلی طاقت، دولت اور نسب کے تابع تھا۔ طاقتور قبائل اپنے معزز افراد کو جرم کے باوجود تحفظ دیتے اور کمزوروں پر سخت سزائیں مسلط کرتے تھے، جس کا خلاصہ جاہلی ضرب المثل تھی: 'اپنے بھائی کی مدد کرو خواہ وہ ظالم ہو یا مظلوم۔' پڑوسی رومی اور فارسی سلطنتوں میں بھی قوانین اشرافیہ اور عوام کے لیے مختلف پیمانے رکھتے تھے۔",
+          "نبی کریم ﷺ نے استثنا اور طبقاتی امتیاز کے اس پورے نظام کو جڑ سے اکھاڑ دیا۔ آپ نے پرانے جاہلی نعرے کا مفہوم ہی بدل دیا (صحیح البخاری 2444): 'اپنے بھائی کی مدد کرو خواہ ظالم ہو یا مظلوم'—اور جب صحابہ نے پوچھا کہ ظالم کی مدد کیسے کریں تو فرمایا: 'اسے ظلم سے روک دو، یہی اس کی مدد ہے!' مدینہ میں آپ کی قیادت میں نسب، دوستی، مذہبی تعلق یا سربراہِ مملکت ہونے کی حیثیت کسی کو قانون سے بالاتر نہیں بناتی تھی۔"
+        ],
+        "ar": [
+          "خضع مفهوم العدالة قبل الإسلام لموازين القوة والنسب والنفوذ؛ فكانت القبائل القوية تحمي أشرافها من المساءلة وتشدد العقوبة على الضعفاء تحت شعار العصبية: انصر أخاك ظالماً أو مظلوماً. وكذلك عرفت الإمبراطوريات المجاورة تشريعات تفرق بين النبلاء والعامة.",
+          "فجاء النبي ﷺ ليهدم منظومة الامتياز الطبقي ويجعل القانون فوق الجميع، وصحح الشعار القديم في صحيح البخاري (2444) بقوله: انصر أخاك ظالماً أو مظلوماً، فلما سُئل كيف ننصره ظالماً قال: تحجزه أو تمنعه من الظلم فإن ذلك نصره. وهكذا لم يَعُد النسب ولا القرابة ولا المنصب حصانة فوق العدل."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब में न्याय पूरी तरह क़बीलाई शक्ति, संपत्ति और वंश के अधीन था। प्रभावशाली क़बीले अपने उच्च वर्ग के सदस्यों को दंड से बचा लेते थे और कमज़ोरों पर कठोर दंड लगाते थे। यही दोहरा मापदंड पड़ोसी रोमन और फ़ारसी साम्राज्यों के कानूनों में भी व्याप्त था।",
+          "पैग़म्बर मुहम्मद ﷺ ने विशेषाधिकार की इस संपूर्ण व्यवस्था को समाप्त कर दिया। उन्होंने पुराने क़बीलाई नारे का अर्थ ही बदल दिया (सहीह अल-बुख़ारी 2444): 'अपने भाई की सहायता करो चाहे वह अत्याचारी हो या पीड़ित'—और जब साथियों ने पूछा कि अत्याचारी की सहायता कैसे करें, तो उन्होंने उत्तर दिया: 'उसे अत्याचार करने से रोककर—यही उसकी सच्ची सहायता है!' मदीना में न वंश, न मित्रता और न ही पद किसी को कानून से ऊपर रखता था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2444 (Redefining solidarity as stopping the oppressor from injustice)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2444"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Pre-Prophetic Seeds of Civic Fairness: Hilf al-Fudul and Public Arbitration",
+        "ur": "2. قبل از نبوت عدل کی بنیادیں: حلف الفضول اور عوامی تحکیم",
+        "ar": "2. بدايات العدل قبل البعثة: حلف الفضول والتحكيم العادل",
+        "hi": "2. नबुव्वत से पूर्व न्याय की नींव: हिल्फ़ अल-फ़ुज़ूल और निष्पक्ष मध्यस्थता"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ passion for justice preceded revelation by two decades. As a young man around age twenty, he witnessed a Yemeni merchant from Zubayd cheated out of his goods by the powerful Makkan chief al-As ibn Wa'il. Joining elders of Hashim, Muttalib, Asad, Zuhrah, and Taym in the house of Abdullah ibn Jud'an, Muhammad ﷺ enthusiastically swore the oath of Hilf al-Fudul—pledging to stand united with any wronged person in Makkah until their full right was restored, regardless of tribal status.",
+          "Decades later, as the Messenger of Allah in Madinah, he looked back on that pre-Islamic justice pact with deep pride, declaring that he would not exchange his participation in it for a herd of prized red camels, and that if he were invited to such a pact in Islam he would readily respond. Combined with his impartial arbitration of the Black Stone at the Ka'bah, this lifelong fairness laid the foundation for the Constitution of Madinah and the Islamic judiciary."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی عدل پسندی نزولِ وحی سے بیس برس پہلے ہی نمایاں تھی۔ تقریباً بیس سال کی عمر میں جب یمن کے قبیلۂ زبید کے ایک تاجر کا حق مکہ کے بااثر سردار عاص بن وائل نے دبا لیا تو آپ نے بنو ہاشم، بنو مطلب، بنو اسد، بنو زہرہ اور بنو تیم کے شرفا کے ساتھ عبداللہ بن جدعان کے گھر میں 'حلف الفضول' کا عہد کیا کہ مکہ میں کسی بھی مظلوم کو اس کا پورا حق دلایا جائے گا خواہ وہ مقامی ہو یا اجنبی۔",
+          "مدینہ میں عہدِ نبوت کے دوران بھی آپ اس معاہدۂ عدل کو فخر سے یاد فرماتے اور ارشاد فرماتے کہ مجھے اس کے بدلے سرخ اونٹوں کی دولت بھی پسند نہیں اور اگر اسلام میں بھی ایسے کسی معاہدے کی طرف بلایا جائے تو میں ضرور لبیک کہوں گا۔ حجرِ اسود کی منصفانہ تحکیم اور حلف الفضول نے میثاقِ مدینہ اور اسلامی عدلیہ کی فکری بنیاد فراہم کی۔"
+        ],
+        "ar": [
+          "سبق شغف النبي ﷺ بالعدل بعثتَه بعقدين؛ ففي نحو العشرين من عمره شهد ظلم العاص بن وائل لتاجر من زبيد، فشارك في دار عبد الله بن جدعان في حلف الفضول الذي تعاهد فيه الشرفاء على نصرة كل مظلوم في مكة حتى يُؤدّى إليه حقه.",
+          "وقد ظل النبي ﷺ يعتز بهذا الحلف بعد البعثة ويقول إنه ما يحب أن له به حمر النعم ولو دُعي به في الإسلام لأجاب. وشكلت هذه التجربة مع تحكيم الحجر الأسود أساساً مبكراً للعدالة المؤسسية في المدينة."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की न्यायप्रियता नबुव्वत से दो दशक पहले ही स्पष्ट थी। लगभग बीस वर्ष की आयु में जब यमन के एक व्यापारी का अधिकार मक्का के प्रभावशाली सरदार आस बिन वाइल ने हड़प लिया, तो मुहम्मद ﷺ ने अब्दुल्लाह बिन जुदआन के घर में 'हिल्फ़ अल-फ़ुज़ूल' की शपथ ली कि मक्का में किसी भी पीड़ित को उसका पूरा अधिकार दिलाया जाएगा।",
+          "दशकों बाद मदीना में भी वे उस न्याय-समझौते पर गर्व करते थे और कहते थे कि यदि इस्लाम में भी ऐसे किसी समझौते के लिए बुलाया जाए तो वे अवश्य स्वीकार करेंगे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+          "author": "Abd al-Malik ibn Hisham",
+          "referenceDetail": "Account of Hilf al-Fudul in the house of Abdullah ibn Jud'an",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "The Pact of the Virtuous (Hilf al-Fudul) and pre-prophetic civic justice",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Landmark Cases of Prophetic Justice: The Makhzumiyyah Woman, Tu'mah's Framing, and Equal Accountability",
+        "ur": "3. عدلِ نبوی کے تاریخی مقدمات: مخزومی خاتون، طعمہ بن ابیرق اور سربراہِ مملکت کا احتساب",
+        "ar": "3. قضايا تاريخية خالدة في العدل النبوي: المرأة المخزومية وبراءة اليهودي ومساءلة القائد",
+        "hi": "3. पैग़म्बरी न्याय के ऐतिहासिक प्रकरण: मख़ज़ूमी स्त्री, निर्दोष यहूदी की रक्षा और स्वयं की जवाबदेही"
+      },
+      "paragraphs": {
+        "en": [
+          "The most famous constitutional precedent for equality before the law occurred after the Conquest of Makkah (8 AH), narrated by Aishah (RA) in Sahih al-Bukhari (3475 and 6788) and Sahih Muslim (1688). A noblewoman from the aristocratic clan of Banu Makhzum was convicted of theft. Deeply anxious about tribal prestige, Quraysh leaders sent Usamah ibn Zayd (RA)—the Prophet's ﷺ dearly beloved young companion—to intercede for leniency. The Prophet's ﷺ face changed with solemn indignation and he asked: 'Do you intercede concerning one of the prescribed legal boundaries of Allah?' That evening he addressed the entire community: 'What destroyed the nations before you was that when a noble person among them stole, they let him off, and when a weak person stole, they applied the legal penalty upon him. By Allah, if Fatimah the daughter of Muhammad were to steal, I would enforce the penalty upon her!'",
+          "An equally powerful demonstration of religious impartiality occurred in Madinah when a Muslim man named Tu'mah ibn Ubayriq stole a coat of armor, hid it in the house of a Jewish neighbor, and his clan attempted to frame the innocent Jewish man before the Prophet ﷺ. Revelation intervened directly in Surah an-Nisa (4:105–107)—as documented in classical Tafsir and Jami' at-Tirmidhi—commanding the Prophet ﷺ to judge strictly by truth and never advocate for treacherous wrongdoers, thereby exonerating the innocent Jewish citizen and exposing the guilty Muslim culprit.",
+          "Remarkably, the Prophet ﷺ placed even his own person under equal accountability. In the classical Seerah account preserved in Sirat Ibn Hisham before the Battle of Badr, while straightening the ranks with a small wooden stick, he lightly tapped the protruding stomach of Sawad ibn Ghaziyyah (RA). When Sawad playfully requested equal redress (qisas), the Prophet ﷺ immediately lifted his own shirt and offered his bare stomach to Sawad—who instead embraced him in tearful love. Similarly, in his final illness before his passing, he publicly invited anyone to whom he owed a right or whom he had ever unintentionally hurt to claim full redress immediately."
+        ],
+        "ur": [
+          "قانون کے سامنے مساوات کی سب سے مشہور اور عظیم نظیر فتحِ مکہ (8 ہجری) کے بعد قائم ہوئی، جسے حضرت عائشہ رضی اللہ عنہا نے صحیح البخاری (3475 اور 6788) اور صحیح مسلم (1688) میں روایت کیا ہے۔ قریش کے بااثر قبیلے بنو مخزوم کی ایک معزز خاتون چوری کی مرتکب ہوئیں۔ خاندانی وقار کے خیال سے قریش نے آپ کے محبوب صحابی حضرت اسامہ بن زید رضی اللہ عنہ کو سفارش کے لیے بھیجا۔ آپ کے چہرۂ مبارک کا رنگ بدل گیا اور فرمایا: 'کیا تم اللہ کی حدود میں سے ایک حد کے بارے میں سفارش کرتے ہو؟' پھر شام کو مجمع سے خطاب فرمایا: 'تم سے پہلی قومیں اسی لیے ہلاک ہوئیں کہ جب ان کا کوئی معزز آدمی چوری کرتا تو اسے چھوڑ دیتے اور جب کمزور چوری کرتا تو اس پر حد نافذ کرتے۔ اللہ کی قسم! اگر محمد کی بیٹی فاطمہ بھی چوری کرتی تو میں قانون نافذ کر دیتا!'",
+          "مذہبی غیر جانبداری کی ایک اور شاندار مثال مدینہ میں پیش آئی جب طعمہ بن ابیرق نامی مسلمان نے ایک زرہ چرا کر ایک بے گناہ یہودی شہری کے گھر رکھ دی اور اس کے قبیلے نے یہودی پر الزام لگانے کی کوشش کی۔ سورۃ النساء (4:105-107) کی آیات نازل ہوئیں جنہوں نے نبی کریم ﷺ کو حق کے مطابق فیصلہ کرنے اور خیانت کاروں کی حمایت نہ کرنے کا حکم دیا، چنانچہ بے گناہ یہودی کو باعزت بری کر کے اصل مسلم مجرم کو بے نقاب کیا گیا۔",
+          "حیرت انگیز بات یہ ہے کہ نبی کریم ﷺ نے خود اپنی ذات کو بھی قانون و احتساب کے تابع رکھا۔ سیرت ابن ہشام کے مطابق بدر کے میدان میں صفیں درست کرتے ہوئے آپ کی چھڑی حضرت سواد بن غزیہ رضی اللہ عنہ کے پیٹ پر ہلکی سی لگ گئی؛ ان کے قصاص مانگنے پر آپ نے فوراً اپنا شکمِ مبارک کھول کر قصاص کے لیے پیش کر دیا، جس پر سواد نے محبت سے آپ کو گلے لگا لیا۔ اسی طرح وصال سے قبل مرضِ وفات میں بھی آپ نے علانیہ فرمایا کہ کسی کا کوئی حق ہو تو آج ہی وصول کر لے۔"
+        ],
+        "ar": [
+          "وقعت أشهر سابقة دستورية للمساواة أمام القانون بعد فتح مكة (8 هـ) كما روت عائشة رضي الله عنها في صحيح البخاري (3475 و6788) وصحيح مسلم (1688). إذ سرقت امرأة شريفة من بني مخزوم فأهمّ قريشاً شأنها، وكلموا أسامة بن زيد رضي الله عنه ليشفع فيها. فتلوّن وجه النبي ﷺ وقال: أتشفع في حد من حدود الله؟ ثم قام فخطب الناس: إنما أهلك الذين قبلكم أنهم كانوا إذا سرق فيهم الشريف تركوه وإذا سرق فيهم الضعيف أقاموا عليه الحد، وايم الله لو أن فاطمة بنت محمد سرقت لقطعت يدها.",
+          "وتجلى العدل مع غير المسلمين في قصة الدرع التي سرقها طُعمة بن أبيرق وألقاها في بيت رجل يهودي بريء، فنزلت سورة النساء (4:105-107) تنهى عن الخصومة للخائنين وتبرئ اليهودي المظلوم وتكشف الجاني الحقيقي.",
+          "بل أخضع النبي ﷺ نفسه الكريمة لمبدأ المساءلة؛ ففي سيرة ابن هشام يوم بدر حين سوّى الصفوف بقدح فمسّ بطن سواد بن غزية رضي الله عنه، وطلب سواد القود، كشف النبي ﷺ عن بطنه الشريف فوراً ليقتص منه، فاعتنقه سواد محبةً وإجلالاً. وكذلك عَرَض نفسه للقصاص في مرضه الأخير."
+        ],
+        "hi": [
+          "विधि के समक्ष समानता का सबसे प्रसिद्ध ऐतिहासिक उदाहरण मक्का विजय (8 हिजरी) के बाद स्थापित हुआ, जिसका वर्णन आयशा (रज़ि.) ने सहीह अल-बुख़ारी (3475 और 6788) तथा सहीह मुस्लिम (1688) में किया है। प्रभावशाली बनू मख़ज़ूम क़बीले की एक कुलीन स्त्री चोरी की दोषी पाई गई। क़बीलाई प्रतिष्ठा बचाने के लिए क़ुरैश ने पैग़म्बर ﷺ के अत्यंत प्रिय साथी उसामा बिन ज़ैद (रज़ि.) को सिफ़ारिश के लिए भेजा। पैग़म्बर ﷺ ने गंभीरता से पूछा: 'क्या तुम अल्लाह द्वारा निर्धारित कानून में सिफ़ारिश करते हो?' फिर समुदाय को संबोधित करते हुए घोषणा की: 'तुमसे पहले के राष्ट्र इसी कारण नष्ट हुए कि जब कोई कुलीन व्यक्ति चोरी करता तो वे उसे छोड़ देते, और जब कमज़ोर व्यक्ति चोरी करता तो उस पर कानून लागू करते। अल्लाह की क़सम, यदि मुहम्मद की पुत्री फ़ातिमा भी चोरी करती तो मैं उस पर भी कानून लागू करता!'",
+          "धार्मिक निष्पक्षता का दूसरा असाधारण उदाहरण मदीना में तब सामने आया जब एक मुस्लिम व्यक्ति तुअमा बिन उबैरिक़ ने कवच चुराकर एक निर्दोष यहूदी पड़ोसी के घर में छिपा दिया। सूरह अन-निसा (4:105-107) अवतरित हुई जिसने सत्य के अनुसार न्याय करने और विश्वासघातियों का पक्ष न लेने का आदेश दिया—फलस्वरूप निर्दोष यहूदी नागरिक को दोषमुक्त किया गया।",
+          "पैग़म्बर ﷺ ने स्वयं को भी समान जवाबदेही के अधीन रखा। सीरत इब्न हिशाम के अनुसार बद्र से पहले पंक्तियाँ सीधी करते समय उनकी छड़ी सवाद बिन ग़ज़िय्याह (रज़ि.) के पेट से हल्की-सी छू गई; जब सवाद ने समान प्रतिफल माँगा तो पैग़म्बर ﷺ ने तुरंत अपना वस्त्र उठाकर स्वयं को प्रस्तुत कर दिया, जिस पर सवाद ने प्रेमवश उन्हें गले लगा लिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3475 & 6788 (The Makhzumiyyah noblewoman case — equality of all citizens under the law)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3475"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1688 (Rejection of status-based intercession in criminal justice)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1688"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa 4:105–107 (Judging strictly by truth without partisan defense of wrongdoers)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/105-107"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. People Involved: Judges, Families, Litigants, and Impartial Collectors",
+        "ur": "4. متعلقہ شخصیات: قاضی، والدین، فریقینِ مقدمہ اور غیر جانبدار عاملین",
+        "ar": "4. الشخصيات المرتبطة: القضاة والآباء والخصوم والعمال المنصفون",
+        "hi": "4. प्रमुख व्यक्तित्व: न्यायाधीश, अभिभावक, वादी-प्रतिवादी और निष्पक्ष अधिकारी"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ justice extended from supreme criminal cases right down to parenting inside ordinary homes. In Sahih al-Bukhari (2587), Bashir ibn Sa'd (RA) brought his son an-Nu'man to ask the Prophet ﷺ to witness a special gift given exclusively to one son. The Prophet ﷺ asked: 'Have you given every one of your children the same?' When Bashir replied 'No,' the Prophet ﷺ declined: 'Be conscious of Allah and treat your children equitably (i'dilu bayna awladikum); do not ask me to witness an injustice (jawr)!'",
+          "He also trained judicial and administrative officers—such as Ali ibn Abi Talib (RA), Mu'adh ibn Jabal (RA), and Abdullah ibn Rawahah (RA)—in procedural fairness. When Abdullah ibn Rawahah (RA) was sent to assess the harvest share at Khaybar (documented in classical Sunan and Seerah reports), he divided the produce fairly into two exact halves and let the Jewish farmers choose whichever half they preferred, prompting them to marvel: 'By this justice the heavens and the earth stand!' And when sending Ali (RA) to Yemen as judge, he instructed him never to rule between two disputants until he had heard the second side just as attentively as the first."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کا عدل بڑے فوجداری مقدمات سے لے کر عام گھروں میں اولاد کے ساتھ برتاؤ تک پھیلا ہوا تھا۔ صحیح البخاری (2587) میں حضرت بشیر بن سعد رضی اللہ عنہ اپنے بیٹے نعمان کو خاص ہبہ دینے پر آپ کو گواہ بنانے آئے۔ آپ نے دریافت فرمایا: 'کیا تم نے اپنی ساری اولاد کو ایسا ہی عطیہ دیا ہے؟' نفی میں جواب ملنے پر آپ نے صاف انکار فرما دیا: 'اللہ سے ڈرو اور اپنی اولاد کے درمیان انصاف کرو، مجھے ظلم پر گواہ نہ بناؤ!'",
+          "آپ نے حضرت علی بن ابی طالب، حضرت معاذ بن جبل اور حضرت عبداللہ بن رواحہ رضی اللہ عنہم جیسے قاضیوں اور عاملین کو عدالتی غیر جانبداری کی تربیت دی۔ جب حضرت عبداللہ بن رواحہ کو خیبر کی فصل کا تخمینہ لگانے بھیجا گیا تو انہوں نے فصل کو دو برابر حصوں میں بانٹ کر یہودی کاشتکاروں کو اپنی مرضی کا حصہ منتخب کرنے کا اختیار دیا، جس پر وہ پکار اٹھے: 'اسی عدل سے آسمان اور زمین قائم ہیں!' اور حضرت علی کو یمن کا قاضی بنا کر بھیجتے وقت ہدایت فرمائی کہ جب تک دوسرے فریق کی بات بھی پہلے فریق کی طرح نہ سن لو فیصلہ نہ کرنا۔"
+        ],
+        "ar": [
+          "امتد عدله ﷺ من القضايا الكبرى إلى تفاصيل الأسرة؛ ففي صحيح البخاري (2587) لما أراد بشير بن سعد أن يُشهد النبي ﷺ على عطية خصّ بها ابنه النعمان دون سائر أولاده، سأله: أكلّ ولدك نحلت مثله؟ فلما قال لا، قال ﷺ: اتقوا الله واعدلوا بين أولادكم، إني لا أشهد على جور.",
+          "كما درّب القضاة والعمال—مثل علي بن أبي طالب ومعاذ بن جبل وعبد الله بن رواحة رضي الله عنهم—على أصول الإنصاف؛ فحين قدّر ابن رواحة ثمار خيبر خيّر أهلها في أخذ أي النصفين شاءوا فقالوا: بهذا قامت السماوات والأرض، وأوصى علياً عند قضائه باليمن ألا يقضي لأول الخصمين حتى يسمع من الآخر."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ का न्याय बड़े न्यायालयी मामलों से लेकर घरों में संतानों के प्रति व्यवहार तक विस्तृत था। सहीह अल-बुख़ारी (2587) में जब बशीर बिन सअद (रज़ि.) अपने एक पुत्र नुमान को विशेष उपहार देने के गवाह बनाने आए, तो पैग़म्बर ﷺ ने पूछा: 'क्या तुमने अपने सभी बच्चों को यही दिया है?' 'नहीं' सुनकर उन्होंने स्पष्ट कहा: 'अल्लाह से डरो और अपने बच्चों के बीच न्याय करो; मुझे अन्याय का गवाह मत बनाओ!'",
+          "उन्होंने अली, मुआज़ और अब्दुल्लाह बिन रवाहा (रज़ि.) जैसे न्यायाधीशों और अधिकारियों को प्रक्रियागत निष्पक्षता का प्रशिक्षण दिया। जब अब्दुल्लाह बिन रवाहा (रज़ि.) ने ख़ैबर की फ़सल को दो समान भागों में बाँटकर यहूदी किसानों को अपनी पसंद का भाग चुनने दिया, तो वे बोल उठे: 'इसी न्याय से आकाश और पृथ्वी टिके हैं!' और अली (रज़ि.) को यमन भेजते समय निर्देश दिया कि दूसरे पक्ष को सुने बिना कभी निर्णय न देना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2587 (Refusing to witness unequal gifting among children)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2587"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Institutional Setting: Al-Masjid an-Nabawi as an Open Court of Justice",
+        "ur": "5. مقامات اور عدالتی ماحول: مسجدِ نبوی بطور کھلی عدالتِ انصاف",
+        "ar": "5. الأماكن والسياق المؤسسي: المسجد النبوي ساحةً مفتوحةً للقضاء والإنصاف",
+        "hi": "5. स्थान और संस्थागत संदर्भ: खुले न्यायालय के रूप में मस्जिद-ए-नबवी"
+      },
+      "paragraphs": {
+        "en": [
+          "Unlike closed royal tribunals where access required bribes or noble patrons, the Prophet's ﷺ judicial sessions took place openly in the courtyard of al-Masjid an-Nabawi in Madinah—accessible without court fees, guards, or class barriers to every man, woman, orphan, resident, and non-Muslim covenanted citizen. Even outside Madinah, from Makkah's courtyard after the Conquest to the agricultural estates of Khaybar and the province of Yemen, the same uniform standard of transparent evidence and equal hearing prevailed.",
+          "Inside this open court, the Prophet ﷺ also exposed the moral danger of procedural manipulation. In Sahih al-Bukhari (2458 and 7169) and Sahih Muslim (1713), he reminded disputants: 'I am only a human being, and you bring your disputes to me; perhaps one of you is more eloquent in presenting his argument than the other, so I judge according to what I hear. Whoever is awarded something that rightfully belongs to his brother should not take it, for I am only cutting out for him a piece of the Fire!'"
+        ],
+        "ur": [
+          "بند شاہی درباروں کے برعکس—جہاں رسائی کے لیے رشوت یا سفارش درکار ہوتی—نبی کریم ﷺ کی عدالت مسجدِ نبوی کے کھلے صحن میں لگتی تھی، جہاں ہر مرد، عورت، یتیم، غریب اور معاہد غیر مسلم شہری کو بغیر فیس اور پہرے کے براہِ راست رسائی حاصل تھی۔ مکہ، خیبر اور یمن تک شفاف شہادت اور مساوی سماعت کا یکساں معیار قائم رہا۔",
+          "اس کھلی عدالت میں آپ نے چرب زبانی کے ذریعے ناجائز فیصلہ حاصل کرنے کے اخلاقی خطرے کو بھی بے نقاب فرمایا۔ صحیح البخاری (2458 اور 7169) اور صحیح مسلم (1713) میں آپ نے متنبہ فرمایا: 'میں بھی ایک انسان ہوں، تم میرے پاس مقدمات لاتے ہو، ممکن ہے ایک فریق دوسرے سے زیادہ چرب زبان ہو اور میں اس کی بات سن کر اس کے حق میں فیصلہ کر دوں؛ پس جس کے حق میں اس کے بھائی کا حق فیصلہ ہو جائے وہ اسے نہ لے، کیونکہ میں اسے آگ کا ٹکڑا کاٹ کر دے رہا ہوں!'"
+        ],
+        "ar": [
+          "خلافاً للمحاكم الملكية المغلقة، كانت مجالس القضاء النبوي مفتوحةً في المسجد النبوي دون رسوم أو حُجّاب، يصل إليها الضعيف والمرأة واليتيم والمعاهَد على قدم المساواة، وامتد هذا المنهج إلى مكة وخيبر واليمن.",
+          "وقد رسّخ ﷺ المسؤولية الأخلاقية للمتقاضين في صحيح البخاري (2458 و7169) وصحيح مسلم (1713) بقوله: إنما أنا بشر وإنكم تختصمون إليّ، ولعل بعضكم أن يكون ألحن بحجته من بعض فأقضي له على نحو ما أسمع، فمن قضيت له بحق أخيه شيئاً فلا يأخذ فإنما أقطع له قطعة من النار."
+        ],
+        "hi": [
+          "बंद राजदरबारों के विपरीत, पैग़म्बर ﷺ के न्यायिक सत्र मस्जिद-ए-नबवी के खुले आँगन में बिना किसी शुल्क या पहरे के होते थे, जहाँ हर नागरिक—पुरुष, स्त्री, अनाथ या संधिबद्ध गैर-मुस्लिम—समान रूप से अपनी बात रख सकता था।",
+          "सहीह अल-बुख़ारी (2458 और 7169) तथा सहीह मुस्लिम (1713) में उन्होंने वादी-प्रतिवादियों को चेतावनी दी: 'मैं केवल एक मनुष्य हूँ; संभव है तुममें से कोई अपनी दलील अधिक वाक्पटुता से रखे और मैं सुनने के आधार पर निर्णय दे दूँ। जिसे अपने भाई का अधिकार गलत तरीके से मिल जाए, वह उसे न ले—क्योंकि वह मानो आग का एक टुकड़ा ले रहा है!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2458 & 7169 (Judicial honesty — eloquence never makes usurped rights lawful)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2458"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1713 (Warning litigants against exploiting persuasive rhetoric to seize others' rights)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1713"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Standing Firm in Justice Even Against Oneself and Toward Adversaries",
+        "ur": "6. قرآنی دلائل: اپنے خلاف بھی عدل پر قائم رہنا اور دشمنوں سے بھی انصاف",
+        "ar": "6. الأدلة القرآنية: القوامة بالقسط ولو على النفس والعدل مع المخالفين",
+        "hi": "6. क़ुरआनी प्रमाण: स्वयं के विरुद्ध भी न्याय पर अडिग रहना और विरोधियों के साथ निष्पक्षता"
+      },
+      "paragraphs": {
+        "en": [
+          "Two extraordinary verses of the Noble Quran establish an ethical standard of impartiality still revered by legal scholars worldwide. Surah an-Nisa (4:135) commands: 'O you who believe, be persistently standing firm in justice (qawwamina bil-qist), witnesses for Allah, even if it be against yourselves or parents and relatives. Whether one is rich or poor, Allah is more worthy of both. So follow not personal inclination, lest you not be just.' Notice how it systematically removes every human bias: self-interest, family loyalty, deference to wealth, and even misplaced sentimental partiality.",
+          "Surah al-Ma'idah (5:8) removes the final barrier—communal hostility: 'And do not let the hatred of a people prevent you from being just; be just—that is nearer to righteousness (taqwa).' Alongside Surah an-Nahl (16:90) ('Indeed, Allah commands justice and excellence'), these verses make impartial justice an act of worship inseparable from piety."
+        ],
+        "ur": [
+          "قرآنِ مجید کی دو بے مثال آیات غیر جانبدار عدل کا وہ معیار قائم کرتی ہیں جسے دنیا بھر کے ماہرینِ قانون خراجِ تحسین پیش کرتے ہیں۔ سورۃ النساء (4:135) کا حکم ہے: 'اے ایمان والو! انصاف پر مضبوطی سے قائم رہو اور اللہ کے لیے سچی گواہی دینے والے بنو، خواہ وہ تمہارے اپنے، یا والدین اور قریبی رشتہ داروں کے خلاف ہی کیوں نہ ہو؛ کوئی امیر ہو یا غریب، اللہ دونوں کا زیادہ خیر خواہ ہے، پس نفسانی خواہش کی پیروی نہ کرو کہ عدل سے ہٹ جاؤ۔'",
+          "اور سورۃ المائدہ (5:8) دشمنی کے تعصب کو بھی ختم کرتی ہے: 'اور کسی قوم کی دشمنی تمہیں اس بات پر آمادہ نہ کرے کہ تم انصاف نہ کرو؛ انصاف کرو، یہی تقویٰ کے زیادہ قریب ہے۔' سورۃ النحل (16:90) کے ساتھ مل کر یہ آیات عدل کو عبادت اور تقویٰ کا لازمی حصہ قرار دیتی ہیں۔"
+        ],
+        "ar": [
+          "تضع آيتان عظيمتان في القرآن الكريم ذروة المعيار العالمي للعدالة النزيهة. فتأمر سورة النساء (4:135): يا أيها الذين آمنوا كونوا قوامين بالقسط شهداء لله ولو على أنفسكم أو الوالدين والأقربين إن يكن غنياً أو فقيراً فالله أولى بهما فلا تتبعوا الهوى أن تعدلوا.",
+          "وتقطع سورة المائدة (5:8) دابر التحيز العدواني: ولا يجرمنكم شنآن قوم على ألا تعدلوا اعدلوا هو أقرب للتقوى. ومع سورة النحل (16:90) يغدو العدل عبادة ملازمة للتقوى لا تنفصل عنها."
+        ],
+        "hi": [
+          "क़ुरआन मजीद की दो अद्वितीय आयतें निष्पक्ष न्याय का सर्वोच्च मानदंड स्थापित करती हैं। सूरह अन-निसा (4:135) आदेश देती है: 'ऐ ईमान वालो! न्याय पर दृढ़ता से खड़े रहो और अल्लाह के लिए सच्ची गवाही देने वाले बनो—भले ही वह तुम्हारे स्वयं के, या माता-पिता और सगे-संबंधियों के विरुद्ध हो; चाहे कोई धनी हो या निर्धन, अल्लाह दोनों का अधिक हितैषी है। अतः इच्छा के पीछे चलकर न्याय से न भटको।'",
+          "और सूरह अल-माइदा (5:8) शत्रुता के पूर्वाग्रह को भी समाप्त करती है: 'किसी समुदाय की शत्रुता तुम्हें अन्याय करने पर प्रेरित न करे; न्याय करो—यही धर्मनिष्ठा (तक़वा) के अधिक निकट है।'"
+        ]
+      },
+      "arabicQuote": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَوِ الْوَالِدَيْنِ وَالْأَقْرَبِينَ",
+      "quoteTranslation": {
+        "en": "O you who believe, be persistently standing firm in justice, witnesses for Allah, even if it be against yourselves or parents and relatives. (Surah an-Nisa 4:135)",
+        "ur": "اے ایمان والو! انصاف پر مضبوطی سے قائم ہو جاؤ اور اللہ کے لیے گواہی دینے والے بنو، خواہ وہ تمہارے اپنے، یا والدین اور رشتہ داروں کے خلاف ہی ہو۔ (سورۃ النساء 4:135)",
+        "ar": "سورة النساء (4:135): أسمى مبدأ في الشهادة والعدالة المتجردة عن الهوى والمحاباة.",
+        "hi": "ऐ ईमान वालो! न्याय पर दृढ़ता से खड़े रहो और अल्लाह के लिए गवाह बनो, चाहे वह तुम्हारे अपने या माता-पिता और संबंधियों के विरुद्ध ही क्यों न हो। (सूरह अन-निसा 4:135)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa 4:135, Surah al-Ma'idah 5:8, and Surah an-Nahl 16:90",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/135"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Ma'idah 5:8 (Justice even toward hostile communities)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/5/8"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Pulpits of Light, the Cry of the Oppressed, and Prohibition of Zulm",
+        "ur": "7. مستند احادیث: نور کے منبر، مظلوم کی بددعا اور ظلم کی مطلق حرمت",
+        "ar": "7. الأدلة من الحديث الصحيح: منابر من نور ودعوة المظلوم وتحريم الظلم",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: प्रकाश के सिंहासन, पीड़ित की पुकार और अन्याय का पूर्ण निषेध"
+      },
+      "paragraphs": {
+        "en": [
+          "The Sahihain elevate just leadership and personal fairness to the highest spiritual ranks. In Sahih Muslim (1827), Abdullah ibn Amr (RA) narrates the Prophet's ﷺ glad tidings: 'Indeed, those who practice justice (al-muqsitun) will be upon pulpits of light (manabir min nur) at the right hand of the Most Merciful—those who are just in their rulings, with their families, and in whatever responsibility is placed in their charge.' Likewise, in Sahih al-Bukhari (660), the very first of the seven categories shaded under Allah's shade on the Day of Resurrection is 'a just leader (imamun adil).'",
+          "Conversely, oppression (zulm) is condemned unconditionally. In the famous Hadith Qudsi in Sahih Muslim (2577), Allah declares: 'O My servants, I have forbidden oppression for Myself and made it forbidden among you, so do not oppress one another.' In Sahih al-Bukhari (2447), the Prophet ﷺ warned: 'Beware of oppression, for oppression will be layered darknesses on the Day of Resurrection.' And when dispatching Mu'adh ibn Jabal (RA) to Yemen (Sahih al-Bukhari 1496 and 2448), he issued an unforgettable caution: 'Fear the supplication of the oppressed, for there is no veil between it and Allah'—explicitly applying even when the wronged person is a non-Muslim or a sinner."
+        ],
+        "ur": [
+          "صحیحین میں عدل کرنے والوں کو بلند ترین اخروی درجات کی بشارت دی گئی ہے۔ صحیح مسلم (1827) میں حضرت عبداللہ بن عمرو رضی اللہ عنہما روایت کرتے ہیں کہ نبی کریم ﷺ نے فرمایا: 'بے شک انصاف کرنے والے (المقسطون) رحمان کے دائیں جانب نور کے منبروں پر ہوں گے—یہ وہ لوگ ہیں جو اپنے فیصلوں میں، اپنے اہل و عیال کے معاملے میں اور جو ذمہ داری ان کے سپرد ہو اس میں عدل کرتے ہیں۔' اسی طرح صحیح البخاری (660) میں قیامت کے دن عرش کے سائے میں آنے والے سات خوش نصیبوں میں سب سے پہلا ذکر 'امامِ عادل' (انصاف پسند حکمران) کا ہے۔",
+          "دوسری طرف ظلم کی مطلق مذمت فرمائی گئی۔ صحیح مسلم (2577) کی مشہور حدیثِ قدسی میں ارشاد ہے: 'اے میرے بندو! میں نے ظلم کو اپنے اوپر حرام کیا ہے اور تمہارے درمیان بھی اسے حرام ٹھہرایا ہے، پس ایک دوسرے پر ظلم نہ کرو۔' صحیح البخاری (2447) میں فرمایا کہ ظلم قیامت کے دن تاریکیاں بن کر سامنے آئے گا، اور حضرت معاذ بن جبل رضی اللہ عنہ کو یمن بھیجتے وقت (صحیح البخاری 1496 اور 2448) تاکید فرمائی: 'مظلوم کی بددعا سے بچنا، کیونکہ اس کے اور اللہ کے درمیان کوئی پردہ نہیں ہوتا۔'"
+        ],
+        "ar": [
+          "ترفع الصحيحان أهل العدل إلى أسمى الدرجات؛ ففي صحيح مسلم (1827) عن عبد الله بن عمرو رضي الله عنهما قال ﷺ: إن المقسطين عند الله على منابر من نور عن يمين الرحمن، الذين يعدلون في حكمهم وأهليهم وما وَلُوا. وفي صحيح البخاري (660) جاء الإمام العادل أول السبعة الذين يظلهم الله في ظله.",
+          "وفي المقابل حُرّم الظلم تحريماً قاطعاً؛ ففي الحديث القدسي في صحيح مسلم (2577): يا عبادي إني حرمت الظلم على نفسي وجعلته بينكم محرماً فلا تظالموا. وفي صحيح البخاري (2447): اتقوا الظلم فإن الظلم ظلمات يوم القيامة. وأوصى معاذاً عند بعثه إلى اليمن (صحيح البخاري 1496 و2448): واتق دعوة المظلوم فإنه ليس بينها وبين الله حجاب."
+        ],
+        "hi": [
+          "सहीहैन न्याय करने वालों को सर्वोच्च आध्यात्मिक स्थान प्रदान करते हैं। सहीह मुस्लिम (1827) में वर्णित है: 'न्याय करने वाले (अल-मुक़्सितून) दयालु ईश्वर के समीप प्रकाश के मंचों पर होंगे—वे लोग जो अपने निर्णयों, अपने परिवार और अपने अधीन हर उत्तरदायित्व में न्याय करते हैं।' सहीह अल-बुख़ारी (660) में प्रलय के दिन ईश्वरीय छाया पाने वाले सात वर्गों में सर्वप्रथम 'न्यायप्रिय शासक' (इमाम आदिल) का उल्लेख है।",
+          "इसके विपरीत, अन्याय (ज़ुल्म) की पूर्ण निंदा की गई है। सहीह मुस्लिम (2577) की हदीस-ए-क़ुदसी में अल्लाह कहता है: 'हे मेरे बंदो, मैंने स्वयं पर अन्याय वर्जित किया है और तुम्हारे बीच भी इसे वर्जित ठहराया है, अतः एक-दूसरे पर अन्याय मत करो।' और मुआज़ (रज़ि.) को यमन भेजते समय (सहीह अल-बुख़ारी 1496 व 2448) पैग़म्बर ﷺ ने चेतावनी दी: 'पीड़ित की पुकार से डरो, क्योंकि उसके और अल्लाह के बीच कोई पर्दा नहीं होता।'"
+        ]
+      },
+      "arabicQuote": "إِنَّ الْمُقْسِطِينَ عِندَ اللَّهِ عَلَىٰ مَنَابِرَ مِن نُّورٍ... الَّذِينَ يَعْدِلُونَ فِي حُكْمِهِمْ وَأَهْلِيهِمْ وَمَا وَلُوا",
+      "quoteTranslation": {
+        "en": "Indeed, those who act justly will be upon pulpits of light with Allah—those who are fair in their judgments, with their families, and in whatever is placed under their authority. (Sahih Muslim 1827)",
+        "ur": "بے شک انصاف کرنے والے اللہ کے ہاں نور کے منبروں پر ہوں گے—وہ لوگ جو اپنے فیصلوں، اپنے اہل و عیال اور اپنی ذمہ داریوں میں عدل کرتے ہیں۔ (صحیح مسلم 1827)",
+        "ar": "صحيح مسلم (1827) عن عبد الله بن عمرو رضي الله عنهما في شمول العدل للحكم والأسرة والولاية.",
+        "hi": "निःसंदेह न्याय करने वाले अल्लाह के पास प्रकाश के मंचों पर होंगे—वे जो अपने निर्णयों, अपने परिवार और अपने अधिकार-क्षेत्र में न्याय करते हैं। (सहीह मुस्लिम 1827)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1827 (Pulpits of light for the just) and Hadith 2577 (Hadith Qudsi prohibiting all oppression)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1827"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 660 (Just ruler first under Allah's shade), Hadith 2447 (Oppression as darkness), and Hadith 2448 (Cry of the oppressed)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2448"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Procedural Due Process, Presumption of Innocence, and Proportional Justice",
+        "ur": "8. علمی تشریحات: عدالتی طریقہ کار، براءتِ ذمہ اور متناسب انصاف",
+        "ar": "8. الشروح العلمية: أصول المحاكمة العادلة وأصل البراءة وتكافؤ الفرص",
+        "hi": "8. विद्वानों की व्याख्या: निष्पक्ष न्यायिक प्रक्रिया, निर्दोषता की पूर्वधारणा और समानुपातिक न्याय"
+      },
+      "paragraphs": {
+        "en": [
+          "Islamic jurists—including Imam Ibn al-Qayyim in Zad al-Ma'ad and At-Turuq al-Hukmiyyah—deduce core rule-of-law guarantees directly from the Prophet's ﷺ judicial practice: (1) presumption of innocence (al-asl bara'at adh-dhimmah), placing the burden of proof squarely on the claimant (Sahih al-Bukhari 4552; Sahih Muslim 1711); (2) mandatory hearing of both litigants before judgment; (3) complete independence of the law from nepotism, bribery, or class rank; and (4) strict evidentiary thresholds that ward off criminal penalties wherever legitimate doubt (shubhah) remains.",
+          "Moreover, scholars distinguish between justice (Adl)—giving every person their exact right without deficit—and benevolent excellence (Ihsan)—voluntarily going beyond bare minimum rights through mercy and forgiveness in personal matters. One may forgive one's own private right, yet no official may sacrifice a victim's right or public justice in the name of favoritism."
+        ],
+        "ur": [
+          "امام ابن القیم (زاد المعاد اور الطرق الحکمیہ) سمیت فقہائے اسلام نے قضاوتِ نبوی سے قانون کی بالادستی کے بنیادی اصول مستنبط کیے ہیں: (1) اصل براءتِ ذمہ، یعنی ثبوت کی ذمہ داری مدعی پر ہے (صحیح البخاری 4552؛ صحیح مسلم 1711)؛ (2) دونوں فریقوں کی مکمل سماعت کے بغیر فیصلے کی ممانعت؛ (3) اقربا پروری، رشوت اور طبقاتی دباؤ سے قانون کی مکمل آزادی؛ اور (4) شبہات کی موجودگی میں حدود کو ٹالنے کا سخت شہادتی معیار۔",
+          "مزید برآں علما عدل (ہر حقدار کو پورا حق دینا) اور احسان (اپنے ذاتی حق میں رضا کارانہ درگزر و فیاضی) میں فرق واضح کرتے ہیں: انسان اپنا ذاتی حق معاف کر سکتا ہے، لیکن کوئی عہدیدار سفارش یا جانبداری کی بنا پر کسی مظلوم کا حق یا عوامی انصاف معاف کرنے کا مجاز نہیں۔"
+        ],
+        "ar": [
+          "يستنبط الفقهاء—وعلى رأسهم ابن القيم في زاد المعاد والطرق الحكمية—أصولاً قضائية راسخة من السيرة: براءة الذمة الأصلية وأن البينة على المدعي (البخاري 4552؛ مسلم 1711)، وسماع الخصمين بالتساوي، واستقلال القضاء عن المحسوبية والوساطة، ودرء العقوبات بالشبهات.",
+          "كما يميزون بين العدل الواجب وبين الإحسان المندوب في الحق الشخصي؛ فيجوز للفرد العفو عن حقه الخاص، ولا يجوز للحاكم أو القاضي التنازل عن حقوق المظلومين أو تعطيل القانون محاباةً لأحد."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम जैसे न्यायविद पैग़म्बर ﷺ की न्याय-प्रणाली से विधि के शासन के मूल सिद्धांत निकालते हैं: (1) निर्दोषता की पूर्वधारणा—प्रमाण का भार दावा करने वाले पर होता है (सहीह अल-बुख़ारी 4552; सहीह मुस्लिम 1711); (2) निर्णय से पूर्व दोनों पक्षों की समान सुनवाई; (3) भाई-भतीजावाद, रिश्वत और वर्ग-दबाव से कानून की पूर्ण स्वतंत्रता; और (4) संदेह की स्थिति में कठोर दंड से बचाव।",
+          "विद्वान न्याय (अद्ल) और उदारता (इहसान) में भी अंतर स्पष्ट करते हैं: व्यक्ति अपना व्यक्तिगत अधिकार क्षमा कर सकता है, किंतु कोई अधिकारी पक्षपात के कारण किसी पीड़ित के अधिकार या सार्वजनिक न्याय को त्याग नहीं सकता।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1711 (Burden of proof rests on the claimant; presumption of innocence)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1711"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Prophetic judicial methodology and evidentiary justice",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Legal Precedents",
+        "ur": "9. متعلقہ تاریخی مآخذ اور عدالتی نظائر",
+        "ar": "9. المصادر التاريخية والسوابق القضائية المعتمدة",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और न्यायिक दृष्टांत"
+      },
+      "paragraphs": {
+        "en": [
+          "The primary legal evidence of this chapter comes directly from Tier-1 sources: Surah an-Nisa (4:58, 4:105–107, 4:135), Surah al-Ma'idah (5:8), Sahih al-Bukhari (Hadiths 660, 1496, 2444, 2447, 2448, 2458, 2587, 3475, 4552, 6788, 7169), and Sahih Muslim (Hadiths 1688, 1711, 1713, 1827, 2577).",
+          "Supporting historical episodes—including Hilf al-Fudul, the Black Stone arbitration, the case of Sawad ibn Ghaziyyah at Badr, and Abdullah ibn Rawahah's harvest valuation at Khaybar—are preserved in Tier-2 classical works: Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس باب کے بنیادی قانونی و شرعی شواہد درجہ اوّل کے مآخذ سے لیے گئے ہیں: سورۃ النساء (4:58، 4:105-107، 4:135)، سورۃ المائدہ (5:8)، صحیح البخاری (احادیث 660، 1496، 2444، 2447، 2448، 2458، 2587، 3475، 4552، 6788، 7169) اور صحیح مسلم (1688، 1711، 1713، 1827، 2577)۔",
+          "تاریخی نظائر—مثلاً حلف الفضول، حجرِ اسود کی تحکیم، بدر میں حضرت سواد کا واقعہ اور خیبر میں حضرت عبداللہ بن رواحہ کا تخمینہ—سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تستند الأدلة القضائية الأساسية في هذا الفصل إلى مصادر الدرجة الأولى: سورة النساء (4:58، 4:105-107، 4:135)، وسورة المائدة (5:8)، وصحيح البخاري (660، 1496، 2444، 2447، 2448، 2458، 2587، 3475، 4552، 6788، 7169)، وصحيح مسلم (1688، 1711، 1713، 1827، 2577).",
+          "وتكمل سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم السياقات التاريخية لحلف الفضول وسواد بن غزية وتخريص ابن رواحة بخيبر."
+        ],
+        "hi": [
+          "इस अध्याय के प्राथमिक प्रमाण सीधे प्रथम-श्रेणी स्रोतों—सूरह अन-निसा (4:58, 4:105-107, 4:135), सूरह अल-माइदा (5:8), सहीह अल-बुख़ारी (660, 1496, 2444, 2447, 2448, 2458, 2587, 3475, 4552, 6788, 7169) और सहीह मुस्लिम (1688, 1711, 1713, 1827, 2577)—से लिए गए हैं।",
+          "सहायक ऐतिहासिक प्रकरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में संकलित हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Documentation of the Prophet's judicial rulings and governance in Madinah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Clarifications: Private Mediation Versus Public Statutory Law",
+        "ur": "10. تاریخی و فقہی وضاحتیں: نجی مصالحت بمقابلہ عدالتی حدود",
+        "ar": "10. التوضيحات العلمية: الصلح الخاص قبل التقاضي مقابل الحدود بعد بلوغها الحاكم",
+        "hi": "10. ऐतिहासिक व न्यायिक स्पष्टीकरण: निजी सुलह बनाम सार्वजनिक कानून"
+      },
+      "paragraphs": {
+        "en": [
+          "Jurists clarify an important distinction between the Makhzumiyyah case (where the Prophet ﷺ strictly forbade intercession) and his general encouragement of private forgiveness. Once a public statutory offense (hadd) has been formally brought before the court and legally proven, no ruler, relative, or intercessor has the right to suspend the law for a favored elite; before a matter reaches public prosecution, however, private reconciliation and pardoning in personal disputes remain strongly encouraged.",
+          "Similarly, regarding the case of Tu'mah ibn Ubayriq behind Surah an-Nisa (4:105–107), commentators note minor variations in the exact name of the falsely accused Jewish man across early Tafsir reports, yet unanimously agree on the core historical verdict: Quranic revelation itself vindicated a non-Muslim citizen against a Muslim conspirator's tribal lobby."
+        ],
+        "ur": [
+          "فقہا ایک اہم قانونی فرق واضح کرتے ہیں: مخزومی خاتون کے مقدمے میں سفارش کو اس لیے سختی سے رد کیا گیا کہ جرم باقاعدہ عدالت تک پہنچ کر ثابت ہو چکا تھا اور ثابت شدہ حد میں اشرافیہ کے لیے استثنا تباہی کا باعث ہوتا ہے؛ البتہ عدالت میں پیش ہونے سے پہلے ذاتی معاملات میں باہمی معافی اور مصالحت کی بھرپور ترغیب دی گئی ہے۔",
+          "اسی طرح سورۃ النساء (4:105-107) کے پس منظر میں طعمہ بن ابیرق کے مقدمے میں بعض تفسیری روایات میں بے گناہ یہودی کے نام میں معمولی اختلاف ملتا ہے، مگر تمام مفسرین اس بنیادی تاریخی حقیقت پر متفق ہیں کہ وحی الٰہی نے مسلم قبیلے کی سازش کے مقابل ایک غیر مسلم شہری کی براءت اور انصاف کا فیصلہ فرمایا۔"
+        ],
+        "ar": [
+          "يميز الفقهاء بين الشفاعة المحرمة في الحدود بعد بلوغها السلطان وثبوتها—كما في قضية المخزومية—وبين العفو والصلح المندوب قبل رفع الأمر إلى القضاء؛ إذ لا يجوز تعطيل القانون محاباةً للأشراف بعد ثبوته.",
+          "وفي قصة طُعمة بن أبيرق في سبب نزول سورة النساء (4:105-107)، مع وجود اختلاف يسير في اسم الرجل اليهودي في بعض روايات التفسير، يتفق المفسرون على جوهر الواقعة وهو تبرئة المواطن غير المسلم وكشف الظالم رغم عصبية قومه."
+        ],
+        "hi": [
+          "न्यायविद एक महत्वपूर्ण अंतर स्पष्ट करते हैं: मख़ज़ूमी स्त्री के मामले में सिफ़ारिश इसलिए अस्वीकार की गई क्योंकि अपराध न्यायालय में सिद्ध हो चुका था और उच्च वर्ग के लिए कानून निलंबित करना समाज के विनाश का कारण बनता है; जबकि न्यायालय में पहुँचने से पूर्व निजी विवादों में आपसी क्षमा और सुलह को प्रोत्साहित किया गया है।",
+          "इसी प्रकार सूरह अन-निसा (4:105-107) के प्रसंग में निर्दोष यहूदी के नाम को लेकर कुछ तफ़सीर विवरणों में मामूली भिन्नता के बावजूद, सभी विद्वान इस मूल तथ्य पर एकमत हैं कि क़ुरआनी संदेश ने एक निर्दोष गैर-मुस्लिम नागरिक को न्याय दिलाया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6788 (Prohibition of elite exemptions once a statutory case is proven)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6788"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Institutional Impact on Islamic Jurisprudence",
+        "ur": "11. تاریخی اثرات اور اسلامی عدلیہ پر دور رس نتائج",
+        "ar": "11. الآثار التاريخية والترسيخ المؤسسي لاستقلال القضاء",
+        "hi": "11. ऐतिहासिक परिणाम और इस्लामी न्याय-प्रणाली पर प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ uncompromising rule of law gave birth to an independent judicial tradition that endured across Islamic civilization. Caliphs were summoned into court alongside ordinary citizens—most famously when Caliph Ali ibn Abi Talib (RA) appeared before Judge Shurayh in a dispute over an armor claimed against a Christian citizen and lost the case solely because his witnesses were his own son and freedman, prompting the citizen to marvel at a religion whose head of state accepted a judge's adverse ruling against himself.",
+          "Similarly, Umar ibn al-Khattab's (RA) celebrated letter to Judge Abu Musa al-Ash'ari—establishing equal seating, equal gaze, and equal speech for both litigants—drew directly from the Prophet's ﷺ open courtroom in Madinah. Wherever justice prevailed, diverse religious and ethnic communities flourished in security."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے بے لاگ قانونِ عدل نے اسلامی تہذیب میں آزاد عدلیہ کی شاندار روایت کو جنم دیا۔ خلفائے وقت عام شہریوں کے شانہ بشانہ عدالتوں میں پیش ہوئے—جس کی مشہور مثال خلیفہ حضرت علی رضی اللہ عنہ کا قاضی شریح کی عدالت میں ایک عیسائی شہری کے خلاف زرہ کا مقدمہ ہے جس میں خلیفہ کے بیٹے کی گواہی قبول نہ کرتے ہوئے فیصلہ غیر مسلم شہری کے حق میں سنایا گیا۔",
+          "اسی طرح حضرت عمر فاروق رضی اللہ عنہ کا قاضی ابوموسیٰ اشعری کے نام مشہور عدالتی فرمان—جس میں دونوں فریقوں کو بیٹھنے، توجہ اور سماعت میں برابر رکھنے کی تاکید کی گئی—براہِ راست عدالتِ نبوی ﷺ کے اصولوں کا تسلسل تھا۔"
+        ],
+        "ar": [
+          "أثمر التزام النبي ﷺ بسيادة القانون تقليداً قضائياً مستقلاً امتد في الحضارة الإسلامية؛ فمثَل الخلفاء أمام القضاة كسائر الناس، كما في القصة الشهيرة لتحاكم الخليفة علي بن أبي طالب رضي الله عنه مع نصراني أمام القاضي شريح وقبول الخليفة للحكم الصادر لصالح خصمه.",
+          "كما استمدت رسالة عمر بن الخطاب الشهيرة إلى القاضي أبي موسى الأشعري—في التسوية بين الخصمين في المجلس والوجه والقضاء—أصولها المباشرة من القضاء النبوي بالمدينة."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के अडिग विधि-शासन ने इस्लामी सभ्यता में स्वतंत्र न्यायपालिका की परंपरा को जन्म दिया। ख़लीफ़ा स्वयं सामान्य नागरिकों के बराबर न्यायालय में खड़े हुए—जैसे ख़लीफ़ा अली (रज़ि.) का क़ाज़ी शुरैह के समक्ष एक ईसाई नागरिक के साथ कवच का मुकदमा, जहाँ न्यायाधीश ने नागरिक के पक्ष में निर्णय दिया और ख़लीफ़ा ने उसे सहर्ष स्वीकार किया।",
+          "इसी प्रकार उमर बिन ख़त्ताब (रज़ि.) का न्यायाधीश अबू मूसा अल-अशअरी को लिखा गया प्रसिद्ध न्यायिक पत्र सीधे मदीना के पैग़म्बरी न्यायालय के सिद्धांतों से प्रेरित था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Judicial independence under the Rightly Guided Caliphs rooted in Prophetic precedent",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from Prophetic Justice",
+        "ur": "12. عدلِ نبوی سے حاصل ہونے والے دائمی اسباق",
+        "ar": "12. الدروس المستفادة من العدل النبوي",
+        "hi": "12. पैग़म्बरी न्याय से मिलने वाली स्थायी शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, selective justice destroys nations: whenever the wealthy and well-connected escape accountability while the poor bear the full weight of the law, social trust collapses exactly as the Prophet ﷺ warned in Sahih al-Bukhari (3475). Second, true justice begins inside the family—treating sons and daughters, spouses, and siblings fairly without favoritism.",
+          "Third, never judge after hearing only one side of a conflict: rushing to conclusions from half a story breeds lifelong injustice. Fourth, hatred or disagreement with another group never excuses unfairness—standing up for the rights of someone we disagree with is the clearest proof of genuine Taqwa."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ امتیازی انصاف قوموں کو تباہ کر دیتا ہے: جب طاقتور اور بااثر لوگ سزا سے بچ نکلیں اور قانون صرف کمزوروں پر چلے تو معاشرے کا اعتماد ختم ہو جاتا ہے۔ دوسرا سبق یہ ہے کہ عدل کا آغاز گھر سے ہوتا ہے—بیٹوں اور بیٹیوں، ازواج اور بہن بھائیوں کے درمیان بغیر ترجیح انصاف کرنا۔",
+          "تیسرا سبق یہ ہے کہ صرف ایک فریق کی بات سن کر کبھی فیصلہ نہ کیا جائے؛ ادھوری کہانی پر رائے قائم کرنا ظلم کو جنم دیتا ہے۔ چوتھا سبق یہ ہے کہ کسی گروہ سے اختلاف یا ناپسندیدگی ناانصافی کا جواز نہیں؛ مخالف کے حق میں سچی گواہی دینا تقویٰ کا سب سے بڑا ثبوت ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن الانتقائية في تطبيق القانون تهلك الأمم كما حذّر النبي ﷺ في صحيح البخاري (3475). والدرس الثاني أن العدل يبدأ داخل البيت بالتسوية بين الأبناء والإنصاف مع الأهل.",
+          "والدرس الثالث عدم التسرع في الحكم قبل سماع جميع الأطراف. والدرس الرابع أن الخصومة الفكرية أو السياسية لا تبرر الظلم قط، بل الإنصاف مع المخالف أصدق علامات التقوى."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि चयनात्मक न्याय राष्ट्रों को नष्ट कर देता है—जब प्रभावशाली लोग बच निकलें और कानून केवल निर्बलों पर चले तो सामाजिक विश्वास टूट जाता है। दूसरी शिक्षा यह है कि न्याय की शुरुआत घर से होती है—बेटों और बेटियों तथा परिवार के सभी सदस्यों के साथ निष्पक्ष व्यवहार करना।",
+          "तीसरी शिक्षा यह है कि केवल एक पक्ष को सुनकर कभी निर्णय न करें। चौथी शिक्षा यह है कि किसी समूह से मतभेद या विरोध कभी अन्याय का बहाना नहीं बन सकता; विरोधी के अधिकार के लिए खड़ा होना सच्ची धर्मनिष्ठा का प्रमाण है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3475 (Selective law enforcement leads to national ruin)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3475"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Workplaces, Inheritance, Parenting, and Civic Ethics",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: دفاتر، وراثت، تربیت اور شہری عدل",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: الوظيفة والميراث وتربية الأبناء والمجتمع",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: कार्यक्षेत्र, उत्तराधिकार, परवरिश और नागरिक नैतिकता"
+      },
+      "paragraphs": {
+        "en": [
+          "Applying the Prophet's ﷺ standard of justice today challenges some of the most common ethical failures in our communities: refusing nepotism and unfair favoritism (sifarish / wastah) in hiring, admissions, and promotions; paying employees and contractors full wages on time; ensuring daughters and widows receive their complete Quranic inheritance shares without emotional pressure; and treating all children equally in love, education, and financial gifts.",
+          "In public and online life, living Surah an-Nisa (4:135) and Surah al-Ma'idah (5:8) means refusing to spread one-sided accusations without hearing the other party, paying taxes and respecting traffic and civic laws fairly, refusing bribery, and speaking honestly even when a friend, relative, or co-religionist is in the wrong."
+        ],
+        "ur": [
+          "آج عدلِ نبوی پر عمل ہمارے معاشروں کی عام خرابیوں کی اصلاح کا تقاضا کرتا ہے: ملازمتوں، داخلوں اور ترقیوں میں ناجائز سفارش اور اقربا پروری سے انکار؛ ملازمین کو بروقت اور مکمل اجرت کی ادائیگی؛ بیٹیوں اور بیواؤں کو بغیر کسی دباؤ کے وراثت کا پورا شرعی حصہ دینا؛ اور تمام بچوں کو تعلیم، محبت اور تحائف میں برابر رکھنا۔",
+          "عوامی اور سوشل میڈیا کی زندگی میں سورۃ النساء (4:135) اور سورۃ المائدہ (5:8) کا تقاضا ہے کہ دوسرے فریق کا مؤقف سنے بغیر یکطرفہ الزامات نہ پھیلائے جائیں، رشوت اور قانون شکنی سے بچا جائے، اور اگر دوست یا رشتہ دار بھی غلطی پر ہو تو حق کا ساتھ دیا جائے۔"
+        ],
+        "ar": [
+          "يتجلى تطبيق العدل النبوي اليوم في رفض المحسوبية والوساطة الجائرة في التوظيف والترقيات، وأداء أجور العمال كاملةً في موعدها، وتمكين البنات والأرامل من حقوقهن الشرعية في الميراث دون ضغط أو تحايل، والتسوية بين الأولاد في العطية والاهتمام.",
+          "وفي الحياة العامة والإعلامية يقتضي العدل رفض الرشوة، واحترام القوانين المنظمة للمصالح العامة، وعدم ترويج الاتهامات قبل سماع الطرف الآخر، والشهادة بالحق ولو خالفت هوى القريب أو الصديق."
+        ],
+        "hi": [
+          "आज पैग़म्बरी न्याय को जीने का अर्थ है: नियुक्तियों और पदोन्नति में भाई-भतीजावाद और अनुचित सिफ़ारिश से इनकार करना; कर्मचारियों को समय पर पूरा वेतन देना; बेटियों और विधवाओं को बिना किसी दबाव के उनका पूरा वैध उत्तराधिकार देना; और सभी बच्चों को शिक्षा, स्नेह व उपहारों में समान अवसर देना।",
+          "सार्वजनिक और ऑनलाइन जीवन में इसका अर्थ है दूसरे पक्ष को सुने बिना एकतरफ़ा आरोप न फैलाना, रिश्वत से दूर रहना, नागरिक नियमों का पालन करना और मित्र या संबंधी के गलत होने पर भी सत्य का साथ देना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa 4:135 (Upholding justice without nepotism or bias)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/135"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith cited in this chapter are verifiable online at Quran.com and Sunnah.com across Sahih al-Bukhari and Sahih Muslim. Classical historical accounts—including Hilf al-Fudul, the Black Stone arbitration, Sawad ibn Ghaziyyah at Badr, and Khaybar harvest valuation—are documented in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. For specialized study of Islamic judicial ethics and evidentiary procedure, readers may consult Ibn al-Qayyim's At-Turuq al-Hukmiyyah in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر صحیح البخاری اور صحیح مسلم میں براہِ راست دیکھی جا سکتی ہیں۔ حلف الفضول، بدر اور خیبر کے تاریخی واقعات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں مدون ہیں۔ اسلامی عدالتی نظام کے مزید مطالعے کے لیے امام ابن القیم کی 'الطرق الحکمیہ' کا مستند مطبوعہ نسخہ نہایت مفید ہے۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة في هذا الفصل قابلة للتحقق عبر Quran.com وSunnah.com في صحيح البخاري وصحيح مسلم، كما توثق سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم السياقات التاريخية المذكورة، وللتوسع في أصول القضاء يُرجع إلى الطرق الحكمية لابن القيم في طبعاته المحققة."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सीधे सत्यापित की जा सकती हैं। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "At-Turuq al-Hukmiyyah fi as-Siyasah ash-Shar'iyyah",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Classical treatise on Islamic judicial justice, evidence, and due process (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah an-Nisa 4:58, 4:105–107, 4:135; Surah al-Ma'idah 5:8; Surah an-Nahl 16:90",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/4/135"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 660, 1496, 2444, 2447, 2448, 2458, 2587, 3475, 4552, 6788, and 7169",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3475"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 1688, 1711, 1713, 1827, and 2577 on equality before law and justice",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1827"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Character traits underpinning prophetic impartiality and fairness",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic judicial decisions and rule-of-law principles",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+      "author": "Abd al-Malik ibn Hisham",
+      "referenceDetail": "Hilf al-Fudul, Sawad ibn Ghaziyyah at Badr, and Madinan governance",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Judicial precedents of the Prophet and the Rightly Guided Caliphs",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Overview of prophetic justice across Makkah and Madinah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

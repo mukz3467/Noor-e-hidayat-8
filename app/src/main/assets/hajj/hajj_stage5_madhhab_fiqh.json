@@ -1,0 +1,1479 @@
+{
+  "issues": [
+    {
+      "id": "fiqh_01_obligation_immediacy",
+      "category": { "en": "Obligation & Conditions", "ur": "فرضیت اور شرائط", "ar": "الوجوب والشروط", "hi": "फ़र्ज़ और शर्तें" },
+      "issue": {
+        "en": "1. Is Obligatory Hajj Due Immediately (Fawr) or Deferrable (Tarākhi)?",
+        "ur": "1۔ استطاعت ہونے پر حج فوراً واجب ہے یا تاخیر کی گنجائش ہے؟",
+        "ar": "١. هل وجوب الحج على الفور أم على التراخي؟",
+        "hi": "1. सक्षम होने पर हज तुरंत अनिवार्य (फ़ौर) है या बाद में किया जा सकता है?"
+      },
+      "hanafi": {
+        "en": "Obligatory immediately (Fawr) upon acquiring Istita'ah according to the relied-upon view of Abu Yusuf and the majority of Hanafis (delaying without excuse is sinful).",
+        "ur": "راجح حنفی قول (امام ابویوسف اور جمہور احناف) کے مطابق استطاعت حاصل ہوتے ہی فوراً حج فرض ہے؛ بلا عذر تاخیر گناہ ہے۔",
+        "ar": "على الفور في المعتمد عند الحنفية (قول أبي يوسف والجمهور)، ويأثم بالتأخير بلا عذر.",
+        "hi": "प्रमुख हनफ़ी मत (इमाम अबू यूसुफ़) के अनुसार क्षमता प्राप्त होते ही तुरंत हज फ़र्ज़ है; बिना कारण देरी पाप है।"
+      },
+      "maliki": {
+        "en": "Obligatory immediately (Fawr) in the relied-upon Maliki position once all conditions of ability are met.",
+        "ur": "معتمد مالکی قول کے مطابق شرائطِ استطاعت پوری ہوتے ہی فوراً ادا کرنا لازم ہے۔",
+        "ar": "على الفور في المشهور عند المالكية متى توفرت الاستطاعة.",
+        "hi": "प्रमुख मालिकी मत में क्षमता पूरी होते ही तुरंत अदा करना आवश्यक है।"
+      },
+      "shafii": {
+        "en": "Obligatory with permitted latitude across one's lifetime (Tarākhi), provided one firmly intends to perform it and does not risk dying without fulfilling it.",
+        "ur": "امام شافعی کے نزدیک حج علی التراخی (عمر بھر میں) واجب ہے، البتہ جلد ادا کرنا افضل ہے اور عزمِ ادائیگی لازم ہے۔",
+        "ar": "على التراخي عند الشافعية بشرط العزم على الفعل وعدم خشية الفوات، والتعجيل أفضل.",
+        "hi": "शाफ़ेई मत में जीवनकाल में कभी भी अदा करने की छूट (तराख़ी) है, बशर्ते करने का पक्का इरादा हो; शीघ्र करना श्रेष्ठ है।"
+      },
+      "hanbali": {
+        "en": "Obligatory immediately (Fawr) at the very first Hajj season after acquiring physical and financial ability.",
+        "ur": "حنابلہ کے نزدیک استطاعت کے پہلے ہی سال فوراً حج ادا کرنا فرض ہے۔",
+        "ar": "على الفور عند الحنابلة في أول موسم تتوفر فيه الاستطاعة.",
+        "hi": "हंबली मत में क्षमता प्राप्त होने के पहले ही हज सीज़न में तुरंत अदा करना फ़र्ज़ है।"
+      },
+      "evidenceSummary": {
+        "en": "Fawr schools cite Quran 3:97 and commands to hasten to Hajj; Shafi'is note that Hajj was legislated in 6 AH (or 9 AH) while the Prophet ﷺ performed it in 10 AH without reproaching Companions who waited until 10 AH.",
+        "ur": "فوراً کے قائلین آیت 3:97 اور تعجیل کے احکام پیش کرتے ہیں؛ شافعیہ استدلال کرتے ہیں کہ فرضیت 6ھ میں ہوئی جبکہ نبی ﷺ نے 10ھ میں حج فرمایا۔",
+        "ar": "استدل القائلون بالفور بظاهر الأمر بالتعجيل، واستدل الشافعية بتأخير النبي ﷺ الحج إلى السنة العاشرة مع فرضه قبلها في أحد القولين.",
+        "hi": "तुरंत अदा करने के समर्थक आयत 3:97 और शीघ्रता के आदेश देते हैं; शाफ़ेई विद्वान बताते हैं कि पैगंबर ﷺ ने 10 हिजरी में हज किया।"
+      },
+      "causeOfDisagreement": {
+        "en": "Usul al-Fiqh disagreement over whether an unqualified Quranic command implies immediacy (Fawr) or open lifetime compliance (Tarākhi), plus historical dating of the year Hajj became obligatory (6 AH vs. 9 AH).",
+        "ur": "اصولِ فقہ کا اختلاف کہ مطلق امر فوریت کا تقاضا کرتا ہے یا تراخی کا، نیز سنہ فرضیت (6ھ بمقابلہ 9ھ) کی تعیین۔",
+        "ar": "اختلاف أصولي في دلالة الأمر المطلق (هل يفيد الفور أم التراخي؟) واختلاف في سنة فرض الحج (السادسة أم التاسعة).",
+        "hi": "उसूल अल-फ़िक़्ह में मतभेद कि सामान्य आदेश तत्काल पालन माँगता है या जीवनभर की अवधि, तथा हज फ़र्ज़ होने के वर्ष पर अंतर।"
+      },
+      "reference": "Bidayat al-Mujtahid (Ibn Rushd); Al-Majmu' (al-Nawawi); Al-Mughni (Ibn Qudamah); Al-Hidayah",
+      "practicalConsequence": {
+        "en": "All four schools strongly encourage hastening to perform Hajj once able, because health, quotas, and lifespan are uncertain.",
+        "ur": "چاروں مسالک کا متفقہ مشورہ ہے کہ استطاعت ہوتے ہی جلد حج ادا کیا جائے کیونکہ صحت، کوٹہ اور زندگی غیر یقینی ہیں۔",
+        "ar": "يتفق الفقهاء عملياً على استحباب المبادرة بالحج عند الاستطاعة لأن العمر والصحة والقدرة غير مضمونة.",
+        "hi": "चारों मज़हब व्यावहारिक रूप से सक्षम होते ही शीघ्र हज करने की सलाह देते हैं क्योंकि स्वास्थ्य, कोटा और आयु अनिश्चित हैं।"
+      },
+      "consultScholarNote": {
+        "en": "Educational summary only; consult a scholar if quota lotteries or visa restrictions delay your pilgrimage.",
+        "ur": "یہ تعلیمی خلاصہ ہے؛ اگر ویزا کوٹہ یا قرعہ اندازی کی وجہ سے تاخیر ہو تو مفتی سے رہنمائی لیں۔",
+        "ar": "عرض تعليمي؛ واستفتِ أهل العلم في حالات التأخير الاضطراري بسبب أنظمة القرعة والتأشيرات.",
+        "hi": "केवल शैक्षणिक सारांश; वीज़ा कोटा या लॉटरी के कारण देरी होने पर विद्वान से परामर्श लें।"
+      }
+    },
+    {
+      "id": "fiqh_02_umrah_status",
+      "category": { "en": "Obligation & Conditions", "ur": "فرضیت اور شرائط", "ar": "الوجوب والشروط", "hi": "फ़र्ज़ और शर्तें" },
+      "issue": {
+        "en": "2. Legal Status of Umrah: Obligatory Once in a Lifetime or Sunnah Mu'akkadah?",
+        "ur": "2۔ عمرہ کا شرعی حکم: زندگی میں ایک بار فرض یا سنتِ مؤکدہ؟",
+        "ar": "٢. حكم العمرة: هل هي واجبة مرة في العمر أم سنة مؤكدة؟",
+        "hi": "2. उमराह का फ़िक़्ही दर्जा: जीवन में एक बार फ़र्ज़ या सुन्नत-ए-मुअक्कदा?"
+      },
+      "hanafi": {
+        "en": "Sunnah Mu'akkadah (strongly emphasized Sunnah) once in a lifetime for those who are able; not Fard.",
+        "ur": "صاحبِ استطاعت کے لیے زندگی میں ایک بار سنتِ مؤکدہ ہے، فرض نہیں۔",
+        "ar": "سنة مؤكدة مرة في العمر للمستطيع، وليست فرضاً.",
+        "hi": "सक्षम व्यक्ति के लिए जीवन में एक बार सुन्नत-ए-मुअक्कदा है, फ़र्ज़ नहीं।"
+      },
+      "maliki": {
+        "en": "Sunnah Mu'akkadah once in a lifetime; becomes binding to complete only after entering its Ihram.",
+        "ur": "زندگی میں ایک بار سنتِ مؤکدہ ہے؛ البتہ احرام باندھنے کے بعد مکمل کرنا لازم ہو جاتا ہے۔",
+        "ar": "سنة مؤكدة مرة في العمر، ويجب إتمامها بالشروع فيها.",
+        "hi": "जीवन में एक बार सुन्नत-ए-मुअक्कदा है; इहराम बाँधने के बाद पूरा करना अनिवार्य हो जाता है।"
+      },
+      "shafii": {
+        "en": "Fard / Wajib (obligatory) once in a lifetime upon every Muslim meeting the conditions of Hajj.",
+        "ur": "استطاعت رکھنے والے مسلمان پر زندگی میں ایک بار فرض ہے (جیسے حج)۔",
+        "ar": "واجبة (فرض عين) مرة في العمر على المستطيع كالحج.",
+        "hi": "सक्षम मुसलमान पर जीवन में एक बार फ़र्ज़ (अनिवार्य) है।"
+      },
+      "hanbali": {
+        "en": "Wajib (obligatory) once in a lifetime for every capable Muslim (whether inside or outside Makkah).",
+        "ur": "ہر صاحبِ استطاعت مسلمان پر زندگی میں ایک بار واجب (فرض) ہے۔",
+        "ar": "واجبة مرة في العمر على كل مستطيع.",
+        "hi": "हर सक्षम मुसलमान पर जीवन में एक बार अनिवार्य है।"
+      },
+      "evidenceSummary": {
+        "en": "Shafi'is & Hanbalis cite Quran 2:196 ('Complete the Hajj and Umrah for Allah') and Aishah's Hadith (Ibn Majah 2901); Hanafis & Malikis note Umrah is omitted from the Five Pillars Hadith (Bukhari 8) and interpret 2:196 as requiring completion once started.",
+        "ur": "شافعیہ و حنابلہ آیت 2:196 (وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ) پیش کرتے ہیں؛ احناف و مالکیہ ارکانِ خمسہ کی حدیث (بخاری 8) سے استدلال کرتے ہیں کہ آیت شروع کرنے کے بعد تکمیل کا حکم دیتی ہے۔",
+        "ar": "استدل الموجبون بقوله تعالى ﴿وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ﴾، بينما استدل الحنفية والمالكية بعدم ذكرها في حديث أركان الإسلام (البخاري ٨) وحملوا الآية على إتمامها بعد الشروع.",
+        "hi": "शाफ़ेई व हंबली क़ुरआन 2:196 से प्रमाण देते हैं; हनफ़ी व मालिकी इसे इस्लाम के पाँच स्तंभों की हदीस (बुख़ारी 8) में अलग उल्लेख न होने से शुरू करने के बाद पूर्ण करने का आदेश मानते हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether 'atimmū' (complete) in 2:196 mandates initiating Umrah or mandates finishing it once entered, combined with differing grading of Jabir's report on Umrah's status.",
+        "ur": "آیت 2:196 میں «أتمّوا» سے ابتدا کا وجوب مراد ہے یا شروع کرنے کے بعد تکمیل کا وجوب۔",
+        "ar": "هل الأمر بالإتمام في البقرة (١٩٦) يقتضي أصل الوجوب أم وجوب الإتمام بعد الشروع، مع اختلافهم في تصحيح حديث جابر في حكم العمرة.",
+        "hi": "क़ुरआन 2:196 में 'पूरा करो' (अतिम्मू) से आरंभ की अनिवार्यता है या शुरू करने के बाद समापन की।"
+      },
+      "reference": "Bidayat al-Mujtahid; Al-Majmu'; Al-Mughni; Bada'i al-Sana'i; Al-Fiqh 'ala al-Madhahib al-Arba'ah",
+      "practicalConsequence": {
+        "en": "Performing Tamattu' or Qiran Hajj automatically fulfills Umrah according to all four schools; any pilgrim who travels for Umrah at least once satisfies every school.",
+        "ur": "حجِ تمتع یا قران ادا کرنے سے چاروں مسالک کے مطابق عمرہ خودبخود ادا ہو جاتا ہے۔",
+        "ar": "من حج متمتعاً أو قارناً فقد أدى العمرة وخرج من الخلاف باتفاق المذاهب الأربعة.",
+        "hi": "तमत्तु या क़िरान हज करने से चारों मज़हबों के अनुसार उमराह स्वतः अदा हो जाता है।"
+      },
+      "consultScholarNote": {
+        "en": "Both positions are firmly rooted in classical Sunni scholarship; neither should be labeled an error.",
+        "ur": "دونوں آراء مستند سنی فقہ پر مبنی ہیں؛ کسی کو غلط نہ کہا جائے۔",
+        "ar": "كلا القولين اجتهاد فقهي معتبر عند أهل السنة ولا يُنكر أحدهما على الآخر.",
+        "hi": "दोनों मत प्रामाणिक सुन्नी फ़िक़्ह पर आधारित हैं; किसी को ग़लत नहीं कहा जाना चाहिए।"
+      }
+    },
+    {
+      "id": "fiqh_03_pillars_vs_wajibat",
+      "category": { "en": "Pillars, Wajibat & Sunnah", "ur": "ارکان، واجبات اور سنن", "ar": "الأركان والواجبات والسنن", "hi": "अर्कान, वाजिबात और सुन्नतें" },
+      "issue": {
+        "en": "3. Classification of Hajj Pillars (Arkan / Fara'id) Across the Four Schools",
+        "ur": "3۔ حج کے بنیادی ارکان (فرائض) کی تعداد میں چاروں مسالک کا تقابل",
+        "ar": "٣. عدد أركان الحج التي لا يصح إلا بها في المذاهب الأربعة",
+        "hi": "3. चारों मज़हबों में हज के अनिवार्य स्तंभों (अर्कान) की संख्या"
+      },
+      "hanafi": {
+        "en": "Three Fara'id (pillars/condition): (1) Ihram (classified as Shart/condition), (2) Wuquf at Arafat, (3) Tawaf al-Ziyarah/Ifadah. Sa'i and Halq/Taqsir are Wajib (compensable by Dam if omitted).",
+        "ur": "تین فرائض: (1) احرام (شرط)، (2) وقوفِ عرفات، (3) طوافِ زیارت/افاضہ۔ سعی اور حلق/قصر واجب ہیں (چھوٹنے پر دم)۔",
+        "ar": "ثلاثة فرائض: الإحرام (شرط ابتداءً)، والوقوف بعرفة، وطواف الإفاضة؛ وأما السعي والحلق فواجبان يجبران بدم.",
+        "hi": "तीन फ़र्ज़: (1) इहराम (शर्त), (2) वुक़ूफ़-ए-अरफ़ात, (3) तवाफ़-ए-इफ़ादा। सई और हल्क़/क़स्र वाजिब हैं।"
+      },
+      "maliki": {
+        "en": "Four Arkan: (1) Ihram, (2) Wuquf at Arafat, (3) Tawaf al-Ifadah, (4) Sa'i between Safa and Marwah.",
+        "ur": "چار ارکان: (1) احرام، (2) وقوفِ عرفات، (3) طوافِ افاضہ، (4) صفا و مروہ کی سعی۔",
+        "ar": "أربعة أركان: الإحرام، والوقوف بعرفة، وطواف الإفاضة، والسعي بين الصفا والمروة.",
+        "hi": "चार अर्कान: (1) इहराम, (2) अरफ़ात में ठहरना, (3) तवाफ़-ए-इफ़ादा, (4) सफ़ा व मरवाह की सई।"
+      },
+      "shafii": {
+        "en": "Six Arkan: (1) Ihram, (2) Wuquf at Arafat, (3) Tawaf al-Ifadah, (4) Sa'i, (5) Halq or Taqsir (hair removal), (6) Maintaining order (Tartib) among most pillars.",
+        "ur": "چھ ارکان: (1) احرام، (2) وقوفِ عرفات، (3) طوافِ افاضہ، (4) سعی، (5) حلق یا قصر، (6) اکثر ارکان میں ترتیب۔",
+        "ar": "ستة أركان: الإحرام، والوقوف بعرفة، وطواف الإفاضة، والسعي، والحلق أو التقصير، والترتيب في معظم الأركان.",
+        "hi": "छह अर्कान: (1) इहराम, (2) वुक़ूफ़-ए-अरफ़ात, (3) तवाफ़-ए-इफ़ादा, (4) सई, (5) हल्क़/क़स्र, (6) अधिकांश स्तंभों का क्रम।"
+      },
+      "hanbali": {
+        "en": "Four Arkan: (1) Ihram, (2) Wuquf at Arafat, (3) Tawaf al-Ifadah, (4) Sa'i between Safa and Marwah (Halq/Taqsir is Wajib).",
+        "ur": "چار ارکان: (1) احرام، (2) وقوفِ عرفات، (3) طوافِ افاضہ، (4) سعی (حلق و قصر واجب ہیں)۔",
+        "ar": "أربعة أركان: الإحرام، والوقوف بعرفة، وطواف الإفاضة، والسعي؛ والحلق والتقصير من الواجبات.",
+        "hi": "चार अर्कान: (1) इहराम, (2) वुक़ूफ़-ए-अरफ़ात, (3) तवाफ़-ए-इफ़ादा, (4) सई (हल्क़/क़स्र वाजिब है)।"
+      },
+      "evidenceSummary": {
+        "en": "All four agree unanimously on Ihram, Arafat (Tirmidhi 889), and Tawaf al-Ifadah (22:29). Differences on Sa'i (2:158) and Halq (2:196, 48:27) turn on whether Quranic wording indicates a condition of validity or an expiable duty.",
+        "ur": "احرام، عرفات اور طوافِ افاضہ پر چاروں کا اجماع ہے۔ سعی (2:158) اور حلق (48:27) کے رکن یا واجب ہونے میں نصوص کی دلالت کا فرق ہے۔",
+        "ar": "أجمعوا على الإحرام وعرفة وطواف الإفاضة، واختلفوا في السعي والحلق بين كونهما ركناً لا يجبره دم أو واجباً يجبره دم.",
+        "hi": "इहराम, अरफ़ात और तवाफ़-ए-इफ़ादा पर चारों एकमत हैं। सई और हल्क़ पर अंतर इस बात पर है कि छूटने पर दम पर्याप्त है या नहीं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Hanafi Usul distinguishes decisively established Fard from probabilistically established Wajib, whereas Maliki/Shafi'i/Hanbali treat Sa'i as a Rukn based on the Hadith 'Perform Sa'i, for Allah has prescribed it upon you' (Ahmad).",
+        "ur": "حنفی اصول میں فرض اور واجب کی تقسیم، جبکہ جمہور کے نزدیک سعی کی حدیث «اسعوا فإن الله كتب عليكم السعي» سے رکنیت کا استدلال۔",
+        "ar": "تفرقة الحنفية الأصولية بين الفرض والواجب، مقابل استدلال الجمهور بحديث «اسعوا فإن الله كتب عليكم السعي».",
+        "hi": "हनफ़ी उसूल में फ़र्ज़ व वाजिब का सूक्ष्म भेद, जबकि अन्य तीन मज़हब सई को अनिवार्य स्तंभ मानते हैं।"
+      },
+      "reference": "Al-Fiqh 'ala al-Madhahib al-Arba'ah; Bidayat al-Mujtahid; Al-Majmu'; Al-Mughni",
+      "practicalConsequence": {
+        "en": "Missing a Rukn cannot be repaired by Dam—the pilgrim must return and perform it; missing a Wajib is repaired by Dam (according to each school's list).",
+        "ur": "رکن چھوٹنے سے دم کافی نہیں بلکہ ادا کرنا لازم ہے؛ واجب چھوٹنے پر دم سے تلافی ہوتی ہے۔",
+        "ar": "ترك الركن لا يجبر بالدم بل لا بد من الإتيان به، بينما ترك الواجب يجبر بالدم.",
+        "hi": "रुकन छूटने पर दम पर्याप्त नहीं, उसे पूरा करना अनिवार्य है; वाजिब छूटने पर दम से भरपाई होती है।"
+      },
+      "consultScholarNote": {
+        "en": "If any major ritual was missed, immediately consult a qualified mufti of your school before leaving Makkah.",
+        "ur": "اگر کوئی بڑا رکن یا واجب چھوٹ جائے تو مکہ چھوڑنے سے پہلے فوراً مستند مفتی سے رجوع کریں۔",
+        "ar": "عند ترك أي نسك أساسي يجب استفتاء عالم موثوق قبل مغادرة مكة.",
+        "hi": "यदि कोई मुख्य रस्म छूट गई हो, तो मक्का छोड़ने से पहले तुरंत योग्य विद्वान से पूछें।"
+      }
+    },
+    {
+      "id": "fiqh_04_meeqat_crossing",
+      "category": { "en": "Meeqat & Ihram", "ur": "میقات اور احرام", "ar": "الميقات والإحرام", "hi": "मीक़ात और इहराम" },
+      "issue": {
+        "en": "4. Crossing the Meeqat Without Ihram (Intentionally or by Mistake)",
+        "ur": "4۔ بغیر احرام میقات سے گزر جانے کا شرعی حکم",
+        "ar": "٤. حكم مجاوزة الميقات بغير إحرام لمن أراد النسك",
+        "hi": "4. बिना इहराम मीक़ात पार कर जाने का नियम"
+      },
+      "hanafi": {
+        "en": "Must return to the Meeqat before starting rituals to drop the Dam; if one enters Ihram after crossing and does not return, a Dam (sheep/goat in Haram) is Wajib.",
+        "ur": "اگر مناسک شروع کرنے سے پہلے میقات پر واپس جا کر احرام باندھے تو دم ساقط ہو جاتا ہے؛ ورنہ دم واجب ہوگا۔",
+        "ar": "إن رجع إلى الميقات قبل الشروع في النسك وأحرم سقط عنه الدم، وإلا لزمه دم.",
+        "hi": "यदि रस्में शुरू करने से पहले मीक़ात लौटकर इहराम बाँध ले तो दम माफ़ है, अन्यथा दम वाजिब है।"
+      },
+      "maliki": {
+        "en": "Returning to the Meeqat before entering Ihram waives Dam; once Ihram is entered past the Meeqat, Dam is required even if returning afterwards.",
+        "ur": "احرام باندھنے سے پہلے میقات لوٹ آئے تو دم ساقط؛ اندر آ کر احرام باندھ لیا تو دم واجب۔",
+        "ar": "إن رجع قبل الإحرام سقط الدم، وإن أحرم بعد مجاوزة الميقات لزمه دم.",
+        "hi": "इहराम से पहले मीक़ात लौट आने पर दम नहीं; पार करके इहराम बाँधने पर दम देना होगा।"
+      },
+      "shafii": {
+        "en": "Must return to the Meeqat if possible before entering Ihram; if entering Ihram inside the Meeqat without returning, Dam is obligatory.",
+        "ur": "ممکن ہو تو احرام سے پہلے میقات لوٹنا لازم ہے؛ بغیر لوٹے احرام باندھنے پر دم واجب۔",
+        "ar": "يلزمه الرجوع إلى الميقات قبل الإحرام إن أمكن، وإن أحرم دونه لزمه دم.",
+        "hi": "संभव हो तो इहराम से पहले मीक़ात लौटना आवश्यक है; न लौटने पर दम अनिवार्य है।"
+      },
+      "hanbali": {
+        "en": "Entering Ihram from the Meeqat is Wajib; crossing without Ihram and not returning before entering Ihram incurs a Dam (even if done out of ignorance or forgetfulness).",
+        "ur": "میقات سے احرام باندھنا واجب ہے؛ بلا احرام گزر کر اندر سے احرام باندھنے پر دم لازم آتا ہے (خواہ بھول کر ہو)۔",
+        "ar": "الإحرام من الميقات واجب، ومن جاوزه ولم يرجع قبل الإحرام فعليه دم ولو ناسياً أو جاهلاً.",
+        "hi": "मीक़ात से इहराम वाजिब है; बिना इहराम पार कर लेने पर दम अनिवार्य है (चाहे भूल से ही हो)।"
+      },
+      "evidenceSummary": {
+        "en": "Sahih al-Bukhari 1524 defines the fixed Meeqats ('They are for them and for anyone passing through them intending Hajj or Umrah') and Ibn Abbas's principle: 'Whoever leaves a ritual or forgets it, let him shed blood (sacrifice).'",
+        "ur": "صحیح بخاری 1524 میں مقررہ مواقیت کا بیان اور حضرت ابنِ عباسؓ کا اصول کہ واجبِ حج چھوٹنے پر دم ہے۔",
+        "ar": "حديث المواقيت في البخاري (١٥٢٤) وأثر ابن عباس: «من نسي من نسكه شيئاً أو تركه فليهرق دماً».",
+        "hi": "सहीह बुख़ारी 1524 के निर्धारित मीक़ात और इब्न अब्बास (रज़ि.) का सिद्धांत कि कोई वाजिब छूटने पर दम है।"
+      },
+      "causeOfDisagreement": {
+        "en": "All four agree Dam is required if not returning; minor nuance concerns whether returning AFTER already entering Ihram inside the Meeqat drops the Dam (Hanafi allows it before starting Tawaf; majority hold Dam remains due).",
+        "ur": "چاروں مسالک دم پر متفق ہیں؛ باریک فرق صرف یہ ہے کہ میقات کے اندر احرام باندھ کر طواف سے پہلے واپس میقات جانے سے دم ساقط ہوتا ہے یا نہیں۔",
+        "ar": "اتفقوا على أصل الدم، واختلفوا هل يسقط الدم بالرجوع إلى الميقات بعد عقد الإحرام دونه قبل الطواف أم لا.",
+        "hi": "चारों दम पर सहमत हैं; सूक्ष्म अंतर केवल इस पर है कि अंदर इहराम बाँधने के बाद लौटने से दम माफ़ होता है या नहीं।"
+      },
+      "reference": "Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'; Al-Hidayah; Saudi MOIA Guide",
+      "practicalConsequence": {
+        "en": "Air passengers flying to Jeddah MUST prepare Ihram clothes before boarding and make Niyyah when the pilot announces Miqat alignment—never wait until landing in Jeddah.",
+        "ur": "جدہ جانے والے فضائی مسافر گھر یا ایئرپورٹ پر احرام پہن کر پرواز میں میقات کے اعلان پر نیت کریں—جدہ اترنے تک ہرگز انتظار نہ کریں۔",
+        "ar": "على المسافرين جواً إلى جدة لبس ملابس الإحرام مسبقاً وعقد النية عند إعلان الطيار محاذاة الميقات وعدم التأخير حتى الهبوط.",
+        "hi": "जेद्दा की उड़ान लेने वाले यात्री पहले से इहराम पहनकर विमान में मीक़ात घोषणा पर नीयत करें—जेद्दा उतरने तक प्रतीक्षा न करें।"
+      },
+      "consultScholarNote": {
+        "en": "If you accidentally crossed the Miqat on a flight without Niyyah, ask a scholar immediately whether to travel to the nearest Miqat (e.g., Qarn al-Manazil / Juhfah) before Tawaf.",
+        "ur": "اگر پرواز میں غلطی سے بغیر نیت میقات گزر جائے تو طواف سے پہلے فوری عالم سے مشورہ کریں۔",
+        "ar": "إن جاوزت الميقات في الطائرة سهواً فاستفتِ عالماً فوراً قبل البدء بالطواف.",
+        "hi": "यदि उड़ान में गलती से बिना नीयत मीक़ात पार हो जाए, तो तवाफ़ से पहले तुरंत विद्वान से पूछें।"
+      }
+    },
+    {
+      "id": "fiqh_05_niyyah_talbiyah",
+      "category": { "en": "Meeqat & Ihram", "ur": "میقات اور احرام", "ar": "الميقات والإحرام", "hi": "मीक़ात और इहराम" },
+      "issue": {
+        "en": "5. Role of Talbiyah in Entering Ihram (Condition vs. Sunnah)",
+        "ur": "5۔ احرام کے انعقاد میں تلبیہ کا درجہ (شرط بمقابلہ سنت)",
+        "ar": "٥. حكم التلبية عند عقد الإحرام (شرط أم واجب أم سنة؟)",
+        "hi": "5. इहराम शुरू करने में तलबिया का दर्जा (शर्त, वाजिब या सुन्नत?)"
+      },
+      "hanafi": {
+        "en": "Entering Ihram requires BOTH heart intention (Niyyah) AND verbal Dhikr (Talbiyah or equivalent remembrance) as a condition of Ihram.",
+        "ur": "احرام کے انعقاد کے لیے دل کی نیت کے ساتھ زبان سے تلبیہ (یا کوئی ذکر) کہنا شرط ہے۔",
+        "ar": "يُشترط لانعقاد الإحرام النية مع التلبية أو ما يقوم مقامها من الذكر.",
+        "hi": "इहराम के लिए दिल की नीयत के साथ ज़ुबान से तलबिया (या कोई ज़िक्र) कहना अनिवार्य शर्त है।"
+      },
+      "maliki": {
+        "en": "Ihram is contracted by Niyyah paired with an act or verbal statement of Ihram; Talbiyah is Wajib (omitting it entirely requires Dam).",
+        "ur": "نیت کے ساتھ تلبیہ (یا احرام کا کوئی عمل) لازم ہے اور تلبیہ واجب ہے (مطلق ترک پر دم)۔",
+        "ar": "التلبية واجبة عند المالكية، وينعقد الإحرام بالنية المقترنة بقول أو فعل من شأن الإحرام.",
+        "hi": "नीयत के साथ तलबिया वाजिब है; पूरी तरह छोड़ने पर दम होता है।"
+      },
+      "shafii": {
+        "en": "Ihram is contracted by heart Niyyah alone; reciting Talbiyah is a strongly emphasized Sunnah (no Dam if omitted).",
+        "ur": "صرف دل کی نیت سے احرام منعقد ہو جاتا ہے؛ تلبیہ سنتِ مؤکدہ ہے (چھوٹنے پر دم نہیں)۔",
+        "ar": "ينعقد الإحرام بمجرد النية القلبية، والتلبية سنة مؤكدة لا دم بتركها.",
+        "hi": "केवल दिल की नीयत से इहराम हो जाता है; तलबिया सुन्नत-ए-मुअक्कदा है (छूटने पर दम नहीं)।"
+      },
+      "hanbali": {
+        "en": "Ihram is contracted by Niyyah in the heart; Talbiyah is Sunnah Mu'akkadah (strongly recommended at entering Ihram).",
+        "ur": "دل کی نیت سے احرام ہو جاتا ہے؛ تلبیہ پڑھنا سنتِ مؤکدہ ہے۔",
+        "ar": "ينعقد الإحرام بالنية، والتلبية سنة مؤكدة عند الإحرام.",
+        "hi": "दिल की नीयत से इहराम बंध जाता है; तलबिया पढ़ना सुन्नत-ए-मुअक्कदा है।"
+      },
+      "evidenceSummary": {
+        "en": "Hanafis analogize Talbiyah to Takbirat al-Ihram in Salah based on Prophet's constant pairing of Niyyah with Talbiyah (Bukhari 1549); Shafi'is & Hanbalis rely on 'Actions are judged by intentions' (Bukhari 1).",
+        "ur": "احناف تلبیہ کو نماز کی تکبیرِ تحریمہ پر قیاس کرتے ہیں؛ شافعیہ و حنابلہ حدیث «إنما الأعمال بالنيات» سے محض نیت کو کافی مانتے ہیں۔",
+        "ar": "قاس الحنفية التلبية على تكبيرة الإحرام في الصلاة، بينما اكتفى الشافعية والحنابلة بالنية لحديث «إنما الأعمال بالنيات».",
+        "hi": "हनफ़ी तलबिया की तुलना नमाज़ की तक्बीर-ए-तहरीमा से करते हैं; शाफ़ेई व हंबली केवल नीयत को पर्याप्त मानते हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether verbal Talbiyah is an integral entry formula like Takbir in Salah or an accompanying devotional Sunnah.",
+        "ur": "کیا تلبیہ نماز کی تکبیرِ تحریمہ کی طرح احرام کا جزو ہے یا مستقل مسنون ذکر۔",
+        "ar": "هل التلبية كتكبيرة الإحرام ركن/شرط في الدخول أم ذكر مسنون مقترن بالإحرام.",
+        "hi": "क्या तलबिया नमाज़ की तक्बीर की तरह इहराम की शर्त है या साथ पढ़ी जाने वाली सुन्नत।"
+      },
+      "reference": "Bidayat al-Mujtahid; Bada'i al-Sana'i; Al-Majmu'; Al-Mughni",
+      "practicalConsequence": {
+        "en": "Every pilgrim should ALWAYS combine clear Niyyah in the heart with audible/soft Talbiyah at the Meeqat, fulfilling all four schools effortlessly.",
+        "ur": "ہر حاجی کو چاہیے کہ میقات پر دل کی نیت کے ساتھ زبان سے تلبیہ ضرور پڑھے تاکہ چاروں مسالک پر عمل ہو جائے۔",
+        "ar": "ينبغي لكل حاج ومعتمر الجمع بين النية والتلبية عند الميقات ليتحقق الإحرام باتفاق الجميع.",
+        "hi": "हर यात्री को मीक़ात पर दिल की नीयत के साथ तलबिया अवश्य पढ़ना चाहिए ताकि चारों मज़हबों का पालन हो जाए।"
+      },
+      "consultScholarNote": {
+        "en": "Speech-impaired pilgrims enter Ihram purely by heart intention across all four schools.",
+        "ur": "گونگے یا معذور شخص کا احرام چاروں مسالک میں صرف دل کی نیت سے منعقد ہو جاتا ہے۔",
+        "ar": "الأخرس والعاجز عن النطق ينعقد إحرامه بالنية القلبية باتفاق المذاهب.",
+        "hi": "बोलने में असमर्थ व्यक्ति का इहराम चारों मज़हबों में केवल दिल की नीयत से मान्य है।"
+      }
+    },
+    {
+      "id": "fiqh_06_women_face_covering",
+      "category": { "en": "Ihram & Women", "ur": "احرام اور خواتین", "ar": "الإحرام وأحكام النساء", "hi": "इहराम व महिलाएँ" },
+      "issue": {
+        "en": "6. Women's Face Covering During Ihram (Niqab vs. Sadl / Loose Veil)",
+        "ur": "6۔ احرام میں خواتین کا چہرہ ڈھانپنا (نقاب بمقابلہ سدل/لٹکتا کپڑا)",
+        "ar": "٦. حكم تغطية المرأة وجهها في الإحرام (النقاب مقابل السدل)",
+        "hi": "6. इहराम में महिलाओं द्वारा चेहरा ढँकना (नक़ाब बनाम ढीला पर्दा)"
+      },
+      "hanafi": {
+        "en": "Stitched Niqab or any cloth directly touching the face is prohibited; a woman wishing to screen her face around non-Mahram men hangs a cloth from a cap/visor so it does NOT touch her facial skin.",
+        "ur": "سِلا ہوا نقاب اور چہرے کی جلد سے کپڑا لگنا ممنوع ہے؛ نامحرموں کے سامنے پردے کے لیے کیپ یا کسی شے سے کپڑا اس طرح لٹکائیں کہ چہرے کو نہ چھوئے۔",
+        "ar": "يحرم النقاب ومماسة الثوب للوجه؛ ولها أن تسدل ثوباً من فوق رأسها متجافياً عن الوجه بحاجز عند مرور الأجانب.",
+        "hi": "सिला हुआ नक़ाब या चेहरे की त्वचा को छूता कपड़ा मना है; गैर-महरम के सामने टोपी/वाइज़र से कपड़ा इस तरह लटका सकती हैं कि चेहरे को न छुए।"
+      },
+      "maliki": {
+        "en": "Stitched Niqab is forbidden; a woman may drape a loose cloth over her face only when non-Mahram men pass by without fastening/tying it tightly.",
+        "ur": "نقاب باندھنا منع ہے؛ نامحرموں کے گزرنے پر بغیر باندھے ڈھیلا کپڑا لٹکانے کی اجازت ہے۔",
+        "ar": "يحرم النقاب والغرز، ويجوز السدل غير المشدود عند خشية الفتنة ومرور الرجال.",
+        "hi": "नक़ाब मना है; गैर-महरम के गुज़रने पर बिना कसकर बाँधे ढीला कपड़ा आगे डाल सकती हैं।"
+      },
+      "shafii": {
+        "en": "Direct contact of cloth on the face is prohibited (except in genuine need); lowering a veil away from the face (without touching) when non-Mahrams pass is permitted.",
+        "ur": "نقاب اور چہرے سے کپڑا لگنا منع ہے؛ البتہ نامحرموں کے سامنے چہرے سے ہٹ کر کپڑا لٹکانے کی اجازت ہے۔",
+        "ar": "يحرم ستر الوجه بما يلاصقه، ويجوز السدل المتجافي عن الوجه عند مرور الرجال الأجانب.",
+        "hi": "चेहरे से चिपका कपड़ा मना है; गैर-महरम के सामने चेहरे से दूर रखते हुए पर्दा लटकाना अनुमत है।"
+      },
+      "hanbali": {
+        "en": "Stitched Niqab and gloves are prohibited (Bukhari 1838); draping a loose headscarf/khimar down over the face when non-Mahram men pass (even if it lightly touches the skin) is permitted per Aishah's Hadith (Abu Dawud 1833).",
+        "ur": "سِلا ہوا نقاب اور دستانے منع ہیں (بخاری 1838)؛ البتہ حضرت عائشہؓ کی روایت (ابوداؤد 1833) کے مطابق نامحرموں کے گزرتے وقت اوڑھنی چہرے پر لٹکانے کی رخصت ہے خواہ جلد سے لگ جائے۔",
+        "ar": "يحرم النقاب والقفازان (البخاري ١٨٣٨)، ويُشرع سدل الخمار من أعلى الرأس على الوجه عند مرور الأجانب ولو مسّ البشرة لحديث عائشة (أبو داود ١٨٣٣).",
+        "hi": "सिला नक़ाब व दस्ताने वर्जित हैं (बुख़ारी 1838); गैर-महरम के गुज़रने पर सिर से दुपट्टा आगे लटकाने (चाहे त्वचा को छुए) की अनुमति हदीस-ए-आयशा (अबू दाऊद 1833) से है।"
+      },
+      "evidenceSummary": {
+        "en": "All four cite Sahih al-Bukhari 1838 ('A woman in Ihram must not wear a Niqab or gloves') and Aishah's narration in Sunan Abi Dawud 1833 ('When riders passed us in Ihram, we lowered our jilbab from our heads over our faces; when they passed, we uncovered').",
+        "ur": "چاروں مسالک بخاری 1838 (لَا تَنْتَقِبِ الْمَرْأَةُ الْمُحْرِمَةُ) اور ابوداؤد 1833 (حضرت عائشہؓ کا سدل کرنا) سے استدلال کرتے ہیں۔",
+        "ar": "الجمع بين حديث ابن عمر في البخاري (١٨٣٨) «لا تنتقب المحرمة ولا تلبس القفازين» وحديث عائشة في أبي داود (١٨٣٣) في سدل الجلباب عند مرور الركبان.",
+        "hi": "चारों मज़हब बुख़ारी 1838 (इहराम में नक़ाब व दस्ताने न पहनें) और अबू दाऊद 1833 (हज़रत आयशा का काफ़िले गुज़रते समय चादर लटकाना) से प्रमाण लेते हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the prohibition targets only tailored face-veils (Niqab) or any cloth touching the face (analogous to men's head covering).",
+        "ur": "کیا ممانعت صرف سِلے ہوئے نقاب کی ہے یا چہرے پر کسی بھی کپڑے کے مس ہونے کی۔",
+        "ar": "هل المنهي عنه خصوص النقاب المخيط أم مطلق مماسة الساتر لوجه المحرمة قياساً على رأس الرجل.",
+        "hi": "क्या निषेध केवल सिले नक़ाब तक सीमित है या चेहरे को छूने वाले किसी भी कपड़े पर लागू है।"
+      },
+      "reference": "Sahih al-Bukhari 1838; Sunan Abi Dawud 1833; Al-Mughni; Al-Majmu'; Al-Hidayah; Nur al-Din Itr",
+      "practicalConsequence": {
+        "en": "No woman wears a stitched Niqab or gloves in Ihram. A woman who prefers covering her face around non-Mahrams can use a wide-brimmed visor scarf (satisfies Hanafi/Shafi'i too) or loose drape per Hanbali.",
+        "ur": "احرام میں کوئی خاتون سِلا نقاب یا دستانے نہ پہنے؛ پردہ کرنے والی خواتین چہرے سے ہٹی ہوئی کیپ/وائزر والی اوڑھنی استعمال کریں تو تمام مسالک میں محفوظ رہیں گی۔",
+        "ar": "تتجنب المحرمة النقاب والقفازين باتفاق، ويمكن لمن أرادت التغطية استخدام حاجز خفيف يبعد القماش عن الوجه خروجاً من الخلاف.",
+        "hi": "इहराम में कोई भी महिला सिला नक़ाब या दस्ताने न पहने; पर्दा चाहने वाली महिलाएँ चेहरे से दूर रहने वाला वाइज़र-स्कार्फ़ उपयोग करें तो सभी मज़हबों में सुरक्षित हैं।"
+      },
+      "consultScholarNote": {
+        "en": "Choose the method aligned with your madhhab; never judge another sister following a valid Sunni school.",
+        "ur": "اپنے مسلک کے مطابق عمل کریں اور دوسرے مستند مسلک پر عمل کرنے والی بہن پر تنقید نہ کریں۔",
+        "ar": "تعمل المرأة بما تترجح به في مذهبها مع احترام سائر الأقوال الفقهية المعتبرة.",
+        "hi": "अपने मज़हब के अनुसार अमल करें और दूसरे मान्य सुन्नी मत का पालन करने वाली बहन की आलोचना न करें।"
+      }
+    },
+    {
+      "id": "fiqh_07_tawaf_wudu",
+      "category": { "en": "Tawaf", "ur": "طواف", "ar": "الطواف", "hi": "तवाफ़" },
+      "issue": {
+        "en": "7. Ritual Purity (Wudu) for Tawaf: Essential Condition (Shart) or Wajib?",
+        "ur": "7۔ طواف میں وضو کی حیثیت: شرطِ صحت یا واجب؟",
+        "ar": "٧. حكم الطهارة (الوضوء) في الطواف: شرط صحة أم واجب؟",
+        "hi": "7. तवाफ़ में वुज़ू (पाकी): वैधता की शर्त या वाजिब?"
+      },
+      "hanafi": {
+        "en": "Wajib (necessary), not a condition for validity: Tawaf performed without Wudu is legally valid, though sinful if deliberate, and incurs a Sadaqah (for minor impurity) or Dam (for major impurity / Tawaf al-Ifadah without Wudu) unless repeated in Wudu.",
+        "ur": "وضو واجب ہے، شرط نہیں: بے وضو طوافِ افاضہ ادا تو ہو جائے گا مگر گناہ اور صدقہ (حدثِ اصغر پر) یا دم (جنابت/حیض میں) لازم ہوگا تاوقتیکہ باوضو دوبارہ نہ کیا جائے۔",
+        "ar": "الطهارة واجبة وليست شرط صحة؛ فإن طاف محدثاً حدثاً أصغر فعليه صدقة (أو دم في الإفاضة بجنابة) ما لم يُعده طاهراً.",
+        "hi": "वुज़ू वाजिब है (शर्त नहीं): बिना वुज़ू तवाफ़ वैध तो है, पर जानबूझकर करना पाप है और दोबारा न करने पर सदक़ा/दम लाज़िम होता है।"
+      },
+      "maliki": {
+        "en": "Strict condition (Shart) for Tawaf validity; if Wudu breaks mid-Tawaf, the pilgrim must leave, perform Wudu, and restart Tawaf from the beginning.",
+        "ur": "طواف کی صحت کے لیے وضو شرط ہے؛ دورانِ طواف وضو ٹوٹ جائے تو وضو کر کے از سرِ نو طواف شروع کرے۔",
+        "ar": "الطهارة شرط لصحة الطواف، وإن انتقض وضوؤه أثناء الطواف استأنفه من أوله بعد الوضوء.",
+        "hi": "तवाफ़ की वैधता के लिए वुज़ू अनिवार्य शर्त है; बीच में टूटने पर वुज़ू कर नए सिरे से तवाफ़ करें।"
+      },
+      "shafii": {
+        "en": "Strict condition (Shart) for validity; if Wudu breaks mid-Tawaf, perform Wudu and continue from the remaining circuits (Bina') in the relied-upon view.",
+        "ur": "طہارت شرطِ صحت ہے؛ دورانِ طواف وضو ٹوٹے تو وضو کر کے بقیہ چکر مکمل کر سکتا ہے (بنا)۔",
+        "ar": "الطهارة شرط صحة، وإذا انتقض وضوؤه توضأ وبنى على أشواطه الصحيحة في الأصح.",
+        "hi": "पाकी वैधता की शर्त है; बीच में वुज़ू टूटने पर वुज़ू करके शेष चक्कर पूरे कर सकते हैं।"
+      },
+      "hanbali": {
+        "en": "Strict condition (Shart) for validity; in the standard Hanbali view, breaking Wudu invalidates the Tawaf so one restarts after Wudu (note: Ibn Taymiyyah held a minority non-majority view).",
+        "ur": "معتمد حنبلی قول میں طہارت شرطِ صحت ہے اور وضو ٹوٹنے پر نئے سرے سے طواف کرنا ہوتا ہے۔",
+        "ar": "الطهارة شرط لصحة الطواف في المذهب الحنبلي المعتمد ويستأنف بعد الحدث.",
+        "hi": "प्रमुख हंबली मत में पाकी वैधता की शर्त है; वुज़ू टूटने पर फिर से तवाफ़ शुरू किया जाता है।"
+      },
+      "evidenceSummary": {
+        "en": "Majority cite the Prophet's instruction to Aishah RA (Bukhari 1650: 'Do everything the pilgrim does except do not perform Tawaf until pure') and Tirmidhi 960 ('Tawaf around the House is like Salah'); Hanafis note Quran 22:29 commands Tawaf unconditionally and grade the Salah-comparison as Mawquf to Ibn Abbas.",
+        "ur": "جمہور حدیثِ عائشہؓ (بخاری 1650) اور طواف کو نماز کی مانند قرار دینے والی روایت (ترمذی 960) پیش کرتے ہیں؛ احناف آیت 22:29 کے اطلاق اور مذکورہ روایت کے موقوف ہونے سے واجب قرار دیتے ہیں۔",
+        "ar": "استدل الجمهور بحديث عائشة (البخاري ١٦٥٠) وبحديث «الطواف بالبيت صلاة» (الترمذي ٩٦٠)، وحمل الحنفية ذلك على الوجوب لكون حديث الطواف صلاة موقوفاً في الأصح.",
+        "hi": "अधिकांश विद्वान हदीस-ए-आयशा (बुख़ारी 1650) और तिर्मिज़ी 960 देते हैं; हनफ़ी क़ुरआन 22:29 के सामान्य आदेश से इसे वाजिब मानते हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the narration 'Tawaf is like prayer' is Marfu' (Prophetic) making Wudu a strict condition like Salah, or Mawquf (Companion) establishing a strong obligation.",
+        "ur": "حدیث «الطواف بالبيت صلاة» کے مرفوع یا موقوف ہونے اور نماز پر قیاس کے دائرہ کار کا اختلاف۔",
+        "ar": "اختلافهم في رفع حديث «الطواف بالبيت صلاة» ووقفه، ومدى قياس الطواف على الصلاة.",
+        "hi": "क्या तवाफ़ को नमाज़ की तरह मानने वाली रिवायत मर्फ़ू है या मौक़ूफ़, और नमाज़ से इसकी तुलना की सीमा।"
+      },
+      "reference": "Bidayat al-Mujtahid; Al-Majmu'; Al-Mughni; Al-Hidayah; Sahih al-Bukhari 1650",
+      "practicalConsequence": {
+        "en": "Always perform Tawaf in a state of Wudu. If your Wudu breaks in extreme crowds, renew Wudu right away and follow your school's rule on resuming vs. restarting.",
+        "ur": "ہمیشہ باوضو طواف کریں۔ اگر شدید رش میں وضو ٹوٹ جائے تو فوراً وضو تازہ کریں اور اپنے مسلک کے مطابق بقیہ یا نیا طواف کریں۔",
+        "ar": "احرص دائماً على الطهارة في الطواف، وإذا انتقض الوضوء فتوضأ فوراً واتبع مذهبك في البناء أو الاستئناف.",
+        "hi": "हमेशा वुज़ू के साथ तवाफ़ करें। यदि भीड़ में वुज़ू टूट जाए, तो तुरंत वुज़ू कर अपने मज़हब के नियम का पालन करें।"
+      },
+      "consultScholarNote": {
+        "en": "Pilgrims with chronic urinary/wind incontinence (Ma'dhur) follow the excused-person purity concession; consult a scholar before travel.",
+        "ur": "دائمی معذور (سلس البول یا ریح کے مریض) معذورِ شرعی کی رخصت پر عمل کریں اور سفر سے پہلے مفتی سے تفصیل سمجھ لیں۔",
+        "ar": "صاحب السلس الدائم يعمل بأحكام المعذور ويستفتي أهل العلم قبل السفر.",
+        "hi": "स्थायी अस्वस्थता (मअज़ूर) वाले यात्री यात्रा से पहले विद्वान से पाकी की छूट समझ लें।"
+      }
+    },
+    {
+      "id": "fiqh_08_sai_status",
+      "category": { "en": "Sa'i", "ur": "سعی", "ar": "السعي", "hi": "सई" },
+      "issue": {
+        "en": "8. Legal Status of Sa'i Between Safa & Marwah (Rukn vs. Wajib) & Continuity",
+        "ur": "8۔ صفا و مروہ کے درمیان سعی کا درجہ (رکن بمقابلہ واجب) اور تسلسل",
+        "ar": "٨. حكم السعي بين الصفا والمروة (ركن أم واجب) واشتراط الموالاة",
+        "hi": "8. सफ़ा व मरवाह के बीच सई का दर्जा (रुकन बनाम वाजिब) व निरंतरता"
+      },
+      "hanafi": {
+        "en": "Wajib (not a Rukn): omitting it intentionally is sinful and incurs a Dam, though Hajj/Umrah remains valid. Wudu and immediate continuity (Muwalat) are Sunnah, not conditions.",
+        "ur": "سعی واجب ہے (رکن نہیں): بلا عذر چھوڑنے پر دم لازم ہے، البتہ حج/عمرہ باطل نہیں ہوتا۔ وضو اور فوری تسلسل سنت ہیں، شرط نہیں۔",
+        "ar": "السعي واجب يجبر بدم وليس ركناً؛ والوضوء والموالاة سنة فيه لا شرط.",
+        "hi": "सई वाजिब है (रुकन नहीं); छोड़ने पर दम होता है। वुज़ू व तुरंत निरंतरता सुन्नत है, शर्त नहीं।"
+      },
+      "maliki": {
+        "en": "Rukn (essential pillar): Hajj/Umrah is invalid/incomplete without all 7 laps. Continuity (Muwalat) without lengthy unexcused breaks is required.",
+        "ur": "رکنِ لازم ہے جس کے بغیر حج و عمرہ مکمل نہیں ہوتا؛ اور بلا عذر طویل وقفے کے بغیر تسلسل ضروری ہے۔",
+        "ar": "ركن لا يتم النسك بدونه، وتشترط الموالاة بين أشواطه عند المالكية دون تفريق طويل.",
+        "hi": "अनिवार्य रुकन है जिसके बिना हज/उमराह पूरा नहीं होता; बिना लंबे अंतराल के निरंतरता आवश्यक है।"
+      },
+      "shafii": {
+        "en": "Rukn (essential pillar): must be performed after a valid Tawaf; brief rest or prayer breaks do not invalidate it, and Wudu is Sunnah (not required).",
+        "ur": "رکنِ لازم ہے جو صحیح طواف کے بعد ادا کیا جائے؛ مختصر آرام یا نماز کے وقفے سے سعی نہیں ٹوٹتی اور وضو سنت ہے۔",
+        "ar": "ركن يشترط سبقه بطواف صحيح؛ ولا تضر الاستراحة اليسيرة أو صلاة الفريضة، والوضوء سنة.",
+        "hi": "अनिवार्य रुकन है जो सही तवाफ़ के बाद हो; थोड़ा विश्राम या नमाज़ से सई नहीं टूटती और वुज़ू सुन्नत है।"
+      },
+      "hanbali": {
+        "en": "Rukn (essential pillar): Hajj/Umrah cannot be completed without it; resting briefly or joining congregational Salah does not harm it, and Wudu is Sunnah.",
+        "ur": "رکنِ لازم ہے؛ جماعتِ نماز یا تھکاوٹ پر مختصر آرام جائز ہے اور وضو مستحب ہے۔",
+        "ar": "ركن لا يجبر بدم، وتجوز الاستراحة أو صلاة الجماعة في أثنائه، والوضوء مستحب.",
+        "hi": "अनिवार्य रुकन है; जमात की नमाज़ या थकान पर थोड़ा आराम करने में कोई हर्ज नहीं और वुज़ू मुस्तहब है।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 2:158 ('No blame upon him who walks between them') led Hanafis to classify it as Wajib rather than Fard, while Aishah RA explained the verse reassured Companions who feared pre-Islamic idols—and the Prophet ﷺ performed Sa'i and said 'Take your rituals from me' (Muslim 1297).",
+        "ur": "آیت 2:158 میں «فَلَا جُنَاحَ» کے ظاہری انداز سے احناف نے واجب قرار دیا، جبکہ حضرت عائشہؓ نے اس کا سببِ نزول بیان کر کے اور جمہور نے حدیث «اسعوا فإن الله كتب عليكم السعي» سے رکن قرار دیا۔",
+        "ar": "أدى قوله تعالى ﴿فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا﴾ إلى خلاف فقهي بيّنته عائشة رضي الله عنها (البخاري ١٦٤٣)، فرأى الجمهور ركنيته ورأى الحنفية وجوبه.",
+        "hi": "क़ुरआन 2:158 के शब्दों की व्याख्या और हज़रत आयशा (रज़ि.) के स्पष्टीकरण (बुख़ारी 1643) के आधार पर तीन मज़हब इसे रुकन और हनफ़ी इसे वाजिब मानते हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Reconciling the permissive phrasing of Quran 2:158 with the Prophet's binding practice and Musnad Ahmad's Hadith on Sa'i.",
+        "ur": "آیت 2:158 کے الفاظ اور عملی سنتِ نبوی کے مابین تطبیق کا اصولی فرق۔",
+        "ar": "توجيه ظاهر لفظ «فلا جناح» في الآية مع ثبوت المداومة النبوية والأمر بالسعي.",
+        "hi": "आयत 2:158 के शाब्दिक रूप और पैगंबर ﷺ के निरंतर अभ्यास के बीच समन्वय।"
+      },
+      "reference": "Sahih al-Bukhari 1643; Sahih Muslim 1218; Bidayat al-Mujtahid; Al-Fiqh 'ala al-Madhahib al-Arba'ah",
+      "practicalConsequence": {
+        "en": "Every pilgrim must complete all 7 laps starting at Safa and ending at Marwah; elderly or tired pilgrims may rest between laps or use a wheelchair/electric cart with zero penalty across all 4 schools.",
+        "ur": "ہر حاجی صفا سے شروع کر کے مروہ پر 7 چکر مکمل کرے؛ بزرگ یا تھکے ہوئے افراد آرام کر سکتے ہیں یا وہیل چیئر/الیکٹرک کارٹ بلا کسی دم کے استعمال کر سکتے ہیں۔",
+        "ar": "يجب إتمام الأشواط السبعة بدءاً بالصفا وانتهاءً بالمروة، ويجوز للمسنين والمرضى الاستراحة أو استخدام العربات بلا فدية باتفاق.",
+        "hi": "हर यात्री सफ़ा से शुरू कर मरवाह पर 7 फेरे पूरे करे; वृद्ध व थके यात्री आराम कर सकते हैं या बिना किसी दंड के व्हीलचेयर/कार्ट उपयोग कर सकते हैं।"
+      },
+      "consultScholarNote": {
+        "en": "Never start Sa'i at Marwah—Lap 1 must begin at Safa (Sahih Muslim 1218).",
+        "ur": "سعی ہمیشہ صفا سے شروع کریں، مروہ سے شروع کیا گیا چکر شمار نہیں ہوتا۔",
+        "ar": "لا يصح بدء السعي من المروة؛ بل يجب البدء بالصفا كما في صحيح مسلم (١٢١٨).",
+        "hi": "सई हमेशा सफ़ा से शुरू करें; मरवाह से शुरू किया गया फेरा मान्य नहीं होता।"
+      }
+    },
+    {
+      "id": "fiqh_09_arafat_timing",
+      "category": { "en": "Wuquf at Arafat", "ur": "وقوفِ عرفات", "ar": "الوقوف بعرفة", "hi": "अरफ़ात में ठहराव" },
+      "issue": {
+        "en": "9. Valid Time Window for Wuquf at Arafat & Leaving Before Sunset",
+        "ur": "9۔ وقوفِ عرفات کا شرعی وقت اور غروبِ آفتاب سے پہلے نکلنے کا حکم",
+        "ar": "٩. وقت الوقوف بعرفة وحكم الدفع منها قبل غروب الشمس",
+        "hi": "9. अरफ़ात में ठहरने की समय-सीमा और सूर्यास्त से पहले निकलने का नियम"
+      },
+      "hanafi": {
+        "en": "Time runs from Zawal (midday) on 9 Dhul-Hijjah until Fajr of 10 Dhul-Hijjah. Remaining until after sunset (for those present by day) is Wajib; leaving before sunset without returning incurs Dam.",
+        "ur": "وقت 9 ذوالحجہ کے زوال سے 10 ذوالحجہ کی فجر تک ہے۔ دن میں پہنچنے والے پر غروبِ آفتاب تک رکنا واجب ہے؛ پہلے نکلنے پر دم واجب۔",
+        "ar": "وقته من زوال التاسع إلى فجر العاشر؛ ويجب امتداده إلى ما بعد الغروب لمن وقف نهاراً، وإلا فعليه دم.",
+        "hi": "समय 9 ज़िल-हिज्जा के ज़वाल से 10 की फ़ज्र तक है। दिन में मौजूद व्यक्ति के लिए सूर्यास्त तक रुकना वाजिब है; पहले निकलने पर दम।"
+      },
+      "maliki": {
+        "en": "Presence during a part of the NIGHT of 10 Dhul-Hijjah (after sunset) is a Rukn; daytime presence before sunset is Wajib (leaving before sunset without returning at night invalidates Hajj).",
+        "ur": "غروبِ آفتاب کے بعد رات کا کچھ حصہ عرفات میں پانا رکن ہے؛ دن میں موجودگی واجب ہے۔ غروب سے پہلے نکل کر رات میں نہ لوٹے تو حج فوت ہو جائے گا۔",
+        "ar": "إدراك جزء من ليلة النحر بعرفة ركن عند المالكية، والوقوف نهاراً واجب؛ فمن دفع قبل الغروب ولم يرجع ليلاً فاته الحج.",
+        "hi": "सूर्यास्त के बाद रात का कुछ हिस्सा अरफ़ात में पाना रुकन है; सूर्यास्त से पहले निकलकर रात में न लौटने पर हज छूट जाता है।"
+      },
+      "shafii": {
+        "en": "Time begins at Zawal of 9th until Fajr of 10th; any moment inside Arafat fulfills the Rukn, while combining day and part of night (staying past sunset) is Sunnah Mu'akkadah (no Dam if leaving before sunset, though discouraged).",
+        "ur": "وقت زوالِ 9 سے فجرِ 10 تک ہے؛ کسی ایک لمحے کی حاضری سے رکن ادا ہو جاتا ہے، اور غروب تک ٹھہرنا سنتِ مؤکدہ ہے (پہلے نکلنے پر دم نہیں مگر مکروہ ہے)۔",
+        "ar": "وقته من زوال التاسع إلى فجر العاشر؛ ويكفي لحظة للركن، والجمع بين الليل والنهار سنة مؤكدة لا دم بتركه.",
+        "hi": "समय 9 के ज़वाल से 10 की फ़ज्र तक है; एक क्षण की उपस्थिति से रुकन अदा हो जाता है, और सूर्यास्त तक रुकना सुन्नत-ए-मुअक्कदा है।"
+      },
+      "hanbali": {
+        "en": "Time starts from Fajr of 9th (unique Hanbali starting point) until Fajr of 10th; staying until sunset for those present by day is Wajib (leaving before sunset without returning incurs Dam).",
+        "ur": "حنبلی مسلک میں وقت 9 ذوالحجہ کی فجر سے 10 کی فجر تک ہے؛ دن میں آنے والے پر غروب تک ٹھہرنا واجب اور پہلے نکلنے پر دم ہے۔",
+        "ar": "يبدأ وقته من فجر يوم التاسع إلى فجر العاشر عند الحنابلة، ويجب على من وقف نهاراً البقاء حتى الغروب وإلا لزمه دم.",
+        "hi": "हंबली मत में समय 9 ज़िल-हिज्जा की फ़ज्र से 10 की फ़ज्र तक है; दिन में पहुँचने पर सूर्यास्त तक रुकना वाजिब (पहले निकलने पर दम)।"
+      },
+      "evidenceSummary": {
+        "en": "Hadith of Urwah ibn Mudarris (Tirmidhi 891; Abu Dawud 1950: 'Whoever stands at Arafat by night or day before Fajr has completed Hajj') + Jabir's Hadith (Muslim 1218) showing the Prophet ﷺ remained until sunset.",
+        "ur": "حدیثِ عروہ بن مضرسؓ (ترمذی 891) اور حدیثِ جابرؓ (مسلم 1218) جس میں نبی ﷺ کا غروبِ آفتاب تک وقوف مذکور ہے۔",
+        "ar": "حديث عروة بن مضرس (الترمذي ٨٩١) في إدراك عرفة ليلاً أو نهاراً قبل الفجر، وحديث جابر (مسلم ١٢١٨) في بقاء النبي ﷺ حتى الغروب.",
+        "hi": "हदीस-ए-उरवाह (तिर्मिज़ी 891) और हदीस-ए-जाबिर (मुस्लिम 1218) जिसमें पैगंबर ﷺ सूर्यास्त तक रुके।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether staying until sunset is a Rukn (Maliki), a Wajib (Hanafi/Hanbali), or a Sunnah (Shafi'i), plus whether 'day' in Urwah's Hadith starts at Fajr or Zawal.",
+        "ur": "غروب تک ٹھہرنے کے حکم (رکن، واجب یا سنت) اور دن کے آغاز (فجر بمقابلہ زوال) کی تشریح میں اختلاف۔",
+        "ar": "اختلاف في دلالة بقاء النبي ﷺ إلى الغروب (أهو ركن أم واجب أم سنة) وفي ابتداء النهار بالفجر أم بالزوال.",
+        "hi": "सूर्यास्त तक रुकने के दर्जे (रुकन, वाजिब या सुन्नत) और दिन की शुरुआत (फ़ज्र बनाम ज़वाल) की व्याख्या।"
+      },
+      "reference": "Sahih Muslim 1218; Jami' at-Tirmidhi 889, 891; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'",
+      "practicalConsequence": {
+        "en": "ALWAYS remain strictly inside Arafat's marked boundaries from midday until AFTER actual sunset—this satisfies all four Sunni schools with 100% certainty.",
+        "ur": "ہمیشہ ظہر سے غروبِ آفتاب کے بعد تک عرفات کی حدود کے اندر ٹھہریں تاکہ چاروں مسالک کے مطابق وقوف 100 فیصد مکمل ہو۔",
+        "ar": "الزم حدود عرفة من الزوال إلى ما بعد غروب الشمس التام ليصح وقوفك باتفاق المذاهب الأربعة دون أي دم.",
+        "hi": "सदैव दोपहर से वास्तविक सूर्यास्त के बाद तक अरफ़ात की सीमा के भीतर रहें—इससे चारों मज़हबों में वुक़ूफ़ शत-प्रतिशत पूर्ण होगा।"
+      },
+      "consultScholarNote": {
+        "en": "If medical emergencies or severe transport delays prevent reaching Arafat before sunset, arriving any time before Fajr of 10 Dhul-Hijjah still saves your Hajj across all four schools.",
+        "ur": "اگر ٹریفک یا بیماری کے سبب غروب سے پہلے نہ پہنچ سکیں تو 10 ذوالحجہ کی فجر سے پہلے پہنچنے سے چاروں مسالک میں حج ادا ہو جاتا ہے۔",
+        "ar": "من تأخر بعذر ووصل عرفة ليلاً قبل فجر العاشر فقد أدرك الحج باتفاق المذاهب الأربعة.",
+        "hi": "यदि किसी बाधा से सूर्यास्त से पहले न पहुँच सकें, तो 10 ज़िल-हिज्जा की फ़ज्र से पहले पहुँचने पर चारों मज़हबों में हज मान्य है।"
+      }
+    },
+    {
+      "id": "fiqh_10_muzdalifah_stay",
+      "category": { "en": "Muzdalifah", "ur": "مزدلفہ", "ar": "المزدلفة", "hi": "मुज़दलिफ़ा" },
+      "issue": {
+        "en": "10. Obligation & Minimum Duration of Staying in Muzdalifah (Night of 10 Dhul-Hijjah)",
+        "ur": "10۔ مزدلفہ میں قیام کا حکم اور کم از کم واجب مقدار",
+        "ar": "١٠. حكم المبيت بمزدلفة والقدر المجزئ فيه",
+        "hi": "10. मुज़दलिफ़ा में ठहरने का नियम और न्यूनतम अवधि"
+      },
+      "hanafi": {
+        "en": "Staying overnight is Sunnah; being present in Muzdalifah for at least a moment between Fajr (dawn) and sunrise of 10th Dhul-Hijjah is Wajib (excused for women, elderly, sick, or extreme crowds).",
+        "ur": "رات گزارنا سنت ہے؛ 10 ذوالحجہ کی فجر سے طلوعِ آفتاب کے درمیان کچھ دیر وقوف واجب ہے (خواتین، بیمار، ضعیف و شدید رش معذور ہیں)۔",
+        "ar": "المبيت ليلاً سنة، والوقوف بعد الفجر وقبل الشروق واجب ويسقط بالعذر للنساء والضعفة.",
+        "hi": "रात बिताना सुन्नत है; 10 की फ़ज्र और सूर्योदय के बीच रुकना वाजिब है (महिलाओं, वृद्धों व बीमारों को छूट)।"
+      },
+      "maliki": {
+        "en": "Stopping/alighting in Muzdalifah during the night long enough to unload baggage and pray Maghrib/Isha is Wajib; staying until Fajr is Sunnah.",
+        "ur": "رات میں اتنی دیر رکنا جتنی دیر میں سواری اتار کر مغرب و عشاء پڑھی جائے واجب ہے؛ فجر تک قیام سنت ہے۔",
+        "ar": "الواجب النزول بقدر حط الرحال وصلاة المغرب والعشاء، والمبيت إلى الفجر سنة.",
+        "hi": "रात में सामान उतारने और मग़रिब/ईशा पढ़ने भर रुकना वाजिब है; फ़ज्र तक रुकना सुन्नत है।"
+      },
+      "shafii": {
+        "en": "Being present inside Muzdalifah for even a moment during the second half of the night (after midnight) is Wajib; remaining until Fajr is Sunnah.",
+        "ur": "آدھی رات کے بعد ایک لمحہ بھی مزدلفہ میں موجود رہنا واجب ادا کر دیتا ہے؛ فجر تک رہنا سنت ہے۔",
+        "ar": "الواجب التواجد ولو لحظة في النصف الثاني من الليل، والبقاء إلى الفجر سنة.",
+        "hi": "आधी रात के बाद एक क्षण भी मुज़दलिफ़ा में मौजूद रहने से वाजिब पूरा हो जाता है; फ़ज्र तक रहना सुन्नत है।"
+      },
+      "hanbali": {
+        "en": "Staying in Muzdalifah past midnight is Wajib for able-bodied pilgrims; women, elderly, and their attendants are permitted to depart after midnight (Bukhari 1676).",
+        "ur": "قادر افراد کے لیے آدھی رات گزرنے تک قیام واجب ہے؛ خواتین، ضعیف اور ان کے معاونین کو آدھی رات کے بعد نکلنے کی رخصت ہے (بخاری 1676)۔",
+        "ar": "المبيت إلى ما بعد منتصف الليل واجب، ويرخص للضعفة والنساء ومرافقيهم الدفع بعد نصف الليل (البخاري ١٦٧٦).",
+        "hi": "सक्षम लोगों के लिए आधी रात के बाद तक रुकना वाजिब है; महिलाएँ, वृद्ध व सहायक आधी रात के बाद जा सकते हैं (बुख़ारी 1676)।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 2:198 ('Remember Allah at al-Mash'ar al-Haram'), Jabir's Hadith (Muslim 1218) on the Prophet's Fajr stay, and the Prophet's permission for Sawdah and weak family members to leave after midnight (Bukhari 1676, 1681).",
+        "ur": "قرآن 2:198، حدیثِ جابرؓ (مسلم 1218) اور حضرت سودہؓ و کمزور افراد کو آدھی رات کے بعد روانہ کرنے کی احادیث (بخاری 1676، 1681)۔",
+        "ar": "قوله تعالى ﴿فَاذْكُرُوا اللَّهَ عِندَ الْمَشْعَرِ الْحَرَامِ﴾، وحديث جابر، وترخيصه ﷺ للضعفة وسودة بالدفع بليل (البخاري ١٦٧٦).",
+        "hi": "क़ुरआन 2:198, हदीस-ए-जाबिर (मुस्लिम 1218) और कमज़ोर यात्रियों को रात में जाने की अनुमति (बुख़ारी 1676)।"
+      },
+      "causeOfDisagreement": {
+        "en": "How to harmonize the Prophet's own stay until dawn with his concession allowing weak pilgrims to depart after moonset/midnight.",
+        "ur": "نبی ﷺ کے فجر تک قیام اور ضعیف افراد کو رات میں اجازت دینے والی روایات کے درمیان تطبیق۔",
+        "ar": "كيفية الجمع بين مبيت النبي ﷺ للفجر وإذنه للضعفة بالدفع بعد مغيب القمر أو منتصف الليل.",
+        "hi": "पैगंबर ﷺ के फ़ज्र तक रुकने और कमज़ोरों को आधी रात बाद जाने की छूट के बीच समन्वय।"
+      },
+      "reference": "Sahih al-Bukhari 1676, 1681; Sahih Muslim 1218, 1293; Al-Mughni; Al-Majmu'; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Able-bodied pilgrims should stay until Fajr and make Dua before sunrise (satisfies all 4 schools). Weak, elderly, or women with caretakers may safely depart after midnight per official camp guidance.",
+        "ur": "تندرست افراد فجر تک قیام کر کے دعا کریں (چاروں مسالک کے مطابق کامل)۔ ضعیف، بزرگ اور خواتین آدھی رات کے بعد کیمپ ہدایت کے مطابق جا سکتے ہیں۔",
+        "ar": "الأفضل للقادرين المبيت للفجر والذكر قبل الشروق، بينما يُرخص للضعفة والنساء بالدفع بعد منتصف الليل.",
+        "hi": "स्वस्थ यात्री फ़ज्र तक रुककर दुआ करें (चारों मज़हबों में पूर्ण); वृद्ध व महिलाएँ आधी रात बाद सुरक्षित जा सकती हैं।"
+      },
+      "consultScholarNote": {
+        "en": "If buses are delayed outside Muzdalifah due to traffic beyond your control, consult a scholar regarding excuse rules.",
+        "ur": "اگر ٹریفک کے شدید دباؤ سے بس مزدلفہ نہ پہنچ سکے تو عذر کے حکم کے لیے مفتی سے مشورہ کریں۔",
+        "ar": "إن حُبست الحافلات خارج مزدلفة بغير اختيار الحاج فليستفتِ أهل العلم في حكم المعذور.",
+        "hi": "यदि ट्रैफ़िक बाधा से बस मुज़दलिफ़ा न पहुँच सके, तो विवशता के नियम हेतु विद्वान से पूछें।"
+      }
+    },
+    {
+      "id": "fiqh_11_day10_order",
+      "category": { "en": "10 Dhul-Hijjah & Tahallul", "ur": "10 ذوالحجہ اور تحلل", "ar": "يوم النحر والتحلل", "hi": "10 ज़िल-हिज्जा व तहल्लुल" },
+      "issue": {
+        "en": "11. Order (Tartib) Among Day 10 Rituals: Rami, Hady, Halq/Taqsir, and Tawaf al-Ifadah",
+        "ur": "11۔ 10 ذوالحجہ کے اعمال (رمی، قربانی، حلق، طوافِ افاضہ) میں ترتیب کا حکم",
+        "ar": "١١. حكم الترتيب بين أعمال يوم النحر الأربعة",
+        "hi": "11. 10 ज़िल-हिज्जा के चार कार्यों (रमी, हदी, हल्क़, तवाफ़) का क्रम"
+      },
+      "hanafi": {
+        "en": "Maintaining the sequence Rami → Hady (for Tamattu'/Qiran) → Halq/Taqsir is Wajib (per Imam Abu Hanifah); violating this sequence requires Dam. Performing Tawaf al-Ifadah out of order with them is permissible without Dam.",
+        "ur": "امام ابوحنیفہؒ کے نزدیک رمی ← قربانی (تمتع/قران) ← حلق کی ترتیب واجب ہے؛ خلاف ورزی پر دم لازم ہے۔ (صاحبین کے نزدیک ترتیب سنت ہے)۔",
+        "ar": "يجب الترتيب بين الرمي ثم الذبح (للمتمتع والقارن) ثم الحلق عند أبي حنيفة ويلزم الدم بمخالفته (وخالف الصاحبان فرأياه سنة).",
+        "hi": "इमाम अबू हनीफ़ा के अनुसार रमी → हदी (तमत्तु/क़िरान) → हल्क़ का क्रम वाजिब है (भंग करने पर दम); तवाफ़ आगे-पीछे हो सकता है।"
+      },
+      "maliki": {
+        "en": "Rami must precede Halq and Tawaf al-Ifadah; shaving before Rami requires Dam, while doing Tawaf before Rami is valid with mild dislike.",
+        "ur": "رمی کو حلق سے پہلے کرنا واجب ہے، ورنہ دم لازم ہوگا؛ طواف کو رمی سے پہلے کرنے پر کراہت کے ساتھ جواز ہے۔",
+        "ar": "يجب تقديم الرمي على الحلق وإلا لزمه دم، ويجوز تقديم الطواف على الرمي مع الكراهة.",
+        "hi": "रमी को हल्क़ से पहले करना आवश्यक है अन्यथा दम; तवाफ़ को आगे करने में लचीलापन है।"
+      },
+      "shafii": {
+        "en": "Sequence (Rami → Hady → Halq → Tawaf) is Sunnah, NOT obligatory; performing them in any order incurs zero penalty (Bukhari 83).",
+        "ur": "ترتیب سنت ہے، واجب نہیں؛ کسی بھی ترتیب سے ادا کرنے پر کوئی دم یا حرج نہیں (بخاری 83)۔",
+        "ar": "الترتيب سنة وليس بواجب؛ فلا دم في تقديم بعضها على بعض مطلقاً (البخاري ٨٣).",
+        "hi": "क्रम सुन्नत है, अनिवार्य नहीं; किसी भी क्रम में करने पर कोई दम नहीं (बुख़ारी 83)।"
+      },
+      "hanbali": {
+        "en": "Sequence is Sunnah; based on the Prophet's answer 'Do it, there is no harm' (Bukhari 83; Muslim 1306), reordering carries no Dam.",
+        "ur": "ترتیب سنت ہے؛ حدیث «افعل ولا حرج» (بخاری 83، مسلم 1306) کے تحت آگے پیچھے کرنے پر کوئی دم نہیں۔",
+        "ar": "الترتيب سنة، ولا حرج ولا فدية في التقديم والتأخير لقوله ﷺ «افعل ولا حرج» (البخاري ٨٣).",
+        "hi": "क्रम सुन्नत है; 'अफ़अल व ला हरज' (बुख़ारी 83) के अनुसार आगे-पीछे होने पर कोई दंड नहीं।"
+      },
+      "evidenceSummary": {
+        "en": "Sahih al-Bukhari 83 & Muslim 1306 record pilgrims asking about shaving before slaughtering or slaughtering before stoning, and the Prophet ﷺ answering every one: 'Do it, no harm.' Imam Abu Hanifah interpreted 'no harm' as lifting sin (Ithm) while keeping Dam for intentional breach of sequence.",
+        "ur": "بخاری 83 و مسلم 1306 میں نبی ﷺ نے ہر سوال پر «افعل ولا حرج» فرمایا؛ امام ابوحنیفہؒ نے «لا حرج» کو گناہ کی نفی پر محمول کیا جبکہ جمہور نے دم اور گناہ دونوں کی نفی مراد لی۔",
+        "ar": "استدل الجمهور بظاهر حديث «افعل ولا حرج» في البخاري (٨٣) على نفي الإثم والفدية معاً، وحمله أبو حنيفة على نفي الإثم دون الدم في الترتيب بين الرمي والذبح والحلق.",
+        "hi": "बुख़ारी 83 व मुस्लिम 1306 में पैगंबर ﷺ ने हर प्रश्न पर 'करो, कोई हर्ज नहीं' कहा; अधिकांश ने इसे पाप व दम दोनों की माफ़ी माना जबकि इमाम अबू हनीफ़ा ने क्रम को वाजिब रखा।"
+      },
+      "causeOfDisagreement": {
+        "en": "Scope of 'la haraj' (no harm) in Bukhari 83: does it negate both sin and expiation (Dam), or sin alone?",
+        "ur": "حدیث «لا حرج» سے گناہ اور دم دونوں کی نفی مراد ہے یا صرف گناہ کی۔",
+        "ar": "هل نفي الحرج في حديث يوم النحر يشمل نفي الإثم والفدية معاً أم الإثم فقط.",
+        "hi": "हदीस 'ला हरज' में पाप और दम दोनों का निषेध है या केवल पाप का।"
+      },
+      "reference": "Sahih al-Bukhari 83, 1736; Sahih Muslim 1306; Bidayat al-Mujtahid; Al-Hidayah; Al-Mughni",
+      "practicalConsequence": {
+        "en": "Follow the Sunnah order (1. Rami → 2. Confirm Adahi Hady → 3. Halq/Taqsir → 4. Tawaf al-Ifadah) to honor all four schools—especially if you follow Hanafi Fiqh.",
+        "ur": "مسنون ترتیب (رمی ← قربانی کی تصدیق ← حلق/قصر ← طوافِ افاضہ) کی پابندی کریں تاکہ چاروں مسالک میں مکمل اطمینان رہے۔",
+        "ar": "الالتزام بالترتيب المسنون (الرمي ثم النحر ثم الحلق ثم الطواف) يُخرج الحاج من الخلاف بالكامل.",
+        "hi": "सुन्नत क्रम (रमी → हदी पुष्टि → हल्क़/क़स्र → तवाफ़-ए-इफ़ादा) का पालन करने से चारों मज़हबों में पूर्ण संतुष्टि मिलती है।"
+      },
+      "consultScholarNote": {
+        "en": "When using official Adahi sacrifice vouchers, wait for SMS/official confirmation before shaving if following Hanafi order.",
+        "ur": "اضاحی واؤچر کی صورت میں حنفی ترتیب کے لیے قربانی مکمل ہونے کی سرکاری تصدیق/میسج کے بعد حلق کروائیں۔",
+        "ar": "في حال التوكيل عبر مشروع أضاحي يُنتظر إشعار تمام الذبح قبل الحلق مراعاةً للترتيب.",
+        "hi": "अदाही वाउचर के मामले में हनफ़ी क्रम के लिए क़ुर्बानी पूर्ण होने के संदेश के बाद हल्क़ कराएँ।"
+      }
+    },
+    {
+      "id": "fiqh_12_mina_nights_tashreeq",
+      "category": { "en": "Mina & Ayyam al-Tashreeq", "ur": "منیٰ اور ایامِ تشریق", "ar": "المبيت بمنى والتشريق", "hi": "मिना व अय्याम-ए-तशरीक़" },
+      "issue": {
+        "en": "12. Overnight Stay in Mina (Mabit) on Nights of 11 & 12 (and 13) Dhul-Hijjah",
+        "ur": "12۔ 11، 12 (اور 13) ذوالحجہ کی راتیں منیٰ میں گزارنے کا حکم",
+        "ar": "١٢. حكم المبيت بمنى ليالي التشريق (١١ و١٢ و١٣)",
+        "hi": "12. 11, 12 (व 13) ज़िल-हिज्जा की रातें मिना में बिताने का नियम"
+      },
+      "hanafi": {
+        "en": "Sunnah Mu'akkadah (strongly emphasized Sunnah); omitting it without excuse is disliked (Makruh), yet does NOT require a Dam sacrifice.",
+        "ur": "سنتِ مؤکدہ ہے؛ بلا عذر ترک کرنا مکروہ ہے مگر اس سے دم واجب نہیں ہوتا۔",
+        "ar": "سنة مؤكدة عند الحنفية، ويكره تركه بلا عذر لكن لا يجب فيه دم.",
+        "hi": "सुन्नत-ए-मुअक्कदा है; बिना कारण छोड़ना मकरूह है, पर कोई दम अनिवार्य नहीं।"
+      },
+      "maliki": {
+        "en": "Wajib (spending most of each night in Mina); omitting it without valid excuse requires Dam.",
+        "ur": "رات کا اکثر حصہ منیٰ میں گزارنا واجب ہے؛ بلا عذر چھوڑنے پر دم لازم ہے۔",
+        "ar": "واجب (معظم الليل)، وتركه بغير عذر يوجب الدم.",
+        "hi": "रात का अधिकांश भाग मिना में बिताना वाजिब है; बिना कारण छोड़ने पर दम।"
+      },
+      "shafii": {
+        "en": "Wajib (spending more than half of each night in Mina); omitting one night incurs a Mudd of food (or 1/3 Dam) and omitting all nights incurs a full Dam.",
+        "ur": "آدھی رات سے زیادہ منیٰ میں رہنا واجب ہے؛ ایک رات چھوٹنے پر ایک مد غلہ اور تمام راتیں چھوٹنے پر دم واجب ہے۔",
+        "ar": "واجب (معظم الليل)، وفي ترك ليلة مد طعام، وفي ترك الليالي كلها دم.",
+        "hi": "आधी रात से अधिक मिना में रहना वाजिब है; एक रात छूटने पर एक मुद्द अनाज और सभी छूटने पर दम।"
+      },
+      "hanbali": {
+        "en": "Wajib (more than half the night) unless genuinely excused (medical staff, water/food servers, sick, or unable to find any space inside Mina boundaries per Bukhari 1634).",
+        "ur": "نصف رات سے زیادہ منیٰ میں قیام واجب ہے؛ سوائے عذر والوں (مثلاً بیمار، خدامِ حجاج یا منیٰ میں جگہ نہ ملنے) کے (بخاری 1634)۔",
+        "ar": "واجب (أكثر من نصف الليل) ويسقط عن أصحاب الأعذار كالسقاة والرعاة والمرضى ومن لم يجد مكاناً في منى (البخاري ١٦٣٤).",
+        "hi": "आधी रात से अधिक मिना में ठहरना वाजिब है; बीमारों, सेवाकर्मियों या स्थान न मिलने वालों को छूट (बुख़ारी 1634)।"
+      },
+      "evidenceSummary": {
+        "en": "Majority cite the Prophet's specific exemption granted to al-Abbas (water-providers) and shepherds (Bukhari 1634, 1745)—arguing an exemption proves an underlying obligation; Hanafis view the stay as a supportive facilitation for Rami rather than an independent Wajib.",
+        "ur": "جمہور حضرت عباسؓ (سقایت) اور چرواہوں کو دی گئی رخصت (بخاری 1634) سے وجوب پر استدلال کرتے ہیں؛ احناف اسے رمی کی سہولت کے لیے سنتِ مؤکدہ مانتے ہیں۔",
+        "ar": "استدل الجمهور بترخيص النبي ﷺ للعباس والرعاة (البخاري ١٦٣٤) مما يدل على أصل الوجوب، ورآه الحنفية مرفقاً مسنوناً للرمي.",
+        "hi": "अधिकांश विद्वान हज़रत अब्बास (रज़ि.) व चरवाहों को दी गई छूट (बुख़ारी 1634) से अनिवार्यता सिद्ध करते हैं; हनफ़ी इसे सुन्नत-ए-मुअक्कदा मानते हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the Prophetic concession to water-carriers/shepherds indicates a binding Wajib or a strongly emphasized Sunnah.",
+        "ur": "سقایت اور چرواہوں کی رخصت سے وجوب ثابت ہوتا ہے یا محض سنتِ مؤکدہ کا استحباب۔",
+        "ar": "هل الرخصة لأصحاب الأعذار تدل على الوجوب أم على تأكد السنية.",
+        "hi": "क्या सेवाकर्मियों को दी गई छूट मूल नियम की अनिवार्यता दर्शाती है या केवल प्रबल सुन्नत।"
+      },
+      "reference": "Sahih al-Bukhari 1634, 1745; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'; Bada'i al-Sana'i",
+      "practicalConsequence": {
+        "en": "Always stay in your assigned Mina camp during Tashreeq nights whenever possible. If an official camp is placed in the Muzdalifah expansion due to crowd capacity, scholars explain that pilgrims who cannot find space in Mina are excused.",
+        "ur": "جب بھی ممکن ہو ایامِ تشریق کی راتیں منیٰ کے مقررہ کیمپ میں گزاریں؛ اگر سرکاری کیمپ جگہ کی تنگی سے باہر ملے تو معذورین کے حکم پر علماء سے رہنمائی لیں۔",
+        "ar": "احرص على المبيت في مخيمك بمنى؛ وإذا تعذر وجود مكان داخل حدود منى بسبب الزحام الشديد فقد أفتى العلماء بسقوط الحرج لعدم الاستطاعة.",
+        "hi": "संभव हो तो तशरीक़ की रातें मिना के शिविर में ही बिताएँ; यदि जगह न मिलने से आधिकारिक शिविर बाहर हो, तो असमर्थता की छूट लागू होती है।"
+      },
+      "consultScholarNote": {
+        "en": "Consult your group scholar if your official camp borders Mina/Muzdalifah.",
+        "ur": "اگر آپ کا سرکاری کیمپ منیٰ کی سرحد پر ہو تو اپنے گروپ کے عالم سے تصدیق کریں۔",
+        "ar": "استشر مرشد حملتك الديني إذا كان مخيمك على أطراف حدود منى.",
+        "hi": "यदि आपका आधिकारिक शिविर मिना की सीमा पर है, तो अपने समूह के विद्वान से पुष्टि करें।"
+      }
+    },
+    {
+      "id": "fiqh_13_rami_timing_days11_13",
+      "category": { "en": "Rami (Stoning Jamarat)", "ur": "رمیِ جمرات", "ar": "رمي الجمرات", "hi": "रमी (कंकड़ियाँ मारना)" },
+      "issue": {
+        "en": "13. Rami Timing on Days 11, 12 & 13 Dhul-Hijjah (Before vs. After Zawal)",
+        "ur": "13۔ 11، 12 اور 13 ذوالحجہ کو رمی کا وقت (زوال سے پہلے بمقابلہ زوال کے بعد)",
+        "ar": "١٣. وقت رمي الجمرات أيام التشريق (قبل الزوال أم بعده)",
+        "hi": "13. 11, 12 और 13 ज़िल-हिज्जा को रमी का समय (ज़वाल से पहले या बाद)"
+      },
+      "hanafi": {
+        "en": "On Days 11 & 12, Rami MUST be after Zawal (midday) until Fajr of the next day. On Day 12 (minority view) / Day 13, Imam Abu Hanifah permitted Rami after Fajr on Day 13 only (though after Zawal is preferred).",
+        "ur": "11 اور 12 ذوالحجہ کو زوال کے بعد ہی رمی جائز ہے؛ امام ابوحنیفہؒ کے نزدیک صرف 13 ذوالحجہ کو فجر کے بعد (زوال سے پہلے) رخصت ہے، البتہ زوال کے بعد افضل ہے۔",
+        "ar": "لا يجوز الرمي قبل الزوال يومي ١١ و١٢؛ ورخص أبو حنيفة في يوم ١٣ فقط بعد الفجر مع أفضلية ما بعد الزوال.",
+        "hi": "11 और 12 को ज़वाल के बाद ही रमी मान्य है; इमाम अबू हनीफ़ा ने केवल 13 को फ़ज्र के बाद की अनुमति दी (ज़वाल के बाद श्रेष्ठ है)।"
+      },
+      "maliki": {
+        "en": "Strictly after Zawal on all three Days of Tashreeq (11, 12, and 13); stoning before Zawal is invalid and must be repeated.",
+        "ur": "تینوں ایامِ تشریق (11، 12، 13) میں زوال کے بعد ہی رمی درست ہے؛ پہلے کی گئی رمی باطل اور دہرانا لازم ہے۔",
+        "ar": "لا يصح الرمي في أيام التشريق الثلاثة إلا بعد زوال الشمس، ومن رمى قبله أعاد.",
+        "hi": "तीनों दिनों (11, 12, 13) में ज़वाल के बाद ही रमी मान्य है; पहले करने पर दोहराना अनिवार्य है।"
+      },
+      "shafii": {
+        "en": "After Zawal on Days 11, 12, and 13; the window extends through the following night (and even allows combining delayed days before Day 13 sunset).",
+        "ur": "تینوں دن زوال کے بعد رمی درست ہے، اور اس کا وقت رات تک (نیز 13 کے غروب تک تدارک کی گنجائش کے ساتھ) برقرار رہتا ہے۔",
+        "ar": "يدخل وقت الرمي بعد الزوال في الأيام الثلاثة ويمتد ليلاً، ويجوز تدارك ما فات قبل غروب اليوم الثالث عشر.",
+        "hi": "तीनों दिनों में ज़वाल के बाद समय शुरू होता है और रात तक रहता है।"
+      },
+      "hanbali": {
+        "en": "Strictly after Zawal on Days 11, 12, and 13 (Bukhari 1746); if delayed past sunset, one stones at night or the next day after Zawal in order.",
+        "ur": "تینوں ایامِ تشریق میں زوال کے بعد ہی وقت شروع ہوتا ہے (بخاری 1746)؛ غروب کے بعد رات میں بھی جائز ہے۔",
+        "ar": "لا يصح الرمي قبل الزوال أيام التشريق (البخاري ١٧٤٦)، ويجوز الرمي ليلاً عند الحاجة أو الزحام.",
+        "hi": "तीनों दिनों में ज़वाल के बाद ही रमी वैध है (बुख़ारी 1746); भीड़ में रात को भी रमी की जा सकती है।"
+      },
+      "evidenceSummary": {
+        "en": "Ibn Umar RA said: 'We used to wait carefully, and when the sun passed its zenith (Zawal) we stoned the Jamarat' (Sahih al-Bukhari 1746); Jabir RA reported the same (Sahih Muslim 1299).",
+        "ur": "حضرت ابنِ عمرؓ نے فرمایا: ہم انتظار کرتے رہتے اور جب سورج ڈھل جاتا (زوال) تب رمی کرتے (بخاری 1746)۔",
+        "ar": "عن ابن عمر رضي الله عنهما: «كنا نتحين فإذا زالت الشمس رمينا» (البخاري ١٧٤٦)، ومثله حديث جابر (مسلم ١٢٩٩).",
+        "hi": "इब्न उमर (रज़ि.) ने कहा: हम प्रतीक्षा करते थे और जब सूर्य ढल जाता (ज़वाल) तब रमी करते थे (बुख़ारी 1746)।"
+      },
+      "causeOfDisagreement": {
+        "en": "All four agree Days 11 & 12 require post-Zawal stoning; Abu Hanifah made an exception on Day 13 alone based on an analogy to Day 10 and easing departure.",
+        "ur": "11 اور 12 کو زوال کے بعد پر چاروں کا اتفاق ہے؛ 13 کے دن امام ابوحنیفہؒ نے روانگی کی آسانی کے لیے فجر کے بعد رخصت دی۔",
+        "ar": "اتفق الأربعة على اشتراط الزوال يومي ١١ و١٢، واستثنى أبو حنيفة يوم ١٣ للتيسير في النفر.",
+        "hi": "11 व 12 को ज़वाल के बाद रमी पर चारों सहमत हैं; 13 के दिन इमाम अबू हनीफ़ा ने प्रस्थान की सुविधा हेतु छूट दी।"
+      },
+      "reference": "Sahih al-Bukhari 1746; Sahih Muslim 1299; Al-Mughni; Al-Majmu'; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Always stone after Zawal (afternoon/evening/night—avoiding peak midday heat & crowding) to comply with all four schools and Saudi crowd-safety schedules.",
+        "ur": "ہمیشہ زوال کے بعد (سہ پہر، شام یا رات کے پرسکون اوقات میں) رمی کریں تاکہ چاروں مسالک اور حفاظتی شیڈول دونوں کی پابندی ہو۔",
+        "ar": "ارمِ دائماً بعد الزوال (في العصر أو المساء بعيداً عن ذروة الزحام والحر) موافقةً للمذاهب الأربعة وجداول التفويج.",
+        "hi": "सदैव ज़वाल के बाद (दोपहर बाद या शाम/रात के शांत समय में) रमी करें—यह चारों मज़हबों और सुरक्षा नियमों के अनुरूप है।"
+      },
+      "consultScholarNote": {
+        "en": "Follow your official Jamarat grouping timetable while ensuring your slot is after Zawal.",
+        "ur": "اپنے گروپ کے سرکاری تفویج شیڈول کی پابندی کریں اور یقینی بنائیں کہ رمی زوال کے بعد ہو۔",
+        "ar": "التزم بجدول تفويج حملتك للجمرات مع التأكد من وقوع الرمي بعد الزوال.",
+        "hi": "अपने समूह की आधिकारिक जमरह समय-सारणी का पालन करें और सुनिश्चित करें कि रमी ज़वाल के बाद हो।"
+      }
+    },
+    {
+      "id": "fiqh_14_hady_rules",
+      "category": { "en": "Hady (Sacrifice)", "ur": "ہدی (قربانی)", "ar": "الهدي", "hi": "हदी (क़ुर्बानी)" },
+      "issue": {
+        "en": "14. Hady Sacrifice: Who Must Offer It, Timing & Fasting Substitute (3 + 7 Days)",
+        "ur": "14۔ ہدی (قربانی): کن پر واجب، وقت اور استطاعت نہ ہونے پر 3 + 7 روزے",
+        "ar": "١٤. هدي التمتع والقران: وجوبه ووقته وبدل الصيام (ثلاثة في الحج وسبعة عند الرجوع)",
+        "hi": "14. हदी (क़ुर्बानी): किस पर वाजिब, समय और असमर्थता में 3 + 7 रोज़े"
+      },
+      "hanafi": {
+        "en": "Wajib for Tamattu' and Qiran (not Ifrad) for non-Makkah residents (Afaqi). Slaughtering window is 10–12 Dhul-Hijjah (until sunset of 12th) inside Haram boundaries. Maintaining sequence (Rami -> Hady -> Halq) on 10th is Wajib; breaking order incurs Dam. Fasting 3 days must occur after Hajj Ihram and before 10th (up to Arafat day), and 7 days after returning home.",
+        "ur": "آفاقی متمتع اور قارن پر ہدی واجب ہے (مفرد پر نہیں)۔ ذبح کا وقت 10 تا 12 ذوالحجہ غروب سے پہلے حدودِ حرم میں ہے۔ 10 کو ترتیب (رمی، پھر ذبح، پھر حلق) واجب ہے۔ استطاعت نہ ہو تو 3 روزے احرامِ حج کے بعد یومِ عرفہ تک اور 7 گھر لوٹ کر رکھے۔",
+        "ar": "واجب على الآفاقي المتمتع والقارن، ووقت الذبح أيام النحر (١٠–١٢) داخل الحرم، والترتيب يوم النحر بين الرمي والنحر والحلق واجب؛ ومن لم يجد صام ٣ أيام قبل النحر و٧ إذا رجع.",
+        "hi": "बाहरी तमत्तु व क़िरान हाजी पर हदी वाजिब है (इफ़राद पर नहीं)। ज़बह 10–12 ज़िल-हिज्जा को हरम की सीमा में होता है। 10 को क्रम (रमी -> क़ुर्बानी -> हल्क़) वाजिब है। असमर्थता पर 3 रोज़े 10 से पहले और 7 घर लौटकर रखें।"
+      },
+      "maliki": {
+        "en": "Wajib for Tamattu' and Qiran (excluding residents of Makkah/al-Masjid al-Haram). Slaughtering days are 10–12 Dhul-Hijjah (daytime). Fasting 3 days can be done during Hajj including Days of Tashriq if missed before Arafat, and 7 days after returning.",
+        "ur": "متمتع اور قارن (غیر مکی) پر واجب ہے۔ قربانی 10 تا 12 ذوالحجہ دن کے اوقات میں ہے۔ عجز کی صورت میں 3 روزے حج میں (ایامِ تشریق میں بھی اگر رہ جائیں) اور 7 واپسی پر۔",
+        "ar": "واجب على المتمتع والقارن غير حاضري المسجد الحرام، ووقت الذبح نهاراً من ١٠ إلى ١٢، ويجوز صيام الأيام الثلاثة في أيام التشريق لمن لم يصمها قبل النحر.",
+        "hi": "तमत्तु व क़िरान पर वाजिब है। ज़बह 10–12 के दिन के समय होता है। असमर्थता में 3 रोज़े हज के दौरान (छूटने पर तशरीक़ के दिनों में भी) और 7 वापसी पर रखे जा सकते हैं।"
+      },
+      "shafii": {
+        "en": "Wajib for Tamattu' and Qiran (non-residents of al-Masjid al-Haram). Slaughtering runs from 10th until sunset of 13 Dhul-Hijjah (all 4 days). Order on 10th is Sunnah (not Wajib). Fasting 3 days must be done before 10th (not allowed on Days of Tashriq in the relied-upon view), and 7 upon returning home.",
+        "ur": "متمتع و قارن پر واجب ہے؛ ذبح کا وقت 10 سے 13 ذوالحجہ غروبِ آفتاب تک ہے۔ 10 کی ترتیب سنت ہے۔ 3 روزے یومِ نحر سے پہلے رکھے جائیں (ایامِ تشریق میں معتمد قول میں جائز نہیں) اور 7 وطن لوٹ کر۔",
+        "ar": "واجب على المتمتع والقارن، ويمتد وقت الذبح إلى غروب شمس اليوم الثالث عشر، والترتيب يوم النحر سنة، ويُصام الثلاثة قبل يوم النحر والسبعة عند الرجوع للأهل.",
+        "hi": "तमत्तु व क़िरान पर वाजिब; ज़बह 10 से 13 ज़िल-हिज्जा सूर्यास्त तक हो सकता है। 10 का क्रम सुन्नत है। 3 रोज़े 10 से पहले और 7 घर लौटने पर।"
+      },
+      "hanbali": {
+        "en": "Wajib for Tamattu' and Qiran (excluding those within travel distance of Makkah). Slaughtering runs 10–12 Dhul-Hijjah (daytime preferred; night permitted with dislike). Order on 10th is Sunnah (Bukhari 83). Fasting 3 days may be done before Arafat OR during Days of Tashriq (11–13) per Bukhari 1997, and 7 upon return.",
+        "ur": "متمتع و قارن پر واجب ہے؛ ذبح 10 تا 12 ذوالحجہ ہے۔ 10 کی ترتیب سنت ہے (بخاری 83)۔ عجز پر 3 روزے یومِ عرفہ سے پہلے یا ایامِ تشریق میں (بخاری 1997) اور 7 واپسی پر۔",
+        "ar": "واجب على المتمتع والقارن، ووقت الذبح ١٠–١٢، والترتيب يوم النحر سنة (البخاري ٨٣)، ويجوز صيام الثلاثة أيام التشريق لمن لم يجد الهدي (البخاري ١٩٩٧).",
+        "hi": "तमत्तु व क़िरान पर वाजिब; ज़बह 10–12 तक है। 10 का क्रम सुन्नत है (बुख़ारी 83)। असमर्थता पर 3 रोज़े अरफ़ात से पहले या तशरीक़ के दिनों में (बुख़ारी 1997) और 7 घर लौटने पर।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 2:196 establishes Hady for Tamattu' and the 3 + 7 days fasting substitute; Sahih al-Bukhari 83 records the Prophet ﷺ answering 'Do it, there is no harm' when rituals of 10th were performed out of order; Bukhari 1997 cites Aishah & Ibn Umar permitting Tashriq fasting specifically for one who cannot afford Hady.",
+        "ur": "قرآن 2:196 میں ہدی اور 3+7 روزوں کا حکم ہے؛ بخاری 83 میں 10 ذوالحجہ کی ترتیب میں تقدیم و تاخیر پر «افعل ولا حرج» اور بخاری 1997 میں عاجز کے لیے ایامِ تشریق کے روزوں کی رخصت وارد ہے۔",
+        "ar": "قوله تعالى ﴿فَمَن تَمَتَّعَ بِالْعُمْرَةِ إِلَى الْحَجِّ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ﴾ (البقرة ١٩٦)، وحديث «افعل ولا حرج» (البخاري ٨٣)، وأثر عائشة وابن عمر في صوم أيام التشريق لمن لم يجد الهدي (البخاري ١٩٩٧).",
+        "hi": "क़ुरआन 2:196 में हदी व 3+7 रोज़ों का आदेश है; बुख़ारी 83 में 10 के क्रम में आगे-पीछे होने पर कोई हर्ज न होने और बुख़ारी 1997 में असमर्थ व्यक्ति हेतु तशरीक़ में रोज़ों का उल्लेख है।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether 'Do it, no harm' removes both sin and Dam (majority) or removes sin while keeping Dam for breaking order (Hanafi), and whether Days of Tashriq end on 12th or 13th for sacrifice.",
+        "ur": "حدیث «افعل ولا حرج» سے صرف گناہ معاف ہوتا ہے یا دم بھی (جمہور بمقابلہ احناف)، نیز قربانی کا آخری دن 12 ہے یا 13۔",
+        "ar": "هل رفع الحرج في حديث يوم النحر يشمل الفدية أم الإثم فقط، وهل يمتد وقت النحر إلى الثالث عشر.",
+        "hi": "क्या 'कोई हर्ज नहीं' से पाप व दम दोनों माफ़ हैं या केवल पाप, और क़ुर्बानी का अंतिम दिन 12 है या 13।"
+      },
+      "reference": "Quran 2:196; Sahih al-Bukhari 83, 1997; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Use the official Adahi (Islamic Development Bank) voucher system or verified Haram sacrifice, and aim to follow the Prophetic order (Rami -> Hady -> Halq -> Tawaf al-Ifadah) on 10–12 Dhul-Hijjah to satisfy all 4 schools.",
+        "ur": "مستند سرکاری نظام (جیسے اضاحی/اسلامک ڈیولپمنٹ بینک) کے ذریعے 10 تا 12 ذوالحجہ حدودِ حرم میں ہدی کروائیں اور مسنون ترتیب (رمی، ذبح، حلق، طوافِ زیارت) کا اہتمام کریں۔",
+        "ar": "يُستحسن توكيل الجهات الرسمية الموثوقة (مثل مشروع أضاحي) ومراعاة الترتيب النبوي (الرمي ثم النحر ثم الحلق) خلال ١٠–١٢ ذي الحجة خروجاً من الخلاف.",
+        "hi": "आधिकारिक विश्वसनीय प्रणाली (जैसे अदाही) से 10–12 ज़िल-हिज्जा को हरम में हदी कराएँ और नबवी क्रम (रमी -> क़ुर्बानी -> हल्क़ -> तवाफ़) का पालन करें।"
+      },
+      "consultScholarNote": {
+        "en": "When using official Hady vouchers, confirm the scheduled slaughtering time before shaving if you follow the Hanafi school.",
+        "ur": "حنفی مسلک کے مطابق سرکاری کوپن کی قربانی کا وقت متعین ہونے کے بعد ہی حلق/قصر کروائیں۔",
+        "ar": "على المذهب الحنفي يتأكد الحاج من تمام الذبح (وفق إشعار الوكيل/أضاحي) قبل الحلق.",
+        "hi": "हनफ़ी मज़हब के अनुसार आधिकारिक वाउचर द्वारा ज़बह पूरा होने की पुष्टि के बाद ही हल्क़/क़स्र कराएँ।"
+      }
+    },
+    {
+      "id": "fiqh_15_halq_taqsir",
+      "category": { "en": "Halq & Taqsir", "ur": "حلق اور قصر", "ar": "الحلق والتقصير", "hi": "हल्क़ और क़स्र" },
+      "issue": {
+        "en": "15. Shaving (Halq) vs. Trimming (Taqsir): Status (Rukn vs. Wajib) & Minimum Hair Required",
+        "ur": "15۔ حلق و قصر: رکن یا واجب؟ اور کم از کم کتنے بال کٹوانا ضروری ہے؟",
+        "ar": "١٥. الحلق والتقصير: هل هو ركن أم واجب؟ وما القدر المجزئ من الشعر؟",
+        "hi": "15. हल्क़ (मुंडन) बनाम क़स्र (बाल काटना): रुकन या वाजिब और न्यूनतम बाल"
+      },
+      "hanafi": {
+        "en": "Wajib (not a Rukn); omitting it incurs Dam. Minimum hair to shave or trim is one-fourth (1/4) of the head, trimming at least a fingertip length (approx. 1.5–2 cm). Full shaving (Halq) is superior for men; women trim a fingertip's length from the ends of their hair.",
+        "ur": "واجب ہے (رکن نہیں)؛ چھوڑنے پر دم۔ کم از کم چوتھائی سر کے بال ایک پورے (تقریباً ایک انچ) کے برابر کٹوانا واجب ہے۔ مردوں کے لیے پورا حلق افضل، خواتین چوٹی کے سرے سے ایک پورے کے برابر کاٹیں۔",
+        "ar": "واجب يجبر بدم؛ والقدر المجزئ حلق أو تقصير ربع الرأس بقدر أنملة؛ والحلق أفضل للرجال، والمرأة تقصر قدر أنملة من أطراف شعرها.",
+        "hi": "वाजिब है (रुकन नहीं); न्यूनतम एक-चौथाई सिर के बाल एक पोर के बराबर काटना ज़रूरी है। पुरुषों के लिए पूरा हल्क़ श्रेष्ठ, महिलाएँ चोटी के सिरे से एक पोर काटें।"
+      },
+      "maliki": {
+        "en": "Wajib (not a Rukn). Men must shave or trim the ENTIRE head evenly (not just a small patch); women gather their hair and trim a fingertip's length from the ends.",
+        "ur": "واجب ہے؛ مردوں کے لیے پورے سر کا حلق یا پورے سر سے یکساں قصر لازم ہے، خواتین بالوں کے سروں سے ایک پورے کے برابر کاٹیں۔",
+        "ar": "واجب، ويجب على الرجل استيعاب جميع الرأس بالحلق أو التقصير، وتقصر المرأة قدر أنملة.",
+        "hi": "वाजिब है; पुरुषों को पूरे सिर का मुंडन या पूरे सिर से समान रूप से बाल कटवाने चाहिए, महिलाएँ एक पोर काटें।"
+      },
+      "shafii": {
+        "en": "Rukn (essential pillar of both Hajj and Umrah). Minimum legally valid amount is removing at least 3 hairs from the head, though shaving the whole head for men (and trimming all ends for women) is strongly Sunnah.",
+        "ur": "حج و عمرہ کا رکن ہے۔ کم از کم 3 بال کاٹنے سے رکن ادا ہو جاتا ہے، البتہ مردوں کے لیے پورے سر کا حلق اور خواتین کے لیے سروں سے ایک پورا کاٹنا سنت ہے۔",
+        "ar": "ركن لا يتم النسك بدونه، وأقله إزالة ثلاث شعرات من الرأس، والأكمل للرجل حلق الجميع وللمرأة تقصير قدر أنملة.",
+        "hi": "हज व उमराह का अनिवार्य रुकन है। न्यूनतम 3 बाल काटना वैध है, किंतु पुरुषों के लिए पूरा हल्क़ व महिलाओं के लिए सिरे से एक पोर काटना सुन्नत है।"
+      },
+      "hanbali": {
+        "en": "Wajib (not a Rukn; omitting incurs Dam). Men must shave or trim the entire head (evenly across all sides) for Taqsir; women trim a fingertip's length from the ends of their braids/hair.",
+        "ur": "واجب ہے؛ مردوں کے لیے قصر میں پورے سر سے یکساں بال کٹوانا ضروری ہے (صرف چند بال کافی نہیں)، خواتین ایک پورا کاٹیں۔",
+        "ar": "واجب يجبر بدم، ويشترط في تقصير الرجل تعميم الرأس كله، والمرأة تقصر قدر أنملة.",
+        "hi": "वाजिब है; पुरुषों के लिए क़स्र में पूरे सिर से चारों तरफ़ बराबर बाल कटवाना ज़रूरी है, महिलाएँ एक पोर काटें।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 48:27 ('With your heads shaved and hair shortened') and Sahih al-Bukhari 1727 where the Prophet ﷺ prayed three times for those who shave (Muhalliqin) and once for those who trim (Muqassirin); Sunan Abi Dawud 1985 ('Women do not shave; they only trim').",
+        "ur": "قرآن 48:27، بخاری 1727 (نبی ﷺ نے حلق کرانے والوں کے لیے تین بار اور قصر کرانے والوں کے لیے ایک بار دعائے مغفرت فرمائی) اور ابوداؤد 1985 (عورتوں پر حلق نہیں صرف قصر ہے)۔",
+        "ar": "قوله تعالى ﴿مُحَلِّقِينَ رُءُوسَكُمْ وَمُقَصِّرِينَ﴾ (الفتح ٢٧)، وحديث الدعاء للمحلقين ثلاثاً وللمقصرين مرة (البخاري ١٧٢٧)، وحديث «ليس على النساء حلق إنما على النساء التقصير» (أبو داود ١٩٨٥).",
+        "hi": "क़ुरआन 48:27, बुख़ारी 1727 (पैगंबर ﷺ ने मुंडन कराने वालों के लिए तीन बार और क़स्र कराने वालों के लिए एक बार दुआ की) व अबू दाऊद 1985।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the Qur'anic phrase refers to a literal whole-head act (Maliki/Hanbali), a quarter-head standard from wiping in Wudu (Hanafi), or the minimum plural of three hairs (Shafi'i).",
+        "ur": "آیت میں «رؤوسکم» سے پورا سر مراد ہے (مالکی/حنبلی)، چوتھائی سر (حنفی) یا کم از کم جمع یعنی 3 بال (شافعی)۔",
+        "ar": "اختلافهم في دلالة الباء والعموم في حلق الرأس وتقصيره: هل يجب الاستيعاب أم الربع أم أقل الجمع (٣ شعرات).",
+        "hi": "क्या आयत में पूरे सिर का आदेश है (मालिकी/हंबली), एक-चौथाई सिर (हनफ़ी) या न्यूनतम बहुवचन 3 बाल (शाफ़ेई)।"
+      },
+      "reference": "Quran 48:27; Sahih al-Bukhari 1727; Sunan Abi Dawud 1985; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'",
+      "practicalConsequence": {
+        "en": "Men who trim instead of shaving should NEVER snip just 3 hairs from one corner—trim evenly across the ENTIRE head (at least a fingertip's length) to satisfy ALL four schools. Women must never shave; gather ends and trim ~2 cm.",
+        "ur": "قصر کرانے والے مرد کبھی صرف ایک کونے سے دو تین بال نہ کاٹیں بلکہ پورے سر سے یکساں ایک پورا (تقریباً 2 سینٹی میٹر) بال کٹوائیں تاکہ چاروں مسالک میں مکمل ہو۔ خواتین صرف سرے سے ایک پورا کاٹیں۔",
+        "ar": "ينبغي للرجل عند التقصير أن يعمّ جميع رأسه (لا أن يقص شعيرات من جانب واحد) ليصح نسكه في المذاهب الأربعة، وتقصر المرأة قدر أنملة.",
+        "hi": "क़स्र कराने वाले पुरुष कभी केवल एक कोने से कुछ बाल न काटें—पूरे सिर से बराबर एक पोर कटवाएँ ताकि चारों मज़हबों में मान्य हो। महिलाएँ केवल सिरे से एक पोर काटें।"
+      },
+      "consultScholarNote": {
+        "en": "Completely bald men pass the razor lightly over the head (Imrar al-Musa) across the schools.",
+        "ur": "مکمل گنجے مرد کے سر پر استرا پھیر دینا (امرارِ موسیٰ) چاروں مسالک میں مسنون/واجب ہے۔",
+        "ar": "الأصلع الذي لا شعر برأسه يمرّ الموسى على رأسه استحباباً أو وجوباً حسب المذاهب.",
+        "hi": "पूर्णतः गंजे पुरुष सिर पर उस्तरा फिरा लें—यह चारों मज़हबों में मान्य है।"
+      }
+    },
+    {
+      "id": "fiqh_16_tawaf_ifadah_timing",
+      "category": { "en": "Tawaf al-Ifadah", "ur": "طوافِ افاضہ / زیارت", "ar": "طواف الإفاضة", "hi": "तवाफ़-ए-इफ़ादा" },
+      "issue": {
+        "en": "16. Tawaf al-Ifadah (al-Ziyarah): Consensus as Rukn, Earliest Time & Delaying Past 12 Dhul-Hijjah",
+        "ur": "16۔ طوافِ افاضہ (زیارت): رکنیت پر اتفاق، ابتدائی وقت اور 12 ذوالحجہ کے بعد تاخیر کا حکم",
+        "ar": "١٦. طواف الإفاضة: ركنيته بالاتفاق وبداية وقته وحكم تأخيره عن أيام النحر",
+        "hi": "16. तवाफ़-ए-इफ़ादा: रुकन होने पर सहमति, प्रारंभ समय और 12 के बाद देरी"
+      },
+      "hanafi": {
+        "en": "Essential Rukn (Hajj is never complete without it). Earliest time is dawn (Fajr) of 10 Dhul-Hijjah; performing it between 10 and sunset of 12 Dhul-Hijjah is Wajib (delaying past sunset of 12th without valid excuse like menstruation incurs Dam, though the Tawaf remains valid).",
+        "ur": "فرض و رکنِ اعظم ہے۔ ابتدائی وقت 10 ذوالحجہ کی فجر ہے اور 10 تا 12 ذوالحجہ غروب سے پہلے ادا کرنا واجب ہے (بلا عذر جیسے حیض 12 کے بعد تاخیر پر دم لازم ہے، البتہ طواف ادا ہو جائے گا)۔",
+        "ar": "ركن باتفاق؛ يبدأ وقته من فجر العاشر ويجب أداؤه قبل غروب شمس الثاني عشر، وتأخيره بلا عذر (كالحيض) يوجب دماً.",
+        "hi": "अनिवार्य रुकन है। समय 10 की फ़ज्र से शुरू होता है और 12 सूर्यास्त से पहले करना वाजिब है (बिना मासिक धर्म जैसे उज़्र के देरी करने पर दम)।"
+      },
+      "maliki": {
+        "en": "Essential Rukn. Earliest time is after Fajr of 10th (after standing in Arafat & Muzdalifah). Preferred in Days of Nahr; remains valid until the end of Dhul-Hijjah without Dam, and delaying past Dhul-Hijjah incurs Dam.",
+        "ur": "رکنِ اعظم ہے۔ وقت 10 کی فجر کے بعد شروع ہوتا ہے؛ پورا ماہِ ذوالحجہ بلا دم ادا کر سکتے ہیں، ذوالحجہ گزرنے پر دم واجب۔",
+        "ar": "ركن؛ يبدأ بعد فجر يوم النحر، ويمتد بلا دم إلى آخر شهر ذي الحجة، وبالتأخير عنه يلزم دم.",
+        "hi": "अनिवार्य रुकन है। समय 10 की फ़ज्र के बाद शुरू होता है और ज़िल-हिज्जा माह के अंत तक बिना दम अदा हो सकता है।"
+      },
+      "shafii": {
+        "en": "Essential Rukn. Earliest time begins after MIDNIGHT on the night of 10 Dhul-Hijjah (for those who stood at Arafat). Has no final cutoff date (no Dam for delay), though one remains partially in Ihram (marital intimacy forbidden) until it is performed.",
+        "ur": "رکنِ اعظم ہے۔ وقت 10 ذوالحجہ کی آدھی رات کے بعد شروع ہو جاتا ہے؛ تاخیر پر کوئی دم نہیں، البتہ جب تک طواف نہ ہو تحللِ ثانی (ازدواجی تعلق) حلال نہیں ہوتا۔",
+        "ar": "ركن؛ يبدأ وقته بعد منتصف ليلة النحر، ولا آخر لوقته ولا دم بتأخيره لكنه يبقى ممنوعاً من النساء حتى يطوف.",
+        "hi": "अनिवार्य रुकन है। समय 10 की आधी रात के बाद शुरू हो जाता है; देरी पर दम नहीं, पर इसे किए बिना वैवाहिक संबंध हलाल नहीं होते।"
+      },
+      "hanbali": {
+        "en": "Essential Rukn. Earliest time begins after MIDNIGHT on the night of 10 Dhul-Hijjah (after Muzdalifah). No Dam for delaying past Days of Tashriq, though performing it on 10th is best and full Tahallul waits until it is completed.",
+        "ur": "رکنِ اعظم ہے۔ وقت 10 کی آدھی رات کے بعد شروع ہو جاتا ہے؛ ایامِ تشریق کے بعد تاخیر پر دم نہیں، البتہ 10 کو ادا کرنا افضل ہے اور تحللِ ثانی اسی پر موقوف ہے۔",
+        "ar": "ركن؛ يبدأ بعد نصف ليلة النحر، ولا دم في تأخيره عن أيام التشريق وإن كان الأفضل أداؤه يوم النحر، ولا يتحلل التحلل الأكبر إلا به.",
+        "hi": "अनिवार्य रुकन है। समय 10 की आधी रात के बाद शुरू होता है; देरी पर दम नहीं, पर पूर्ण तहल्लुल इसी के बाद होता है।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 22:29 ('Then let them complete their prescribed duties and perform Tawaf around the Ancient House') establishes unanimous Rukn status; Bukhari 1681 & Muslim 1293 document the Prophet's permission for weak companions to depart after midnight.",
+        "ur": "قرآن 22:29 (وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ) سے رکنیت پر اجماع ہے؛ وقت کے آغاز میں فجر بمقابلہ آدھی رات کی احادیث میں اختلافِ فہم ہے۔",
+        "ar": "قوله تعالى ﴿وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ﴾ (الحج ٢٩) دليل ركنيته بالإجماع، والخلاف في بداية وقته (منتصف الليل أم الفجر) وآخره.",
+        "hi": "क़ुरआन 22:29 से इसके रुकन होने पर सर्वसम्मति है; प्रारंभ व अंतिम समय पर विभिन्न हदीसों की व्याख्या में अंतर है।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the 'Day of Sacrifice' starts at midnight (Shafi'i/Hanbali) or Fajr (Hanafi/Maliki), and whether tying it to Days of Nahr makes delaying past 12th a Wajib violation.",
+        "ur": "یومِ نحر کے آغاز (آدھی رات بمقابلہ فجر) اور ایامِ نحر میں اس کی پابندی کے درجے میں اختلاف۔",
+        "ar": "هل يبدأ وقت أفعال يوم النحر من منتصف الليل أم من الفجر، وهل إيقاعه في أيام النحر واجب أم سنة.",
+        "hi": "क्या 10वें दिन के कर्मों का समय आधी रात से शुरू होता है या फ़ज्र से, और 12 के बाद देरी पर दम है या नहीं।"
+      },
+      "reference": "Quran 22:29; Sahih al-Bukhari 1681, 1733; Bidayat al-Mujtahid; Al-Majmu'; Al-Mughni; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "NEVER travel home without performing Tawaf al-Ifadah—it is a pillar across ALL four schools. Aim to perform it between Fajr of 10th and sunset of 12th Dhul-Hijjah to satisfy every school with zero penalty.",
+        "ur": "طوافِ افاضہ (زیارت) کے بغیر کبھی وطن واپس نہ لوٹیں کیونکہ یہ چاروں مسالک میں فرض ہے۔ 10 کی فجر سے 12 غروب کے اندر ادا کر لیں تو تمام مسالک میں بغیر کسی دم کے مکمل ہے۔",
+        "ar": "لا يجوز الرجوع إلى البلد قبل أداء طواف الإفاضة باتفاق المذاهب الأربعة، والأكمل أداؤه ما بين فجر ١٠ وغروب ١٢ ذي الحجة.",
+        "hi": "तवाफ़-ए-इफ़ादा किए बिना कभी घर न लौटें—यह चारों मज़हबों में अनिवार्य है। 10 की फ़ज्र से 12 सूर्यास्त के भीतर करना सभी मज़हबों में सर्वश्रेष्ठ है।"
+      },
+      "consultScholarNote": {
+        "en": "A menstruating woman who misses 10–12th waits until pure and performs Tawaf al-Ifadah with ZERO Dam in all four schools; if her international flight cannot be changed, consult a qualified scholar immediately.",
+        "ur": "حائضہ خاتون پاک ہونے کے بعد 12 کے بعد بھی طوافِ افاضہ کرے تو چاروں مسالک میں کوئی دم نہیں؛ اگر فلائٹ بالکل تبدیل نہ ہو سکے تو فوراً مفتی سے رجوع کریں۔",
+        "ar": "الحائض إذا أخّرت طواف الإفاضة حتى تطهر فلا دم عليها باتفاق؛ وإن تعذر تأخير سفرها فلتستفتِ عالماً مختصاً.",
+        "hi": "मासिक धर्म वाली महिला पाक होने पर 12 के बाद भी यह तवाफ़ करे तो चारों मज़हबों में कोई दम नहीं; उड़ान न टल सके तो तुरंत विद्वान से पूछें।"
+      }
+    },
+    {
+      "id": "fiqh_17_tawaf_wada",
+      "category": { "en": "Tawaf al-Wada", "ur": "طوافِ وداع", "ar": "طواف الوداع", "hi": "तवाफ़-ए-वदा" },
+      "issue": {
+        "en": "17. Farewell Tawaf (Tawaf al-Wada): Wajib vs. Sunnah, Exemptions & Merging with Tawaf al-Ifadah",
+        "ur": "17۔ طوافِ وداع: واجب بمقابلہ سنت، مستثنیٰ افراد اور طوافِ افاضہ کے ساتھ اکٹھا کرنا",
+        "ar": "١٧. طواف الوداع: حكمه والمستثنون منه وإغناء طواف الإفاضة عنه عند السفر",
+        "hi": "17. तवाफ़-ए-वदा (विदाई तवाफ़): वाजिब बनाम सुन्नत, छूट और इफ़ादा के साथ मिलान"
+      },
+      "hanafi": {
+        "en": "Wajib for non-Makkah Hajj pilgrims (Afaqi); omitting it incurs Dam. Menstruating and postnatal (Nifas) women are completely exempt with no Dam. Not required for Umrah. Delayed Tawaf al-Ifadah performed right before departure suffices for Tawaf al-Wada in the relied-upon view.",
+        "ur": "آفاقی حاجی پر واجب ہے (عمرہ پر نہیں)؛ چھوڑنے پر دم۔ حائضہ و نفساء خواتین پر ساقط ہے اور کوئی دم نہیں۔ اگر طوافِ افاضہ روانگی کے وقت کیا جائے تو وداع کی طرف سے کافی ہو جاتا ہے۔",
+        "ar": "واجب على الآفاقي في الحج دون العمرة، ويسقط عن الحائض والنفساء بلا دم، ويغني عنه طواف الإفاضة إذا أُخّر عند السفر.",
+        "hi": "बाहरी हाजियों पर वाजिब है (उमराह पर नहीं); छोड़ने पर दम। मासिक धर्म/निफ़ास वाली महिलाओं को पूर्ण छूट है। प्रस्थान के समय किया गया तवाफ़-ए-इफ़ादा इसके लिए पर्याप्त हो जाता है।"
+      },
+      "maliki": {
+        "en": "Sunnah Mu'akkadah (strongly recommended), NOT Wajib—therefore leaving without it does NOT incur Dam in the Maliki school.",
+        "ur": "سنتِ مؤکدہ ہے، واجب نہیں؛ لہٰذا مالکی مسلک میں اس کے چھوٹنے پر دم لازم نہیں آتا۔",
+        "ar": "سنة مؤكدة وليس بواجب عند المالكية، فلا دم بتركه.",
+        "hi": "सुन्नत-ए-मुअक्कदा है, वाजिब नहीं—इसलिए मालिकी मत में इसके छूटने पर दम नहीं है।"
+      },
+      "shafii": {
+        "en": "Wajib for Hajj pilgrims departing Makkah beyond Qasr distance (omitting incurs Dam). Exempt for menstruating and postnatal women (Bukhari 1755). Delayed Tawaf al-Ifadah at departure suffices if leaving immediately after.",
+        "ur": "مکہ سے سفر کرنے والے حاجی پر واجب ہے (ترک پر دم)؛ حائضہ و نفساء معاف ہیں (بخاری 1755)۔ روانگی پر کیا گیا طوافِ افاضہ کافی ہو جاتا ہے۔",
+        "ar": "واجب على المفارق لمكة (وعليه دم بتركه) ويسقط عن الحائض والنفساء (البخاري ١٧٥٥)، ويغني عنه طواف الإفاضة إذا سافر عقبه.",
+        "hi": "मक्का से लौटते हाजियों पर वाजिब (छोड़ने पर दम); मासिक धर्म/निफ़ास वाली महिलाओं को छूट (बुख़ारी 1755)। प्रस्थान पर किया इफ़ादा पर्याप्त है।"
+      },
+      "hanbali": {
+        "en": "Wajib for non-Makkah Hajj pilgrims (leaving without it requires Dam). Menstruating/postnatal women are exempt (Bukhari 1755; Muslim 1328). Delaying Tawaf al-Ifadah to the final act before departing Makkah fulfills both.",
+        "ur": "آفاقی حاجی پر واجب ہے (ترک پر دم)؛ حائضہ و نفساء پر ساقط ہے (مسلم 1328)۔ روانگی کے وقت طوافِ افاضہ کر کے نکلنے سے دونوں ادا ہو جاتے ہیں۔",
+        "ar": "واجب على الآفاقي ويسقط عن الحائض والنفساء (مسلم ١٣٢٨)، وإذا أخّر طواف الإفاضة ليكون آخر عهده بالبيت أجزأ عن الوداع.",
+        "hi": "बाहरी हाजियों पर वाजिब; मासिक धर्म/निफ़ास में छूट (मुस्लिम 1328)। विदाई से ठीक पहले तवाफ़-ए-इफ़ादा करने से दोनों पूरे हो जाते हैं।"
+      },
+      "evidenceSummary": {
+        "en": "Ibn Abbas RA narrated: 'The people were commanded that their last act be at the House (Ka'bah), except that an exemption was granted to the menstruating woman' (Sahih al-Bukhari 1755; Sahih Muslim 1328).",
+        "ur": "حضرت ابنِ عباسؓ کی متفق علیہ حدیث (بخاری 1755، مسلم 1328): لوگوں کو حکم دیا گیا کہ ان کا آخری عمل بیت اللہ کا طواف ہو، البتہ حائضہ عورت کو اس سے رخصت دی گئی۔",
+        "ar": "عن ابن عباس رضي الله عنهما: «أُمر الناس أن يكون آخر عهدهم بالبيت إلا أنه خُفّف عن الحائض» (البخاري ١٧٥٥، مسلم ١٣٢٨).",
+        "hi": "इब्न अब्बास (रज़ि.) की हदीस (बुख़ारी 1755, मुस्लिम 1328): लोगों को आदेश दिया गया कि अंतिम कार्य काबा का तवाफ़ हो, सिवाय मासिक धर्म वाली महिला को छूट दी गई।"
+      },
+      "causeOfDisagreement": {
+        "en": "Three schools read 'were commanded' as establishing a Wajib; Malikis inferred Sunnah status from the concession granted to menstruating women without substitute Dam.",
+        "ur": "تین مسالک نے «أُمر الناس» سے وجوب اخذ کیا، جبکہ مالکیہ نے حائضہ کو بغیر کسی بدل کے رخصت ملنے سے استحباب سمجھا۔",
+        "ar": "حمل الجمهور قوله «أُمر الناس» على الوجوب، ورأى المالكية إسقاطه عن الحائض بلا بدل قرينةً على أنه سنة.",
+        "hi": "तीन मज़हबों ने 'आदेश दिया गया' से इसे वाजिब माना, जबकि मालिकी ने बिना बदले छूट मिलने से सुन्नत समझा।"
+      },
+      "reference": "Sahih al-Bukhari 1755; Sahih Muslim 1328; Bidayat al-Mujtahid; Al-Majmu'; Al-Mughni; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Make Tawaf al-Wada your final act in Makkah before leaving for Jeddah airport or Madinah (quick shopping for travel necessities, loading bags, or waiting for a bus does not break it). Menstruating women leave peacefully with zero guilt or Dam.",
+        "ur": "مکہ سے مدینہ یا جدہ ایئرپورٹ روانگی سے عین پہلے طوافِ وداع کریں (ضروری سامان اٹھانے یا بس کے انتظار میں کوئی حرج نہیں)۔ حائضہ خواتین بغیر کسی دم یا پریشانی کے روانہ ہو سکتی ہیں۔",
+        "ar": "اجعل طواف الوداع آخر عهدك بمكة قبل السفر (ولا يضر شراء زاد السفر أو انتظار الحافلة)، وتغادر الحائض مطمئنةً بلا دم.",
+        "hi": "मक्का से प्रस्थान से ठीक पहले तवाफ़-ए-वदा करें (यात्रा सामग्री लेने या बस की प्रतीक्षा से यह नहीं टूटता)। मासिक धर्म वाली महिलाएँ बिना किसी दंड के जा सकती हैं।"
+      },
+      "consultScholarNote": {
+        "en": "Do not walk backwards when exiting Masjid al-Haram—exit normally facing forward with humility and Dua.",
+        "ur": "طوافِ وداع کے بعد الٹے پاؤں مسجد سے باہر نہ نکلیں بلکہ عام طریقے سے ادب و دعا کے ساتھ نکلیں۔",
+        "ar": "لا يُشرع الخروج من المسجد القهقرى بعد طواف الوداع، بل يخرج الحاج مشياً معتاداً بخشوع ودعاء.",
+        "hi": "तवाफ़-ए-वदा के बाद उल्टे पैर बाहर न निकलें—सामान्य रूप से विनम्रता और दुआ के साथ निकलें।"
+      }
+    },
+    {
+      "id": "fiqh_18_women_mahram",
+      "category": { "en": "Women & Travel", "ur": "خواتین اور سفرِ حج", "ar": "سفر المرأة للحج", "hi": "महिलाएँ व हज यात्रा" },
+      "issue": {
+        "en": "18. Woman's Travel for Obligatory Hajj: Mahram Condition vs. Safe Trustworthy Companionship",
+        "ur": "18۔ فرض حج کے لیے خاتون کا سفر: محرم کی شرط بمقابلہ محفوظ و بااعتماد رفاقت",
+        "ar": "١٨. اشتراط المحرم أو الرفقة المأمونة في سفر المرأة لحج الفريضة",
+        "hi": "18. फ़र्ज़ हज हेतु महिला की यात्रा: महरम की शर्त बनाम सुरक्षित विश्वसनीय समूह"
+      },
+      "hanafi": {
+        "en": "Having a husband or adult Mahram (who can travel with her) is a condition of obligation for a woman living at travel distance (~78–88 km) or more from Makkah; traveling without a Mahram is sinful though the Hajj itself is still valid if performed.",
+        "ur": "سفرِ شرعی کی مسافت سے آنے والی خاتون پر حج فرض ہونے کے لیے شوہر یا بالغ محرم کا ساتھ ہونا شرط ہے؛ بغیر محرم سفر کرنا گناہ ہے البتہ کر لیا جائے تو فرض ادا ہو جاتا ہے۔",
+        "ar": "يشترط لوجوب الحج على المرأة المسافرة وجود زوج أو محرم؛ وتركه معصية وإن صح حجها.",
+        "hi": "यात्रा दूरी से आने वाली महिला के लिए पति या बालिग महरम का साथ होना हज फ़र्ज़ होने की शर्त है; बिना महरम यात्रा पाप है पर हज अदा हो जाता है।"
+      },
+      "maliki": {
+        "en": "For obligatory (Fard) Hajj, a woman may travel either with a husband/Mahram OR in a safe, trustworthy group (Rufqah Ma'munah) of reliable women or mixed families.",
+        "ur": "فرض حج کے لیے شوہر یا محرم کے ساتھ یا قابلِ اعتماد اور محفوظ رفاقت (رفقہ مامونہ) کے ساتھ سفر کی اجازت ہے۔",
+        "ar": "يجوز للمرأة السفر لحج الفريضة مع زوج أو محرم أو مع رفقة مأمونة من النساء الثقات أو رجال ونساء صالحين.",
+        "hi": "फ़र्ज़ हज के लिए महिला पति/महरम या विश्वसनीय व सुरक्षित समूह (रुफ़क़ा मामूना) के साथ यात्रा कर सकती है।"
+      },
+      "shafii": {
+        "en": "For obligatory Hajj, a woman may travel with a husband/Mahram OR with trustworthy women (at least two reliable women in the standard Shafi'i view; even alone if the road is completely secure in another Shafi'i narration for Fard Hajj).",
+        "ur": "فرض حج کے لیے شوہر/محرم یا کم از کم دو قابلِ اعتماد خواتین کی محفوظ رفاقت میں سفر کی اجازت ہے۔",
+        "ar": "يجوز للمرأة السفر لحج الفريضة مع زوج أو محرم أو نسوة ثقات (اثنتين فأكثر في المعتمد عند الشافعية).",
+        "hi": "फ़र्ज़ हज के लिए पति/महरम या कम से कम दो विश्वसनीय महिलाओं के सुरक्षित साथ में यात्रा की अनुमति है।"
+      },
+      "hanbali": {
+        "en": "In the standard Hanbali school, a husband or Mahram is a condition of Istita'ah (ability) for a woman's obligatory Hajj; without one, Hajj is not obligatory upon her.",
+        "ur": "معتمد حنبلی مسلک میں شوہر یا محرم کا ہونا استطاعت کی شرط ہے؛ اس کے بغیر خاتون پر حج واجب نہیں۔",
+        "ar": "في المذهب الحنبلي المعتمد يُشترط وجود الزوج أو المحرم كجزء من الاستطاعة في حق المرأة.",
+        "hi": "प्रमुख हंबली मत में पति या महरम होना इस्तिताअत (क्षमता) की शर्त है; इसके बिना उस पर हज अनिवार्य नहीं।"
+      },
+      "evidenceSummary": {
+        "en": "Hanafis & Hanbalis cite Sahih al-Bukhari 1862 ('A woman must not travel except with a Mahram, and a man must not go for military duty if his wife is going for Hajj'); Malikis & Shafi'is cite Quran 3:97's general obligation plus Bukhari 3595 (Prophet's prophecy of a woman traveling safely from Hirah to the Ka'bah) and Umar RA permitting the Prophet's wives to perform Hajj under the safe escort of Uthman & Abd al-Rahman ibn Awf (Bukhari 1860).",
+        "ur": "احناف و حنابلہ بخاری 1862 (محرم کے بغیر سفر کی ممانعت) پیش کرتے ہیں؛ مالکیہ و شافعیہ آیت 3:97 کے عموم، بخاری 3595 اور حضرت عمرؓ کے دور میں ازواجِ مطہرات کے محفوظ قافلے (بخاری 1860) سے استدلال کرتے ہیں۔",
+        "ar": "استدل الحنفية والحنابلة بحديث «لا تسافر المرأة إلا مع ذي محرم» (البخاري ١٨٦٢)، واستدل المالكية والشافعية بعموم آية ﴿مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلاً﴾ وحج أمهات المؤمنين مع رفقة مأمونة في عهد عمر (البخاري ١٨٦٠).",
+        "hi": "हनफ़ी व हंबली बुख़ारी 1862 देते हैं; मालिकी व शाफ़ेई क़ुरआन 3:97 और हज़रत उमर के काल में सुरक्षित क़ाफ़िले में हज (बुख़ारी 1860) से प्रमाण लेते हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the Mahram Hadith applies strictly to every journey including Fard Hajj, or is reasoned by physical travel safety so secure group travel satisfies Istita'ah for obligatory Hajj.",
+        "ur": "کیا محرم کی حدیث فرض حج سمیت ہر سفر پر مطلق ہے یا اس کی علت راستے کا امن ہے جو محفوظ قافلے سے حاصل ہو جاتا ہے۔",
+        "ar": "هل اشتراط المحرم تعبدي مطلق يشمل حج الفريضة أم معلل بأمن الطريق فيتحقق بالرفقة المأمونة.",
+        "hi": "क्या महरम की शर्त फ़र्ज़ हज सहित हर यात्रा पर लागू है या इसका उद्देश्य सुरक्षा है जो सुरक्षित समूह से पूरी हो जाती है।"
+      },
+      "reference": "Sahih al-Bukhari 1860, 1862, 3595; Bidayat al-Mujtahid; Al-Majmu'; Al-Mughni; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Distinguish carefully between permanent Fiqh positions (4 schools above) and current Saudi government visa/Nusuk policies (which are administrative regulations verified separately via haj.gov.sa / nusuk.sa).",
+        "ur": "چاروں فقہی مسالک کے مستقل احکام اور سعودی حکومت کی موجودہ ویزا/نُسُک پالیسی (جو انتظامی ضابطہ ہے) کے درمیان واضح فرق رکھیں۔",
+        "ar": "ينبغي التفريق بين الحكم الفقهي في المذاهب الأربعة وبين اللوائح التنظيمية الحالية للتأشيرات عبر منصة نُسُك (التي تُراجع من مصادرها الرسمية).",
+        "hi": "चारों मज़हबों के स्थायी फ़िक़्ही नियमों और सऊदी सरकार की वर्तमान वीज़ा/नुसुक नीति (प्रशासनिक नियम) के बीच स्पष्ट अंतर रखें।"
+      },
+      "consultScholarNote": {
+        "en": "Follow your school's scholarship for personal religious obligation AND confirm current visa/travel eligibility through official Saudi portals.",
+        "ur": "ذاتی شرعی عمل کے لیے اپنے مسلک کے مستند عالم سے رہنمائی لیں اور سفری ضوابط سرکاری پورٹل سے تصدیق کریں۔",
+        "ar": "تستفتي المرأة عالماً موثوقاً وفق مذهبها وتراجع في الوقت ذاته شروط السفر والتأشيرة الرسمية.",
+        "hi": "धार्मिक अमल के लिए अपने मज़हब के विद्वान से सलाह लें और यात्रा नियम आधिकारिक पोर्टल पर जांचें।"
+      }
+    },
+    {
+      "id": "fiqh_19_menstruation_rituals",
+      "category": { "en": "Women & Purity", "ur": "خواتین اور طہارت", "ar": "الحيض والنفاس في الحج", "hi": "महिलाएँ व मासिक धर्म" },
+      "issue": {
+        "en": "19. Menstruation (Hayd) & Postnatal Bleeding (Nifas) During Ihram, Arafat, Tawaf al-Ifadah & Departure",
+        "ur": "19۔ احرام، وقوفِ عرفات، طوافِ افاضہ اور روانگی کے وقت حیض یا نفاس کے احکام",
+        "ar": "١٩. أحكام الحيض والنفاس عند الإحرام وعرفة وطواف الإفاضة والوداع",
+        "hi": "19. इहराम, अरफ़ात, तवाफ़-ए-इफ़ादा और विदाई के समय मासिक धर्म/निफ़ास के नियम"
+      },
+      "hanafi": {
+        "en": "A menstruating woman enters Ihram normally at the Meeqat, recites Talbiyah, stands at Arafat & Muzdalifah, and stones Jamarat—she ONLY postpones Tawaf until pure. She is exempt from Tawaf al-Wada (no Dam). If she performs Tawaf al-Ifadah while menstruating (sinful), it counts in Hanafi Fiqh with a Badanah (camel/cow) penalty unless repeated after purity.",
+        "ur": "حائضہ میقات سے احرام باندھے، تلبیہ پڑھے، عرفات، مزدلفہ اور رمی کرے؛ صرف طواف پاک ہونے تک مؤخر کرے۔ طوافِ وداع معاف ہے۔ اگر حیض میں طوافِ افاضہ کر لے (جو حرام ہے) تو حنفی فقہ میں ادا ہو جاتا ہے مگر بدنہ (اونٹ/گائے) لازم ہے الا یہ کہ پاک ہو کر دہرا لے۔",
+        "ar": "تحرم الحائض وتفعل كل المناسك إلا الطواف فتؤخره حتى تطهر، ويسقط عنها الوداع؛ وإن طافت للإفاضة حائضاً (مع الإثم) صح وعليها بدنة ما لم تُعده طاهرة.",
+        "hi": "मासिक धर्म वाली महिला मीक़ात से इहराम बाँधकर अरफ़ात, मुज़दलिफ़ा व रमी सब करती है—केवल तवाफ़ पाक होने तक टालती है। तवाफ़-ए-वदा माफ़ है। अपवित्र अवस्था में तवाफ़ करना मना है।"
+      },
+      "maliki": {
+        "en": "She performs every ritual except Tawaf and Salah. Tawaf al-Ifadah is invalid during menstruation—she must wait until pure (or return to Makkah if she had to travel back, remaining abstinent from intimacy until completed). Exempt from Tawaf al-Wada.",
+        "ur": "طواف و نماز کے سوا تمام مناسک ادا کرے؛ حیض میں طوافِ افاضہ صحیح نہیں ہوتا، پاک ہونے کا انتظار کرے۔ طوافِ وداع ساقط ہے۔",
+        "ar": "تؤدي جميع المناسك إلا الطواف والصلاة، ولا يصح طوافها مع الحيض بل تنتظر حتى تطهر، ويسقط عنها طواف الوداع.",
+        "hi": "तवाफ़ व नमाज़ छोड़कर सभी अरकान अदा करें; मासिक धर्म में तवाफ़-ए-इफ़ादा मान्य नहीं, पाक होने की प्रतीक्षा करें। तवाफ़-ए-वदा माफ़ है।"
+      },
+      "shafii": {
+        "en": "Performs Ihram, Arafat, Muzdalifah, Mina, and Rami normally; postpones Tawaf al-Ifadah until purity and Ghusl (no Dam for delay). Exempt from Tawaf al-Wada.",
+        "ur": "احرام، عرفات، مزدلفہ اور رمی سب معمول کے مطابق ادا کرے؛ طوافِ افاضہ پاک ہو کر غسل کے بعد کرے (تاخیر پر کوئی دم نہیں)۔ طوافِ وداع معاف ہے۔",
+        "ar": "تفعل كل ما يفعله الحاج غير الطواف، فتؤخر طواف الإفاضة حتى تطهر وتغتسل بلا دم، ويسقط عنها طواف الوداع.",
+        "hi": "इहराम, अरफ़ात, मुज़दलिफ़ा व रमी सामान्य रूप से करें; पाक होकर गुस्ल के बाद तवाफ़-ए-इफ़ादा करें (देरी पर दम नहीं)। तवाफ़-ए-वदा माफ़।"
+      },
+      "hanbali": {
+        "en": "Performs all rituals except Tawaf; waits until pure for Tawaf al-Ifadah. Exempt from Tawaf al-Wada. Note: In dire impossibility where a woman's international flight cannot be delayed or repeated, some Hanbali jurists (following Ibn Taymiyyah) discussed an extreme-necessity concession—always consult a qualified scholar before ever acting on an emergency ruling.",
+        "ur": "طواف کے سوا سب مناسک ادا کرے اور پاک ہونے کا انتظار کرے؛ طوافِ وداع ساقط ہے۔ شدید مجبوری میں (جہاں فلائٹ ہرگز نہ بدلی جا سکے) مستند مفتی سے فوری رہنمائی لی جائے۔",
+        "ar": "تؤدي سائر المناسك وتنتظر الطهر لطواف الإفاضة، ويسقط الوداع؛ وعند الضرورة القصوى التي يتعذر فيها البقاء أو العودة يُستفتى أهل العلم الموثوقون.",
+        "hi": "तवाफ़ छोड़कर सब अरकान करें और पाकी की प्रतीक्षा करें; तवाफ़-ए-वदा माफ़ है। अत्यधिक मजबूरी (उड़ान बिल्कुल न बदल पाने) में विद्वान से तुरंत सलाह लें।"
+      },
+      "evidenceSummary": {
+        "en": "Sahih al-Bukhari 1650 (Prophet ﷺ told Aishah RA: 'Do everything the pilgrim does except do not perform Tawaf around the House until you become pure') and Sahih al-Bukhari 1755 (exemption from Tawaf al-Wada).",
+        "ur": "بخاری 1650 (حضرت عائشہؓ کو حکم: حاجی کے سب کام کرو سوائے بیت اللہ کے طواف کے، یہاں تک کہ پاک ہو جاؤ) اور بخاری 1755 (طوافِ وداع سے رخصت)۔",
+        "ar": "حديث عائشة في البخاري (١٦٥٠): «افعلي ما يفعل الحاج غير أن لا تطوفي بالبيت حتى تطهري»، وحديث ابن عباس في سقوط الوداع (البخاري ١٧٥٥).",
+        "hi": "बुख़ारी 1650 (पैगंबर ﷺ ने हज़रत आयशा से कहा: हाजी के सभी काम करो सिवाय पाक होने तक काबा के तवाफ़ के) व बुख़ारी 1755।"
+      },
+      "causeOfDisagreement": {
+        "en": "Complete consensus on all rituals EXCEPT the emergency case of a woman forced to depart Makkah before becoming pure—stemming from whether purity in Tawaf is a Shart (majority) or Wajib (Hanafi).",
+        "ur": "عام حالات میں چاروں مسالک متفق ہیں؛ صرف اس اضطراری صورت میں اختلاف ہے جب پاک ہونے سے پہلے فلائٹ کا وقت آ جائے۔",
+        "ar": "اتفق الأربعة على جميع الأحكام المعتادة، وإنما وقع الخلاف في مسألة العجز والاضطرار للسفر قبل الطهر بناءً على كون الطهارة شرطاً أم واجباً.",
+        "hi": "सामान्य परिस्थितियों में चारों मज़हब सहमत हैं; अंतर केवल उस आपात स्थिति में है जब पाक होने से पहले यात्रा मजबूरी हो।"
+      },
+      "reference": "Sahih al-Bukhari 1650, 1755; Sahih Muslim 1211; Al-Mughni; Al-Majmu'; Al-Hidayah; Nur al-Din Itr",
+      "practicalConsequence": {
+        "en": "A menstruating woman NEVER skips the Meeqat—she bathes, makes Niyyah of Ihram, and joins every ritual except Tawaf. Plan return flights with a buffer after 13 Dhul-Hijjah whenever possible.",
+        "ur": "حائضہ خاتون میقات سے احرام ضرور باندھے (بغیر احرام نہ گزرے) اور طواف کے علاوہ ہر رکن میں شریک ہو۔ ممکن ہو تو واپسی کی فلائٹ میں چند دن کی گنجائش رکھیں۔",
+        "ar": "لا تجاوز الحائض الميقات بلا إحرام أبداً، بل تغتسل وتحرم وتؤدي كل المناسك عدا الطواف؛ ويُستحسن ترك هامش زمني قبل السفر.",
+        "hi": "मासिक धर्म वाली महिला मीक़ात बिना इहराम पार न करे—इहराम बाँधकर तवाफ़ के सिवा सभी अरकान करें, और वापसी उड़ान में कुछ दिनों का अंतर रखें।"
+      },
+      "consultScholarNote": {
+        "en": "If menstruation begins before Umrah of Tamattu' and does not stop before 8 Dhul-Hijjah, she shifts to Qiran per Aishah's Hadith (Bukhari 1556)—ask a scholar on-site to guide the exact steps.",
+        "ur": "اگر تمتع کے عمرے سے پہلے حیض آ جائے اور 8 ذوالحجہ تک ختم نہ ہو تو حدیثِ عائشہؓ (بخاری 1556) کے مطابق حجِ قران میں منتقل ہونے کا طریقہ عالم سے سمجھیں۔",
+        "ar": "إن حاضت المتمتعة قبل طواف العمرة وخافت فوات الحج أدخلت الحج على العمرة وصارت قارنة (البخاري ١٥٥٦) وتراجع عالماً للتطبيق.",
+        "hi": "यदि तमत्तु के उमराह से पहले मासिक धर्म आए और 8 तक न रुके, तो क़िरान में बदलने हेतु विद्वान से मार्गदर्शन लें (बुख़ारी 1556)।"
+      }
+    },
+    {
+      "id": "fiqh_20_fidyah_adha_violations",
+      "category": { "en": "Fidyah & Penalties", "ur": "فدیہ اور کفارات", "ar": "الفدية وجزاء المحظورات", "hi": "फ़िदया व प्रायश्चित" },
+      "issue": {
+        "en": "20. Fidyah al-Adha (Quran 2:196) & Excused vs. Deliberate Ihram Violations",
+        "ur": "20۔ فدیۂ اذیٰ (قرآن 2:196) اور بھول چوک بمقابلہ جان بوجھ کر احرام کی خلاف ورزی",
+        "ar": "٢٠. فدية الأذى (البقرة ١٩٦) وحكم الناسي والجاهل في محظورات الإحرام",
+        "hi": "20. फ़िदया-अल-अज़ा (क़ुरआन 2:196) और भूल बनाम जानबूझकर इहराम उल्लंघन"
+      },
+      "hanafi": {
+        "en": "For Fidyah al-Adha (shaving, stitched clothes, perfume, nails for a full day/limb), one chooses: slaughter a sheep in Haram, feed 6 poor people (half sa' wheat / 1 sa' dates each), OR fast 3 days. In Hanafi Fiqh, forgetfulness removes sin, NOT the material Fidyah (an act of expiation).",
+        "ur": "فدیۂ اذیٰ (حلق، سِلے کپڑے، خوشبو وغیرہ) میں تین اختیارات ہیں: حرم میں ایک بکری ذبح کرنا، 6 مساکین کو کھانا کھلانا یا 3 روزے رکھنا۔ حنفی فقہ میں بھول چوک سے گناہ معاف ہو جاتا ہے مگر فدیہ/دم ساقط نہیں ہوتا۔",
+        "ar": "في فدية الأذى التخيير بين شاة أو إطعام ستة مساكين أو صيام ثلاثة أيام؛ وعند الحنفية يرفع النسيان الإثم ولا يُسقط الفدية المالية.",
+        "hi": "फ़िदया-अल-अज़ा में तीन विकल्प हैं: हरम में बकरी ज़बह, 6 गरीबों को भोजन या 3 रोज़े। हनफ़ी मत में भूलने से पाप माफ़ है, पर फ़िदया बना रहता है।"
+      },
+      "maliki": {
+        "en": "Grants the same 3-way choice of Quran 2:196 (fast 3 days, feed 6 poor, or sacrifice a sheep). Forgetfulness excuses sin; however, violations involving removal/harm (like shaving hair or cutting nails) still require Fidyah even if done forgetfully.",
+        "ur": "قرآن 2:196 کے تینوں اختیارات برقرار ہیں۔ بھول سے گناہ نہیں، البتہ بال/ناخن کاٹنے جیسے ازالہ والے امور میں بھولنے پر بھی فدیہ لازم ہے۔",
+        "ar": "التخيير الثلاثي ثابت بنص الآية؛ والناسي في الإتلافات (كالحلق وتقليم الأظافر) تجب عليه الفدية، بخلاف الترفّه الخفيف.",
+        "hi": "क़ुरआन 2:196 के तीनों विकल्प लागू हैं। भूलने पर पाप नहीं, लेकिन बाल/नाखून काटने जैसे मामलों में फ़िदया लाज़िम होता है।"
+      },
+      "shafii": {
+        "en": "Grants the 3-way choice of Quran 2:196. Distinguishes between 'comfort' violations (wearing stitched clothes, perfume, covering head: NO Fidyah if done genuinely forgetfully or in ignorance) and 'destruction' violations (cutting hair/nails, hunting: Fidyah applies even if forgetful).",
+        "ur": "تینوں اختیارات ثابت ہیں۔ شافعیہ ترفّہ (سِلے کپڑے، خوشبو، سر ڈھانپنا: بھولنے پر کوئی فدیہ نہیں) اور اتلاف (بال/ناخن کاٹنا یا شکار: بھولنے پر بھی فدیہ) میں فرق کرتے ہیں۔",
+        "ar": "يُفرّق الشافعية بين محظورات الترفّه (كاللبس والطيب وتغطية الرأس: لا فدية على الناسي والجاهل) ومحظورات الإتلاف (كالحلق والصيد: تجب فيها الفدية مطلقاً).",
+        "hi": "शाफ़ेई आराम से जुड़े उल्लंघन (सिले कपड़े, इत्र—भूलने पर फ़िदया नहीं) और क्षति वाले उल्लंघन (बाल/नाखून, शिकार—भूलने पर भी फ़िदया) में अंतर करते हैं।"
+      },
+      "hanbali": {
+        "en": "Grants the 3-way choice of Quran 2:196 (fast 3 days, feed 6 poor, or sacrifice a sheep). Like Shafi'is, no Fidyah for forgetful/ignorant perfume, stitched clothing, or head covering (remove immediately upon remembering), while hair/nails/hunting require Fidyah in the standard Hanbali school.",
+        "ur": "تینوں اختیارات برقرار ہیں۔ خوشبو، سِلے کپڑے یا سر ڈھانپنے میں بھولنے پر یاد آتے ہی ہٹا دینے سے کوئی فدیہ نہیں، جبکہ بال، ناخن اور شکار میں معتمد قول میں فدیہ لازم ہے۔",
+        "ar": "لا فدية على الناسي والجاهل في اللبس والطيب وتغطية الرأس (ويزيله فوراً عند التذكر)، وتجب الفدية في الإتلاف كالحلق والصيد في المذهب.",
+        "hi": "सिले कपड़े, इत्र या सिर ढँकने में भूल होने पर याद आते ही हटा देने से फ़िदया नहीं; बाल/नाखून या शिकार में प्रचलित मत में फ़िदया लागू है।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 2:196 & Sahih al-Bukhari 1814 (Hadith of Ka'b ibn Ujrah RA who had lice in Ihram: Prophet ﷺ specified 3 days fasting, feeding 6 poor, or sacrificing a sheep) + Quran 2:286 ('Our Lord, do not impose blame upon us if we forget').",
+        "ur": "قرآن 2:196، حدیثِ کعب بن عجرہؓ (بخاری 1814: 3 روزے، یا 6 مساکین کو کھانا، یا ایک بکری) اور آیت 2:286 (بھول چوک کی معافی)۔",
+        "ar": "آية الفدية (البقرة ١٩٦)، وحديث كعب بن عجرة (البخاري ١٨١٤) في التخيير بين الصوم والإطعام والنسك، وقوله تعالى ﴿رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا﴾.",
+        "hi": "क़ुरआन 2:196, हदीस-ए-कअब बिन उजरा (बुख़ारी 1814) और क़ुरआन 2:286 (भूल-चूक पर माफ़ी)।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether forgetfulness excuses both spiritual sin AND material expiation (Shafi'i/Hanbali for comfort violations) or only spiritual sin while keeping expiation intact (Hanafi).",
+        "ur": "کیا بھول چوک سے گناہ کے ساتھ فدیہ بھی ساقط ہو جاتا ہے یا صرف گناہ معاف ہوتا ہے۔",
+        "ar": "أثر النسيان والجهل في إسقاط الكفارة المالية مع الإثم، والتفريق بين الترفّه والإتلاف.",
+        "hi": "क्या भूलने से पाप के साथ फ़िदया भी माफ़ हो जाता है या केवल पाप माफ़ होता है।"
+      },
+      "reference": "Quran 2:196, 2:286; Sahih al-Bukhari 1814; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "NEVER claim a single universal penalty for all Ihram violations! If you accidentally wear a cap or wash with scented soap, remove/rinse immediately and consult a scholar according to your madhhab.",
+        "ur": "احرام کی ہر غلطی پر ایک ہی یکساں سزا یا دم کا حکم نہ لگائیں! غلطی یاد آتے ہی فوراً ازالہ کریں اور اپنے مسلک کے عالم سے درست فدیہ دریافت کریں۔",
+        "ar": "لا يجوز التعميم بحكم واحد لجميع مخالفات الإحرام؛ بل يُزال المحظور فوراً عند التذكر ويُستفتى عالم لمعرفة الفدية الدقيقة حسب المذهب والحالة.",
+        "hi": "सभी इहराम उल्लंघनों के लिए एक समान दंड न मानें! गलती याद आते ही तुरंत सुधारें और अपने मज़हब के विद्वान से सही फ़िदया जानें।"
+      },
+      "consultScholarNote": {
+        "en": "Penalty calculations depend on exact duration, quantity (e.g., 1 hair vs. full head), and medical necessity—always ask a qualified Mufti.",
+        "ur": "فدیہ کا دارومدار مقدار، دورانیے اور طبی ضرورت پر ہوتا ہے؛ ذاتی صورتِ حال پر ہمیشہ مستند مفتی سے فتویٰ لیں۔",
+        "ar": "تقدير الفدية يتوقف على المدة والقدر والعذر الطبي؛ فاستفتِ عالماً مختصاً في واقعتك.",
+        "hi": "फ़िदया का निर्धारण अवधि, मात्रा और चिकित्सीय आवश्यकता पर निर्भर करता है—हमेशा योग्य मुफ़्ती से पूछें।"
+      }
+    },
+    {
+      "id": "fiqh_21_wajib_vs_rukn",
+      "category": { "en": "Foundations of Fiqh", "ur": "اصولِ حج", "ar": "الأركان والواجبات", "hi": "फ़िक़्ह के मूल सिद्धांत" },
+      "issue": {
+        "en": "21. Missing a Pillar (Rukn/Fard) vs. Missing a Necessary Duty (Wajib) vs. Missing a Sunnah",
+        "ur": "21۔ رکن (فرض)، واجب اور سنت کے چھوٹنے میں بنیادی فقہی فرق",
+        "ar": "٢١. الفرق الجوهري بين ترك الركن وترك الواجب وترك السنة في الحج والعمرة",
+        "hi": "21. रुकन (फ़र्ज़), वाजिब और सुन्नत छूटने में मौलिक अंतर"
+      },
+      "hanafi": {
+        "en": "Three clear tiers: (1) Fard/Rukn (Ihram Niyyah, Wuquf at Arafat, Tawaf al-Ifadah): CANNOT be compensated by Dam; missing Arafat invalidates Hajj. (2) Wajib (Meeqat, Sa'i, Muzdalifah, Rami, Halq, Tawaf al-Wada, Day 10 order): missing incurs Dam (or Sadaqah for minor breaches) while Hajj remains valid. (3) Sunnah (Raml, Idtiba', Mina overnight on 8th): missing incurs neither invalidity nor Dam.",
+        "ur": "تین واضح درجات: (1) فرض/رکن (احرام، وقوفِ عرفات، طوافِ افاضہ): دم سے تلافی ممکن نہیں۔ (2) واجب (میقات، سعی، مزدلفہ، رمی، حلق، طوافِ وداع): چھوٹنے پر دم مگر حج صحیح۔ (3) سنت: چھوٹنے پر دم نہیں، ثواب میں کمی۔",
+        "ar": "ثلاث مراتب: الفرض/الركن (لا يجبر بدم)، والواجب (يجبر بدم مع صحة الحج)، والسنة (لا دم بتركها).",
+        "hi": "तीन स्तर: (1) फ़र्ज़/रुकन (इहराम, अरफ़ात, इफ़ादा)—दम से भरपाई नहीं हो सकती; (2) वाजिब—छूटने पर दम, हज वैध; (3) सुन्नत—छूटने पर दम नहीं।"
+      },
+      "maliki": {
+        "en": "Four Arkan of Hajj (Ihram, Wuquf at Arafat night, Tawaf al-Ifadah, Sa'i): never compensated by Dam. Wajibat (Meeqat, Muzdalifah stop, Mina nights, Rami, Halq): compensated by Dam if omitted without excuse. Sunan/Mandubat: no Dam.",
+        "ur": "حج کے 4 ارکان (احرام، وقوفِ عرفات، طوافِ افاضہ، سعی) جن کا دم بدل نہیں؛ واجبات (میقات، مزدلفہ، منیٰ کی راتیں، رمی، حلق) کے ترک پر دم؛ سنن پر کوئی دم نہیں۔",
+        "ar": "أركان الحج أربعة (الإحرام، الوقوف، طواف الإفاضة، السعي) لا تجبر بدم؛ والواجبات تجبر بدم؛ والسنن لا دم فيها.",
+        "hi": "हज के 4 रुकन (इहराम, अरफ़ात, तवाफ़-ए-इफ़ादा, सई) की भरपाई दम से नहीं हो सकती; वाजिबात पर दम; सुन्नत पर दम नहीं।"
+      },
+      "shafii": {
+        "en": "Six Arkan of Hajj (Ihram, Wuquf at Arafat, Tawaf al-Ifadah, Sa'i, Halq/Taqsir, Order among most pillars): omitting any leaves Hajj incomplete until performed. Wajibat (Meeqat, Muzdalifah, Mina nights, Rami, Tawaf al-Wada): compensated by Dam. Sunan: no Dam.",
+        "ur": "حج کے 6 ارکان (احرام، عرفات، طوافِ افاضہ، سعی، حلق/قصر، بیشتر ارکان کی ترتیب)؛ واجبات کے ترک پر دم؛ سنن پر دم نہیں۔",
+        "ar": "أركان الحج ستة (الإحرام، الوقوف، طواف الإفاضة، السعي، الحلق، الترتيب في معظمها) لا تجبر بدم؛ والواجبات تجبر بدم.",
+        "hi": "हज के 6 रुकन (इहराम, अरफ़ात, इफ़ादा, सई, हल्क़, क्रम) हैं जो दम से पूरे नहीं होते; वाजिबात पर दम; सुन्नत पर कोई दंड नहीं।"
+      },
+      "hanbali": {
+        "en": "Four Arkan of Hajj (Ihram, Wuquf at Arafat, Tawaf al-Ifadah, Sa'i): cannot be replaced by Dam. Seven Wajibat (Meeqat Ihram, Arafat until sunset, Muzdalifah, Mina nights, Rami, Halq/Taqsir, Tawaf al-Wada): compensated by Dam if omitted. Sunan: no Dam.",
+        "ur": "حج کے 4 ارکان (احرام، عرفات، طوافِ افاضہ، سعی) اور 7 واجبات (میقات، غروب تک عرفات، مزدلفہ، منیٰ کی راتیں، رمی، حلق/قصر، طوافِ وداع)؛ واجب کے ترک پر دم اور سنت پر دم نہیں۔",
+        "ar": "أركان الحج أربعة لا تجبر بدم، وواجباته سبعة تجبر بدم إذا تُركت، والسنن لا دم بتركها.",
+        "hi": "हज के 4 रुकन (दम से भरपाई असंभव) और 7 वाजिबात (छूटने पर दम) हैं; सुन्नत छूटने पर कोई दम नहीं।"
+      },
+      "evidenceSummary": {
+        "en": "Ibn Abbas RA stated: 'Whoever forgets any ritual of his Hajj or leaves it out, let him shed blood (offer a sacrifice)' (Muwatta Malik / Sunan al-Bayhaqi)—applied universally by the 4 schools to Wajibat, while Arkan stand on explicit Qur'an & Prophetic declarations like 'Hajj is Arafat' (Tirmidhi 889).",
+        "ur": "حضرت ابنِ عباسؓ کا اثر (مؤطا مالک): «من نسي من نسكه شيئاً أو تركه فليهرق دماً» واجبات پر محمول ہے، جبکہ ارکان نصِ قرآنی و حدیثِ «الحج عرفة» پر مبنی ہیں۔",
+        "ar": "أثر ابن عباس في الموطأ «من نسي من نسكه شيئاً أو تركه فليهرق دماً» يُحمل على الواجبات، بينما الأركان تثبت بالنصوص القاطعة كحديث «الحج عرفة».",
+        "hi": "इब्न अब्बास (रज़ि.) का कथन (मुवत्ता मालिक) वाजिबात पर लागू है, जबकि रुकन स्पष्ट क़ुरआन और 'हज अरफ़ात है' जैसी हदीसों से स्थापित हैं।"
+      },
+      "causeOfDisagreement": {
+        "en": "All four agree completely on the 3-tier framework (Rukn vs. Wajib vs. Sunnah); they differ only on which borderline acts (like Sa'i or Halq) sit in the Rukn vs. Wajib bucket.",
+        "ur": "تین درجات کے اصول پر چاروں متفق ہیں؛ اختلاف صرف بعض اعمال (جیسے سعی یا حلق) کو رکن یا واجب میں شمار کرنے پر ہے۔",
+        "ar": "المذاهب الأربعة متفقة تماماً على التقسيم الثلاثي، وإنما يختلف تصنيف بعض المناسك كالسعي والحلق بين الركن والواجب.",
+        "hi": "तीनों स्तरों के सिद्धांत पर चारों मज़हब पूर्ण सहमत हैं; अंतर केवल कुछ कर्मों (जैसे सई या हल्क़) के वर्गीकरण में है।"
+      },
+      "reference": "Al-Muwatta; Bidayat al-Mujtahid; Al-Majmu'; Al-Mughni; Al-Fiqh 'ala al-Madhahib al-Arba'ah; Koutoub Moustapha Sano",
+      "practicalConsequence": {
+        "en": "Never panic if you miss a Sunnah (such as Raml or sleeping in Mina on 8th)—your Hajj is 100% valid with no Dam. Guard the Arkan fiercely and ask a scholar if a Wajib is missed.",
+        "ur": "کسی سنت (مثلاً رمل یا 8 ذوالحجہ کی رات منیٰ میں) کے چھوٹنے پر گھبرائیں نہیں، کوئی دم نہیں۔ البتہ ارکان کی بھرپور حفاظت کریں اور واجب چھوٹنے پر عالم سے رجوع کریں۔",
+        "ar": "لا تقلق عند فوات سنة كالرمل أو المبيت ليلة الثامن فلا دم فيها، واحرص أشد الحرص على الأركان، واستفتِ عالماً عند ترك واجب.",
+        "hi": "सुन्नत छूटने (जैसे रमल या 8 की रात मिना) पर न घबराएँ—कोई दम नहीं। रुकन की पूरी रक्षा करें और वाजिब छूटने पर विद्वान से पूछें।"
+      },
+      "consultScholarNote": {
+        "en": "Because Sa'i and Halq are Arkan in some schools, every pilgrim should complete all 6 core acts (Ihram, Arafat, Tawaf al-Ifadah, Sa'i, Halq/Taqsir, Rami) to leave zero doubt.",
+        "ur": "چونکہ سعی اور حلق بعض مسالک میں رکن ہیں، اس لیے ہر حاجی تمام بنیادی اعمال مکمل ادا کرے۔",
+        "ar": "احرص على إتمام الأركان والواجبات جميعاً لتصح عبادتك باتفاق المذاهب الأربعة.",
+        "hi": "चूँकि सई व हल्क़ कुछ मज़हबों में रुकन हैं, हर हाजी सभी मूल अरकान पूर्ण करे।"
+      }
+    },
+    {
+      "id": "fiqh_22_invalidating_hajj",
+      "category": { "en": "Major Violations", "ur": "مفسداتِ حج", "ar": "إفساد الحج", "hi": "हज भंग होने के नियम" },
+      "issue": {
+        "en": "22. Marital Intimacy During Ihram: Before First Tahallul vs. After First Tahallul",
+        "ur": "22۔ حالتِ احرام میں ازدواجی تعلق (جماع): تحللِ اول سے پہلے بمقابلہ تحللِ اول کے بعد",
+        "ar": "٢٢. حكم الجماع في الإحرام قبل التحلل الأول وبعده",
+        "hi": "22. इहराम में वैवाहिक संबंध: पहले तहल्लुल से पहले बनाम बाद में"
+      },
+      "hanafi": {
+        "en": "Intimacy BEFORE standing at Arafat invalidates (corrupts) Hajj: the couple must still complete all remaining rituals, offer a sheep (Dam), and make up the Hajj next year (Qada). Intimacy AFTER Arafat but before Halq does NOT invalidate Hajj, but requires a Badanah (camel or cow). After First Tahallul (Halq) before Tawaf al-Ifadah: does not invalidate Hajj, requires a sheep (Dam).",
+        "ur": "وقوفِ عرفات سے پہلے جماع سے حج فاسد ہو جاتا ہے: بقیہ مناسک پورے کریں، ایک بکری (دم) دیں اور اگلے سال قضا حج کریں۔ عرفات کے بعد اور حلق سے پہلے حج فاسد نہیں مگر بدنہ (اونٹ/گائے) لازم؛ اور حلق کے بعد طوافِ افاضہ سے پہلے ایک بکری لازم ہے۔",
+        "ar": "الجماع قبل الوقوف بعرفة يفسد الحج ويجب إتمامه مع شاة والقضاء؛ وبعد الوقوف وقبل الحلق لا يفسده وتجب بدنة؛ وبعد التحلل الأول قبل الإفاضة تجب شاة.",
+        "hi": "अरफ़ात से पहले संबंध से हज फ़ासिद हो जाता है (शेष अरकान पूरे करें, एक बकरी दें व अगले वर्ष क़ज़ा करें)। अरफ़ात के बाद और हल्क़ से पहले हज रद्द नहीं पर ऊँट/गाय का दंड; पहले तहल्लुल के बाद एक बकरी।"
+      },
+      "maliki": {
+        "en": "Intimacy anytime BEFORE First Tahallul (Rami al-Aqabah + Halq) invalidates Hajj: must complete all remaining rites, sacrifice a camel/cow (Badanah), and perform Qada Hajj the following year. After First Tahallul (before Tawaf al-Ifadah): does not invalidate Hajj, requires a sheep/Hady.",
+        "ur": "تحللِ اول سے پہلے کسی بھی وقت جماع سے حج فاسد ہو جاتا ہے (تکمیل، بدنہ اور آئندہ سال قضا لازم)۔ تحللِ اول کے بعد طوافِ افاضہ سے پہلے حج فاسد نہیں، ہدی (بکری) لازم ہے۔",
+        "ar": "الجماع قبل التحلل الأول يفسد الحج مطلقاً (ويجب الإتمام والبدنة والقضاء)، وبعد التحلل الأول لا يفسده وعليه هدي.",
+        "hi": "पहले तहल्लुल से पहले संबंध से हज फ़ासिद हो जाता है (शेष अरकान, ऊँट/गाय व अगले वर्ष क़ज़ा)। पहले तहल्लुल के बाद हज वैध रहता है, पर हदी (बकरी) लाज़िम है।"
+      },
+      "shafii": {
+        "en": "Intimacy BEFORE First Tahallul (completing 2 of 3: Rami, Halq, Tawaf) invalidates Hajj: must complete all rituals, sacrifice a camel (Badanah), and make up Hajj immediately the next year. After First Tahallul (before full Tahallul): does not invalidate Hajj, requires a sheep.",
+        "ur": "تحللِ اول (رمی، حلق، طواف میں سے 2 کام) سے پہلے جماع سے حج فاسد: تکمیل، اونٹ کا دم اور فوری اگلے سال قضا لازم۔ تحللِ اول کے بعد حج فاسد نہیں، ایک بکری لازم۔",
+        "ar": "الجماع قبل التحلل الأول يفسد الحج وتجب البدنة والإتمام والقضاء فوراً، وبعد التحلل الأول لا يفسده وتجب شاة.",
+        "hi": "पहले तहल्लुल (रमी, हल्क़, तवाफ़ में से 2 कार्य) से पहले संबंध से हज फ़ासिद (ऊँट व अगले साल क़ज़ा); पहले तहल्लुल के बाद एक बकरी।"
+      },
+      "hanbali": {
+        "en": "Intimacy BEFORE First Tahallul invalidates Hajj: must complete the ruined Hajj, sacrifice a camel (Badanah), and perform Qada the next year. Intimacy AFTER First Tahallul (before Tawaf al-Ifadah): does not invalidate Hajj, requires a sheep (Dam) and renewing Ihram from al-Hill for Tawaf.",
+        "ur": "تحللِ اول سے پہلے جماع سے حج فاسد، اونٹ کا دم، تکمیل اور آئندہ سال قضا لازم؛ تحللِ اول کے بعد حج فاسد نہیں، بکری کا دم لازم ہے۔",
+        "ar": "قبل التحلل الأول يفسد الحج وتجب البدنة والإتمام والقضاء، وبعد التحلل الأول لا يفسده وتجب شاة.",
+        "hi": "पहले तहल्लुल से पहले संबंध से हज फ़ासिद (ऊँट व क़ज़ा); पहले तहल्लुल के बाद हज वैध, पर एक बकरी का दम।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 2:197 ('There is to be no marital intimacy [Rafath] during Hajj') and well-known judicial rulings of Umar, Ali, and Ibn Abbas RA (Muwatta Malik / Sunan al-Bayhaqi) requiring completion, Badanah, and Qada.",
+        "ur": "قرآن 2:197 (فَلَا رَفَثَ) اور خلفائے راشدین (حضرت عمرؓ، علیؓ و ابنِ عباسؓ) کے فتاویٰ (مؤطا مالک و بیہقی)۔",
+        "ar": "قوله تعالى ﴿فَلَا رَفَثَ﴾ (البقرة ١٩٧) وفتاوى الصحابة (عمر وعلي وابن عباس) بوجوب الإتمام والبدنة والقضاء.",
+        "hi": "क़ुरआन 2:197 (फ़ला रफ़स) तथा हज़रत उमर, अली व इब्न अब्बास (रज़ि.) के निर्णय।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the decisive cutoff preventing invalidation is standing at Arafat (Hanafi) or achieving First Tahallul on 10 Dhul-Hijjah (Maliki, Shafi'i, Hanbali).",
+        "ur": "کیا حج فاسد نہ ہونے کی حد وقوفِ عرفات ہے (حنفی) یا 10 ذوالحجہ کا تحللِ اول (جمہور)۔",
+        "ar": "هل الحد الفاصل لإفساد الحج هو الوقوف بعرفة (الحنفية) أم التحلل الأول (الجمهور).",
+        "hi": "क्या हज रद्द होने की अंतिम सीमा अरफ़ात है (हनफ़ी) या 10 ज़िल-हिज्जा का पहला तहल्लुल (बाक़ी तीन मज़हब)।"
+      },
+      "reference": "Quran 2:197; Al-Muwatta; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Marital intimacy is the ONLY violation that can invalidate Hajj—and it remains forbidden even AFTER First Tahallul until BOTH Tawaf al-Ifadah (with Sa'i if due) AND Halq/Taqsir are completed (Second/Full Tahallul).",
+        "ur": "یاد رکھیں کہ تحللِ اول کے بعد سِلے کپڑے اور خوشبو تو حلال ہو جاتے ہیں لیکن میاں بیوی کا خاص تعلق طوافِ افاضہ (اور سعی) مکمل ہونے تک حرام رہتا ہے۔",
+        "ar": "الجماع هو المحظور الوحيد الذي يُفسد الحج، ويظل محرماً حتى يتحقق التحلل الأكبر بإتمام طواف الإفاضة (والسعي إن وجب) والحلق.",
+        "hi": "याद रखें कि पहले तहल्लुल के बाद सिले कपड़े व इत्र हलाल हो जाते हैं, पर वैवाहिक संबंध तवाफ़-ए-इफ़ादा व सई पूरे होने (पूर्ण तहल्लुल) तक वर्जित रहते हैं।"
+      },
+      "consultScholarNote": {
+        "en": "If such a grave violation occurs, NEVER abandon the pilgrimage—complete all remaining rites and consult a senior Mufti immediately.",
+        "ur": "خدانخواستہ ایسی غلطی ہو جائے تو حج ہرگز ادھورا نہ چھوڑیں؛ باقی تمام مناسک مکمل کریں اور فوراً جید مفتی سے رجوع کریں۔",
+        "ar": "إن وقع هذا الخطأ فلا يجوز قطع المناسك بل يجب إتمامها واستفتاء عالم مؤهل فوراً.",
+        "hi": "ऐसी गंभीर भूल होने पर भी हज अधूरा न छोड़ें—शेष अरकान पूरे करें और तुरंत वरिष्ठ मुफ़्ती से मार्गदर्शन लें।"
+      }
+    },
+    {
+      "id": "fiqh_23_hajj_badal",
+      "category": { "en": "Proxy Hajj", "ur": "حجِ بدل", "ar": "الحج عن الغير (البدل)", "hi": "हज-ए-बदल" },
+      "issue": {
+        "en": "23. Hajj al-Badal (Proxy Hajj): On Behalf of a Deceased or Permanently Incapacitated Person",
+        "ur": "23۔ حجِ بدل: مرحوم یا دائمی معذور شخص کی طرف سے حج کے شرائط و احکام",
+        "ar": "٢٣. الحج عن الميت والعاجز عجزاً دائماً (حج البدل) وشروط النائب",
+        "hi": "23. हज-ए-बदल: दिवंगत या स्थायी रूप से असमर्थ व्यक्ति की ओर से हज की शर्तें"
+      },
+      "hanafi": {
+        "en": "Permitted for a deceased person (who died with Hajj obligatory or willed it) OR a living person permanently unable to travel due to chronic illness/old age. In Hanafi Fiqh, the proxy (Ma'mur) should preferably have performed his own Hajj first (doing so without one's own Fard Hajj is Makruh Tahrimi if Hajj was already obligatory on him, though valid).",
+        "ur": "مرحوم یا دائمی معذور/شدید بوڑھے شخص کی طرف سے حجِ بدل جائز ہے۔ افضل اور ضروری ہے کہ حجِ بدل کرنے والا پہلے اپنا فرض حج کر چکا ہو (اپنا فرض باقی ہوتے ہوئے کرنا مکروہِ تحریمی ہے)۔",
+        "ar": "يجوز عن الميت والمعضوب العاجز دائماً؛ والأولى بل يشترط كراهةً تحريمية أن يكون النائب قد حج عن نفسه أولاً إن كان الحج واجباً عليه.",
+        "hi": "दिवंगत या स्थायी रूप से असमर्थ जीवित व्यक्ति की ओर से हज-ए-बदल जायज़ है। बेहतर व आवश्यक है कि प्रतिनिधि पहले अपना फ़र्ज़ हज कर चुका हो।"
+      },
+      "maliki": {
+        "en": "Permitted for a deceased person who left a bequest (Wasiyyah) or whose heirs voluntarily perform it for them; regarding a living chronically incapacitated person, the standard Maliki view is that Hajj is not obligatory upon one who lacks physical ability (so proxy for the living is not required/established in the relied-upon view).",
+        "ur": "مرحوم کی وصیت یا ورثاء کی طرف سے حجِ بدل جائز ہے؛ معتمد مالکی قول میں زندہ معذور پر بدنی عجز کے سبب حج ساقط ہو جاتا ہے لہٰذا اس کی طرف سے بدل لازم نہیں۔",
+        "ar": "يجوز عن الميت (خاصة بوصيته) ويُكره بغيرها، ولا يصح عن الحي العاجز في المشهور عند المالكية لسقوط الوجوب عنه لعدم الاستطاعة البدنية.",
+        "hi": "दिवंगत की वसीयत या वारिसों द्वारा हज-ए-बदल जायज़ है; प्रचलित मालिकी मत में स्थायी रूप से असमर्थ जीवित व्यक्ति पर हज अनिवार्य ही नहीं होता।"
+      },
+      "shafii": {
+        "en": "Permitted and obligatory (if financially able) for BOTH a deceased person who owed Fard Hajj AND a living permanently incapacitated person (Ma'dub). Strict condition: the proxy MUST have already performed his/her own Hajj first (Abu Dawud 1811).",
+        "ur": "مرحوم (جس پر حج فرض تھا) اور زندہ دائمی معذور (معضوب) دونوں کی طرف سے جائز بلکہ استطاعتِ مالی کی صورت میں لازم ہے۔ شرط ہے کہ نائب پہلے اپنا حج کر چکا ہو (ابوداؤد 1811)۔",
+        "ar": "يجوز ويجب مع القدرة المالية عن الميت وعن الحي المعضوب؛ ويُشترط لصحته أن يكون النائب قد حج عن نفسه أولاً (أبو داود ١٨١١).",
+        "hi": "दिवंगत और स्थायी रूप से असमर्थ जीवित व्यक्ति (मअदूब) दोनों की ओर से जायज़ है। अनिवार्य शर्त है कि प्रतिनिधि पहले अपना हज कर चुका हो (अबू दाऊद 1811)।"
+      },
+      "hanbali": {
+        "en": "Permitted (and required if financially able) for both a deceased person and a living permanently incapacitated person (Ma'dub). Strict condition: the proxy MUST have already performed his/her own obligatory Hajj first; if not, the Hajj converts to the proxy's own Hajj.",
+        "ur": "مرحوم اور زندہ دائمی معذور دونوں کی طرف سے جائز ہے۔ شرط ہے کہ نائب اپنا فرض حج پہلے ادا کر چکا ہو، ورنہ وہ حج خود نائب کی طرف سے ہو جائے گا۔",
+        "ar": "يجوز عن الميت والحي العاجز عجزاً لا يُرجى برؤه، وشرطه أن يكون النائب قد حج عن نفسه أولاً وإلا انصرف عن نفسه.",
+        "hi": "दिवंगत और स्थायी रूप से असमर्थ जीवित व्यक्ति दोनों की ओर से मान्य है। अनिवार्य शर्त है कि प्रतिनिधि पहले अपना हज कर चुका हो।"
+      },
+      "evidenceSummary": {
+        "en": "Sahih al-Bukhari 1513 (Khath'amiyyah woman asked about her elderly father unable to sit on a mount; the Prophet ﷺ said: 'Perform Hajj on his behalf'), Bukhari 1852 (Hajj for deceased mother), and Sunan Abi Dawud 1811 (Hadith of Shubrumah: 'Perform Hajj for yourself, then perform Hajj for Shubrumah').",
+        "ur": "بخاری 1513 (خثعمیہ خاتون کے بوڑھے والد کی طرف سے حج کا حکم)، بخاری 1852 (مرحومہ والدہ کی طرف سے حج) اور ابوداؤد 1811 (حدیثِ شبرمہ: پہلے اپنا حج کرو پھر شبرمہ کی طرف سے)۔",
+        "ar": "حديث الخثعمية «حجي عن أبيك» (البخاري ١٥١٣)، وحديث الجهنية عن أمها المتوفاة (البخاري ١٨٥٢)، وحديث «حج عن نفسك ثم حج عن شبرمة» (أبو داود ١٨١١).",
+        "hi": "बुख़ारी 1513 (बुज़ुर्ग पिता की ओर से हज), बुख़ारी 1852 (दिवंगत माता की ओर से हज) व अबू दाऊद 1811 (पहले अपना हज करो फिर शुब्रुमा की ओर से)।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether financial ability alone triggers Hajj via proxy for a permanently sick living person (Hanafi/Shafi'i/Hanbali) or physical ability is a prerequisite (Maliki), plus whether Shubrumah's Hadith is a validity condition.",
+        "ur": "کیا محض مالی استطاعت سے دائمی معذور پر حجِ بدل واجب ہو جاتا ہے (جمہور) یا بدنی قدرت شرط ہے (مالکی)، نیز حدیثِ شبرمہ کا درجہ۔",
+        "ar": "هل الاستطاعة بالمال تكفي لوجوب الإنابة عن الحي المعضوب، وهل سبق حج النائب عن نفسه شرط صحة أم أولوية.",
+        "hi": "क्या केवल आर्थिक क्षमता से स्थायी बीमार पर हज-ए-बदल लागू होता है, और प्रतिनिधि का पहले हज करना वैधता की शर्त है या प्राथमिकता।"
+      },
+      "reference": "Sahih al-Bukhari 1513, 1852; Sunan Abi Dawud 1811; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Choose a trustworthy, pious proxy who has ALREADY performed their own Hajj, never performs Hajj for multiple people in the same year (1 person per Hajj only), and does not turn Hajj al-Badal into commercial profit-making.",
+        "ur": "حجِ بدل کے لیے ایسے دیانتدار اور باعمل شخص کا انتخاب کریں جو پہلے اپنا حج کر چکا ہو، ایک سال میں صرف ایک ہی شخص کی طرف سے حج کرے، اور اسے محض کاروبار نہ بنائے۔",
+        "ar": "اختر نائباً ثقةً قد حج عن نفسه، ولا يصح أن يحج النائب عن أكثر من شخص واحد في العام نفسه، وتُجتنب المتاجرة بالنيابة.",
+        "hi": "विश्वसनीय व नेक प्रतिनिधि चुनें जो अपना हज पहले कर चुका हो, एक वर्ष में केवल एक व्यक्ति की ओर से हज करे और इसे व्यापार न बनाए।"
+      },
+      "consultScholarNote": {
+        "en": "Confirm from which location the proxy enters Ihram (deceased's home country vs. Meeqat) and expense funding rules with a Mufti.",
+        "ur": "حجِ بدل کے اخراجات اور میقات کی تعیین کے لیے مفتی سے تفصیلی رہنمائی حاصل کریں۔",
+        "ar": "استفتِ عالماً في تفصيل نفقة حج البدل ومن أين يُحرم النائب (من بلد المنيب أم من الميقات).",
+        "hi": "हज-ए-बदल के खर्च और मीक़ात के नियम जानने के लिए योग्य विद्वान से सलाह लें।"
+      }
+    },
+    {
+      "id": "fiqh_24_illness_wheelchair_proxy_rami",
+      "category": { "en": "Special Needs & Accessibility", "ur": "بیماری، وہیل چیئر اور وکالتِ رمی", "ar": "المرض والعربات والنيابة في الرمي", "hi": "बीमारी, व्हीलचेयर व प्रतिनिधि रमी" },
+      "issue": {
+        "en": "24. Wheelchair/Carried Tawaf & Sa'i and Appointing a Proxy for Stoning (Rami)",
+        "ur": "24۔ وہیل چیئر/سواری پر طواف و سعی اور معذور کی طرف سے رمی میں وکالت",
+        "ar": "٢٤. الطواف والسعي بالعربة (الكرسي المتحرك) والتوكيل في رمي الجمرات للعاجز",
+        "hi": "24. व्हीलचेयर/सवारी पर तवाफ़ व सई और असमर्थ व्यक्ति की ओर से रमी में प्रतिनिधि"
+      },
+      "hanafi": {
+        "en": "Wheelchair/carried Tawaf & Sa'i are 100% valid with ZERO Dam when there is a valid excuse (old age, illness, weakness); walking without excuse is Wajib (riding without excuse incurs Dam). Appointing a proxy for Rami is valid for someone unable to walk/reach Jamarat even on a mount or facing genuine medical danger.",
+        "ur": "بیماری، بڑھاپے یا کمزوری کے عذر سے وہیل چیئر یا الیکٹرک کارٹ پر طواف و سعی بالکل صحیح اور بلا کسی دم کے ہیں (بلا عذر سواری پر دم)۔ جو شخص جمرہ تک پہنچنے سے عاجز ہو یا شدید خطرہ ہو اس کی طرف سے وکیل کا رمی کرنا درست ہے۔",
+        "ar": "يصح الطواف والسعي بالعربة للعذر (كالمرض والشيخوخة) بلا دم، ويجوز التوكيل في الرمي لمن عجز عن الوصول بنفسه أو خشي ضرراً محققاً.",
+        "hi": "बीमारी, बुढ़ापे या कमज़ोरी के कारण व्हीलचेयर/कार्ट पर तवाफ़ व सई पूर्णतः वैध व बिना किसी दम के हैं। जमरह तक पहुँचने में असमर्थ या गंभीर ख़तरे वाले व्यक्ति की ओर से प्रतिनिधि रमी वैध है।"
+      },
+      "maliki": {
+        "en": "Walking in Tawaf & Sa'i is Wajib for the able-bodied (riding without excuse incurs Dam), but riding/wheelchair for the sick, elderly, or weak is fully valid with ZERO Dam. Proxy Rami is permitted for the sick/unable who cannot reach safely.",
+        "ur": "قادر کے لیے پیدل چلنا واجب ہے، مگر بیمار، ضعیف و معذور کے لیے وہیل چیئر پر طواف و سعی بلا کسی دم کے صحیح ہیں اور معذور کے لیے رمی میں وکالت جائز ہے۔",
+        "ar": "المشي واجب على القادر، ويصح ركوب العربة للمريض والعاجز بلا دم، ويجوز التوكيل في الرمي للعاجز.",
+        "hi": "सक्षम के लिए पैदल चलना वाजिब है, पर बीमार व वृद्ध हेतु व्हीलचेयर बिना दम के वैध है और असमर्थ व्यक्ति के लिए प्रतिनिधि रमी जायज़ है।"
+      },
+      "shafii": {
+        "en": "Riding/wheelchair for Tawaf and Sa'i is valid with NO Dam (even without excuse walking is Sunnah in the relied-upon Shafi'i view, though walking is far more rewarded). Proxy Rami is fully valid for anyone unable to throw personally due to illness, frailty, or serious harm.",
+        "ur": "وہیل چیئر پر طواف و سعی بلا کسی دم کے صحیح ہیں (پیدل چلنا افضل و مسنون ہے)۔ بیمار، ضعیف یا معذور شخص کی طرف سے رمی میں وکالت مکمل درست ہے۔",
+        "ar": "يصح الطواف والسعي راكباً بلا دم (والمشي أفضل وسنة)، وتصح الاستنابة في الرمي للمريض والعاجز الذي لا يطيق الوصول.",
+        "hi": "व्हीलचेयर पर तवाफ़ व सई बिना किसी दम के वैध हैं (पैदल चलना अधिक पुण्यदायक है)। बीमार व अशक्त हेतु प्रतिनिधि रमी पूर्णतः वैध है।"
+      },
+      "hanbali": {
+        "en": "Walking is Wajib for the able-bodied (per the standard school), while wheelchair/electric cart for the sick, elderly, pregnant, or weak is completely valid with ZERO Dam (Prophet ﷺ performed Tawaf riding when needed, Bukhari 1612). Proxy Rami is valid for the sick, elderly, children, and those fearing severe harm.",
+        "ur": "قادر کے لیے پیدل چلنا واجب، مگر بیمار، بزرگ، حاملہ یا کمزور کے لیے وہیل چیئر پر طواف و سعی بلا دم کے بالکل درست ہیں (بخاری 1612)۔ بیمار، ضعیف اور معذور کی طرف سے وکیل کی رمی درست ہے۔",
+        "ar": "يصح الطواف والسعي بالعربة للمريض والضعيف والمسن بلا دم (فقد طاف النبي ﷺ راكباً للحاجة — البخاري ١٦١٢)، وتجوز النيابة في الرمي للعاجز.",
+        "hi": "बीमार, वृद्ध, गर्भवती या कमज़ोर के लिए व्हीलचेयर पर तवाफ़ व सई बिना दम के पूर्णतः वैध हैं (बुख़ारी 1612)। असमर्थ के लिए प्रतिनिधि रमी मान्य है।"
+      },
+      "evidenceSummary": {
+        "en": "Sahih al-Bukhari 1612 & 1633 (The Prophet ﷺ performed Tawaf riding his camel so people could see him and ask questions, and permitted Umm Salamah RA to perform Tawaf riding when she was ill) + Jabir RA reporting they threw pebbles on behalf of children (Tirmidhi 929; Ibn Majah 3038).",
+        "ur": "بخاری 1612 و 1633 (نبی ﷺ کا سواری پر طواف اور بیمار حضرت امِ سلمہؓ کو سواری پر طواف کی اجازت) اور حضرت جابرؓ کی روایت کہ ہم بچوں کی طرف سے رمی کرتے تھے (ترمذی 929)۔",
+        "ar": "طواف النبي ﷺ على بعيره وإذنه لأم سلمة بالطواف راكبةً وهي تشتكي (البخاري ١٦١٢، ١٦٣٣)، وحديث جابر في الرمي عن الصبيان (الترمذي ٩٢٩).",
+        "hi": "बुख़ारी 1612 व 1633 (पैगंबर ﷺ ने ऊँट पर तवाफ़ किया और बीमार उम्मे सलमा को सवारी पर तवाफ़ की अनुमति दी) और तिर्मिज़ी 929।"
+      },
+      "causeOfDisagreement": {
+        "en": "All four agree 100% that elderly, sick, or disabled pilgrims have ZERO penalty using wheelchairs/carts or appointing a Rami proxy; they differ only on an able-bodied person riding without any excuse.",
+        "ur": "بیمار، بزرگ اور معذور کے لیے وہیل چیئر اور وکالتِ رمی کے جواز پر چاروں مسالک 100 فیصد متفق ہیں؛ اختلاف صرف تندرست شخص کے بلا عذر سواری پر ہے۔",
+        "ar": "اتفق الأربعة تماماً على جواز العربة والنيابة في الرمي للعاجز والمريض بلا دم، وإنما الخلاف في القادر بلا عذر.",
+        "hi": "बीमार, वृद्ध और दिव्यांग हेतु व्हीलचेयर व प्रतिनिधि रमी की वैधता पर चारों मज़हब 100% सहमत हैं।"
+      },
+      "reference": "Sahih al-Bukhari 1612, 1633; Jami' at-Tirmidhi 929; Al-Mughni; Al-Majmu'; Al-Hidayah; Saudi MOIA Guide",
+      "practicalConsequence": {
+        "en": "Elderly, injured, or medically fragile pilgrims should use official Masjid al-Haram wheelchairs/electric carts without guilt! For proxy Rami, the proxy throws his own 7 pebbles at each Jamarah first, then throws 7 pebbles for the excused person at the same Jamarah before moving to the next.",
+        "ur": "بزرگ اور بیمار افراد بغیر کسی جھجھک مسجدِ حرام کی سرکاری وہیل چیئر یا الیکٹرک کارٹ استعمال کریں! رمی کا وکیل ہر جمرے پر پہلے اپنی 7 کنکریاں مارے اور پھر اسی جگہ معذور کی طرف سے 7 کنکریاں مارے۔",
+        "ar": "ليستخدم المسنون والمرضى العربات الرسمية بالمسجد الحرام مطمئنين بلا أي حرج؛ وفي النيابة بالرمي يرمي الوكيل عن نفسه أولاً عند كل جمرة ثم عن موكله في الموقف نفسه.",
+        "hi": "वृद्ध व बीमार बिना किसी संकोच मस्जिद-अल-हरम की आधिकारिक व्हीलचेयर/कार्ट का उपयोग करें! प्रतिनिधि पहले प्रत्येक जमरह पर अपनी 7 कंकरियाँ मारे, फिर वहीं असमर्थ व्यक्ति की ओर से 7 मारे।"
+      },
+      "consultScholarNote": {
+        "en": "A healthy young person should NOT appoint a proxy for Rami merely to skip walking—if able to walk at night when crowds are thin, go personally.",
+        "ur": "تندرست شخص محض سستی کی وجہ سے رمی کی وکالت نہ دے؛ رات کے کم رش والے اوقات میں خود جا کر رمی کرے۔",
+        "ar": "لا يجوز للقادر الصحيح التوكيل في الرمي كسلاً ما دام يستطيع الرمي بنفسه ولو ليلاً عند خفة الزحام.",
+        "hi": "स्वस्थ व्यक्ति केवल आलस्य से प्रतिनिधि न बनाए—कम भीड़ वाले रात्रि समय में स्वयं जाकर रमी करे।"
+      }
+    },
+    {
+      "id": "fiqh_25_ihsaar_ishtirat",
+      "category": { "en": "Emergencies & Obstruction", "ur": "احصار اور اشتراط", "ar": "الإحصار والاشتراط", "hi": "अवरोध (इहसार) व शर्त" },
+      "issue": {
+        "en": "25. Being Prevented from Completing Hajj/Umrah (Ihsaar) & Conditional Ihram (Ishtirat)",
+        "ur": "25۔ احصار (راستے میں رک جانا/بیماری) اور احرام میں شرط لگانے (اشتراط) کا حکم",
+        "ar": "٢٥. أحكام الإحصار (المنع من إتمام النسك) وحكم الاشتراط عند الإحرام",
+        "hi": "25. इहसार (यात्रा/बीमारी से रुकावट) और इहराम में शर्त (इश्तिरात) लगाने का नियम"
+      },
+      "hanafi": {
+        "en": "Ihsaar applies to ANY genuine prevention—enemy, severe illness, injury, lost passport/visa blockade—stopping the pilgrim from reaching the House/Arafat. Exit Ihram by sending a Hady sacrifice to be slaughtered in the Haram (after which exit Ihram; shaving is recommended), and make up the missed Hajj/Umrah later. Conditional Ihram (Ishtirat) is NOT legally effective in Hanafi Fiqh.",
+        "ur": "دشمن، شدید بیماری، حادثہ یا قانونی رکاوٹ سب احصار میں شامل ہیں۔ محصر حدودِ حرم میں ایک دم (ہدی) ذبح کروائے اور ذبح کے بعد احرام کھول دے، اور بعد میں قضا کرے۔ حنفی فقہ میں اشتراط (شرط لگانے) سے دم ساقط نہیں ہوتا۔",
+        "ar": "يشمل الإحصار العدو والمرض ونحوهما؛ ويتحلل المحصر بذبح هدي في الحرم ثم يحل وعليه القضاء، ولا يُشرع الاشتراط عند الحنفية.",
+        "hi": "शत्रु, गंभीर बीमारी या किसी भी वास्तविक रुकावट पर इहसार लागू है; हरम में हदी ज़बह कराकर इहराम खोलें और बाद में क़ज़ा करें। हनफ़ी मत में इश्तिरात प्रभावी नहीं।"
+      },
+      "maliki": {
+        "en": "Ihsaar is restricted specifically to enemy blockade (not ordinary illness). A sick pilgrim who cannot proceed stays in Ihram until recovered (or exits via Umrah if Arafat was missed). Conditional Ihram (Ishtirat) is disliked and ineffective in Maliki Fiqh.",
+        "ur": "احصار صرف دشمن کی رکاوٹ کے ساتھ خاص ہے؛ بیمار شخص شفا کا انتظار کرے (اگر عرفات فوت ہو جائے تو عمرہ کر کے احرام کھولے)۔ اشتراط مالکی فقہ میں معتبر نہیں۔",
+        "ar": "يختص الإحصار بالعدو فقط، أما المريض فيبقى محرماً حتى يقدر أو يتحلل بعمرة إن فاته الوقوف، والاشتراط غير معتبر عند المالكية.",
+        "hi": "इहसार केवल शत्रु अवरोध तक सीमित है; बीमार व्यक्ति ठीक होने तक प्रतीक्षा करे। मालिकी मत में इश्तिरात मान्य नहीं।"
+      },
+      "shafii": {
+        "en": "Ihsaar applies to enemy blockade (and in an emergency medical view, severe obstruction if Ishtirat was made): exit Ihram by sacrificing a sheep where prevented + shaving/trimming with Niyyah of Tahallul. Conditional Ihram (Ishtirat — saying 'If an obstacle prevents me, my place of exit is where You hold me') IS permitted when genuinely fearing illness or obstruction (Bukhari 5089), letting one exit without Dam.",
+        "ur": "دشمن کے محاصرے پر احصار ثابت ہے (قربانی و حلق کے ساتھ تحلل)۔ بیماری یا رکاوٹ کے خوف پر احرام باندھتے وقت اشتراط (شرط لگانا — بخاری 5089) جائز ہے جس سے رکاوٹ کی صورت میں بغیر دم احرام کھل جاتا ہے۔",
+        "ar": "الإحصار بالعدو يبيح التحلل بالهدي والحلق؛ ويُشرع الاشتراط عند الإحرام لمن خاف مرضاً أو مانعاً (البخاري ٥٠٨٩) فيتحلل به بلا دم.",
+        "hi": "शत्रु अवरोध पर क़ुर्बानी व हल्क़ से इहराम खोलें। बीमारी या बाधा का डर होने पर इहराम बाँधते समय शर्त (इश्तिरात — बुख़ारी 5089) लगाना वैध है, जिससे बाधा आने पर बिना दम इहराम खुल जाता है।"
+      },
+      "hanbali": {
+        "en": "Standard Hanbali view restricts classical Ihsaar to enemy blockade, BUT explicitly recommends Conditional Ihram (Ishtirat: 'Allahumma mahilli haythu habastani') for anyone fearing illness, travel disruption, or medical emergency (Bukhari 5089)—if prevented, they exit Ihram immediately with ZERO Dam and ZERO Qada (unless Fard Hajj was still owed).",
+        "ur": "معتمد قول میں احصار دشمن سے خاص ہے، مگر بیماری، حادثے یا سفری رکاوٹ کے اندیشے پر احرام کے وقت اشتراط (بخاری 5089) مستحب ہے—جس کی برکت سے رکاوٹ پر بغیر کسی دم کے احرام کھل جاتا ہے۔",
+        "ar": "يُستحب الاشتراط عند الإحرام لمن خشي عائقاً (اللهم محلي حيث حبستني — البخاري ٥٠٨٩)، فإذا حُبس بمرض أو غيره تحلل فوراً بلا دم ولا قضاء (ما لم يكن حج الفريضة في ذمته).",
+        "hi": "बीमारी या यात्रा बाधा का डर होने पर इहराम के समय इश्तिरात ('अल्लाहुम्मा महिल्ली हैसु हबस्तनी' — बुख़ारी 5089) मुस्तहब है—बाधा आने पर बिना दम इहराम खुल जाता है।"
+      },
+      "evidenceSummary": {
+        "en": "Quran 2:196 ('But if you are prevented, then offer what can be obtained with ease of sacrificial animals') and Sahih al-Bukhari 5089 / Sahih Muslim 1207 (The Prophet ﷺ instructed Duba'ah bint az-Zubayr RA, who was ill, to stipulate: 'My place of exiting Ihram is wherever You detain me').",
+        "ur": "قرآن 2:196 (فَإِنْ أُحْصِرْتُمْ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ) اور بخاری 5089 / مسلم 1207 (بیمار صحابیہ ضباعہ بنتِ زبیرؓ کو اشتراط کی تلقین)۔",
+        "ar": "قوله تعالى ﴿فَإِنْ أُحْصِرْتُمْ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ﴾ (البقرة ١٩٦)، وحديث ضباعة بنت الزبير في الاشتراط (البخاري ٥٠٨٩، مسلم ١٢٠٧).",
+        "hi": "क़ुरआन 2:196 (इहसार का आदेश) और बुख़ारी 5089 / मुस्लिम 1207 (बीमार सहाबिया दुबाआ बिंत ज़ुबैर को इश्तिरात का निर्देश)।"
+      },
+      "causeOfDisagreement": {
+        "en": "Whether the Qur'anic word 'Uhsirtum' covers all obstacles including illness (Hanafi) or military blockade like Hudaybiyyah (majority), and whether Duba'ah's Hadith is a general legislation (Shafi'i/Hanbali) or a specific case (Hanafi/Maliki).",
+        "ur": "آیت میں «أُحصرتم» کا عموم (بیماری و دشمن دونوں) اور حدیثِ ضباعہؓ کے عمومی حکم ہونے یا خاص ہونے میں اختلاف۔",
+        "ar": "شمول لفظ الإحصار للمرض والعدو، وهل حديث ضباعة في الاشتراط تشريع عام أم خاص بحالتها.",
+        "hi": "क्या इहसार में बीमारी व शत्रु दोनों शामिल हैं, और क्या दुबाआ (रज़ि.) की हदीस सामान्य नियम है या विशेष मामला।"
+      },
+      "reference": "Quran 2:196; Sahih al-Bukhari 5089; Sahih Muslim 1207; Bidayat al-Mujtahid; Al-Mughni; Al-Majmu'; Al-Hidayah",
+      "practicalConsequence": {
+        "en": "Pilgrims with fragile health, advanced pregnancy, or high risk of medical hospitalization may ask their scholar about stipulating Ishtirat before entering Ihram; if an emergency prevents completing rituals, never simply take off Ihram clothes without proper Fiqh guidance.",
+        "ur": "شدید بیمار یا خطرے میں مبتلا افراد احرام سے پہلے اشتراط کے متعلق عالم سے مشورہ کریں؛ اور اگر کسی ہنگامی صورتِ حال میں مناسک رک جائیں تو بغیر شرعی رہنمائی احرام نہ اتاریں۔",
+        "ar": "المرضى ذوو الحالات الحرجة يستشيرون عالماً حول الاشتراط قبل الإحرام، وعند وقوع طارئ يمنع الإتمام لا يجوز خلع الإحرام دون استفتاء فقهي.",
+        "hi": "गंभीर बीमारी या आपात जोखिम वाले यात्री इहराम से पहले विद्वान से इश्तिरात के बारे में पूछें; किसी बाधा पर बिना फ़िक़्ही मार्गदर्शन इहराम न उतारें।"
+      },
+      "consultScholarNote": {
+        "en": "Emergency exit from Ihram (Tahallul of Ihsaar) always requires verifying whether you owe a Haram sacrifice and/or future Qada—consult a qualified scholar immediately.",
+        "ur": "احصار کی صورت میں قربانی اور قضا کی تفصیل کے لیے فوراً مستند مفتی سے رجوع کریں۔",
+        "ar": "تحديد وجوب الهدي أو القضاء عند الإحصار يتطلب استفتاء عالم مؤهل لظرفك الخاص.",
+        "hi": "इहसार की स्थिति में क़ुर्बानी व क़ज़ा की पुष्टि के लिए तुरंत योग्य विद्वान से परामर्श लें।"
+      }
+    }
+  ]
+}

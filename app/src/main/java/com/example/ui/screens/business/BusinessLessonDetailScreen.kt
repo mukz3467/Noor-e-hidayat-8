@@ -39,9 +39,21 @@ fun BusinessLessonDetailScreen(
     onToggleCompleted: () -> Unit,
     onSaveNote: (String) -> Unit,
     onSaveQuizScore: (Int, Int) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    bookDocument: BusinessBookDocument? = null,
+    pageProgress: BusinessPageProgressEntity? = null,
+    pageBookmarksMap: Map<String, BusinessPageBookmarkEntity> = emptyMap(),
+    pageNotesMap: Map<String, BusinessPageNoteEntity> = emptyMap(),
+    resolveQuranCitations: (List<BusinessQuranRefSpec>) -> List<BusinessQuranCitation> = { emptyList() },
+    resolveRelatedTitle: (String) -> String? = { null },
+    onRecordPageRead: (Int, Int) -> Unit = { _, _ -> },
+    onTogglePageBookmark: (Int, String) -> Unit = { _, _ -> },
+    onSavePageNote: (Int, String) -> Unit = { _, _ -> },
+    onOpenRelatedItem: (String) -> Unit = {}
 ) {
     val checklistChecked = remember(lesson.id) { mutableStateMapOf<Int, Boolean>() }
+    val hasVerifiedBook = bookDocument?.isComplete20PageBook == true
+    var isBookMode by remember(lesson.id, hasVerifiedBook) { mutableStateOf(hasVerifiedBook) }
 
     Scaffold(
         topBar = {
@@ -52,15 +64,50 @@ fun BusinessLessonDetailScreen(
             )
         }
     ) { innerPadding ->
-        LazyColumn(
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+        Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
                 .background(MaterialTheme.colorScheme.background)
                 .testTag("lesson_detail_${lesson.id}")
         ) {
+            if (hasVerifiedBook && bookDocument != null) {
+                BusinessDetailModeToggle(
+                    isBookMode = isBookMode,
+                    totalPages = bookDocument.pages.size,
+                    language = language,
+                    onSelectBookMode = { isBookMode = it },
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                )
+            }
+
+            if (hasVerifiedBook && isBookMode && bookDocument != null) {
+                BusinessBookReaderContent(
+                    book = bookDocument,
+                    pageProgress = pageProgress,
+                    pageBookmarksMap = pageBookmarksMap,
+                    pageNotesMap = pageNotesMap,
+                    hadithCatalog = hadithCatalog,
+                    language = language,
+                    resolveQuranCitations = resolveQuranCitations,
+                    resolveRelatedTitle = resolveRelatedTitle,
+                    onRecordPageRead = onRecordPageRead,
+                    onTogglePageBookmark = onTogglePageBookmark,
+                    onSavePageNote = onSavePageNote,
+                    onOpenRelatedItem = onOpenRelatedItem,
+                    modifier = Modifier.weight(1f)
+                )
+            } else {
+                LazyColumn(
+                    contentPadding = PaddingValues(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.weight(1f).fillMaxWidth()
+                ) {
+                    if (!hasVerifiedBook) {
+                        item {
+                            BusinessStagedBookNoticeCard(language = language)
+                        }
+                    }
             // Parts 1–4: Header, 3D Visual Artwork, Category, Title, Learning Objectives
             item {
                 val lessonArtRes = remember(lesson.id) { BusinessVisualThemeResolver.forLesson(lesson) }
@@ -298,7 +345,16 @@ fun BusinessLessonDetailScreen(
             }
 
             item {
+                com.example.ui.components.ResearchChapterSection(
+                    lessonId = lesson.id,
+                    language = language
+                )
+            }
+
+            item {
                 SourceRefsSection(lesson.sources, language)
+            }
+                }
             }
         }
     }

@@ -34,10 +34,12 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
+import com.example.data.learning.*
 import com.example.data.model.*
 import com.example.data.repository.QuranAudioManager
 import com.example.data.repository.QuranLearningRepository
 import com.example.ui.components.*
+import com.example.ui.screens.learning.*
 
 @Composable
 fun LearningScreen(
@@ -62,6 +64,12 @@ fun LearningScreen(
     var progressRefreshTrigger by remember { mutableIntStateOf(0) }
     val progress = remember(progressRefreshTrigger) {
         QuranLearningRepository.getProgress(context)
+    }
+    val bookManifestEntries = remember {
+        QuranLearningBookLoader.loadManifest(context)
+    }
+    val bookManifestMap = remember(bookManifestEntries) {
+        bookManifestEntries.associateBy { it.lessonId }
     }
 
     LaunchedEffect(Unit) {
@@ -181,6 +189,7 @@ fun LearningScreen(
                         LessonDetailContent(
                             stage = activeStage,
                             lesson = activeLesson,
+                            manifestEntry = bookManifestMap[activeLesson.id],
                             language = language,
                             isCompleted = progress.completedLessonIds.contains(activeLesson.id),
                             onLessonOpened = {
@@ -208,7 +217,13 @@ fun LearningScreen(
                                 progressRefreshTrigger++
                             },
                             onNavigateLesson = { targetLessonId ->
-                                selectedLessonId = targetLessonId
+                                val target = QuranLearningRepository.getLessonById(targetLessonId)
+                                if (target != null) {
+                                    selectedStageNumber = target.stageNumber
+                                    selectedLessonId = target.id
+                                } else {
+                                    selectedLessonId = targetLessonId
+                                }
                             }
                         )
                     }
@@ -216,6 +231,7 @@ fun LearningScreen(
                     activeStage != null -> {
                         StageDetailContent(
                             stage = activeStage,
+                            manifestMap = bookManifestMap,
                             language = language,
                             progress = progress,
                             stage7ToolTab = stage7ToolTab,
@@ -243,6 +259,7 @@ fun LearningScreen(
                         AcademyRoadmapContent(
                             language = language,
                             progress = progress,
+                            manifestEntries = bookManifestEntries,
                             completedCurriculumCount = completedCurriculumCount,
                             totalCurriculumCount = totalCurriculumCount,
                             searchQuery = searchQuery,
@@ -270,6 +287,7 @@ fun LearningScreen(
 private fun AcademyRoadmapContent(
     language: AppLanguage,
     progress: StudentAcademyProgress,
+    manifestEntries: List<LearningBookManifestEntry>,
     completedCurriculumCount: Int,
     totalCurriculumCount: Int,
     searchQuery: String,
@@ -564,6 +582,13 @@ private fun AcademyRoadmapContent(
             }
         } else {
             item {
+                LearningBookLibraryStatusBanner(
+                    manifestEntries = manifestEntries,
+                    language = language
+                )
+            }
+
+            item {
                 Text(
                     text = roadmapHeading,
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
@@ -696,6 +721,7 @@ private fun AcademyRoadmapContent(
 @Composable
 private fun StageDetailContent(
     stage: AcademyStage,
+    manifestMap: Map<String, LearningBookManifestEntry>,
     language: AppLanguage,
     progress: StudentAcademyProgress,
     stage7ToolTab: Int,
@@ -873,20 +899,41 @@ private fun StageDetailContent(
                                 overflow = TextOverflow.Ellipsis
                             )
                             Spacer(modifier = Modifier.height(6.dp))
-                            Surface(
-                                shape = RoundedCornerShape(6.dp),
-                                color = if (isDone) Color(0xFF16A34A).copy(alpha = 0.28f) else goldAccent.copy(alpha = 0.18f),
-                                border = BorderStroke(
-                                    0.6.dp,
-                                    if (isDone) Color(0xFF4ADE80).copy(alpha = 0.65f) else goldAccent.copy(alpha = 0.50f)
-                                )
+                            val lessonManifest = manifestMap[lesson.id]
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                verticalAlignment = Alignment.CenterVertically
                             ) {
-                                Text(
-                                    text = if (isDone) completedLabel else notCompletedLabel,
-                                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                                    color = if (isDone) Color(0xFF86EFAC) else goldAccent,
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
-                                )
+                                Surface(
+                                    shape = RoundedCornerShape(6.dp),
+                                    color = if (isDone) Color(0xFF16A34A).copy(alpha = 0.28f) else goldAccent.copy(alpha = 0.18f),
+                                    border = BorderStroke(
+                                        0.6.dp,
+                                        if (isDone) Color(0xFF4ADE80).copy(alpha = 0.65f) else goldAccent.copy(alpha = 0.50f)
+                                    )
+                                ) {
+                                    Text(
+                                        text = if (isDone) completedLabel else notCompletedLabel,
+                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                        color = if (isDone) Color(0xFF86EFAC) else goldAccent,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                    )
+                                }
+                                if (lessonManifest?.isCompleteVerified == true) {
+                                    Surface(
+                                        shape = RoundedCornerShape(6.dp),
+                                        color = Color(0xFF0A4D38).copy(alpha = 0.88f),
+                                        border = BorderStroke(0.6.dp, goldAccent.copy(alpha = 0.78f)),
+                                        modifier = Modifier.testTag("lesson_verified_book_badge_${lesson.id}")
+                                    ) {
+                                        Text(
+                                            text = QuranLearningBookStrings.verifiedBookBadge(language, lessonManifest.englishPageCount),
+                                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = goldAccent,
+                                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                        )
+                                    }
+                                }
                             }
                         }
 
@@ -957,6 +1004,7 @@ private fun StageDetailContent(
 private fun LessonDetailContent(
     stage: AcademyStage,
     lesson: AcademyLesson,
+    manifestEntry: LearningBookManifestEntry?,
     language: AppLanguage,
     isCompleted: Boolean,
     onLessonOpened: () -> Unit,
@@ -968,6 +1016,67 @@ private fun LessonDetailContent(
 
     LaunchedEffect(lesson.id) {
         onLessonOpened()
+    }
+
+    val bookDocument = remember(lesson.id, manifestEntry?.bookAssetPath) {
+        if (manifestEntry?.isCompleteVerified == true) {
+            QuranLearningBookLoader.loadBook(context, lesson.id)
+        } else {
+            null
+        }
+    }
+    var isBookMode by remember(lesson.id, bookDocument != null) {
+        mutableStateOf(bookDocument != null)
+    }
+
+    // 20-page reader state (loaded & persisted offline via QuranLearningBookStorage)
+    val totalBookPages = (bookDocument?.pages?.size ?: 1).coerceAtLeast(1)
+    var bookStorageTick by remember(lesson.id) { mutableIntStateOf(0) }
+    val pageProgress = remember(lesson.id, bookStorageTick) {
+        QuranLearningBookStorage.getPageProgress(context, lesson.id)
+    }
+    val pageBookmarksMap = remember(lesson.id, bookStorageTick) {
+        QuranLearningBookStorage.getAllPageBookmarks(context)
+    }
+    val pageNotesMap = remember(lesson.id, bookStorageTick) {
+        QuranLearningBookStorage.getAllPageNotes(context)
+    }
+    var textScale by remember { mutableFloatStateOf(QuranLearningBookStorage.getTextScale(context)) }
+    var currentPageNum by remember(lesson.id) {
+        mutableIntStateOf((pageProgress?.lastReadPage ?: 1).coerceIn(1, totalBookPages))
+    }
+    var showTocDialog by remember(lesson.id) { mutableStateOf(false) }
+    var showInBookSearch by remember(lesson.id) { mutableStateOf(false) }
+    var inBookQuery by remember(lesson.id) { mutableStateOf("") }
+
+    LaunchedEffect(bookDocument?.lessonId, isBookMode, currentPageNum) {
+        if (bookDocument != null && isBookMode) {
+            QuranLearningBookStorage.recordPageRead(context, bookDocument.lessonId, currentPageNum, totalBookPages)
+            bookStorageTick++
+        }
+    }
+
+    val activeBookPage = remember(bookDocument, currentPageNum) {
+        bookDocument?.pages?.firstOrNull { it.pageNumber == currentPageNum } ?: bookDocument?.pages?.firstOrNull()
+    }
+    val bookmarkKey = if (activeBookPage != null) "${lesson.id}:${activeBookPage.pageNumber}" else ""
+    val existingPageNote = pageNotesMap[bookmarkKey]?.noteText.orEmpty()
+    var noteDraft by remember(bookmarkKey, existingPageNote) { mutableStateOf(existingPageNote) }
+    var noteSaved by remember(bookmarkKey) { mutableStateOf(false) }
+
+    val pageQuranCitations = remember(activeBookPage?.lessonId, activeBookPage?.pageNumber) {
+        if (activeBookPage != null) {
+            QuranLearningBookLoader.resolveQuranCitations(context, activeBookPage.quranReferences)
+        } else {
+            emptyList()
+        }
+    }
+    val bookSearchHits = remember(bookDocument, inBookQuery, language) {
+        if (bookDocument != null && inBookQuery.isNotBlank()) {
+            QuranLearningBookLoader.searchInBook(bookDocument, inBookQuery, language)
+        } else {
+            emptyList()
+        }
     }
 
     val currentIndex = stage.lessons.indexOfFirst { it.id == lesson.id }
@@ -1018,6 +1127,78 @@ private fun LessonDetailContent(
             .fillMaxSize()
             .testTag("lesson_detail_${lesson.id}")
     ) {
+        if (bookDocument != null) {
+            item(key = "ql_mode_toggle_${lesson.id}") {
+                LearningDetailModeToggle(
+                    isBookMode = isBookMode,
+                    totalPages = totalBookPages,
+                    language = language,
+                    onSelectBookMode = { isBookMode = it }
+                )
+            }
+        } else {
+            item(key = "ql_staged_notice_${lesson.id}") {
+                LearningStagedBookNoticeCard(language = language)
+            }
+        }
+
+        if (bookDocument != null && isBookMode && activeBookPage != null) {
+            val pagesReadSet = pageProgress?.pagesRead ?: setOf(currentPageNum)
+            val progressPct = ((pagesReadSet.size.coerceIn(1, totalBookPages) * 100f) / totalBookPages).toInt()
+            learningBookReaderItems(
+                book = bookDocument,
+                activePage = activeBookPage,
+                currentPageNum = currentPageNum,
+                totalPages = totalBookPages,
+                progressPct = progressPct,
+                textScale = textScale,
+                language = language,
+                isPageBookmarked = pageBookmarksMap.containsKey(bookmarkKey),
+                showInBookSearch = showInBookSearch,
+                inBookQuery = inBookQuery,
+                searchHits = bookSearchHits,
+                pageQuranCitations = pageQuranCitations,
+                noteDraft = noteDraft,
+                noteSaved = noteSaved,
+                resolveRelatedTitle = { relId ->
+                    QuranLearningRepository.getLessonById(relId)?.titleFor(language)
+                },
+                onOpenToc = { showTocDialog = true },
+                onToggleSearch = { showInBookSearch = !showInBookSearch },
+                onSearchQueryChange = { inBookQuery = it },
+                onSelectPage = { targetPage ->
+                    currentPageNum = targetPage.coerceIn(1, totalBookPages)
+                    showInBookSearch = false
+                },
+                onToggleBookmark = {
+                    QuranLearningBookStorage.togglePageBookmark(
+                        context = context,
+                        lessonId = lesson.id,
+                        pageNumber = activeBookPage.pageNumber,
+                        pageTitle = activeBookPage.title.get(language)
+                    )
+                    bookStorageTick++
+                },
+                onAdjustTextScale = { delta ->
+                    textScale = QuranLearningBookStorage.adjustTextScale(context, delta)
+                },
+                onNoteDraftChange = {
+                    noteDraft = it
+                    noteSaved = false
+                },
+                onSaveNote = {
+                    QuranLearningBookStorage.savePageNote(
+                        context = context,
+                        lessonId = lesson.id,
+                        pageNumber = activeBookPage.pageNumber,
+                        noteText = noteDraft
+                    )
+                    noteSaved = true
+                    bookStorageTick++
+                },
+                onOpenRelatedLesson = onNavigateLesson
+            )
+        } else {
         item {
             val lessonArtRes = remember(lesson.id) { LearningVisualThemeResolver.forLesson(lesson) }
             Card(
@@ -1078,7 +1259,11 @@ private fun LessonDetailContent(
                         Spacer(modifier = Modifier.height(10.dp))
                         Text(
                             text = lesson.bodyFor(language),
-                            style = MaterialTheme.typography.bodyLarge.copy(lineHeight = 25.sp),
+                            style = if (language == AppLanguage.URDU) {
+                                MaterialTheme.typography.bodyLarge
+                            } else {
+                                MaterialTheme.typography.bodyLarge.copy(lineHeight = 25.sp)
+                            },
                             color = MaterialTheme.colorScheme.onSurface
                         )
                     }
@@ -1179,6 +1364,13 @@ private fun LessonDetailContent(
             }
         }
 
+        item {
+            ResearchChapterSection(
+                lessonId = lesson.id,
+                language = language
+            )
+        }
+
         if (lesson.references.isNotEmpty()) {
             item {
                 IslamicReferenceSection(references = lesson.references, language = language)
@@ -1194,6 +1386,7 @@ private fun LessonDetailContent(
                 )
             }
         }
+        } // end overview mode branch
 
         item {
             Button(
@@ -1255,5 +1448,19 @@ private fun LessonDetailContent(
                 }
             }
         }
+    }
+
+    if (showTocDialog && bookDocument != null) {
+        LearningBookTocDialog(
+            book = bookDocument,
+            currentPageNum = currentPageNum,
+            pagesReadSet = pageProgress?.pagesRead ?: setOf(currentPageNum),
+            pageBookmarksMap = pageBookmarksMap,
+            language = language,
+            onSelectPage = { targetPage ->
+                currentPageNum = targetPage.coerceIn(1, totalBookPages)
+            },
+            onDismiss = { showTocDialog = false }
+        )
     }
 }

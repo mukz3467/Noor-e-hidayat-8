@@ -167,10 +167,151 @@ data class SeerahArticle(
         map[lang] ?: map[AppLanguage.ENGLISH] ?: ""
 }
 
+enum class SeerahLinkType(val id: String) {
+    FULL_TEXT_ONLINE("full_text_online"),
+    DIGITAL_LIBRARY_RECORD("digital_library_record"),
+    CATALOGUE_INFO("catalogue_info"),
+    PUBLISHER_PURCHASE_PAGE("publisher_purchase_page"),
+    BIBLIOGRAPHIC_PRINT_ONLY("bibliographic_print_only");
+
+    fun label(lang: AppLanguage): String = when (this) {
+        FULL_TEXT_ONLINE -> when (lang) {
+            AppLanguage.URDU -> "آن لائن مکمل متن"
+            AppLanguage.ARABIC -> "نص كامل على الإنترنت"
+            AppLanguage.HINDI -> "ऑनलाइन पूर्ण पाठ"
+            AppLanguage.ENGLISH -> "Full-Text Online"
+        }
+        DIGITAL_LIBRARY_RECORD -> when (lang) {
+            AppLanguage.URDU -> "ڈیجیٹل لائبریری ریکارڈ"
+            AppLanguage.ARABIC -> "سجل مكتبة رقمية"
+            AppLanguage.HINDI -> "डिजिटल लाइब्रेरी रिकॉर्ड"
+            AppLanguage.ENGLISH -> "Digital Library Record"
+        }
+        CATALOGUE_INFO -> when (lang) {
+            AppLanguage.URDU -> "کیٹلاگ / کتابی تعارف"
+            AppLanguage.ARABIC -> "بطاقة وفهرسة الكتاب"
+            AppLanguage.HINDI -> "कैटलॉग / स्रोत विवरण"
+            AppLanguage.ENGLISH -> "Catalogue / Source Info"
+        }
+        PUBLISHER_PURCHASE_PAGE -> when (lang) {
+            AppLanguage.URDU -> "ناشر / کتاب صفحہ"
+            AppLanguage.ARABIC -> "صفحة الناشر والكتاب"
+            AppLanguage.HINDI -> "प्रकाशक / पुस्तक पृष्ठ"
+            AppLanguage.ENGLISH -> "Publisher / Purchase Page"
+        }
+        BIBLIOGRAPHIC_PRINT_ONLY -> when (lang) {
+            AppLanguage.URDU -> "مطبوعہ کتابی حوالہ"
+            AppLanguage.ARABIC -> "مرجع مطبوع موثق"
+            AppLanguage.HINDI -> "मुद्रित ग्रंथ संदर्भ"
+            AppLanguage.ENGLISH -> "Print Bibliographic Reference"
+        }
+    }
+
+    fun badgeLabel(lang: AppLanguage): String = label(lang)
+
+    companion object {
+        fun fromId(raw: String?): SeerahLinkType =
+            entries.firstOrNull { it.id == raw } ?: BIBLIOGRAPHIC_PRINT_ONLY
+    }
+}
+
+data class SeerahInlineReference(
+    val bookTitle: String,
+    val author: String,
+    val referenceDetail: String,
+    val linkType: SeerahLinkType,
+    val url: String? = null
+)
+
+data class SeerahDeepSection(
+    val id: String,
+    val number: Int,
+    val heading: Map<AppLanguage, String>,
+    val paragraphs: Map<AppLanguage, List<String>>,
+    val arabicQuote: String? = null,
+    val quoteTranslation: Map<AppLanguage, String> = emptyMap(),
+    val inlineReferences: List<SeerahInlineReference> = emptyList()
+) {
+    fun headingFor(lang: AppLanguage): String =
+        heading[lang] ?: heading[AppLanguage.ENGLISH] ?: ""
+
+    fun paragraphsFor(lang: AppLanguage): List<String> =
+        paragraphs[lang]?.takeIf { it.isNotEmpty() }
+            ?: paragraphs[AppLanguage.ENGLISH].orEmpty()
+
+    fun quoteTranslationFor(lang: AppLanguage): String =
+        quoteTranslation[lang] ?: quoteTranslation[AppLanguage.ENGLISH] ?: ""
+}
+
+data class SeerahDeepLesson(
+    val articleId: String,
+    val estimatedPages: Int,
+    val readingTimeMinutes: Int,
+    val methodologyNote: Map<AppLanguage, String>,
+    val sections: List<SeerahDeepSection>,
+    val furtherReading: List<SeerahInlineReference> = emptyList()
+) {
+    fun methodologyFor(lang: AppLanguage): String =
+        methodologyNote[lang] ?: methodologyNote[AppLanguage.ENGLISH] ?: ""
+}
+
+data class SeerahBookExternalLink(
+    val label: Map<AppLanguage, String>,
+    val platform: String,
+    val url: String,
+    val linkType: SeerahLinkType = SeerahLinkType.FULL_TEXT_ONLINE
+) {
+    fun labelFor(lang: AppLanguage): String = label[lang] ?: label[AppLanguage.ENGLISH] ?: ""
+}
+
+data class SeerahBookChapter(
+    val number: Int,
+    val title: Map<AppLanguage, String>,
+    val volumeOrRef: Map<AppLanguage, String>,
+    val content: Map<AppLanguage, String>,
+    val keyReferences: List<String>,
+    val relatedEras: List<SeerahEra> = emptyList()
+) {
+    fun textFor(map: Map<AppLanguage, String>, lang: AppLanguage): String =
+        map[lang] ?: map[AppLanguage.ENGLISH] ?: ""
+}
+
+data class SeerahReferenceBook(
+    val id: String,
+    val orderIndex: Int,
+    val title: Map<AppLanguage, String>,
+    val originalTitle: String,
+    val author: Map<AppLanguage, String>,
+    val eraAndYear: Map<AppLanguage, String>,
+    val volumesInfo: Map<AppLanguage, String>,
+    val tier: SourceCredibilityTier,
+    val summary: Map<AppLanguage, String>,
+    val methodologyAndAuthenticity: Map<AppLanguage, String>,
+    val coveredEras: List<SeerahEra>,
+    val chapters: List<SeerahBookChapter>,
+    val externalLinks: List<SeerahBookExternalLink>,
+    val languagesAvailable: Map<AppLanguage, String> = localized4(
+        "Arabic, Urdu, English",
+        "عربی، اردو، انگریزی",
+        "العربية والأردية والإنجليزية",
+        "अरबी, उर्दू, अंग्रेज़ी"
+    ),
+    val publisherOrLibrary: Map<AppLanguage, String> = localized4(
+        "Verified Islamic Heritage & Digital Archives",
+        "مستند اسلامی کتب خانے اور ڈیجیٹل آرکائیوز",
+        "دور النشر المعتمدة والمكتبات الرقمية",
+        "प्रमाणित इस्लामी प्रकाशक एवं डिजिटल पुस्तकालय"
+    )
+) {
+    fun textFor(map: Map<AppLanguage, String>, lang: AppLanguage): String =
+        map[lang] ?: map[AppLanguage.ENGLISH] ?: ""
+}
+
 data class SeerahProgressState(
     val readArticleIds: Set<String> = emptySet(),
     val bookmarkedArticleIds: Set<String> = emptySet(),
-    val lastReadArticleId: String? = null
+    val lastReadArticleId: String? = null,
+    val readerTextScale: Float = 1.0f
 )
 
 internal fun localized4(

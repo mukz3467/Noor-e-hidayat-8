@@ -7,11 +7,11 @@ on:
       - main
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-debug-apk:
-    name: Build debug APK
+    name: Build and publish Android APK
     runs-on: ubuntu-latest
     timeout-minutes: 45
 
@@ -40,23 +40,45 @@ jobs:
         with:
           gradle-version: '9.3.1'
 
-      - name: Generate debug keystore
+      - name: Prepare signing keystore
         run: |
-          keytool -genkeypair -v \
-            -keystore debug.keystore \
-            -storepass android \
-            -alias androiddebugkey \
-            -keypass android \
-            -dname "CN=Android Debug,O=Android,C=US" \
-            -keyalg RSA -keysize 2048 -validity 10000
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -dname "CN=Noor-e-Hidayat,O=Noor-e-Hidayat,C=PK" \
+              -keyalg RSA -keysize 2048 -validity 10000
+          fi
 
-      - name: Build debug APK
+      - name: Build Android APK
         run: gradle --no-daemon assembleDebug
+
+      - name: Prepare downloadable APK file
+        run: |
+          mkdir -p dist
+          APK_PATH=$(find app/build/outputs/apk/debug -name "*.apk" | head -n 1)
+          cp "$APK_PATH" dist/Noor-e-Hidayat.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Noor-e-Hidayat-3-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          name: Noor-e-Hidayat-apk
+          path: dist/Noor-e-Hidayat.apk
           if-no-files-found: error
           retention-days: 14
+
+      - name: Publish public GitHub Release for direct download
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Noor-e-Hidayat (Latest Android APK)
+          make_latest: true
+          files: dist/Noor-e-Hidayat.apk
+          body: |
+            ## Download Noor-e-Hidayat (Android APK)
+            Tap **`Noor-e-Hidayat.apk`** under **Assets** below to download and install the latest version of Noor-e-Hidayat.
+
+            **اردو ہدایات:** نیچے **Assets** میں **`Noor-e-Hidayat.apk`** پر کلک کر کے ایپ ڈاؤن لوڈ اور انسٹال کریں۔
+

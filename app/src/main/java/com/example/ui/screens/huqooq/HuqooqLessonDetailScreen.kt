@@ -41,9 +41,22 @@ fun HuqooqLessonDetailScreen(
     onToggleCompleted: () -> Unit,
     onSaveQuizScore: (Int, Int) -> Unit,
     onOpenCalculator: () -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    bookDocument: HuqooqBookDocument? = null,
+    pageProgress: HuqooqPageProgressEntity? = null,
+    pageBookmarksMap: Map<String, HuqooqPageBookmarkEntity> = emptyMap(),
+    pageNotesMap: Map<String, HuqooqPageNoteEntity> = emptyMap(),
+    resolveQuranCitations: (List<HuqooqQuranRefSpec>) -> List<HuqooqQuranCitation> = { emptyList() },
+    resolveRelatedTitle: (String) -> String? = { null },
+    onRecordPageRead: (Int, Int) -> Unit = { _, _ -> },
+    onTogglePageBookmark: (Int, String) -> Unit = { _, _ -> },
+    onSavePageNote: (Int, String) -> Unit = { _, _ -> },
+    onOpenRelatedTopic: (String) -> Unit = {}
 ) {
     val actionChecked = remember(lesson.id) { mutableStateMapOf<Int, Boolean>() }
+    var isBookMode by remember(lesson.id, bookDocument != null) {
+        mutableStateOf(bookDocument != null)
+    }
 
     Scaffold(
         topBar = {
@@ -84,77 +97,117 @@ fun HuqooqLessonDetailScreen(
             )
         }
     ) { innerPadding ->
-        LazyColumn(
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+        Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
                 .background(MaterialTheme.colorScheme.background)
                 .testTag("hq_lesson_detail_${lesson.id}")
         ) {
-            // Header Card with 3D Topic Artwork
-            item {
-                val lessonArtRes = remember(lesson.id) { HuqooqVisualThemeResolver.forLesson(lesson) }
-                Card(
-                    shape = RoundedCornerShape(18.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                    border = BorderStroke(1.dp, Color(0xFFD4AF37).copy(alpha = 0.42f)),
-                    elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+            if (bookDocument != null) {
+                HuqooqDetailModeToggle(
+                    isBookMode = isBookMode,
+                    totalPages = bookDocument.pages.size,
+                    language = language,
+                    onSelectBookMode = { isBookMode = it },
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                )
+            }
+
+            if (bookDocument != null && isBookMode) {
+                HuqooqBookReaderContent(
+                    book = bookDocument,
+                    pageProgress = pageProgress,
+                    pageBookmarksMap = pageBookmarksMap,
+                    pageNotesMap = pageNotesMap,
+                    hadithCatalog = hadithCatalog,
+                    textScale = textScale,
+                    language = language,
+                    resolveQuranCitations = resolveQuranCitations,
+                    resolveRelatedTitle = resolveRelatedTitle,
+                    onRecordPageRead = onRecordPageRead,
+                    onTogglePageBookmark = onTogglePageBookmark,
+                    onSavePageNote = onSavePageNote,
+                    onOpenRelatedTopic = onOpenRelatedTopic,
+                    modifier = Modifier.weight(1f)
+                )
+            } else {
+                LazyColumn(
+                    contentPadding = PaddingValues(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.fillMaxSize()
                 ) {
-                    Column {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(136.dp)
+                    // Header Card with 3D Topic Artwork
+                    item {
+                        val lessonArtRes = remember(lesson.id) { HuqooqVisualThemeResolver.forLesson(lesson) }
+                        Card(
+                            shape = RoundedCornerShape(18.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                            border = BorderStroke(1.dp, Color(0xFFD4AF37).copy(alpha = 0.42f)),
+                            elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
                         ) {
-                            Image(
-                                painter = painterResource(id = lessonArtRes),
-                                contentDescription = lesson.title.get(language),
-                                contentScale = ContentScale.Crop,
-                                modifier = Modifier.fillMaxSize()
-                            )
-                            Box(
-                                modifier = Modifier
-                                    .fillMaxSize()
-                                    .background(
-                                        Brush.verticalGradient(
-                                            listOf(Color.Transparent, Color(0xFF061E16).copy(alpha = 0.65f))
-                                        )
+                            Column {
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(136.dp)
+                                ) {
+                                    Image(
+                                        painter = painterResource(id = lessonArtRes),
+                                        contentDescription = lesson.title.get(language),
+                                        contentScale = ContentScale.Crop,
+                                        modifier = Modifier.fillMaxSize()
                                     )
-                            )
-                        }
-                        Column(modifier = Modifier.padding(16.dp)) {
-                            Row(
-                                horizontalArrangement = Arrangement.SpaceBetween,
-                                verticalAlignment = Alignment.CenterVertically,
-                                modifier = Modifier.fillMaxWidth()
-                            ) {
-                                AssistChip(
-                                    onClick = {},
-                                    label = {
-                                        Text("${lesson.department.title(language)} • #${lesson.order}")
+                                    Box(
+                                        modifier = Modifier
+                                            .fillMaxSize()
+                                            .background(
+                                                Brush.verticalGradient(
+                                                    listOf(Color.Transparent, Color(0xFF061E16).copy(alpha = 0.65f))
+                                                )
+                                            )
+                                    )
+                                }
+                                Column(modifier = Modifier.padding(16.dp)) {
+                                    Row(
+                                        horizontalArrangement = Arrangement.SpaceBetween,
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        modifier = Modifier.fillMaxWidth()
+                                    ) {
+                                        AssistChip(
+                                            onClick = {},
+                                            label = {
+                                                Text("${lesson.department.title(language)} • #${lesson.order}")
+                                            }
+                                        )
+                                        HuqooqEvidenceBadge(lesson.evidenceBadge, language)
                                     }
-                                )
-                                HuqooqEvidenceBadge(lesson.evidenceBadge, language)
+                                    Spacer(modifier = Modifier.height(8.dp))
+                                    Text(
+                                        text = lesson.title.get(language),
+                                        style = MaterialTheme.typography.titleLarge.copy(
+                                            fontWeight = FontWeight.Bold,
+                                            fontSize = (20f * textScale).sp,
+                                            lineHeight = (28f * textScale).sp
+                                        ),
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                }
                             }
-                            Spacer(modifier = Modifier.height(8.dp))
-                            Text(
-                                text = lesson.title.get(language),
-                                style = MaterialTheme.typography.titleLarge.copy(
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = (20f * textScale).sp,
-                                    lineHeight = (28f * textScale).sp
-                                ),
-                                color = MaterialTheme.colorScheme.onSurface
+                        }
+                    }
+
+                    if (bookDocument == null) {
+                        item {
+                            HuqooqStagedBookNoticeCard(
+                                language = language,
+                                textScale = textScale
                             )
                         }
                     }
-                }
-            }
 
-            // Quick shortcut to Inheritance Calculator for Dept 2 (Ilm-ul-Faraid)
-            if (lesson.department == HuqooqDepartment.ILM_UL_FARAID) {
+                    // Quick shortcut to Inheritance Calculator for Dept 2 (Ilm-ul-Faraid)
+                    if (lesson.department == HuqooqDepartment.ILM_UL_FARAID) {
                 item {
                     Card(
                         onClick = onOpenCalculator,
@@ -426,23 +479,28 @@ fun HuqooqLessonDetailScreen(
                 }
             }
 
-            // Source Links Attribution
+            // In-depth Researched Chapter (offline lazy-loaded)
+            item {
+                com.example.ui.components.ResearchChapterSection(
+                    lessonId = lesson.id,
+                    language = language,
+                    textScale = textScale
+                )
+            }
+
+            // Source Links Attribution (Clickable)
             if (lesson.sourceLinks.isNotEmpty()) {
                 item {
                     HuqooqSectionCard(AppLocalization.get("hq_sec_sources", language), Icons.Default.LibraryBooks) {
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            lesson.sourceLinks.forEach { src ->
-                                Column {
-                                    Text(
-                                        text = src.title,
-                                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold)
-                                    )
-                                    Text(
-                                        text = "${src.attribution} • ${src.url}",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                                    )
-                                }
+                            lesson.sourceLinks.forEachIndexed { idx, src ->
+                                com.example.ui.components.ClickableSourceLinkCard(
+                                    title = src.title,
+                                    subtitle = src.attribution,
+                                    url = src.url,
+                                    language = language,
+                                    testTagId = "hq_src_${lesson.id}_$idx"
+                                )
                             }
                         }
                     }
@@ -506,6 +564,8 @@ fun HuqooqLessonDetailScreen(
                             else AppLocalization.get("hq_mark_complete", language)
                         )
                     }
+                }
+            }
                 }
             }
         }

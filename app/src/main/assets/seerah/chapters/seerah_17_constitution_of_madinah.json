@@ -1,0 +1,626 @@
+{
+  "articleId": "seerah_17_constitution_of_madinah",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter on the Constitution of Madinah (Sahifat al-Madinah / Mithaq al-Madinah, 1 AH / 622 CE) synthesizes its primary preserved text in Sirat Ibn Hisham (from Ibn Ishaq) and Abu Ubayd al-Qasim ibn Sallam's Kitab al-Amwal alongside corroborating Tier-1 narrations in Sahih al-Bukhari (Kitab al-Fada'il al-Madinah 1870; Kitab al-Jizyah 3172) and Sahih Muslim (Kitab al-Hajj 1363–1370) affirming the written Sahifah, Madinah's sanctuary status, and covenant obligations. Constitutional analysis draws on Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum, and Dr. Muhammad Hamidullah's constitutional research.",
+    "ur": "میثاقِ مدینہ (صحیفۂ مدینہ، ۱ ہجری / ۶۲۲ء) پر یہ تحقیقی باب سیرت ابن ہشام اور امام ابو عبید قاسم بن سلام کی کتاب الاموال میں محفوظ مکمل متن کو صحیح بخاری (۱۸۷۰، ۳۱۷۲) اور صحیح مسلم (۱۳۶۳–۱۳۷۰) کی ان تائیدی روایات کے ساتھ یکجا کرتا ہے جو تحریری صحیفے، حرمِ مدینہ اور عہد و پیمان کے احکام کو ثابت کرتی ہیں۔ آئینی و تاریخی تجزیے کے لیے البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول صحيفة المدينة المنورة (وثيقة المدينة، السنة الأولى للهجرة / ٦٢٢م) إلى نصها الكامل المحفوظ في سيرة ابن هشام وكتاب الأموال لأبي عبيد القاسم بن سلام، مقترناً بما يؤيد مضامينها من روايات صحيحة في صحيح البخاري (١٨٧٠، ٣١٧٢) وصحيح مسلم (١٣٦٣-١٣٧٠) حول الصحيفة وحرمة المدينة والعقل والذمة، مع التحليل الدستوري من البداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "मदीना का संविधान (सहीफ़त अल-मदीना / मीसाक़-ए-मदीना, 1 हिजरी / 622 ई.) पर यह शोध-आधारित अध्याय सीरत इब्न हिशाम और अबू उबैद की किताब अल-अमवाल में सुरक्षित संपूर्ण पाठ को सहीह अल-बुखारी (1870, 3172) और सहीह मुस्लिम (1363–1370) की पुष्टि करने वाली प्रामाणिक हदीसों के साथ प्रस्तुत करता है। संवैधानिक विश्लेषण अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से लिया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: A Fractured Oasis in Search of Civic Peace",
+        "ur": "تاریخی پس منظر: خانہ جنگی کا شکار یثرب اور پرامن ریاستی نظام کی ضرورت",
+        "ar": "الخلفية التاريخية: يثرب الممزقة والحاجة إلى عقد اجتماعي جامع",
+        "hi": "ऐतिहासिक पृष्ठभूमि: संघर्षरत यसरिब और एक नागरिक संविधान की आवश्यकता"
+      },
+      "paragraphs": {
+        "en": [
+          "When Prophet Muhammad ﷺ migrated to Yathrib (henceforth al-Madinah al-Munawwarah) in Rabi' al-Awwal 1 AH (September 622 CE), he inherited not a quiet village but one of the most politically fractured, religiously pluralistic, and war-weary oases in Arabia. For nearly a century, its two principal Arab tribes—the Aws and the Khazraj—had been locked in devastating cycles of blood feuds culminating barely five years earlier in the catastrophic Battle of Bu'ath, which decimated their senior leadership.",
+          "Alongside these Arab clans lived long-established Jewish tribes—including Banu Qaynuqa', Banu an-Nadir, Banu Qurayzah, and smaller Jewish clans allied with various Aws and Khazraj quarters—who maintained independent fortresses, Hebrew scriptures, agricultural lands, and artisan markets. Add to this delicate demographic mosaic hundreds of newly arrived Muhajirun refugees from Makkah—stripped of their property by Quraysh—as well as a remaining minority of non-Muslim polytheistic Arab residents and emerging political opportunists (later known as hypocrites).",
+          "Without a shared, binding constitutional framework establishing rule of law, religious freedom, mutual security, and peaceful dispute resolution, Yathrib risked collapsing back into tribal civil war—especially while a vengeful Quraysh in Makkah threatened external invasion. Remarkably, within his very first months in Madinah, the Prophet ﷺ drafted and promulgated a historic written charter—Sahifat al-Madinah (the Constitution of Madinah)—recognized by legal historians worldwide as one of humanity's earliest written pluralistic state constitutions."
+        ],
+        "ur": [
+          "ربیع الاول ۱ ہجری (ستمبر ۶۲۲ء) میں جب نبی اکرم ﷺ نے یثرب (مدینہ منورہ) کی طرف ہجرت فرمائی تو یہ کوئی پرسکون بستی نہیں بلکہ عرب کا ایک شدید تقسیم شدہ، کثیر المذاہب اور جنگ سے نڈھال شہر تھا۔ تقریباً ایک صدی سے یہاں کے دو بڑے عرب قبائل اوس اور خزرج خونی قبائلی جنگوں میں الجھے ہوئے تھے، جن کا نقطۂ عروج ہجرت سے محض پانچ سال قبل جنگِ بعاث تھا جس میں دونوں قبائل کے بیشتر سرکردہ سردار مارے جا چکے تھے۔",
+          "ان عرب قبائل کے ساتھ صدیوں سے آباد یہودی قبائل—بنو قینقاع، بنو نضیر، بنو قریظہ اور اوس و خزرج کے حلیف دیگر یہودی خاندان—اپنے قلعوں، مذہبی روایات، باغات اور تجارتی منڈیوں کے ساتھ مقیم تھے۔ اس پیچیدہ آبادی میں مکہ سے بے سروسامان آنے والے سینکڑوں مہاجرین اور مدینہ کے غیر مسلم مشرک عرب باشندے بھی شامل تھے۔",
+          "ایسے ماحول میں قانون کی حکمرانی، مذہبی آزادی، مشترکہ دفاع اور پرامن تصفیے کے لیے ایک متفقہ آئینی دستاویز کے بغیر مدینہ دوبارہ خانہ جنگی کا شکار ہو سکتا تھا، بالخصوص جب مکہ سے قریش کے حملے کا خطرہ بھی منڈلا رہا تھا۔ چنانچہ مدینہ آمد کے ابتدائی مہینوں میں ہی نبی اکرم ﷺ نے 'صحیفۂ مدینہ' (میثاقِ مدینہ) تحریر و نافذ فرمایا—جسے دنیا کے آئینی مؤرخین انسانی تاریخ کے اولین تحریری کثیر المذاہب دساتیر میں شمار کرتے ہیں۔"
+        ],
+        "ar": [
+          "حين هاجر النبي ﷺ إلى يثرب في ربيع الأول سنة ١ هـ (٦٢٢م)، استقبل مدينة شديدة التنوع والتشظي السياسي والاجتماعي؛ فقد أنهكت حروب الأوس والخزرج المدينة لقرابة قرن بلغت ذروته في يوم بعاث قبل الهجرة بخمس سنوات فقط، فضلاً عن وجود قبائل يهودية مستقلة بحصونها وأسواقها (بني قينقاع وبني النضير وبني قريظة وغيرها)، ومئات المهاجرين القادمين من مكة بلا أموال، وطائفة من مشركي يثرب.",
+          "وكان واضحاً أن بقاء المدينة بلا عقد اجتماعي مكتوب يضمن سيادة القانون وحرية الاعتقاد والدفاع المشترك سيعيدها إلى أتون الحروب الأهلية في ظل تهديد قريش الخارجي. فبادر النبي ﷺ خلال أشهره الأولى بوضع 'صحيفة المدينة'، وهي وثيقة دستورية مكتوبة تُعد من أقدم الدساتير المدنية التعددية في التاريخ الإنساني."
+        ],
+        "hi": [
+          "रबी अल-अव्वल 1 हिजरी (622 ई.) में जब पैग़ंबर मुहम्मद ﷺ यसरिब (मदीना) पहुँचे, तो यह एक गहराई से विभाजित और बहु-धार्मिक नगर था। लगभग एक सदी से औस और ख़ज़रज क़बीले रक्तरंजित संघर्ष में उलझे हुए थे, जिसकी चरम सीमा हिजरत से पाँच वर्ष पूर्व बुआस के युद्ध में हुई थी। इनके साथ कई यहूदी क़बीले (बनू क़ैनुका, बनू नज़ीर, बनू क़ुरैज़ा आदि), मक्का से आए संपत्तिविहीन मुहाजिर और स्थानीय मूर्तिपूजक अरब भी निवास करते थे।",
+          "क़ानून के शासन, धार्मिक स्वतंत्रता और सामूहिक सुरक्षा के एक लिखित ढाँचे के बिना मदीना पुनः गृहयुद्ध में फँस सकता था। अतः आगमन के प्रारंभिक महीनों में ही नबी ﷺ ने 'सहीफ़त अल-मदीना' (मदीना का संविधान) तैयार और लागू किया—जिसे विश्व इतिहास के सबसे प्रारंभिक लिखित बहुलतावादी संविधानों में माना जाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Chapter on Kitab Rasulillah ﷺ bayna al-Muhajirin wal-Ansar wa Muwada'at Yahud (Full text of the Constitution of Madinah)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Section on the Covenant with the Jews and the Charter of Madinah (1 AH)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Events Before the Charter: Masjid an-Nabawi and Brotherhood (Mu'akhat)",
+        "ur": "میثاق سے قبل کے اقدامات: تعمیرِ مسجدِ نبوی اور مواخاتِ مدینہ",
+        "ar": "الممهدات قبل الوثيقة: بناء المسجد والمؤاخاة",
+        "hi": "संविधान से पूर्व के चरण: मस्जिद-ए-नबवी और भाईचारा (मुआख़ात)"
+      },
+      "paragraphs": {
+        "en": [
+          "The Constitution of Madinah was the third pillar of the Prophet's ﷺ brilliantly sequenced state-building blueprint in 1 AH. First, he built Masjid an-Nabawi as an open civic, spiritual, educational, and consultative hub accessible to every resident. Second, he established formal Brotherhood (Mu'akhat) in the house of Anas ibn Malik (RA), pairing Muhajirun and Ansar households to resolve the refugee crisis and heal the ancient Aws–Khazraj rivalry from within.",
+          "Having unified the Muslim internal social fabric, the Prophet ﷺ immediately convened representatives of the Muhajirun, the Ansar clans, and the Jewish communities of Madinah to ratify a comprehensive written civic pact defining shared citizenship, mutual defense, religious autonomy, and judicial accountability."
+        ],
+        "ur": [
+          "میثاقِ مدینہ ۱ ہجری میں نبی اکرم ﷺ کے شاندار ریاستی منصوبے کا تیسرا ستون تھا۔ اولاً، آپ ﷺ نے مسجدِ نبوی تعمیر فرمائی جو عبادت، تعلیم، مشاورت اور سماجی مرکز کا کردار ادا کرتی تھی۔ ثانیاً، حضرت انس بن مالکؓ کے گھر میں مہاجرین و انصار کے درمیان تاریخی مواخات قائم فرما کر مہاجرین کے معاشی مسئلے اور اوس و خزرج کی پرانی عداوت کو جڑ سے ختم کر دیا۔",
+          "مسلمانوں کا اندرونی سماجی ڈھانچہ مستحکم فرمانے کے فوراً بعد آپ ﷺ نے مہاجرین، انصار اور مدینہ کے یہودی قبائل کے نمائندوں کے ساتھ بیٹھ کر ایک جامع تحریری شہری آئین مرتب فرمایا جس میں مشترکہ شہریت، باہمی دفاع، مذہبی آزادی اور قانونی احتساب کے اصول طے کیے گئے۔"
+        ],
+        "ar": [
+          "جاءت صحيفة المدينة الركيزة الثالثة في مشروع بناء الدولة النبوية في السنة الأولى؛ فبعد بناء المسجد النبوي مركزاً روحياً ومدنياً جامعاً، وإبرام المؤاخاة بين المهاجرين والأنصار لإنهاء أزمة اللجوء وإذابة العصبية الجاهلية، بادر النبي ﷺ بجمع ممثلي المهاجرين والأنصار والقبائل اليهودية لصياغة ميثاق مدني مكتوب ينظم المواطنة والدفاع المشترك والحرية الدينية وسيادة القانون."
+        ],
+        "hi": [
+          "मदीना का संविधान 1 हिजरी में नबी ﷺ की राज्य-निर्माण योजना का तीसरा स्तंभ था। पहले उन्होंने मस्जिद-ए-नबवी का निर्माण किया और फिर मुहाजिरों व अंसार के बीच ऐतिहासिक भाईचारा (मुआख़ात) स्थापित कर शरणार्थी संकट और पुराने क़बीलाई वैर को समाप्त किया। इसके तुरंत बाद उन्होंने मुहाजिरों, अंसार और यहूदी क़बीलों के प्रतिनिधियों के साथ मिलकर साझा नागरिकता, धार्मिक स्वतंत्रता और आपसी रक्षा का यह लिखित संविधान तैयार किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Events of 1 AH: Building Masjid an-Nabawi, Mu'akhat, and drafting the Sahifah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Structure and Key Constitutional Articles of Sahifat al-Madinah",
+        "ur": "صحیفۂ مدینہ کی ساخت اور بنیادی آئینی دفعات",
+        "ar": "بنية صحيفة المدينة وأبرز موادها الدستورية",
+        "hi": "सहीफ़त अल-मदीना की संरचना और प्रमुख संवैधानिक अनुच्छेद"
+      },
+      "paragraphs": {
+        "en": [
+          "Preserved in full in Sirat Ibn Hisham and systematically numbered into 47 articles by modern constitutional historians (such as Dr. Muhammad Hamidullah), the Constitution of Madinah opens with a solemn preamble: 'This is a document (Kitab) from Muhammad the Prophet ﷺ between the believers and Muslims of Quraysh and Yathrib, and those who follow them, join them, and strive alongside them: verily, they constitute one single community (Ummah Wahidah) to the exclusion of all other people.'",
+          "Part I (Articles 1–23) organizes the internal civic structure of the Muhajirun and the eight principal Ansar clans (Banu Awf, Banu Sa'idah, Banu al-Harith, Banu Jusham, Banu an-Najjar, Banu Amr ibn Awf, Banu an-Nabit, and Banu al-Aws). Each clan retained autonomous responsibility for collectively pooling blood-money (diyah) and ransoming its own captives with justice and equity among believers—transforming tribal solidarity from a tool of aggression into an organized social-insurance system. Crucially, Articles 13–22 abolish vigilante tribalism: believers must stand united against any oppressor, criminal, or corruptor 'even if he be the son of one of them'; no believer may shelter a murderer; and every major dispute that threatens civic discord must be referred to Allah and to Muhammad ﷺ as supreme constitutional arbiter.",
+          "Part II (Articles 24–47) establishes a revolutionary pluralistic compact with the Jewish communities of Madinah (explicitly enumerating the Jews of Banu Awf, Banu an-Najjar, Banu al-Harith, Banu Sa'idah, Banu Jusham, Banu al-Aws, Banu Tha'labah, Jafnah, and Banu ash-Shutaybah, along with their allies and clients). Article 25 proclaims: 'The Jews of Banu Awf are one community (Ummah) together with the believers; to the Jews belongs their religion (dinuhum), and to the Muslims belongs their religion (dinuhum)—both their clients and themselves—except one who commits wrong or acts treacherously, for he brings ruin only upon himself and his household.'",
+          "Subsequent clauses establish full reciprocal rights and duties: (1) Mutual defense and shared wartime expenses whenever Yathrib is attacked; (2) Strict individual criminal responsibility ('A person is not held liable for the crime of his ally'); (3) Protection of the oppressed regardless of faith ('Help shall be given to the wronged'); (4) Declaration of the interior valley of Yathrib as an inviolable sanctuary (Haram) for all signatories of the charter; (5) Prohibition of any signatory giving refuge or commercial-military protection to Quraysh while Quraysh remained at war with Madinah; and (6) Binding constitutional supremacy—concluding that Allah is the protector of whoever fulfills the charter righteously, and no protection shields a wrongdoer or traitor."
+        ],
+        "ur": [
+          "سیرت ابن ہشام میں مکمل طور پر محفوظ اور جدید آئینی محققین (جیسے ڈاکٹر محمد حمیداللہ) کے مطابق ۴۷ دفعات پر مشتمل صحیفۂ مدینہ ایک باوقار تمہید سے شروع ہوتا ہے: 'یہ تحریر محمد نبی ﷺ کی جانب سے قریش اور یثرب کے مومنین و مسلمین اور ان لوگوں کے درمیان ہے جو ان کی پیروی کریں، ان سے ملحق ہوں اور ان کے ساتھ مل کر دفاع کریں: بے شک یہ سب دیگر لوگوں کے مقابلے میں ایک امت (امتِ واحدہ) ہیں۔'",
+          "پہلا حصہ (دفعات ۱ تا ۲۳) مہاجرین اور انصار کے آٹھ بڑے قبائل کی اندرونی شہری تنظیم مقرر کرتا ہے: ہر قبیلہ عدل و انصاف کے ساتھ اپنی دیت اور قیدیوں کے فدیے کی باہمی کفالت کرے گا—یوں قبائلی عصبیت کو تشدد کے بجائے سماجی تحفظ کے نظام میں بدل دیا گیا۔ دفعات ۱۳ تا ۲۲ قبائلی انتقام کو ختم کر کے قانون کی بالادستی قائم کرتی ہیں: اہلِ ایمان ہر ظالم اور فسادی کے خلاف متحد رہیں گے 'خواہ وہ ان میں سے کسی کا بیٹا ہی کیوں نہ ہو'؛ کوئی شخص کسی مجرم کو پناہ نہیں دے گا؛ اور ہر بڑا تنازع آخری ثالثی کے لیے اللہ اور رسول اللہ ﷺ کی طرف لوٹایا جائے گا۔",
+          "دوسرا حصہ (دفعات ۲۴ تا ۴۷) مدینہ کے یہودی قبائل کے ساتھ ایک انقلابی کثیر المذاہب شہری معاہدہ قائم کرتا ہے، جس میں بنو عوف، بنو نجار، بنو حارث، بنو ساعدہ، بنو جشم، بنو اوس اور بنو ثعلبہ سمیت تمام یہودی خاندانوں کا ذکر ہے۔ دفعہ ۲۵ اعلان کرتی ہے: 'بنو عوف کے یہودی مومنوں کے ساتھ مل کر ایک سیاسی امت ہیں؛ یہودیوں کے لیے ان کا دین ہے اور مسلمانوں کے لیے ان کا دین ہے—سوائے اس شخص کے جو ظلم یا غداری کرے، کیونکہ وہ اپنے اور اپنے گھر والوں کے سوا کسی کو تباہ نہیں کرے گا۔'",
+          "آگے کی دفعات میں متوازن باہمی حقوق و فرائض مقرر کیے گئے: (۱) بیرونی حملے کی صورت میں مشترکہ دفاع اور جنگی اخراجات میں شرکت؛ (۲) جرم کی انفرادی ذمہ داری (کسی حلیف کے جرم کی سزا دوسرے کو نہیں ملے گی)؛ (۳) مذہب کی تفریق کے بغیر مظلوم کی مدد؛ (۴) پورے اندرونی یثرب کو تمام معاہدین کے لیے محفوظ حرم (امن زون) قرار دینا؛ (۵) حالتِ جنگ میں قریش کو پناہ نہ دینا؛ اور (۶) عہد کی پاسداری کرنے والے کے لیے اللہ کی حفاظت اور غدار کے لیے کوئی امان نہ ہونا۔"
+        ],
+        "ar": [
+          "حفظت سيرة ابن هشام النص الكامل لصحيفة المدينة (التي قسّمها الباحثون الدستوريون إلى ٤٧ مادة)، وتستهل بديباجة جليلة: 'هذا كتاب من محمد النبي ﷺ بين المؤمنين والمسلمين من قريش ويثرب ومن تبعهم فلحق بهم وجاهد معهم، أنهم أمة واحدة من دون الناس'.",
+          "وينظم القسم الأول (المواد ١-٢٣) التكافل الاجتماعي بين المهاجرين وبطون الأنصار الثمانية في دفع الديات وفداء الأسرى بالمعروف والقسط، ويرسي سيادة القانون بإلغاء الثأر القبلي: فالمؤمنون يد واحدة على من بغى أو فسد 'ولو كان ولد أحدهم'، ولا يجوز إيواء مجرم أو محدث، وتُرد الخلافات الكبرى إلى الله وإلى محمد ﷺ.",
+          "أما القسم الثاني (المواد ٢٤-٤٧) فيؤسس عقداً تعددياً رائداً مع قبائل يهود المدينة، حيث تنص المادة ٢٥: 'وإن يهود بني عوف أمة مع المؤمنين، لليهود دينهم وللمسلمين دينهم، مواليهم وأنفسهم، إلا من ظلم وأثم فإنه لا يوتغ إلا نفسه وأهل بيته'. وتقرر بقية المواد: الدفاع المشترك وتقاسم النفقات في الحرب، وشخصية العقوبة ('لا يأثم امرؤ بحليفه')، ونصرة المظلوم مطلقاً، وجعل جوف يثرب حرماً آمناً لأهل الصحيفة، وحظر إجارة قريش المحاربة."
+        ],
+        "hi": [
+          "सीरत इब्न हिशाम में संपूर्ण रूप से सुरक्षित और आधुनिक संवैधानिक विशेषज्ञों द्वारा 47 अनुच्छेदों में वर्गीकृत मदीना का संविधान एक ऐतिहासिक प्रस्तावना से आरंभ होता है: 'यह पैग़ंबर मुहम्मद ﷺ की ओर से क़ुरैश व यसरिब के विश्वासियों तथा उनके साथ जुड़ने वालों के बीच एक लिखित दस्तावेज़ है कि वे सब मिलकर एक एकीकृत नागरिक समुदाय (उम्माह वाहिदा) हैं।'",
+          "भाग एक (अनुच्छेद 1–23) मुहाजिरों और अंसार के आठ क़बीलों की सामाजिक सुरक्षा व्यवस्था (रक्त-मुआवज़ा और बंदियों की रिहाई में आपसी सहयोग) तय करता है और क़बीलाई प्रतिशोध को समाप्त कर क़ानून का शासन स्थापित करता है: हर अन्यायी के विरुद्ध सभी एकजुट होंगे 'चाहे वह उनमें से किसी का पुत्र ही क्यों न हो', कोई अपराधी को शरण नहीं देगा, और बड़े विवादों का अंतिम निर्णय अल्लाह और उसके रसूल ﷺ के समक्ष होगा।",
+          "भाग दो (अनुच्छेद 24–47) मदीना के यहूदी समुदायों के साथ अभूतपूर्व बहुलतावादी नागरिक समझौता स्थापित करता है। अनुच्छेद 25 स्पष्ट घोषणा करता है: 'बनू औफ़ के यहूदी विश्वासियों के साथ एक नागरिक समुदाय हैं; यहूदियों के लिए उनका धर्म है और मुसलमानों के लिए उनका धर्म—सिवाय उस व्यक्ति के जो अन्याय या विश्वासघात करे, जो केवल स्वयं को नष्ट करता है।' शेष अनुच्छेद बाहरी आक्रमण में साझा रक्षा, अपराध की व्यक्तिगत ज़िम्मेदारी (मित्र के अपराध के लिए दूसरा दोषी नहीं होगा), हर पीड़ित की सहायता, और यसरिब को सभी हस्ताक्षरकर्ताओं के लिए सुरक्षित शांति क्षेत्र (हरम) घोषित करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Complete Arabic text of Sahifat al-Madinah (Articles 1–47 as preserved from Ibn Ishaq)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Summary and legal analysis of the Prophet's ﷺ foundational civic covenant in Madinah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Signatory Communities and Key Personalities",
+        "ur": "معاہدے کے فریق قبائل اور کلیدی شخصیات",
+        "ar": "الأطراف الموقّعة والشخصيات المحورية",
+        "hi": "हस्ताक्षरकर्ता समुदाय और प्रमुख व्यक्तित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ acted as constitutional architect, unifying arbitrator, and head of the newly formed multi-religious commonwealth—winning the willing consent of tribes that had spent generations killing one another.",
+          "The signatory constituencies included: (1) The Muhajirun of Quraysh; (2) The eight major Ansar clans of Aws and Khazraj, represented by respected chiefs including Sa'd ibn Mu'adh (RA) of Aws and Sa'd ibn Ubadah (RA) and As'ad ibn Zurarah (RA) of Khazraj; and (3) The Jewish clans of Madinah—Banu Awf, Banu an-Najjar, Banu al-Harith, Banu Sa'idah, Banu Jusham, Banu al-Aws, Banu Tha'labah, and the principal fortified tribes (Banu Qaynuqa', Banu an-Nadir, Banu Qurayzah, who were bound under the charter and its corollary pacts as affirmed by classical historians). Notably, the charter also protected loyal non-Muslim clients (mawali) and neighboring guests (jar) as equal beneficiaries of civic security."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ اس کثیر المذاہب شہری ریاست کے بانی، آئین ساز اور متفقہ ثالث کی حیثیت سے سامنے آئے، جنہوں نے نسلوں سے باہم برسرِ پیکار قبائل کو ایک تحریری آئین پر راضی کر لیا۔",
+          "معاہدے کے فریقین میں شامل تھے: (۱) قریش کے مہاجرین؛ (۲) اوس و خزرج کے آٹھ بڑے انصاری قبائل جن کی قیادت حضرت سعد بن معاذؓ، حضرت سعد بن عبادہؓ اور حضرت اسعد بن زرارہؓ جیسے معزز سردار کر رہے تھے؛ اور (۳) مدینہ کے یہودی قبائل—بنو عوف، بنو نجار، بنو حارث، بنو ساعدہ، بنو جشم، بنو اوس، بنو ثعلبہ اور بڑے یہودی قبائل (بنو قینقاع، بنو نضیر اور بنو قریظہ)۔ مزید برآں، اس آئین میں حلیفوں (موالی) اور پناہ گزین پڑوسیوں (جار) کو بھی مساوی شہری تحفظ دیا گیا۔"
+        ],
+        "ar": [
+          "تولّى النبي ﷺ دور واضع الدستور والحكم الجامع الذي استطاع إقناع قبائل متناحرة منذ عقود بالانضواء تحت ميثاق واحد. وشملت الأطراف الموقعة: المهاجرين من قريش، وبطون الأوس والخزرج الثمانية بقيادة زعمائهم كسعد بن معاذ وسعد بن عبادة وأسعد بن زرارة رضي الله عنهم، والقبائل اليهودية في المدينة ومواليهم وجيرانهم الذين نالوا ضمانات أمنية ومدنية متكافئة."
+        ],
+        "hi": [
+          "पैग़ंबर मुहम्मद ﷺ ने संविधान निर्माता और सर्वमान्य मध्यस्थ के रूप में पीढ़ियों से लड़ते क़बीलों को एक साझा नागरिक ढाँचे पर सहमत किया। हस्ताक्षरकर्ताओं में मक्का के मुहाजिर, औस व ख़ज़रज के आठ अंसार क़बीले (साद इब्न मुआज़, साद इब्न उबादा आदि के नेतृत्व में), और मदीना के यहूदी समुदाय तथा उनके सहयोगी शामिल थे, जिन्हें समान नागरिक सुरक्षा की गारंटी मिली।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Enumeration of Muhajirun, eight Ansar clans, and Jewish signatory tribes in the Sahifah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Territorial Jurisdiction: The Sacred Sanctuary (Haram) of Yathrib",
+        "ur": "مقامات اور علاقائی دائرہ اختیار: یثرب کا محفوظ حرم",
+        "ar": "الأماكن والنطاق الجغرافي: تحريم جوف يثرب",
+        "hi": "स्थान और प्रादेशिक क्षेत्राधिकार: यसरिब का सुरक्षित शांति क्षेत्र (हरम)"
+      },
+      "paragraphs": {
+        "en": [
+          "Article 39 of the Constitution formally designates the geographic territory of the new polity: 'Indeed, the interior valley (jawf) of Yathrib is a sacred sanctuary (Haram) for the people of this document.' Bounded naturally by Mount Ayr to the south, Mount Thawr (near Uhud) to the north, and the two volcanic lava tracts (al-Harrah ash-Sharqiyyah and al-Harrah al-Gharbiyyah) to the east and west, this clearly demarcated territory functioned as a constitutional peace zone inside which bloodshed, theft, cutting trees, and violating neighbors' rights were strictly outlawed—transforming a war-torn oasis into a lawful sanctuary city."
+        ],
+        "ur": [
+          "صحیفۂ مدینہ کی دفعہ ۳۹ نے نئی ریاست کی واضح جغرافیائی حدود مقرر کیں: 'بے شک یثرب کا اندرونی علاقہ اس صحیفے کے فریقین کے لیے ایک محفوظ حرم ہے۔' جنوب میں جبلِ عیر، شمال میں جبلِ ثور (احد کے قریب) اور مشرق و مغرب میں دونوں حرّوں (لاوا میدانوں) کے درمیان واقع اس علاقے کو آئینی امن زون قرار دیا گیا جس کے اندر خونریزی، ظلم، درخت کاٹنا اور پڑوسیوں کی حق تلفی سختی سے ممنوع قرار پائی۔"
+        ],
+        "ar": [
+          "حددت المادة ٣٩ من الصحيفة النطاق الجغرافي للدولة بقولها: 'وإن يثرب حرام جوفها لأهل هذه الصحيفة'. وقد عُرفت حدود حرم المدينة طبيعياً بين جبلي عير وثور وبين الحرتين الشرقية والغربية، فغدت منطقة سلام دستورية يحرم فيها سفك الدماء والاعتداء والظلم."
+        ],
+        "hi": [
+          "संविधान के अनुच्छेद 39 ने नए राज्य की स्पष्ट भौगोलिक सीमा तय की: 'निश्चय ही यसरिब का आंतरिक क्षेत्र इस दस्तावेज़ के सभी लोगों के लिए एक सुरक्षित पवित्र क्षेत्र (हरम) है।' दक्षिण में ऐर पर्वत, उत्तर में सौर पर्वत और पूर्व-पश्चिम में लावा मैदानों के बीच स्थित यह क्षेत्र एक संवैधानिक शांति क्षेत्र बना जहाँ हिंसा और अन्याय पूर्णतः वर्जित थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1870: Demarcation of Madinah's sanctuary between Mount Ayr and Mount Thawr",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1870"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Foundations Underlying the Constitution of Madinah",
+        "ur": "میثاقِ مدینہ کی قرآنی اساسیات",
+        "ar": "الأسس القرآنية لصحيفة المدينة",
+        "hi": "मदीना के संविधान के क़ुरआनी आधार"
+      },
+      "paragraphs": {
+        "en": [
+          "Every major principle enshrined in Sahifat al-Madinah translates foundational Quranic ethics into constitutional law: (1) Freedom of conscience and non-coercion in religion—'There shall be no compulsion in religion' (Surah al-Baqarah 2:256) and 'For you is your religion, and for me is my religion' (Surah al-Kafirun 109:6); (2) Absolute fidelity to covenants—'O you who have believed, fulfill [all] contracts' (Surah al-Ma'idah 5:1); (3) Equal justice even against oneself or one's relatives (Surah an-Nisa 4:135); (4) Individual moral accountability—'No bearer of burdens will bear the burden of another' (Surah al-An'am 6:164); and (5) Kindness and equitable dealing toward peaceful people of other faiths (Surah al-Mumtahanah 60:8)."
+        ],
+        "ur": [
+          "صحیفۂ مدینہ کا ہر بنیادی اصول قرآن مجید کی آفاقی تعلیمات کا عملی آئینی ترجمہ ہے: (۱) مذہبی آزادی اور جبر کی نفی—'دین میں کوئی جبر نہیں' (سورۃ البقرہ ۲: ۲۵۶) اور 'تمہارے لیے تمہارا دین اور میرے لیے میرا دین' (سورۃ الکافرون ۱۰۹: ۶)؛ (۲) معاہدوں کی مکمل پاسداری (سورۃ المائدہ ۵: ۱)؛ (۳) اقربا کے خلاف بھی بے لاگ عدل (سورۃ النساء ۴: ۱۳۵)؛ (۴) جرم کی انفرادی ذمہ داری—'کوئی بوجھ اٹھانے والا دوسرے کا بوجھ نہیں اٹھائے گا' (سورۃ الانعام ۶: ۱۶۴)؛ اور (۵) پرامن غیر مسلموں کے ساتھ حسنِ سلوک و انصاف (سورۃ الممتحنہ ۶۰: ۸)۔"
+        ],
+        "ar": [
+          "يترجم كل مبدأ رئيسي في صحيفة المدينة قيمةً قرآنية أصيلة إلى نص دستوري: حرية الاعتقاد {لَا إِكْرَاهَ فِي الدِّينِ} (البقرة ٢: ٢٥٦)، والوفاء بالعهود {أَوْفُوا بِالْعُقُودِ} (المائدة ٥: ١)، والعدالة المطلقة ولو على النفس والأقربين (النساء ٤: ١٣٥)، وشخصية المسؤولية {وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ} (الأنعام ٦: ١٦٤)، والبر والقسط مع المسالمين من غير المسلمين (الممتحنة ٦٠: ٨)."
+        ],
+        "hi": [
+          "सहीफ़त अल-मदीना का प्रत्येक प्रमुख सिद्धांत क़ुरआन की सार्वभौमिक नैतिकता का संवैधानिक रूप है: धर्म में बलप्रयोग का निषेध ('धर्म में कोई ज़बरदस्ती नहीं', सूरह अल-बक़रह 2:256), अनुबंधों का पूर्ण पालन (सूरह अल-माइदा 5:1), अपनों के विरुद्ध भी निष्पक्ष न्याय (सूरह अन-निसा 4:135), व्यक्तिगत उत्तरदायित्व ('कोई दूसरे का बोझ नहीं उठाएगा', सूरह अल-अनआम 6:164), और शांतिपूर्ण अन्य धर्मों के लोगों के प्रति सद्व्यवहार व न्याय (सूरह अल-मुम्तहिना 60:8)।"
+        ]
+      },
+      "arabicQuote": "لَا إِكْرَاهَ فِي الدِّينِ ۖ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ ۝ ... لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ",
+      "quoteTranslation": {
+        "en": "There shall be no compulsion in religion; the right course has become clear from the wrong... Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes—from being righteous toward them and acting justly toward them. (Surah al-Baqarah 2:256; Surah al-Mumtahanah 60:8)",
+        "ur": "دین میں کوئی زبردستی نہیں، بے شک ہدایت گمراہی سے واضح ہو چکی ہے... اللہ تمہیں ان لوگوں سے منع نہیں کرتا جنہوں نے تم سے دین کے معاملے میں جنگ نہیں کی اور نہ تمہیں تمہارے گھروں سے نکالا کہ تم ان کے ساتھ بھلائی اور انصاف کا برتاؤ کرو۔ (سورۃ البقرہ ۲: ۲۵۶؛ سورۃ الممتحنہ ۶۰: ۸)",
+        "ar": "المبدأ القرآني لحرية الاعتقاد والبر والقسط مع المسالمين، وهو الأساس الفكري لصحيفة المدينة. (البقرة ٢: ٢٥٦؛ الممتحنة ٦٠: ٨)",
+        "hi": "धर्म में कोई बलप्रयोग नहीं है; सत्यमार्ग असत्य से स्पष्ट हो चुका है... अल्लाह तुम्हें उन लोगों के प्रति भलाई और न्याय करने से नहीं रोकता जिन्होंने धर्म के विषय में तुमसे युद्ध नहीं किया और न तुम्हें तुम्हारे घरों से निकाला। (सूरह अल-बक़रह 2:256; सूरह अल-मुम्तहिना 60:8)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Baqarah & Surah al-Mumtahanah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Baqarah (2:256) & Surah al-Mumtahanah (60:8)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/60/8"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Corroboration of the Written Sahifah in Sahih al-Bukhari & Sahih Muslim",
+        "ur": "تحریری صحیفۂ مدینہ کی صحیح بخاری اور صحیح مسلم سے تائید",
+        "ar": "الشواهد الحديثية الصحيحة المؤيدة لصحيفة المدينة في البخاري ومسلم",
+        "hi": "सहीह अल-बुखारी और सहीह मुस्लिम में लिखित सहीफ़ा की प्रामाणिक पुष्टि"
+      },
+      "paragraphs": {
+        "en": [
+          "Crucially, the historical authenticity of the Constitution of Madinah is not isolated to Seerah chronicles alone—key clauses of the exact written document (as-Sahifah) are independently corroborated in Sahih al-Bukhari and Sahih Muslim! When Abu Juhayfah asked Ali ibn Abi Talib (RA) whether the Prophet's ﷺ family held any secret written document beyond the Quran, Ali (RA) drew out a scroll from the scabbard of his sword and read directly from the Prophet's ﷺ Sahifah (Sahih al-Bukhari 1870, 3172, 6755; Sahih Muslim 1370): 'Madinah is a sanctuary (Haram) from Ayr to Thawr; whoever commits a crime in it or shelters a criminal, upon him is the curse of Allah, the angels, and all mankind... The covenant of protection (dhimmah) of the Muslims is one—the humblest of them may grant it—and whoever betrays a Muslim's covenant, upon him is the curse of Allah... and the provisions on blood-money (al-aql) and freeing captives (fakak al-asir)!'",
+          "Likewise, Anas ibn Malik (RA) confirmed in Sahih al-Bukhari (2294) that the Prophet ﷺ formalized the pact between Quraysh and the Ansar in his own home in Madinah, anchoring the constitutional text firmly in Tier-1 Hadith verification."
+        ],
+        "ur": [
+          "یہ ایک انتہائی اہم علمی حقیقت ہے کہ صحیفۂ مدینہ کی توثیق محض سیرت کی کتب تک محدود نہیں، بلکہ اس تحریری دستاویز کی کلیدی شقیں صحیح بخاری اور صحیح مسلم سے براہِ راست ثابت ہیں! جب ابو جحیفہ نے حضرت علی بن ابی طالبؓ سے پوچھا کہ کیا آپ کے پاس قرآن کے علاوہ کوئی تحریری دستاویز ہے، تو حضرت علیؓ نے اپنی تلوار کے نیام سے صحیفہ نکال کر اس کے الفاظ پڑھ کر سنائے (صحیح بخاری ۱۸۷۰، ۳۱۷۲، ۶۷۵۵؛ صحیح مسلم ۱۳۷۰): 'مدینہ عیر سے ثور تک حرم ہے؛ جو اس میں کوئی جرم کرے یا مجرم کو پناہ دے اس پر اللہ، فرشتوں اور تمام انسانوں کی لعنت ہے... مسلمانوں کی امان ایک ہے جسے ان کا ادنیٰ فرد بھی دے سکتا ہے... اور اس میں دیت اور قیدیوں کی رہائی کے احکام درج تھے!'",
+          "اسی طرح حضرت انس بن مالکؓ (صحیح بخاری ۲۲۹۴) نے گواہی دی کہ نبی اکرم ﷺ نے ان کے گھر میں قریش اور انصار کے درمیان باقاعدہ حلف اور عہد قائم فرمایا، جس سے اس دستاویز کی صحت درجہ اول کی احادیث سے مضبوط ہو جاتی ہے۔"
+        ],
+        "ar": [
+          "لا يقتصر توثيق صحيفة المدينة على كتب السيرة، بل تؤيده الصحيحان باستقلالية تامة؛ فحين سُئل علي بن أبي طالب رضي الله عنه: هل عندكم كتاب غير كتاب الله؟ أخرج صحيفة من قراب سيفه وقرأ منها في صحيح البخاري (١٨٧٠، ٣١٧٢، ٦٧٥٥) وصحيح مسلم (١٣٧٠): 'المدينة حرم ما بين عير إلى ثور، فمن أحدث فيها حدثاً أو آوى محدثاً فعليه لعنة الله والملائكة والناس أجمعين... وذمة المسلمين واحدة يسعى بها أدناهم... وفيها العقل وفكاك الأسير'."
+        ],
+        "hi": [
+          "यह एक अत्यंत महत्वपूर्ण प्रमाण है कि मदीना के संविधान की पुष्टि केवल ऐतिहासिक पुस्तकों तक सीमित नहीं है, बल्कि सहीह अल-बुखारी (1870, 3172, 6755) और सहीह मुस्लिम (1370) में इसके प्रमुख अनुच्छेद स्वतंत्र रूप से प्रमाणित हैं! जब हज़रत अली (रज़ि.) से पूछा गया कि क्या उनके पास क़ुरआन के अतिरिक्त कोई लिखित दस्तावेज़ है, तो उन्होंने अपनी तलवार की म्यान से वह लिखित सहीफ़ा निकाला जिसमें दर्ज था: 'मदीना ऐर से सौर तक सुरक्षित क्षेत्र (हरम) है; जो इसमें अपराध करे या अपराधी को शरण दे उस पर धिक्कार है... मुसलमानों का सुरक्षा-वचन एक है... और इसमें रक्त-मुआवज़ा व बंदियों की रिहाई के नियम हैं!'"
+        ]
+      },
+      "arabicQuote": "المَدِينَةُ حَرَمٌ مَا بَيْنَ عَيْرٍ إِلَى ثَوْرٍ، فَمَنْ أَحْدَثَ فِيهَا حَدَثًا أَوْ آوَى مُحْدِثًا، فَعَلَيْهِ لَعْنَةُ اللَّهِ وَالمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ ... وَذِمَّةُ المُسْلِمِينَ وَاحِدَةٌ يَسْعَى بِهَا أَدْنَاهُمْ",
+      "quoteTranslation": {
+        "en": "Madinah is a sanctuary between Mount Ayr and Mount Thawr; whoever commits an offense in it or shelters an offender, upon him is the curse of Allah, the angels, and all mankind... And the covenant of protection of the Muslims is one, which even the humblest among them may extend. (Sahih al-Bukhari 1870, 3172; Sahih Muslim 1370)",
+        "ur": "مدینہ عیر سے ثور تک حرم ہے؛ پس جو اس میں کوئی فتنہ/جرم کرے یا کسی مجرم کو پناہ دے اس پر اللہ، فرشتوں اور تمام انسانوں کی لعنت ہے... اور مسلمانوں کا عہدِ امان ایک ہے جسے ان کا ادنیٰ شخص بھی دے سکتا ہے۔ (صحیح بخاری ۱۸۷۰، ۳۱۷۲؛ صحیح مسلم ۱۳۷۰)",
+        "ar": "نصوص محفوظة من صحيفة المدينة في صحيح البخاري (١٨٧٠، ٣١٧٢) وصحيح مسلم (١٣٧٠).",
+        "hi": "मदीना ऐर से सौर तक सुरक्षित पवित्र क्षेत्र है; जो इसमें अपराध करे या अपराधी को शरण दे उस पर अल्लाह, फ़रिश्तों और सभी मनुष्यों की लानत है... और मुसलमानों का सुरक्षा-वचन एक है। (सहीह अल-बुखारी 1870, 3172; सहीह मुस्लिम 1370)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1870, 3172, 6755 (Ali ibn Abi Talib reading from the Prophet's ﷺ written Sahifah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3172"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Hajj (Hadith 1370: Text of the Sahifah on Madinah's sanctuary and covenants)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1370"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Constitutional Pluralism and Civic Citizenship",
+        "ur": "علما کی تشریحات: آئینی تکثیریت اور مشترکہ شہریت کا تصور",
+        "ar": "الشروح العلمية: التعددية الدستورية ومفهوم المواطنة المدنية",
+        "hi": "विद्वानों की व्याख्या: संवैधानिक बहुलवाद और साझा नागरिकता"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical and modern jurists alike marvel at the intellectual sophistication of Sahifat al-Madinah—drafted in seventh-century Arabia nearly six centuries before England's Magna Carta (1215 CE). First, it invented a clear distinction between religious identity and political citizenship: Muslims and Jews retained distinct faiths ('to the Jews their religion, and to the Muslims their religion') yet shared a single constitutional political community ('Ummah ma'a al-mu'minin') bound by mutual defense, equal legal redress, and territorial peace.",
+          "Second, it shifted Arabia from kinship-based blood law to universal rule of law: justice no longer depended on the size of one's tribe, because the entire civic body was constitutionally obligated to oppose any wrongdoer—even a kinsman—and protect the oppressed.",
+          "Third, as scholars such as Dr. Muhammad Hamidullah and modern Islamic jurists emphasize, the Constitution proves that Islam's original political model is neither coercive uniformity nor exclusion of religious minorities, but a covenantal state anchored in written law, religious freedom, mutual respect, and shared civic responsibility."
+        ],
+        "ur": [
+          "قدیم و جدید فقہا اور ماہرینِ قانون ساتویں صدی عیسوی میں—انگلینڈ کے میگنا کارٹا (۱۲۱۵ء) سے تقریباً چھ سو سال قبل—تحریر ہونے والے صحیفۂ مدینہ کی آئینی گہرائی پر حیران ہیں۔ اولاً، اس نے مذہبی شناخت اور سیاسی شہریت کے درمیان واضح اور ہم آہنگ توازن قائم کیا: مسلمان اور یہودی اپنے اپنے مذہب پر مکمل آزاد رہتے ہوئے مشترکہ دفاع، قانونی مساوات اور علاقائی امن پر مبنی ایک سیاسی امت کے برابر شہری تھے۔",
+          "ثانیاً، اس نے عرب کو قبائلی خونی قانون سے نکال کر عالمگیر قانون کی حکمرانی میں داخل کیا: انصاف اب قبیلے کی طاقت پر نہیں بلکہ آئینی ذمہ داری پر قائم تھا کہ پورا معاشرہ ظالم کے خلاف اور مظلوم کے حق میں کھڑا ہو۔",
+          "ثالثاً، ڈاکٹر محمد حمیداللہ اور معاصر محققین کے مطابق میثاقِ مدینہ ثابت کرتا ہے کہ اسلام کا اصل ریاستی ماڈل مذہبی جبر یا اقلیتوں کی محرومی نہیں، بلکہ تحریری قانون، مذہبی آزادی، باہمی احترام اور مشترکہ شہری ذمہ داری پر مبنی ایک معاہداتی ریاست ہے۔"
+        ],
+        "ar": [
+          "يثني الفقهاء ومؤرخو القانون على العبقرية الدستورية لصحيفة المدينة التي سبقت وثيقة الماغنا كارتا (١٢١٥م) بنحو ستة قرون. فقد ميّزت بوضوح بين الانتماء الديني والمواطنة السياسية؛ إذ احتفظ كل فريق بدينه الكامل مع الاشتراك في أمة سياسية واحدة للدفاع والعدل والأمن. كما نقلت المجتمع من شريعة الثأر القبلي إلى دولة القانون وسيادة القضاء وحماية المظلومين."
+        ],
+        "hi": [
+          "शास्त्रीय और आधुनिक विधि विशेषज्ञ सातवीं शताब्दी में—इंग्लैंड के मैग्ना कार्टा (1215 ई.) से लगभग छह सौ वर्ष पहले—रचे गए मदीना के संविधान की संवैधानिक परिपक्वता से चकित हैं। इसने धार्मिक पहचान और राजनीतिक नागरिकता के बीच स्पष्ट संतुलन स्थापित किया: मुसलमान और यहूदी अपने-अपने धर्म का पूर्ण स्वतंत्रता से पालन करते हुए एक साझा नागरिक राष्ट्र के समान भागीदार थे। साथ ही, इसने क़बीलाई प्रतिशोध को समाप्त कर सार्वभौमिक क़ानून का शासन स्थापित किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Text and scholarly commentary on the Constitution of Madinah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "The complete text of Sahifat al-Madinah is preserved independently in two major early classical collections: Sirat Ibn Hisham (transmitted from Ibn Ishaq, d. 151 AH) and Abu Ubayd al-Qasim ibn Sallam's Kitab al-Amwal (transmitted via az-Zuhri, d. 124 AH), alongside Ibn Kathir's Al-Bidaya wa al-Nihaya and Ibn Sayyid an-Nas's Uyun al-Athar. Core provisions of the written scroll are corroborated directly in Sahih al-Bukhari (1870, 3172, 6755) and Sahih Muslim (1370). Modern constitutional studies include Dr. Muhammad Hamidullah's *The First Written Constitution in the World* and Safiur Rahman Mubarakpuri's *Ar-Raheeq Al-Makhtum*."
+        ],
+        "ur": [
+          "صحیفۂ مدینہ کا مکمل متن دو قدیم اور مستقل کلاسیکی مآخذ میں محفوظ ہے: سیرت ابن ہشام (بروایت ابن اسحاق، متوفی ۱۵۱ھ) اور امام ابو عبید قاسم بن سلام کی کتاب الاموال (بروایت امام زہری، متوفی ۱۲۴ھ)، جبکہ اس کے بنیادی مندرجات کی براہِ راست تصدیق صحیح بخاری (۱۸۷۰، ۳۱۷۲، ۶۷۵۵) اور صحیح مسلم (۱۳۷۰) میں موجود ہے۔ جدید آئینی مطالعات میں ڈاکٹر محمد حمیداللہ کی تحقیق اور الرحیق المختوم نمایاں ہیں۔"
+        ],
+        "ar": [
+          "حُفظ النص الكامل للصحيفة في مصدرين قديمين مستقلين: سيرة ابن هشام عن ابن إسحاق، وكتاب الأموال لأبي عبيد القاسم بن سلام عن الزهري، مع تأييد مباشر لبنودها الجوهرية في صحيح البخاري (١٨٧٠، ٣١٧٢) وصحيح مسلم (١٣٧٠)، وتوثيقها في البداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "सहीफ़त अल-मदीना का संपूर्ण पाठ दो प्राचीन स्वतंत्र स्रोतों में सुरक्षित है: सीरत इब्न हिशाम और अबू उबैद की किताब अल-अमवाल। इसके मूल अनुच्छेदों की प्रत्यक्ष पुष्टि सहीह अल-बुखारी (1870, 3172) और सहीह मुस्लिम (1370) में मिलती है, तथा अल-बिदाया वल-निहाया और अर-रहीक़ अल-मख़तूम में इसका विस्तृत अध्ययन है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Primary transmission of the full text of the Constitution of Madinah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1870 & 3172 corroborating the written Sahifah",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1870"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts and Textual Variants",
+        "ur": "تاریخی روایات اور متنی اختلافات کی علمی وضاحت",
+        "ar": "اختلافات المؤرخين والفروق النصية في الوثيقة",
+        "hi": "ऐतिहासिक विवरणों और पाठ भेदों पर विद्वानों के मत"
+      },
+      "paragraphs": {
+        "en": [
+          "Historians and constitutional scholars transparently examine three textual and chronological questions. First is whether the charter was drafted as a single unified document in 1 AH before the Battle of Badr (the view of Ibn Ishaq, Ibn Kathir, and most classical biographers) or compiled from two closely related sequential pacts—the Muhajirun–Ansar compact in 1 AH and the Jewish-clans covenant shortly before or around Badr (a hypothesis discussed by some modern historians such as Dr. Muhammad Hamidullah and R. B. Serjeant based on internal headings).",
+          "Second is a famous manuscript variant in Article 25: Ibn Hisham's version reads 'The Jews of Banu Awf are one community WITH the believers (ummah ma'a al-mu'minin),' whereas Abu Ubayd's Kitab al-Amwal transmits 'min al-mu'minin'—which Abu Ubayd himself immediately glosses to mean political alliance in mutual defense and civic aid while preserving complete religious distinction ('to the Jews their religion, and to the Muslims their religion').",
+          "Third, historians note why the three largest fortified Jewish tribes (Banu Qaynuqa', Banu an-Nadir, Banu Qurayzah) are not named individually alongside the smaller Jewish clans of Aws and Khazraj in Ibn Hisham's list: classical scholars explain that they were either covered through their tribal alliances with Aws and Khazraj or bound by parallel individual bilateral treaties modeled on the exact same charter—which is why later disputes arose specifically from their documented breaches of those pacts."
+        ],
+        "ur": [
+          "مؤرخین اور آئینی محققین تین علمی نکات کی دیانت داری سے وضاحت کرتے ہیں۔ اول، آیا یہ دستاویز ۱ ہجری میں غزوہ بدر سے پہلے ایک ہی وقت میں لکھی گئی (ابن اسحاق اور ابن کثیر کی رائے) یا دو متصل معاہدوں (مہاجرین و انصار کا داخلی عہد اور یہودی قبائل سے میثاق) کا مجموعہ تھی (جیسے ڈاکٹر حمیداللہ نے اندرونی ساخت کی بنا پر بحث کی ہے)۔",
+          "دوم، دفعہ ۲۵ کا مشہور متنی فرق: سیرت ابن ہشام میں 'أمة مع المؤمنين' (مومنوں کے ساتھ ایک امت) اور امام ابو عبید کی کتاب الاموال میں 'أمة من المؤمنين' آیا ہے، جس کی خود امام ابو عبید نے فوراً تشریح کی کہ اس سے مراد دفاع اور شہری نصرت میں سیاسی اشتراک ہے جبکہ مذہب میں مکمل آزادی و امتیاز ہے ('یہودیوں کے لیے ان کا دین اور مسلمانوں کے لیے ان کا دین')۔",
+          "سوم، تین بڑے یہودی قبائل (بنو قینقاع، بنو نضیر اور بنو قریظہ) کا نام فہرست میں الگ سے نہ آنے کی وجہ علما یہ بیان کرتے ہیں کہ وہ یا تو اوس و خزرج کے حلیف قبائل کے ذیل میں شامل تھے یا ان کے ساتھ اسی میثاق کی طرز پر متوازی دوطرفہ معاہدے کیے گئے تھے۔"
+        ],
+        "ar": [
+          "يناقش المحققون ثلاث مسائل علمية بشفافية: الأولى هل كُتبت الصحيفة وثيقةً واحدة سنة ١ هـ قبل بدر (وهو قول ابن إسحاق وابن كثير)، أم تتألف من وثيقتين متقاربتين زمنياً (عهد المؤمنين وعهد اليهود) كما رجح بعض الباحثين المعاصرين. والثانية اختلاف الرواية في المادة ٢٥ بين 'أمة مع المؤمنين' (ابن هشام) و'أمة من المؤمنين' (أبو عبيد)، وقد أوضح أبو عبيد نفسه أن المراد بها المواطنة والنصرة السياسية مع استقلال كل فريق بدينه. والثالثة حول عدم التنصيص على أسماء بني قينقاع والنضير وقريظة بالاسم الصريح، حيث يوضح العلماء دخولهم تبعاً لحلفائهم من الأوس والخزرج أو عبر معاهدات موازية على نفس الأساس."
+        ],
+        "hi": [
+          "इतिहासकार तीन प्रमुख बिंदुओं पर पारदर्शिता से चर्चा करते हैं: पहला, यह दस्तावेज़ 1 हिजरी में एक साथ लिखा गया था (इब्न इसहाक़ व इब्न कसीर का मत) या दो क्रमिक समझौतों का संकलन था। दूसरा, अनुच्छेद 25 में सीरत इब्न हिशाम में 'विश्वासियों के साथ एक समुदाय' और अबू उबैद की किताब अल-अमवाल में 'विश्वासियों में से एक समुदाय' पाठ भेद मिलता है—जिसे स्वयं अबू उबैद ने पूर्ण धार्मिक स्वतंत्रता सहित राजनीतिक सह-नागरिकता के अर्थ में स्पष्ट किया है। तीसरा, बनू क़ैनुका, बनू नज़ीर और बनू क़ुरैज़ा या तो अपने सहयोगी अंसार क़बीलों के माध्यम से या समानांतर द्विपक्षीय संधियों द्वारा इसी ढाँचे से जुड़े थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Article 25 wording ('ummah ma'a al-mu'minin') and signatory list",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Long-Term Impact on Human Civilization",
+        "ur": "نتائج اور انسانی تہذیب پر دور رس اثرات",
+        "ar": "النتائج والآثار الحضارية بعيدة المدى",
+        "hi": "परिणाम और मानव सभ्यता पर दीर्घकालिक प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Constitution of Madinah transformed a fragmented, blood-feuding desert oasis into a stable, lawful, self-defending commonwealth almost overnight. It gave the young Muslim community the civic order and internal peace necessary to survive Badr, Uhud, and Khandaq, while leaving all humanity a timeless constitutional model proving that religious devotion and pluralistic coexistence are not opposites, but natural allies under the rule of law."
+        ],
+        "ur": [
+          "میثاقِ مدینہ نے خانہ جنگی کا شکار ایک بکھرے ہوئے نخلستان کو انتہائی قلیل مدت میں ایک مستحکم، قانون پسند اور باوقار شہری ریاست میں بدل دیا۔ اس نے نوخیز مسلم معاشرے کو وہ اندرونی استحکام عطا کیا جس کی بدولت وہ بدر، احد اور خندق کے طوفانوں کا مقابلہ کر سکا، اور پوری انسانیت کو ایک لازوال آئینی نمونہ دیا کہ دینی وابستگی اور کثیر المذاہب پرامن بقائے باہمی قانون کی حکمرانی کے تحت ایک دوسرے کے معاون ہیں۔"
+        ],
+        "ar": [
+          "حوّلت صحيفة المدينة واحةً ممزقة بالثارات إلى دولة قانون مستقرة ومتماسكة، ومنحت الأمة الناشئة الاستقرار الداخلي الذي مكّنها من الصمود في بدر وأحد والخندق، وتركت للإنسانية نموذجاً دستورياً خالداً يؤكد أن الالتزام الديني والتعايش التعددي يتكاملان في ظل العدل وسيادة القانون."
+        ],
+        "hi": [
+          "मदीना के संविधान ने संघर्षग्रस्त यसरिब को शीघ्र ही एक स्थिर, क़ानून-सम्मत और सुरक्षित नागरिक राज्य में बदल दिया। इसने न केवल मुस्लिम समुदाय को बद्र, उहुद और खंदक़ का सामना करने की आंतरिक स्थिरता दी, बल्कि संपूर्ण मानवता को यह कालजयी आदर्श दिया कि धार्मिक आस्था और बहुलतावादी सह-अस्तित्व क़ानून के शासन के अंतर्गत एक-दूसरे के पूरक हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Civilizational impact of the Madinan civic charter",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Constitution of Madinah",
+        "ur": "میثاقِ مدینہ سے حاصل ہونے والے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من صحيفة المدينة",
+        "hi": "मदीना के संविधान से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Written Law Protects Everyone: Putting mutual rights and duties in clear written terms removes ambiguity and shields minorities and majorities alike.",
+          "2. Religious Freedom and Shared Citizenship Coexist Harmoniously: 'To the Jews their religion, and to the Muslims their religion' guarantees freedom of conscience alongside shared civic loyalty.",
+          "3. Individual Responsibility Abolishes Collective Prejudice: Never punish a group, family, or ally for an individual's crime.",
+          "4. Justice Above Tribalism: Standing against injustice 'even if it be one's own son' is the true hallmark of a believing society."
+        ],
+        "ur": [
+          "۱۔ تحریری قانون سب کا محافظ ہے: باہمی حقوق و فرائض کو واضح تحریری شکل دینے سے ابہام ختم ہوتا ہے اور اقلیت و اکثریت دونوں محفوظ رہتے ہیں۔",
+          "۲۔ مذہبی آزادی اور مشترکہ شہریت کی ہم آہنگی: ہر شہری کو اپنے عقیدے کی مکمل آزادی کے ساتھ ملک کے دفاع و امن میں برابر کا شریک بنایا گیا۔",
+          "۳۔ جرم کی انفرادی ذمہ داری: کسی ایک فرد کی غلطی پر پورے قبیلے یا گروہ کو موردِ الزام ٹھہرانا ناجائز ہے۔",
+          "۴۔ قبائلی عصبیت پر عدل کی بالادستی: ظلم کے خلاف کھڑا ہونا خواہ ظالم اپنا بیٹا ہی کیوں نہ ہو، مومن معاشرے کی اصل پہچان ہے۔"
+        ],
+        "ar": [
+          "١. القانون المكتوب يحمي الجميع ويمنع الالتباس والظلم.",
+          "٢. حرية الدين والمواطنة المشتركة يجتمعان بانسجام كامل.",
+          "٣. المسؤولية الجنائية فردية ولا يُؤخذ بريء بجريرة حليفه.",
+          "٤. العدل فوق القرابة والعصبية، والوقوف مع المظلوم واجب مشترك."
+        ],
+        "hi": [
+          "1. लिखित क़ानून सबकी रक्षा करता है: स्पष्ट लिखित अधिकार और कर्तव्य अल्पसंख्यक और बहुसंख्यक दोनों को सुरक्षा देते हैं।",
+          "2. धार्मिक स्वतंत्रता और साझा नागरिकता का सामंजस्य: आस्था की पूर्ण स्वतंत्रता के साथ साझा नागरिक एकता संभव है।",
+          "3. व्यक्तिगत उत्तरदायित्व: एक व्यक्ति के अपराध के लिए पूरे समुदाय या समूह को दोषी नहीं ठहराया जा सकता।",
+          "4. क़बीलाई पक्षपात से ऊपर न्याय: अपनों के विरुद्ध भी अन्याय का विरोध सच्चे समाज की पहचान है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Constitutional principles of justice and covenant fidelity",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "Whether living as a majority in Muslim-majority nations or as citizens in religiously diverse societies around the world, Muslims have in the Constitution of Madinah a golden civic blueprint. It calls us to be exemplary law-abiding citizens who honor every social contract, champion the religious freedom and safety of non-Muslim neighbors, reject collective stereotyping and vigilantism, and stand fearlessly for justice even when the wrongdoer shares our family, ethnicity, or creed.",
+          "At the local level, mosques, schools, and community organizations can emulate Sahifat al-Madinah by adopting transparent written bylaws, independent dispute-resolution committees, mutual-aid funds for struggling families, and active interfaith neighborhood partnerships."
+        ],
+        "ur": [
+          "مسلمان خواہ مسلم اکثریتی ممالک میں رہتے ہوں یا دنیا کے کثیر المذاہب معاشروں میں، میثاقِ مدینہ ان کے لیے ایک سنہری شہری منشور ہے۔ یہ ہمیں سکھاتا ہے کہ ہم قانون کی پاسداری کرنے والے مثالی شہری بنیں، غیر مسلم پڑوسیوں کی مذہبی آزادی اور سلامتی کا دفاع کریں، اجتماعی تعصب اور لاقانونیت کو مسترد کریں، اور حق و انصاف کا ساتھ دیں خواہ مخالف اپنا عزیز ہی کیوں نہ ہو۔",
+          "مقامی سطح پر مساجد، تعلیمی ادارے اور سماجی تنظیمیں شفاف تحریری ضوابط، منصفانہ مصالحتی کمیٹیوں، ضرورت مند خاندانوں کی باہمی کفالت اور پڑوسی برادریوں کے ساتھ تعمیری روابط کے ذریعے میثاقِ مدینہ کی روح کو زندہ کر سکتی ہیں۔"
+        ],
+        "ar": [
+          "يمنح ميثاق المدينة للمسلمين—سواء عاشوا في بلاد ذات أغلبية مسلمة أو في مجتمعات متعددة الأديان—نموذجاً مدنياً راقياً للمواطنة الصالحة، واحترام القوانين والعقود، وصيانة حقوق الجيران من غير المسلمين، ورفض التعميم الظالم، والوقوف مع العدل ولو على الأقربين."
+        ],
+        "hi": [
+          "मुसलमान चाहे मुस्लिम-बहुल देशों में रहें या बहु-धार्मिक समाजों में, मदीना का संविधान एक आदर्श नागरिक मार्गदर्शिका है। यह हमें क़ानून का सम्मान करने वाला नागरिक बनने, अन्य धर्मों के पड़ोसियों की धार्मिक स्वतंत्रता व सुरक्षा की रक्षा करने, सामूहिक पूर्वाग्रह से बचने और अपनों के विरुद्ध भी न्याय के साथ खड़े रहने की प्रेरणा देता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah an-Nisa",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nisa (4:135): Standing firmly for justice even against oneself or relatives",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/4/135"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Consult the verified Quranic foundations, Sahih al-Bukhari and Sahih Muslim Hadith corroborations, and classical Seerah records below to study the full text of the Constitution of Madinah."
+        ],
+        "ur": [
+          "میثاقِ مدینہ کے مکمل متن اور اس کی احادیثی و آئینی توثیق کے مطالعے کے لیے ذیل میں درج مستند حوالہ جات سے رجوع کریں۔"
+        ],
+        "ar": [
+          "للمزيد من التوسع في دراسة نص صحيفة المدينة وأدلتها الحديثية والدستورية يُنصح بمراجعة المصادر الموثقة أدناه."
+        ],
+        "hi": [
+          "मदीना के संविधान के संपूर्ण पाठ और इसके प्रामाणिक प्रमाणों के अध्ययन के लिए नीचे दिए गए स्रोतों का अवलोकन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Complete classical text of Sahifat al-Madinah (NYU Digital Library record)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1870, 3172, 6755 (Corroboration of the written Sahifah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3172"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Hajj (Hadith 1370: Written Sahifah and Madinah's sanctuary)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1370"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Catalog entry on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham",
+      "referenceDetail": "Primary text of Sahifat al-Madinah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Hadiths 1870 & 3172 on the written Sahifah",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3172"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim",
+      "referenceDetail": "Hadith 1370 on Madinah's sanctuary & covenant",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1370"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Analysis of the Madinan Covenant",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "referenceBooks": [
+    {
+      "id": "ibn_kathir_qisas",
+      "title": "Qisas al-Anbiya (Stories of the Prophets)",
+      "author": "Imam Isma'il ibn Umar ibn Kathir (d. 774 AH / 1373 CE)",
+      "role": {
+        "en": "Primary classical Islamic compilation of prophetic narratives, extracted from the opening volumes of Al-Bidayah wa al-Nihayah and grounded in Quranic verses and Hadith methodology.",
+        "ur": "قصص الانبیاء کا بنیادی کلاسیکی اسلامی مجموعہ، جو البدایہ والنہایہ کی ابتدائی جلدوں سے ماخوذ ہے اور قرآنی آیات و اصولِ حدیث پر قائم ہے۔",
+        "ar": "المصدر الكلاسيكي الرئيس لقصص الأنبياء، مستلّ من أوائل كتاب البداية والنهاية ومبني على النصوص القرآنية ومنهج المحدثين.",
+        "hi": "क़िसस अल-अंबिया का प्रमुख शास्त्रीय इस्लामी ग्रंथ, जो अल-बिदाया व अल-निहाया के आरंभिक खंडों से लिया गया है और क़ुरआन व हदीस की पद्धति पर आधारित है।"
+      },
+      "scholarlyCaution": {
+        "en": "Ibn Kathir often cites Isra'iliyyat to critique or contextualize them; readers must distinguish his verified Quran/Sahih Hadith proofs (Categories A–B) from unverified historical quotations (Categories D–E).",
+        "ur": "امام ابن کثیر بعض اوقات اسرائیلیات کو تنقید یا سیاق کے طور پر نقل کرتے ہیں؛ قاری کو قرآن و صحیح حدیث (درجہ A–B) اور غیر مصدقہ اقوال (درجہ D–E) میں فرق رکھنا چاہیے۔",
+        "ar": "ينقل ابن كثير أحياناً بعض الإسرائيليات للبيان أو النقد؛ لذا يجب التمييز بين ما يثبته بالقرآن والصحيح (A–B) وبين ما يورده للمقابلة التاريخية (D–E).",
+        "hi": "इब्न कसीर कभी-कभी इस्राईलियात को समीक्षा या संदर्भ के लिए उद्धृत करते हैं; पाठकों को क़ुरआन/सहीह हदीस (श्रेणी A–B) और अपुष्ट विवरणों (श्रेणी D–E) में स्पष्ट अंतर रखना चाहिए।"
+      },
+      "urls": [
+        "https://islam.museum/en/work/qisas-al-anbiya-ibn-kathir/",
+        "https://iiph.com/product/stories-of-the-prophets/",
+        "https://dar-us-salam.com/english/stories-history/075-stories-of-the-prophets.html",
+        "https://darussalam.pk/products/stories-of-the-prophets-pbuh-local"
+      ]
+    },
+    {
+      "id": "ibn_kathir_bidayah",
+      "title": "Al-Bidayah wa al-Nihayah (The Beginning and the End)",
+      "author": "Imam Isma'il ibn Kathir (d. 774 AH)",
+      "role": {
+        "en": "Encyclopedic Islamic history placing prophetic eras in chronological sequence from creation through the Prophets to the Seerah and later Islamic centuries.",
+        "ur": "انسائیکلوپیڈک اسلامی تاریخ جو تخلیقِ کائنات سے لے کر تمام انبیاء کے ادوار اور سیرتِ نبوی ﷺ تک تاریخی تسلسل بیان کرتی ہے۔",
+        "ar": "موسوعة تاريخية إسلامية كبرى تعرض تسلسل الأمم والأنبياء منذ بدء الخليقة حتى السيرة النبوية والتاريخ الإسلامي.",
+        "hi": "विस्तृत इस्लामी इतिहास ग्रंथ जो सृष्टि के आरंभ से लेकर नबियों के कालक्रम और सीरत-ए-नबी ﷺ तक का वर्णन करता है।"
+      },
+      "scholarlyCaution": {
+        "en": "Contains both authenticated traditions and historical chronicles with varying chains; chronological dates for ancient Prophets are scholarly approximations rather than decisive revelation.",
+        "ur": "اس میں مستند روایات کے ساتھ مختلف اسناد کے تاریخی واقعات بھی ہیں؛ قدیم انبیاء کے زمانوں کے سنین اجتہادی تخمینے ہیں، قطعی وحی نہیں۔",
+        "ar": "يجمع بين الروايات الصحيحة والأخبار التاريخية المتفاوتة؛ والتواريخ الزمنية للأنبياء الأقدمين تقديرات اجتهادية غير قطعية.",
+        "hi": "इसमें प्रामाणिक हदीसों के साथ भिन्न-भिन्न स्रोतों के ऐतिहासिक वृत्तांत भी हैं; प्राचीन नबियों की तिथियाँ अनुमानित हैं, निश्चित वह्य नहीं।"
+      },
+      "urls": [
+        "https://archive.org/search?query=al-bidayah+wa+al-nihayah+ibn+kathir"
+      ]
+    },
+    {
+      "id": "tafsir_tabari",
+      "title": "Tafsir al-Tabari (Jami' al-Bayan 'an Ta'wil Ay al-Quran)",
+      "author": "Imam Abu Ja'far Muhammad ibn Jarir al-Tabari (d. 310 AH)",
+      "role": {
+        "en": "Foundational classical Quranic commentary preserving early Sahabah and Tabi'un explanations (Tafsir bi al-Ma'thur) with full chains of transmission and linguistic weighing.",
+        "ur": "تفسیر بالماثور کا اولین اور بنیادی ماخذ جس میں صحابہ و تابعین کے اقوال مکمل اسناد اور لغوی ترجیحات کے ساتھ محفوظ ہیں۔",
+        "ar": "أمّ كتب التفسير بالمأثور، يحفظ أقوال الصحابة والتابعين بأسانيدها مع الترجيح اللغوي والبياني الدقيق.",
+        "hi": "तफ़सीर बिल-मासूर का सबसे प्राचीन आधारभूत ग्रंथ, जिसमें सहाबा और ताबिईन की व्याख्याएँ संपूर्ण सनद व भाषाई विश्लेषण के साथ सुरक्षित हैं।"
+      },
+      "scholarlyCaution": {
+        "en": "Al-Tabari intentionally records multiple chains—including weak reports and Isra'iliyyat—leaving chain verification to trained scholars; narrations must never be cited without checking his preference and isnad.",
+        "ur": "امام طبری متعدد روایات مع اسناد جمع کرتے ہیں جن میں ضعیف اور اسرائیلی روایات بھی شامل ہیں؛ سند اور امام طبری کی ترجیح دیکھے بغیر کسی قول کو قطعی نہیں کہا جا سکتا۔",
+        "ar": "يسوق الطبري روايات متعددة بأسانيدها ومنها الضعيف والإسرائيلي ليترك نقدها لأهل الحديث؛ فلا يُجزم بها دون فحص الإسناد وترجيحه.",
+        "hi": "तबरी जानबूझकर विभिन्न सनदों की अनेक रिवायतें (दुर्बल व इस्राईलियात सहित) दर्ज करते हैं; सनद की जाँच और उनकी प्राथमिकता देखे बिना उन्हें निश्चित नहीं मानना चाहिए।"
+      },
+      "urls": [
+        "https://quran.com/tafsirs",
+        "https://tafsir.app/"
+      ]
+    },
+    {
+      "id": "tafsir_ibn_kathir",
+      "title": "Tafsir al-Quran al-Azim (Tafsir Ibn Kathir)",
+      "author": "Imam Isma'il ibn Kathir (d. 774 AH)",
+      "role": {
+        "en": "Widely trusted Sunnah-anchored commentary explaining Quran by Quran, then authentic Hadith, then Companion reports, while warning explicitly against unverified Isra'iliyyat.",
+        "ur": "مقبول ترین مستند تفسیر جو قرآن کی تفسیر قرآن، پھر صحیح حدیث اور آثارِ صحابہ سے کرتی ہے اور غیر مصدقہ اسرائیلیات پر کھلی تنقید کرتی ہے۔",
+        "ar": "من أشهر التفاسير الموثوقة المعتمدة على تفسير القرآن بالقرآن ثم بالسنة الصحيحة وأقوال الصحابة مع التحذير من الإسرائيليات المنكرة.",
+        "hi": "सबसे विश्वसनीय तफ़सीर ग्रंथ जो क़ुरआन की व्याख्या क़ुरआन से, फिर सहीह हदीस और सहाबा के कथनों से करता है और अपुष्ट इस्राईलियात से सावधान करता है।"
+      },
+      "scholarlyCaution": {
+        "en": "Follow Ibn Kathir's own critical verdicts on each report rather than treating every mentioned opinion as equally authoritative.",
+        "ur": "امام ابن کثیر کے اپنے تنقیدی فیصلے کو مدنظر رکھیں اور محض مذکور ہر قول کو برابر کا مستند نہ سمجھیں۔",
+        "ar": "ينبغي اعتماد حكم ابن كثير النقدي على الروايات وعدم التسوية بين كل قول مذكور في سياق العرض.",
+        "hi": "इब्न कसीर के स्वयं के समीक्षात्मक निर्णय का पालन करें और केवल उल्लिखित प्रत्येक मत को समान रूप से प्रामाणिक न मानें।"
+      },
+      "urls": [
+        "https://quran.com/tafsirs",
+        "https://tafsir.app/"
+      ]
+    },
+    {
+      "id": "tafsir_qurtubi",
+      "title": "Al-Jami' li-Ahkam al-Quran (Tafsir al-Qurtubi)",
+      "author": "Imam Abu Abdullah Muhammad al-Qurtubi (d. 671 AH)",
+      "role": {
+        "en": "Masterwork of juristic, ethical, and linguistic exegesis deriving practical rulings, leadership ethics, and Arabic rhetorical nuances from prophetic stories.",
+        "ur": "فقہی، اخلاقی اور لغوی تفسیر کا شاہکار جو انبیاء کے قصوں سے شرعی احکام، قیادت کے اصول اور عربی بلاغت کے نکات مستنبط کرتا ہے۔",
+        "ar": "موسوعة في التفسير الفقهي والأخلاقي واللغوي تستنبط الأحكام والآداب وبلاغة العربية من قصص الأنبياء.",
+        "hi": "फ़िक़ही, नैतिक और भाषाई तफ़सीर का उत्कृष्ट ग्रंथ जो नबियों के वृत्तांतों से व्यावहारिक नियम, नेतृत्व नीति और अरबी साहित्यिक सूक्ष्मताएँ निकालता है।"
+      },
+      "scholarlyCaution": {
+        "en": "Occasionally cites classical exegetical reports and linguistic variants for breadth; rulings from earlier prophetic laws (Shar' man qablana) are distinguished from final Islamic Shariah.",
+        "ur": "وسعتِ بحث کے لیے بعض قدیم تفسیری اقوال بھی نقل ہوتے ہیں؛ سابقہ امتوں کے احکام (شرع من قبلنا) اور آخری شریعتِ محمدی کے احکام کا فرق ملحوظ رکھنا ضروری ہے۔",
+        "ar": "يذكر أحياناً روايات وأقوالاً متعددة للاستيعاب؛ ويُفرّق فيه بدقة بين شرع من قبلنا وأحكام الشريعة الخاتمة.",
+        "hi": "व्यापकता हेतु कभी-कभी विविध प्राचीन व्याख्याएँ उद्धृत होती हैं; पूर्व उम्मतों के नियम और अंतिम इस्लामी शरीअत के बीच का अंतर स्पष्ट रखा जाता है।"
+      },
+      "urls": [
+        "https://quran.com/tafsirs"
+      ]
+    },
+    {
+      "id": "ibn_athir_kamil",
+      "title": "Al-Kamil fi al-Tarikh (The Complete History)",
+      "author": "Izz al-Din Ali ibn al-Athir (d. 630 AH)",
+      "role": {
+        "en": "Major classical world history offering comparative regional, geographical, and chronological context for ancient Near Eastern nations mentioned alongside prophetic missions.",
+        "ur": "کلاسیکی عالمی تاریخ کی معروف کتاب جو قدیم اقوام اور انبیاء کے ادوار کے علاقائی و جغرافیائی پس منظر کا تقابلی مطالعہ پیش کرتی ہے۔",
+        "ar": "مرجع تاريخي كلاسيكي يقدّم سياقاً جغرافياً وحضارياً مقارناً للأمم القديمة المرتبطة برسالات الأنبياء.",
+        "hi": "प्रमुख शास्त्रीय विश्व इतिहास ग्रंथ जो नबियों के समय की प्राचीन जातियों और क्षेत्रों का तुलनात्मक भौगोलिक व ऐतिहासिक संदर्भ प्रस्तुत करता है।"
+      },
+      "scholarlyCaution": {
+        "en": "Historical chronicles are Category C–E supporting context only and never override explicit Quranic text or authentic Prophetic Hadith.",
+        "ur": "تاریخی کتب صرف معاون پس منظر (درجہ C–E) ہیں اور کبھی صریح قرآن یا صحیح حدیث پر مقدم نہیں ہو سکتیں۔",
+        "ar": "الكتب التاريخية سياق مساعد فقط (الفئات C–E) ولا تُقدّم أبداً على صريح القرآن أو صحيح السنة.",
+        "hi": "ऐतिहासिक ग्रंथ केवल सहायक संदर्भ (श्रेणी C–E) हैं और कभी स्पष्ट क़ुरआन या सहीह हदीस से ऊपर नहीं हो सकते।"
+      },
+      "urls": [
+        "https://archive.org/search?query=al-kamil+fi+al-tarikh+ibn+al-athir"
+      ]
+    },
+    {
+      "id": "raheeq_makhtum",
+      "title": "Al-Raheeq al-Makhtum (The Sealed Nectar)",
+      "author": "Shaykh Safiur Rahman Mubarakpuri (d. 2006 CE)",
+      "role": {
+        "en": "Internationally acclaimed award-winning biography of Prophet Muhammad ﷺ, serving as the authoritative bridge from Qisas al-Anbiya to the dedicated 15-chapter Seerah section.",
+        "ur": "سیرتِ نبی ﷺ کی عالمی انعام یافتہ مستند کتاب، جو قصص الانبیاء سے ایپ کے مکمل 15 ابواب پر مشتمل سیرت سیکشن تک مستند پل کا کام دیتی ہے۔",
+        "ar": "السيرة النبوية الحائزة على الجائزة العالمية، وتشكل الجسر الموثوق بين قصص الأنبياء وقسم السيرة النبوية الكامل في التطبيق.",
+        "hi": "पैग़ंबर मुहम्मद ﷺ की अंतर्राष्ट्रीय पुरस्कार-प्राप्त प्रामाणिक जीवनी, जो क़िसस अल-अंबिया से ऐप के संपूर्ण 15-अध्याय सीरत अनुभाग तक का विश्वसनीय सेतु है।"
+      },
+      "scholarlyCaution": {
+        "en": "Used here to introduce the final Prophet's mission and prophetic continuity; full chronological Seerah chapters reside in the dedicated Seerah module without duplication.",
+        "ur": "یہاں اس سے آخری نبی ﷺ کی بعثت اور سلسلہ نبوت کے تسلسل کا تعارف لیا گیا ہے؛ مکمل واقعاتِ سیرت بغیر تکرار کے علیحدہ سیرت سیکشن میں موجود ہیں۔",
+        "ar": "يُعتمد هنا لتقديم بعثة خاتم الأنبياء ومكانته بين الرسل، بينما تُفصّل أحداث السيرة الكاملة في قسم السيرة المستقل دون تكرار.",
+        "hi": "यहाँ इसका उपयोग अंतिम नबी ﷺ के मिशन और नबुव्वत की निरंतरता के परिचय हेतु किया गया है; संपूर्ण सीरत अध्याय बिना दोहराव के अलग सीरत अनुभाग में हैं।"
+      },
+      "urls": [
+        "https://darussalam.com/",
+        "https://darussalam.pk/"
+      ]
+    }
+  ],
+  "primaryDigitalSources": [
+    "https://quran.com",
+    "https://tanzil.net",
+    "https://corpus.quran.com",
+    "https://sunnah.com",
+    "https://dorar.net"
+  ],
+  "israiliyyatResearchUrls": [
+    "https://hurqalya.ucmerced.edu/node/193",
+    "https://islam.museum/en/work/qisas-al-anbiya-ibn-kathir/",
+    "https://tafsir.app/"
+  ],
+  "unverifiedStandardDisclaimer": {
+    "en": "Is detail ki qat'i ya sahih shar'i daleel se tasdeeq nahi hoti. (This detail is not decisively established by explicit Quranic text or authentic Prophetic Hadith.)",
+    "ur": "اس تفصیل کی قطعی یا صحیح شرعی دلیل سے تصدیق نہیں ہوتی۔ (Is detail ki qat'i ya sahih shar'i daleel se tasdeeq nahi hoti.)",
+    "ar": "لا تثبت هذه التفاصيل بدليل شرعي قطعي أو حديث صحيح (Is detail ki qat'i ya sahih shar'i daleel se tasdeeq nahi hoti).",
+    "hi": "इस विवरण की निश्चित या प्रामाणिक शरई दलील से पुष्टि नहीं होती। (Is detail ki qat'i ya sahih shar'i daleel se tasdeeq nahi hoti.)"
+  },
+  "evidenceGuides": [
+    {
+      "code": "A",
+      "description": {
+        "en": "Explicit Quranic revelation confirmed directly in the Arabic Mushaf (Tanzil Uthmani) and verified translations.",
+        "ur": "صریح قرآنی وحی جو عربی مصحف اور مستند تراجم میں براہِ راست ثابت ہے۔",
+        "ar": "النص القرآني الصريح الثابت في المصحف الشريف بلفظه ودلالته المباشرة.",
+        "hi": "स्पष्ट क़ुरआनी आयतें जो मूल अरबी मुसहफ़ और प्रामाणिक अनुवादों में सीधे प्रमाणित हैं।"
+      },
+      "rule": {
+        "en": "Highest certainty and binding creed; every prophetic account is anchored first and foremost in Category A.",
+        "ur": "اعلیٰ ترین یقینی حجت؛ ہر نبی کی سیرت کی بنیاد سب سے پہلے درجہ A پر رکھی جاتی ہے۔",
+        "ar": "أعلى درجات اليقين والاحتجاج؛ وتُبنى كل قصة نبوية أولاً وأساساً على الفئة A.",
+        "hi": "सर्वोच्च निश्चितता और आधारभूत प्रमाण; प्रत्येक नबी का वृत्तांत सबसे पहले श्रेणी A पर आधारित है।"
+      }
+    },
+    {
+      "code": "B",
+      "description": {
+        "en": "Authentic Prophetic Hadith (Sahih or Hasan) verified in Sahih al-Bukhari, Sahih Muslim, and major Sunan collections with book, number, and grading.",
+        "ur": "صحیح بخاری، صحیح مسلم اور مستند کتبِ حدیث سے ثابت صحیح یا حسن احادیث مع کتاب، نمبر اور درجہ صحت۔",
+        "ar": "الأحاديث النبوية الصحيحة أو الحسنة المخرّجة من الصحيحين والسنن بذكر الكتاب والرقم والدرجة.",
+        "hi": "सहीह बुखारी, सहीह मुस्लिम व प्रमुख हदीस संग्रहों की प्रामाणिक सहीह/हसन हदीसें (अध्याय, संख्या व दर्जा सहित)।"
+      },
+      "rule": {
+        "en": "Authoritative prophetic explanation that clarifies and expands Quranic accounts; never fabricated or unverified chains.",
+        "ur": "مستند نبوی تشریح جو قرآنی قصص کی وضاحت کرتی ہے؛ کوئی من گھڑت یا بے سند روایت شامل نہیں کی جاتی۔",
+        "ar": "بيان نبوي موثوق يشرح القصص القرآنية ويفصّلها، مع استبعاد الموضوع والضعيف.",
+        "hi": "प्रामाणिक नबवी व्याख्या जो क़ुरआनी वृत्तांतों को स्पष्ट करती है; कोई गढ़ी हुई या असत्यापित रिवायत शामिल नहीं की जाती।"
+      }
+    },
+    {
+      "code": "C",
+      "description": {
+        "en": "Reports from Companions (Sahabah), Successors (Tabi'un), and classical Sunni exegetes such as Ibn Abbas, Mujahid, Qatadah, al-Tabari, Ibn Kathir, and al-Qurtubi.",
+        "ur": "صحابہ، تابعین اور کلاسیکی مفسرین (مثلاً ابن عباس، مجاہد، قتادہ، طبری، ابن کثیر، قرطبی) کے اقوال مع نسبت۔",
+        "ar": "أقوال الصحابة والتابعين وكبار المفسرين كابن عباس ومجاهد وقتادة والطبري وابن كثير والقرطبي مع بيان النسبة.",
+        "hi": "सहाबा, ताबिईन और शास्त्रीय मुफ़स्सिरों (इब्न अब्बास, मुजाहिद, क़तादा, तबरी, इब्न कसीर, क़ुर्तुबी) के संदर्भित कथन।"
+      },
+      "rule": {
+        "en": "Valuable scholarly context clearly attributed to its speaker and never elevated above explicit Quranic text or Sahih Hadith.",
+        "ur": "اہم علمی سیاق جو قائل کی نسبت کے ساتھ بیان ہوتا ہے اور کبھی صریح قرآن یا صحیح حدیث سے بالاتر نہیں سمجھا جاتا۔",
+        "ar": "سياق تفسيري قيّم يُنسب لقائله ولا يُرفع إلى مرتبة النص القرآني أو الحديث الصحيح.",
+        "hi": "मूल्यवान विद्वत्तापूर्ण संदर्भ जो वक्ता के नाम सहित दिया जाता है और कभी क़ुरआन या सहीह हदीस से ऊपर नहीं रखा जाता।"
+      }
+    },
+    {
+      "code": "D",
+      "description": {
+        "en": "Isra'iliyyat (narrations originating from earlier Jewish or Christian scriptural traditions) frequently discussed in classical Tafsir and history.",
+        "ur": "اسرائیلیات (اہلِ کتاب کے قدیم ذرائع سے منقول روایات) جن کا ذکر کلاسیکی تفاسیر و تاریخ میں نقد کے ساتھ ملتا ہے۔",
+        "ar": "الإسرائيليات المنقولة عن أهل الكتاب والتي يوردها المفسرون والمؤرخون مع التمحيص والبيان.",
+        "hi": "इस्राईलियात (पूर्व यहूदी/ईसाई परंपराओं के वृत्तांत) जिनकी चर्चा शास्त्रीय तफ़सीर में आलोचनात्मक विश्लेषण के साथ मिलती है।"
+      },
+      "rule": {
+        "en": "Critically examined under the Prophetic principle (Sahih al-Bukhari 4485): neither blindly affirmed nor falsely attributed to revelation; rejected if contradicting Quran/Sunnah.",
+        "ur": "نبوی اصول (صحیح بخاری 4485) کے تحت جانچا جاتا ہے: نہ اندھی تصدیق نہ وحی کی طرف نسبت، اور قرآن و سنت کے خلاف ہو تو صریح رد۔",
+        "ar": "تُعامل وفق القاعدة النبوية (البخاري ٤٤٨٥): لا تُصدّق ولا تُكذّب فيما سكت عنه الشرع، وتُردّ حتماً إن خالفت القرآن والسنة.",
+        "hi": "नबवी सिद्धांत (सहीह बुखारी 4485) के अनुसार परखा जाता है: न अंध-स्वीकृति न वह्य से जोड़ना, और क़ुरआन-सुन्नत के विरुद्ध होने पर स्पष्ट अस्वीकृति।"
+      }
+    },
+    {
+      "code": "E",
+      "description": {
+        "en": "Unverified historical chronologies, speculative geographical identifications, or popular folklore lacking decisive scriptural proof.",
+        "ur": "غیر مصدقہ تاریخی سنین، قیاسی جغرافیائی تعینات، یا عوامی روایات جن کی قطعی شرعی دلیل موجود نہیں۔",
+        "ar": "التقديرات الزمنية والجغرافية الظنية أو القصص الشعبية التي لا يقوم عليها دليل شرعي قطعي.",
+        "hi": "अपुष्ट ऐतिहासिक तिथियाँ, अनुमानित भौगोलिक स्थान या लोककथाएँ जिनका कोई निश्चित शरई प्रमाण नहीं है।"
+      },
+      "rule": {
+        "en": "Explicitly labeled with the mandatory caution: 'Is detail ki qat'i ya sahih shar'i daleel se tasdeeq nahi hoti.' Never taught as established Islamic creed.",
+        "ur": "ہمیشہ واضح تنبیہ کے ساتھ بیان کیا جاتا ہے: 'اس تفصیل کی قطعی یا صحیح شرعی دلیل سے تصدیق نہیں ہوتی۔' اسے کبھی ثابت شدہ اسلامی عقیدہ نہیں کہا جاتا۔",
+        "ar": "تُوسم صراحةً بالتنبيه الإلزامي بأنها غير ثابتة بدليل شرعي قطعي، ولا تُعرض أبداً كحقيقة دينية مقررة.",
+        "hi": "स्पष्ट चेतावनी के साथ चिह्नित किया जाता है कि इस विवरण की प्रामाणिक शरई दलील से पुष्टि नहीं होती; इसे कभी स्थापित इस्लामी आस्था नहीं माना जाता।"
+      }
+    }
+  ],
+  "sourceMappings": [
+    {"prophetId":"adam","prophetName":{"en":"Prophet Adam (AS)","ur":"حضرت آدم علیہ السلام","ar":"النبي آدم عليه السلام","hi":"हज़रत आदम अलैहिस्सलाम"},"primarySources":"Quran 2:30-39, 7:11-25, 20:115-124; Sahih al-Bukhari 3326, 4712; Sahih Muslim 2652","tafsirSources":"Ibn Kathir (Qisas & Tafsir), Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Creation, angelic prostration, Iblis's refusal, and repentance are Category A–B; exact earthly landing sites are Category D–E.","ur":"تخلیق، سجدۂ ملائکہ، ابلیس کا انکار اور توبہ درجہ A–B؛ زمین پر اترنے کے مخصوص مقامات درجہ D–E۔","ar":"الخلق والسجود والهبوط والتوبة فئة A–B؛ أما مواضع الهبوط الجغرافية ففئة D–E.","hi":"सृष्टि, फ़रिश्तों का सज्दा, इब्लीस का इनकार व तौबा श्रेणी A–B; पृथ्वी पर उतरने के विशिष्ट स्थान श्रेणी D–E।"}},
+    {"prophetId":"idris","prophetName":{"en":"Prophet Idris (AS)","ur":"حضرت ادریس علیہ السلام","ar":"النبي إدريس عليه السلام","hi":"हज़रत इदरीस अलैहिस्सलाम"},"primarySources":"Quran 19:56-57, 21:85-86; Sahih al-Bukhari 3887 (Mi'raj fourth heaven)","tafsirSources":"Tafsir Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Concise Quranic mention; claims about specific inventions or Enoch identifications remain Category C–E.","ur":"مختصر قرآنی تذکرہ؛ مخصوص ایجادات یا اخنوخ کی شناخت درجہ C–E ہے۔","ar":"ذكر قرآني موجز؛ ونسبة بعض الصناعات أو التماثل التاريخي من فئة C–E.","hi":"संक्षिप्त क़ुरआनी उल्लेख; विशिष्ट आविष्कार या हनोक पहचान श्रेणी C–E में आती है।"}},
+    {"prophetId":"nuh","prophetName":{"en":"Prophet Nuh (AS)","ur":"حضرت نوح علیہ السلام","ar":"النبي نوح عليه السلام","hi":"हज़रत नूह अलैहिस्सलाम"},"primarySources":"Quran 71:1-28, 11:25-49, 29:14; Sahih al-Bukhari 3340, 4920","tafsirSources":"Ibn Kathir (Qisas & Bidayah), Al-Tabari, Al-Qurtubi","historicalNote":{"en":"950 years of Dawah, Ark, Flood, Mount Judi, and disbelieving son are Category A; Ark dimensions and global vs regional flood debates are Category C–D.","ur":"950 سالہ دعوت، کشتی، طوفان، جودی پہاڑ اور نافرمان بیٹا درجہ A؛ کشتی کے ابعاد درجہ C–D۔","ar":"دعوته ٩٥٠ سنة والسفينة والطوفان والجودي فئة A؛ أما مقاسات السفينة وتفاصيل الحيوانات ففئة C–D.","hi":"950 वर्ष की दावत, कश्ती, तूफ़ान, जूदी पर्वत व पुत्र का वृत्तांत श्रेणी A; कश्ती के माप श्रेणी C–D।"}},
+    {"prophetId":"hud","prophetName":{"en":"Prophet Hud (AS)","ur":"حضرت ہود علیہ السلام","ar":"النبي هود عليه السلام","hi":"हज़रत हूद अलैहिस्सलाम"},"primarySources":"Quran 7:65-72, 11:50-60, 26:123-140, 46:21-26; Sahih al-Bukhari 1035","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi, Ibn al-Athir","historicalNote":{"en":"Mission to 'Ad at Al-Ahqaf and the 7-night/8-day wind are Category A; extra legends about Iram's architecture are Category D–E.","ur":"قومِ عاد، احقاف اور سات راتیں آٹھ دن کی آندھی درجہ A؛ ارم کے زائد قصے درجہ D–E۔","ar":"رسالته إلى عاد بالأحقاف والريح الصرصر فئة A؛ والأساطير المبالغ فيها عن إرم فئة D–E.","hi":"अल-अहक़ाफ़ में आद क़ौम और 7 रात/8 दिन की आँधी श्रेणी A; इरम की अतिरंजित कथाएँ श्रेणी D–E।"}},
+    {"prophetId":"salih","prophetName":{"en":"Prophet Salih (AS)","ur":"حضرت صالح علیہ السلام","ar":"النبي صالح عليه السلام","hi":"हज़रत सालेह अलैहिस्सलाम"},"primarySources":"Quran 7:73-79, 11:61-68, 26:141-159, 91:11-15; Sahih al-Bukhari 4419","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi, Ibn al-Athir","historicalNote":{"en":"Thamud at Al-Hijr, miraculous she-camel, water-sharing test, and Saihah are Category A–B.","ur":"قومِ ثمود، حجر، معجزاتی اونٹنی، باری کا امتحان اور صیحہ درجہ A–B۔","ar":"ثمود بالحجر والناقة وآية الشرب والصيحة فئة A–B.","hi":"अल-हिज्र में समूद क़ौम, चमत्कारी ऊँटनी, जल-विभाजन परीक्षा व दंड श्रेणी A–B।"}},
+    {"prophetId":"ibrahim","prophetName":{"en":"Prophet Ibrahim (AS)","ur":"حضرت ابراہیم علیہ السلام","ar":"النبي إبراهيم عليه السلام","hi":"हज़रत इब्राहीम अलैहिस्सलाम"},"primarySources":"Quran 2:124-132, 6:74-83, 14:35-41, 21:51-73, 37:83-113; Sahih al-Bukhari 3357-3365","tafsirSources":"Ibn Kathir (Qisas & Tafsir), Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Monotheism, debate with the tyrant, fire cooled, Hajar & Zamzam, Ka'bah construction, and sacrifice trial are Category A–B.","ur":"توحید، نمرود سے مناظرہ، آگ کا ٹھنڈا ہونا، ہاجرہ و زمزم، تعمیرِ کعبہ اور قربانی درجہ A–B۔","ar":"التوحيد ومناظرة الملك وبرد النار وهاجر وزمزم وبناء الكعبة والذبح فئة A–B.","hi":"तौहीद, वाद-विवाद, अग्नि का शीतल होना, हाजरा व ज़मज़म, काबा निर्माण व क़ुर्बानी श्रेणी A–B।"}},
+    {"prophetId":"lut","prophetName":{"en":"Prophet Lut (AS)","ur":"حضرت لوط علیہ السلام","ar":"النبي لوط عليه السلام","hi":"हज़रत लूत अलैहिस्सलाम"},"primarySources":"Quran 7:80-84, 11:77-83, 15:57-77, 26:160-175","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi, Ibn al-Athir","historicalNote":{"en":"Dawah against moral corruption, angelic guests, salvation of family except his wife, and destruction of the cities are Category A.","ur":"بے حیائی کے خلاف دعوت، فرشتوں کی آمد، اہلیہ کے سوا نجات اور بستیوں کی تباہی درجہ A۔","ar":"الدعوة ضد الفاحشة وضيافة الملائكة ونجاته إلا امرأته وإهلاك القرى فئة A.","hi":"अनैतिकता के विरुद्ध दावत, फ़रिश्ते अतिथि, पत्नी को छोड़कर उद्धार व विनाश श्रेणी A।"}},
+    {"prophetId":"ismail","prophetName":{"en":"Prophet Isma'il (AS)","ur":"حضرت اسماعیل علیہ السلام","ar":"النبي إسماعيل عليه السلام","hi":"हज़रत इस्माईल अलैहिस्सलाम"},"primarySources":"Quran 2:125-129, 19:54-55, 37:101-107; Sahih al-Bukhari 3364","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Makkah settlement, Zamzam, Jurhum marriage, Ka'bah rebuilding, and Sadiq al-Wa'd are Category A–B.","ur":"مکہ میں سکونت، زمزم، جرہم سے نسبت، تعمیرِ کعبہ اور صادق الوعد ہونا درجہ A–B۔","ar":"سكناه بمكة وزمزم وبناء الكعبة وصفته صادق الوعد فئة A–B.","hi":"मक्का में निवास, ज़मज़म, काबा का पुनर्निर्माण व सादिक़ अल-वाद गुण श्रेणी A–B।"}},
+    {"prophetId":"ishaq","prophetName":{"en":"Prophet Ishaq (AS)","ur":"حضرت اسحاق علیہ السلام","ar":"النبي إسحاق عليه السلام","hi":"हज़रत इस्हाक़ अलैहिस्सलाम"},"primarySources":"Quran 11:71-73, 15:53-55, 37:112-113, 38:45-47; Sahih al-Bukhari 3382","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Angelic glad tidings to Sarah, blessing of righteousness, and father of Ya'qub are Category A–B; biographical details beyond revelation are Category C–E.","ur":"سارہ کو بشارت، نبوت اور یعقوب کے والد ہونا درجہ A–B؛ زائد سوانحی تفصیلات درجہ C–E۔","ar":"البشارة لسارة ونبوته وأبوته ليعقوب فئة A–B؛ وما زاد من تفاصيل السيرة ففئة C–E.","hi":"सारा को शुभ समाचार, नबुव्वत व याक़ूब के पिता होना श्रेणी A–B; अतिरिक्त विवरण श्रेणी C–E।"}},
+    {"prophetId":"yaqub","prophetName":{"en":"Prophet Ya'qub (AS)","ur":"حضرت یعقوب علیہ السلام","ar":"النبي يعقوب عليه السلام","hi":"हज़रत याक़ूब अलैहिस्सलाम"},"primarySources":"Quran 2:132-133, 12:4-100, 19:49; Sahih al-Bukhari 3382","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Title Isra'il, Sabr Jamil during separation from Yusuf, and deathbed covenant of monotheism are Category A–B.","ur":"لقب اسرائیل، جدائی یوسف میں صبرِ جمیل اور بسترِ مرگ پر توحید کی وصیت درجہ A–B۔","ar":"لقبه إسرائيل وصبره الجميل ووصيته بالتوحيد عند الوفاة فئة A–B.","hi":"इस्राईल उपाधि, यूसुफ़ के वियोग में सब्र-ए-जमील और मृत्यु-शय्या पर तौहीद की वसीयत श्रेणी A–B।"}},
+    {"prophetId":"yusuf","prophetName":{"en":"Prophet Yusuf (AS)","ur":"حضرت یوسف علیہ السلام","ar":"النبي يوسف عليه السلام","hi":"हज़रत यूसुफ़ अलैहिस्सलाम"},"primarySources":"Quran 12:1-111 (Ahsan al-Qasas); Sahih al-Bukhari 3382, 3390","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Complete 111-verse Surah Yusuf covers dream, well, Egypt, chastity, prison Dawah, famine administration, and forgiveness (Category A); extra romance lore is Category D–E.","ur":"مکمل سورۂ یوسف (111 آیات) خواب، کنواں، عفت، قیدخانہ دعوت، خزانے کی ذمہ داری اور عفو بیان کرتی ہے (درجہ A)؛ زائد قصے درجہ D–E۔","ar":"سورة يوسف الكاملة (١١١ آية) تشمل الرؤيا والجب والعفة ودعوة السجن وإدارة الخزائن والعفو (فئة A)؛ والزوائد الغرامية فئة D–E.","hi":"संपूर्ण सूरह यूसुफ़ (111 आयतें) स्वप्न, कुआँ, पवित्रता, कारागार दावत, अकाल प्रबंधन व क्षमा को श्रेणी A में स्थापित करती है; अतिरिक्त कथाएँ श्रेणी D–E।"}},
+    {"prophetId":"ayyub","prophetName":{"en":"Prophet Ayyub (AS)","ur":"حضرت ایوب علیہ السلام","ar":"النبي أيوب عليه السلام","hi":"हज़रत अय्यूब अलैहिस्सलाम"},"primarySources":"Quran 21:83-84, 38:41-44; Sahih al-Bukhari 279, 3391","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Severe trial, dignified dua, miraculous spring, restored family, and golden locusts are Category A–B; exaggerated folklore of worms is rejected (Category D–E).","ur":"آزمائش، باوقار دعا، چشمہ شفا، اہلِ خانہ کی واپسی اور سونے کی ٹڈیاں درجہ A–B؛ کیڑوں والے مبالغہ آمیز قصے درجہ D–E (مردود)۔","ar":"الابتلاء والدعاء والعين الشافية وردّ الأهل وجراد الذهب فئة A–B؛ والمبالغات المنفّرة في المرض فئة D–E.","hi":"परीक्षा, गरिमामय दुआ, चमत्कारी झरना, परिवार की वापसी व सोने के टिड्डे श्रेणी A–B; रोग की अतिरंजित कथाएँ अस्वीकृत (श्रेणी D–E)।"}},
+    {"prophetId":"shuayb","prophetName":{"en":"Prophet Shu'ayb (AS)","ur":"حضرت شعیب علیہ السلام","ar":"النبي شعیب عليه السلام","hi":"हज़रत शुऐब अलैहिस्सलाम"},"primarySources":"Quran 7:85-93, 11:84-95, 26:176-191, 29:36-37","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Madyan and Ashab al-Aykah, commercial integrity in weights and measures, and economic justice are Category A; identification with Musa's father-in-law is debated (Category C).","ur":"مدین و اصحاب الایکہ، ناپ تول میں انصاف اور معاشی عدل درجہ A؛ حضرت موسیٰ کے سسر ہونے میں علماء کا اختلاف درجہ C۔","ar":"مدين وأصحاب الأيكة وتوفية الكيل والميزان فئة A؛ أما كونه صهر موسى ففيه خلاف فئة C.","hi":"मद्यन व असहाब अल-ऐका, माप-तौल में ईमानदारी व आर्थिक न्याय श्रेणी A; मूसा के ससुर होने का विषय विद्वानों में मतभेद (श्रेणी C)।"}},
+    {"prophetId":"musa","prophetName":{"en":"Prophet Musa (AS)","ur":"حضرت موسیٰ علیہ السلام","ar":"النبي موسى عليه السلام","hi":"हज़रत मूसा अलैहिस्सलाम"},"primarySources":"Quran 2:49-74, 7:103-162, 18:60-82, 20:9-98, 26:10-68, 28:3-43; Sahih al-Bukhari 3398-3414","tafsirSources":"Ibn Kathir (Qisas & Tafsir), Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Most frequently mentioned Prophet in the Quran: Nile basket, Madyan, Mount Tur, 9 signs, Pharaoh, Red Sea, Torah, Golden Calf, Al-Khidr (Category A–B); Pharaoh's exact dynasty name is Category E.","ur":"قرآن میں سب سے زیادہ مذکور نبی: دریائے نیل، مدین، طور، نو نشانیاں، فرعون، بحرِ قلزم، تورات، بچھڑا، خضر (درجہ A–B)؛ فرعون کے خاندانی نام کی تعیین درجہ E۔","ar":"أكثر الأنبياء ذكراً في القرآن: اليمّ ومدين والطور والآيات التسع وفرعون والبحر والتوراة والخضر (فئة A–B)؛ وتحديد اسم فرعون الفرعوني فئة E.","hi":"क़ुरआन में सर्वाधिक उल्लिखित नबी: नील नदी, मद्यन, तूर, नौ निशानियाँ, फ़िरऔन, लाल सागर, तौरात व ख़िज़्र (श्रेणी A–B); फ़िरऔन के सटीक राजवंश का नाम श्रेणी E।"}},
+    {"prophetId":"harun","prophetName":{"en":"Prophet Harun (AS)","ur":"حضرت ہارون علیہ السلام","ar":"النبي هارون عليه السلام","hi":"हज़रत हारून अलैहिस्सलाम"},"primarySources":"Quran 7:142, 19:53, 20:29-36, 20:90-94, 28:34-35; Sahih al-Bukhari 3887, 4416","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Co-prophethood, eloquence, faithful deputyship during the Golden Calf crisis, and fifth heaven encounter on Mi'raj are Category A–B.","ur":"شراکتِ نبوت، فصاحت، بچھڑے کے فتنے میں حکیمانہ نیابت اور معراج میں پانچویں آسمان پر ملاقات درجہ A–B۔","ar":"شراكته في النبوة وفصاحته ونيابته الصابرة في فتنة العجل ولقاؤه في المعراج فئة A–B.","hi":"सह-नबुव्वत, वाक्पटुता, बछड़े के फ़ितने में धैर्यपूर्ण नेतृत्व व मेराज भेंट श्रेणी A–B।"}},
+    {"prophetId":"dhulkifl","prophetName":{"en":"Prophet Dhul-Kifl (AS)","ur":"حضرت ذوالکفل علیہ السلام","ar":"النبي ذو الكفل عليه السلام","hi":"हज़रत ज़ुल-किफ़्ल अलैहिस्सलाम"},"primarySources":"Quran 21:85-86, 38:48","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Strictly concise Quranic praise for patience and righteousness (Category A); biographical identities (e.g., Bishr son of Ayyub or Ezekiel) are unverified (Category C–E).","ur":"قرآن میں مختصر مگر عظیم ستائش برائے صبر و صلاح (درجہ A)؛ سوانحی شناخت (بشر بن ایوب یا حزقیل) غیر قطعی (درجہ C–E)۔","ar":"ثناء قرآني موجز على صبره وصلاحه (فئة A)؛ أما تحديد شخصيته التفصيلية فغير قطعي (فئة C–E).","hi":"धैर्य व नेकी की संक्षिप्त क़ुरआनी प्रशंसा (श्रेणी A); विस्तृत ऐतिहासिक पहचान अपुष्ट (श्रेणी C–E)।"}},
+    {"prophetId":"dawud","prophetName":{"en":"Prophet Dawud (AS)","ur":"حضرت داؤد علیہ السلام","ar":"النبي داود عليه السلام","hi":"हज़रत दाऊद अलैहिस्सलाम"},"primarySources":"Quran 2:251, 21:78-80, 34:10-11, 38:17-26; Sahih al-Bukhari 1131, 2072, 3417-3420","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Defeat of Jalut, Zabur, softened iron, mountains/birds glorifying, and devotion in fasting/prayer are Category A–B; sinful Uriah stories from Isra'iliyyat are explicitly rejected (Category D).","ur":"جالوت پر فتح، زبور، لوہے کا نرم ہونا، پہاڑوں و پرندوں کی تسبیح اور عبادت درجہ A–B؛ اوریا کے اسرائیلی من گھڑت قصے صریح مردود (درجہ D)۔","ar":"قتل جالوت والزبور وإلانة الحديد وتسبيح الجبال وعبادته فئة A–B؛ وقصص أوريا الإسرائيلية مردودة صراحة (فئة D).","hi":"जालूत पर विजय, ज़बूर, लोहे का नरम होना, पर्वतों-पक्षियों की तस्बीह व इबादत श्रेणी A–B; इस्राईलियात के आरोप स्पष्ट अस्वीकृत (श्रेणी D)।"}},
+    {"prophetId":"sulayman","prophetName":{"en":"Prophet Sulayman (AS)","ur":"حضرت سلیمان علیہ السلام","ar":"النبي سليمان عليه السلام","hi":"हज़रत सुलैमान अलैहिस्सलाम"},"primarySources":"Quran 2:102, 21:78-82, 27:15-44, 34:12-14, 38:30-40; Sahih al-Bukhari 3423-3428","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Wisdom, wind, jinn, speech of birds/ants, Queen of Sheba's conversion, innocence from magic, and passing on his staff are Category A–B; signet-ring folklore is Category D–E.","ur":"حکمت، ہوا، جنات، چرند پرند کی زبان، ملکہ سبا کا اسلام، سحر سے براءت اور عصا پر وفات درجہ A–B؛ انگوٹھی کے زائد قصے درجہ D–E۔","ar":"الحكمة والريح والجن ومنطق الطير وملكة سبأ وبراءته من السحر ووفاته فئة A–B؛ وقصص الخاتم الشعبية فئة D–E.","hi":"ज्ञान, वायु, जिन्न, पक्षी-चींटी की भाषा, सबा की रानी का इस्लाम व जादू से निर्दोषता श्रेणी A–B; अंगूठी की लोककथाएँ श्रेणी D–E।"}},
+    {"prophetId":"ilyas","prophetName":{"en":"Prophet Ilyas (AS)","ur":"حضرت الیاس علیہ السلام","ar":"النبي إلياس عليه السلام","hi":"हज़रत इल्यास अलैहिस्सलाम"},"primarySources":"Quran 6:85, 37:123-132","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi, Ibn al-Athir","historicalNote":{"en":"Call against Ba'l worship and divine peace upon Ilyasin are Category A; claims of physical immortality on earth lack authentic Sahih proof (Category D–E).","ur":"بعل پرستی کے خلاف دعوت اور سلامِ الٰہی درجہ A؛ زمین پر تاحیات زندہ ہونے کے اقوال کی صحیح مرفوع دلیل نہیں (درجہ D–E)۔","ar":"دعوته ضد عبادة بعل والسلام عليه فئة A؛ أما القول بحياته المستمرة في الأرض فلا يثبت بحديث صحيح (فئة D–E).","hi":"बअल पूजा के विरुद्ध दावत व दिव्य शांति श्रेणी A; पृथ्वी पर अमर होने के दावों का कोई सहीह प्रमाण नहीं (श्रेणी D–E)।"}},
+    {"prophetId":"alyasa","prophetName":{"en":"Prophet Al-Yasa (AS)","ur":"حضرت الیسع علیہ السلام","ar":"النبي اليسع عليه السلام","hi":"हज़रत अल-यसा अलैहिस्सलाम"},"primarySources":"Quran 6:86, 38:48","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Explicitly praised among the chosen righteous Prophets (Category A); extended stories drawn from Book of Kings remain Category D–E.","ur":"منتخب و برگزیدہ انبیاء میں قرآنی تذکرہ (درجہ A)؛ کتبِ ملوک سے منقول تفصیلی قصے درجہ D–E۔","ar":"ثناء قرآني صريح باصطفائه من الأخيار (فئة A)؛ والقصص المفصلة من أسفار الملوك فئة D–E.","hi":"चुने हुए नेक नबियों में स्पष्ट क़ुरआनी उल्लेख (श्रेणी A); अतिरिक्त विस्तृत कथाएँ श्रेणी D–E।"}},
+    {"prophetId":"yunus","prophetName":{"en":"Prophet Yunus (AS)","ur":"حضرت یونس علیہ السلام","ar":"النبي يونس عليه السلام","hi":"हज़रत यूनुस अलैहिस्सलाम"},"primarySources":"Quran 10:98, 21:87-88, 37:139-148, 68:48-50; Sahih al-Bukhari 3412, 4630; Jami' at-Tirmidhi 3505","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Departure, ship lots, whale, tasbih in darkness, Yaqtin gourd, and 100,000+ believers of Nineveh saved are Category A–B.","ur":"ہجرت، قرعہ اندازی، مچھلی، تاریکیوں میں تسبیح، یقطین کی بیل اور نینوا کے لاکھ سے زائد لوگوں کی نجات درجہ A–B۔","ar":"خروجه والسهم والحوت والتسبيح في الظلمات واليقطين وإيمان مئة ألف أو يزيدون فئة A–B.","hi":"प्रस्थान, चिट्ठी, मछली, अंधेरों में तस्बीह, यक़तीन बेल व नीनवा के एक लाख से अधिक लोगों की मुक्ति श्रेणी A–B।"}},
+    {"prophetId":"zakariya","prophetName":{"en":"Prophet Zakariya (AS)","ur":"حضرت زکریا علیہ السلام","ar":"النبي زكريا عليه السلام","hi":"हज़रत ज़करिया अलैहिस्सलाम"},"primarySources":"Quran 3:37-41, 19:2-11, 21:89-90; Sahih Muslim 2379","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Guardianship of Maryam, prayer in old age, sign of three days silence, and carpentry livelihood are Category A–B; manner of martyrdom is Category C–D.","ur":"کفالتِ مریم، بڑھاپے میں دعا، تین دن خاموشی کی نشانی اور نجاری کا پیشہ درجہ A–B؛ شہادت کی کیفیت درجہ C–D۔","ar":"كفالة مريم ودعاؤه في الكبر وآية الصمت وحرفته النجارة فئة A–B؛ وتفاصيل استشهاده فئة C–D.","hi":"मरियम की देखरेख, वृद्धावस्था में दुआ, तीन दिन मौन की निशानी व बढ़ईगीरी श्रेणी A–B; शहादत का विवरण श्रेणी C–D।"}},
+    {"prophetId":"yahya","prophetName":{"en":"Prophet Yahya (AS)","ur":"حضرت یحییٰ علیہ السلام","ar":"النبي يحيى عليه السلام","hi":"हज़रत यह्या अलैहिस्सलाम"},"primarySources":"Quran 3:39, 19:12-15; Jami' at-Tirmidhi 2863 (Five Commands); Sahih al-Bukhari 3887","tafsirSources":"Ibn Kathir, Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Unique name, childhood wisdom, compassion, purity, and the five divine commands are Category A–B; historical Herod details are Category C–D.","ur":"منفرد نام، بچپن میں حکمت، نرمی و پاکیزگی اور پانچ الٰہی احکام درجہ A–B؛ ہیرودیس کی تاریخی تفصیلات درجہ C–D۔","ar":"اسمه الفريد وحكمته صبياً وحنانه وزكاته والوصايا الخمس فئة A–B؛ وتفاصيل هيرودس فئة C–D.","hi":"अनूठा नाम, बाल्यकाल में ज्ञान, करुणा, पवित्रता व पाँच आदेश श्रेणी A–B; ऐतिहासिक हेरोद विवरण श्रेणी C–D।"}},
+    {"prophetId":"isa","prophetName":{"en":"Prophet Isa (AS)","ur":"حضرت عیسیٰ علیہ السلام","ar":"النبي عيسى عليه السلام","hi":"हज़रत ईसा अलैहिस्सलाम"},"primarySources":"Quran 3:45-59, 4:157-159, 4:171, 5:110-118, 19:16-36, 61:6; Sahih al-Bukhari 3442-3448","tafsirSources":"Ibn Kathir (Qisas & Tafsir), Al-Tabari, Al-Qurtubi","historicalNote":{"en":"Miraculous virgin birth, cradle speech, miracles by Allah's permission, Injeel, strict Tawheed, salvation from crucifixion, ascension, and return are Category A–B.","ur":"معجزانہ ولادت، گہوارے میں کلام، باذن اللہ معجزات، انجیل، خالص توحید، صلیب سے نجات، رفع آسمانی اور نزول درجہ A–B۔","ar":"الولادة المعجزة والكلام في المهد والمعجزات بإذن الله والإنجيل والتوحيد والرفع والنزول فئة A–B.","hi":"चमत्कारी जन्म, पालने में बोलना, अल्लाह की अनुमति से चमत्कार, इंजील, शुद्ध तौहीद, क्रूस से रक्षा, आरोहण व पुनरागमन श्रेणी A–B।"}},
+    {"prophetId":"muhammad","prophetName":{"en":"Prophet Muhammad ﷺ","ur":"حضرت محمد مصطفیٰ ﷺ","ar":"النبي محمد ﷺ","hi":"पैग़ंबर मुहम्मद ﷺ"},"primarySources":"Quran 3:144, 21:107, 33:21, 33:40, 48:29, 68:4; Sahih al-Bukhari 3535; Sahih Muslim 2286","tafsirSources":"Tafsir Ibn Kathir, Al-Tabari, Al-Qurtubi, Al-Raheeq al-Makhtum (Seerah module)","historicalNote":{"en":"Seal of the Prophets (Khatam al-Nabiyyin) & Mercy to the Worlds (Category A–B); links directly to the app's dedicated 15-chapter Seerah section for complete chronology.","ur":"خاتم النبیین اور رحمت للعالمین (درجہ A–B)؛ مکمل سیرتِ طیبہ کے 15 ابواب کے لیے ایپ کے سیرت سیکشن سے براہِ راست مربوط۔","ar":"خاتم النبيين ورحمة للعالمين (فئة A–B)؛ ويرتبط مباشرة بقسم السيرة النبوية (١٥ فصلاً) دون تكرار.","hi":"ख़ातम अल-नबिय्यीन और रहमतुल-लिल-आलमीन (श्रेणी A–B); संपूर्ण सीरत हेतु ऐप के 15-अध्याय सीरत अनुभाग से सीधा लिंक।"}}
+  ]
+}

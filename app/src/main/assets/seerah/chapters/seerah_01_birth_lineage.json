@@ -1,0 +1,617 @@
+{
+  "articleId": "seerah_01_birth_lineage",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 26,
+  "methodologyNote": {
+    "en": "This chapter anchors the Prophet's ﷺ noble lineage, Monday birth, and childhood Opening of the Chest (Shaqq as-Sadr) in the Noble Quran (Surah al-Fil 105, Surah ad-Duha 93) and Sahih Muslim (2276, 1162b, 162c), complemented by Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum for the Year of the Elephant, nursing in Banu Sa'd, and early orphanhood.",
+    "ur": "اس باب میں نسبِ مبارک، پیر کے دن ولادت اور بچپن کے واقعہ شقِ صدر کے لیے قرآنِ مجید (سورۃ الفیل، سورۃ الضحیٰ) اور صحیح مسلم (2276، 1162b، 162c) کی قطعی روایات کو بنیاد بنایا گیا ہے، جبکہ عام الفیل، بنو سعد میں رضاعت اور یتیمی کے تاریخی واقعات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے مرتب کیے گئے ہیں۔",
+    "ar": "يعتمد هذا الفصل على القرآن الكريم (سورتَي الفيل والضحى) وصحيح مسلم (2276 و1162b و162c) في توثيق النسب الشريف والمولد يوم الاثنين وشق الصدر، ويستكمل الإطار التاريخي لعام الفيل والرضاع في بني سعد وكفالة عبد المطلب وأبي طالب من سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "इस अध्याय में पावन वंश, सोमवार के जन्म और बचपन की शक़्क़-ए-सद्र घटना के लिए पवित्र क़ुरआन (सूरह अल-फ़ील 105, सूरह अद-दुहा 93) और सहीह मुस्लिम (2276, 1162b, 162c) को आधार बनाया गया है, जबकि आमुल-फ़ील, बनू साद में परवरिश और आरंभिक यतीमी के ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Sixth-Century Arabia and the World Before the Final Prophet ﷺ",
+        "ur": "تاریخی پس منظر: چھٹی صدی عیسوی کا عرب اور بعثت سے قبل دنیا کے حالات",
+        "ar": "الخلفية التاريخية: الجزيرة العربية والعالم قبيل مولد خاتم الأنبياء ﷺ",
+        "hi": "ऐतिहासिक पृष्ठभूमि: छठी शताब्दी का अरब और अंतिम पैगंबर ﷺ से पूर्व विश्व"
+      },
+      "paragraphs": {
+        "en": [
+          "In the late sixth century CE, the known world stood divided between two weary imperial superpowers—the Byzantine (Eastern Roman) Empire and the Sassanian Persian Empire—locked in decades of exhausting warfare, heavy taxation, and internal sectarian strife. Across the vast Arabian Peninsula to their south, no centralized empire ruled; instead, proud nomadic and settled tribes governed themselves through kinship alliances, customary honor codes, and fierce blood feuds that could erupt over a single grazing dispute or insulted guest and last for generations.",
+          "Religiously, the Hijaz had drifted far from the pure Abrahamic monotheism (Millat Ibrahim) planted in Makkah by Prophets Ibrahim and Ismail (AS). Around three hundred and sixty idols stood around and inside the sacred Ka'bah, introduced centuries earlier after Amr ibn Luhayy al-Khuza'i brought the idol Hubal from Syria. Only a tiny scattering of sincere monotheists known as the Hunafa' rejected idol worship and yearned for pure devotion to the One Creator. Socially, while Arabs prized hospitality, eloquence, and courage, widespread evils darkened daily life: female infanticide in certain clans, exploitation of orphans and widows, usury, gambling, and absolute tribal chauvinism. It was into this spiritually parched world that Allah prepared the advent of His final Messenger ﷺ."
+        ],
+        "ur": [
+          "چھٹی صدی عیسوی کے نصف آخر میں دنیا دو بڑی مملکتوں—بازنطینی (رومی) اور ساسانی (ایرانی) سلطنتوں—کے درمیان بٹی ہوئی تھی جو طویل جنگوں، ظالمانہ ٹیکسوں اور داخلی فتنوں کا شکار تھیں۔ ان کے جنوب میں پھیلے ہوئے جزیرۂ عرب میں کوئی مرکزی حکومت موجود نہ تھی؛ بلکہ عرب قبائل عصبیّت، خاندانی معاہدوں اور انتقامی جنگوں میں الجھے ہوئے تھے جو بسا اوقات محض ایک چراگاہ یا معمولی تلخ کلامی پر نسلوں تک جاری رہتیں۔",
+          "مذہبی اعتبار سے سرزمینِ حجاز حضرت ابراہیم اور حضرت اسماعیل علیہما السلام کی خالص توحید سے بہت دور جا چکی تھی۔ عمرو بن لحی خزاعی کی جانب سے شام سے ہُبل نامی بت لانے کے بعد رفتہ رفتہ کعبۃ اللہ کے گرد تین سو ساٹھ بت نصب کر دیے گئے تھے۔ صرف گنے چنے موحدین (حنفاء) بت پرستی سے بیزار تھے۔ اگرچہ عربوں میں مہمان نوازی، فصاحت اور شجاعت جیسے اوصاف موجود تھے، لیکن معاشرے میں بعض قبائل میں بیٹیوں کو زندہ درگور کرنے، یتیموں و بیواؤں کی حق تلفی، سود خوری، شراب نوشی اور قبائلی تفاخر جیسی برائیاں عام ہو چکی تھیں۔ اسی روحانی اندھیرے میں اللہ تعالیٰ نے اپنے آخری رسول ﷺ کی آمد کا اہتمام فرمایا۔"
+        ],
+        "ar": [
+          "في النصف الثاني من القرن السادس الميلادي كان العالم القديم منقسماً بين إمبراطوريتين منهكتين هما الروم البيزنطيون والفرس الساسانيون، غارقتين في حروب مستنزفة وظلم طبقي وضرائب باهظة. أما الجزيرة العربية فكانت تعيش نظاماً قبلياً متفرقاً بلا دولة موحدة، تسود فيه العصبية والثارات الممتدة أجيالاً لأتفه الأسباب.",
+          "وعلى الصعيد الديني انحرف الحجاز عن حنيفية إبراهيم وإسماعيل عليهما السلام منذ أن أدخل عمرو بن لحي الخزاعي الأصنام إلى مكة، حتى أحاط بالكعبة نحو ثلاثمائة وستين صنماً، ولم يبقَ على التوحيد إلا أفراد قلائل عُرفوا بالحنفاء. ورغم ما تميز به العرب من كرم وشجاعة وفصاحة، فقد شاعت في المجتمع آفات خطيرة كوأد البنات في بعض القبائل وأكل أموال اليتامى والربا والظلم، فكان العالم بأسره في أشد الحاجة إلى رسالة السماء الخاتمة."
+        ],
+        "hi": [
+          "छठी शताब्दी ईस्वी के उत्तरार्ध में विश्व दो बड़ी शक्तियों—रोमन (बीजान्टिन) और फ़ारसी (सासानी) साम्राज्यों—के बीच बँटा हुआ था जो दशकों के युद्ध और अन्याय से जर्जर थे। उनके दक्षिण में अरब प्रायद्वीप में कोई केंद्रीय राज्य नहीं था; क़बीले आपसी गौरव, रक्त-प्रतिशोध और पीढ़ियों तक चलने वाले संघर्षों में उलझे हुए थे।",
+          "धार्मिक रूप से हिजाज़ हज़रत इब्राहीम और इस्माईल (अलै.) के शुद्ध एकेश्वरवाद से बहुत दूर जा चुका था। काबा के चारों ओर लगभग 360 मूर्तियाँ स्थापित कर दी गई थीं और केवल गिने-चुने 'हुनफ़ा' एकेश्वरवाद पर क़ायम थे। यद्यपि अरब समाज में अतिथि-सत्कार और वीरता के गुण थे, लेकिन अनाथों के शोषण, सूदखोरी, मदिरापान और कुछ क़बीलों में कन्या-हत्या जैसी बुराइयाँ व्याप्त थीं। इसी आध्यात्मिक अंधकार में अल्लाह ने अपने अंतिम रसूल ﷺ के आगमन की भूमिका तैयार की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Opening chapters on the political, religious, and social condition of pre-Islamic Arabia",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Historical background of Arabia and Quraysh prior to the Prophet's ﷺ birth",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Events Before Birth: Hashim, Abd al-Muttalib, Zamzam, and the Year of the Elephant",
+        "ur": "ولادت سے قبل کے اہم واقعات: ہاشم، عبدالمطلب، چاہِ زمزم اور عام الفیل",
+        "ar": "أحداث ما قبل المولد: هاشم وعبد المطلب وحفر زمزم وعام الفيل",
+        "hi": "जन्म से पूर्व की घटनाएँ: हाशिम, अब्दुल मुत्तलिब, ज़मज़म और आमुल-फ़ील"
+      },
+      "paragraphs": {
+        "en": [
+          "The noble household of Banu Hashim stood at the moral and civic heart of Makkah. The Prophet's ﷺ great-grandfather Hashim ibn Abd Manaf instituted the two great international trade compacts—the winter caravan to Yemen and the summer caravan to Syria—and famously fed hungry pilgrims during famine. His son Shaybah, known as Abd al-Muttalib, became the honored patriarch of Quraysh and was guided through a series of visions to rediscover and re-excavate the long-buried Well of Zamzam, restoring the sacred duty of Siqayah (providing water to pilgrims) and Rifadah (feeding pilgrims).",
+          "Abd al-Muttalib's youngest and most beloved son, Abdullah, was renowned for his purity and dignity; he married Aminah bint Wahb, the noblest maiden of Banu Zuhrah. Tragically, while returning from a commercial journey to Syria, Abdullah fell ill in Yathrib (Madinah) and passed away at the young age of about twenty-five, leaving Aminah expecting their child. Just weeks before the birth—around 570 CE—Abraha al-Ashram, the Abyssinian viceroy of Yemen, marched north with a massive army and war elephants to destroy the Ka'bah and divert Arabian pilgrimage to his cathedral in Sana'a. Abd al-Muttalib calmly declared that he was the owner of his camels while the Sacred House had its own Lord Who would protect it. When Abraha's lead elephant Mahmoud refused to advance toward Makkah, Allah sent flocks of birds (Tayran Ababil) casting stones of baked clay that shattered the invading army—an unmistakable divine prelude to the Prophet's ﷺ birth in that very year."
+        ],
+        "ur": [
+          "مکہ مکرمہ کے معاشرتی و اخلاقی نظام میں بنو ہاشم کو مرکزی مقام حاصل تھا۔ نبی کریم ﷺ کے پردادا ہاشم بن عبد مناف نے قریش کے لیے یمن اور شام کے دو تجارتی قافلوں (ایلاف) کی بنیاد رکھی اور قحط کے زمانے میں حاجیوں کو کھانا کھلانے کی روایت قائم کی۔ ان کے صاحبزادے عبدالمطلب (شیبہ) قریش کے سردار بنے اور انہیں خواب کے ذریعے صدیوں سے مدفون چاہِ زمزم کی دوبارہ کھدائی کا شرف حاصل ہوا، جس سے سقایہ (حاجیوں کو پانی پلانا) اور رفادہ (حاجیوں کی ضیافت) کی معزز خدمات بنو ہاشم کے سپرد رہیں۔",
+          "عبدالمطلب کے سب سے محبوب صاحبزادے حضرت عبداللہ اپنے پاکیزہ اخلاق اور وقار کے لیے مشہور تھے۔ ان کا نکاح بنو زہرہ کی معزز خاتون حضرت آمنہ بنت وہب سے ہوا۔ مگر ولادتِ نبوی ﷺ سے قبل ہی شام کے تجارتی سفر سے واپسی پر حضرت عبداللہ یثرب (مدینہ) میں بیمار ہو کر تقریباً پچیس برس کی عمر میں انتقال کر گئے۔ ولادت سے محض چند ہفتے قبل (تقریباً 570ء) یمن کے حبشی حاکم ابرہہ نے کعبہ کو منہدم کرنے کے ارادے سے ہاتھیوں کے لشکر کے ساتھ مکہ پر چڑھائی کی۔ عبدالمطلب نے کمال یقین سے فرمایا کہ میں اپنے اونٹوں کا مالک ہوں اور اس گھر کا ایک رب ہے جو خود اس کی حفاظت کرے گا۔ چنانچہ اللہ تعالیٰ نے ابابیلوں کے جھنڈ بھیج کر ابرہہ کے لشکر کو کھائے ہوئے بھوسے کی طرح تباہ کر دیا—جو اسی سال ہونے والی ولادتِ نبوی ﷺ کا عظیم الٰہی مقدمہ تھا۔"
+        ],
+        "ar": [
+          "احتل بنو هاشم مكانة القيادة والخدمة في مكة؛ فقد أسس الجد الأكبر هاشم بن عبد مناف رحلتي الشتاء والصيف التجاريتين وأطعم الحجيج في سنوات الجدب، وخلفه ابنه عبد المطلب سيد قريش الذي أُلهم موضع بئر زمزم فأعاد حفرها وتولى السقاية والرفادة بشرف ووقار.",
+          "وتزوج عبد الله بن عبد المطلب—أحب أبناء أبيه وأعفهم—بالسيدة آمنة بنت وهب سيدة نساء بني زهرة، غير أنه توفي شاباً في يثرب عائداً من تجارة الشام قبل مولد ابنه الكريم. وقبيل المولد بنحو خمسين يوماً (نحو 570م) زحف أبرهة الأشرم من اليمن بجيش جرار يتقدمه الفيل لهدم الكعبة، فوقف عبد المطلب برباطة جأش قائلاً: «للبيت رب يحميه»، فأرسل الله عليهم طيراً أبابيل ترميهم بحجارة من سجيل فجعلهم كعصف مأكول، فكان ذلك إرهاصاً إلهياً عظيماً لميلاد النبي ﷺ في ذلك العام نفسه."
+        ],
+        "hi": [
+          "मक्का के सामाजिक और नैतिक जीवन में बनू हाशिम का स्थान सर्वोपरि था। नबी ﷺ के परदादा हाशिम बिन अब्द मनाफ़ ने यमन और शाम की दो वार्षिक व्यापारिक यात्राओं की परंपरा शुरू की थी। उनके पुत्र अब्दुल मुत्तलिब क़ुरैश के सम्मानित नेता बने और उन्होंने सदियों से दबे ज़मज़म के कुएँ को पुनः खोजकर हाजियों को जल और भोजन उपलब्ध कराने का दायित्व सँभाला।",
+          "अब्दुल मुत्तलिब के सबसे प्रिय पुत्र अब्दुल्लाह का विवाह बनू ज़ुहरा की कुलीन कन्या आमिना बिंत वहब से हुआ, किंतु शाम की व्यापारिक यात्रा से लौटते समय यसरिब (मदीना) में उनका असमय निधन हो गया। जन्म से लगभग पचास दिन पूर्व (लगभग 570 ई.) यमन के शासक अबरहा ने काबा को गिराने के लिए हाथियों की सेना लेकर चढ़ाई की। अब्दुल मुत्तलिब ने अटूट विश्वास से कहा कि इस पवित्र घर का एक रब है जो स्वयं इसकी रक्षा करेगा। अल्लाह ने पक्षियों के झुंड (अबाबील) भेजकर अबरहा की सेना को नष्ट कर दिया, जो उसी वर्ष होने वाले नबी ﷺ के जन्म की महान भूमिका बनी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fil",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fil (105:1–5) — Destruction of the Army of the Elephant",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/105"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Abdul-Malik ibn Hisham",
+          "referenceDetail": "Excavation of Zamzam, marriage of Abdullah & Aminah, and Year of the Elephant",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Detailed Chronological Account: Birth in Makkah, Banu Sa'd, Shaqq as-Sadr, and Early Orphanhood",
+        "ur": "مفصل تاریخی ترتیب: ولادتِ باسعادت، بنو سعد میں رضاعت، شقِ صدر اور یتیمی کے ادوار",
+        "ar": "السرد الزمني المفصل: المولد في مكة، والرضاع في بني سعد، وشق الصدر، وكفالة الجد والعم",
+        "hi": "विस्तृत कालानुक्रमिक विवरण: मक्का में जन्म, बनू साद में परवरिश, शक़्क़-ए-सद्र और बाल्यकाल"
+      },
+      "paragraphs": {
+        "en": [
+          "On a Monday morning in the month of Rabi' al-Awwal during the Year of the Elephant (approximately 570 or 571 CE), Muhammad ibn Abdullah ﷺ was born in the quarter of Banu Hashim in Makkah. Overjoyed at the news, his grandfather Abd al-Muttalib carried the newborn into the Ka'bah, offered prayers of gratitude to Allah, and named him Muhammad ('The Praised One')—an unusual name among the Arabs—hoping that he would be praised in the heavens and on earth. He was nursed first by his mother Aminah and briefly by Thuwaybah, the freedwoman of Abu Lahab, before being entrusted according to noble Makkan custom to a desert wet-nurse so he would grow strong in crisp desert air and absorb pure, eloquent Arabic speech.",
+          "Halimah bint Abi Dhu'ayb of Banu Sa'd, whose own family was struggling through a severe drought, took the orphan child after other wet-nurses hesitated because he had no living father to pay lavish gifts. From the moment she lifted him into her lap, extraordinary blessings surrounded her household—her frail mount outpaced the caravan, her dried flocks returned brimming with milk, and peace filled her tent. Around age four or five, while playing with his foster brother in the desert pastures, the authenticated miracle of Shaqq as-Sadr (Opening of the Chest) occurred, recorded in Sahih Muslim (162c): Angel Jibril came, gently opened the child's chest, removed a dark clot saying 'This is Shaytan's portion from you,' washed his heart in a golden basin with Zamzam water, and restored it seamlessly. Fearing for his safety, Halimah tenderly returned him to his mother Aminah in Makkah.",
+          "At age six, Aminah took young Muhammad ﷺ and their loyal attendant Umm Ayman (Barakah) northward to Yathrib to visit his maternal relatives of Banu an-Najjar and his father's grave. On the return journey, Aminah fell gravely ill and passed away at Al-Abwa, leaving the six-year-old boy doubly orphaned as Umm Ayman gently brought him home to Makkah. Abd al-Muttalib folded him into boundless tenderness—seating him alone on his special carpet beside the Ka'bah and telling his uncles, 'Leave my son alone, for by Allah he has a great destiny.' Yet two years later, when Muhammad ﷺ was eight, Abd al-Muttalib also died, entrusting him on his deathbed to his full brother-in-parentage uncle Abu Talib. Though modest in wealth, Abu Talib and his devoted wife Fatimah bint Asad loved Muhammad ﷺ more than their own children, providing a warm, honorable shelter throughout his youth."
+        ],
+        "ur": [
+          "عام الفیل (تقریباً 570 یا 571ء) میں ربیع الاول کے مہینے میں پیر کی صبح مکہ مکرمہ کے محلہ بنو ہاشم میں سیدنا محمد بن عبداللہ ﷺ کی ولادتِ باسعادت ہوئی۔ خوشخبری سنتے ہی دادا عبدالمطلب نومولود کو گود میں اٹھا کر کعبۃ اللہ کے اندر لے گئے، اللہ کا شکر ادا کیا اور آپ کا نام 'محمد' (جس کی کثرت سے تعریف کی جائے) تجویز فرمایا—جو اس وقت عربوں میں ایک نادر نام تھا—اور فرمایا کہ میری خواہش ہے کہ آسمان اور زمین میں اس کی تعریف کی جائے۔ ابتدا میں والدہ حضرت آمنہ اور پھر ابو لہب کی آزاد کردہ کنیز ثویبہ نے چند روز دودھ پلایا، جس کے بعد اشرافِ مکہ کی روایت کے مطابق آپ کو کھلی صحرائی فضا اور فصیح عربی زبان سیکھنے کے لیے دیہات بھیجنے کا فیصلہ ہوا۔",
+          "قحط سالی کی شکار قبیلہ بنو سعد کی خاتون حضرت حلیمہ سعدیہ نے، جبکہ دیگر دائیاں یتیم بچے سے کترانے لگی تھیں، اس یتیمِ درِ یکتا کو اپنی آغوش میں لے لیا۔ اسی لمحے سے ان کے گھرانے میں غیر معمولی برکتیں نازل ہونے لگیں—ان کی کمزور اونٹنی قافلے سے آگے نکل گئی، لاغر بکریاں دودھ سے بھرے تھن لے کر لوٹنے لگیں اور گھر میں خوشحالی آ گئی۔ جب آپ کی عمر تقریباً چار یا پانچ برس ہوئی تو صحیح مسلم (162c) کی مستند حدیث کے مطابق 'شقِ صدر' کا عظیم معجزہ پیش آیا: حضرت جبریل علیہ السلام تشریف لائے، آپ کا سینہ مبارک چاک کیا، قلبِ اطہر سے ایک سیاہ لوتھڑا نکال کر فرمایا 'یہ آپ میں شیطان کا حصہ تھا'، پھر سونے کے طشت میں آبِ زمزم سے دل کو دھو کر اپنی جگہ درست فرما دیا۔ اس غیر معمولی واقعے کے بعد حضرت حلیمہ نے حفاظت کے پیشِ نظر آپ کو بحفاظت والدہ حضرت آمنہ کے سپرد کر دیا۔",
+          "چھ برس کی عمر میں حضرت آمنہ آپ ﷺ اور مخلص خادمہ حضرت ام ایمن (برکہ) کے ساتھ اپنے شوہر کی قبر کی زیارت اور بنو نجار کے ننھیالی رشتہ داروں سے ملاقات کے لیے یثرب گئیں۔ واپسی پر مکہ اور مدینہ کے درمیان 'ابواء' کے مقام پر حضرت آمنہ شدید علیل ہو کر وصال فرما گئیں۔ چھ سالہ یتیمِ یگانہ کو حضرت ام ایمن مکہ واپس لائیں جہاں دادا عبدالمطلب نے بے پناہ محبت سے سینے سے لگایا؛ کعبہ کے سائے میں بچھے اپنے خاص بستر پر صرف آپ کو بٹھاتے اور فرماتے: 'میرے اس بیٹے کو نہ روکو، خدا کی قسم اس کی بڑی شان ہے۔' مگر آٹھ برس کی عمر میں دادا کا سایہ بھی سر سے اٹھ گیا اور ان کی وصیت کے مطابق چچا ابو طالب اور ان کی شفیق اہلیہ فاطمہ بنت اسد نے اپنی اولاد سے بڑھ کر آپ ﷺ کی کفالت اور محبت کا حق ادا کیا۔"
+        ],
+        "ar": [
+          "في صبيحة يوم الاثنين من شهر ربيع الأول في عام الفيل (نحو 570 أو 571م) وُلد محمد بن عبد الله ﷺ في شعب بني هاشم بمكة. ففرح جده عبد المطلب فرحاً عظيماً، وحمله إلى الكعبة داعياً الله وشاكراً له، وسماه «محمداً» رجاء أن يُحمد في السماء والأرض. وأرضعته أمه آمنة ثم ثويبة مولاة أبي لهب أياماً، قبل أن يُدفع على عادة أشراف قريش إلى البادية لينشأ في جو سليم ولسان عربي فصيح.",
+          "وتولت رضاعته حليمة بنت أبي ذؤيب السعدية رغم تردد المرضعات ليتمه، فما إن ضمته إلى حجرها حتى حلّت البركة على رحلها وأغنامها ودارها في عام جدب شديد. ولما بلغ الرابعة أو الخامسة وقعت معجزة شق الصدر الثابتة في صحيح مسلم (162c)؛ إذ جاءه جبريل عليه السلام فشق صدره واستخرج علقة سوداء وقال: «هذا حظ الشيطان منك»، ثم غسل قلبه بماء زمزم في طست من ذهب وأعاده كما كان، فخشيت عليه حليمة وأعادته إلى أمه في مكة.",
+          "وفي السادسة من عمره اصطحبته أمه آمنة مع حاضنته الوفية أم أيمن (بركة) إلى يثرب لزيارة أخوال أبيه بني النجار وقبر والده، وفي طريق العودة توفيت السيدة آمنة بالأبواء، فعادت به أم أيمن إلى مكة ليكفله جده عبد المطلب بحنان بالغ، وكان يُجلسه على فراشه الخاص في ظل الكعبة ويقول: «دعوا ابني هذا فوالله إن له لشأناً». فلما بلغ الثامنة توفي عبد المطلب وأوصى به إلى عمه الشقيق أبي طالب، فاحتضنه هو وزوجته الفاضلة فاطمة بنت أسد وفضّلاه على أبنائهما طوال صباه وشبابه."
+        ],
+        "hi": [
+          "आमुल-फ़ील (लगभग 570 या 571 ई.) में रबी-उल-अव्वल माह के सोमवार की प्रातः मक्का के बनू हाशिम क्षेत्र में मुहम्मद बिन अब्दुल्लाह ﷺ का जन्म हुआ। समाचार सुनते ही दादा अब्दुल मुत्तलिब नवजात को काबा के भीतर ले गए, अल्लाह का शुक्र अदा किया और उनका नाम 'मुहम्मद' (अत्यंत प्रशंसित) रखा। प्रारंभ में माता आमिना और फिर सुवैबा ने दूध पिलाया, जिसके बाद मक्का की कुलीन परंपरा के अनुसार उन्हें शुद्ध मरुस्थलीय हवा और परिष्कृत अरबी भाषा के लिए बनू साद क़बीले में भेजा गया।",
+          "सूखे से पीड़ित हलीमा सादिया ने, जबकि अन्य दाइयाँ यतीम बालक को लेने में हिचकिचा रही थीं, उन्हें स्नेहपूर्वक गोद में ले लिया। उसी क्षण से उनके घर, ऊँटनी और बकरियों में असाधारण बरकत प्रकट होने लगी। लगभग चार-पाँच वर्ष की आयु में सहीह मुस्लिम (162c) में वर्णित 'शक़्क़-ए-सद्र' की घटना घटी: फ़रिश्ते जिब्रील (अलै.) आए, उन्होंने बालक का सीना खोला, हृदय से शैतान का हिस्सा निकालकर ज़मज़म के जल से धोया और पुनः पहले जैसा कर दिया। सुरक्षा की चिंता में हलीमा ने उन्हें माता आमिना को सौंप दिया।",
+          "छह वर्ष की आयु में माता आमिना उन्हें और सेविका उम्मे-ऐमन (बरका) को साथ लेकर यसरिब गईं, किंतु लौटते समय 'अल-अबवा' नामक स्थान पर आमिना का निधन हो गया। दादा अब्दुल मुत्तलिब ने दोहरे अनाथ बालक को अपार स्नेह दिया और काबा की छाया में अपने आसन पर बिठाते हुए कहते थे कि इस बालक का भविष्य अत्यंत महान है। आठ वर्ष की आयु में दादा के निधन के बाद सगे चाचा अबू तालिब और चाची फ़ातिमा बिंत असद ने अपनी संतानों से बढ़कर उनका पालन-पोषण किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim",
+          "referenceDetail": "Book of Faith, Hadith 162c — Authenticated narration of Shaqq as-Sadr by Anas ibn Malik (RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:162c"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Vol. 1 — Genealogy, birth, nursing, and childhood guardianship of the Prophet ﷺ",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "People Involved: The Noble Household, Nurses, and Guardians",
+        "ur": "اہم شخصیات: والدینِ کریمین، رضاعی والدہ اور شفیق سرپرست",
+        "ar": "الشخصيات المحورية: الأبوان والمرضعات وكافلو الطفولة النبوية",
+        "hi": "प्रमुख व्यक्तित्व: माता-पिता, धाय माँ और स्नेही अभिभावक"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ early life was shaped by remarkably upright caretakers whom he remembered with lifelong gratitude. His parents, Abdullah ibn Abd al-Muttalib (of Banu Hashim) and Aminah bint Wahb (of Banu Zuhrah), represented the most honorable branches of Quraysh. His paternal grandfather Abd al-Muttalib provided regal dignity and communal respect during ages six to eight, while his uncle Abu Talib—full brother of Abdullah—and aunt Fatimah bint Asad raised him as their own son; years later in Madinah, when Fatimah bint Asad passed away, the Prophet ﷺ wrapped her in his own shirt and laid her in her grave with deep affection, calling her 'my mother after my mother.'",
+          "Equally enduring was his loyalty to the women who nursed and cared for him. Halimah as-Sa'diyyah and her daughter Shayma' were always greeted with immense honor whenever they visited—he would spread his own cloak on the ground for Halimah and call out 'My mother, my mother!' He sent regular gifts to Thuwaybah throughout his life, and Umm Ayman (Barakah)—who walked back with him from Al-Abwa after Aminah's death—was cherished throughout his entire life as 'the remnant of my household,' eventually becoming the mother of the beloved Companion Usamah ibn Zayd (RA)."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے ابتدائی بچپن کی پرورش نہایت کریم النفس ہستیوں کے سایہ شفقت میں ہوئی جن کا احسان آپ عمر بھر یاد فرماتے رہے۔ والدِ گرامی حضرت عبداللہ بن عبدالمطلب (بنو ہاشم) اور والدہ ماجدہ حضرت آمنہ بنت وہب (بنو زہرہ) قریش کے معزز ترین خانوادوں سے تعلق رکھتے تھے۔ دادا عبدالمطلب نے چھ سے آٹھ سال کی عمر تک آپ کو بے مثال وقار و محبت دی، اور ان کے بعد حقیقی چچا ابو طالب اور ان کی اہلیہ حضرت فاطمہ بنت اسد نے آپ کو اپنی اولاد سے بڑھ کر پالا۔ مدینہ میں حضرت فاطمہ بنت اسد کے وصال پر رسول اللہ ﷺ نے انہیں اپنی قمیصِ مبارک کفن میں عطا فرمائی اور فرمایا کہ یہ میری والدہ کے بعد میری ماں تھیں۔",
+          "آپ ﷺ نے اپنی رضاعی ماؤں اور خادمہ سے بھی عمر بھر بے مثال وفا نبھائی۔ جب بھی حضرت حلیمہ سعدیہ تشریف لاتیں تو آپ 'میری ماں، میری ماں' کہہ کر استقبال کرتے اور ان کے بیٹھنے کے لیے اپنی چادرِ مبارک بچھا دیتے۔ حضرت ثویبہ کو آپ مدینہ سے بھی تحائف بھجواتے رہے، اور حضرت ام ایمن (برکہ)—جو ابواء سے یتیم بچے کو مکہ واپس لائی تھیں—انہیں آپ ہمیشہ اپنے گھرانے کا قیمتی حصہ قرار دیتے رہے اور انہی کے بطن سے محبوبِ رسول حضرت اسامہ بن زیدؓ پیدا ہوئے۔"
+        ],
+        "ar": [
+          "أحاطت بطفولة النبي ﷺ كوكبة من الأوفياء الكرام الذين حفظ لهم ﷺ الود والوفاء طوال حياته؛ فأبواه عبد الله بن عبد المطلب وآمنة بنت وهب من أوسط قريش نسباً وشرفاً، وجده عبد المطلب الذي رآه محط أمل عظيم، وعمه الشقيق أبو طالب وزوجته فاطمة بنت أسد التي كفنها النبي ﷺ في قميصه يوم وفاتها وقال إنها كانت أماً له بعد أمه.",
+          "كما ظل ﷺ باراً بمرضعاته وحاضناته إلى آخر حياته؛ فكان إذا زارته حليمة السعدية بسط لها رداءه وقال: «أمي أمي!»، وكان يبعث بالصلة والكسوة لثويبة حتى توفيت، وكرّم حاضنته أم أيمن (بركة) التي رعته منذ وفاة أمه بالأبواء قائلاً: «أم أيمن أمي بعد أمي»، وزوّجها مولاه زيد بن حارثة فأنجبت أسامة بن زيد رضي الله عنهما."
+        ],
+        "hi": [
+          "नबी ﷺ का बचपन अत्यंत स्नेही और सम्मानित अभिभावकों की छाया में बीता, जिनका उपकार वे जीवनभर याद रखते थे। उनके पिता अब्दुल्लाह (बनू हाशिम) और माता आमिना (बनू ज़ुहरा) क़ुरैश के श्रेष्ठतम कुलों से थे। दादा अब्दुल मुत्तलिब ने उन्हें अपार सम्मान दिया और चाचा अबू तालिब व चाची फ़ातिमा बिंत असद ने अपनी संतानों से बढ़कर पाला; मदीना में फ़ातिमा बिंत असद के निधन पर नबी ﷺ ने उन्हें अपना पावन कुर्ता कफ़न में दिया और उन्हें अपनी माता के समान बताया।",
+          "उन्होंने अपनी धाय माँ हलीमा सादिया के प्रति जीवनभर अद्वितीय सम्मान निभाया—जब भी वे आतीं, नबी ﷺ 'मेरी माँ, मेरी माँ' कहकर अपनी चादर बिछा देते। इसी प्रकार सुवैबा और सेविका उम्मे-ऐमन (बरका), जो अल-अबवा से उन्हें मक्का वापस लाई थीं, का वे आजीवन परिवार के सदस्य के रूप में सम्मान करते रहे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book of Wedlock (5101) — Mention of Thuwaybah and foster-kinship ethics",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5101"
+        },
+        {
+          "bookTitle": "Seerat-un-Nabi ﷺ (Vol. 1)",
+          "author": "Allama Shibli Nomani",
+          "referenceDetail": "Detailed biographical portraits of Banu Hashim, Aminah, Halimah, and Abu Talib",
+          "linkType": "digital_library_record",
+          "url": "https://archive.org/search?query=Seerat+un+Nabi+Shibli+Nomani"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Historical Context: Makkah, Banu Sa'd Pastures, Yathrib, and Al-Abwa",
+        "ur": "مقامات اور جغرافیائی پس منظر: مکہ مکرمہ، دیارِ بنو سعد، یثرب اور ابواء",
+        "ar": "الأماكن والسياق الجغرافي: مكة، وبادية بني سعد، ويثرب، والأبواء",
+        "hi": "स्थान और ऐतिहासिक परिवेश: मक्का, बनू साद के चरागाह, यसरिब और अल-अबवा"
+      },
+      "paragraphs": {
+        "en": [
+          "Four key geographic spaces framed the Prophet's ﷺ earliest eight years. First stood Makkah—specifically the valley of Shi'b Bani Hashim near the Ka'bah—a rocky basin surrounded by barren mountains yet radiating spiritual prestige across Arabia as the Sanctuary (Al-Haram) where bloodshed was forbidden. Second were the highlands of Banu Sa'd near Ta'if, whose dry mountain breeze, open skies, and uncorrupted Bedouin Arabic nurtured physical vigor, keen observation of nature, and pure linguistic mastery.",
+          "Third was Yathrib (later Madinah), some 400 kilometers north of Makkah, an oasis of date palms where Banu an-Najjar—the maternal kin of his grandfather Abd al-Muttalib—resided; it was during this childhood visit at age six that young Muhammad ﷺ first saw the city that would welcome him as Messenger of Allah forty-seven years later. Fourth was Al-Abwa, a quiet station roughly midway between Madinah and Makkah where his mother Aminah was buried—a place the Prophet ﷺ later visited with deep emotion during the Umrah journey, weeping quietly beside her grave."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے ابتدائی آٹھ برس چار نمایاں جغرافیائی مقامات سے وابستہ ہیں۔ اول مکہ مکرمہ کی وادی (شعبِ بنی ہاشم، نزدِ کعبہ)، جو سنگلاخ پہاڑوں کے درمیان واقع ہونے کے باوجود حرمِ امن کی حیثیت سے پورے عرب کا روحانی مرکز تھی۔ دوم طائف کے نواح میں بنو سعد کی کھلی صحرائی و پہاڑی بستیاں، جہاں کی صحت بخش آب و ہوا اور فصیح بدوی ماحول نے آپ کی جسمانی مضبوطی اور بے مثال عربی فصاحت کی آبیاری کی۔",
+          "سوم مکہ سے تقریباً چار سو کلومیٹر شمال میں واقع کھجوروں کا نخلستان یثرب (مدینہ منورہ)، جہاں آپ کے دادا کے ننھیالی رشتہ دار بنو نجار آباد تھے؛ چھ سال کی عمر میں آپ نے پہلی بار اس شہر کو دیکھا جو سینتالیس برس بعد آپ کی ہجرت گاہ اور اسلامی ریاست کا دارالحکومت بنا۔ چہارم مکہ و مدینہ کے درمیان 'ابواء' کا مقام جہاں آپ کی والدہ ماجدہ مدفون ہوئیں؛ بعد میں عمرے کے سفر کے دوران آپ ﷺ نے والدہ کی قبر پر تشریف لے جا کر شدید رقت کے عالم میں آنسو بہائے۔"
+        ],
+        "ar": [
+          "ارتبطت السنوات الثماني الأولى من عمره ﷺ بأربعة مواضع تاريخية بارزة: أولها مكة المكرمة وشعب بني هاشم بجوار الكعبة، الوادي غير ذي الزرع الذي جعله الله حرماً آمناً ومقصداً للعرب. وثانيها بادية بني سعد بن بكر في ضواحي الطائف، حيث الهواء النقي والفصاحة العربية الأصيلة والاعتماد على النفس.",
+          "وثالثها يثرب (المدينة المنورة لاحقاً) على نحو أربعمائة كيلومتر شمال مكة، حيث أخوال جده بنو النجار، فزارها طفلاً في السادسة قبل أن يهاجر إليها نبياً بعد سبعة وأربعين عاماً. ورابعها موضع «الأبواء» بين مكة والمدينة حيث دُفنت والدته آمنة، وقد زار النبي ﷺ قبرها في أواخر حياته فبكى وأبكى من حوله وفاءً وحنيناً."
+        ],
+        "hi": [
+          "नबी ﷺ के प्रारंभिक आठ वर्ष चार प्रमुख भौगोलिक स्थलों से जुड़े थे। पहला मक्का का बनू हाशिम क्षेत्र, जो काबा के निकट सुरक्षित हरम की घाटी थी। दूसरा ताइफ़ के पास बनू साद के खुले मरुस्थलीय मैदान, जहाँ की स्वच्छ वायु और परिष्कृत अरबी भाषा ने उनके शारीरिक स्वास्थ्य और अद्वितीय वाक्पटुता को सँवारा।",
+          "तीसरा मक्का से लगभग 400 किमी उत्तर में स्थित यसरिब (मदीना), जहाँ उनके दादा के ननिहाल बनू नज्जार रहते थे और जो सैंतालीस वर्ष बाद उनकी हिजरत का नगर बना। चौथा मक्का और मदीना के बीच 'अल-अबवा' नामक स्थान, जहाँ माता आमिना की क़ब्र है और जहाँ बाद में नबी ﷺ ने यात्रा के दौरान रुककर अत्यंत भावुकता से आँसू बहाए थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim",
+          "referenceDetail": "Book of Prayer (Kitab al-Jana'iz), Hadith 976a — The Prophet ﷺ visiting his mother's grave",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:976a"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Divine Protection of the Sacred House and Care of the Orphan Prophet",
+        "ur": "قرآنی شواہد: بیت اللہ کی حفاظت اور یتیمِ یگانہ پر ربانی عنایت",
+        "ar": "الشواهد القرآنية: حفظ البيت الحرام والرعاية الإلهية للنبي اليتيم ﷺ",
+        "hi": "क़ुरआनी प्रमाण: काबा की ईश्वरीय रक्षा और अनाथ नबी ﷺ की परवरिश"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran explicitly commemorates two foundational realities of the Prophet's ﷺ birth era. First, Surah al-Fil (105:1–5) reminds Quraysh of Allah's miraculous destruction of the Army of the Elephant in the very year of his birth—a public, undeniable historical event remembered by living Makkan elders when the Surah was revealed. Second, Surah ad-Duha (93:6–8) speaks directly to the Prophet's ﷺ orphaned childhood, assuring him that the same Lord Who sheltered him as an orphan, guided him, and enriched his heart would never abandon him.",
+          "Furthermore, Surah al-Baqarah (2:129) preserves the ancient supplication of Prophets Ibrahim and Ismail (AS) as they raised the foundations of the Ka'bah—praying that Allah raise from among their descendants a Messenger reciting His verses, teaching the Book and wisdom, and purifying humanity—a prayer answered directly through the noble Ismaili lineage of Muhammad ﷺ."
+        ],
+        "ur": [
+          "قرآنِ مجید ولادتِ نبوی ﷺ کے دور کی دو بنیادی حقیقتوں کو واضح طور پر بیان فرماتا ہے۔ اول سورۃ الفیل (105:1-5)، جس میں قریش کو عین ولادتِ نبوی کے سال پیش آنے والے لشکرِ فیل کی تباہی کی یاد دہانی کرائی گئی—یہ ایک ایسا مشہور تاریخی واقعہ تھا جس کے عینی شاہدین نزولِ وحی کے وقت مکہ میں زندہ موجود تھے۔ دوم سورۃ الضحیٰ (93:6-8)، جس میں اللہ تعالیٰ نے براہِ راست آپ ﷺ کے یتیمی کے بچپن کا ذکر فرما کر تسلی دی کہ جس رب نے یتیمی میں آپ کو پناہ دی، وہ آپ کو کبھی تنہا نہ چھوڑے گا۔",
+          "مزید برآں سورۃ البقرہ (2:129) میں کعبہ کی بنیادیں اٹھاتے وقت حضرت ابراہیم اور حضرت اسماعیل علیہما السلام کی وہ تاریخی دعا محفوظ ہے جس میں انہوں نے اپنی ذریت سے ایک عظیم رسول کی بعثت مانگی جو آیات کی تلاوت کرے، کتاب و حکمت سکھائے اور نفوس کا تزکیہ کرے—اور حضرت محمد ﷺ کا نسبِ مبارک اسی دعائے ابراہیمی کی عملی تعبیر ہے۔"
+        ],
+        "ar": [
+          "خلّد القرآن الكريم حقيقتين راسختين متصلتين بعام المولد وطفولته ﷺ: أولاهما في سورة الفيل (105:1–5) تذكيراً لقريش بهلاك أصحاب الفيل في العام نفسه الذي وُلد فيه ﷺ، وثانيتهما في سورة الضحى (93:6–8) تذكيراً بعناية الله المباشرة به يتيماً وإيوائه له في كنف رحمته.",
+          "كما حفظت سورة البقرة (2:129) دعوة إبراهيم وإسماعيل عليهما السلام وهما يرفعان القواعد من البيت أن يبعث الله في ذريتهما رسولاً يتلو عليهم آياته ويعلمهم الكتاب والحكمة ويزكيهم، فكان النبي ﷺ استجابةً صريحةً لتلك الدعوة المباركة."
+        ],
+        "hi": [
+          "पवित्र क़ुरआन नबी ﷺ के जन्मकाल की दो मूलभूत सच्चाइयों को स्पष्ट रूप से दर्ज करता है। पहला सूरह अल-फ़ील (105:1–5) में हाथी वालों की सेना के विनाश की ऐतिहासिक घटना, और दूसरा सूरह अद-दुहा (93:6–8) में अनाथ बालक के रूप में अल्लाह द्वारा उन्हें आश्रय और मार्गदर्शन प्रदान किए जाने का प्रत्यक्ष उल्लेख।",
+          "इसके अतिरिक्त सूरह अल-बक़रा (2:129) में हज़रत इब्राहीम और इस्माईल (अलै.) की वह प्रार्थना सुरक्षित है जो उन्होंने काबा की नींव रखते समय अपनी संतान में से एक अंतिम रसूल के लिए की थी, और मुहम्मद ﷺ का पावन वंश उसी प्रार्थना की प्रत्यक्ष पूर्ति था।"
+        ]
+      },
+      "arabicQuote": "أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ ۝ وَوَجَدَكَ ضَالًّا فَهَدَىٰ ۝ وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ",
+      "quoteTranslation": {
+        "en": "Did He not find you an orphan and give [you] refuge? And He found you lost and guided [you], And He found you poor and made [you] self-sufficient. (Surah ad-Duha, 93:6–8)",
+        "ur": "کیا اس نے آپ کو یتیم نہیں پایا پھر ٹھکانا دیا؟ اور آپ کو راہِ حق کا متلاشی پایا تو ہدایت عطا فرمائی؟ اور آپ کو نادار پایا تو غنی کر دیا؟ (سورۃ الضحیٰ: 6 تا 8)",
+        "ar": "تذكيرٌ إلهيٌّ كريمٌ بعناية الله بنبيّه ﷺ منذ يُتمه المبكر وإيوائه وهدايته وإغنائه. (سورة الضحى: ٦–٨)",
+        "hi": "क्या उसने तुम्हें अनाथ न पाया, फिर तुम्हें आश्रय दिया? और तुम्हें मार्ग की खोज में पाया तो मार्गदर्शन दिया, और तुम्हें निर्धन पाया तो संपन्न कर दिया? (सूरह अद-दुहा, 93:6–8)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah ad-Duha",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah ad-Duha (93:6–8) & Surah al-Baqarah (2:129)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/93"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence: Chosen Lineage, Monday Birth, and Opening of the Chest",
+        "ur": "مستند احادیث: پاکیزہ نسب، پیر کے دن ولادت اور شقِ صدر",
+        "ar": "الأدلة الحديثية الصحيحة: اصطفاء النسب، ويوم المولد، وشق الصدر",
+        "hi": "प्रामाणिक हदीस प्रमाण: चुना हुआ वंश, सोमवार का जन्म और शक़्क़-ए-सद्र"
+      },
+      "paragraphs": {
+        "en": [
+          "Three core Sahih Hadith narrations anchor this chapter at the highest Tier-1 standard. First, Wathilah ibn al-Asqa' (RA) reported in Sahih Muslim (2276) that the Prophet ﷺ said: 'Verily Allah chose Kinanah from the descendants of Ismail, chose Quraysh from Kinanah, chose Banu Hashim from Quraysh, and chose me from Banu Hashim.' Second, Abu Qatadah al-Ansari (RA) reported in Sahih Muslim (1162b) that when asked about fasting on Mondays, the Messenger of Allah ﷺ replied: 'That is the day on which I was born, and the day on which I was sent [or revelation was sent down to me].'",
+          "Third, Anas ibn Malik (RA) narrated in Sahih Muslim (162c) the childhood Opening of the Chest while the Prophet ﷺ was playing among children in Banu Sa'd, noting that he personally used to see the faint mark of the stitching on the Prophet's ﷺ chest—establishing this event through an authentic Sahih chain rather than mere folklore. Likewise, Sahih al-Bukhari (3557) affirms that the Prophet ﷺ was sent from the noblest generations of Adam's children, era after era."
+        ],
+        "ur": [
+          "اس باب کی بنیاد تین بلند پایہ صحیح احادیث (درجہ اول) پر قائم ہے۔ اول حضرت واثلہ بن اسقعؓ سے مروی صحیح مسلم (2276) کی حدیث، جس میں رسول اللہ ﷺ نے فرمایا: 'بے شک اللہ تعالیٰ نے اولادِ اسماعیل میں سے کنانہ کو منتخب فرمایا، کنانہ میں سے قریش کو، قریش میں سے بنو ہاشم کو، اور بنو ہاشم میں سے مجھے منتخب فرمایا۔' دوم حضرت ابو قتادہ انصاریؓ سے مروی صحیح مسلم (1162b) کی روایت کہ جب آپ ﷺ سے پیر کے روزے کے بارے میں پوچھا گیا تو فرمایا: 'یہ وہ دن ہے جس میں میری ولادت ہوئی اور اسی دن مجھ پر وحی نازل ہوئی۔'",
+          "سوم حضرت انس بن مالکؓ سے مروی صحیح مسلم (162c) کی روایت جس میں بچپن کے واقعہ شقِ صدر کی مکمل تفصیل بیان ہوئی ہے اور حضرت انسؓ فرماتے ہیں کہ میں خود رسول اللہ ﷺ کے سینہ مبارک پر اس سلائی کا ہلکا سا نشان دیکھا کرتا تھا۔ اسی طرح صحیح بخاری (3557) میں بیان ہے کہ آپ ﷺ کو اولادِ آدم کے ہر دور کے بہترین اور پاکیزہ ترین خانوادوں سے منتخب کر کے مبعوث فرمایا گیا۔"
+        ],
+        "ar": [
+          "تقوم أركان هذا الباب على ثلاثة أحاديث صحيحة من أعلى درجات التوثيق: الأول حديث واثلة بن الأسقع رضي الله عنه في صحيح مسلم (2276) أن النبي ﷺ قال: «إن الله اصطفى كنانة من ولد إسماعيل، واصطفى قريشاً من كنانة، واصطفى من قريش بني هاشم، واصطفاني من بني هاشم». والثاني حديث أبي قتادة في صحيح مسلم (1162b) حين سُئل ﷺ عن صوم يوم الاثنين فقال: «ذاك يوم وُلدتُ فيه، ويوم بُعثتُ أو أُنزل عليّ فيه».",
+          "والثالث حديث أنس بن مالك في صحيح مسلم (162c) في شق صدره الشريف وهو يلعب مع الغلمان في بني سعد، وشهادة أنس أنه كان يرى أثر المخيط في صدره ﷺ، فضلاً عن حديث أبي هريرة في صحيح البخاري (3557) في بعثته ﷺ من خير قرون بني آدم قرناً فقرناً."
+        ],
+        "hi": [
+          "इस अध्याय का आधार तीन सर्वोच्च स्तरीय सहीह हदीसें हैं। पहली सहीह मुस्लिम (2276) में वासिला बिन असक़ा (रज़ि.) से वर्णित है कि नबी ﷺ ने फ़रमाया: 'अल्लाह ने इस्माईल की संतान से किनाना को चुना, किनाना से क़ुरैश को, क़ुरैश से बनू हाशिम को, और बनू हाशिम से मुझे चुना।' दूसरी सहीह मुस्लिम (1162b) में सोमवार के रोज़े के बारे में पूछने पर उन्होंने फ़रमाया: 'यह वही दिन है जिसमें मेरा जन्म हुआ और इसी दिन मुझ पर वह्य उतरी।'",
+          "तीसरी सहीह मुस्लिम (162c) में अनस बिन मालिक (रज़ि.) ने बचपन की शक़्क़-ए-सद्र की घटना का प्रामाणिक वर्णन किया और बताया कि वे स्वयं नबी ﷺ के सीने पर उसका हल्का निशान देखा करते थे। साथ ही सहीह अल-बुख़ारी (3557) पुष्टि करता है कि नबी ﷺ को हर युग की सर्वश्रेष्ठ पीढ़ियों से चुनकर भेजा गया।"
+        ]
+      },
+      "arabicQuote": "إِنَّ اللَّهَ اصْطَفَى كِنَانَةَ مِنْ وَلَدِ إِسْمَاعِيلَ، وَاصْطَفَى قُرَيْشًا مِنْ كِنَانَةَ، وَاصْطَفَى مِنْ قُرَيْشٍ بَنِي هَاشِمٍ، وَاصْطَفَانِي مِنْ بَنِي هَاشِمٍ",
+      "quoteTranslation": {
+        "en": "Verily Allah chose Kinanah from the descendants of Ismail, chose Quraysh from Kinanah, chose Banu Hashim from Quraysh, and chose me from Banu Hashim. (Sahih Muslim 2276)",
+        "ur": "بے شک اللہ نے اولادِ اسماعیل میں سے کنانہ کو، کنانہ میں سے قریش کو، قریش میں سے بنو ہاشم کو، اور بنو ہاشم میں سے مجھے منتخب فرمایا۔ (صحیح مسلم: 2276)",
+        "ar": "حديث شريف في صحيح مسلم (٢٢٧٦) يثبت اصطفاء الله للنسب النبوي الطاهر عبر الأجيال.",
+        "hi": "निःसंदेह अल्लाह ने इस्माईल की संतान से किनाना को, किनाना से क़ुरैश को, क़ुरैश से बनू हाशिम को, और बनू हाशिम से मुझे चुना। (सहीह मुस्लिम 2276)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim",
+          "referenceDetail": "Book of Virtues (2276) & Book of Fasting (1162b) — Chosen lineage & Monday birth",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2276"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book of Virtues, Hadith 3557 — Sent from the best generations of humanity",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3557"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Detailed Scholarly Explanations: Wisdom of Orphanhood and Spiritual Preparation",
+        "ur": "علمی و فکری تشریحات: یتیمی کی حکمت اور ربانی تربیت",
+        "ar": "الشروح العلمية: الحكمة من اليُتم والتربية الربانية المبكرة",
+        "hi": "विस्तृत विद्वत् व्याख्या: यतीमी की हिकमत और ईश्वरीय तैयारी"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical and modern scholars—including Imam Ibn al-Qayyim in Zad al-Ma'ad, Allama Shibli Nomani, and Maulana Syed Sulaiman Nadvi—reflect deeply on why Allah willed that the Final Prophet ﷺ be born an orphan, lose his mother at six, and lose his grandfather at eight. First, growing up without a father or worldly patrimony removed any suspicion that his future message was merely inherited political ambition or tribal grooming; his entire moral stature flowed directly from divine formation. Second, tasting profound vulnerability in childhood planted an unmatched empathy for orphans, widows, the grieving, and the marginalized that later defined every chapter of Islamic social legislation.",
+          "Scholars also note the harmony between his desert upbringing in Banu Sa'd and his future universal mission. Far from urban vices and idolatrous rituals, the desert instilled self-reliance, resilience, meditative stillness, and linguistic purity. Meanwhile, Imam al-Nawawi explains in his commentary on Sahih Muslim that the childhood Opening of the Chest (Shaqq as-Sadr) was a real, physical and spiritual purification that protected young Muhammad ﷺ from Satanic inclinations well before revelation arrived at age forty."
+        ],
+        "ur": [
+          "کلاسیکی اور معاصر محققین—بشمول امام ابن قیمؒ (زاد المعاد)، علامہ شبلی نعمانیؒ اور علامہ سید سلیمان ندویؒ—اس حکمت پر تفصیل سے روشنی ڈالتے ہیں کہ اللہ تعالیٰ نے اپنے محبوب ترین پیغمبر ﷺ کی ولادت یتیمی کے عالم میں کیوں رکھی اور چھ سال کی عمر میں والدہ و آٹھ سال کی عمر میں دادا کا سایہ کیوں اٹھا لیا۔ اولاً، اس سے یہ حقیقت ہمیشہ کے لیے واضح ہو گئی کہ آپ ﷺ کی عظمت کسی موروثی اقتدار یا خاندانی تربیت کا نتیجہ نہ تھی بلکہ براہِ راست ربانی تربیت کا ثمر تھی۔ ثانیاً، بچپن میں یتیمی اور محرومی کا ذاتی تجربہ آپ کے قلبِ مبارک میں یتیموں، بیواؤں اور بے سہارا انسانوں کے لیے اس بے پناہ شفقت کا سرچشمہ بنا جو بعد میں اسلامی معاشرت کا بنیادی ستون بن گئی۔",
+          "علماء اس نکتے کو بھی نمایاں کرتے ہیں کہ بنو سعد کی دیہاتی پرورش نے آپ کو مکہ کے شہری بت پرستانہ ماحول سے محفوظ رکھا اور فصاحت، خود اعتمادی اور فطرت سے قرب عطا کیا۔ امام نوویؒ شرح صحیح مسلم میں وضاحت فرماتے ہیں کہ بچپن میں واقعہ شقِ صدر ایک حقیقی و ظاہری معجزہ تھا جس کے ذریعے اللہ تعالیٰ نے نبوت سے برسوں پہلے آپ ﷺ کے قلبِ اطہر کو ہر شیطانی وسوسے سے پاک فرما دیا۔"
+        ],
+        "ar": [
+          "توقف العلماء كابن القيم في زاد المعاد والسهيلي وشبلي النعماني عند الحكمة البالغة في نشأة النبي ﷺ يتيماً؛ فأولاً ينفي ذلك أي وهم بأن دعوته كانت امتداداً لمشروع عائلي أو تربية سياسية موروثة، بل كانت تربيةً ربانية خالصة. وثانياً أورثه ذوق اليُتم مبكراً رحمةً استثنائية باليتامى والأرامل والضعفاء انعكست في التشريع الإسلامي كله.",
+          "كما بيّن الإمام النووي في شرح صحيح مسلم أن حادثة شق الصدر في الطفولة واقعة حسية حقيقية حملت معنى التطهير المعنوي والعصمة المبكرة من نزغات الشيطان، تمهيداً لتحمل أعباء الرسالة العظمى لاحقاً."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम (ज़ाद अल-मआद) और अल्लामा शिबली नोमानी जैसे विद्वान इस गहरी हिकमत पर विचार करते हैं कि अल्लाह ने अंतिम नबी ﷺ को अनाथ क्यों रखा। पहला कारण यह था कि कोई यह संदेह न कर सके कि उनका मिशन किसी पारिवारिक राजनीतिक विरासत का परिणाम था; उनका संपूर्ण निर्माण सीधे ईश्वरीय संरक्षण में हुआ। दूसरा, बचपन में अनाथपन के अनुभव ने उनके हृदय में अनाथों, विधवाओं और असहायों के प्रति वह असीम करुणा जगाई जो आगे चलकर इस्लामी समाज की आधारशिला बनी।",
+          "इमाम नववी सहीह मुस्लिम की व्याख्या में स्पष्ट करते हैं कि बचपन में शक़्क़-ए-सद्र की घटना एक वास्तविक शारीरिक और आध्यात्मिक शुद्धिकरण थी, जिसने उन्हें नुबुव्वत से दशकों पहले शैतानी प्रभावों से पूर्णतः सुरक्षित कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Vol. 1 — Reflections on the wisdom of the Prophet's ﷺ early orphanhood and guardianship",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Historical Sources: Distinguishing Tier-1 Sahih from Tier-2 Chronicles",
+        "ur": "متعلقہ تاریخی مآخذ: صحیح احادیث اور تاریخی روایات کا علمی فرق",
+        "ar": "المصادر التاريخية المعتمدة والتمييز المنهجي بين مستويات التوثيق",
+        "hi": "संबंधित ऐतिहासिक स्रोत: सहीह हदीस और ऐतिहासिक विवरणों का अंतर"
+      },
+      "paragraphs": {
+        "en": [
+          "To study the Prophet's ﷺ birth and childhood responsibly, Islamic scholarship applies a clear hierarchy of sources. Tier-1 foundations are the Noble Quran (Surah al-Fil, Surah ad-Duha, Surah al-Baqarah 2:129) and Sahih al-Bukhari and Sahih Muslim, which conclusively establish his noble lineage to Adnan/Ismail, his birth on a Monday, his orphanhood, and the childhood Opening of the Chest.",
+          "Tier-2 classical chronicles—chiefly Sirat Ibn Hisham (from Ibn Ishaq), Ibn Sa'd's Tabaqat, and Ibn Kathir's Al-Bidaya wa al-Nihaya—supply the fuller narrative details of Abd al-Muttalib's rediscovery of Zamzam, Halimah as-Sa'diyyah's moving testimony, and Aminah's journey to Yathrib and passing at Al-Abwa. Ibn Kathir in particular critically evaluates every Isnad in Al-Bidaya wa al-Nihaya, explicitly cautioning readers against unverified, weak supernatural tales (such as certain late reports about the collapse of palace balconies or extinguishing of distant fires whose chains are scrutinized by Hadith critics)."
+        ],
+        "ur": [
+          "ولادت اور بچپنِ نبوی ﷺ کے مستند مطالعے کے لیے علماءِ اسلام مآخذ کے درجات کو واضح رکھتے ہیں۔ درجہ اول میں قرآنِ مجید (سورۃ الفیل، سورۃ الضحیٰ) اور صحیح بخاری و صحیح مسلم آتے ہیں جو نسبِ مبارک، پیر کے دن ولادت، یتیمی اور شقِ صدر کو قطعی طور پر ثابت کرتے ہیں۔",
+          "درجہ دوم میں قدیم کتبِ سیرت—خصوصاً سیرت ابن ہشام، طبقات ابن سعد اور حافظ ابن کثیر کی البدایہ والنہایہ—شامل ہیں جن سے چاہِ زمزم، حضرت حلیمہ سعدیہ کے تفصیلی احوال اور ابواء میں حضرت آمنہ کے وصال کی روایات معلوم ہوتی ہیں۔ حافظ ابن کثیرؒ البدایہ والنہایہ میں ہر روایت کی سند پر نقد کرتے ہوئے ضعیف یا غیر ثابت شدہ قصوں (مثلاً ایوانِ کسریٰ کے کنگرے گرنے یا آتش کدۂ فارس کے بجھنے کی بعض کمزور سند والی روایات) کی علمی حیثیت بھی واضح کر دیتے ہیں۔"
+        ],
+        "ar": [
+          "يعتمد المنهج العلمي في دراسة المولد والطفولة على التفريق بين المصادر: ففي المستوى الأول يأتي القرآن الكريم وصحيحا البخاري ومسلم لإثبات النسب الشريف والولادة يوم الاثنين وشق الصدر واليُتم. وفي المستوى الثاني تأتي سيرة ابن هشام وطبقات ابن سعد والبداية والنهاية لابن كثير لتقديم تفاصيل الرضاع في بني سعد ورحلة الأبواء وكفالة عبد المطلب وأبي طالب.",
+          "ويمتاز الحافظ ابن كثير في البداية والنهاية بتمحيص أسانيد ما يُروى من إرهاصات ليلة المولد كارتجاس إيوان كسرى وخمود نار فارس، مبيناً أن كثيراً من أسانيدها لا تبلغ درجة الصحيح، فلا يُسوّى بينها وبين الثابت في الصحيحين."
+        ],
+        "hi": [
+          "नबी ﷺ के जन्म और बचपन के प्रामाणिक अध्ययन में विद्वान स्रोतों का स्पष्ट वर्गीकरण करते हैं। प्रथम स्तर पर क़ुरआन और सहीह बुख़ारी व मुस्लिम हैं, जो पावन वंश, सोमवार के जन्म, अनाथपन और शक़्क़-ए-सद्र को पूर्णतः सिद्ध करते हैं।",
+          "द्वितीय स्तर पर सीरत इब्न हिशाम, तबक़ात इब्न साद और इब्न कसीर की अल-बिदाया वल-निहाया आती हैं, जो ज़मज़म की खुदाई, हलीमा सादिया के वर्णन और अल-अबवा की यात्रा का विस्तृत विवरण देती हैं। इब्न कसीर जन्म की रात से जुड़ी कुछ चमत्कारिक कथाओं की कमज़ोर सनद की ओर भी ईमानदारी से संकेत करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Critical Isnad review of birth-night reports and childhood narratives",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Abdul-Malik ibn Hisham",
+          "referenceDetail": "Vol. 1 — Earliest compiled Seerah narrative of the Prophet's ﷺ birth and infancy",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts: Exact Day of Rabi' al-Awwal and Genealogy Beyond Adnan",
+        "ur": "تاریخی روایات کا اختلاف: تاریخِ ولادت اور عدنان سے اوپر کا شجرہ نسب",
+        "ar": "اختلاف الروايات التاريخية: تحديد يوم المولد والنسب فوق عدنان",
+        "hi": "ऐतिहासिक विवरणों में अंतर: रबी-उल-अव्वल की तिथि और अदनान से ऊपर की वंशावली"
+      },
+      "paragraphs": {
+        "en": [
+          "Historians and Hadith scholars agree unanimously—anchored in Sahih Muslim (1162b)—that Prophet Muhammad ﷺ was born on a Monday in the Year of the Elephant, and the vast majority agree on the month of Rabi' al-Awwal. However, classical and modern researchers note differences regarding the exact numbered date in Rabi' al-Awwal: Ibn Ishaq and the popular majority cite the 12th of Rabi' al-Awwal, while other respected historians and astronomers (including Qazi Sulaiman Mansoorpuri, Maulana Shibli Nomani, and Safiur Rahman Mubarakpuri citing Mahmoud Pasha al-Falaki's lunar-calendar calculations) argue that the 9th of Rabi' al-Awwal (April 571 CE) fell on a Monday, alongside minor opinions citing the 8th or 10th.",
+          "A second well-documented scholarly consensus concerns genealogy: all Seerah historians agree completely on the Prophet's ﷺ paternal line from Muhammad ibn Abdullah up to Adnan (twenty-one generations), and agree that Adnan descends from Prophet Ismail ibn Ibrahim (AS), but they refrain from insisting on a single fixed list of names between Adnan and Ismail because early genealogical chains beyond Adnan varied across reports. Scholars also note differing reports on whether Abdullah passed away before the Prophet's ﷺ birth (the majority view) or a few months after it."
+        ],
+        "ur": [
+          "محدثین اور مؤرخین کا اس بات پر مکمل اتفاق ہے (صحیح مسلم 1162b کی روشنی میں) کہ ولادتِ نبوی ﷺ عام الفیل میں پیر کے دن ہوئی اور جمہور کے نزدیک مہینہ ربیع الاول تھا۔ البتہ ربیع الاول کی متعین تاریخ میں مؤرخین کے مختلف اقوال ہیں: ابن اسحاق اور مشہور رائے کے مطابق 12 ربیع الاول، جبکہ متعدد محققین اور ماہرینِ فلکیات (بشمول قاضی سلیمان منصورپوری، علامہ شبلی نعمانی اور مولانا صفی الرحمن مبارکپوری، محمود پاشا فلکی کے حساب کی روشنی میں) 9 ربیع الاول (اپریل 571ء) کو پیر کے دن کے مطابق راجح قرار دیتے ہیں، اور بعض نے 8 یا 10 ربیع الاول بھی نقل کیا ہے۔",
+          "دوسرا اہم علمی نکتہ نسبِ مبارک کا ہے: تمام مؤرخین حضرت محمد بن عبداللہ ﷺ سے لے کر عدنان تک (اکیس پشتوں) کے ناموں پر متفق ہیں اور اس پر بھی اتفاق ہے کہ عدنان حضرت اسماعیل بن ابراہیم علیہما السلام کی اولاد سے ہیں، لیکن عدنان اور اسماعیلؑ کے درمیان کے ناموں میں روایات کے اختلاف کے باعث محققین عدنان تک ہی شجرہ بیان کرنے پر اکتفا کرتے ہیں۔ اسی طرح جمہور کے نزدیک والد حضرت عبداللہ کا انتقال ولادت سے قبل ہوا، جبکہ ایک کمزور قول میں ولادت کے چند ماہ بعد بتایا گیا ہے۔"
+        ],
+        "ar": [
+          "أجمع العلماء—استناداً إلى صحيح مسلم (1162b)—على أن مولد النبي ﷺ كان يوم الاثنين في عام الفيل، ورجح الجمهور أنه في شهر ربيع الأول، غير أنهم اختلفوا في تحديد اليوم العددي من الشهر: فذهب ابن إسحاق والمشهور إلى الثاني عشر من ربيع الأول، ورجح محققون معاصرون كالمباركفوري استناداً إلى الحساب الفلكي لمحمود باشا الفلكي أنه التاسع من ربيع الأول، وقيل الثامن أو العاشر.",
+          "أما في النسب الشريف فأجمع النسابون على صحة السلسلة من محمد بن عبد الله ﷺ إلى عدنان (واحد وعشرون أباً)، واتفقوا على أن عدنان من ذرية إسماعيل بن إبراهيم عليهما السلام، لكنهم توقفوا عن الجزم بالأسماء بين عدنان وإسماعيل لاختلاف الروايات فيها. كما رجح الجمهور وفاة والده عبد الله وهو حملٌ في بطن أمه."
+        ],
+        "hi": [
+          "हदीस विद्वान और इतिहासकार सहीह मुस्लिम (1162b) के आधार पर एकमत हैं कि नबी ﷺ का जन्म आमुल-फ़ील में सोमवार को और अधिकांश मतों के अनुसार रबी-उल-अव्वल में हुआ। किंतु निश्चित तारीख़ पर विद्वानों में मतभेद है: इब्न इस्हाक़ व प्रचलित मत 12 रबी-उल-अव्वल बताता है, जबकि आधुनिक शोधकर्ता (जैसे मुबारकपुरी और मंसूरपुरी, महमूद पाशा फ़लकी की खगोलीय गणना के आधार पर) 9 रबी-उल-अव्वल (सोमवार, अप्रैल 571 ई.) को अधिक सटीक मानते हैं।",
+          "वंशावली के विषय में सभी इतिहासकार मुहम्मद बिन अब्दुल्लाह से अदनान तक की 21 पीढ़ियों और अदनान के हज़रत इस्माईल (अलै.) का वंशज होने पर एकमत हैं, परंतु अदनान और इस्माईल के बीच के नामों में अंतर के कारण विद्वान अदनान तक ही सुनिश्चित सूची प्रस्तुत करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Discussion of 9th vs. 12th Rabi' al-Awwal and verified genealogy up to Adnan",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Impact: A Moral Sanctuary Taking Shape in the Heart of Makkah",
+        "ur": "نتائج اور اثرات: مکہ کے قلب میں ایک پاکیزہ شخصیت کی نشوونما",
+        "ar": "النتائج والآثار: تشكّل القدوة الأخلاقية في قلب مكة",
+        "hi": "परिणाम और प्रभाव: मक्का के हृदय में एक निष्कलंक व्यक्तित्व का निर्माण"
+      },
+      "paragraphs": {
+        "en": [
+          "The events of the Year of the Elephant and the Prophet's ﷺ early upbringing left an indelible mark on Arabian consciousness. The miraculous preservation of the Ka'bah elevated Makkah's stature across the peninsula, ensuring that Quraysh enjoyed unmatched prestige and peaceful trade corridors—social conditions that later allowed the message of Islam to be heard by tribes arriving annually from every corner of Arabia.",
+          "Within Makkah itself, Muhammad's ﷺ upbringing under Banu Sa'd, Aminah, Abd al-Muttalib, and Abu Talib forged a child and adolescent of extraordinary composure, empathy, and moral independence. Even before reaching manhood, his combination of noble Hashimi lineage and humble personal vulnerability bridged the worlds of Makkah's aristocratic leaders and its poorest, most vulnerable citizens."
+        ],
+        "ur": [
+          "عام الفیل کے واقعے اور نبی کریم ﷺ کی ابتدائی پرورش نے عرب کے اجتماعی شعور پر گہرے اثرات مرتب کیے۔ کعبۃ اللہ کی معجزانہ حفاظت سے پورے جزیرۂ عرب میں مکہ اور قریش کا احترام اور تجارتی تحفظ مزید مستحکم ہو گیا، جس کے نتیجے میں بعد ازاں حج اور تجارت کے مواقع پر پورے عرب کے قبائل تک اسلام کی دعوت پہنچنے کے اسباب میسر آئے۔",
+          "خود مکہ کے اندر بنو سعد کی پاکیزہ فضا اور عبدالمطلب و ابو طالب کی شفیق کفالت نے ایک ایسی متوازن، باوقار اور ہمدرد شخصیت کی آبیاری کی جو ایک طرف شرفِ نسب میں بلند ترین تھی اور دوسری طرف یتیمی و سادگی کے تجربے کی بدولت غریبوں، بے کسوں اور محروم طبقات کے دل کی دھڑکن کو گہرائی سے محسوس کرتی تھی۔"
+        ],
+        "ar": [
+          "تركت حادثة الفيل والنشأة النبوية المبكرة أثراً عميقاً في وجدان الجزيرة العربية؛ إذ عظّمت مكانة البيت الحرام وقريش، ووفرت لمكة أمناً وتجارةً وتوافداً موسمياً أتاح لاحقاً وصول الدعوة إلى قبائل العرب كافة.",
+          "وعلى المستوى الشخصي، جمعت طفولته ﷺ بين شرف النسب الهاشمي وتجربة اليُتم والبساطة، فنشأ قريباً من هموم الضعفاء مع ما أُوتي من هيبة وحكمة وفصاحة لفتت أنظار أهل مكة منذ صغره."
+        ],
+        "hi": [
+          "आमुल-फ़ील की घटना और नबी ﷺ के प्रारंभिक पालन-पोषण ने अरब समाज पर गहरा प्रभाव छोड़ा। काबा की अद्भुत रक्षा ने मक्का की प्रतिष्ठा और सुरक्षा को पूरे प्रायद्वीप में सुदृढ़ किया, जिससे आगे चलकर दूर-दूर से आने वाले क़बीलों तक इस्लाम का संदेश पहुँचना संभव हुआ।",
+          "व्यक्तिगत स्तर पर कुलीन बनू हाशिम वंश और अनाथपन की विनम्रता के संगम ने ऐसा संतुलित और संवेदनशील व्यक्तित्व गढ़ा जो समाज के उच्चतम नेताओं और सबसे असहाय वर्गों—दोनों के हृदयों को गहराई से समझता था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Quraysh",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Quraysh (106:1–4) — Security and prosperity bestowed upon Makkah",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/106"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Lessons from the Event: Dignity Beyond Circumstances and Lifelong Gratitude",
+        "ur": "اس باب کے اسباق: نامساعد حالات میں عظمت اور محسنوں سے عمر بھر کی وفا",
+        "ar": "الدروس والعبر: صناعة العظمة رغم اليُتم والوفاء للمحسنين",
+        "hi": "इस घटना से मिलने वाले सबक: कठिन परिस्थितियों में महानता और आजीवन कृतज्ञता"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ infancy teaches that early hardship, bereavement, or lack of wealth never disqualifies a person from greatness when accompanied by integrity and trust in Allah. Born without a father, losing his mother at six and his grandfather at eight, Muhammad ﷺ never grew bitter or resentful; instead, personal grief transformed into universal compassion.",
+          "Equally moving is the lesson of loyalty and gratitude: even decades later, as the leader of Arabia, the Prophet ﷺ never forgot the kindness shown to him as a helpless child by Halimah as-Sa'diyyah, Umm Ayman, Fatimah bint Asad, and Abu Talib. True nobility is revealed in how faithfully we honor those who cared for us when we had nothing to offer in return."
+        ],
+        "ur": [
+          "ولادت اور بچپنِ نبوی ﷺ کا سب سے بڑا سبق یہ ہے کہ یتیمی، غربت یا ابتدائی محرومیاں کبھی کسی انسان کی بلندی اور کامیابی کی راہ میں رکاوٹ نہیں بنتیں بشرطیکہ اللہ پر توکل اور کردار کی پاکیزگی موجود ہو۔ پیدائش سے قبل والد، چھ سال میں والدہ اور آٹھ سال میں دادا سے محروم ہونے کے باوجود آپ ﷺ کے دل میں کبھی تلخی پیدا نہ ہوئی، بلکہ ذاتی غم عالمگیر رحمت میں ڈھل گیا۔",
+          "دوسرا لازوال سبق احسان شناسی اور وفا کا ہے: جزیرۂ عرب کے عظیم ترین قائد بن جانے کے بعد بھی رسول اللہ ﷺ نے حضرت حلیمہ سعدیہ، ام ایمن، فاطمہ بنت اسد اور ابو طالب کی ان محبتوں کو کبھی فراموش نہ کیا جو انہوں نے ایک کم سن یتیم کے ساتھ کی تھیں۔ اصل شرافت یہی ہے کہ انسان ان محسنوں کا احترام ہمیشہ زندہ رکھے جنہوں نے بے بسی کے عالم میں اس کا ہاتھ تھاما ہو۔"
+        ],
+        "ar": [
+          "تعلمنا طفولة النبي ﷺ أن اليُتم وفقدان السند المادي ليسا عائقاً أمام العظمة متى اقترنا بعناية الله وطهارة النفس؛ فالألم المبكر لم يورثه قسوة، بل حوّله إلى ينبوع رحمة وإحسان للعالمين.",
+          "كما ترسخ السيرة قيمة الوفاء النبيل؛ إذ لم ينسَ ﷺ بعد أن دانت له الجزيرة العربية فضل حليمة وأم أيمن وفاطمة بنت أسد وأبي طالب، فبادلهم الإحسان بالإكرام والتقدير مدى الحياة."
+        ],
+        "hi": [
+          "नबी ﷺ का बचपन हमें सिखाता है कि अनाथपन, अभाव या आरंभिक दुःख कभी किसी व्यक्ति की महानता में बाधा नहीं बनते यदि ईश्वर पर भरोसा और चरित्र की शुद्धता हो। निजी दुःख ने उनके हृदय में कटुता नहीं, बल्कि समस्त मानवता के प्रति असीम करुणा उत्पन्न की।",
+          "दूसरा अमूल्य सबक कृतज्ञता और निष्ठा का है: पूरे अरब का नेतृत्व करने के बाद भी नबी ﷺ ने हलीमा सादिया, उम्मे-ऐमन, फ़ातिमा बिंत असद और अबू तालिब के स्नेह को कभी नहीं भुलाया। सच्ची महानता उन्हीं के सम्मान में है जिन्होंने हमारे कठिन समय में हमारा साथ दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book of Good Manners (Kitab al-Adab), Hadith 6005 — Caring for the orphan",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6005"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life: Caring for Orphans, Early Nurturing, and Honoring Caregivers",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں تطبیق: کفالتِ یتامیٰ، بچوں کی تربیت اور بزرگوں کا احترام",
+        "ar": "التطبيق المعاصر: كفالة الأيتام، وحسن التنشئة، وبرّ المربين",
+        "hi": "आधुनिक मुस्लिम जीवन में अनुप्रयोग: अनाथों की देखभाल, बच्चों का संस्कार और अभिभावकों का सम्मान"
+      },
+      "paragraphs": {
+        "en": [
+          "In contemporary Muslim communities, honoring the Prophet's ﷺ early life begins with active, dignified care for orphans and vulnerable children—not merely through occasional donations, but through mentorship, quality education, emotional warmth, and family inclusion modeled on Abd al-Muttalib and Abu Talib. Families should also pay thoughtful attention to the early environment, language, and moral influences surrounding young children, shielding them from toxic digital habits just as Makkan families sought pure, healthy environments for their children.",
+          "Likewise, Muslims today can revive the Prophet's ﷺ prophetic gratitude by honoring mothers, grandparents, teachers, nannies, and extended relatives who contributed to our upbringing—visiting them, praying for them, and showing tangible kindness rather than taking their sacrifices for granted. And as Sahih Muslim (1162b) shows, expressing joy and gratitude for the Prophet's ﷺ birth through voluntary Monday fasting, sending abundant Salawat upon him, and studying his verified Seerah aligns celebration with authentic Sunnah."
+        ],
+        "ur": [
+          "آج کے مسلم معاشروں میں بچپنِ نبوی ﷺ سے عملی رہنمائی کا پہلا تقاضا یہ ہے کہ یتیم اور بے سہارا بچوں کی صرف وقتی مالی امداد نہیں بلکہ باوقار کفالت، معیاری تعلیم، ذہنی سرپرستی اور خاندانی محبت کا اہتمام کیا جائے۔ والدین کو چاہیے کہ وہ اپنے بچوں کی ابتدائی تربیت کے لیے پاکیزہ ماحول، شائستہ زبان اور مثبت اخلاقی اثرات کا خاص خیال رکھیں اور انہیں نقصان دہ ڈیجیٹل ماحول سے محفوظ رکھیں۔",
+          "اسی طرح ہمیں ان تمام والدین، دادا دادی، اساتذہ اور مربیوں کا عملی احترام و شکر گزاری زندہ کرنی چاہیے جنہوں نے ہماری پرورش میں حصہ لیا۔ اور صحیح مسلم (1162b) کی روشنی میں ولادتِ نبوی ﷺ کی شکر گزاری کا مسنون طریقہ یہ ہے کہ پیر کا نفلی روزہ رکھا جائے، کثرت سے درود شریف پڑھا جائے اور آپ ﷺ کی مستند سیرت کو اپنی عملی زندگی میں نافذ کیا جائے۔"
+        ],
+        "ar": [
+          "يبدأ التطبيق المعاصر لسيرة الطفولة النبوية برعاية الأيتام رعايةً شاملة تحفظ كرامتهم وتوفر لهم التعليم والدفء الأسري، وبحرص الوالدين على تنشئة الأطفال في بيئة سليمة فكرياً ولغوياً بعيدة عن المؤثرات الضارة.",
+          "كما يُحيي المسلم اليوم سنة الوفاء ببرّ الوالدين والأجداد والمعلمين والمربين، ويُعبّر عن شكره لله على نعمة مولد النبي ﷺ بما ثبت في السنة من صيام يوم الاثنين، والإكثار من الصلاة والسلام عليه، وتعلّم سيرته وتطبيق أخلاقه."
+        ],
+        "hi": [
+          "आधुनिक मुस्लिम समाज में नबी ﷺ के बाल्यकाल से प्रेरणा लेने का अर्थ है अनाथ और वंचित बच्चों को केवल आर्थिक दान नहीं बल्कि सम्मानजनक शिक्षा, स्नेह और पारिवारिक सुरक्षा प्रदान करना। माता-पिता को बच्चों के प्रारंभिक वर्षों में स्वच्छ नैतिक वातावरण और उत्तम भाषा-संस्कार पर विशेष ध्यान देना चाहिए।",
+          "इसके साथ ही हमें अपने माता-पिता, दादा-दादी, शिक्षकों और पालनकर्ताओं के प्रति आजीवन कृतज्ञता निभानी चाहिए, और सहीह मुस्लिम (1162b) के अनुसार सोमवार का स्वैच्छिक रोज़ा रखकर, अधिक दुरूद भेजकर और प्रामाणिक सीरत का अध्ययन करके नबी ﷺ के प्रति अपना प्रेम व्यक्त करना चाहिए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim",
+          "referenceDetail": "Book of Fasting, Hadith 1162b — Gratitude for Monday birth through fasting",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1162b"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المصادر والمراجع للاستزادة",
+        "hi": "संदर्भ ग्रंथ और आगे का अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "For Tier-1 scriptural foundations on this chapter, consult Surah al-Fil (105), Surah Quraysh (106), Surah ad-Duha (93), Sahih Muslim (162c, 976a, 1162b, 2276), and Sahih al-Bukhari (3557, 5101). For comprehensive historical chronicles covering Hashim, Abd al-Muttalib, Zamzam, Halimah as-Sa'diyyah, and early Makkan childhood, study Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس باب کے بنیادی قرآنی و حدیثی شواہد کے لیے سورۃ الفیل (105)، سورۃ قریش (106)، سورۃ الضحیٰ (93)، صحیح مسلم (162c، 976a، 1162b، 2276) اور صحیح بخاری (3557، 5101) کا مطالعہ کریں۔ مفصل تاریخی تفصیلات کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کی طرف رجوع کریں۔"
+        ],
+        "ar": [
+          "للمراجعة المباشرة من المصادر الأصيلة يُرجع إلى سور الفيل وقريش والضحى، وصحيح مسلم (162c و976a و1162b و2276)، وصحيح البخاري (3557 و5101)، مع التوسع التاريخي في سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "इस अध्याय के मूल प्रमाणों के लिए सूरह अल-फ़ील (105), सूरह क़ुरैश (106), सूरह अद-दुहा (93), सहीह मुस्लिम (162c, 976a, 1162b, 2276) और सहीह बुख़ारी (3557, 5101) पढ़ें, तथा विस्तृत इतिहास हेतु सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम का अध्ययन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim — Book of Virtues",
+          "author": "Imam Muslim",
+          "referenceDetail": "Kitab al-Fada'il — Chosen lineage and early virtues of the Prophet ﷺ",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim/43"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (Urdu)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Publisher edition — Pre-Islamic Arabia, Lineage, Birth & Childhood",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Abdul-Malik ibn Hisham",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Islam Museum Source Catalogue Record",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    }
+  ]
+}

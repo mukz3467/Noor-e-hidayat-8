@@ -1,0 +1,3168 @@
+{
+  "version": 1,
+  "generatedBy": "Noor-e-Hidayat 7 Content Expansion Audit",
+  "summary": {
+    "quranLearningTotal": 47,
+    "quranLearningDeepExpanded": 7,
+    "businessAcademyTotal": 91,
+    "businessAcademyBreakdown": {
+      "lessons": 24,
+      "contracts": 14,
+      "sectors": 30,
+      "specialized": 23
+    },
+    "businessAcademyDeepExpanded": 7,
+    "huqooqUlIbadTotal": 146,
+    "huqooqUlIbadDeepExpanded": 6,
+    "sinsEncyclopediaTotal": 144,
+    "sinsEncyclopediaVerified": 144,
+    "totalAcademyLessons": 284,
+    "totalDeepResearchChapters": 20
+  },
+  "sections": {
+    "quran_learning": [
+      {
+        "lessonId": "s1_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s1_l2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s1_l3",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s1_l4",
+        "status": "expanded_verified",
+        "batchFile": "research_quran_batch1.json",
+        "urduWordCount": 1710,
+        "sectionsCount": 6,
+        "verifiedSourceUrlsCount": 8
+      },
+      {
+        "lessonId": "s1_l5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s1_l6",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s2_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s2_l2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s2_l3",
+        "status": "expanded_verified",
+        "batchFile": "research_quran_batch1.json",
+        "urduWordCount": 1334,
+        "sectionsCount": 5,
+        "verifiedSourceUrlsCount": 6
+      },
+      {
+        "lessonId": "s2_l4",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s2_l5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s3_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s3_l2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s3_l3",
+        "status": "expanded_verified",
+        "batchFile": "research_quran_batch1.json",
+        "urduWordCount": 939,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "s3_l4",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s3_l5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s3_l6",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s3_l7",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s3_l8",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s4_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s4_l2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s4_l3",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s4_l4",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s4_l5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s5_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s5_l2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s5_l3",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s5_l4",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s5_l5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s6_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s6_l2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s6_l3",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s6_l4",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s6_l5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s6_l6",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s10_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s10_l2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s10_l3",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s10_l4",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s10_l5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s7_l1",
+        "status": "expanded_verified",
+        "batchFile": "research_quran_batch1.json",
+        "urduWordCount": 819,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "s7_l2",
+        "status": "expanded_verified",
+        "batchFile": "research_quran_batch1.json",
+        "urduWordCount": 1321,
+        "sectionsCount": 5,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "s7_l3",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s8_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "s8_l2",
+        "status": "expanded_verified",
+        "batchFile": "research_quran_batch1.json",
+        "urduWordCount": 839,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "s9_l1",
+        "status": "expanded_verified",
+        "batchFile": "research_quran_batch1.json",
+        "urduWordCount": 905,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "s11_l1",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      }
+    ],
+    "business_academy": [
+      {
+        "lessonId": "lesson_l1_m1",
+        "status": "expanded_verified",
+        "batchFile": "research_business_batch1.json",
+        "urduWordCount": 1177,
+        "sectionsCount": 5,
+        "verifiedSourceUrlsCount": 6
+      },
+      {
+        "lessonId": "lesson_l1_m2",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l1_m3",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l1_m4",
+        "status": "expanded_verified",
+        "batchFile": "research_business_batch1.json",
+        "urduWordCount": 785,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 5
+      },
+      {
+        "lessonId": "lesson_l1_m5",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l1_m6",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l2_m7",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l2_m8",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l2_m9",
+        "status": "expanded_verified",
+        "batchFile": "research_business_batch1.json",
+        "urduWordCount": 947,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "lesson_l2_m10",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l2_m11",
+        "status": "expanded_verified",
+        "batchFile": "research_business_batch1.json",
+        "urduWordCount": 817,
+        "sectionsCount": 3,
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "lesson_l2_m12",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l2_m13",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l2_m14",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m15",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m16",
+        "status": "expanded_verified",
+        "batchFile": "research_business_batch1.json",
+        "urduWordCount": 787,
+        "sectionsCount": 3,
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "lesson_l4_m17",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m18",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m19",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m20",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m21",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m22",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m23",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "lesson_l4_m24",
+        "status": "expanded_verified",
+        "batchFile": "research_business_batch1.json",
+        "urduWordCount": 809,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "contract_murabaha",
+        "status": "expanded_verified",
+        "batchFile": "research_business_batch1.json",
+        "urduWordCount": 629,
+        "sectionsCount": 3,
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "contract_mudarabah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_musharakah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_diminishing_musharakah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_ijarah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_salam",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_istisna",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_wakalah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_kafalah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_qard_hasan",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_rahn",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_hawalah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_musawamah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "contract_jualah",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_13_import_export",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_14_transport",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_15_automobiles",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_16_tech_software",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_17_freelancing",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_18_education",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_19_healthcare",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_20_cosmetics",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_21_manufacturing",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_22_repair",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_23_printing",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_24_photography",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_1_retail",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_2_wholesale",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_3_grocery",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_4_restaurant",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_5_clothing",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_6_ecommerce",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_25_events",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_26_travel_hajj",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_27_delivery",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_28_recycling",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_29_solar",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_30_homebased",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_7_dropship_affiliate",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_8_realestate",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_9_construction",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_10_agriculture",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_11_livestock",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "sector_12_textile",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_01_currency_exchange",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_02_gold_silver",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_03_agriculture",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_04_livestock",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_05_manufacturing",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_06_construction",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_07_rent_leasing",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_08_franchise",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_09_agency_commission",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_10_insurance_takaful",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_11_shares_stocks",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_12_sukuk",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_13_intellectual_property",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_14_digital_ownership",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_15_cryptocurrency",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_16_bankruptcy",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_17_debt_restructuring",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_18_consumer_protection",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_19_monopoly",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_20_succession",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_21_family_business",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_22_wills",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "spec_23_charity_zakat",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      }
+    ],
+    "huqooq_ul_ibad": [
+      {
+        "lessonId": "rights_16_workers",
+        "status": "expanded_verified",
+        "batchFile": "research_huqooq_batch1.json",
+        "urduWordCount": 608,
+        "sectionsCount": 3,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "rights_17_employers",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_18_inheritance_debts",
+        "status": "expanded_verified",
+        "batchFile": "research_huqooq_batch1.json",
+        "urduWordCount": 622,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "rights_19_teachers",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_20_students",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_21_friends",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_22_leaders_judges",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_23_citizens",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_24_minorities",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_25_refugees",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_26_prisoners",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_27_consumers",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_28_dignity_privacy",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_29_deceased",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_30_environment",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_01_parents",
+        "status": "expanded_verified",
+        "batchFile": "research_huqooq_batch1.json",
+        "urduWordCount": 808,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 5
+      },
+      {
+        "lessonId": "rights_02_children",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_03_husband",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_04_wife",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_05_siblings",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_06_relatives",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_07_neighbors",
+        "status": "expanded_verified",
+        "batchFile": "research_huqooq_batch1.json",
+        "urduWordCount": 594,
+        "sectionsCount": 3,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "rights_08_guests_hosts",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_09_orphans",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_10_widows",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_11_poor_indebted",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_12_elders",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_13_sick",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_14_disabled",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "rights_15_travelers",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_01",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_02",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_03",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_04",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_05",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_06",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_07",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_08",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_09",
+        "status": "expanded_verified",
+        "batchFile": "research_huqooq_batch1.json",
+        "urduWordCount": 916,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "faraid_10",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_11",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_12",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_13",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_14",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_15",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_16",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_17",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_18",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_19",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_20",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_21",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_22",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_23",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_24",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_25",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "faraid_26",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_01",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_02",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_03",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_04",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_05",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_06",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_07",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_08",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_09",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_10",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_11",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_12",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_13",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_14",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_15",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_16",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_17",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_18",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_19",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_20",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_21",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_22",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_23",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_24",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_25",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_26",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_27",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_28",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_29",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_30",
+        "status": "expanded_verified",
+        "batchFile": "research_huqooq_batch1.json",
+        "urduWordCount": 784,
+        "sectionsCount": 4,
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "islah_31",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_32",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_33",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_34",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_35",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_36",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_37",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_38",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_39",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_40",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_41",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_42",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_43",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_44",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_45",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_46",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_47",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_48",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_49",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_50",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_51",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_52",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_53",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_54",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_55",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_56",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_57",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_58",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_59",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_60",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_61",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_62",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_63",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_64",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "islah_65",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_01",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_02",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_03",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_04",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_05",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_06",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_07",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_08",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_09",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_10",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_11",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_12",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_13",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_14",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_15",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_16",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_17",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_18",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_19",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_20",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_21",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_22",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_23",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_24",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      },
+      {
+        "lessonId": "akhlaq_25",
+        "status": "baseline_clickable_sources_pending_deep_batch",
+        "batchFile": "",
+        "urduWordCount": 0,
+        "sectionsCount": 0,
+        "verifiedSourceUrlsCount": 0
+      }
+    ],
+    "sins_encyclopedia": [
+      {
+        "lessonId": "shirk_akbar",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "unlawful_killing",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "magic_sorcery",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "abandoning_salah",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "refusing_zakat",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "breaking_ramadan_fast",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "disobedience_parents",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "zina_adultery",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "riba_usury",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "consuming_orphan_wealth",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "fleeing_battlefield",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "suicide_self_harm",
+        "status": "expanded_verified",
+        "category": "major_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "persistence_on_minor_sins",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "belittling_sins",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "wasting_time_heedlessness",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "excessive_joking_frivolity",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "secret_whispering_najwa",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "eating_drinking_left_hand",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "missing_returning_salam",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "unnecessary_argumentation",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "delaying_salah_without_missing",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "extravagance_water_ablution",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "ignoring_cleanliness_etiquette",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "breaking_minor_etiquette_guests",
+        "status": "expanded_verified",
+        "category": "minor_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "lying_kadhib",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "backbiting_gheebah",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "slander_buhtan",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "tale_bearing_nameemah",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "false_testimony",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "abusive_language_sabb",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "mocking_ridiculing_people",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "fault_finding_defamation",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "revealing_secrets",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "breaking_promises",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "false_oath_yameen_ghamoos",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "speaking_without_knowledge_religion",
+        "status": "expanded_verified",
+        "category": "tongue_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "arrogance_kibr",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "envy_hasad",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "showing_off_riya",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "malice_grudge_bughz",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "evil_suspicion_su_al_zann",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "self_admiration_ujb",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "excessive_love_of_dunya",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "despair_of_allah_mercy",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "feeling_secure_allah_punishment",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "corrupt_intention_niyyah",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "ingratitude_kufran_niamah",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "miserliness_bukhl",
+        "status": "expanded_verified",
+        "category": "heart_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "unlawful_gaze_badnigahi",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "viewing_prohibited_imagery",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "spreading_indecency_fahisha",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "spying_prying_tajassus",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "eavesdropping_listening_secrets",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "listening_to_sinful_speech",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "physical_assault_harm",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "harming_people_pathways",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "intimidating_pointing_weapon",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "tattooing_altering_creation",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "immodest_display_tabarruj",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "entering_homes_without_permission",
+        "status": "expanded_verified",
+        "category": "senses_body_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "approaches_to_zina_khalwah",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "false_accusation_qadhf",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "sexual_harassment_molestation",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "sexual_exploitation_coercion",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "betrayal_marital_trust",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "revealing_marital_intimacy",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "same_sex_prohibited_acts",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "unlawful_marital_intercourse_periods",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "pimping_facilitating_immorality",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "imitating_opposite_gender",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "proposing_over_others_proposal",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "tahlil_sham_marriage",
+        "status": "expanded_verified",
+        "category": "sexual_moral_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "bribery_rishwah",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "cheating_measures_weights",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "commercial_fraud_adulteration",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "breach_of_trust_khiyanah",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "willful_debt_default",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "withholding_workers_wages",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "hoarding_monopolizing_ihtikar",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "unjust_inheritance_denial",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "unlawful_earnings_haram_income",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "false_swearing_to_sell_goods",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "najsh_fake_bidding",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "concealing_defects_in_sales",
+        "status": "expanded_verified",
+        "category": "financial_business_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "severing_family_ties",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "violating_wifes_rights",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "violating_husbands_rights",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "neglecting_childrens_rights",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "mistreating_orphans_weak",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "harming_neighbors",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "mistreating_employees_servants",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "unjustified_boycott_desertion",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "harming_parents_indirectly",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "denying_lineage_paternity",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "reminding_charity_mann_adha",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "failing_honor_guests_elders",
+        "status": "expanded_verified",
+        "category": "family_social_rights",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "neglecting_hajj_when_able",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "missing_jumuah_without_excuse",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "rushing_salah_no_tumaninah",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "neglecting_purity_urine",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "abandoning_quran_heedlessness",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "praying_without_wudu",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "fasting_prohibited_days",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "passing_before_praying_person",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "preceding_imam_in_prayer",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "consuming_charity_unjustly",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "neglecting_vows_nadhr",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "seeking_worldly_gain_via_worship",
+        "status": "expanded_verified",
+        "category": "worship_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "major_hypocrisy_nifaq",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "fabricating_lies_on_prophet",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "visiting_fortune_tellers",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "mocking_religion_verses",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "bad_omens_superstition_tiyarah",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "swearing_by_other_than_allah",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "innovating_in_religion_bidah",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "concealing_religious_knowledge",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "wearing_amulets_shirk_charms",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "ruling_against_allahs_revelation",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "unjust_takfir_calling_kafir",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "distorting_revelation_tafsir_opinion",
+        "status": "expanded_verified",
+        "category": "creed_religion_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "theft_sariqah",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "highway_robbery_hirabah",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "usurpation_land_ghasb",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "general_oppression_zulm",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "abuse_of_authority_governance",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "unjust_judging_bias",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "aiding_oppressor_wrongdoing",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "spreading_corruption_earth",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "betraying_treaties_covenants",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 4
+      },
+      {
+        "lessonId": "embezzling_public_funds_ghulul",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "withholding_true_testimony",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 1
+      },
+      {
+        "lessonId": "persecuting_peaceful_minorities",
+        "status": "expanded_verified",
+        "category": "oppression_crimes",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "alcohol_intoxicants_khamr",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "gambling_maysir",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "cruelty_to_animals",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "wastefulness_israf_tabdhir",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 3
+      },
+      {
+        "lessonId": "consuming_carrion_pork_blood",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "boasting_openly_about_sins",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "wailing_excessive_lamentation",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "men_gold_silk_wearing",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "using_gold_silver_utensils",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "boasting_ancestry_racism",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "garment_dragging_arrogance_isbal",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 2
+      },
+      {
+        "lessonId": "destroying_environment_crops",
+        "status": "expanded_verified",
+        "category": "other_verified_sins",
+        "verifiedSourceUrlsCount": 3
+      }
+    ]
+  }
+}

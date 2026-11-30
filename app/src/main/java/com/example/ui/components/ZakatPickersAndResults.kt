@@ -595,7 +595,11 @@ fun ZakatResultSection(
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
                     text = AppLocalization.get("zakat_res_formula", language),
-                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                    style = if (language == AppLanguage.URDU) {
+                        MaterialTheme.typography.bodySmall
+                    } else {
+                        MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp)
+                    },
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
@@ -679,13 +683,21 @@ fun ZakatResultSection(
                 }
                 Text(
                     text = AppLocalization.get("zakat_scholarly_diffs_body", language),
-                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                    style = if (language == AppLanguage.URDU) {
+                        MaterialTheme.typography.bodySmall
+                    } else {
+                        MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp)
+                    },
                     color = MaterialTheme.colorScheme.onSecondaryContainer
                 )
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f))
                 Text(
                     text = AppLocalization.get("zakat_tawbah_note", language),
-                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                    style = if (language == AppLanguage.URDU) {
+                        MaterialTheme.typography.bodySmall
+                    } else {
+                        MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp)
+                    },
                     color = MaterialTheme.colorScheme.onSecondaryContainer
                 )
             }

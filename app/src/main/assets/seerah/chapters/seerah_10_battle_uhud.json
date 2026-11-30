@@ -1,0 +1,541 @@
+{
+  "articleId": "seerah_10_battle_uhud",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter relies on Surah Ali 'Imran (3:121–175), Sahih al-Bukhari (Kitab al-Maghazi, Hadiths 3039, 4043–4085), and Sahih Muslim (1788–1791) for the Battle of Uhud, the Archers' Hill, the martyrdom of Hamzah (RA), and the Prophet's ﷺ steadfastness, complemented by Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum.",
+    "ur": "اس باب میں غزوہ احد (شوال 3ھ)، تیراندازوں کے پہاڑ، حضرت حمزہؓ کی شہادت اور رسول اللہ ﷺ کی استقامت کے لیے سورہ آلِ عمران (3:121 تا 175)، صحیح بخاری (3039، 4043 تا 4085) اور صحیح مسلم (1788-1791) کی مستند روایات کو بنیاد بنایا گیا ہے، جبکہ مکمل تاریخی و عسکری تفصیلات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے لی گئی ہیں۔",
+    "ar": "يستند هذا الفصل في توثيق غزوة أحد (شوال ٣ هـ) إلى سورة آل عمران (3:121–175) وصحيح البخاري (3039 و4043–4085) وصحيح مسلم (1788–1791)، ويستكمل التفاصيل الميدانية والمشورة وبطولات الصحابة من سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "इस अध्याय में ग़ज़वा-ए-उहुद (शव्वाल 3 हिजरी), तीरंदाज़ों की पहाड़ी, हज़रत हमज़ा (रज़ि.) की शहादत और नबी ﷺ के अडिग धैर्य के लिए सूरह आले-इमरान (3:121–175), सहीह अल-बुख़ारी (3039, 4043–4085) और सहीह मुस्लिम (1788–1791) को आधार बनाया गया है, तथा विस्तृत विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Quraysh's Vow of Vengeance After Badr",
+        "ur": "تاریخی پس منظر: بدر کی شکست کے بعد قریش کی انتقامی تیاری",
+        "ar": "الخلفية التاريخية: استنفار قريش للثأر بعد هزيمة بدر",
+        "hi": "ऐतिहासिक पृष्ठभूमि: बद्र के बाद क़ुरैश का प्रतिशोध संकल्प"
+      },
+      "paragraphs": {
+        "en": [
+          "For an entire year after their stunning defeat at Badr (2 AH), grief and fury gripped Makkah. Abu Sufyan ibn Harb, now the senior leader of Quraysh, led a unanimous decision to dedicate the entire profit of the rescued Syrian caravan—roughly 50,000 gold dinars—exclusively to funding a massive retaliatory war against Madinah. Poets such as Abu Azzah and Amr ibn al-As traveled across neighboring tribes (including Kinanah and Tihamah) recruiting allies to crush the young Muslim community once and for all.",
+          "By Shawwal 3 AH (March 625 CE), Quraysh mobilized a formidable army of 3,000 warriors—including 700 armored men, 200 cavalry led by Khalid ibn al-Walid and Ikrimah ibn Abi Jahl, and 3,000 camels—accompanied by Makkan women led by Hind bint Utbah beating drums to ensure no soldier retreated. The Prophet's ﷺ uncle al-Abbas ibn Abd al-Muttalib, still living in Makkah, swiftly dispatched a sealed warning letter via a fast rider who covered the journey to Madinah in three days, alerting the Prophet ﷺ in time to prepare the city's defense."
+        ],
+        "ur": [
+          "غزوہ بدر (2ھ) کی عبرتناک شکست کے بعد پورا ایک سال مکہ میں غم و غصہ اور انتقام کی آگ سلگتی رہی۔ قریش کے نئے قائد ابوسفیان بن حرب کی سربراہی میں فیصلہ کیا گیا کہ شام سے بچ کر آنے والے قافلے کا پورا منافع—تقریباً پچاس ہزار دینار—صرف مدینہ پر انتقامی حملے کی تیاری پر خرچ کیا جائے گا۔ اردگرد کے قبائل کو بھی بھڑکا کر ساتھ ملایا گیا۔",
+          "شوال 3 ہجری (مارچ 625ء) تک قریش نے تین ہزار جنگجوؤں کا ایک عظیم لشکر تیار کر لیا—جس میں سات سو زرہ پوش، خالد بن ولید اور عکرمہ بن ابی جہل کی قیادت میں دو سو گھڑ سوار اور تین ہزار اونٹ شامل تھے، جبکہ ہند بنت عتبہ کی قیادت میں مکہ کی عورتیں دف بجا کر لشکر کو جوش دلا رہی تھیں۔ مکہ میں مقیم آپ ﷺ کے چچا حضرت عباسؓ نے فوری طور پر ایک تیز رفتار قاصد کے ذریعے خفیہ خط بھیج کر تین دن میں رسول اللہ ﷺ کو اس حملے کی اطلاع پہنچا دی۔"
+        ],
+        "ar": [
+          "طوال عام كامل بعد هزيمة بدر، أعدت قريش العدة للثأر؛ فاتفق زعماؤها بقيادة أبي سفيان على تخصيص أرباح قافلة الشام كاملة لتمويل جيش ضخم لغزو المدينة. وفي شوال من السنة الثالثة للهجرة زحفت قريش بثلاثة آلاف مقاتل—فيهم سبعمائة دارع ومائتا فارس بقيادة خالد بن الوليد وعكرمة—تصاحبهم نساء قريش للتحريض على الثبات. وقد أرسل العباس بن عبد المطلب من مكة كتاباً عاجلاً إلى النبي ﷺ أنذره بالزحف قبل وصوله."
+        ],
+        "hi": [
+          "बद्र की पराजय के बाद पूरे एक वर्ष तक मक्का में प्रतिशोध की आग जलती रही। अबू सुफ़यान के नेतृत्व में क़ुरैश ने शाम के क़ाफ़िले का संपूर्ण लाभ मदीना पर बड़े हमले की तैयारी में झोंक दिया। शव्वाल 3 हिजरी (मार्च 625 ई.) में 3,000 सैनिकों, 700 कवचधारियों और 200 घुड़सवारों की विशाल सेना मदीना की ओर बढ़ी। मक्का में रह रहे नबी ﷺ के चाचा अब्बास (रज़ि.) ने एक तेज़ दूत के माध्यम से गुप्त संदेश भेजकर नबी ﷺ को समय रहते सचेत कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapter on the Battle of Uhud — Quraysh preparations and al-Abbas's warning letter",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Events Before the Battle: Shura in Madinah, Hypocrites' Desertion, and Positioning at Mount Uhud",
+        "ur": "پیش خیمہ: مدینہ میں شوریٰ، منافقین کی غداری اور جبلِ احد پر مورچہ بندی",
+        "ar": "المقدمات: الشورى بالمدينة، وانسحاب المنافقين، والتمركز عند جبل أحد",
+        "hi": "पूर्व घटनाएँ: मदीना की शूरा, मुनाफ़िक़ों का विश्वासघात और उहुद पर्वत पर मोर्चाबंदी"
+      },
+      "paragraphs": {
+        "en": [
+          "When Quraysh encamped in the northern wheat fields near Mount Uhud, the Prophet ﷺ convened a Shura (consultation). His own initial inclination—shared by several elders—was to fortify the narrow streets and rooftops of Madinah and defend from within. However, eager young Companions who had missed Badr passionately urged going out to meet the invaders in the open field so Quraysh would not perceive fear. Demonstrating supreme respect for collective consultation (Surah Ali 'Imran 3:159), the Prophet ﷺ yielded to the majority, entered his house, and put on his armor. When the youths felt remorse and offered to let him stay inside, he firmly declared a core principle of leadership: 'It is not fitting for a prophet, once he has put on his armor, to take it off until Allah decides between him and his enemy.'",
+          "One thousand men marched north toward Uhud. Halfway there, Abdullah ibn Ubayy ibn Salul—leader of the hypocrites—treacherously deserted with 300 followers, reducing the Muslim army overnight to just 700 fighters (with only two horses and 100 suits of armor) against 3,000 heavily armed invaders. Undaunted, the Prophet ﷺ positioned his 700 men with Mount Uhud solidly protecting their backs and stationed fifty elite archers under Abdullah ibn Jubayr (RA) on the strategic hillock (Jabal ar-Rumat) guarding their exposed left flank, issuing an unmistakable command (Sahih al-Bukhari 3039): 'Protect our rear from the cavalry! Even if you see birds snatching us away—or even if you see us victorious gathering spoils—do NOT leave your post until I send word to you!'"
+        ],
+        "ur": [
+          "جب لشکرِ قریش جبلِ احد کے قریب کھیتوں میں آ اترا تو رسول اللہ ﷺ نے مجلسِ شوریٰ منعقد فرمائی۔ آپ ﷺ کی ذاتی رائے یہ تھی کہ مدینہ کے اندر رہ کر دفاع کیا جائے، مگر جو پرجوش نوجوان غزوہ بدر میں شریک نہ ہو سکے تھے انہوں نے باہر نکل کر مقابلہ کرنے پر اصرار کیا۔ شوریٰ کی عظمت کو قائم رکھتے ہوئے آپ ﷺ نے اکثریت کی رائے قبول فرمائی اور گھر جا کر زرہ زیب تن کر لی۔ بعد میں نوجوانوں نے ندامت سے عرض کیا کہ آپ چاہیں تو مدینہ میں رک جائیں، مگر آپ ﷺ نے قیادت کا پختہ اصول بیان فرمایا: 'کسی نبی کے شایانِ شان نہیں کہ زرہ پہن لینے کے بعد اسے اتار دے جب تک اللہ فیصلہ نہ فرما دے۔'",
+          "ایک ہزار مجاہدین احد کی جانب روانہ ہوئے، لیکن راستے میں منافقین کا سردار عبداللہ بن ابی تین سو آدمی لے کر غداری کرتے ہوئے واپس لوٹ گیا، چنانچہ صرف سات سو صحابہ (محض دو گھوڑے) تین ہزار کے لشکر کے مقابلے میں رہ گئے۔ رسول اللہ ﷺ نے کمال عسکری بصیرت سے جبلِ احد کو پشت پر رکھا اور بائیں جانب کے درے کی حفاظت کے لیے حضرت عبداللہ بن جبیرؓ کی کمان میں پچاس ماہر تیرانداز ایک ٹیلے (جبل الرماۃ) پر تعینات کر کے دوٹوک حکم دیا (صحیح بخاری 3039): 'خواہ تم ہمیں غالب دیکھ لو یا پرندے ہمیں اچک کر لے جاتے نظر آئیں، میرے حکم کے بغیر ہرگز یہ جگہ نہ چھوڑنا!'"
+        ],
+        "ar": [
+          "حين نزلت قريش قرب أحد، استشار النبي ﷺ أصحابه؛ فكان يرى التحصن بالمدينة بينما ألحّ الشباب الذين فاتتهم بدر على الخروج، فنزل ﷺ عند رأي الأكثرية ولبس لأمته وقال: «ما ينبغي لنبي إذا لبس لأمته أن يضعها حتى يحكم الله بينه وبين عدوه». وخرج بألف مقاتل، لكن رأس النفاق عبد الله بن أبي انخذل بثلث الجيش (ثلاثمائة رجل) في منتصف الطريق، فمضى ﷺ بسبعمائة مقاتل فقط.",
+          "وجعل النبي ﷺ ظهره لجبل أحد، وأمر خمسين رامياً بقيادة عبد الله بن جبير بالتمركز على جبل الرماة لحماية الثغرة الخلفية وأوصاهم بأمر قاطع (صحيح البخاري 3039): «إن رأيتمونا تخطفنا الطير فلا تبرحوا مكانكم هذا حتى أرسل إليكم، وإن رأيتمونا هزمنا القوم فلا تبرحوا»."
+        ],
+        "hi": [
+          "जब क़ुरैश उहुद के पास पहुँची तो नबी ﷺ ने शूरा बुलाई। यद्यपि नबी ﷺ की निजी राय शहर के भीतर से रक्षा करने की थी, किंतु युवा सहाबा के आग्रह पर उन्होंने बहुमत की राय मानकर युद्ध-कवच पहन लिया। रास्ते में मुनाफ़िक़ों के सरदार अब्दुल्लाह बिन उबय्य ने 300 लोगों के साथ विश्वासघात कर वापसी कर ली, जिससे 3,000 हमलावरों के सामने केवल 700 मुसलमान रह गए।",
+          "नबी ﷺ ने उहुद पर्वत को पीठ पर रखा और बाएँ दर्रे की रक्षा के लिए अब्दुल्लाह बिन जुबैर (रज़ि.) के नेतृत्व में 50 तीरंदाज़ों को पहाड़ी पर तैनात कर सख्त आदेश दिया (सहीह बुख़ारी 3039): 'चाहे हम जीत जाएँ या पक्षी हमें नोच लें, मेरे आदेश के बिना यह स्थान कदापि न छोड़ना!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadith 3039 — Exact command given to the fifty archers on Jabal ar-Rumat",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3039"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Detailed Chronological Account: Initial Victory, Archers' Breach, Crisis Around the Prophet ﷺ, and Regrouping",
+        "ur": "مفصل تاریخی ترتیب: ابتدائی فتح، درۂ احد کا خالی ہونا، جانثاروں کی مزاحمت اور واپسی",
+        "ar": "السرد الزمني المفصل: النصر الأول، ومخالفة الرماة، والثبات حول النبي ﷺ، وحمراء الأسد",
+        "hi": "विस्तृत विवरण: प्रारंभिक विजय, तीरंदाज़ों की चूक, नबी ﷺ के चारों ओर संकट और पुनर्संगठन"
+      },
+      "paragraphs": {
+        "en": [
+          "During the opening phase on Saturday, 7 Shawwal 3 AH, the Muslim army achieved a dazzling tactical triumph. Every Makkan standard-bearer fell before Ali ibn Abi Talib, Hamzah ibn Abd al-Muttalib, Abu Dujanah (who fought bravely with the Prophet's ﷺ sword), and az-Zubayr (RA). Three times Khalid ibn al-Walid's cavalry attempted to sweep around the rear, and three times Abdullah ibn Jubayr's fifty archers repelled them with showers of arrows. The Makkan lines broke and fled, leaving their camp behind.",
+          "At that decisive instant, roughly forty of the fifty archers on the hillock mistook the battle as finished and rushed down to gather spoils—ignoring Abdullah ibn Jubayr's urgent pleas to obey the Prophet's ﷺ order (Sahih al-Bukhari 3039, 4043). Spotting the empty ridge, Khalid ibn al-Walid immediately wheeled his 200 cavalry behind the hill, killed the steadfast remnant around Abdullah ibn Jubayr, and crashed into the Muslims' unprotected rear, trapping the scattered believers between two fronts. Panic spread when Mus'ab ibn Umayr (RA)—who resembled the Prophet ﷺ—was martyred and a cry rang out falsely claiming Muhammad ﷺ had been killed.",
+          "In this darkest hour, the Prophet's ﷺ unmatched courage shone like a beacon: he stood firm calling out to his Companions while a heroic ring of defenders—including Abu Bakr, Umar, Ali, Talhah ibn Ubaydillah (whose hand was paralyzed shielding him), Sa'd ibn Abi Waqqas (to whom the Prophet ﷺ said 'Shoot! May my father and mother be ransomed for you!'), Abu Talhah, and the courageous woman warrior Nusaybah bint Ka'b (Umm Amarah RA)—formed a living shield around him. Though a stone fractured the Prophet's ﷺ lower right incisor, cut his lip, and drove two helmet rings into his cheek, he wiped the blood praying: 'O Allah, forgive my people, for they do not know!' (Sahih al-Bukhari 3477). Regrouping on the elevated slopes of Uhud, the Muslims halted the Makkan assault; Abu Sufyan departed without daring to enter Madinah, and seventy noble Companions—including the Lion of Allah, Hamzah ibn Abd al-Muttalib (RA)—attained martyrdom. The very next morning, to deter any renewed Makkan strike, the Prophet ﷺ led the wounded veterans of Uhud out to Hamra' al-Asad, proving their unbroken resolve and compelling Abu Sufyan to retreat all the way to Makkah."
+        ],
+        "ur": [
+          "ہفتہ 7 شوال 3 ہجری کو جنگ کے پہلے مرحلے میں مسلمانوں نے شاندار فتح حاصل کی۔ حضرت علیؓ، حضرت حمزہؓ، حضرت ابودجانہؓ اور حضرت زبیرؓ کی شجاعت کے سامنے قریش کے تمام علمبردار گر گئے اور لشکرِ مکہ پسپا ہو کر بھاگ کھڑا ہوا۔ تین مرتبہ خالد بن ولید کے گھڑ سواروں نے پیچھے سے حملہ کرنے کی کوشش کی مگر درے پر موجود تیراندازوں نے انہیں تیروں کی بوچھاڑ سے پیچھے دھکیل دیا۔",
+          "عین اسی فیصلہ کن لمحے میں تقریباً چالیس تیراندازوں نے جنگ کو ختم سمجھ لیا اور اپنے کمانڈر حضرت عبداللہ بن جبیرؓ کے یاد دلانے کے باوجود حکمِ نبوی کے خلاف مالِ غنیمت کے لیے پہاڑی سے نیچے اتر آئے (صحیح بخاری 3039، 4043)۔ خالد بن ولید نے خالی درہ دیکھ کر فوراً عقب سے حملہ کر دیا، حضرت عبداللہ بن جبیرؓ اور ان کے چند ثابت قدم ساتھیوں کو شہید کر کے مسلمانوں کے پچھلے حصے پر ٹوٹ پڑے۔ بکھرے ہوئے مسلمان دو طرفہ گھیرے میں آ گئے، اور حضرت مصعب بن عمیرؓ کی شہادت پر یہ افواہ اڑ گئی کہ رسول اللہ ﷺ شہید ہو گئے۔",
+          "اس شدید ترین آزمائش میں رسول اللہ ﷺ پہاڑ کی طرح ثابت قدم رہے اور صحابہ کو آوازیں دیتے رہے، جبکہ حضرت ابوبکرؓ، عمرؓ، علیؓ، طلحہ بن عبیداللہؓ (جن کا ہاتھ حضور ﷺ کو بچاتے ہوئے مفلوج ہو گیا)، سعد بن ابی وقاصؓ، ابوطلحہؓ اور بہادر خاتون صحابیہ حضرت ام عمارہ (نسیبہ بنت کعبؓ) آپ کے گرد ڈھال بن گئے۔ ایک پتھر لگنے سے آپ ﷺ کا دندانِ مبارک شہید ہوا، لبِ مبارک زخمی ہوئے اور خود کی دو کڑیاں رخسارِ اطہر میں پیوست ہو گئیں، پھر بھی آپ خون پونچھتے ہوئے دعا فرماتے رہے: 'اے اللہ! میری قوم کو معاف فرما، یہ جانتے نہیں!' (صحیح بخاری 3477)۔ اس معرکے میں سید الشہداء حضرت حمزہؓ سمیت ستر صحابہ شہید ہوئے۔ قریش مدینہ میں داخل ہونے کی جرأت نہ کر سکے اور اگلی ہی صبح آپ ﷺ زخمی صحابہ کو لے کر حمراء الاسد تک تعاقب کے لیے نکلے تاکہ دشمن پر اسلامی عزم کی دھاک قائم رہے۔"
+        ],
+        "ar": [
+          "في المرحلة الأولى من المعركة حقق المسلمون نصراً كاسحاً وفرّ المشركون، وصدّ الرماة هجمات خالد بن الوليد ثلاث مرات. لكن نحو أربعين رامياً ظنوا أن المعركة انتهت فنزلوا لجمع الغنائم مخالفين أمر النبي ﷺ ومناشدة قائدهم عبد الله بن جبير (صحيح البخاري 3039 و4043)، فاستغل خالد الثغرة والتفّ بفرسانه من الخلف، ووقع المسلمون بين فكَّي كماشة، وزادت الفوضى بعد استشهاد مصعب بن عمير وإشاعة مقتل النبي ﷺ.",
+          "وفي تلك اللحظة العصيبة ثبت النبي ﷺ ثباتاً أسطورياً يدعو أصحابه، والتفّ حوله فدائيون أبطال كأبي بكر وعمر وعلي وطلحة بن عبيد الله وسعد بن أبي وقاص وأم عمارة نسيبة بنت كعب رضي الله عنهم. ومع جرح وجهه الشريف وكسر رباعيته ظل يمسح الدم قائلاً: «رب اغفر لقومي فإنهم لا يعلمون» (صحيح البخاري 3477). واستشهد سبعون صحابياً وعلى رأسهم سيد الشهداء حمزة بن عبد المطلب، ثم خرج النبي ﷺ في صبيحة اليوم التالي بأهل أحد إلى حمراء الأسد لإظهار القوة ومنع قريش من العودة."
+        ],
+        "hi": [
+          "युद्ध के पहले चरण में मुसलमानों को शानदार विजय मिली और क़ुरैश की सेना पीछे हटने लगी। लेकिन लगभग चालीस तीरंदाज़ों ने युद्ध समाप्त मान लिया और नबी ﷺ के स्पष्ट आदेश के विरुद्ध पहाड़ी से नीचे उतर आए (सहीह बुख़ारी 3039, 4043)। ख़ालिद बिन वलीद ने खाली दर्रा देखकर पीछे से हमला कर दिया, जिससे मुसलमान दोतरफ़ा घेरे में आ गए और मुसअब बिन उमैर की शहादत पर नबी ﷺ के शहीद होने की झूठी अफ़वाह फैल गई।",
+          "इस अत्यंत संकटपूर्ण घड़ी में नबी ﷺ चट्टान की भाँति अडिग रहे और अबू बक्र, उमर, अली, तल्हा, साद बिन अबी वक़्क़ास और वीरांगना उम्मे-अमारा (रज़ि.) ने ढाल बनकर उनकी रक्षा की। घायल होने और दाँत टूटने के बावजूद नबी ﷺ रक्त पोंछते हुए दुआ करते रहे: 'ऐ अल्लाह! मेरी क़ौम को क्षमा कर दे क्योंकि वे अनजान हैं!' (सहीह बुख़ारी 3477)। सत्तर सहाबा—जिनमें हज़रत हमज़ा (रज़ि.) प्रमुख थे—शहीद हुए, किंतु अगले ही दिन नबी ﷺ घायल सहाबा के साथ हमरा-उल-असद तक निकलकर क़ुरैश को मक्का लौटने पर विवश कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadiths 4043–4080 (Battle of Uhud) & Hadith 3477 ('O Allah, forgive my people')",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4043"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "People Involved: Martyrs of Uhud, Loyal Defenders, and Heroic Women Companions",
+        "ur": "اہم شخصیات: سید الشہداء حضرت حمزہؓ، جانثار محافظ اور مجاہد خواتین",
+        "ar": "الشخصيات المحورية: سيد الشهداء حمزة، والفدائيون، والصحابيات المجاهدات",
+        "hi": "प्रमुख व्यक्तित्व: हज़रत हमज़ा (रज़ि.), निष्ठावान रक्षक और वीरांगना सहाबियात"
+      },
+      "paragraphs": {
+        "en": [
+          "Uhud revealed astonishing devotion across men and women alike. Hamzah ibn Abd al-Muttalib (RA), the Prophet's ﷺ beloved uncle and foster brother, fought heroically until struck from ambush by the javelin of Wahshi ibn Harb (acting on Hind bint Utbah's promise of freedom) and was honored as Sayyid ash-Shuhada' (Master of the Martyrs). Mus'ab ibn Umayr (RA), Islam's first ambassador to Madinah who had abandoned Makkan luxury for faith, died clutching the banner without even a cloak long enough to cover both his head and feet (Sahih al-Bukhari 4047).",
+          "Equally immortal were Talhah ibn Ubaydillah (RA), who took dozens of wounds shielding the Prophet ﷺ; Anas ibn an-Nadr (RA), who cried 'I smell the fragrance of Paradise beyond Uhud!' and fell with over eighty wounds; and courageous women Companions: Aishah bint Abi Bakr and Umm Sulaym (RA) who carried heavy waterskins to quench the wounded (Sahih al-Bukhari 2880), Fatimah (RA) who bandaged her father's face, and Nusaybah bint Ka'b (Umm Amarah RA) who fought sword in hand beside the Prophet ﷺ."
+        ],
+        "ur": [
+          "غزوہ احد میں مردوں اور خواتین صحابہ نے جانثاری کی بے مثال داستانیں رقم کیں۔ رسول اللہ ﷺ کے شفیق چچا حضرت حمزہؓ، جنہیں وحشی بن حرب کے نیزے نے شہید کیا، 'سید الشہداء' کے لقب سے سرفراز ہوئے۔ مدینہ کے پہلے سفیرِ اسلام حضرت مصعب بن عمیرؓ—جو مکہ کے سب سے خوشحال نوجوان تھے—اس حال میں شہید ہوئے کہ ان کے کفن کے لیے ایک پوری چادر تک میسر نہ تھی (صحیح بخاری 4047)۔",
+          "حضرت طلحہ بن عبیداللہؓ نے درجنوں زخم کھا کر حضور ﷺ کا دفاع کیا؛ حضرت انس بن نضرؓ نے جنت کی خوشبو محسوس کرتے ہوئے اسی سے زائد زخم کھا کر جامِ شہادت نوش کیا؛ اور خواتین میں سیدہ عائشہؓ و حضرت ام سلیمؓ زخمیوں کو پانی پلاتی رہیں (صحیح بخاری 2880)، سیدہ فاطمہؓ نے والدِ گرامی کے زخم دھوئے اور حضرت ام عمارہ (نسیبہ بنت کعبؓ) نے تلوار تھام کر رسول اللہ ﷺ کی حفاظت کی۔"
+        ],
+        "ar": [
+          "سجّل يوم أحد بطولات نادرة للرجال والنساء معاً: سيد الشهداء حمزة بن عبد المطلب، ومصعب بن عمير الذي لم يُوجد له كفن يغطي رأسه ورجليه معاً (صحيح البخاري 4047)، وطلحة بن عبيد الله الذي شُلّت يده دفاعاً عن النبي ﷺ، وأنس بن النضر، والصحابيات عائشة وأم سليم في سقي الجرحى (صحيح البخاري 2880)، وفاطمة الزهراء في تضميد جرح أبيها، ونسيبة بنت كعب (أم عمارة) التي قاتلت دونه ﷺ."
+        ],
+        "hi": [
+          "उहुद ने पुरुषों और महिलाओं दोनों की अद्वितीय निष्ठा को उजागर किया: हज़रत हमज़ा (रज़ि.) 'सैय्यद-उश-शुहदा' बने, मुसअब बिन उमैर (रज़ि.) के पास कफ़न के लिए पूरी चादर तक न थी (सहीह बुख़ारी 4047), तल्हा (रज़ि.) ने ढाल बनकर दर्जनों घाव झेले, तथा हज़रत आयशा व उम्मे-सुलैम (रज़ि.) ने घायलों को पानी पिलाया (सहीह बुख़ारी 2880) और उम्मे-अमारा (रज़ि.) ने तलवार से नबी ﷺ की रक्षा की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadith 2880 (Aishah & Umm Sulaym carrying water) & Hadith 4047 (Martyrdom of Mus'ab ibn Umayr)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4047"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Historical Context: Mount Uhud, Archers' Hill (Jabal ar-Rumat), and Hamra' al-Asad",
+        "ur": "مقامات اور جغرافیائی پس منظر: جبلِ احد، جبل الرماۃ اور حمراء الاسد",
+        "ar": "الأماكن والسياق الجغرافي: جبل أحد، وجبل الرماة، وحمراء الأسد",
+        "hi": "स्थान और भूगोल: उहुद पर्वत, तीरंदाज़ों की पहाड़ी और हमरा-उल-असद"
+      },
+      "paragraphs": {
+        "en": [
+          "Mount Uhud rises dramatically about five kilometers north of Masjid an-Nabawi, stretching nearly seven kilometers east to west as a reddish volcanic massif. The Prophet ﷺ later expressed deep affection for this landmark (Sahih al-Bukhari 4083): 'Uhud is a mountain that loves us and we love it.' Immediately south of the plain stood the low rocky hillock of Aynayn (forever known as Jabal ar-Rumat, Archers' Hill), guarding the vital valley gap through which cavalry could outflank the Muslim position.",
+          "Eight miles south of Madinah on the Makkah road lay Hamra' al-Asad, where the Prophet ﷺ camped for three days right after Uhud—lighting hundreds of campfires across the night horizon to project unbroken strength and deter Quraysh from turning back to strike Madinah."
+        ],
+        "ur": [
+          "جبلِ احد مسجدِ نبوی سے تقریباً پانچ کلومیٹر شمال میں واقع سرخی مائل عظیم پہاڑی سلسلہ ہے جس کے بارے میں رسول اللہ ﷺ نے محبت سے فرمایا (صحیح بخاری 4083): 'احد وہ پہاڑ ہے جو ہم سے محبت کرتا ہے اور ہم اس سے محبت کرتے ہیں۔' میدان کے جنوبی کنارے پر 'جبلِ عینین' (جبل الرماۃ) وہ اہم ٹیلہ تھا جو درے کی حفاظت کرتا تھا۔",
+          "مدینہ سے آٹھ میل جنوب میں مکہ کی سڑک پر 'حمراء الاسد' کا مقام ہے جہاں غزوہ احد کے اگلے ہی روز رسول اللہ ﷺ نے زخمی صحابہ کے ساتھ تین روز قیام فرما کر اور سینکڑوں الاؤ روشن کر کے قریش کے حوصلے پست کر دیے۔"
+        ],
+        "ar": [
+          "يقع جبل أحد على نحو خمسة كيلومترات شمال المسجد النبوي، وقد قال فيه النبي ﷺ (صحيح البخاري 4083): «أحد جبل يحبنا ونحبه». وإلى جنوب السهل يقف جبل عينين (جبل الرماة) المتحكم في الثغرة الخلفية. وعلى مسافة ثمانية أميال جنوب المدينة تقع حمراء الأسد حيث عسكر النبي ﷺ بعد الغزوة لإرهاب قريش ومنعها من الكرّة على المدينة."
+        ],
+        "hi": [
+          "उहुद पर्वत मस्जिद-ए-नबवी से लगभग 5 किमी उत्तर में स्थित है, जिसके विषय में नबी ﷺ ने फ़रमाया: 'उहुद वह पहाड़ है जो हमसे प्रेम करता है और हम उससे प्रेम करते हैं' (सहीह बुख़ारी 4083)। इसके पास ही तीरंदाज़ों की पहाड़ी (जबल अर-रुमात) और मदीना के दक्षिण में हमरा-उल-असद स्थित है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadith 4083 — 'Uhud is a mountain that loves us and we love it'",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4083"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah Ali 'Imran's Deep Moral and Spiritual Debriefing",
+        "ur": "قرآنی شواہد: سورہ آلِ عمران کا عمیق روحانی و اخلاقی تجزیہ",
+        "ar": "الشواهد القرآنية: التحليل التربوي العميق لغزوة أحد في سورة آل عمران",
+        "hi": "क़ुरआनी प्रमाण: सूरह आले-इमरान का गहन आध्यात्मिक और नैतिक विश्लेषण"
+      },
+      "paragraphs": {
+        "en": [
+          "Over fifty consecutive verses of Surah Ali 'Imran (3:121–175) present the most candid, compassionate, and psychologically restorative after-action review in religious literature. Without hiding a single human mistake, the Quran diagnoses the exact cause of the reversal (3:152): 'Until you lost courage and fell to disputing about the order and disobeyed after He had shown you that which you love.' Yet immediately afterward it lifts broken hearts with tenderness (3:139): 'So do not weaken and do not grieve, and you will be superior if you are [true] believers.'",
+          "It also anchors the Ummah's loyalty to Allah's eternal message rather than mortal attachment (3:144): 'Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels?'—the very verse Abu Bakr (RA) would later recite upon the Prophet's ﷺ passing. And in 3:159, Allah praises the Prophet's ﷺ extraordinary gentleness toward those who erred at Uhud, commanding him to pardon them, pray for their forgiveness, and continue consulting them."
+        ],
+        "ur": [
+          "سورہ آلِ عمران کی پچاس سے زائد مسلسل آیات (3:121 تا 175) غزوہ احد کا نہایت غیر جانبدارانہ، حکیمانہ اور دلجوئی سے بھرپور تجزیہ پیش کرتی ہیں۔ قرآن نے کسی انسانی غلطی پر پردہ ڈالے بغیر صاف نشاندہی فرمائی (3:152) کہ شکست کا سبب آپس کا اختلاف اور حکمِ نبوی کی خلاف ورزی تھی۔ مگر ساتھ ہی ٹوٹے ہوئے دلوں کو تسلی دی (3:139): 'کمزور نہ پڑو اور غم نہ کرو، تم ہی غالب رہو گے اگر تم سچے مومن ہو۔'",
+          "اسی طرح آیت 3:144 نے امت کی وابستگی کو ہمیشہ کے لیے اللہ کے ابدی دین سے جوڑ دیا کہ محمد ﷺ اللہ کے رسول ہیں، ان سے پہلے بھی رسول گزر چکے ہیں—اور آیت 3:159 میں اللہ تعالیٰ نے غلطی کرنے والے صحابہ کے ساتھ آپ ﷺ کی بے پناہ نرم خوئی کی تعریف فرمائی اور آئندہ بھی ان سے مشاورت جاری رکھنے کا حکم دیا۔"
+        ],
+        "ar": [
+          "قدمت أكثر من خمسين آية متتالية في سورة آل عمران (3:121–175) أعمق مراجعة تربوية في التاريخ: شخّصت سبب الانكسار بوضوح تام في التنازع ومخالفة الأمر (3:152)، ثم جبَرَت قلوب المؤمنين بقوله: «ولا تهنوا ولا تحزنوا وأنتم الأعلون إن كنتم مؤمنين» (3:139)، ورسّخت مبدأ الشورى والرحمة بالمعفوّ عنهم في قوله: «فبما رحمة من الله لنت لهم... فاعف عنهم واستغفر لهم وشاورهم في الأمر» (3:159)."
+        ],
+        "hi": [
+          "सूरह आले-इमरान की पचास से अधिक आयतें (3:121–175) उहुद की सबसे स्पष्ट और करुणामय समीक्षा प्रस्तुत करती हैं। क़ुरआन ने स्पष्ट बताया (3:152) कि चूक का कारण आदेश का उल्लंघन और आपसी मतभेद था, फिर विश्वासियों का मनोबल बढ़ाया (3:139): 'हिम्मत न हारो और शोक न करो, यदि तुम सच्चे ईमान वाले हो तो तुम ही विजयी रहोगे।' और आयत 3:159 में गलती करने वालों के प्रति नबी ﷺ की कोमलता की प्रशंसा करते हुए परामर्श (शूरा) जारी रखने का आदेश दिया।"
+        ]
+      },
+      "arabicQuote": "فَبِمَا رَحْمَةٍ مِّنَ اللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ الْقَلْبِ لَانفَضُّوا مِنْ حَوْلِكَ ۖ فَاعْفُ عَنْهُمْ وَاسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِي الْأَمْرِ",
+      "quoteTranslation": {
+        "en": "So by mercy from Allah, you were lenient with them. And if you had been rude and harsh in heart, they would have dispersed from about you. So pardon them and ask forgiveness for them and consult them in the matter. (Surah Ali 'Imran, 3:159)",
+        "ur": "پس اللہ کی بڑی رحمت ہے کہ آپ ان کے لیے نرم خو ہیں؛ اگر آپ تندخو اور سخت دل ہوتے تو یہ سب آپ کے گرد سے بکھر جاتے۔ پس انہیں معاف کر دیں، ان کے لیے بخشش مانگیں اور معاملات میں ان سے مشورہ کریں۔ (سورہ آلِ عمران: 159)",
+        "ar": "توجيه قرآني كريم عقب غزوة أحد يرسخ اللين والعفو واستمرار الشورى في القيادة النبوية. (سورة آل عمران: ١٥٩)",
+        "hi": "तो यह अल्लाह की दया है कि तुम उनके प्रति कोमल रहे; यदि तुम कठोर हृदय होते तो वे तुम्हारे पास से बिखर जाते। अतः उन्हें क्षमा करो, उनके लिए क्षमा माँगो और मामलों में उनसे परामर्श करो। (सूरह आले-इमरान, 3:159)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Ali 'Imran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Ali 'Imran (3:121–175) — Complete Quranic commentary on the Battle of Uhud",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/152"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence: Archers' Disobedience, Wounds of the Prophet ﷺ, and Burial of the Martyrs",
+        "ur": "مستند احادیث: درۂ احد، زخمِ نبوی ﷺ اور شہدائے احد کی تدفین",
+        "ar": "الأدلة الحديثية الصحيحة: مخالفة الرماة، وجراح النبي ﷺ، ودفن شهداء أحد",
+        "hi": "प्रामाणिक हदीस प्रमाण: तीरंदाज़ों की चूक, नबी ﷺ के घाव और शहीदों का दफ़्न"
+      },
+      "paragraphs": {
+        "en": [
+          "Sahih al-Bukhari preserves over forty eyewitness narrations of Uhud. Al-Bara' ibn Azib (RA) narrates the exact sequence of victory turning to setback when the archers left the ridge, and records Abu Sufyan shouting 'Hubal be exalted!' while the Prophet ﷺ directed Umar (RA) to answer firmly: 'Allah is Most High and Most Majestic! Our dead are in Paradise, and yours are in the Fire!' (Sahih al-Bukhari 4043). Sahl ibn Sa'd (RA) describes Fatimah (RA) washing the blood from the Prophet's ﷺ face while Ali (RA) poured water from his shield (Sahih al-Bukhari 4075).",
+          "Jabir ibn Abdillah (RA) reports that the Prophet ﷺ ordered the seventy martyrs of Uhud buried in their blood-stained battle garments without washing—two or three per grave due to exhaustion—placing first the one who knew more of the Quran, declaring: 'I am a witness for these on the Day of Resurrection' (Sahih al-Bukhari 1343)."
+        ],
+        "ur": [
+          "صحیح بخاری میں غزوہ احد کی چالیس سے زائد صحیح روایات موجود ہیں۔ حضرت براء بن عازبؓ (صحیح بخاری 4043) میں درہ خالی ہونے اور جنگ کے اختتام پر ابوسفیان کے نعروں کے جواب میں حضرت عمرؓ کے دوٹوک ایمان افروز جوابات ('اللہ سب سے بلند و برتر ہے، ہمارے مقتول جنت میں ہیں!') نقل ہیں۔ حضرت سہل بن سعدؓ (4075) نے سیدہ فاطمہؓ کے ہاتھوں حضور ﷺ کے چہرہ انور سے خون دھونے کا واقعہ بیان کیا ہے۔",
+          "حضرت جابر بن عبداللہؓ (صحیح بخاری 1343) روایت کرتے ہیں کہ رسول اللہ ﷺ نے شہدائے احد کو ان کے خون آلود کپڑوں میں بغیر غسل دیے دفن کرنے کا حکم دیا، ایک قبر میں دو یا تین شہداء رکھے گئے اور جسے قرآن زیادہ یاد تھا اسے آگے رکھا گیا، اور آپ ﷺ نے فرمایا: 'قیامت کے دن میں ان کا گواہ ہوں گا۔'"
+        ],
+        "ar": [
+          "نقل صحيح البخاري أكثر من أربعين حديثاً عن أحد: حديث البراء (4043) في مجريات المعركة وردّ عمر على أبي سفيان «الله أعلى وأجل، قتلانا في الجنة»، وحديث سهل بن سعد (4075) في تضميد فاطمة لجراح النبي ﷺ، وحديث جابر (1343) في دفن شهداء أحد بدمائهم وتقديم أكثرهم قرآناً وشهادة النبي ﷺ لهم يوم القيامة."
+        ],
+        "hi": [
+          "सहीह बुख़ारी (4043, 4075, 1343) में उहुद का संपूर्ण प्रत्यक्ष विवरण दर्ज है—तीरंदाज़ों की चूक, अबू सुफ़यान को हज़रत उमर का उत्तर ('अल्लाह सर्वोच्च है!'), हज़रत फ़ातिमा द्वारा नबी ﷺ के घाव साफ़ करना, और शहीदों को क़ुरआन के ज्ञान के आधार पर सम्मानपूर्वक दफ़्न किया जाना।"
+        ]
+      },
+      "arabicQuote": "اللَّهُ أَعْلَى وَأَجَلُّ، لَا سَوَاءَ، قَتْلَانَا فِي الْجَنَّةِ وَقَتْلَاكُمْ فِي النَّارِ",
+      "quoteTranslation": {
+        "en": "Allah is Most High and Most Majestic! We are not equal: our slain are in Paradise, and yours are in the Fire! (Sahih al-Bukhari 4043)",
+        "ur": "اللہ سب سے بلند اور بزرگ تر ہے! ہم برابر نہیں ہو سکتے: ہمارے شہید جنت میں ہیں اور تمہارے مقتول جہنم میں! (صحیح بخاری: 4043)",
+        "ar": "الجواب الإيماني الحازم الذي لقّنه النبي ﷺ لعمر بن الخطاب رداً على أبي سفيان يوم أحد. (صحيح البخاري: ٤٠٤٣)",
+        "hi": "अल्लाह सर्वोच्च और महानतम है! हम समान नहीं हैं: हमारे शहीद जन्नत में हैं और तुम्हारे मृतक जहन्नम में! (सहीह बुख़ारी 4043)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadith 1343 (Burial of the Martyrs of Uhud) & Hadith 4075 (Wounds of the Prophet ﷺ)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1343"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Detailed Scholarly Explanations: Ibn al-Qayyim's Wisdoms Behind the Test of Uhud",
+        "ur": "علمی و فکری تشریحات: امام ابن قیمؒ کی نظر میں غزوہ احد کی حکمتیں",
+        "ar": "الشروح العلمية: الحِكم الإلهية في ابتلاء أحد عند الإمام ابن القيم",
+        "hi": "विस्तृत विद्वत् व्याख्या: इब्न अल-क़य्यिम द्वारा उहुद की परीक्षा की गहरी हिकमतें"
+      },
+      "paragraphs": {
+        "en": [
+          "In Zad al-Ma'ad (Vol. 3), Imam Ibn al-Qayyim dedicates a celebrated section to the profound divine wisdoms behind the temporary setback at Uhud. First, it taught the Ummah in unforgettable, lived experience the grave cost of disobeying the Messenger ﷺ and allowing worldly greed (desire for spoils) to override collective discipline. Second, it exposed the hypocrites led by Abdullah ibn Ubayy so the sincere believers knew who could be trusted in crisis (Surah Ali 'Imran 3:166–167).",
+          "Third, if believers won effortlessly every single time, hypocrites would flood their ranks purely for worldly gain; the alternation of days (3:140) purifies sincerity, elevates martyrs to the highest spiritual ranks, and humbles hearts before Allah. Fourth, the Prophet's ﷺ refusal to abandon Shura even after the majority opinion led to heavy losses (3:159) proved that consultative governance is a permanent Islamic principle, not a fair-weather convenience."
+        ],
+        "ur": [
+          "امام ابن قیمؒ نے زاد المعاد (جلد 3) میں غزوہ احد کی حکمتوں پر نہایت عمدہ بحث فرمائی ہے۔ اول، امت کو عملی طور پر حکمِ رسول کی خلاف ورزی اور دنیوی مال کی خواہش کے سنگین نتائج سے آگاہ کرنا۔ دوم، عبداللہ بن ابی جیسے منافقین کے چہروں سے نقاب اتارنا تاکہ سچے مومن اور منافق الگ الگ پہچانے جا سکیں (آل عمران 3:166-167)۔",
+          "سوم، اگر مسلمانوں کو ہمیشہ آسان فتح ملتی تو دنیا پرست لوگ محض مفاد کے لیے اسلام میں گھس آتے؛ آزمائشیں اخلاص کو نکھارتی ہیں اور شہداء کو بلند درجات عطا کرتی ہیں۔ چہارم، اکثریتی مشورے کے نتیجے میں بھاری نقصان اٹھانے کے باوجود اللہ تعالیٰ نے 'وشاورھم فی الامر' فرما کر واضح کیا کہ مشاورت اسلام کا مستقل اور ناقابلِ تنسیخ اصول ہے۔"
+        ],
+        "ar": [
+          "أفرد ابن القيم في زاد المعاد (ج٣) فصلاً بديعاً في حِكم غزوة أحد: تعليم الأمة خطورة مخالفة أمر الرسول ﷺ والانشغال بالدنيا، وتمييز الخبيث من الطيب بفضح المنافقين، واتخاذ الشهداء، وتربية القلوب على أن العبرة بالصدق والثبات، وإقرار مبدأ الشورى رغم كلفة التجربة."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम (ज़ाद अल-मआद, खंड 3) उहुद की गहरी हिकमतें स्पष्ट करते हैं: आदेश-उल्लंघन और सांसारिक लालच के गंभीर परिणाम सिखाना, मुनाफ़िक़ों को उजागर करना, सच्चे ईमान को निखारना, और यह स्थापित करना कि क्षति के बावजूद परामर्श (शूरा) इस्लामी नेतृत्व का स्थायी सिद्धांत है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Vol. 3 — Classical treatise on the spiritual and strategic wisdoms of Uhud",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Historical Sources: Quranic Text, Kitab al-Maghazi, and Early Chronicles",
+        "ur": "متعلقہ تاریخی مآخذ: سورہ آلِ عمران، کتاب المغازی اور کلاسیکی تاریخ",
+        "ar": "المصادر التاريخية المعتمدة لغزوة أحد",
+        "hi": "संबंधित ऐतिहासिक स्रोत: सूरह आले-इमरान, किताब अल-मग़ाज़ी और प्राचीन ग्रंथ"
+      },
+      "paragraphs": {
+        "en": [
+          "Uhud is thoroughly documented in Surah Ali 'Imran (3:121–175), Sahih al-Bukhari (Book 64, Hadiths 4043–4085), and Sahih Muslim (Book 32, Hadiths 1788–1791). Classical historians—Ibn Hisham, Ibn Sa'd, and Ibn Kathir in Al-Bidaya wa al-Nihaya—preserve the complete roster of the seventy martyrs, the speeches of the Shura, and the immediate deterrence march to Hamra' al-Asad, all clearly synthesized in Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "غزوہ احد کا تفصیلی ریکارڈ درجہ اول میں سورہ آلِ عمران (3:121-175)، صحیح بخاری (4043-4085) اور صحیح مسلم (1788-1791) میں محفوظ ہے، جبکہ درجہ دوم و سوم میں سیرت ابن ہشام، البدایہ والنہایہ اور الرحیق المختوم میں ستر شہداء کے اسماء، شوریٰ کی تفصیلات اور حمراء الاسد کا پورا احوال درج ہے۔"
+        ],
+        "ar": [
+          "تُوثق غزوة أحد من المستوى الأول في سورة آل عمران وصحيحَي البخاري ومسلم، ومن المستوى الثاني في سيرة ابن هشام والبداية والنهاية لابن كثير بأسماء الشهداء السبعين وأحداث حمراء الأسد، مع خلاصة محققة في الرحيق المختوم."
+        ],
+        "hi": [
+          "उहुद का पूर्ण प्रमाण सूरह आले-इमरान (3:121–175), सहीह बुख़ारी (4043–4085) और सहीह मुस्लिम (1788–1791) में है, और 70 शहीदों की सूची व हमरा-उल-असद का विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया और अर-रहीक़ अल-मख़तूम में सुरक्षित है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Abdul-Malik ibn Hisham",
+          "referenceDetail": "Vol. 3 — Full chronicle of the Battle of Uhud, martyrs list, and Hamra' al-Asad",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts: Exact Date in Shawwal and Whether Uhud Was a Defeat",
+        "ur": "تاریخی روایات کا اختلاف: شوال کی تاریخ اور کیا احد مکمل شکست تھی؟",
+        "ar": "اختلاف الروايات التاريخية: تاريخ الغزوة وتوصيف نتيجتها العسكرية",
+        "hi": "ऐतिहासिक विवरणों में अंतर: शव्वाल की तिथि और युद्ध के परिणाम का आकलन"
+      },
+      "paragraphs": {
+        "en": [
+          "Historians note two main dates for Uhud in Shawwal 3 AH: the majority cite Saturday, 7 Shawwal (March 23, 625 CE), while some early chronologies mention Saturday, 15 Shawwal. Scholars also carefully examine whether Uhud should be labeled a military defeat: while the Muslims suffered painful tactical losses (70 martyrs vs. ~22–30 Makkan dead) due to the archers' breach, historians including Mubarakpuri and Shibli Nomani emphasize that Quraysh failed to achieve a single strategic war aim—they did not kill the Prophet ﷺ, did not capture Madinah, took no prisoners, and retreated hastily when the wounded Muslims marched out to Hamra' al-Asad the next morning."
+        ],
+        "ur": [
+          "مؤرخین نے شوال 3 ہجری میں غزوہ احد کی دو تاریخیں نقل کی ہیں: جمہور کے نزدیک ہفتہ 7 شوال (23 مارچ 625ء) اور بعض روایات میں ہفتہ 15 شوال۔ محققین اس نکتے کو بھی واضح کرتے ہیں کہ اگرچہ تیراندازوں کی لغزش سے مسلمانوں کو ستر شہداء کا بھاری جانی نقصان اٹھانا پڑا، لیکن عسکری اعتبار سے قریش اپنا کوئی اسٹریٹجک مقصد حاصل نہ کر سکے—وہ نہ مدینہ پر قبضہ کر سکے، نہ ایک بھی مسلمان قیدی بنا سکے، اور اگلے ہی روز حمراء الاسد کی پیش قدمی پر مکہ لوٹنے پر مجبور ہو گئے۔"
+        ],
+        "ar": [
+          "اختلفت الروايات في تحديد اليوم من شوال سنة ٣ هـ بين السابع والخامس عشر منه. ويؤكد المؤرخون المحققون أن أُحداً لم تكن هزيمة استراتيجية للمسلمين رغم الألم وفقدان سبعين شهيداً؛ إذ عجزت قريش عن دخول المدينة أو أسر مقاتل واحد وانسحبت مسرعة بعد خروج النبي ﷺ إلى حمراء الأسد."
+        ],
+        "hi": [
+          "इतिहासकार शव्वाल 3 हिजरी में 7 शव्वाल या 15 शव्वाल की तिथि का उल्लेख करते हैं। साथ ही विद्वान स्पष्ट करते हैं कि 70 शहीदों की पीड़ादायक क्षति के बावजूद क़ुरैश अपना कोई रणनीतिक लक्ष्य प्राप्त नहीं कर सकी—वे मदीना में प्रवेश नहीं कर सके और अगले ही दिन हमरा-उल-असद की खबर सुनकर मक्का लौट गए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Annals of 3 AH — Chronological review and outcome analysis of Uhud",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Impact: Psychological Resilience, Exposure of Hypocrisy, and Strategic Vigilance",
+        "ur": "نتائج اور اثرات: ایمانی استقامت، منافقین کی بے نقابی اور دفاعی بیداری",
+        "ar": "النتائج والآثار: صلابة الصف المسلم، وانكشاف النفاق، واليقظة الدفاعية",
+        "hi": "परिणाम और प्रभाव: आध्यात्मिक दृढ़ता, मुनाफ़िक़ों का पर्दाफ़ाश और रणनीतिक सतर्कता"
+      },
+      "paragraphs": {
+        "en": [
+          "Although the setback at Uhud initially emboldened hostile Bedouin tribes around Madinah—triggering painful tragedies like ar-Raji' and Bi'r Ma'unah in 4 AH—the deeper long-term effect strengthened the Muslim community immensely. The Companions learned permanent obedience and unity under pressure, internal hypocrisy was unmasked, and the rapid deterrence march to Hamra' al-Asad preserved Madinah's security and paved the way for withstanding the even larger Confederate siege at Khandaq two years later."
+        ],
+        "ur": [
+          "اگرچہ غزوہ احد کے فوری بعد بعض دشمن بدوی قبائل کی ہمت بڑھ گئی جس سے 4 ہجری میں رجیع اور بئرِ معونہ جیسے المناک سانحات پیش آئے، لیکن طویل مدتی اعتبار سے اس آزمائش نے امتِ مسلمہ کو فولادی مضبوطی عطا کی۔ صحابہ میں اطاعت و نظم کا شعور پختہ تر ہو گیا، اندرونی منافقین بے نقاب ہو گئے، اور دو سال بعد غزوہ خندق کے دس ہزار کے لشکر کا مقابلہ کرنے کی غیر معمولی استقامت پیدا ہوئی۔"
+        ],
+        "ar": [
+          "رغم أن بعض القبائل المعادية تجرّأت مؤقتاً بعد أحد فوقعت فاجعتا الرجيع وبئر معونة، إلا أن الأثر العميق للغزوة كان تمحيص الصف المسلم وترسيخ الانضباط والطاعة وكشف المنافقين، مما هيّأ المدينة لصمودها الأسطوري في غزوة الأحزاب بعد عامين."
+        ],
+        "hi": [
+          "यद्यपि उहुद के बाद कुछ विरोधी क़बीलों का साहस अस्थायी रूप से बढ़ा, किंतु दीर्घकाल में इस परीक्षा ने मुस्लिम समाज को भीतर से अत्यंत सुदृढ़ बना दिया—आंतरिक विश्वासघाती उजागर हुए, अनुशासन दृढ़ हुआ और दो वर्ष बाद ख़ंदक़ की महापरीक्षा का सामना करने की अडिग शक्ति विकसित हुई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Ali 'Imran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Ali 'Imran (3:172–174) — Praise of those who marched out to Hamra' al-Asad despite their wounds",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/172"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Lessons from the Event: Obedience Over Greed, Mercy Toward Those Who Slip, and Courage After Setbacks",
+        "ur": "اس باب کے اسباق: اطاعتِ قیادت، غلطی کرنے والوں پر شفقت اور ناکامی کے بعد فوری سنبھلنا",
+        "ar": "الدروس والعبر: الطاعة فوق المطامع، والرحمة بالمخطئين، والنهوض بعد العثرة",
+        "hi": "इस घटना से मिलने वाले सबक: लालच से ऊपर अनुशासन, गलती करने वालों पर करुणा और पुनः उठ खड़ा होना"
+      },
+      "paragraphs": {
+        "en": [
+          "Uhud offers four extraordinary life lessons: (1) Even a small breach of discipline—driven by prematurely celebrating or chasing short-term material gain—can unravel hard-won collective success; (2) Great leaders do not humiliate or discard followers who make honest mistakes—guided by Surah Ali 'Imran (3:159), the Prophet ﷺ pardoned the archers gently and kept consulting his Companions; (3) Never collapse in despair after a painful setback: marching out to Hamra' al-Asad the very next day shows how decisive resilience turns loss into renewed strength; and (4) Even while bleeding from enemy blows, the Prophet ﷺ prayed for his opponents' guidance rather than cursing them."
+        ],
+        "ur": [
+          "غزوہ احد چار عظیم اسباق دیتا ہے: (1) جلد بازی یا عارضی دنیوی فائدے کی خاطر نظم و ضبط کی معمولی خلاف ورزی پوری جماعت کی محنت ضائع کر سکتی ہے؛ (2) عظیم قائدین غلطی کرنے والے ساتھیوں کو ذلیل کرنے کے بجائے سورہ آلِ عمران (3:159) کے مطابق معاف کر کے ان کی اصلاح اور حوصلہ افزائی کرتے ہیں؛ (3) کسی عارضی نقصان پر مایوس ہونے کے بجائے حمراء الاسد کی طرح فوراً سنبھل کر کھڑے ہونا اصل کامیابی ہے؛ اور (4) زخمی ہونے کے باوجود دشمنوں کے لیے ہدایت و مغفرت کی دعا کرنا ہی نبوی رحمت کا معیار ہے۔"
+        ],
+        "ar": [
+          "تُعلمنا أحد أن مخالفة الانضباط بدافع الطمع العاجل قد تُضيع النصر، وأن القائد الرحيم يعفو عن المخطئ ويستمر في الشورى دون قسوة، وأن النهوض السريع بعد العثرة كما في حمراء الأسد هو مفتاح استعادة المبادرة."
+        ],
+        "hi": [
+          "उहुद चार महान सबक देता है: (1) क्षणिक लाभ के लिए अनुशासन तोड़ना सामूहिक सफलता को जोखिम में डाल सकता है; (2) सच्चे नेता गलती करने वालों को अपमानित नहीं करते बल्कि क्षमा कर परामर्श जारी रखते हैं (3:159); (3) असफलता के बाद तुरंत पुनः खड़ा होना ही वास्तविक साहस है; और (4) घायल होने पर भी विरोधियों के मार्गदर्शन की दुआ करना सर्वोच्च चरित्र है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Hadith 3477 — The Prophet ﷺ wiping blood from his face while praying for his people's forgiveness",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3477"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life: Staying at One's Post, Resilient Leadership, and Compassionate Correction",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں تطبیق: فرض شناسی، ہمت و استقامت اور نرم خو اصلاح",
+        "ar": "التطبيق المعاصر: الثبات على الثغور، والقيادة المرنة، والإصلاح بالرفق",
+        "hi": "आधुनिक जीवन में अनुप्रयोग: कर्तव्य-निष्ठा, लचीला नेतृत्व और सहानुभूतिपूर्ण सुधार"
+      },
+      "paragraphs": {
+        "en": [
+          "In modern family life, workplaces, and community initiatives, 'staying on the Archers' Hill' means faithfully fulfilling one's assigned responsibility—even quiet, unglamorous behind-the-scenes duties—without abandoning integrity for quick personal gain. When teams, students, or family members stumble and cause setbacks, leaders and parents should emulate Surah Ali 'Imran (3:159): diagnose the mistake honestly without harsh shaming, forgive sincerely, rebuild morale, and rise the very next morning with fresh determination."
+        ],
+        "ur": [
+          "آج کی پیشہ ورانہ، خاندانی اور سماجی زندگی میں 'جبل الرماۃ پر ڈٹے رہنے' کا مطلب یہ ہے کہ ہر شخص اپنے ذمے لگائی گئی امانت و ذمہ داری—چاہے وہ پسِ پردہ خاموش خدمت ہی کیوں نہ ہو—کو ذاتی مفاد یا جلد بازی کی نذر کیے بغیر مکمل دیانت سے نبھائے۔ اور جب کسی ٹیم، ادارے یا خاندان کے فرد سے لغزش ہو جائے تو والدین اور ذمہ داران سختی و طعنہ زنی کے بجائے آلِ عمران (3:159) کی روشنی میں نرم خوئی سے اصلاح کریں اور اگلے ہی دن نئے عزم سے آگے بڑھیں۔"
+        ],
+        "ar": [
+          "يعني الثبات على «جبل الرماة» في حياتنا المعاصرة أن يلتزم كل فرد بمسؤوليته المهنية والأسرية والمجتمعية بأمانة دون التفريط فيها لأجل مكسب عاجل، وأن يعالج الآباء والمديرون الأخطاء برفق وعفو وشورى مع النهوض السريع بعد كل إخفاق."
+        ],
+        "hi": [
+          "आधुनिक परिवार, कार्यस्थल और समाज में 'तीरंदाज़ों की पहाड़ी पर डटे रहने' का अर्थ है अपने सौंपे गए कर्तव्य को बिना किसी लालच या लापरवाही के पूरी निष्ठा से निभाना, और किसी की भूल होने पर कठोरता के बजाय करुणा से सुधार करते हुए नई ऊर्जा के साथ आगे बढ़ना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Ali 'Imran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Ali 'Imran (3:139, 159) — Resilience after hardship and gentle consultative leadership",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/139"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المصادر والمراجع للاستزادة",
+        "hi": "संदर्भ ग्रंथ और आगे का अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "For Tier-1 sources on Uhud, read Surah Ali 'Imran (3:121–175), Sahih al-Bukhari (1343, 2880, 3039, 3477, 4043–4085), and Sahih Muslim (1788–1791). For deep historical chronology and derived scholarly wisdoms, consult Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad (Vol. 3), and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "بنیادی قرآنی و حدیثی شواہد کے لیے سورہ آلِ عمران (3:121-175)، صحیح بخاری (1343، 2880، 3039، 3477، 4043-4085) اور صحیح مسلم (1788-1791) کا مطالعہ کریں، اور تفصیلی تاریخی و علمی تجزیے کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد (جلد 3) اور الرحیق المختوم دیکھیں۔"
+        ],
+        "ar": [
+          "للاستزادة الموثقة يُرجع إلى سورة آل عمران (3:121–175) وصحيح البخاري (4043–4085) وصحيح مسلم (1788–1791)، مع سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "मूल प्रमाणों के लिए सूरह आले-इमरान (3:121–175), सहीह बुख़ारी (1343, 3039, 3477, 4043–4085) और सहीह मुस्लिम (1788–1791) पढ़ें, तथा विस्तृत अध्ययन हेतु सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari — Kitab al-Maghazi",
+          "author": "Imam al-Bukhari",
+          "referenceDetail": "Book 64 — Verified chapters on the Battle of Uhud",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari/64"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (Urdu)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Publisher edition — Complete Analysis of the Battle of Uhud & Hamra' al-Asad",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Abdul-Malik ibn Hisham",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Islam Museum Source Catalogue Record",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "NYU Arabic Collections Online — Digital Library Record",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    }
+  ]
+}

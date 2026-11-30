@@ -1,0 +1,1205 @@
+{
+  "itemId": "contract_murabaha",
+  "category": "contract",
+  "title": {
+    "en": "1. Murabaha (Cost-Plus Sale)",
+    "ur": "1. مرابحہ (لاگت پر متعین نفع کی بیع)",
+    "ar": "١. المرابحة (بيع الأمانة برأس المال وربح معلوم)",
+    "hi": "1. मुराबहा (लागत-प्लस विक्रय अनुबंध)"
+  },
+  "subtitle": {
+    "en": "Islamic Commercial Contract Monograph — 20 Complete Academic Pages",
+    "ur": "اسلامی تجارتی عقود — بیس مکمل علمی و تحقیقی صفحات",
+    "ar": "دراسة جامعية شاملة لعقد المرابحة — عشرون صفحة كاملة",
+    "hi": "इस्लामी वाणिज्यिक अनुबंध ग्रंथ — बीस पूर्ण शैक्षणिक पृष्ठ"
+  },
+  "totalPages": 20,
+  "completionStatus": "COMPLETE_VERIFIED",
+  "referenceVerificationStatus": "VERIFIED",
+  "pages": [
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 1,
+      "title": {
+        "en": "Page 1: Exact Linguistic, Juristic, and Modern Financial Definition of Murabaha",
+        "ur": "صفحہ 1: مرابحہ کی لغوی، فقہی اور جدید مالیاتی تعریف",
+        "ar": "الصفحة ١: التعريف اللغوي والفقهي والمصرفي الدقيق لعقد المرابحة",
+        "hi": "पृष्ठ 1: मुराबहा की भाषाई, फ़िक़ही और आधुनिक वित्तीय परिभाषा"
+      },
+      "contentEn": "Linguistically, the Arabic term Murabaha derives from the root r-b-h (ribh), meaning growth, gain, or commercial profit. In classical Islamic jurisprudence, Murabaha belongs to the family of trust-based sales (buyu' al-amanah), alongside Tawliyah (resale at exact acquisition cost) and Wadi'ah (resale below acquisition cost). Specifically, Murabaha is a contract of sale in which the seller explicitly discloses the exact original acquisition cost (ra's al-mal) of a lawful, owned commodity and sells it to the buyer for that disclosed cost plus an agreed, known profit margin (either a lump sum such as $500 or a fixed percentage of cost such as 8%).\n\nMufti Muhammad Taqi Usmani emphasizes at the outset of Chapter 4 of An Introduction to Islamic Finance that Murabaha is fundamentally a sale contract (bay'), NOT a loan or an interest-bearing credit instrument. In ordinary bargaining sales (Musawamah), the seller is under no legal obligation to reveal what they paid the wholesaler; buyer and seller simply negotiate a final price. In Murabaha, by contrast, honest cost disclosure is an indispensable condition of validity because the buyer relies entirely on the seller's fiduciary truthfulness (amanah).\n\nIn contemporary Islamic banking and trade finance, classical spot Murabaha has been structured as Murabaha to the Purchase Orderer (Murabaha lil-Amir bi-sh-Shira, or MPO), normally combined with deferred payment (Bay' Mu'ajjal). Here, a client requests an institution to buy a specified asset, promises to buy it once the institution acquires real ownership and possession, and settles the cost-plus price in agreed installments—without converting the transaction into a cash loan.",
+      "contentUr": "لغوی اعتبار سے عربی لفظ ’مرابحہ‘ مادۂ ربح سے مشتق ہے جس کے معنی نفع اور تجارتی اضافے کے ہیں۔ کلاسیکی اسلامی فقہ میں مرابحہ کا شمار ’بیوعِ امانت‘ (اعتماد پر مبنی خرید و فروخت) میں ہوتا ہے، جن میں تولیہ (بعینہ اصل لاگت پر فروخت) اور وضیعہ (اصل لاگت سے کم قیمت پر فروخت) بھی شامل ہیں۔ فقہی اصطلاح میں مرابحہ وہ عقدِ بیع ہے جس میں فروخت کنندہ خریدار کے سامنے اپنی مملوکہ حلال شے کی بالکل درست اصل لاگت (رأس المال) واضح طور پر بیان کرتا ہے اور اس لاگت پر باہمی رضامندی سے طے شدہ متعین نفع (مثلاً مقررہ رقم یا لاگت کا مقررہ فیصد) شامل کر کے فروخت کرتا ہے۔\n\nمفتی محمد تقی عثمانی اپنی کتاب کے باب 4 (مرابحہ) کے آغاز میں زور دے کر واضح کرتے ہیں کہ مرابحہ بنیادی طور پر ایک حقیقی خرید و فروخت کا معاملہ (بیع) ہے، کوئی قرض یا سودی فنانسنگ نہیں۔ عام بھاؤ تاؤ کی بیع یعنی ’مساومہ‘ میں بائع پر لازم نہیں کہ وہ اپنی خریداری قیمت ظاہر کرے؛ فریقین محض حتمی قیمت پر راضی ہو جاتے ہیں۔ اس کے برعکس مرابحہ میں اصل لاگت کی سچی وضاحت بنیادی شرط ہے کیونکہ خریدار بائع کی امانت داری پر اعتماد کرتا ہے۔\n\nجدید اسلامی بینکاری میں یہی عقد عموماً ’مرابحہ للآمر بالشراء‘ (آرڈر دینے والے کے لیے مرابحہ) اور ادھار ادائیگی (بیع مؤجل) کے ساتھ نافذ ہوتا ہے، جس میں ادارہ پہلے حقیقی ملکیت اور قبضہ حاصل کرتا ہے اور پھر متعین نفع کے ساتھ قسطوں پر فروخت کرتا ہے۔",
+      "contentAr": "تُشتق كلمة «المرابحة» لغةً من الربح وهو النماء والزيادة في التجارة. وفي الفقه الإسلامي الكلاسيكي تندرج المرابحة ضمن «بيوع الأمانة» إلى جانب التولية (البيع برأس المال دون ربح) والوضيعة (البيع بأقل من رأس المال). ويعرّفها الفقهاء بأنها عقد بيع يُفصح فيه البائع للمشتري عن التكلفة الحقيقية التي اشترى بها السلعة المملوكة (رأس المال)، ثم يبيعها له بتلك التكلفة مضافاً إليها ربح معلوم متفق عليه سواء كان مبلغاً مقطوعاً أو نسبة محددة من التكلفة.\n\nويشدد المفتي محمد تقي العثماني في مستهل الفصل الرابع من كتابه على أن المرابحة في أصلها عقد بيع حقيقي وليست قرضاً ولا أداة تمويل بفائدة. ففي بيع المساومة المعتاد لا يُلزم البائع ببيان ثمن الشراء الأول، بينما في المرابحة يشكّل الصدق التام في بيان التكلفة ركناً أخلاقياً وقانونياً يقوم عليه رضا المشتري.\n\nوفي المصرفية الإسلامية المعاصرة تطورت الصيغة إلى «المرابحة للآمر بالشراء» المقترنة غالباً بالبيع المؤجل؛ حيث يطلب العميل من المؤسسة شراء أصل محدد، فتتملكه المؤسسة وتقبضه حقيقةً أو حكماً وتتحمل مخاطره، ثم تبيعه للعميل بالتكلفة وربح معلوم مقسّط دون تحويل المعاملة إلى إقراض نقدي.",
+      "contentHi": "भाषाई रूप से अरबी शब्द 'मुराबहा' मूल शब्द 'रिबह' से बना है, जिसका अर्थ व्यावसायिक लाभ या वृद्धि है। प्राचीन इस्लामी न्यायशास्त्र में मुराबहा को 'बुयू अल-अमानह' (विश्वास-आधारित विक्रय) के अंतर्गत रखा गया है, जिसमें तौलिया (मूल लागत पर बिक्री) और वज़ीआ (मूल लागत से कम पर बिक्री) भी आते हैं। फ़िक़ही परिभाषा के अनुसार मुराबहा वह विक्रय अनुबंध है जिसमें विक्रेता अपनी स्वामित्व वाली वैध वस्तु की सटीक मूल लागत (रास अल-माल) स्पष्ट रूप से बताता है और आपसी सहमति से तय निश्चित लाभ जोड़कर उसे खरीदार को बेचता है।\n\nमुफ़्ती मुहम्मद तक़ी उस्मानी अपनी पुस्तक के अध्याय 4 में स्पष्ट बल देते हैं कि मुराबहा मूलतः एक वास्तविक विक्रय अनुबंध (बय) है, न कि कोई ऋण या ब्याज-आधारित वित्तीय साधन। सामान्य मोलभाव बिक्री (मुसावमा) में विक्रेता को अपनी खरीद लागत बताना अनिवार्य नहीं होता, जबकि मुराबहा में लागत का सत्य प्रकटीकरण अनिवार्य शर्त है क्योंकि खरीदार विक्रेता की अमानतदारी पर निर्भर रहता है।\n\nआधुनिक इस्लामी बैंकिंग में इसे सामान्यतः 'मुराबहा लिल-आमिर बिश-शिरा' (क्रय आदेशदाता के लिए मुराबहा) और स्थगित भुगतान के साथ लागू किया जाता है, जिसमें संस्थान पहले वास्तविक स्वामित्व और क़ब्ज़ा प्राप्त करता है तथा फिर लागत-प्लस मूल्य पर किस्तों में बेचता है।"
+      ,
+      "keyConcepts": {
+        "en": ["Murabaha is a trust-based sale (Bay' al-Amanah), not a loan", "Mandatory truthful disclosure of original cost (Ra's al-Mal)", "Distinguished sharply from ordinary bargaining sale (Musawamah)", "Modern MPO combines acquisition, possession, and deferred sale"],
+        "ur": ["مرابحہ امانت پر مبنی بیع ہے، قرض نہیں", "اصل لاگت (رأس المال) کی سچی وضاحت بنیادی شرط ہے", "مرابحہ اور عام مساومہ بیع میں واضح فقہی فرق ہے", "جدید مرابحہ میں حقیقی ملکیت، قبضہ اور ادھار بیع شامل ہیں"],
+        "ar": ["المرابحة بيع أمانة وليست قرضاً نقدياً", "الإفصاح الصادق عن رأس المال شرط جوهري لصحتها", "تختلف عن المساومة التي لا يشترط فيها بيان التكلفة", "المرابحة للآمر بالشراء تجمع التملك والقبض والبيع المؤجل"],
+        "hi": ["मुराबहा विश्वास-आधारित बिक्री है, ऋण नहीं", "मूल लागत का सच्चा प्रकटीकरण अनिवार्य शर्त है", "सामान्य मुसावमा बिक्री से इसका स्पष्ट अंतर है", "आधुनिक एमपीओ में वास्तविक स्वामित्व, क़ब्ज़ा और स्थगित बिक्री शामिल है"]
+      },
+      "practicalExample": {
+        "en": "A specialty coffee roaster in Oman buys a commercial roasting machine for OMR 10,000 through an Islamic bank's Murabaha facility: the bank purchases the machine from the Italian manufacturer, takes delivery risk, discloses the OMR 10,000 invoice plus OMR 600 customs freight, and sells it to the roaster at OMR 11,450 payable over 24 months.",
+        "ur": "عمان میں ایک کافی روسٹنگ کاروبار اسلامی بینک کے مرابحہ کے ذریعے مشین حاصل کرتا ہے: بینک پہلے اطالوی کمپنی سے مشین خرید کر ملکیت و ترسیل کا خطرہ اٹھاتا ہے، اصل لاگت اور کسٹمز اخراجات واضح کرتا ہے اور متعین نفع کے ساتھ 24 ماہ کی اقساط پر فروخت کرتا ہے۔",
+        "ar": "في سلطنة عُمان، تقتني محمصة قهوة آلة تحميص عبر مرابحة مصرف إسلامي؛ حيث يشتري المصرف الآلة من المصنّع الإيطالي ويتحمل مخاطر تملكها ويفصح عن الفاتورة وتكلفة الشحن والجمارك ثم يبيعها للمحمصة بربح معلوم مقسّط على ٢٤ شهراً.",
+        "hi": "ओमान में एक कॉफ़ी रोस्टर इस्लामी बैंक की मुराबहा सुविधा से मशीन खरीदता है: बैंक पहले इटली के निर्माता से मशीन खरीदकर स्वामित्व जोखिम उठाता है, मूल बिल व शिपिंग लागत बताता है और निश्चित लाभ जोड़कर 24 किस्तों में बेचता है।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 8: Murabahah",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI Shariah Board",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": ["bukhari_2079"],
+      "academicSources": [
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        },
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 8: Murabaha and Musawamah",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "contract_musawamah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 2,
+      "title": {
+        "en": "Page 2: Historical Evolution from Classical Caravan Trade to Modern Banking",
+        "ur": "صفحہ 2: کلاسیکی قافلہ تجارت سے جدید اسلامی بینکاری تک مرابحہ کا تاریخی ارتقاء",
+        "ar": "الصفحة ٢: التطور التاريخي للمرابحة من التجارة الكلاسيكية إلى المصرفية الحديثة",
+        "hi": "पृष्ठ 2: प्राचीन काफ़िला व्यापार से आधुनिक बैंकिंग तक मुराबहा का ऐतिहासिक विकास"
+      },
+      "contentEn": "Classical Murabaha was not invented as a banking instrument; it emerged organically in early Muslim markets of Madinah, Basra, Kufa, Damascus, and Cairo to serve buyers who lacked deep market price expertise. A traveler or household buyer who trusted a seasoned merchant's procurement skill would ask to buy textiles or spices at the merchant's invoice cost plus a transparent, fair commission-like markup. All four classical schools of jurisprudence documented extensive rules for this contract as early as the second Islamic century, notably in Imam Malik's Al-Muwatta and Imam al-Shafi'i's Al-Umm—where Imam al-Shafi'i even analyzed the exact scenario of a buyer asking a merchant to purchase an item and promising to buy it from him thereafter.\n\nWhen modern Islamic commercial banks were established during the 1970s across Dubai, Kuwait, Saudi Arabia, Bahrain, Egypt, and later Malaysia and Pakistan, bankers encountered an immediate operational challenge: while Musharakah and Mudarabah represented the theoretical ideal of profit-and-loss sharing, many businesses needed predictable short-term working capital to purchase machinery, vehicles, and raw materials without surrendering permanent equity or bearing high auditing friction. In 1976, Dr. Sami Hamoud formally revived Imam al-Shafi'i's purchase-orderer structure, paving the way for the First Islamic Banking Conference in Dubai (1979) and Kuwait (1983) to refine Murabaha to the Purchase Orderer.\n\nAs Ibrahim Warde and Hans Visser both record, Murabaha rapidly became the largest single financing product on global Islamic bank balance sheets—frequently representing 50% to 75% of asset portfolios. Yet scholars such as Mufti Taqi Usmani consistently remind practitioners that Murabaha was designed as a transitional trade-facilitation bridge rather than a permanent substitute for genuine equity risk-sharing.",
+      "contentUr": "کلاسیکی مرابحہ کسی بینکاری پروڈکٹ کے طور پر ایجاد نہیں ہوا تھا، بلکہ یہ مدینہ منورہ، بصرہ، کوفہ، دمشق اور قاہرہ کے ابتدائی بازاروں میں ان خریداروں کی سہولت کے لیے فطری طور پر رائج ہوا جو بازار کے نرخوں سے پوری طرح واقف نہیں ہوتے تھے۔ کوئی مسافر یا عام صارف کسی تجربہ کار اور امانت دار تاجر سے کہتا کہ وہ کپڑا یا مسالے اپنی خرید قیمت پر ایک واضح منصفانہ نفع رکھ کر اسے بیچ دے۔ دوسری صدی ہجری ہی میں امام مالکؒ کی مؤطا اور امام شافعیؒ کی کتاب الام میں اس کے مفصل احکام مدون ہو چکے تھے—حتیٰ کہ امام شافعیؒ نے اس صورت پر بھی بحث کی جہاں ایک شخص تاجر سے کسی شے کی خریداری کی درخواست کرتا ہے۔\n\n1970 کی دہائی میں جب دبئی، کویت، سعودی عرب، بحرین، مصر اور بعد ازاں ملائیشیا و پاکستان میں جدید اسلامی بینک قائم ہوئے تو ایک عملی چیلنج سامنے آیا: اگرچہ مشارکہ اور مضاربہ نظریاتی طور پر مثالی ہیں، لیکن بہت سے کاروباروں کو مشینری، گاڑیوں اور خام مال کے لیے قلیل مدتی تجارتی فنانسنگ درکار تھی۔ 1976 میں ڈاکٹر سامی حمود نے امام شافعیؒ کی بیان کردہ صورت کو جدید ادارہ جاتی سانچے میں پیش کیا اور 1979 میں دبئی و 1983 میں کویت کی اسلامی بینکاری کانفرنسوں نے ’مرابحہ للآمر بالشراء‘ کے ضوابط مرتب کیے۔\n\nابراہیم وردے اور ہانس ویزر دونوں بیان کرتے ہیں کہ مرابحہ جلد ہی عالمی اسلامی بینکاری کا سب سے بڑا فنانسنگ ذریعہ بن گیا، تاہم مفتی تقی عثمانی مستقل توجہ دلاتے ہیں کہ اسے حقیقی شراکتی معیشت کا مستقل متبادل نہیں بنانا چاہیے۔",
+      "contentAr": "لم تنشأ المرابحة الكلاسيكية أداةً مصرفية، بل ظهرت بصورة طبيعية في أسواق المدينة المنورة والبصرة والكوفة ودمشق والقاهرة لخدمة المشترين الذين يفتقرون للخبرة بأسعار السوق؛ فيثق المشتري بأمانة التاجر ويشتري منه بتكلفته مع ربح معلوم. وقد وثّقت المذاهب الأربعة أحكامها منذ القرن الثاني الهجري في موطأ الإمام مالك وكتاب الأم للإمام الشافعي الذي ناقش بوضوح صورة طلب شخص من تاجر شراء سلعة ليشتريها منه لاحقاً بربح معلوم.\n\nوعند تأسيس المصارف الإسلامية الحديثة في سبعينيات القرن العشرين في دبي والكويت والسعودية والبحرين ومصر ثم ماليزيا وباكستان، واجهت المؤسسات حاجةً عمليةً لتمويل شراء الآلات والمواد الخام دون اللجوء دائماً إلى شراكات دائمة عالية التكاليف الرقابية. وفي عام ١٩٧٦ أعاد الدكتور سامي حمود بلورة صيغة «المرابحة للآمر بالشراء»، ثم ضبطها مؤتمرا المصرف الإسلامي في دبي (١٩٧٩) والكويت (١٩٨٣).\n\nويوثق إبراهيم وردة وهانس فيسر كيف أصبحت المرابحة أكبر منتج في محافظ المصارف الإسلامية عالمياً، مع تأكيد الفقهاء المعاصرين ومنهم المفتي تقي العثماني على ضرورة عدم الاقتصار عليها والعمل على توسيع صيغ المشاركة الحقيقية.",
+      "contentHi": "प्राचीन मुराबहा किसी बैंकिंग उत्पाद के रूप में नहीं बना था; यह मदीना, बसरा, कूफ़ा, दमिश्क और काहिरा के प्रारंभिक बाज़ारों में उन खरीदारों की सहायता के लिए स्वाभाविक रूप से विकसित हुआ जिन्हें बाज़ार भाव की गहरी समझ नहीं होती थी। एक यात्री या आम ग्राहक किसी ईमानदार व्यापारी से कहता था कि वह अपनी खरीद लागत पर स्पष्ट उचित लाभ जोड़कर उसे वस्तु बेच दे। दूसरी हिजरी सदी में ही इमाम मालिक की अल-मुवत्ता और इमाम शाफ़ई की अल-उम्म में इसके विस्तृत नियम दर्ज हो चुके थे—यहाँ तक कि इमाम शाफ़ई ने उस स्थिति का भी विश्लेषण किया जहाँ एक व्यक्ति व्यापारी से वस्तु खरीदकर बाद में बेचने का अनुरोध करता है।\n\n1970 के दशक में दुबई, कुवैत, सऊदी अरब, बहरीन, मिस्र और बाद में मलेशिया व पाकिस्तान में आधुनिक इस्लामी बैंक खुलने पर व्यावहारिक चुनौती उभरी: यद्यपि मुशारका और मुदारबा आदर्श हैं, अनेक व्यवसायों को मशीनरी और कच्चे माल के लिए अल्पकालिक व्यापार वित्त चाहिए था। 1976 में डॉ. सामी हमूद ने इमाम शाफ़ई के ढांचे को आधुनिक बैंकिंग रूप दिया, जिसे 1979 दुबई और 1983 कुवैत सम्मेलनों ने परिष्कृत किया।\n\nइब्राहीम वर्दे और हंस विसर दर्ज करते हैं कि मुराबहा शीघ्र ही वैश्विक इस्लामी बैंकिंग का सबसे बड़ा उत्पाद बन गया, फिर भी मुफ़्ती तक़ी उस्मानी याद दिलाते हैं कि इसे वास्तविक इक्विटी साझेदारी का स्थायी विकल्प नहीं समझना चाहिए।"
+      ,
+      "keyConcepts": {
+        "en": ["Originated in classical markets to protect inexperienced buyers", "Imam al-Shafi'i discussed purchase-orderer sales in Al-Umm", "1970s–1980s Islamic banking conferences codified modern MPO", "Designed as trade facilitation, not a substitute for equity sharing"],
+        "ur": ["کلاسیکی بازاروں میں ناواقف خریداروں کے تحفظ کے لیے رائج ہوئی", "امام شافعیؒ نے کتاب الام میں آمر بالشراء کی صورت بیان کی", "1979 اور 1983 کی کانفرنسوں میں جدید بینکاری مرابحہ کے ضوابط طے ہوئے", "مرابحہ تجارتی سہولت ہے، شراکتی نظام کا مکمل متبادل نہیں"],
+        "ar": ["نشأت تاريخياً لحماية المشتري غير الخبير بالأسعار", "ناقش الإمام الشافعي أصل المرابحة للآمر بالشراء في كتاب الأم", "مؤتمرا دبي ١٩٧٩ والكويت ١٩٨٣ قنّنا الصيغة المصرفية الحديثة", "تظل أداة تمويل تجاري لا تغني عن صيغ المشاركة"],
+        "hi": ["प्राचीन बाज़ारों में अनजान खरीदारों की सुरक्षा हेतु विकसित हुई", "इमाम शाफ़ई ने अल-उम्म में क्रय-आदेश बिक्री का विश्लेषण किया", "1979 दुबई और 1983 कुवैत सम्मेलनों ने आधुनिक एमपीओ को संहिताबद्ध किया", "यह व्यापार वित्त का माध्यम है, इक्विटी साझेदारी का पूर्ण विकल्प नहीं"]
+      },
+      "practicalExample": {
+        "en": "An Islamic bank in Kuwait or Malaysia uses Murabaha specifically for verifiable physical supply-chain procurement (steel coils, medical scanners, agricultural tractors) while steering long-term expansion capital toward Diminishing Musharakah.",
+        "ur": "کویت یا ملائیشیا کا ایک اسلامی بینک مرابحہ کو صرف قابلِ تصدیق حقیقی تجارتی سامان (مثلاً اسٹیل، طبی آلات، ٹریکٹر) کی خریداری کے لیے استعمال کرتا ہے، جبکہ طویل مدتی کاروباری توسیع کے لیے شرکتِ متناقصہ اختیار کرتا ہے۔",
+        "ar": "يستخدم مصرف إسلامي في الكويت أو ماليزيا المرابحة خصيصاً لتمويل مشتريات سلاسل التوريد الملموسة كالأجهزة الطبية والمعدات الصناعية، بينما يوجه التوسع الرأسمالي طويل الأجل إلى المشاركة المتناقصة.",
+        "hi": "कुवैत या मलेशिया का एक इस्लामी बैंक मुराबहा का उपयोग केवल सत्यापित भौतिक माल (स्टील, मेडिकल स्कैनर, ट्रैक्टर) की खरीद में करता है, जबकि दीर्घकालिक विस्तार के लिए डिमिनिशिंग मुशारका अपनाता है।"
+      },
+      "references": [
+        {
+          "title": "Ibrahim Warde — Evolution of Modern Islamic Finance",
+          "category": "contemporary_resolution",
+          "attribution": "Edinburgh University Press",
+          "url": "https://www.jstor.org/stable/10.3366/j.ctv2f4vm3z"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_warde_2",
+          "title": "Islamic Finance in the Global Economy (2nd ed.)",
+          "author": "Ibrahim Warde",
+          "publisherOrInstitution": "Edinburgh University Press (2010)",
+          "chapterOrStandard": "Chapter 4: Evolution of Modern Islamic Finance & Chapter 7: Financial Products",
+          "url": "https://www.jstor.org/stable/10.3366/j.ctv2f4vm3z"
+        },
+        {
+          "bookId": "book_visser",
+          "title": "Islamic Finance: Principles and Practice (3rd ed.)",
+          "author": "Hans Visser",
+          "publisherOrInstitution": "Edward Elgar Publishing (2019)",
+          "chapterOrStandard": "Chapter 4: Forms of Islamic Finance",
+          "url": "https://www.e-elgar.com/shop/gbp/islamic-finance-9781786433497.html"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "contract_musharakah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 3,
+      "title": {
+        "en": "Page 3: Shariah Foundations, Legal Maxims, and Justification of Deferred Markup",
+        "ur": "صفحہ 3: شرعی بنیادیں، فقہی قواعد اور ادھار قیمت میں اضافے کا جواز",
+        "ar": "الصفحة ٣: الأساس الشرعي والقواعد الفقهية وتبرير الزيادة في الثمن المؤجل",
+        "hi": "पृष्ठ 3: शरीअत आधार, फ़िक़ही सिद्धांत और स्थगित मूल्य अंतर का औचित्य"
+      },
+      "contentEn": "A recurring question from students, conventional economists, and critics alike is: why is charging a higher deferred price in Murabaha permissible when charging interest on a cash loan is strictly forbidden? Answering this question rigorously requires distinguishing between money as a medium of exchange and real commercial commodities, alongside three foundational legal maxims of Islamic jurisprudence.\n\nFirst, under Shariah, money has no intrinsic usufruct of its own; lending $10,000 and demanding $11,000 back exchanges identical currency solely for time, which is pure riba al-nasi'ah. Conversely, a real commercial asset—such as a delivery truck or a warehouse of timber—possesses tangible economic utility. All four Sunni legal schools permit a seller who owns an asset to offer a cash price ($10,000) and a higher deferred price ($11,000) before concluding the contract, provided one single definite price and payment schedule is fixed at contract execution (avoiding the prohibition of 'two sales in one'). Once fixed, that deferred sale price can NEVER increase if the buyer pays late—unlike an interest loan where debt compounds indefinitely.\n\nSecond, the seller's profit is legally justified by the maxim al-kharaj bi-l-daman (entitlement to profit follows risk of ownership). Between buying the commodity from the supplier and transferring ownership to the client, the seller bears full liability for damage, theft, market rejection, and hidden defects. Without that real ownership risk, as Mufti Taqi Usmani warns, any 'Murabaha' collapses into a forbidden back-door interest transaction.",
+      "contentUr": "طلباء، روایتی ماہرینِ معاشیات اور ناقدین کی جانب سے ایک بنیادی سوال اکثر پوچھا جاتا ہے: جب نقد قرض پر وقت کے بدلے اضافہ (سود) حرام ہے تو مرابحہ میں ادھار قیمت نقد قیمت سے زیادہ رکھنا کیوں جائز ہے؟ اس کا علمی جواب رقم اور حقیقی تجارتی شے کے درمیان فرق اور اسلامی فقہ کے بنیادی قواعد سے ملتا ہے۔\n\nاول، شریعت میں کرنسی یا رقم بذاتِ خود قابلِ استعمال شے نہیں بلکہ محض تبادلے کا پیمانہ ہے؛ دس ہزار دے کر وقت کے بدلے گیارہ ہزار واپس لینا خالص ربا النسیئہ ہے۔ اس کے برعکس حقیقی اثاثہ—جیسے ٹرک یا عمارتی لکڑی—اپنی ذاتی افادیت رکھتا ہے۔ چاروں فقہی مذاہب کے نزدیک مالکِ شے کو یہ اختیار ہے کہ وہ عقد سے پہلے نقد قیمت اور ادھار قیمت الگ الگ بتائے، بشرطیکہ عقد کے وقت ایک ہی متعین قیمت اور مدت طے کر لی جائے۔ اہم ترین فرق یہ ہے کہ ایک مرتبہ ادھار قیمت طے ہو جائے تو تاخیر کی صورت میں اس میں ایک پیسے کا بھی اضافہ نہیں ہو سکتا، جبکہ سودی قرض وقت کے ساتھ مسلسل بڑھتا رہتا ہے۔\n\nدوم، بائع کا نفع قاعدۂ ’الخراج بالضمان‘ سے جائز ہوتا ہے: سپلائر سے خریداری اور گاہک کو فروخت کے درمیانی وقفے میں شے کی ہلاکت، چوری یا خرابی کا پورا خطرہ فروخت کنندہ کے ذمے ہوتا ہے۔ مفتی تقی عثمانی کے مطابق اس حقیقی ملکیت اور خطرے کے بغیر کوئی معاملہ شرعی مرابحہ نہیں کہلا سکتا۔",
+      "contentAr": "يتكرر سؤال جوهري لدى الدارسين والاقتصاديين: لماذا تُباح زيادة الثمن عند تأجيل السداد في بيع المرابحة بينما تحرم الفائدة على القرض النقدي؟ وتكمن الإجابة الفقهية والاقتصادية الرصينة في الفارق البنيوي بين النقود والسلع، وفي القواعد الكلية للضمان.\n\nأولاً: النقود في الشريعة وسيط تبادل ومقياس قيمة وليست سلعةً ذات منفعة استعمالية ذاتية؛ فمبادلة عشرة آلاف بأحد عشر ألفاً لأجل الزمن هي عين ربا النسيئة المحرم. أما السلعة الحقيقية كالآلة أو المركبة فلها منفعة مادية مستقلة. وتجيز المذاهب الأربعة للبائع المالك تحديد ثمن مؤجل أعلى من الثمن الحال عند التعاقد بشرط الجزم بثمن واحد وموعد محدد في مجلس العقد، وبشرط ألا يقبل هذا الثمن أي زيادة لاحقة عند تعثر السداد بخلاف القرض الربوي المتراكم.\n\nثانياً: يستند ربح البائع إلى قاعدة «الخراج بالضمان»؛ فالمؤسسة تتحمل مخاطر التلف والهلاك والرد بالعيب طوال فترة تملكها للأصل قبل بيعه للعميل. وبغياب هذا التملك والضمان الحقيقي يتحول العقد — كما يحذر المفتي تقي العثماني — إلى حيلة ربوية باطلة.",
+      "contentHi": "छात्रों और अर्थशास्त्रियों द्वारा अक्सर एक महत्वपूर्ण प्रश्न पूछा जाता है: जब नकद ऋण पर समय के बदले ब्याज लेना वर्जित है, तो मुराबहा में उधार बिक्री का मूल्य नकद मूल्य से अधिक रखना क्यों वैध है? इसका सुदृढ़ उत्तर मुद्रा व वास्तविक वस्तु के अंतर तथा इस्लामी न्यायशास्त्र के मूल सिद्धांतों में निहित है।\n\nपहला, शरीअत में मुद्रा केवल विनिमय का माध्यम है, उसकी अपनी कोई उपभोग-उपयोगिता नहीं है; दस हज़ार देकर समय के बदले ग्यारह हज़ार वापस लेना शुद्ध रिबा अन-नसीआ है। इसके विपरीत वास्तविक वस्तु—जैसे ट्रक या लकड़ी—की ठोस आर्थिक उपयोगिता होती है। चारों सुन्नी मज़हब स्वामी को अनुबंध से पहले नकद मूल्य और अधिक स्थगित मूल्य तय करने की अनुमति देते हैं, बशर्ते अनुबंध के समय एक ही निश्चित मूल्य और अवधि पक्की की जाए। निर्णायक अंतर यह है कि एक बार मूल्य तय होने के बाद देर से भुगतान पर उसमें एक पैसे की भी वृद्धि नहीं हो सकती, जबकि ब्याज ऋण निरंतर बढ़ता रहता है।\n\nदूसरा, विक्रेता का लाभ 'अल-ख़राज बिल-ज़मान' (लाभ जोखिम से जुड़ा है) के सिद्धांत से वैध होता है: आपूर्तिकर्ता से खरीद और ग्राहक को बिक्री के बीच नुकसान, चोरी या खराबी का पूरा जोखिम विक्रेता उठाता है। इस वास्तविक स्वामित्व जोखिम के बिना मुराबहा वैध नहीं हो सकता।"
+      ,
+      "keyConcepts": {
+        "en": ["Money has no usufruct; real goods carry tangible economic utility", "Fixed deferred price can never increase on late payment", "Al-Kharaj bi-l-Daman requires genuine asset ownership risk", "Single definite price at contract conclusion prevents Gharar"],
+        "ur": ["رقم کی ذاتی افادیت نہیں، جبکہ حقیقی اشیاء کی مادی افادیت ہوتی ہے", "مرابحہ کی متعین قیمت تاخیر پر کبھی نہیں بڑھ سکتی", "الخراج بالضمان کے تحت حقیقی ملکیت و خطرے کا تحمل لازم ہے", "عقد کے وقت ایک متعین قیمت طے کرنا غرر کو ختم کرتا ہے"],
+        "ar": ["النقود وسيط تبادل والسلع لها منافع حقيقية", "الثمن المؤجل الثابت لا يزيد أبداً بالتأخر في السداد", "قاعدة الخراج بالضمان تشترط تحمل مخاطر التملك الفعلي", "تحديد ثمن واحد قاطع في مجلس العقد يمنع الغرر"],
+        "hi": ["मुद्रा विनिमय माध्यम है, वास्तविक वस्तुओं में ठोस उपयोगिता है", "तय स्थगित मूल्य विलंब पर कभी नहीं बढ़ सकता", "अल-ख़राज बिल-ज़मान वास्तविक स्वामित्व जोखिम अनिवार्य करता है", "अनुबंध के समय एक निश्चित मूल्य ग़रर रोकता है"]
+      },
+      "practicalExample": {
+        "en": "Compare two $20,000 equipment acquisitions in Malaysia: in a conventional loan, a 6-month hardship delay adds compounding default interest; in a Shariah-compliant Murabaha (priced at $22,000 fixed), the receivable remains strictly capped at $22,000 even if restructured due to hardship.",
+        "ur": "ملائیشیا میں بیس ہزار ڈالر کی مشینری کے دو معاملات کا موازنہ کریں: روایتی سودی قرض میں چھ ماہ کی تاخیر پر مرکب سود بڑھتا جائے گا، جبکہ 22,000 ڈالر پر طے شدہ شرعی مرابحہ کی واجب الادا رقم حقیقی تنگی کی صورت میں بھی 22,000 ڈالر سے ایک سینٹ نہیں بڑھ سکتی۔",
+        "ar": "عند مقارنة تمويل معدات بقيمة ٢٠ ألف دولار في ماليزيا، يضيف القرض التقليدي فوائد مركبة عند التعثر ستة أشهر، بينما يبقى دين المرابحة المتفق عليه عند ٢٢ ألف دولار ثابتاً تماماً لا يزيد فلساً واحداً عند إعادة الجدولة للإعسار.",
+        "hi": "मलेशिया में $20,000 के उपकरण की दो योजनाओं की तुलना करें: पारंपरिक ऋण में छह माह की देरी पर चक्रवृद्धि ब्याज बढ़ता जाता है, जबकि $22,000 पर तय शरीअत-अनुरूप मुराबहा में कठिनाई के कारण पुनर्गठन होने पर भी देय राशि $22,000 से अधिक नहीं हो सकती।"
+      },
+      "references": [
+        {
+          "title": "Mufti Muhammad Taqi Usmani — An Introduction to Islamic Finance (Ch. 4)",
+          "category": "contemporary_resolution",
+          "attribution": "Kluwer Law International",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah — Basic Features & Deferred Price",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        },
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 17: Appraisal of Common Criticism",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "contract_musawamah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 4,
+      "title": {
+        "en": "Page 4: Direct Quranic Evidences Governing Sale, Consent, and Deferred Debt",
+        "ur": "صفحہ 4: بیع، باہمی رضامندی اور ادھار معاہدے کے براہِ راست قرآنی دلائل",
+        "ar": "الصفحة ٤: الأدلة القرآنية المباشرة المنظمة للبيع والتراضي والديون المؤجلة",
+        "hi": "पृष्ठ 4: विक्रय, पारस्परिक सहमति और स्थगित ऋण के प्रत्यक्ष क़ुरआनी प्रमाण"
+      },
+      "contentEn": "Although the technical term 'Murabaha' was coined by classical jurists to classify a specific subtype of sale, its entire legal legitimacy rests upon explicit, foundational verses of the Noble Quran governing lawful trade, mutual consent, debt documentation, and fulfillment of covenants. Scholars cite four anchor passages when verifying Murabaha compliance.\n\nFirst, Surah Al-Baqarah (2:275)—'Allah has permitted trade (al-bay') and forbidden riba'—uses the general definite noun al-bay', which classical usul al-fiqh (legal theory) interprets as encompassing every honest form of sale that satisfies Shariah conditions, including spot Murabaha and deferred-payment Murabaha. Second, Surah An-Nisa (4:29) specifies that commercial wealth transfer is lawful when conducted through 'trade by mutual consent' (tijaratan an taradin), which directly validates a buyer and seller freely agreeing upon a transparent acquisition cost plus a fixed markup.\n\nThird, Surah Al-Baqarah (2:282) explicitly authorizes contracting deferred obligations for a specified term (ida tadayantum bi-daynin ila ajalin musamman), commanding parties to record the exact sum and maturity schedule in writing—providing unmistakable Quranic legitimacy for deferred-payment sales (Bay' Mu'ajjal) when properly documented. Fourth, Surah Al-Ma'idah (5:1) commands honoring binding contracts, while Surah Al-Baqarah (2:280) protects distressed buyers from predatory compounding. Together, these verses create an airtight Quranic architecture that distinguishes genuine trade Murabaha from every disguised loan.",
+      "contentUr": "اگرچہ ’مرابحہ‘ کی فقہی اصطلاح متقدمین فقہاء نے بیع کی ایک خاص قسم کی شناخت کے لیے وضع کی، لیکن اس کا مکمل شرعی جواز قرآنِ مجید کی صریح آیات پر استوار ہے جو جائز تجارت، باہمی رضامندی، ادھار کی دستاویز سازی اور معاہدوں کی پاسداری کے احکام بیان کرتی ہیں۔ علماء مرابحہ کی شرعی توثیق کے لیے چار بنیادی قرآنی دلائل پیش کرتے ہیں۔\n\nاول، سورۃ البقرہ (آیت 275): ’اللہ نے بیع کو حلال اور سود کو حرام قرار دیا ہے‘—اصولِ فقہ کے مطابق لفظ ’البیع‘ عام ہے جو ہر اس جائز خرید و فروخت کو شامل ہے جو شرعی شرائط پر پوری اترے، بشمول نقد اور ادھار مرابحہ۔ دوم، سورۃ النساء (آیت 29) باہمی رضامندی سے ہونے والی تجارت کو جائز قرار دیتی ہے، جو اصل لاگت اور متعین نفع پر آزادانہ اتفاق کی صریح تائید ہے۔\n\nسوم، سورۃ البقرہ (آیت 282) متعین مدت کے لیے ادھار معاملہ کرنے کی اجازت دیتی ہے اور رقم و مدت کو تحریر میں لانے کا حکم دیتی ہے—جو باقاعدہ دستاویزی ادھار بیع (بیع مؤجل) کی واضح قرآنی بنیاد ہے۔ چہارم، سورۃ المائدہ (آیت 1) جائز معاہدوں کی تکمیل کا حکم دیتی ہے جبکہ سورۃ البقرہ (2:280) تنگدست خریدار کو ظالمانہ اضافے سے تحفظ دیتی ہے۔",
+      "contentAr": "رغم أن مصطلح «المرابحة» تصنيف فقهي لنوع خاص من البيوع، فإن مشروعيتها الكاملة تستند إلى نصوص قرآنية قطعية تنظّم البيع والتراضي وتوثيق الديون والوفاء بالعقود. ويستدل الفقهاء بأربعة مرتكزات قرآنية أساسية في تأصيل المرابحة.\n\nأولاً: قوله تعالى في سورة البقرة (٢٧٥): «وأحل الله البيع وحرم الربا»، حيث يفيد التعريف في «البيع» العموم الشامل لكل بيع مشروع مستوفٍ للأركان والشروط، ومنه المرابحة الحالة والمؤجلة. ثانياً: قوله تعالى في سورة النساء (٢٩) بشأن التجارة عن تراضٍ، مما يثبت شرعية اتفاق الطرفين على تكلفة شفافة وربح معلوم. ثالثاً: آية الدَّين في سورة البقرة (٢٨٢) التي تبيح التداين إلى أجل مسمى وتوجب كتابته وتوثيقه، مما يقرر مشروعية البيع المؤجل الموثّق.\n\nرابعاً: الأمر بالوفاء بالعقود في سورة المائدة (١)، مقترناً بوجوب إنظار المعسر في البقرة (٢٨٠). وتشكل هذه النصوص معاً بنياناً قرآنياً متكاملاً يفصل المرابحة الحقيقية عن أي قرض مقنّع.",
+      "contentHi": "यद्यपि 'मुराबहा' शब्द का उपयोग प्राचीन फ़ुक़हा ने विक्रय की एक विशेष श्रेणी को नाम देने के लिए किया, इसकी संपूर्ण वैधता क़ुरआन की उन स्पष्ट आयतों पर टिकी है जो वैध व्यापार, पारस्परिक सहमति, उधार दस्तावेज़ीकरण और अनुबंध पालन को नियंत्रित करती हैं। विद्वान मुराबहा की पुष्टि हेतु चार मुख्य क़ुरआनी आधार प्रस्तुत करते हैं।\n\nपहला, सूरह अल-बक़रह (2:275)—'अल्लाह ने व्यापार (बय) को हलाल और सूद को हराम किया है'—व्यापक रूप से हर उस ईमानदार बिक्री को वैध ठहराती है जो शरीअत की शर्तें पूरी करे, जिसमें नकद और उधार मुराबहा दोनों आते हैं। दूसरा, सूरह अन-निसा (4:29) आपसी सहमति (तराज़ी) से किए व्यापार को वैध मानती है, जो पारदर्शी लागत और तय लाभ पर स्वतंत्र समझौते का समर्थन करती है।\n\nतीसरा, सूरह अल-बक़रह (2:282) निश्चित अवधि के लिए उधार दायित्वों की स्पष्ट अनुमति देती है और राशि व अवधि को लिखित दर्ज करने का आदेश देती है—जो प्रलेखित स्थगित बिक्री (बय मुअज्जल) का सुस्पष्ट प्रमाण है। चौथा, सूरह अल-माइदा (5:1) अनुबंध पूरे करने का निर्देश देती है और 2:280 संकटग्रस्त ऋणी की रक्षा करती है।"
+      ,
+      "keyConcepts": {
+        "en": ["Quran 2:275 validates all compliant forms of lawful sale", "Quran 4:29 anchors transparent cost-plus agreement in Taradi", "Quran 2:282 legitimizes documented deferred-payment terms", "Quran 5:1 and 2:280 balance contract bindingness with mercy"],
+        "ur": ["قرآن 2:275 ہر شرعی بیع بشمول مرابحہ کے جواز کی بنیاد ہے", "قرآن 4:29 شفاف لاگت اور نفع پر تراضی کی تائید کرتا ہے", "قرآن 2:282 تحریری ادھار مدت کے جواز کو ثابت کرتا ہے", "قرآن 5:1 اور 2:280 معاہدے کی پابندی اور رحمدلی میں توازن رکھتے ہیں"],
+        "ar": ["آية البقرة ٢٧٥ تشمل بعمومها كل بيع مشروع ومنه المرابحة", "آية النساء ٢٩ تؤصل التراضي على التكلفة والربح", "آية البقرة ٢٨٢ تقرر مشروعية الأجل المسمى الموثّق", "المائدة ٥:١ والبقرة ٢:٢٨٠ توازنان بين الإلزام والرحمة"],
+        "hi": ["क़ुरआन 2:275 हर वैध विक्रय रूप को अनुमोदित करती है", "क़ुरआन 4:29 पारदर्शी लागत-प्लस सहमति को तराज़ी से जोड़ती है", "क़ुरआन 2:282 लिखित स्थगित भुगतान अवधि को वैध ठहराती है", "क़ुरआन 5:1 और 2:280 अनुबंध बाध्यता और करुणा का संतुलन बनाती हैं"]
+      },
+      "practicalExample": {
+        "en": "In a cross-border agricultural machinery Murabaha in Egypt or Turkey, the written Murabaha Sale Contract explicitly records supplier invoice cost, freight cost, fixed profit margin, exact total deferred price, and maturity dates—directly mirroring Surah Al-Baqarah 2:282.",
+        "ur": "مصر یا ترکی میں زرعی مشینری کے مرابحہ معاہدے میں سپلائر کا بل، کرایہ، متعین نفع، کل ادھار قیمت اور قسطوں کی تاریخیں تحریری طور پر درج کی جاتی ہیں، جو سورۃ البقرہ 2:282 کا عملی نفاذ ہے۔",
+        "ar": "في عقد مرابحة آلات زراعية في مصر أو تركيا، تُدوّن فاتورة المورد وتكلفة النقل والربح الثابت والثمن المؤجل الإجمالي وتواريخ الأقساط كتابةً بدقة، تجسيداً مباشراً لآية الدَّين.",
+        "hi": "मिस्र या तुर्की में कृषि मशीनरी मुराबहा अनुबंध में आपूर्तिकर्ता बिल, मालभाड़ा, तय लाभ, कुल स्थगित मूल्य और भुगतान तिथियां स्पष्ट लिखी जाती हैं, जो सूरह 2:282 का प्रत्यक्ष पालन है।"
+      },
+      "references": [
+        {
+          "title": "The Noble Quran — 2:275, 4:29, 2:282, 5:1",
+          "category": "direct_quran",
+          "attribution": "Tanzil Uthmani & Verified Translations",
+          "url": "https://quran.com/2/275"
+        }
+      ],
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 275,
+          "endAyah": 275,
+          "contextNote": {
+            "en": "Declares lawful trade permissible and Riba prohibited.",
+            "ur": "جائز تجارت کی حلت اور سود کی حرمت کا قطعی اعلان۔",
+            "ar": "تقرير حل البيع وتحريم الربا بنص قاطع.",
+            "hi": "वैध व्यापार की अनुमति और सूद के निषेध की स्पष्ट घोषणा।"
+          },
+          "businessRelevance": {
+            "en": "Primary Quranic proof authorizing real asset-backed Murabaha trade.",
+            "ur": "حقیقی اثاثے پر مبنی مرابحہ تجارت کی بنیادی قرآنی دلیل۔",
+            "ar": "الأصل القرآني الأول لمشروعية بيع المرابحة المرتبط بأصل حقيقي.",
+            "hi": "वास्तविक संपत्ति-आधारित मुराबहा व्यापार का प्रमुख क़ुरआनी प्रमाण।"
+          }
+        },
+        {
+          "surahNumber": 2,
+          "startAyah": 282,
+          "endAyah": 282,
+          "contextNote": {
+            "en": "Commands documenting deferred obligations to a fixed future term in writing.",
+            "ur": "متعین مدت کے ادھار معاملے کو تحریر میں لانے کا حکم۔",
+            "ar": "الأمر بكتابة وتوثيق الديون المؤجلة إلى أجل مسمى.",
+            "hi": "निश्चित अवधि के उधार लेन-देन को लिखित रूप में दर्ज करने का आदेश।"
+          },
+          "businessRelevance": {
+            "en": "Validates written deferred-payment schedules in Bay' Mu'ajjal Murabaha.",
+            "ur": "مرابحہ مؤجلہ میں تحریری اقساط کے شیڈول کی شرعی توثیق کرتی ہے۔",
+            "ar": "تثبت شرعية جدولة الثمن المؤجل كتابةً في المرابحة.",
+            "hi": "स्थगित मुराबहा में लिखित किस्त अनुसूची को वैध ठहराती है।"
+          }
+        }
+      ],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_saleem",
+          "title": "Islamic Commercial Law",
+          "author": "Muhammad Yusuf Saleem",
+          "publisherOrInstitution": "John Wiley & Sons (ISBN 978-1-118-50406-2)",
+          "chapterOrStandard": "Trust Sales (Murabaha) & Contract Validity Scope",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119198956"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "contract_musawamah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 5,
+      "title": {
+        "en": "Page 5: Authentic Prophetic Hadith Governing Disclosure, Possession, and Prohibition of Selling What One Does Not Own",
+        "ur": "صفحہ 5: سچی وضاحت، قبضہ اور غیر مملوکہ شے کی فروخت کی ممانعت پر احادیثِ نبویہ",
+        "ar": "الصفحة ٥: الأحاديث النبوية الصحيحة في البيان والقبض والنهي عن بيع ما لا يملك",
+        "hi": "पृष्ठ 5: प्रकटीकरण, क़ब्ज़ा और स्वामित्व-रहित बिक्री निषेध पर प्रामाणिक हदीसें"
+      },
+      "contentEn": "The operational rules of Murabaha are tightly shaped by authenticated Prophetic narrations governing commercial honesty, physical or constructive possession, and risk-bearing. Three Hadith principles stand at the foundation of every Shariah board's Murabaha audit checklist.\n\nFirst, the agreed-upon narration in Sahih al-Bukhari (2079) and Sahih Muslim (1532a)—'If both speak the truth and make everything clear, they will be blessed in their sale; but if they conceal and lie, the blessing will be erased'—governs Murabaha with heightened force because Murabaha is explicitly a trust sale (bay' al-amanah). Inflating the stated purchase cost, hiding a supplier volume rebate, or misreporting customs fees directly violates this command and triggers the buyer's legal right to rescind or recover the overcharge (khiyar al-khiyanah).\n\nSecond, Sahih Muslim (102) prohibits all commercial deception ('whoever deceives us is not of us'), reinforcing the ban on sham invoices and simulated Murabaha paperwork where no real goods change hands. Third, classical jurists universally enforce the Prophetic commercial rulings prohibiting selling what one does not yet own (la tabi' ma laysa indak—reported in the Sunan collections from Hakim ibn Hizam) and prohibiting profiting from an asset whose risk of loss one has not assumed (nahy an ribh ma lam yudman), alongside Sahih al-Bukhari (2400) prohibiting procrastination by solvent buyers. Every authentic Murabaha sequence exists precisely to satisfy these Prophetic boundaries in real market practice.",
+      "contentUr": "مرابحہ کے عملی ضوابط ان مستند احادیثِ نبویہ پر قائم ہیں جو تجارتی سچائی، ملکیت و قبضہ اور خطرے کی ذمہ داری کو متعین کرتی ہیں۔ ہر شرعی بورڈ کی مرابحہ جانچ فہرست میں تین بنیادی نبوی اصول مرکزی حیثیت رکھتے ہیں۔\n\nاول، صحیح بخاری (2079) اور صحیح مسلم (1532a) کی متفق علیہ حدیث کہ اگر بائع و مشتری سچ بولیں اور ہر بات واضح کر دیں تو ان کے سودے میں برکت ہوتی ہے، اور اگر جھوٹ بولیں اور عیب یا حقیقت چھپائیں تو برکت مٹا دی جاتی ہے۔ چونکہ مرابحہ امانت کی بیع ہے، اس لیے اصل لاگت بڑھا کر بتانا یا سپلائر کی چھوٹ چھپانا صریح خیانت ہے جس سے خریدار کو خیارِ خیانت حاصل ہو جاتا ہے۔\n\nدوم، صحیح مسلم (102) ہر قسم کے دھوکے کو حرام قرار دیتی ہے، جس کی رو سے جعلی بلنگ یا محض کاغذی مرابحہ قطعی ناجائز ہے۔ سوم، سنن کی معروف روایات میں غیر مملوکہ شے کی فروخت (لا تبع ما لیس عندک) اور بغیر ضمان کے نفع اٹھانے کی ممانعت وارد ہوئی ہے، جبکہ صحیح بخاری (2400) صاحبِ حیثیت خریدار کی ٹال مٹول کو ظلم قرار دیتی ہے۔ مرابحہ کے تمام مراحل دراصل انہی نبوی حدود کی پاسداری کے لیے مرتب کیے گئے ہیں۔",
+      "contentAr": "تتشكل الضوابط التشغيلية لعقد المرابحة من الأحاديث النبوية الثابتة في الصدق والقبض وتحمل الضمان. وترتكز مراجعة أي هيئة شرعية لعقود المرابحة على ثلاثة أصول نبوية رئيسية.\n\nأولاً: الحديث المتفق عليه في صحيح البخاري (٢٠٧٩) وصحيح مسلم (١٥٣٢ أ): «فإن صدقا وبينا بورك لهما في بيعهما وإن كتما وكذبا محقت بركة بيعهما»، وهو أشد لزوماً في المرابحة لأنها بيع أمانة؛ فأي تضخيم للتكلفة أو إخفاء لحسم المورد يُعدّ خيانة يثبت بها للمشتري خيار الفسخ أو الحط. ثانياً: حديث صحيح مسلم (١٠٢): «من غشنا فليس منا»، الذي يحظر الفواتير الصورية والصفقات الوهمية.\n\nثالثاً: القواعد النبوية المقررة في كتب السنن بالنهي عن بيع ما لا يملك البائع والنهي عن ربح ما لم يُضمن، مقترنةً بحديث البخاري (٢٤٠٠): «مطل الغني ظلم» لضبط سداد المشتري الموسر. وتسلسل خطوات المرابحة المصرفية وُضع أساساً للوفاء بهذه الضوابط النبوية في الواقع التجاري.",
+      "contentHi": "मुराबहा के व्यावहारिक नियम उन प्रामाणिक पैग़ंबरी हदीसों से तय होते हैं जो व्यापारिक ईमानदारी, स्वामित्व व क़ब्ज़ा और जोखिम दायित्व को नियंत्रित करती हैं। प्रत्येक शरीअत बोर्ड की मुराबहा जांच सूची तीन मूल हदीस सिद्धांतों पर टिकी होती है।\n\nपहला, सहीह बुखारी (2079) और सहीह मुस्लिम (1532a) की सर्वमान्य हदीस कि यदि दोनों पक्ष सच बोलें और स्पष्ट कर दें तो उनके सौदे में बरकत होती है, और छिपाने व झूठ बोलने से बरकत मिट जाती है। क्योंकि मुराबहा विश्वास-आधारित बिक्री है, इसलिए मूल लागत बढ़ाकर बताना या आपूर्तिकर्ता की छूट छिपाना सीधा विश्वासघात (ख़ियानत) है, जिससे खरीदार को सौदा रद्द करने या अधिक राशि वापस लेने का अधिकार मिलता है।\n\nदूसरा, सहीह मुस्लिम (102) हर प्रकार की धोखाधड़ी ('जिसने हमें धोखा दिया वह हममें से नहीं') पर रोक लगाती है, जिससे नक़ली बिल या केवल कागज़ी मुराबहा अवैध हो जाता है। तीसरा, सुनन में वर्णित पैग़ंबरी नियम कि जो वस्तु तुम्हारे स्वामित्व में न हो उसे मत बेचो और बिना जोखिम उठाए लाभ मत लो, तथा सहीह बुखारी (2400) जो सक्षम खरीदार की टालमटोल को अन्याय बताती है—मुराबहा के सभी चरण इन्हीं सीमाओं की रक्षा के लिए बने हैं।"
+      ,
+      "keyConcepts": {
+        "en": ["Bukhari 2079 enforces absolute honesty in cost disclosure", "Muslim 102 forbids sham invoices and paper-only sales", "Ban on selling unowned goods drives real acquisition first", "Bukhari 2400 holds solvent Murabaha buyers to timely payment"],
+        "ur": ["صحیح بخاری 2079 اصل لاگت کے مکمل سچے بیان کو لازم کرتی ہے", "صحیح مسلم 102 جعلی بل اور کاغذی مرابحہ کو حرام قرار دیتی ہے", "غیر مملوکہ شے کی بیع کی ممانعت پہلے حقیقی خریداری کو لازم بناتی ہے", "صحیح بخاری 2400 استطاعت رکھنے والے خریدار کو بروقت ادائیگی کا پابند بناتی ہے"],
+        "ar": ["البخاري ٢٠٧٩ يوجب الصدق التام في بيان رأس المال", "مسلم ١٠٢ يحرم الفواتير الصورية والغش التجاري", "النهي عن بيع ما لا يملك يفرض التملك الحقيقي أولاً", "البخاري ٢٤٠٠ يلزم المشتري الموسر بالسداد دون مماطلة"],
+        "hi": ["बुखारी 2079 मूल लागत के पूर्ण सत्य प्रकटीकरण को अनिवार्य करती है", "मुस्लिम 102 नक़ली बिल और कागज़ी सौदे रोकती है", "अस्वामित्व वस्तु की बिक्री पर रोक पहले वास्तविक खरीद सुनिश्चित करती है", "बुखारी 2400 सक्षम खरीदार को समय पर भुगतान का पाबंद बनाती है"]
+      },
+      "practicalExample": {
+        "en": "During an AAOIFI-aligned Shariah audit in Bahrain, an auditor rejects a trade-finance file because the sales invoice to the customer was timestamped two hours before the bank's purchase order was accepted by the supplier—a direct breach of the ban on selling unowned assets.",
+        "ur": "بحرین میں ایوفی کے مطابق شرعی آڈٹ کے دوران آڈیٹر ایک مرابحہ فائل اس لیے مسترد کر دیتا ہے کہ گاہک کو فروخت کا بل سپلائر سے بینک کی خریداری مکمل ہونے سے دو گھنٹے پہلے جاری کر دیا گیا تھا۔",
+        "ar": "أثناء تدقيق شرعي وفق معايير أيوفي في البحرين، يرفض المدقق ملف مرابحة لأن فاتورة البيع للعميل حُرّرت قبل ساعتين من قبول المورد لأمر الشراء الصادر من المصرف، مخالفةً للنهي عن بيع ما لا يُملك.",
+        "hi": "बहरीन में एएओआईएफ़आई-अनुरूप शरीअत ऑडिट के दौरान ऑडिटर एक मुराबहा फ़ाइल रद्द कर देता है क्योंकि ग्राहक को बिक्री बिल आपूर्तिकर्ता से बैंक की खरीद पूरी होने से दो घंटे पहले जारी हो गया था।"
+      },
+      "references": [
+        {
+          "title": "Sahih al-Bukhari 2079, Sahih Muslim 102, Sahih al-Bukhari 2400",
+          "category": "authentic_hadith",
+          "attribution": "Sunnah.com Primary Hadith Archive",
+          "url": "https://sunnah.com/bukhari:2079"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": ["bukhari_2079", "muslim_1532a", "muslim_102", "bukhari_2400"],
+      "academicSources": [
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 5: Trading in Islamic Commercial Law & Chapter 8: Murabaha",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "contract_salam"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 6,
+      "title": {
+        "en": "Page 6: Pillars (Arkan) and Mandatory Validity Conditions (Shurut)",
+        "ur": "صفحہ 6: عقدِ مرابحہ کے ارکان اور لازمی شرائطِ صحت",
+        "ar": "الصفحة ٦: أركان عقد المرابحة وشروط صحته الإلزامية",
+        "hi": "पृष्ठ 6: मुराबहा के स्तंभ (अरकान) और अनिवार्य वैधता शर्तें (शुरूत)"
+      },
+      "contentEn": "Because Murabaha is a specialized form of sale (bay'), it must satisfy both the universal pillars of Islamic sale contracts and the additional trust-sale conditions unique to Murabaha. Classical and contemporary jurists organize its pillars (arkan) into three core elements: (1) Contracting Parties (al-aqidan)—seller and buyer possessing legal capacity (ahliyyah) and acting freely; (2) Subject Matter (al-ma'qud alayh)—both the lawful, existing, deliverable commodity (mabi') and the clearly defined cost-plus price (thaman); and (3) Offer and Acceptance (sighah: ijab wa qabul)—an explicit exchange of consent concluded AFTER the seller owns and possesses the asset.\n\nBeyond these general pillars, Mufti Muhammad Taqi Usmani and AAOIFI Shariah Standard No. 8 enforce seven mandatory validity conditions (shurut) for Murabaha: First, the commodity must exist at the time of sale (so Murabaha cannot be used for unbuilt structures—use Istisna—or future harvests—use Salam). Second, the commodity must be lawful, valuable (mutaqawwim), and precisely specified in quantity and quality. Third, the seller must hold real legal ownership before executing the sale offer. Fourth, the seller must hold physical or constructive possession (qabd) so risk genuinely passes to the seller first.\n\nFifth, the exact acquisition cost (ra's al-mal) must be known and transparently disclosed to the buyer. Sixth, the markup/profit must be clearly agreed as a fixed amount or fixed percentage of known cost, yielding one unambiguous total price. Seventh, the sale must be unconditional and immediate in transferring ownership (not contingent upon an uncertain future event), while payment itself may be spot or deferred.",
+      "contentUr": "چونکہ مرابحہ بیع کی ایک خاص صورت ہے، اس لیے اس میں عمومی عقدِ بیع کے تمام ارکان کے ساتھ بیعِ امانت کی اضافی شرائط کا پورا ہونا لازم ہے۔ فقہاء نے مرابحہ کے تین بنیادی ارکان بیان کیے ہیں: (1) عاقدین (بائع اور مشتری جو عاقل، بالغ اور آزادانہ رضامندی کے اہل ہوں)؛ (2) معقود علیہ (موجود، حلال اور قابلِ تسلیم شے یعنی مبیع، اور واضح لاگت مع متعین نفع یعنی ثمن)؛ اور (3) صیغہ یعنی ایجاب و قبول، جو بائع کی حقیقی ملکیت اور قبضے کے بعد ہی انجام پانا چاہیے۔\n\nان عمومی ارکان کے علاوہ مفتی محمد تقی عثمانی اور ایوفی کے شرعی معیار نمبر 8 میں مرابحہ کی سات لازمی شرائطِ صحت مقرر کی گئی ہیں: اول، شے عقد کے وقت موجود ہو (چنانچہ زیرِ تعمیر عمارت کے لیے استصناع اور مستقبل کی فصل کے لیے سلم استعمال ہوگا)۔ دوم، شے شرعاً حلال، متقوم اور مقدار و صفات میں متعین ہو۔ سوم، فروخت سے پہلے بائع کی حقیقی ملکیت ثابت ہو۔ چہارم، بائع کو مادی یا حکمی قبضہ حاصل ہو چکا ہو۔\n\nپنجم، اصل خریداری لاگت (رأس المال) معلوم ہو اور خریدار کے سامنے سچائی سے بیان کی جائے۔ ششم، نفع متعین رقم یا معلوم لاگت کے متعین فیصد کی صورت میں طے ہو تاکہ کل قیمت بالکل واضح رہے۔ ہفتم، بیع غیر مشروط اور فوری ملکیت منتقل کرنے والی ہو، جبکہ ادائیگی نقد یا متعین اقساط پر مؤخر کی جا سکتی ہے۔",
+      "contentAr": "بما أن المرابحة صورة خاصة من البيع، فإن صحتها تتطلب استيفاء الأركان العامة لعقد البيع مضافاً إليها الشروط الخاصة ببيوع الأمانة. ويصنّف الفقهاء أركان المرابحة في ثلاثة عناصر: (١) العاقدان المتمتعان بالأهلية القانونية والرضا الحر؛ (٢) المعقود عليه ويشمل المبيع الحلال الموجود المقدور على تسليمه والثمن المحدد بتكلفة وربح معلومين؛ (٣) الصيغة (الإيجاب والقبول) التي لا يصح انعقادها إلا بعد تملك البائع للأصل وقبضه.\n\nوإلى جانب هذه الأركان، يقرر المفتي محمد تقي العثماني ومعيار أيوفي الشرعي رقم (٨) سبعة شروط إلزامية: وجود السلعة وقت العقد (فلا تصح المرابحة في معدوم، بل يُستخدم الاستصناع أو السلم)؛ وكون السلعة مباحةً متقومةً محددة المواصفات؛ وتحقق الملكية الحقيقية للبائع قبل البيع؛ وحصول القبض الحقيقي أو الحكمي؛ وكون رأس المال معلوماً ومفصحاً عنه بصدق؛ وتحديد الربح بمبلغ مقطوع أو نسبة من التكلفة المعلومة؛ وتنجيز العقد بحيث لا يكون معلقاً على شرط مستقبلي مجهول مع جواز تأجيل سداد الثمن.",
+      "contentHi": "चूंकि मुराबहा विक्रय का एक विशिष्ट रूप है, इसलिए इसमें सामान्य विक्रय अनुबंध के सभी स्तंभों के साथ विश्वास-बिक्री की अतिरिक्त शर्तें पूरी होना अनिवार्य है। विद्वान मुराबहा के तीन मुख्य स्तंभ (अरकान) बताते हैं: (1) अनुबंध पक्ष (विक्रेता व खरीदार जो विधिक क्षमता और स्वतंत्र सहमति रखते हों); (2) विषय-वस्तु (वैध, विद्यमान, सुपुर्द करने योग्य वस्तु और स्पष्ट लागत-प्लस मूल्य); और (3) प्रस्ताव व स्वीकृति (ईजाब व क़बूल), जो विक्रेता के वास्तविक स्वामित्व और क़ब्ज़े के बाद ही होना चाहिए।\n\nइनके अतिरिक्त मुफ़्ती मुहम्मद तक़ी उस्मानी और एएओआईएफ़आई शरीअत मानक संख्या 8 सात अनिवार्य शर्तें (शुरूत) तय करते हैं: पहला, बिक्री के समय वस्तु का अस्तित्व में होना आवश्यक है (निर्माणाधीन वस्तु के लिए इस्तिसना और भावी फसल के लिए सलम उपयोग होता है)। दूसरा, वस्तु वैध, मूल्यवान और मात्रा व गुणवत्ता में स्पष्ट हो। तीसरा, बिक्री से पहले विक्रेता का वास्तविक स्वामित्व सिद्ध हो। चौथा, विक्रेता को भौतिक या रचनात्मक क़ब्ज़ा मिल चुका हो।\n\nपाँचवां, मूल खरीद लागत ज्ञात हो और खरीदार को सच बताई जाए। छठा, लाभ निश्चित राशि या ज्ञात लागत के निश्चित प्रतिशत के रूप में तय हो जिससे एक स्पष्ट कुल मूल्य बने। सातवां, बिक्री बिना किसी अनिश्चित शर्त के तत्काल स्वामित्व हस्तांतरित करे, जबकि भुगतान नकद या स्थगित हो सकता है।"
+      ,
+      "keyConcepts": {
+        "en": ["Three pillars: Parties, Subject Matter, Post-Possession Offer/Acceptance", "Asset must already exist (use Istisna or Salam otherwise)", "Seller ownership and possession precede the sale offer", "Cost and markup must produce one definite total price"],
+        "ur": ["تین بنیادی ارکان: عاقدین، معقود علیہ، اور قبضے کے بعد ایجاب و قبول", "شے کا عقد کے وقت موجود ہونا لازم ہے (ورنہ استصناع یا سلم)", "بائع کی ملکیت اور قبضہ فروخت سے پہلے مکمل ہونا چاہیے", "معلوم لاگت اور متعین نفع سے ایک حتمی قیمت طے ہونی چاہیے"],
+        "ar": ["الأركان الثلاثة: العاقدان والمعقود عليه والصيغة بعد القبض", "يشترط وجود المبيع وقت العقد وإلا استُخدم الاستصناع أو السلم", "تملك البائع وقبضه يسبقان إبرام بيع المرابحة", "العلم بالتكلفة والربح ينتج ثمناً إجمالياً قاطعاً"],
+        "hi": ["तीन स्तंभ: पक्ष, विषय-वस्तु, और क़ब्ज़े के बाद प्रस्ताव-स्वीकृति", "अनुबंध के समय वस्तु का अस्तित्व अनिवार्य है (अन्यथा इस्तिसना या सलम)", "विक्रेता का स्वामित्व और क़ब्ज़ा बिक्री से पहले पूरा होना चाहिए", "ज्ञात लागत और तय लाभ से एक निश्चित कुल मूल्य बने"]
+      },
+      "practicalExample": {
+        "en": "A manufacturer in Turkey wants financing to build a custom factory production line over 9 months. Because the line does not yet exist, the participation bank declines Murabaha and structures an Istisna contract instead, reserving Murabaha strictly for ready off-the-shelf industrial motors.",
+        "ur": "ترکی میں ایک کارخانہ دار نو ماہ میں تیار ہونے والی کسٹم مشینری کے لیے فنانسنگ مانگتا ہے۔ چونکہ مشینری ابھی موجود نہیں، اس لیے اسلامی بینک مرابحہ کے بجائے استصناع کا عقد کرتا ہے اور مرابحہ صرف تیار شدہ موٹروں کی خریداری کے لیے رکھتا ہے۔",
+        "ar": "يطلب مصنع في تركيا تمويلاً لبناء خط إنتاج مخصص يستغرق تسعة أشهر؛ ولأن الخط غير موجود بعدُ، يرفض بنك المشاركة تطبيق المرابحة ويستخدم عقد الاستصناع بدلاً منها، مقتصراً بالمرابحة على المحركات الجاهزة.",
+        "hi": "तुर्की में एक निर्माता 9 महीने में बनने वाली कस्टम उत्पादन लाइन के लिए वित्त मांगता है। चूंकि मशीन अभी अस्तित्व में नहीं है, पार्टिसिपेशन बैंक मुराबहा के बजाय इस्तिसना चुनता है और मुराबहा केवल तैयार मोटरों के लिए रखता है।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 8: Murabahah — Pillars & Conditions",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI Shariah Board",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah — Basic Rules of Sale",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        }
+      ],
+      "relatedTopics": ["contract_istisna", "contract_salam"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 7,
+      "title": {
+        "en": "Page 7: Rights, Duties, and Fiduciary Roles of Seller, Buyer, and Agent (Wakil)",
+        "ur": "صفحہ 7: بائع، مشتری اور وکیلِ خریداری کے حقوق، فرائض اور امانت کی حدود",
+        "ar": "الصفحة ٧: حقوق والتزامات البائع والمشتري والوكيل بالشراء وضوابط الوكالة",
+        "hi": "पृष्ठ 7: विक्रेता, खरीदार और एजेंट (वकील) के अधिकार, कर्तव्य और अमानत सीमाएँ"
+      },
+      "contentEn": "A Murabaha transaction involves clearly delineated legal roles that must never be blurred. The seller (whether a trading house or an Islamic financial institution) bears five core duties: acquiring clear legal title from an independent third-party supplier, paying the supplier directly whenever feasible, disclosing all acquisition costs and discounts truthfully, delivering the commodity free of undisclosed encumbrances, and bearing full risk of loss until the Murabaha sale offer is accepted by the buyer.\n\nThe buyer (client) holds the right to inspect the goods, verify supplier invoices, exercise defect options if hidden flaws appear during the seller's ownership, and reject the transaction if the seller materially breaches cost transparency. Correspondingly, the buyer carries the duty to honor a binding unilateral promise (wa'd) if agreed under the jurisdiction's accepted standard, pay every agreed installment punctually (Sahih al-Bukhari 2400), and provide agreed security (rahn or guarantee) where stipulated.\n\nSpecial Shariah scrutiny applies when an Islamic bank appoints the customer itself as its purchasing agent (wakil) under an Agency Agreement (Wakalah) because the customer has specialized technical expertise in sourcing industrial parts. AAOIFI Shariah Standard No. 8 allows client-wakalah ONLY as an operational exception when direct bank procurement is impractical—and strictly mandates that (a) the agency agreement be completely separate from the Murabaha sale, (b) the bank pay the supplier directly rather than handing unrestricted cash to the client, and (c) the client notify the bank upon taking possession as agent before any Murabaha sale offer is signed, keeping the agent's fiduciary liability strictly distinct from buyer ownership.",
+      "contentUr": "مرابحہ کے معاملے میں ہر فریق کے قانونی اور شرعی کردار بالکل واضح اور الگ ہوتے ہیں جنہیں آپس میں گڈمڈ نہیں کیا جا سکتا۔ فروخت کنندہ (تاجر یا اسلامی بینک) پر پانچ بنیادی ذمہ داریاں عائد ہوتی ہیں: آزاد سپلائر سے حقیقی ملکیت حاصل کرنا، ممکنہ حد تک سپلائر کو براہِ راست ادائیگی کرنا، تمام اصل اخراجات اور رعایتیں سچائی سے ظاہر کرنا، شے کو بغیر پوشیدہ نقص کے حوالہ کرنا، اور مشتری کی جانب سے قبولِ بیع سے پہلے تک ہلاکت و نقصان کا پورا خطرہ برداشت کرنا۔\n\nخریدار (کلائنٹ) کو شے کے معائنے، سپلائر کے بلوں کی تصدیق، اور لاگت میں خیانت ثابت ہونے پر قانونی چارہ جوئی کا پورا حق حاصل ہے۔ اس کے ساتھ خریدار پر لازم ہے کہ معتبر شرعی معیار کے تحت کیے گئے وعدے (وعد) کا احترام کرے، مقررہ اقساط بروقت ادا کرے (صحیح بخاری 2400) اور طے شدہ رہن یا ضمانت فراہم کرے۔\n\nخاص شرعی احتیاط اس وقت درکار ہوتی ہے جب بینک تکنیکی مہارت کی ضرورت کے تحت خود کلائنٹ کو خریداری کا وکیل (Wakil) مقرر کرے۔ ایوفی معیار نمبر 8 اس کی اجازت صرف استثنائی ضرورت کے تحت دیتا ہے اور لازم قرار دیتا ہے کہ: (الف) وکالت کا معاہدہ مرابحہ بیع سے مکمل جدا ہو، (ب) بینک رقم کلائنٹ کے بجائے براہِ راست سپلائر کو ادا کرے، اور (ج) کلائنٹ بطورِ وکیل قبضہ حاصل کرنے کی تحریری اطلاع بینک کو دے جس کے بعد ہی مرابحہ کا ایجاب و قبول ہو۔",
+      "contentAr": "تتحدد في عقد المرابحة أدوار قانونية وشرعية دقيقة لا يجوز الخلط بينها. فيلتزم البائع (التاجر أو المصرف الإسلامي) بخمسة واجبات جوهرية: التملك الحقيقي من مورد مستقل، وسداد الثمن للمورد مباشرةً متى أمكن، والإفصاح الصادق عن كامل التكلفة والحسومات، وتسليم السلعة خالية من العيوب الخفية، وتحمل كامل ضمان الهلاك حتى ينعقد البيع بقبول المشتري.\n\nفي المقابل يملك المشتري حق فحص المبيع ومراجعة فواتير الشراء وممارسة خيار العيب أو الفسخ عند ثبوت الخيانة في بيان التكلفة، ويلتزم بالوفاء بالوعد الملزم عند اعتماده وسداد الأقساط في مواعيدها دون مماطلة وتقديم الضمانات المشروعة المتفق عليها.\n\nوتشتد الرقابة الشرعية عند توكيل العميل نفسه بالشراء (الوكالة) نظراً لخبرته الفنية؛ إذ يجيز معيار أيوفي رقم (٨) توكيل العميل استثناءً فقط عند تعذر الشراء المباشر، ويشترط فصل عقد الوكالة تماماً عن عقد المرابحة، وتحويل الثمن مباشرةً إلى المورد لا إلى حساب العميل، وإشعار العميل للمصرف بحيازة السلعة بصفته وكيلاً قبل صدور إيجاب وقبول المرابحة، لضمان بقاء الضمان على المصرف خلال فترة الوكالة.",
+      "contentHi": "मुराबहा लेन-देन में प्रत्येक पक्ष की भूमिका स्पष्ट और पृथक होती है जिन्हें कभी मिलाया नहीं जाना चाहिए। विक्रेता (व्यापारी या इस्लामी बैंक) के पाँच प्रमुख कर्तव्य हैं: स्वतंत्र आपूर्तिकर्ता से वास्तविक स्वामित्व प्राप्त करना, यथासंभव आपूर्तिकर्ता को सीधा भुगतान करना, सभी लागत व छूट सच बताना, बिना छिपे दोष के वस्तु सौंपना, और खरीदार की स्वीकृति तक हानि का पूरा जोखिम उठाना।\n\nखरीदार को वस्तु निरीक्षण, आपूर्तिकर्ता बिल जांचने और लागत में धोखा मिलने पर अनुबंध रद्द करने या अधिक राशि वापस लेने का अधिकार है। साथ ही खरीदार का कर्तव्य है कि लागू मानक के अंतर्गत किए गए बाध्यकारी वचन (वाद) का सम्मान करे, किस्तें समय पर चुकाए (सहीह बुखारी 2400) और तय ज़मानत या गिरवी (रहन) प्रदान करे।\n\nविशेष शरीअत सावधानी तब आवश्यक होती है जब बैंक तकनीकी विशेषज्ञता के कारण स्वयं ग्राहक को क्रय एजेंट (वकील) नियुक्त करता है। एएओआईएफ़आई मानक 8 इसकी अनुमति केवल अपवाद स्वरूप देता है और अनिवार्य करता है कि (क) एजेंसी समझौता मुराबहा बिक्री से पूर्णतः अलग हो, (ख) बैंक भुगतान सीधे आपूर्तिकर्ता को करे न कि ग्राहक को नकद दे, और (ग) ग्राहक एजेंट के रूप में क़ब्ज़ा लेकर बैंक को सूचित करे, उसके बाद ही मुराबहा बिक्री प्रस्ताव व स्वीकृति हस्ताक्षरित हो।"
+      ,
+      "keyConcepts": {
+        "en": ["Clear separation between Seller, Buyer, and Agent roles", "Direct payment from financier to supplier prevents sham loans", "Client Wakalah is an exception with strict chronological firewalls", "Agent holds asset in trust (Amanah) while Seller bears loss risk"],
+        "ur": ["بائع، مشتری اور وکیل کے قانونی کردار مکمل طور پر جدا رہیں", "بینک کی طرف سے سپلائر کو براہِ راست ادائیگی کاغذی قرض کو روکتی ہے", "کلائنٹ کو وکیل بنانا صرف استثنائی صورت میں سخت شرائط کے ساتھ جائز ہے", "وکالت کی مدت میں مال وکیل کے پاس امانت اور خطرہ بینک کے ذمے ہوتا ہے"],
+        "ar": ["الفصل التام بين صفة البائع والمشتري والوكيل", "سداد الثمن مباشرة للمورد يمنع صورية التمويل", "توكيل العميل بالشراء استثناء مقيد بضوابط زمنية صارمة", "المال بيد الوكيل أمانة وضمان الهلاك على الموكل حتى البيع"],
+        "hi": ["विक्रेता, खरीदार और एजेंट की भूमिकाओं का स्पष्ट पृथक्करण", "आपूर्तिकर्ता को सीधा भुगतान नक़ली ऋण रोकता है", "ग्राहक को वकील बनाना कड़े चरणबद्ध नियमों के साथ अपवाद है", "एजेंसी अवधि में वस्तु अमानत होती है और जोखिम विक्रेता का रहता है"]
+      },
+      "practicalExample": {
+        "en": "In UAE and Saudi corporate trade finance, when a hospital imports specialized MRI coils via Murabaha, the bank appoints the hospital's biomedical director as purchasing agent to inspect technical specs, wires funds straight to the German manufacturer via Letter of Credit, and only executes the Murabaha Offer & Acceptance after customs clearance and agent possession notice.",
+        "ur": "امارات اور سعودی عرب میں جب کوئی اسپتال مرابحہ کے ذریعے ایم آر آئی آلات درآمد کرتا ہے تو بینک اسپتال کے ماہر کو صرف تکنیکی معائنے کا وکیل بناتا ہے، رقم براہِ راست جرمن کمپنی کو لیٹر آف کریڈٹ کے ذریعے بھیجتا ہے، اور کسٹمز کلیئرنس و اطلاعِ قبضہ کے بعد ہی مرابحہ بیع مکمل کرتا ہے۔",
+        "ar": "في تمويل الشركات بالإمارات والسعودية، عند استيراد مستشفى لأجهزة رنين مغناطيسي بالمرابحة، يوكّل المصرف المدير الهندسي للمستشفى للفحص الفني فقط، ويحوّل الثمن مباشرةً للمصنّع الألماني عبر اعتماد مستندي، ولا يُبرم عقد المرابحة إلا بعد إشعار القبض والتخليص الجمركي.",
+        "hi": "यूएई और सऊदी अरब में जब कोई अस्पताल मुराबहा से एमआरआई उपकरण आयात करता है, तो बैंक अस्पताल के विशेषज्ञ को केवल तकनीकी निरीक्षण हेतु एजेंट बनाता है, राशि सीधे जर्मन निर्माता को लेटर ऑफ़ क्रेडिट से भेजता है और कस्टम क्लियरेंस व क़ब्ज़ा सूचना के बाद ही मुराबहा बिक्री संपन्न करता है।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 8 (Agency in Murabahah)",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI Shariah Board",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": ["bukhari_2400"],
+      "academicSources": [
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 8: Murabaha — Client as Agent (Wakalah)",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["contract_wakalah", "contract_rahn"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 8,
+      "title": {
+        "en": "Page 8: Ownership (Milkiyyah), Physical & Constructive Possession (Qabd), and Risk Transfer (Daman)",
+        "ur": "صفحہ 8: حقیقی ملکیت، مادی و حکمی قبضہ (قبض) اور خطرے کی منتقلی (ضمان)",
+        "ar": "الصفحة ٨: الملكية والقبض الحقيقي والحكمي وانتقال الضمان التجاري",
+        "hi": "पृष्ठ 8: स्वामित्व (मिल्कियत), भौतिक व रचनात्मक क़ब्ज़ा और जोखिम हस्तांतरण (ज़मान)"
+      },
+      "contentEn": "The single most critical litmus test separating authentic Murabaha from disguised interest is whether the seller genuinely acquires ownership (milkiyyah), possession (qabd), and risk of loss (daman) before selling the goods to the customer. If an Islamic bank merely pays a supplier invoice on behalf of a customer who already bought the goods last week, the bank never owned the asset—making any added 'profit' pure riba.\n\nIslamic jurisprudence recognizes two valid forms of possession (qabd) governed by commercial custom (urf): First, Physical Possession (Qabd Haqiqi), where the seller or its authorized agent physically takes delivery of vehicles, machinery, or warehouse stock. Second, Constructive Possession (Qabd Hukmi), where the seller acquires full legal control and risk over identified goods even without moving them physically—for example, receiving negotiable bills of lading in maritime shipping, warehouse delivery receipts conferring exclusive disposal rights, or registered property deeds with keys handed over.\n\nFor constructive possession to be Shariah-valid under IIFA Resolution No. 53 (6/4) and AAOIFI Shariah Standard No. 8, two conditions must coexist simultaneously: (1) the goods must be specifically segregated or identified (not an unallocated fraction of bulk warehouse inventory), and (2) all risks of accidental fire, transit damage, or market loss must legally rest upon the seller from the moment of supplier transfer until the subsequent Murabaha contract is signed. During that critical risk-bearing window, the seller—not the customer—must bear the cost of any takaful asset protection.",
+      "contentUr": "حقیقی شرعی مرابحہ اور پردہ دار سود کے درمیان سب سے فیصلہ کن کسوٹی یہ ہے کہ آیا فروخت کنندہ نے گاہک کو بیچنے سے پہلے شے کی حقیقی ملکیت، قبضہ (قبض) اور نقصان کا خطرہ (ضمان) واقعی اپنے ذمے لیا یا نہیں۔ اگر کوئی بینک محض اس سامان کا بل ادا کر دے جو گاہک پچھلے ہفتے خود خرید چکا تھا، تو بینک کبھی مالک بنا ہی نہیں—چنانچہ اس پر لیا جانے والا ہر اضافہ خالص سود بن جائے گا۔\n\nاسلامی فقہ تجارتی عرف کے مطابق قبضے کی دو معتبر صورتیں تسلیم کرتی ہے: اول، قبضِ حقیقی یعنی بائع یا اس کا مجاز وکیل گاڑی، مشین یا تجارتی سامان کو جسمانی طور پر اپنی تحویل میں لے۔ دوم، قبضِ حکمی (تخلیہ) یعنی بائع کو متعین سامان پر مکمل قانونی تصرف اور اختیار حاصل ہو جائے خواہ اسے جسمانی طور پر منتقل نہ کیا گیا ہو—جیسے بحری ترسیل میں بل آف لیڈنگ (Bill of Lading)، گودام کی تحویل رسید یا جائیداد کی چابیاں اور رجسٹریشن دستاویزات۔\n\nمجمع الفقہ الاسلامی (قرارداد 53) اور ایوفی معیار نمبر 8 کے مطابق قبضِ حکمی کے صحیح ہونے کے لیے دو شرطیں بیک وقت لازم ہیں: (1) سامان الگ اور متعین ہو (گودام کے غیر متعین ڈھیر کا محض فرضی حصہ نہ ہو)، اور (2) آگ لگنے، حادثے یا ترسیل میں نقصان کا پورا قانونی خطرہ سپلائر سے خریداری اور مرابحہ بیع کے درمیان بائع کے ذمے رہے، اور اس وقفے کا تکافل خرچ بھی بائع برداشت کرے۔",
+      "contentAr": "يمثل التحقق من الملكية الحقيقية والقبض وتحمل الضمان قبل إعادة البيع المحكَّ الفاصل بين المرابحة الشرعية الصحيحة والتمويل الربوي المستتر. فلو سدد المصرف فاتورة بضاعة اشتراها العميل لنفسه مسبقاً، لم يتحقق تملك المصرف أصلاً وتحولت الزيادة إلى ربا صريح.\n\nويعتمد الفقه الإسلامي صورتين صحيحتين للقبض وفق العرف التجاري: أولاهما القبض الحقيقي بالحيازة المادية للسلعة أو تسلمها عبر وكيل؛ وثانيتهما القبض الحكمي بالتخلية وتمكين المشتري من التصرف القانوني الكامل في سلعة معيّنة، مثل تسلّم بوليصة الشحن القابلة للتداول أو إيصال المستودع المخوِّل للتصرف الحصري أو مفاتيح العقار وسند ملكيته.\n\nوبموجب قرار مجمع الفقه الإسلامي الدولي رقم ٥٣ ومعيار أيوفي رقم ٨، يشترط لصحة القبض الحكمي تحقق أمرين معاً: تعيّن السلعة وتمييزها بدقة، وانتقال كامل ضمان الهلاك والتلف إلى البائع طوال الفترة الفاصلة بين الشراء الأول وإبرام بيع المرابحة، بما في ذلك تحمله لتكلفة التغطية التكافلية خلال تلك المرحلة.",
+      "contentHi": "वैध मुराबहा और छिपे हुए ब्याज के बीच सबसे निर्णायक कसौटी यह है कि विक्रेता ने ग्राहक को बेचने से पहले वस्तु का वास्तविक स्वामित्व (मिल्कियत), क़ब्ज़ा और हानि जोखिम (ज़मान) सचमुच उठाया या नहीं। यदि कोई बैंक उस सामान का बिल भर दे जिसे ग्राहक पिछले सप्ताह पहले ही खरीद चुका है, तो बैंक कभी स्वामी बना ही नहीं—जिससे हर अतिरिक्त राशि शुद्ध सूद बन जाती है।\n\nइस्लामी न्यायशास्त्र व्यापारिक प्रथा (उर्फ़) के अनुसार क़ब्ज़े के दो वैध रूप स्वीकार करता है: पहला, भौतिक क़ब्ज़ा (क़ब्ज़ हक़ीक़ी), जिसमें विक्रेता या उसका अधिकृत एजेंट वाहन, मशीनरी या माल की वास्तविक सुपुर्दगी लेता है। दूसरा, रचनात्मक क़ब्ज़ा (क़ब्ज़ हुक्मी), जिसमें पहचान किए गए माल पर विक्रेता को पूर्ण क़ानूनी नियंत्रण व अधिकार प्राप्त हो जाता है—जैसे समुद्री शिपिंग में बिल ऑफ़ लैडिंग, वेयरहाउस डिलीवरी रसीद या संपत्ति के पंजीकृत कागज़ व चाबियां।\n\nआईआईएफ़ए प्रस्ताव 53 और एएओआईएफ़आई मानक 8 के अनुसार रचनात्मक क़ब्ज़े के लिए दो शर्तें एक साथ आवश्यक हैं: (1) माल स्पष्ट रूप से चिह्नित व पृथक हो, और (2) आग, दुर्घटना या पारगमन क्षति का संपूर्ण क़ानूनी जोखिम आपूर्तिकर्ता से खरीद और मुराबहा बिक्री के बीच विक्रेता पर रहे—और इस अवधि का तकाफ़ुल खर्च भी विक्रेता स्वयं वहन करे।"
+      ,
+      "keyConcepts": {
+        "en": ["Never refinance goods the customer already owns", "Physical (Haqiqi) and Constructive (Hukmi) Qabd both valid", "Goods must be uniquely identified/segregated for Hukmi Qabd", "Seller bears asset loss risk and takaful during ownership window"],
+        "ur": ["گاہک کے پہلے سے خریدے ہوئے مال پر مرابحہ ہرگز جائز نہیں", "قبضِ حقیقی اور قبضِ حکمی دونوں شرعی شرائط کے ساتھ معتبر ہیں", "قبضِ حکمی کے لیے مال کا متعین اور ممتاز ہونا لازم ہے", "ملکیت کے وقفے میں نقصان کا خطرہ اور تکافل بائع کے ذمے ہے"],
+        "ar": ["لا تصح المرابحة على سلعة يملكها العميل مسبقاً", "القبض الحقيقي والحكمي كلاهما معتبر وفق العرف", "يشترط تمييز السلعة وتعيينها لصحة القبض الحكمي", "يتحمل البائع ضمان التلف وتكلفة التكافل خلال فترة تملكه"],
+        "hi": ["ग्राहक द्वारा पहले से खरीदे माल पर मुराबहा कभी वैध नहीं", "भौतिक और रचनात्मक (हुक्मी) दोनों क़ब्ज़े मान्य हैं", "रचनात्मक क़ब्ज़े के लिए माल का स्पष्ट पृथक्करण आवश्यक है", "स्वामित्व अवधि में हानि जोखिम और तकाफ़ुल विक्रेता का दायित्व है"]
+      },
+      "practicalExample": {
+        "en": "In a Singapore-to-Dubai maritime timber Murabaha, the Islamic bank acquires an endorsed negotiable Bill of Lading naming the bank as consignee and insures the voyage via marine Takaful; if a storm destroys the cargo at sea before the client accepts the Murabaha offer, the loss belongs entirely to the bank, not the client.",
+        "ur": "سنگاپور سے دبئی لکڑی کی بحری درآمد کے مرابحہ میں اسلامی بینک اپنے نام پر بل آف لیڈنگ حاصل کرتا ہے اور بحری تکافل کراتا ہے؛ اگر مرابحہ بیع سے پہلے سمندر میں طوفان سے مال ضائع ہو جائے تو پورا نقصان بینک برداشت کرے گا، گاہک نہیں۔",
+        "ar": "في مرابحة استيراد أخشاب بحراً من سنغافورة إلى دبي، يستلم المصرف بوليصة الشحن المظهّرة باسمه ويغطي الشحنة بتكافل بحري؛ فإذا تلفت البضاعة في البحر قبل قبول العميل لعقد المرابحة تحمّل المصرف الخسارة كاملةً.",
+        "hi": "सिंगापुर से दुबई लकड़ी आयात मुराबहा में इस्लामी बैंक अपने नाम बिल ऑफ़ लैडिंग प्राप्त करता है और समुद्री तकाफ़ुल कराता है; यदि ग्राहक के मुराबहा स्वीकार करने से पहले तूफ़ान में माल नष्ट हो जाए तो पूरी हानि बैंक की होगी, ग्राहक की नहीं।"
+      },
+      "references": [
+        {
+          "title": "IIFA Resolution No. 53 (6/4) on Constructive Possession (Al-Qabd)",
+          "category": "contemporary_resolution",
+          "attribution": "OIC International Islamic Fiqh Academy",
+          "url": "https://iifa-aifi.org/en/"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_saleem",
+          "title": "Islamic Commercial Law",
+          "author": "Muhammad Yusuf Saleem",
+          "publisherOrInstitution": "John Wiley & Sons (ISBN 978-1-118-50406-2)",
+          "chapterOrStandard": "Ownership Transfer, Possession (Qabd) & Liability (Daman) Scope",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119198956"
+        },
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah — Risk & Possession",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        }
+      ],
+      "relatedTopics": ["contract_murabaha", "sector_1_retail"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 9,
+      "title": {
+        "en": "Page 9: Cost Transparency (Ra's al-Mal), Allowable Direct Expenses, and Supplier Discounts",
+        "ur": "صفحہ 9: اصل لاگت کی شفافیت، قابلِ شمول براہِ راست اخراجات اور سپلائر کی رعایتیں",
+        "ar": "الصفحة ٩: شفافية رأس المال والمصروفات المباشرة المسموح بإدراجها وحسومات الموردين",
+        "hi": "पृष्ठ 9: लागत पारदर्शिता (रास अल-माल), अनुमत प्रत्यक्ष व्यय और आपूर्तिकर्ता छूट"
+      },
+      "contentEn": "Because Murabaha is built upon buyer trust in the seller's declared cost (ra's al-mal), classical jurists and AAOIFI Shariah Standard No. 8 establish rigorous accounting boundaries regarding which costs may be added to the acquisition base and which must remain outside it.\n\nAllowable Direct Acquisition Costs: The seller may include the net purchase invoice price paid to the supplier plus verifiable, customary third-party direct expenses incurred specifically to bring the commodity into deliverable condition—such as international freight, customs duties, port clearance fees, independent quality inspection fees, and transit takaful paid to third parties—provided these line items are clearly itemized and disclosed to the buyer before concluding the Murabaha sale.\n\nProhibited Cost Padding: The seller may NEVER secretly inflate the cost base by embedding internal general overhead (such as staff salaries, branch rent, electricity, or management fees) into ra's al-mal, because those expenses are meant to be covered by the transparently negotiated profit margin itself. Even more importantly, any cash discount, trade rebate, or volume kickback granted by the supplier to the seller—whether received at purchase or credited afterward for that specific transaction—MUST be deducted from the disclosed cost base so the buyer benefits directly! Concealing a supplier rebate constitutes khiyanah (breach of trust). If a seller cannot determine exact historical acquisition cost (for instance, mixed bulk inventory), the seller must switch transparently to Musawamah (ordinary negotiated-price sale) rather than estimating falsely under Murabaha.",
+      "contentUr": "چونکہ مرابحہ کی بنیاد بائع کی بیان کردہ اصل لاگت (رأس المال) پر خریدار کے اعتماد پر ہے، اس لیے متقدمین فقہاء اور ایوفی کے معیار نمبر 8 نے نہایت دقیق اکاؤنٹنگ اصول طے کیے ہیں کہ کونسے اخراجات اصل لاگت میں شامل ہو سکتے ہیں اور کونسے نہیں۔\n\nقابلِ شمول براہِ راست اخراجات: بائع سپلائر کو ادا کردہ خالص قیمت کے ساتھ وہ قابلِ تصدیق اور عرفی بیرونی اخراجات شامل کر سکتا ہے جو خاص اسی سامان کو قابلِ فروخت حالت میں لانے کے لیے تیسرے فریق کو ادا کیے گئے ہوں—مثلاً بحری یا بری کرایہ، کسٹمز ڈیوٹی، بندرگاہ کی کلیئرنس فیس، معائنہ فیس اور دورانِ سفر تکافل—بشرطیکہ عقدِ مرابحہ سے پہلے یہ تمام تفصیلات خریدار کے سامنے واضح کر دی جائیں۔\n\nممنوعہ لاگت سازی: بائع ہرگز اپنے اندرونی کاروباری اخراجات مثلاً عملے کی تنخواہیں، دفتر کا کرایہ، بجلی کے بل یا انتظامی فیس کو اصل لاگت میں چھپا کر شامل نہیں کر سکتا، کیونکہ یہ تمام اخراجات واضح طور پر طے شدہ نفع کے مارجن سے پورے ہونے چاہئیں۔ مزید برآں، سپلائر کی طرف سے ملنے والی کوئی بھی رعایت (ڈسکاؤنٹ یا ریبیٹ) خواہ خریداری کے وقت ملے یا بعد میں، اصل لاگت سے منہا کرنا لازم ہے تاکہ خریدار کو اس کا فائدہ پہنچے۔ اگر کسی سامان کی درست اصل لاگت معلوم نہ ہو تو غلط اندازہ لگانے کے بجائے شفاف طور پر ’مساومہ‘ بیع اختیار کی جائے۔",
+      "contentAr": "لما كانت المرابحة قائمةً على ثقة المشتري بصدق البائع في بيان رأس المال، فقد وضع الفقهاء ومعيار أيوفي الشرعي رقم (٨) ضوابط محاسبية صارمة لما يجوز إضافته إلى التكلفة وما يُمنع إدراجه فيها.\n\nالمصروفات المباشرة المسموح بها: يجوز للبائع إدراج صافي ثمن الشراء المدفوع للمورد مضافاً إليه المصروفات المباشرة الحقيقية المدفوعة لأطراف خارجية لجلب السلعة وتهيئتها للتسليم، كالشحن والرسوم الجمركية والتخليص والفحص الفني والتكافل أثناء النقل، شريطة الإفصاح التفصيلي عنها للمشتري قبل إبرام العقد.\n\nالتضخيم المحظور للتكلفة: يُحظر تماماً إدراج المصروفات الإدارية والتشغيلية العامة للبائع — كرواتب الموظفين وإيجار الفروع والكهرباء — ضمن رأس المال، لأن هذه النفقات تُغطى من هامش الربح المعلن. والأهم من ذلك أن أي حسم أو خصم تجاري يمنحه المورد للمؤسسة على الصفقة، سواء وقت الشراء أو لاحقاً، يجب تنزيله من التكلفة لصالح العميل، ويُعدّ إخفاؤه خيانة. وعند تعذر تحديد التكلفة بدقة يُنتقل بشفافية إلى بيع المساومة.",
+      "contentHi": "चूंकि मुराबहा खरीदार के इस विश्वास पर आधारित है कि विक्रेता अपनी मूल लागत (रास अल-माल) सच बताएगा, इसलिए प्राचीन विद्वानों और एएओआईएफ़आई मानक 8 ने स्पष्ट लेखांकन नियम तय किए हैं कि कौन-से व्यय लागत में जुड़ सकते हैं और कौन-से नहीं।\n\nअनुमत प्रत्यक्ष व्यय: विक्रेता आपूर्तिकर्ता को चुकाई शुद्ध खरीद राशि में वे सत्यापित तृतीय-पक्ष प्रत्यक्ष व्यय जोड़ सकता है जो उस विशेष वस्तु को सुपुर्दगी योग्य बनाने में खर्च हुए हों—जैसे मालभाड़ा, सीमा शुल्क, पोर्ट क्लियरेंस, स्वतंत्र गुणवत्ता जांच और पारगमन तकाफ़ुल—बशर्ते अनुबंध से पहले इनका पूरा विवरण खरीदार को दिखाया जाए।\n\nवर्जित लागत वृद्धि: विक्रेता कभी भी अपने सामान्य आंतरिक खर्च—जैसे कर्मचारियों के वेतन, शाखा किराया, बिजली या प्रबंधन शुल्क—को मूल लागत में छिपाकर नहीं जोड़ सकता, क्योंकि ये खर्च पारदर्शी लाभ मार्जिन से पूरे होते हैं। इससे भी महत्वपूर्ण, आपूर्तिकर्ता से मिली कोई भी नकद छूट या रिबेट (चाहे खरीद के समय मिले या बाद में) मूल लागत से घटाई जानी चाहिए ताकि लाभ सीधे खरीदार को मिले। छूट छिपाना विश्वासघात है। यदि सटीक मूल लागत ज्ञात न हो तो झूठा अनुमान लगाने के बजाय स्पष्ट रूप से 'मुसावमा' बिक्री करनी चाहिए।"
+      ,
+      "keyConcepts": {
+        "en": ["Third-party direct freight, customs, and transit takaful may be itemized", "Internal office overhead and staff salaries cannot pad cost base", "All supplier discounts and rebates must reduce buyer's cost base", "Use Musawamah whenever exact acquisition cost is uncertain"],
+        "ur": ["تیسرے فریق کو ادا کردہ کرایہ، کسٹمز اور تکافل تفصیل کے ساتھ شامل ہو سکتے ہیں", "دفتر کے عام اخراجات اور تنخواہیں اصل لاگت میں شامل نہیں کی جا سکتیں", "سپلائر کی تمام رعایتیں اور ڈسکاؤنٹ خریدار کی لاگت کم کریں گے", "اصل لاگت غیر واضح ہو تو مرابحہ کے بجائے مساومہ بیع کریں"],
+        "ar": ["جواز إدراج الشحن والجمارك والتكافل الخارجي مع الإفصاح", "حظر إدراج الرواتب والمصروفات الإدارية العامة في رأس المال", "وجوب تنزيل جميع حسومات الموردين لصالح المشتري", "الانتقال إلى المساومة عند تعذر تحديد التكلفة بدقة"],
+        "hi": ["तृतीय-पक्ष मालभाड़ा, सीमा शुल्क व पारगमन तकाफ़ुल स्पष्ट रूप से जुड़ सकते हैं", "आंतरिक वेतन और कार्यालय व्यय मूल लागत में नहीं जुड़ सकते", "आपूर्तिकर्ता की हर छूट से खरीदार की लागत घटनी चाहिए", "मूल लागत अनिश्चित होने पर मुसावमा बिक्री चुनें"]
+      },
+      "practicalExample": {
+        "en": "An Islamic trade financier in Qatar buys steel billets invoiced at $100,000, receives a 2% prompt-settlement supplier discount ($2,000), and pays $3,000 port clearance. Under AAOIFI Standard No. 8, the lawful Murabaha cost base is strictly $101,000 ($98,000 net + $3,000 clearance)—never $103,000.",
+        "ur": "قطر میں ایک اسلامی تجارتی ادارہ ایک لاکھ ڈالر کا اسٹیل خریدتا ہے، سپلائر سے 2 فیصد نقد رعایت (2,000 ڈالر) حاصل کرتا ہے اور 3,000 ڈالر بندرگاہ کی فیس ادا کرتا ہے۔ ایوفی معیار 8 کے مطابق مرابحہ کی جائز اصل لاگت 101,000 ڈالر ہوگی، ہرگز 103,000 ڈالر نہیں۔",
+        "ar": "في قطر، تشتري مؤسسة تمويل إسلامي حديداً بفاتورة ١٠٠ ألف دولار وتحصل على حسم فوري من المورد بقيمة ٢٠٠٠ دولار وتدفع ٣٠٠٠ دولار للتخليص الجمركي؛ وبموجب معيار أيوفي رقم ٨ تكون التكلفة الشرعية للمرابحة ١٠١ ألف دولار فقط لا ١٠٣ آلاف.",
+        "hi": "क़तर में एक इस्लामी ट्रेड फ़ाइनेंसर $100,000 का स्टील खरीदता है, आपूर्तिकर्ता से 2% शीघ्र-भुगतान छूट ($2,000) पाता है और $3,000 पोर्ट शुल्क देता है। एएओआईएफ़आई मानक 8 के अनुसार वैध मुराबहा लागत $101,000 होगी, $103,000 नहीं।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 8 (Determination of Cost & Supplier Discounts)",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI Shariah Board",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": ["bukhari_2079", "muslim_102"],
+      "academicSources": [
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 8: Murabaha and Musawamah — Cost & Expenses",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["contract_musawamah", "lesson_l1_m1"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 10,
+      "title": {
+        "en": "Page 10: Profit Pricing, Benchmarks, Deferred Terms, and Late-Payment Charity Governance",
+        "ur": "صفحہ 10: نفع کا تعین، بینچ مارک ریٹ، ادھار شرائط اور تاخیرِ ادائیگی پر صدقہ ضابطہ",
+        "ar": "الصفحة ١٠: تسعير الربح والمؤشرات المرجعية والآجال وضوابط الالتزام بالتصدق عند المماطلة",
+        "hi": "पृष्ठ 10: लाभ निर्धारण, बेंचमार्क, स्थगित अवधि और विलंब-भुगतान दान नियम"
+      },
+      "contentEn": "Pricing a Murabaha transaction raises three major contemporary jurisprudential questions that every serious student must master: benchmark referencing, floating vs. fixed margins, and late-payment governance.\n\nFirst, why do many Islamic banks reference a market rate such as SOFR, SAIBOR, EIBOR, or KLIBOR when quoting a Murabaha profit margin? Mufti Muhammad Taqi Usmani explains using his celebrated soft-drink versus prohibited-beverage merchant analogy: using a conventional benchmark purely as an external pricing yardstick BEFORE contract signing to calculate a fixed profit margin on a real halal asset does not itself invalidate the sale—provided every real ownership, possession, and risk requirement is fulfilled—though scholars strongly encourage developing independent Islamic real-economy benchmarks. Crucially, however, once the Murabaha sale is executed, the total price MUST be locked forever; a floating-rate Murabaha whose price moves up or down after sale signing is strictly invalid due to prohibited gharar and riba.\n\nSecond, what happens if a solvent buyer deliberately defaults on installments? Because Shariah strictly bans adding late-payment interest to the seller's revenue, AAOIFI Shariah Standard No. 8 and No. 3 permit an undertaking (iltizam bi-l-tasadduq) whereby a deliberately procrastinating solvent buyer donates a stipulated percentage to verified charitable causes administered under Shariah board oversight—strictly zero dollars may enter the bank's profit or offset its bad-debt reserves. Genuine hardship debtors must instead receive respite under Quran 2:280 without any charity penalty.",
+      "contentUr": "مرابحہ کی قیمت اور نفع طے کرنے میں تین اہم معاصر فقہی سوالات پیش آتے ہیں جنہیں گہرائی سے سمجھنا ضروری ہے: مارکیٹ بینچ مارک کا استعمال، مقررہ بمقابلہ متغیر شرحِ نفع، اور تاخیرِ ادائیگی کا شرعی نظام۔\n\nاول، متعدد اسلامی بینک مرابحہ کا نفع طے کرتے وقت SOFR، SAIBOR یا EIBOR جیسے بینچ مارک ریٹ کا حوالہ کیوں دیتے ہیں؟ مفتی محمد تقی عثمانی حلال مشروب اور حرام مشروب کے تاجر کی معروف مثال سے واضح کرتے ہیں کہ عقدِ بیع سے پہلے صرف نفع کا اندازہ لگانے کے لیے کسی بیرونی پیمانے کو دیکھ لینے سے حقیقی حلال بیع ناجائز نہیں ہوتی بشرطیکہ ملکیت، قبضہ اور خطرے کی تمام شرائط پوری ہوں—تاہم علماء آزاد اسلامی معاشی پیمانوں کی ترقی کی بھرپور حوصلہ افزائی کرتے ہیں۔ البتہ یہ شرط قطعی ہے کہ عقد مکمل ہونے کے بعد کل قیمت ہمیشہ کے لیے منجمد رہے؛ بعد میں شرح تبدیل ہونے والا ’فلوٹنگ ریٹ مرابحہ‘ غرر اور سود کے باعث بالاتفاق ناجائز ہے۔\n\nدوم، اگر استطاعت رکھنے والا خریدار جان بوجھ کر قسطیں روکے تو کیا کیا جائے؟ چونکہ شریعت بائع کو تاخیر سے منافع کمانے کی اجازت نہیں دیتی، اس لیے ایوفی معیار 8 اور 3 کے تحت محض بددیانتی روکنے کے لیے ’التزام بالتصدق‘ (شرعی بورڈ کی نگرانی میں خیراتی اداروں کو صدقہ دینے کا عہد) کی اجازت ہے، جس میں سے ایک روپیہ بھی بینک کی آمدنی نہیں بن سکتا؛ جبکہ واقعی تنگدست مقروض پر یہ صدقہ بھی عائد نہیں کیا جائے گا۔",
+      "contentAr": "يثير تسعير المرابحة ثلاث مسائل فقهية معاصرة بالغة الأهمية: الاسترشاد بالمؤشرات السعرية، وثبات الثمن مقابل تغيره، وضوابط المماطلة في السداد.\n\nأولاً: يشرح المفتي محمد تقي العثماني أن مجرد الاسترشاد بمؤشر سوقي مثل SAIBOR أو EIBOR أو SOFR قبل إبرام العقد لتحديد هامش ربح ثابت على سلعة حلال مملوكة لا يبطل العقد متى استُوفيت كامل شروط التملك والقبض والضمان، وإن كان العلماء يحثّون على تطوير مؤشرات إسلامية مستقلة مرتبطة بالاقتصاد الحقيقي. ولكن بمجرد توقيع عقد المرابحة يصبح الثمن الإجمالي ثابتاً نهائياً؛ أما المرابحة ذات السعر المتغير لاحقاً فباطلة قطعاً للغرر والربا.\n\nثانياً: إذا ماطل مشترٍ موسر عمداً في سداد الأقساط، فإن الشريعة تحرم أي زيادة تعود لدخل البائع، ولذلك أجاز معيارا أيوفي (٣) و(٨) شرط «الالتزام بالتصدق» للردع فحسب، على أن يُصرف المبلغ كاملاً في وجوه الخير تحت إشراف هيئة الرقابة الشرعية دون انتفاع المؤسسة به مطلقاً، مع إعفاء المدين المعسر فعلياً عملاً بالقرآن (٢:٢٨٠).",
+      "contentHi": "मुराबहा के मूल्य निर्धारण में तीन प्रमुख आधुनिक फ़िक़ही प्रश्न सामने आते हैं: बाज़ार बेंचमार्क का उपयोग, निश्चित बनाम परिवर्तनशील लाभ दर, और विलंब भुगतान की व्यवस्था।\n\nपहला, कई इस्लामी बैंक मुराबहा लाभ तय करते समय SOFR, SAIBOR या EIBOR जैसे बाज़ार बेंचमार्क क्यों देखते हैं? मुफ़्ती मुहम्मद तक़ी उस्मानी अपने प्रसिद्ध उदाहरण से स्पष्ट करते हैं कि अनुबंध पर हस्ताक्षर से पहले केवल बाहरी तुलनात्मक मापदंड के रूप में किसी दर को देखकर वैध वस्तु पर निश्चित लाभ तय करने से सौदा अवैध नहीं होता—बशर्ते स्वामित्व, क़ब्ज़ा और जोखिम की सभी शर्तें पूरी हों—हालांकि विद्वान स्वतंत्र इस्लामी आर्थिक बेंचमार्क विकसित करने पर बल देते हैं। किंतु अनुबंध संपन्न होते ही कुल मूल्य स्थायी रूप से स्थिर (फिक्स्ड) हो जाता है; बाद में दर बदलने वाला फ़्लोटिंग-रेट मुराबहा ग़रर और रिबा के कारण पूर्णतः अवैध है।\n\nदूसरा, यदि सक्षम खरीदार जानबूझकर किस्तें रोके तो क्या हो? चूंकि शरीअत विक्रेता को देरी से लाभ कमाने की अनुमति नहीं देती, एएओआईएफ़आई मानक 3 और 8 केवल जानबूझकर चूक रोकने के लिए 'इल्तिज़ाम बित-तसद्दुक़' (शरीअत बोर्ड की निगरानी में दान में जाने वाली राशि) की अनुमति देते हैं—इसका एक भी पैसा बैंक की आय नहीं बन सकता, और वास्तव में विपन्न ऋणी पर यह लागू नहीं होता।"
+      ,
+      "keyConcepts": {
+        "en": ["External pricing benchmark allowed pre-contract, but independent benchmarks preferred", "Total Murabaha sale price MUST remain permanently fixed post-signing", "Floating-rate Murabaha is strictly invalid under Shariah", "Late-payment charity goes 100% to verified causes, never bank income"],
+        "ur": ["عقد سے پہلے بینچ مارک سے اندازہ لگانا جائز، تاہم آزاد اسلامی پیمانے بہتر ہیں", "عقد کے بعد مرابحہ کی کل قیمت ہمیشہ کے لیے متعین اور غیر متبدل رہے گی", "فلوٹنگ ریٹ مرابحہ شرعاً قطعی ناجائز ہے", "تاخیر پر صدقہ سو فیصد خیرات میں جائے گا، بینک کی آمدنی میں ہرگز نہیں"],
+        "ar": ["الاسترشاد بالمؤشر قبل العقد جائز مع تفضيل المؤشرات الإسلامية المستقلة", "ثبات الثمن الإجمالي نهائياً بعد إبرام عقد المرابحة", "المرابحة ذات السعر العائم باطلة شرعاً للغرر والربا", "مبلغ الالتزام بالتصدق يُصرف بالكامل في الخير لا في دخل المصرف"],
+        "hi": ["अनुबंध पूर्व बेंचमार्क संदर्भ वैध, पर स्वतंत्र इस्लामी बेंचमार्क वांछनीय", "हस्ताक्षर के बाद कुल मुराबहा मूल्य सदैव स्थायी रूप से निश्चित रहता है", "फ़्लोटिंग-रेट मुराबहा शरीअत में पूर्णतः अमान्य है", "विलंब दान राशि 100% धर्मार्थ कार्यों में जाती है, बैंक आय में नहीं"]
+      },
+      "practicalExample": {
+        "en": "In Bahrain and Pakistan (under AAOIFI & SBP/SECP governance), an Islamic bank's annual audited financial statement publishes a dedicated Charity Account Note proving that 100% of late-payment charity funds collected from defaulting Murabaha clients were disbursed to registered hospitals and schools approved by the Shariah Board.",
+        "ur": "بحرین اور پاکستان میں اسلامی بینکوں کی سالانہ آڈٹ رپورٹ میں ایک الگ ’خیراتی اکاؤنٹ نوٹ‘ شائع ہوتا ہے جو ثابت کرتا ہے کہ نادہندہ گاہکوں سے وصول شدہ تاخیری صدقہ سو فیصد شرعی بورڈ کے منظور کردہ اسپتالوں اور تعلیمی اداروں کو دیا گیا۔",
+        "ar": "في البحرين وباكستان، تنشر القوائم المالية المدققة للمصارف الإسلامية إيضاحاً مستقلاً لحساب الخيرات يثبت صرف ١٠٠٪ من مبالغ الالتزام بالتصدق المحصّلة من المماطلين في مستشفيات ومدارس معتمدة من الهيئة الشرعية.",
+        "hi": "बहरीन और पाकिस्तान में इस्लामी बैंकों की वार्षिक ऑडिट रिपोर्ट में अलग 'चैरिटी अकाउंट नोट' प्रकाशित होता है जो सिद्ध करता है कि विलंबित ग्राहकों से प्राप्त 100% दान राशि शरीअत बोर्ड द्वारा अनुमोदित अस्पतालों व विद्यालयों में वितरित हुई।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standards No. 3 & No. 8 (Charity Undertaking & Pricing)",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI Shariah Board",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 280,
+          "endAyah": 280,
+          "contextNote": {
+            "en": "Mandates granting respite to debtors experiencing genuine financial hardship.",
+            "ur": "حقیقی تنگدست مقروض کو آسانی پیدا ہونے تک مہلت دینے کا قرآنی حکم۔",
+            "ar": "إلزام الدائن بإنظار المدين المعسر فعلياً إلى ميسرة.",
+            "hi": "वास्तविक कठिनाई से जूझ रहे ऋणी को मोहलत देने का क़ुरआनी आदेश।"
+          },
+          "businessRelevance": {
+            "en": "Exempts genuinely distressed Murabaha buyers from late-payment charity charges.",
+            "ur": "واقعی تنگدست مرابحہ خریدار کو تاخیری صدقہ جرمانے سے مستثنیٰ قرار دیتی ہے۔",
+            "ar": "تعفي مشتري المرابحة المعسر حقاً من أي غرامة أو التزام بالتصدق.",
+            "hi": "वास्तव में संकटग्रस्त मुराबहा खरीदार को विलंब-दान शुल्क से मुक्त करती है।"
+          }
+        }
+      ],
+      "hadithReferences": ["bukhari_2400"],
+      "academicSources": [
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah — Interest Rate as Benchmark & Penalty of Default",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        }
+      ],
+      "relatedTopics": ["contract_murabaha", "lesson_l1_m1"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 11,
+      "title": {
+        "en": "Page 11: Step-by-Step Sequential Documentation & Chronological Audit Checkpoints",
+        "ur": "صفحہ 11: مرابحہ کی مرحلہ وار دستاویز سازی اور زمانی ترتیب کے آڈٹ نکات",
+        "ar": "الصفحة ١١: التسلسل الوثائقي الزمني ونقاط التدقيق الشرعي لعقد المرابحة",
+        "hi": "पृष्ठ 11: चरणबद्ध दस्तावेज़ीकरण और कालानुक्रमिक ऑडिट जांच बिंदु"
+      },
+      "contentEn": "In Islamic contract law, sequence is substance—signing the exact same five documents in the wrong chronological order transforms a lawful trade transaction into a void interest loan. Every Islamic financial institution and commercial trade house executing Murabaha to the Purchase Orderer must enforce five strictly separated, timestamped stages.\n\nStage 1 — Master Framework & Purchase Request (Promise / Wa'd): The client submits a written request identifying the exact commodity specifications, quantity, and preferred third-party vendor, together with a unilateral promise to purchase the goods once the institution acquires them. Notice that NO sale occurs in Stage 1; if the institution wishes to collect a seriousness security deposit (hamish jiddiyyah), it is held strictly in trust as collateral against actual loss if the client breaches a binding promise, never as an advance sale price.\n\nStage 2 — Independent Acquisition from Supplier: The institution (directly or via a separate Agency agreement) issues a Purchase Order to the independent third-party supplier, pays the supplier directly, and receives the invoice in the institution's own name. Stage 3 — Physical or Constructive Possession & Risk Window: The institution obtains verifiable physical or constructive possession (delivery order, bill of lading, or agent possession notice) and assumes full asset risk and transit takaful. Stage 4 — Murabaha Sale Offer & Acceptance: ONLY AFTER Stage 3 is verified by timestamped evidence does the institution issue a formal Murabaha Declaration disclosing exact cost, agreed profit, and fixed deferred total price, which the client signs to conclude the sale and transfer ownership. Stage 5 — Settlement & Collateral Release: The client pays installments on schedule, and any security (rahn) is released upon full payment.",
+      "contentUr": "اسلامی قانونِ عقود میں زمانی ترتیب محض رسمی کارروائی نہیں بلکہ عقد کی اصل روح ہے—اگر وہی پانچ دستاویزات غلط ترتیب سے یا ایک ہی وقت میں دستخط کر دی جائیں تو جائز تجارت ناجائز سودی قرض بن جاتی ہے۔ ہر اسلامی بینک یا تجارتی ادارے کے لیے لازم ہے کہ ’مرابحہ للآمر بالشراء‘ کو پانچ الگ اور تاریخ و وقت کے ساتھ محفوظ مراحل میں نافذ کرے۔\n\nمرحلہ 1 — درخواستِ خریداری اور یکطرفہ وعدہ (وعد): کلائنٹ شے کی مکمل تفصیل، مقدار اور سپلائر کی نشاندہی کے ساتھ تحریری درخواست اور بعد میں خریدنے کا یکطرفہ وعدہ دیتا ہے۔ اس مرحلے میں کوئی بیع منعقد نہیں ہوتی؛ اگر سنجیدگی کی ضمانت (ہامشِ جدیت) لی جائے تو وہ صرف امانت اور ممکنہ حقیقی نقصان کے تحفظ کے لیے رکھی جاتی ہے۔\n\nمرحلہ 2 — آزاد سپلائر سے خریداری: ادارہ براہِ راست (یا الگ وکالت نامے کے تحت) سپلائر کو خریداری آرڈر جاری کرتا ہے، رقم براہِ راست سپلائر کو ادا کرتا ہے اور بل اپنے نام بنواتا ہے۔ مرحلہ 3 — قبضہ اور خطرے کا وقفہ: ادارہ مادی یا حکمی قبضہ (ڈیلیوری آرڈر، بل آف لیڈنگ یا وکیل کی اطلاعِ قبضہ) حاصل کر کے مکمل ضمان اٹھاتا ہے۔ مرحلہ 4 — مرابحہ کا ایجاب و قبول: مرحلہ 3 کی تصدیق کے بعد ہی ادارہ اصل لاگت، متعین نفع اور حتمی قیمت کا اعلان نامہ جاری کرتا ہے جسے کلائنٹ قبول کرتا ہے اور ملکیت منتقل ہو جاتی ہے۔ مرحلہ 5 — ادائیگی اور رہن کی واپسی۔",
+      "contentAr": "يمثل التسلسل الزمني في العقود الإسلامية جوهراً شرعياً لا إجراءً شكلياً؛ فتوقيع الوثائق الخمس نفسها بترتيب خاطئ أو في لحظة واحدة يُسقط صحة البيع ويحوّله إلى تمويل ربوي. ولذلك تفرض المؤسسات المنضبطة خمس مراحل منفصلة وموثقة بالتاريخ والوقت.\n\nالمرحلة الأولى — طلب الشراء والوعد المنفرد: يقدّم العميل طلباً يحدد فيه مواصفات السلعة والمورد المستقل مع وعد منفرد بالشراء بعد تملك المؤسسة. ولا ينعقد هنا أي بيع، وإذا أُخذ هامش جدية فيُحفظ أمانةً لتغطية الضرر الفعلي عند النكول فقط. المرحلة الثانية — الشراء المستقل من المورد: تصدر المؤسسة أمر شراء باسمها وتسدد الثمن مباشرةً للمورد وتستلم الفاتورة باسمها.\n\nالمرحلة الثالثة — القبض وتحمل الضمان: تحوز المؤسسة السلعة قبضاً حقيقياً أو حكمياً موثقاً وتتحمل مخاطرها وتغطيتها التكافلية. المرحلة الرابعة — إيجاب وقبول عقد المرابحة: لا يُبرم عقد البيع إلا بعد التحقق الموثق من تمام المرحلة الثالثة، مع الإفصاح الكامل عن التكلفة والربح والثمن الإجمالي الثابت لتنتقل الملكية للعميل. المرحلة الخامسة — سداد الأقساط وفك الضمانات.",
+      "contentHi": "इस्लामी अनुबंध क़ानून में कालक्रम केवल औपचारिकता नहीं बल्कि अनुबंध का सार है—उन्हीं पाँच दस्तावेज़ों पर गलत क्रम में या एक साथ हस्ताक्षर करने से वैध व्यापार अवैध ब्याज ऋण बन जाता है। प्रत्येक इस्लामी संस्थान को 'मुराबहा लिल-आमिर बिश-शिरा' पाँच अलग, समय-अंकित चरणों में निष्पादित करना होता है।\n\nचरण 1 — क्रय अनुरोध और एकतरफ़ा वचन (वाद): ग्राहक वस्तु के सटीक विवरण, मात्रा और स्वतंत्र आपूर्तिकर्ता के साथ लिखित अनुरोध व स्वामित्व के बाद खरीदने का वचन देता है। इस चरण में कोई बिक्री नहीं होती; यदि गंभीरता जमा राशि (हामिश जिद्दिया) ली जाए तो वह केवल वास्तविक क्षति की सुरक्षा हेतु अमानत रहती है। चरण 2 — आपूर्तिकर्ता से स्वतंत्र खरीद: संस्थान सीधे आपूर्तिकर्ता को क्रय आदेश जारी करता है, सीधा भुगतान करता है और अपने नाम बिल प्राप्त करता है।\n\nचरण 3 — क़ब्ज़ा और जोखिम अवधि: संस्थान सत्यापित भौतिक या रचनात्मक क़ब्ज़ा प्राप्त कर पूरा जोखिम व तकाफ़ुल उठाता है। चरण 4 — मुराबहा विक्रय प्रस्ताव व स्वीकृति: चरण 3 की समय-अंकित पुष्टि के बाद ही संस्थान सटीक लागत, लाभ और निश्चित कुल मूल्य घोषित करता है जिस पर ग्राहक हस्ताक्षर कर स्वामित्व प्राप्त करता है। चरण 5 — किस्तों का भुगतान और ज़मानत की मुक्ति।"
+      ,
+      "keyConcepts": {
+        "en": ["Chronological sequence is substantive, not clerical", "No sale contract may be signed before verified possession", "Hamish Jiddiyyah is trust security, not a down-payment before ownership", "Timestamped audit trail proves real two-step asset transfer"],
+        "ur": ["زمانی ترتیب محض کاغذی کارروائی نہیں بلکہ جواز کی اصل بنیاد ہے", "قبضے کی تصدیق سے پہلے عقدِ مرابحہ پر دستخط ہرگز جائز نہیں", "ہامشِ جدیت امانت ہے، ملکیت سے پہلے بیعانہ یا قیمت نہیں", "تاریخ و وقت کا آڈٹ ریکارڈ حقیقی دو مرحلہ تجارت ثابت کرتا ہے"],
+        "ar": ["التسلسل الزمني شرط موضوعي لصحة المرابحة وليس شكلياً", "يحظر توقيع عقد المرابحة قبل التوثق من القبض الفعلي أو الحكمي", "هامش الجدية أمانة لضمان الضرر الفعلي وليس عربون بيع قبل التملك", "توثيق التواريخ والأوقات يثبت التبادل التجاري الحقيقي"],
+        "hi": ["कालानुक्रमिक क्रम केवल औपचारिकता नहीं, वैधता का आधार है", "सत्यापित क़ब्ज़े से पहले विक्रय अनुबंध पर हस्ताक्षर वर्जित हैं", "हामिश जिद्दिया अमानत सुरक्षा है, स्वामित्व से पूर्व बिक्री अग्रिम नहीं", "समय-अंकित ऑडिट रिकॉर्ड वास्तविक दो-चरणीय व्यापार सिद्ध करता है"]
+      },
+      "practicalExample": {
+        "en": "Digital Murabaha platforms in Saudi Arabia and Oman enforce hard workflow gates in software: the ERP system physically locks the 'Generate Murabaha Sale Offer' button until both the supplier payment wire confirmation AND the signed delivery/possession receipt have been uploaded and timestamped.",
+        "ur": "سعودی عرب اور عمان کے جدید ڈیجیٹل مرابحہ سسٹمز میں سافٹ ویئر کی سطح پر پابندی لگائی جاتی ہے کہ سپلائر کو ادائیگی کی رسید اور دستخط شدہ قبضہ دستاویز اپ لوڈ ہونے سے پہلے ’مرابحہ پیشکش‘ کا بٹن فعال ہی نہیں ہوتا۔",
+        "ar": "في المنصات الرقمية للمرابحة بالسعودية وعُمان، يُغلق النظام الإلكتروني زر إصدار إيجاب عقد المرابحة تلقائياً حتى يتم رفع وتوثيق إيصال التحويل المباشر للمورد وإشعار القبض الموقّع بالوقت والتاريخ.",
+        "hi": "सऊदी अरब और ओमान के डिजिटल मुराबहा प्लेटफ़ॉर्म सॉफ़्टवेयर में सख़्त लॉक लगाते हैं: आपूर्तिकर्ता को सीधे भुगतान की पुष्टि और हस्ताक्षरित क़ब्ज़ा रसीद अपलोड हुए बिना 'मुराबहा विक्रय प्रस्ताव' बटन सक्रिय ही नहीं होता।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 8 (Stages of Murabahah to the Purchase Orderer)",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI Shariah Board",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah — Procedures and Documentation",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        }
+      ],
+      "relatedTopics": ["contract_rahn", "contract_wakalah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 12,
+      "title": {
+        "en": "Page 12: Valid Shariah-Compliant Murabaha vs. Invalid Loan-Disguised Structures",
+        "ur": "صفحہ 12: صحیح شرعی مرابحہ بمقابلہ ناجائز حیلہ جاتی اور سودی ڈھانچے",
+        "ar": "الصفحة ١٢: المرابحة الشرعية الصحيحة مقابل الهياكل الصورية والمقنّعة بالربا",
+        "hi": "पृष्ठ 12: वैध शरीअत-अनुरूप मुराबहा बनाम अवैध ऋण-आधारित छद्म संरचनाएँ"
+      },
+      "contentEn": "Discerning authentic Murabaha from defective or invalid 'Murabaha in name only' is essential for entrepreneurs, bankers, auditors, and Shariah compliance officers alike. Six clear red flags immediately invalidate a purported Murabaha transaction.\n\n1. Simultaneous Signing ('All-in-One Bundle'): Handing the customer the Promise, Agency Agreement, Purchase Order, and final Murabaha Sale Contract to sign together in one sitting voids the sale because the seller signed a sale offer before owning the goods.\n2. Buy-Back / Bay' al-Inah: Buying an asset that the client already owns and immediately reselling it back to the same client on deferred markup is a classic prohibited hilah (legal stratagem) rejected by the majority of classical jurists and AAOIFI.\n3. Unmonitored Cash Disbursement: Crediting cash directly to the customer's current account without verified supplier purchase receipts turns the transaction into a pure cash loan with interest—even if labeled 'Working Capital Murabaha'.\n\n4. Rollover / Repricing on Default: Refinancing an unpaid Murabaha balance into a 'new' larger Murabaha when the buyer cannot pay on time is identical to pre-Islamic riba al-jahiliyyah ('pay now or increase the debt').\n5. Non-Existent or Intangibles Disguised as Goods: Applying Murabaha to pay staff payroll, utility bills, or income taxes—where no tangible lawful asset is bought and resold—is strictly invalid.\n6. Disclaiming All Risk During Ownership: Inserting a clause making the customer liable if the goods burn down in transit while still owned by the bank strips away the very daman that justifies the bank's profit. Whenever any of these six flaws appears, any profit earned is non-compliant and must be purified to charity under Shariah audit rules.",
+      "contentUr": "حقیقی شرعی مرابحہ اور محض نام کے ’کاغذی مرابحہ‘ کے درمیان فرق کی پہچان ہر تاجر، بینکر اور آڈیٹر کے لیے ناگزیر ہے۔ چھ واضح علامتیں ایسی ہیں جن میں سے کوئی ایک بھی پائی جائے تو مرابحہ فاسد یا ناجائز ہو جاتا ہے۔\n\n1۔ یکجا دستخط: ایک ہی نشست میں وعدہ، وکالت نامہ اور حتمی عقدِ مرابحہ سب پر ایک ساتھ دستخط کرا لینا بیع کو باطل کر دیتا ہے کیونکہ فروخت ملکیت سے پہلے ہو گئی۔\n2۔ بیع العینہ (واپسی خریداری): کلائنٹ کی اپنی ملکیت میں موجود شے کو نقد خرید کر اسی کو زیادہ ادھار قیمت پر واپس بیچ دینا جمہور فقہاء اور ایوفی کے نزدیک حرام حیلہ ہے۔\n3۔ کلائنٹ کو براہِ راست نقد ادائیگی: سپلائر کے مستند بل اور خریداری کی تصدیق کے بغیر کلائنٹ کے اکاؤنٹ میں نقد رقم منتقل کر دینا خالص سودی قرض بن جاتا ہے۔\n\n4۔ رول اوور (مدت بڑھانے پر قیمت بڑھانا): وقت پر ادائیگی نہ ہونے پر اسی واجب الادا رقم کو نئے زیادہ نفع والے مرابحہ میں تبدیل کرنا عین ربا الجاہلیہ ہے۔\n5۔ تنخواہوں یا بلوں کے لیے مرابحہ: چونکہ تنخواہ، بجلی کے بل یا ٹیکس کوئی قابلِ بیع اثاثہ نہیں، اس لیے ان کے لیے مرابحہ ہرگز جائز نہیں۔\n6۔ خطرے سے بری الذمہ ہونا: اگر بینک اپنی ملکیت کے دورانیے میں بھی نقصان کی ذمہ داری کلائنٹ پر ڈال دے تو ’الخراج بالضمان‘ ختم ہو جاتا ہے۔ ان خامیوں کی صورت میں حاصل شدہ نفع شرعی آڈٹ کے تحت صدقہ کرنا لازم ہوتا ہے۔",
+      "contentAr": "يمثل التمييز بين المرابحة الشرعية المنضبطة و«المرابحة الصورية» مهارةً حاسمةً لرواد الأعمال والمصرفيين والمدققين. وهناك ست علامات حمراء تبطل صفقة المرابحة فوراً عند وقوع أي منها.\n\n١- التوقيع المتزامن للوثائق في جلسة واحدة: توقيع الوعد والوكالة وعقد البيع النهائي دفعةً واحدةً يبطل البيع لوقوعه قبل التملك. ٢- بيع العينة: شراء أصل يملكه العميل أصلاً ثم إعادة بيعه له بثمن مؤجل أعلى حيلة ربوية محرمة عند جمهور الفقهاء وأيوفي. ٣- تسليم النقد للعميل دون فواتير شراء حقيقية: يحوّل العملية إلى قرض ربوي صريح.\n\n٤- قلب الدَّين (التجديد بزيادة): تمديد أجل المرابحة المتعثرة مقابل ربح جديد هو عين ربا الجاهلية. ٥- تمويل الرواتب والفواتير والضرائب بالمرابحة: لا يصح لانتفاء وجود سلعة مادية تُشترى وتُباع. ٦- إعفاء البائع من ضمان الهلاك خلال فترة تملكه: يسقط شرط الضمان المبرر للربح. ومتى وقع أحد هذه الإخلالات وجب تجنيب العائد وصرفه في وجوه الخير بقرار هيئة الرقابة الشرعية.",
+      "contentHi": "वैध शरीअत-अनुरूप मुराबहा और केवल नाम के 'कागज़ी मुराबहा' के बीच अंतर समझना उद्यमियों, बैंकरों और ऑडिटरों के लिए अत्यंत आवश्यक है। छह स्पष्ट त्रुटियाँ किसी भी मुराबहा को तुरंत अवैध बना देती हैं।\n\n1. एक साथ हस्ताक्षर: एक ही बैठक में वचन, एजेंसी समझौता और अंतिम मुराबहा विक्रय अनुबंध पर साथ-साथ हस्ताक्षर कराना बिक्री को अमान्य करता है क्योंकि स्वामित्व से पूर्व बिक्री हो गई।\n2. बय अल-ईना (बाय-बैक): ग्राहक की पहले से स्वामित्व वाली वस्तु खरीदकर उसी को अधिक उधार मूल्य पर वापस बेचना बहुसंख्यक विद्वानों और एएओआईएफ़आई द्वारा वर्जित छद्म उपाय है।\n3. बिना जांच नकद हस्तांतरण: आपूर्तिकर्ता बिल के बिना सीधे ग्राहक के खाते में नकद जमा कर देना शुद्ध ब्याज ऋण बन जाता है।\n\n4. रोलओवर (देरी पर मूल्य वृद्धि): भुगतान न होने पर बकाया राशि को अधिक लाभ वाले नए मुराबहा में बदलना प्राचीन जाहिलिया रिबा के समान है।\n5. वेतन, बिजली बिल या कर के लिए मुराबहा: जहाँ कोई खरीदी-बेची जाने वाली भौतिक वस्तु ही न हो, वहाँ मुराबहा पूर्णतः अवैध है।\n6. स्वामित्व अवधि में जोखिम से इनकार: यदि बैंक अपने स्वामित्व समय में भी माल नष्ट होने की जिम्मेदारी ग्राहक पर डाल दे तो लाभ का आधार ही समाप्त हो जाता है।"
+      ,
+      "keyConcepts": {
+        "en": ["Never sign Promise, Agency, and Sale Offer in one sitting", "Bay' al-Inah (buy-back from client) is strictly prohibited", "Rollover/repricing unpaid Murabaha is prohibited Riba", "Murabaha cannot finance payroll, taxes, or pure cash needs"],
+        "ur": ["وعدہ، وکالت اور حتمی بیع پر ایک نشست میں دستخط ہرگز نہ کریں", "کلائنٹ کی اپنی چیز خرید کر اسے واپس بیچنا (بیع العینہ) حرام ہے", "ادھار نہ چکنے پر نیا زیادہ قیمت والا رول اوور خالص سود ہے", "تنخواہوں، ٹیکس یا محض نقد ضرورت کے لیے مرابحہ ناجائز ہے"],
+        "ar": ["يُمنع توقيع الوعد والوكالة والبيع في جلسة واحدة", "بيع العينة مع العميل محرم لدى الجمهور وأيوفي", "قلب الدَّين بربح جديد عند التعثر هو عين الربا", "لا تصلح المرابحة لتمويل الرواتب أو الضرائب أو النقد الصرف"],
+        "hi": ["वचन, एजेंसी और बिक्री अनुबंध पर एक साथ हस्ताक्षर वर्जित हैं", "ग्राहक से उसी की वस्तु खरीदकर वापस बेचना (बय अल-ईना) निषिद्ध है", "बकाया मुराबहा पर नया लाभ जोड़कर रोलओवर करना सूद है", "वेतन, कर या शुद्ध नकदी जरूरत के लिए मुराबहा अवैध है"]
+      },
+      "practicalExample": {
+        "en": "When a small business owner in Dubai asks an Islamic bank for $30,000 'Murabaha' to pay staff salaries and overdue electricity bills, the relationship manager rightly refuses Murabaha and explains that operational cash deficits require equity partnership, receivable collection, or Qard Hasan—never fake commodity paperwork.",
+        "ur": "جب دبئی میں ایک چھوٹا کاروباری مالک تنخواہوں اور بجلی کے بلوں کے لیے تیس ہزار ڈالر کا مرابحہ مانگتا ہے تو اسلامی بینک کا افسر مرابحہ سے انکار کرتا ہے اور واضح کرتا ہے کہ ایسے نقد اخراجات کے لیے جعلی مرابحہ کاغذات نہیں بلکہ شراکت یا قرضِ حسنہ اختیار کیا جائے۔",
+        "ar": "عندما يطلب صاحب مشروع في دبي تمويل مرابحة لسداد رواتب الموظفين وفواتير الكهرباء، يرفض المصرف الإسلامي استخدام المرابحة ويوضح أن تغطية السيولة التشغيلية لا تجوز عبر أوراق سلع صورية.",
+        "hi": "जब दुबई में एक लघु व्यवसायी कर्मचारियों के वेतन और बिजली बिल हेतु $30,000 का मुराबहा मांगता है, तो इस्लामी बैंक प्रबंधक सही ढंग से मुराबहा से इनकार करता है और स्पष्ट करता है कि नकद संचालन खर्च हेतु नक़ली वस्तु कागज़ात नहीं बन सकते।"
+      },
+      "references": [
+        {
+          "title": "Mufti Muhammad Taqi Usmani — Some Basic Mistakes in Murabahah Financing",
+          "category": "contemporary_resolution",
+          "attribution": "An Introduction to Islamic Finance (Ch. 4)",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": ["muslim_1598", "muslim_102"],
+      "academicSources": [
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah — Basic Mistakes & Rollover Prohibition",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        }
+      ],
+      "relatedTopics": ["contract_murabaha", "contract_qard"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 13,
+      "title": {
+        "en": "Page 13: Comparative Four-Madhhab Analysis on Murabaha, Promise (Wa'd), and Breach of Trust",
+        "ur": "صفحہ 13: مرابحہ، وعدے کی پابندی اور خیانت کے احکام میں چاروں فقہی مذاہب کا تقابلی مطالعہ",
+        "ar": "الصفحة ١٣: دراسة فقهية مقارنة بين المذاهب الأربعة حول المرابحة والوعد والخيانة",
+        "hi": "पृष्ठ 13: मुराबहा, वचन (वाद) और विश्वासघात पर चार फ़िक़ही मज़हबों का तुलनात्मक विश्लेषण"
+      },
+      "contentEn": "Comparing the Hanafi, Maliki, Shafi'i, and Hanbali schools on Murabaha reveals both broad consensus on core principles and fascinating juristic nuances that directly shaped contemporary international standards.\n\n1. Binding Nature of the Unilateral Promise (Wa'd): Classical jurists debated whether a buyer's unilateral promise to purchase goods after the merchant buys them is religiously recommended only (diyanatan) or judicially enforceable (qada'an). The majority classical view across Hanafi, Shafi'i, and Hanbali manuals treated a bare promise as morally binding but not court-enforceable, whereas key Maliki jurists (notably Ibn Shubrumah and the dominant Maliki position when the promisee incurs financial reliance/expense based on the promise) held the promise legally binding to prevent unjust harm. In 1988 (Resolution No. 40–41), the International Islamic Fiqh Academy (IIFA) adopted this reliance-based Maliki framework for Murabaha to the Purchase Orderer: a unilateral promise is binding if made conditionally upon the institution incurring actual acquisition exposure, while strictly forbidding a mutually binding bilateral promise (muwa'adah) that mimics a premature sale.\n\n2. Remedy Upon Discovering Cost Misrepresentation (Khiyanah): If the buyer later discovers the seller inflated the stated acquisition cost—for instance, claiming $1,000 when the true cost was $900—Imam Abu Hanifah and Imam al-Shafi'i grant the buyer an option either to accept the sale as-is or rescind it (with Abu Yusuf also allowing automatic price reduction); the Maliki school lets the buyer choose rescission unless the seller reduces the price to the true cost plus proportional profit; and the Hanbali school automatically deducts the excess fraud and its proportional markup so the contract remains valid at the truthful base. Understanding these four schools deepens respect for AAOIFI's harmonized protections.",
+      "contentUr": "مرابحہ کے مسائل میں حنفی، مالکی، شافعی اور حنبلی مذاہب کا تقابلی مطالعہ بنیادی اصولوں پر اتفاق کے ساتھ اہم اجتہادی نکات کو واضح کرتا ہے جنہوں نے جدید عالمی معیارات کو تشکیل دیا۔\n\n1۔ یکطرفہ وعدے (وعد) کا قانونی لزوم: متقدمین فقہاء کے درمیان یہ بحث رہی کہ آیا خریدار کا وعدہ صرف اخلاقی و دیانتی طور پر لازم ہے یا عدالتی طور پر بھی نافذ کیا جا سکتا ہے۔ جمہور حنفی، شافعی اور حنبلی فقہاء کے نزدیک عام وعدہ اخلاقی ذمہ داری ہے، جبکہ مالکی فقہ کے راجح قول کے مطابق جب وعدہ کسی سبب سے جڑا ہو اور دوسرا فریق اس پر اعتماد کرتے ہوئے مالی خرچ میں داخل ہو جائے تو ضرر سے بچانے کے لیے وعدہ قضاءً بھی لازم ہو جاتا ہے۔ 1988 میں مجمع الفقہ الاسلامی (قرارداد 40-41) نے اسی مالکی بنیاد پر مرابحہ میں یکطرفہ وعدے کو ملزم قرار دیا، جبکہ دو طرفہ ملزم وعدے (مواعدہ) کو منع کیا تاکہ قبل از ملکیت بیع لازم نہ آئے۔\n\n2۔ لاگت میں خیانت ثابت ہونے کا حکم: اگر بعد میں معلوم ہو کہ بائع نے اصل لاگت بڑھا کر بتائی تھی، تو امام ابوحنیفہؒ اور امام شافعیؒ خریدار کو فسخ یا قبول کا اختیار دیتے ہیں (امام ابویوسفؒ کے نزدیک زائد رقم کم کی جائے گی)، مالکیہ کے نزدیک بائع درست لاگت پر نہ آئے تو خریدار کو فسخ کا حق ہے، جبکہ حنابلہ کے نزدیک زائد رقم اور اس کا متناسب نفع ازخود گھٹا کر بیع برقرار رکھی جاتی ہے۔",
+      "contentAr": "يكشف التحليل المقارن بين المذاهب الحنفي والمالكي والشافعي والحنبلي في المرابحة عن اتفاق واسع في الأصول، مع فروق اجتهادية دقيقة أسهمت مباشرةً في صياغة المعايير الدولية المعاصرة.\n\nأولاً — الإلزام بالوعد المنفرد: رأى جمهور الحنفية والشافعية والحنابلة أن الوعد ملزم ديانةً لا قضاءً، بينما ذهب المالكية في القول المعتمد عندهم إلى إلزام الوعد قضاءً إذا كان معلقاً على سبب ودخل الموعود في كلفة مالية اعتماداً على ذلك الوعد دفعاً للضرر. وقد اعتمد مجمع الفقه الإسلامي الدولي في قراره رقم (٤٠-٤١) عام ١٩٨٨ هذا التأصيل المالكي في المرابحة للآمر بالشراء للوعد المنفرد فقط، مع تحريم المواعدة الملزمة للطرفين لأنها تشبه البيع قبل التملك.\n\nثانياً — أثر الخيانة في بيان التكلفة: إذا تبيّن أن البائع كذب في رأس المال، منح أبو حنيفة والشافعي المشتري خيار الفسخ أو الإمضاء (ورأى أبو يوسف حطّ الزيادة)، وخيّر المالكية المشتري ما لم يحطّ البائع الزيادة، بينما أقرّ الحنابلة استمرار العقد مع إسقاط مقدار الخيانة وما يخصها من الربح تلقائياً.",
+      "contentHi": "मुराबहा पर हनफ़ी, मालिकी, शाफ़ई और हंबली मज़हबों का तुलनात्मक अध्ययन मूल सिद्धांतों पर व्यापक सहमति और उन सूक्ष्म फ़िक़ही अंतरों को स्पष्ट करता है जिनसे आधुनिक अंतरराष्ट्रीय मानक बने हैं।\n\n1. एकतरफ़ा वचन (वाद) की बाध्यता: प्राचीन विद्वानों में विमर्श था कि क्या खरीदार का वचन केवल नैतिक रूप से बाध्यकारी है या न्यायालय द्वारा भी लागू किया जा सकता है। बहुसंख्यक हनफ़ी, शाफ़ई और हंबली दृष्टिकोण इसे नैतिक दायित्व मानते थे, जबकि प्रमुख मालिकी दृष्टिकोण के अनुसार यदि वचन किसी कारण से जुड़ा हो और दूसरा पक्ष उस पर भरोसा कर वित्तीय व्यय कर बैठे, तो हानि रोकने हेतु वह क़ानूनी रूप से बाध्यकारी हो जाता है। 1988 में आईआईएफ़ए (प्रस्ताव 40-41) ने इसी मालिकी सिद्धांत को एकतरफ़ा वचन के लिए अपनाया, जबकि दोनों पक्षों के बाध्यकारी वचन (मुवाअदा) को वर्जित किया।\n\n2. लागत में धोखाधड़ी (ख़ियानत) का उपचार: यदि बाद में पता चले कि विक्रेता ने मूल लागत अधिक बताई थी, तो इमाम अबू हनीफ़ा और इमाम शाफ़ई खरीदार को सौदा रद्द करने या स्वीकारने का विकल्प देते हैं (अबू यूसुफ़ मूल्य घटाने की अनुमति भी देते हैं), मालिकी परंपरा उचित कटौती न होने पर रद्द करने का अधिकार देती है, और हंबली दृष्टिकोण अतिरिक्त धोखा राशि व उसका अनुपातिक लाभ स्वतः घटाकर सही आधार पर बिक्री जारी रखता है।"
+      ,
+      "keyConcepts": {
+        "en": ["Maliki reliance doctrine underpins binding unilateral Wa'd", "Bilateral binding promise (Muwa'adah) is prohibited by IIFA/AAOIFI", "All 4 schools penalize seller cost-misrepresentation (Khiyanah)", "Institutional ijtihad synthesizes classical schools systematically"],
+        "ur": ["مالکی فقہ کے اصول پر یکطرفہ وعدے کا قانونی لزوم قائم ہے", "دو طرفہ ملزم وعدہ (مواعدہ) مجمع الفقہ اور ایوفی کے نزدیک ناجائز ہے", "چاروں مذاہب اصل لاگت میں خیانت پر خریدار کو تحفظ دیتے ہیں", "اجتماعی اجتہاد چاروں مذاہب کے علمی ورثے سے ہم آہنگی پیدا کرتا ہے"],
+        "ar": ["المعتمد المالكي أساس إلزام الوعد المنفرد المرتبط بكلفة مالية", "المواعدة الملزمة للطرفين محظورة لدى المجمع وأيوفي", "المذاهب الأربعة جميعها تحمي المشتري عند الخيانة في التكلفة", "الاجتهاد الجماعي يوفق بين الإرث الفقهي وضرورات الواقع"],
+        "hi": ["मालिकी निर्भरता सिद्धांत बाध्यकारी एकतरफ़ा वचन (वाद) का आधार है", "द्विपक्षीय बाध्यकारी वचन (मुवाअदा) IIFA/AAOIFI द्वारा निषिद्ध है", "चारों मज़हब लागत धोखाधड़ी में खरीदार को संरक्षण देते हैं", "सामूहिक इज्तिहाद प्राचीन परंपराओं का व्यवस्थित समन्वय करता है"]
+      },
+      "practicalExample": {
+        "en": "When a corporate client in Bahrain signs a binding unilateral promise to purchase a crane and later walks away without valid excuse, under AAOIFI Standard No. 8 (based on IIFA Resolution 40–41), the bank may only recover its ACTUAL proven resale loss (e.g., if the crane sells to a third party for $4,000 less than cost)—never the lost expected Murabaha profit margin.",
+        "ur": "جب بحرین میں کوئی کارپوریٹ کلائنٹ کرین خریدنے کا ملزم وعدہ کر کے بلاوجہ مکر جائے تو ایوفی معیار 8 کے تحت بینک صرف اپنا حقیقی ثابت شدہ نقصان (مثلاً تیسرے فریق کو کم قیمت پر فروخت کا فرق) وصول کر سکتا ہے، متوقع نفع ہرگز نہیں۔",
+        "ar": "في البحرين، إذا نكل عميل عن وعد منفرد ملزم بشراء رافعة دون عذر، فلا يحق للمصرف وفق معيار أيوفي (٨) سوى استيفاء الضرر الفعلي المثبت الناتج عن بيعها لطرف ثالث بأقل من التكلفة، ولا يجوز مطالبته بالربح الفائت.",
+        "hi": "बहरीन में यदि कोई कॉर्पोरेट ग्राहक क्रेन खरीदने के बाध्यकारी एकतरफ़ा वचन से बिना उचित कारण पीछे हट जाए, तो एएओआईएफ़आई मानक 8 के अनुसार बैंक केवल अपनी वास्तविक प्रमाणित पुनर्विक्रय हानि वसूल सकता है, अपेक्षित लाभ कभी नहीं।"
+      },
+      "references": [
+        {
+          "title": "IIFA Resolution No. 40–41 (5/2 & 5/3) on Binding Promise in Murabahah",
+          "category": "contemporary_resolution",
+          "attribution": "OIC International Islamic Fiqh Academy (1988)",
+          "url": "https://iifa-aifi.org/en/"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_saleem",
+          "title": "Islamic Commercial Law",
+          "author": "Muhammad Yusuf Saleem",
+          "publisherOrInstitution": "John Wiley & Sons (ISBN 978-1-118-50406-2)",
+          "chapterOrStandard": "Comparative Classical Contract & Promise Rules Scope",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119198956"
+        },
+        {
+          "bookId": "book_visser",
+          "title": "Islamic Finance: Principles and Practice (3rd ed.)",
+          "author": "Hans Visser",
+          "publisherOrInstitution": "Edward Elgar Publishing (2019)",
+          "chapterOrStandard": "Chapter 2: Islamic Law & Chapter 4: Forms of Islamic Finance",
+          "url": "https://www.e-elgar.com/shop/gbp/islamic-finance-9781786433497.html"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "contract_musawamah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 14,
+      "title": {
+        "en": "Page 14: Contemporary Institutional Standards — AAOIFI Standard No. 8, IIFA, and Central Bank Governance",
+        "ur": "صفحہ 14: معاصر ادارہ جاتی معیارات — ایوفی معیار 8، مجمع الفقہ اور مرکزی بینکوں کی نگرانی",
+        "ar": "الصفحة ١٤: المعايير المؤسسية المعاصرة — معيار أيوفي رقم ٨ ومجمع الفقه والرقابة المركزية",
+        "hi": "पृष्ठ 14: समकालीन संस्थागत मानक — AAOIFI मानक 8, IIFA और केंद्रीय बैंक शासन"
+      },
+      "contentEn": "Today's global Murabaha market operates under detailed, codified institutional standards that bridge classical jurisprudence with modern banking supervision and accounting disclosure. Foremost among these is AAOIFI Shariah Standard No. 8 (Murabahah), complemented by AAOIFI Financial Accounting Standard (FAS) 28 (Murabaha and Other Deferred Payment Sales) and IFSB prudential capital-adequacy rules.\n\nKey governance mandates under AAOIFI Shariah Standard No. 8 include: (1) Strict separation between the original supplier and the purchasing client (prohibiting purchasing from the client or an affiliate controlled by the client); (2) Prohibition on charging commitment fees merely for approving a Murabaha credit line, while allowing recovery of actual documented third-party feasibility or legal drafting costs; (3) Clear prohibition on demanding urbun (non-refundable earnest money) prior to executing the actual Murabaha sale contract, restricting pre-contract security strictly to hamish jiddiyyah; (4) Prohibiting automatic contractual entitlement to early-settlement discounts (while permitting voluntary, unconditioned ibra' at the seller's discretion upon early repayment); and (5) Mandatory Shariah audit verification of physical/constructive possession logs.\n\nNational central banks operationalize these standards through binding local circulars: Malaysia's Bank Negara Malaysia (BNM) publishes a comprehensive Murabahah Policy Document under IFSA 2013; the Central Bank of Bahrain and Central Bank of Oman mandate AAOIFI compliance directly; UAE's Higher Shari'ah Authority harmonizes federal banking standards; and in Pakistan, SECP S.R.O. 729(I)/2024 and SBP Islamic Banking circulars enforce AAOIFI-aligned Murabaha compliance across financial institutions.",
+      "contentUr": "آج کی عالمی مرابحہ منڈی مفصل اور مدون ادارہ جاتی معیارات کے تحت کام کرتی ہے جو کلاسیکی فقہ کو جدید بینکاری نگرانی اور اکاؤنٹنگ شفافیت سے جوڑتے ہیں۔ ان میں سرفہرست ایوفی کا شرعی معیار نمبر 8 (مرابحہ) ہے، جس کی تکمیل ایوفی اکاؤنٹنگ معیار FAS 28 اور آئی ایف ایس بی کے احتیاطی ضوابط کرتے ہیں۔\n\nایوفی شرعی معیار نمبر 8 کے بنیادی ضوابط میں شامل ہیں: (1) سپلائر اور خریدار کلائنٹ کا مکمل علیحدہ ہونا (کلائنٹ یا اس کے زیرِ اثر ذیلی کمپنی سے خریداری ممنوع ہے)؛ (2) محض مرابحہ کریڈٹ لمٹ منظور کرنے پر کمٹمنٹ فیس لینے کی ممانعت، البتہ تیسرے فریق کے حقیقی قانونی یا جانچ اخراجات وصول کیے جا سکتے ہیں؛ (3) عقدِ بیع سے پہلے ناقابلِ واپسی بیعانہ (عربون) کی ممانعت اور صرف ہامشِ جدیت کی اجازت؛ (4) قبل از وقت ادائیگی پر رعایت کو معاہدے میں لازمی شرط نہ بنانا (البتہ ادائیگی کے وقت بائع اپنی صوابدید سے ابراء یعنی رعایت دے سکتا ہے)؛ اور (5) قبضے کے ریکارڈ کا باقاعدہ شرعی آڈٹ۔\n\nقومی مرکزی بینک ان اصولوں کو مقامی سرکلرز کے ذریعے نافذ کرتے ہیں: ملائیشیا کا بینک نگارا، بحرین اور عمان کے مرکزی بینک، امارات کی اعلیٰ شرعی اتھارٹی، اور پاکستان میں ایس ای سی پی (S.R.O. 729(I)/2024) و اسٹیٹ بینک آف پاکستان ان کی عملی مثالیں ہیں۔",
+      "contentAr": "يعمل سوق المرابحة العالمي اليوم وفق معايير مؤسسية مفصلة تجمع بين الأصالة الفقهية والرقابة المصرفية الحديثة، وفي طليعتها معيار أيوفي الشرعي رقم (٨) بشأن المرابحة، مقترناً بمعيار المحاسبة المالية (FAS 28) وإرشادات مجلس الخدمات المالية الإسلامية (IFSB).\n\nومن أبرز إلزامات معيار أيوفي رقم (٨): الفصل التام بين المورد والعميل المشتري؛ وحظر تقاضي رسوم ارتباط لمجرد منح سقف ائتماني مع السماح باسترداد تكاليف التقييم الخارجية الفعلية؛ ومنع أخذ العربون قبل انعقاد البيع والاقتصار على هامش الجدية؛ وحظر اشتراط خصم السداد المبكر تعاقدياً مع جواز الإبراء التطوعي غير المشروط عند السداد؛ وإلزامية التدقيق الشرعي لسجلات القبض.\n\nوتطبق البنوك المركزية هذه الضوابط بتشريعات ملزمة: فبنك نيغارا ماليزيا يصدر وثيقة سياسات المرابحة بموجب قانون IFSA 2013، ويعتمد مصرف البحرين المركزي والبنك المركزي العماني معايير أيوفي مباشرةً، وتنسق الهيئة العليا الشرعية في الإمارات المعايير الاتحادية، كما تعتمد الجهات الرقابية في باكستان ضوابط متوافقة مع أيوفي.",
+      "contentHi": "आज का वैश्विक मुराबहा बाज़ार विस्तृत, संहिताबद्ध संस्थागत मानकों के अंतर्गत संचालित होता है जो प्राचीन न्यायशास्त्र को आधुनिक बैंकिंग पर्यवेक्षण से जोड़ते हैं। इनमें प्रमुख है एएओआईएफ़आई शरीअत मानक संख्या 8 (मुराबहा), जिसे एएओआईएफ़आई लेखांकन मानक FAS 28 और आईएफ़एसबी विवेकपूर्ण नियमों का समर्थन प्राप्त है।\n\nएएओआईएफ़आई मानक 8 के प्रमुख शासन नियम हैं: (1) आपूर्तिकर्ता और ग्राहक का पूर्ण पृथक्करण (ग्राहक या उसकी नियंत्रित कंपनी से खरीद निषिद्ध); (2) केवल मुराबहा सीमा मंजूर करने पर कमिटमेंट शुल्क की मनाही, जबकि वास्तविक तृतीय-पक्ष मूल्यांकन लागत ली जा सकती है; (3) वास्तविक बिक्री से पहले गैर-वापसीयोग्य बयाना (उर्बून) की मनाही और केवल हामिश जिद्दिया की अनुमति; (4) शीघ्र भुगतान छूट को अनुबंध में बाध्यकारी शर्त न बनाना (किंतु भुगतान के समय विक्रेता स्वेच्छा से इबरा/छूट दे सकता है); और (5) क़ब्ज़ा अभिलेखों का अनिवार्य शरीअत ऑडिट।\n\nराष्ट्रीय केंद्रीय बैंक इन्हें स्थानीय परिपत्रों से लागू करते हैं: मलेशिया का बैंक नेगारा (BNM Murabahah Policy Document), बहरीन व ओमान के केंद्रीय बैंक, यूएई की हायर शरीअत अथॉरिटी और पाकिस्तान में SECP S.R.O. 729(I)/2024 व SBP परिपत्र इसके प्रमुख उदाहरण हैं।"
+      ,
+      "keyConcepts": {
+        "en": ["AAOIFI SS No. 8 & FAS 28 standardize legal and accounting rules", "No commitment fees merely for credit-line availability", "Early-settlement discount (Ibra') may be voluntary, not pre-stipulated", "National regulators (BNM, CBB, CBO, UAE HSA, SBP/SECP) enforce compliance"],
+        "ur": ["ایوفی معیار 8 اور FAS 28 شرعی و اکاؤنٹنگ ضوابط متعین کرتے ہیں", "محض کریڈٹ لمٹ دینے پر کمٹمنٹ فیس لینا ممنوع ہے", "قبل از وقت ادائیگی پر رعایت (ابراء) اختیاری ہو سکتی ہے، مشروط نہیں", "ملائیشیا، بحرین، عمان، امارات اور پاکستان کے مرکزی ادارے نگرانی کرتے ہیں"],
+        "ar": ["معيار أيوفي ٨ والمعيار المحاسبي FAS 28 يضبطان الجوانب الشرعية والمحاسبية", "حظر رسوم الارتباط مقابل منح السقف الائتماني وحده", "جواز الإبراء التطوعي عند السداد المبكر دون اشتراطه مسبقاً", "البنوك المركزية في ماليزيا والبحرين وعمان والإمارات وباكستان تنفذ الرقابة"],
+        "hi": ["AAOIFI मानक 8 और FAS 28 क़ानूनी व लेखांकन नियम मानकीकृत करते हैं", "केवल क्रेडिट सीमा देने पर कमिटमेंट शुल्क निषिद्ध है", "शीघ्र भुगतान छूट (इबरा) स्वैच्छिक हो सकती है, पूर्व-शर्त नहीं", "मलेशिया, बहरीन, ओमान, यूएई और पाकिस्तान के नियामक अनुपालन सुनिश्चित करते हैं"]
+      },
+      "practicalExample": {
+        "en": "In Malaysia (under Bank Negara Malaysia's Shariah Advisory Council ruling on Ibra'), banks explicitly state an objective ibra' rebate formula for regulatory consumer transparency on early settlement while keeping the underlying Murabaha sale price fixed—illustrating a real jurisdictional nuance compared to strict AAOIFI discretion.",
+        "ur": "ملائیشیا میں بینک نگارا کی شرعی مشاورتی کونسل نے صارفین کے تحفظ کے لیے قبل از وقت ادائیگی پر ابراء (رعایت) کا شفاف فارمولا نافذ کیا ہے، جو بحرین و ایوفی کے خالص صوابدیدی ابراء سے ایک اہم علاقائی فقہی فرق کو واضح کرتا ہے۔",
+        "ar": "في ماليزيا (بموجب قرار المجلس الاستشاري الشرعي لبنك نيغارا)، يُدرج بند إبراء شفاف لحماية المستهلك عند السداد المبكر مع بقاء أصل ثمن المرابحة ثابتاً، مما يوضح فارقاً تنظيمياً وفقهياً واقعياً مقارنةً بنهج الإبراء التقديري الصرف لدى أيوفي.",
+        "hi": "मलेशिया में बैंक नेगारा की शरीअत सलाहकार परिषद ने उपभोक्ता पारदर्शिता हेतु शीघ्र भुगतान पर स्पष्ट इबरा (छूट) सूत्र लागू किया है जबकि मूल मुराबहा मूल्य स्थिर रहता है—जो एएओआईएफ़आई के पूर्ण स्वैच्छिक दृष्टिकोण से एक वास्तविक क्षेत्रीय अंतर दर्शाता है।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standards & IFSB Supervisory Guidance",
+          "category": "regulatory_legal",
+          "attribution": "AAOIFI / IFSB",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 16: Accounting and Auditing Standards",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        },
+        {
+          "bookId": "inst_ifsb",
+          "title": "IFSB Prudential Standards for Murabahah Exposures",
+          "author": "Islamic Financial Services Board",
+          "publisherOrInstitution": "IFSB (Kuala Lumpur)",
+          "chapterOrStandard": "Capital Adequacy & Risk Weights for Murabahah",
+          "url": "https://www.ifsb.org/"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "contract_ijarah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 15,
+      "title": {
+        "en": "Page 15: Global Applications of Murabaha Across Banking, Trade Finance, and SME Markets",
+        "ur": "صفحہ 15: عالمی بینکاری، بین الاقوامی تجارت اور چھوٹے کاروباروں میں مرابحہ کا عملی اطلاق",
+        "ar": "الصفحة ١٥: التطبيقات العالمية للمرابحة في المصارف وتمويل التجارة والمشاريع الصغيرة",
+        "hi": "पृष्ठ 15: वैश्विक बैंकिंग, ट्रेड फ़ाइनेंस और एसएमई बाज़ारों में मुराबहा के अनुप्रयोग"
+      },
+      "contentEn": "Across continents, Murabaha powers hundreds of billions of dollars in real-economy asset acquisition and cross-border commerce. Examining real applications across seven distinct jurisdictions reveals how versatile yet regulated this contract has become.\n\nIn Saudi Arabia (SAMA-supervised) and the UAE (Central Bank of the UAE), Murabaha underpins commercial fleet procurement, construction materials supply chains, medical diagnostics equipment, and import Letters of Credit (LC Murabaha) connecting Gulf ports to Asian and European manufacturers. In Malaysia and Indonesia, Islamic commercial banks and cooperatives deploy Murabaha for halal food-processing machinery, agricultural inputs, and retail inventory replenishment. In the United Kingdom (PRA/FCA-regulated), licensed Islamic banks offer commercial real-estate and trade-commodity Murabaha tailored to SMEs and international buyers seeking riba-free financing under English contract law.\n\nIn South Africa and Nigeria, non-interest banks use Murabaha to finance delivery vans, solar inverters, and wholesale grocery stock for entrepreneurs previously excluded from ethical credit. In Turkey, participation banks (Katılım Bankaları) are especially renowned for direct supplier-payment trade Murabaha ('kurumsal finansman desteği'), paying hardware, fabric, and machinery vendors directly on invoice verification so virtually every lira backs genuine physical commerce. In Pakistan (SBP-regulated), Murabaha remains a mainstay of agricultural input financing, textile cotton procurement, and pharmaceutical raw-material imports. Multilaterally, the International Islamic Trade Finance Corporation (ITFC, part of the IsDB Group) utilizes syndicated Murabaha to finance vital energy, fertilizer, and food imports across developing OIC member states.",
+      "contentUr": "عالمی سطح پر مرابحہ سینکڑوں ارب ڈالر کی حقیقی تجارتی سرگرمیوں اور بین الاقوامی درآمد و برآمد کو سہارا دیتا ہے۔ مختلف براعظموں کے عملی اطلاقات سے واضح ہوتا ہے کہ یہ عقد کس قدر جامع اور کارآمد ہے۔\n\nسعودی عرب اور متحدہ عرب امارات میں مرابحہ کمرشل گاڑیوں، تعمیراتی سامان، طبی تشخیصی آلات اور درآمدی لیٹر آف کریڈٹ (LC Murabaha) کے ذریعے خلیجی بندرگاہوں کو ایشیا اور یورپ کے کارخانوں سے جوڑتا ہے۔ ملائیشیا اور انڈونیشیا میں اسلامی بینک اور کواپریٹوز حلال فوڈ پروسیسنگ مشینری، زرعی مداخل اور ریٹیل اسٹاک کے لیے مرابحہ فراہم کرتے ہیں۔ برطانیہ میں لائسنس یافتہ اسلامی بینک انگلش کنٹریکٹ لا کے تحت تجارتی جائیداد اور بین الاقوامی تجارت کے لیے سودی نظام سے پاک مرابحہ پیش کرتے ہیں۔\n\nجنوبی افریقہ اور نائیجیریا میں غیر سودی بینک سولر سسٹمز، ڈیلیوری گاڑیوں اور تھوک سامان کے لیے مرابحہ استعمال کرتے ہیں۔ ترکی کے شرکت بینک (Katılım Bankaları) براہِ راست سپلائر کو ادائیگی پر مبنی تجارتی مرابحہ کے لیے عالمی شہرت رکھتے ہیں جس میں رقم ہمیشہ حقیقی خریداری بل پر ادا ہوتی ہے۔ پاکستان میں کپاس، کھاد اور ادویات کے خام مال کے لیے مرابحہ وسیع پیمانے پر رائج ہے، جبکہ عالمی سطح پر آئی ایس ڈی بی گروپ کا ادارہ ITFC رکن ممالک کے لیے خوراک اور توانائی کی درآمدات مرابحہ کے ذریعے فنانس کرتا ہے۔",
+      "contentAr": "يحرّك عقد المرابحة عالمياً مئات المليارات من الدولارات في تمويل الأصول الحقيقية والتجارة العابرة للحدود عبر سبع بيئات تنظيمية متنوعة.\n\nففي السعودية والإمارات يمول المرابحة أساطيل النقل ومواد البناء والأجهزة الطبية والاعتمادات المستندية للاستيراد. وفي ماليزيا وإندونيسيا تدعم المصارف الإسلامية والتعاونيات مصانع الأغذية الحلال والمدخلات الزراعية وتجديد مخزون التجزئة عبر المرابحة. وفي المملكة المتحدة توفر المصارف الإسلامية المرخصة مرابحة العقارات التجارية والسلع ضمن القانون الإنجليزي.\n\nأما في جنوب أفريقيا ونيجيريا فتُمكّن المصارف اللاربوية أصحاب المشاريع من اقتناء مركبات التوزيع وأنظمة الطاقة الشمسية والمخزون بالجملة. وتتميز بنوك المشاركة في تركيا بنموذج منضبط يعتمد السداد المباشر للموردين مقابل فواتير حقيقية. وفي باكستان تسهم المرابحة في تمويل مدخلات الزراعة والنسيج والأدوية، بينما توظف المؤسسة الدولية الإسلامية لتمويل التجارة (ITFC) التابعة لمجموعة البنك الإسلامي للتنمية المرابحة المشتركة لتمويل واردات الغذاء والطاقة الحيوية للدول الأعضاء.",
+      "contentHi": "विश्व भर में मुराबहा सैकड़ों अरब डॉलर की वास्तविक अर्थव्यवस्था की संपत्ति खरीद और सीमा-पार व्यापार को संचालित करता है। सात विविध क्षेत्रों के उदाहरण इसकी व्यापक उपयोगिता दर्शाते हैं।\n\nसऊदी अरब और संयुक्त अरब अमीरात में मुराबहा वाणिज्यिक वाहन बेड़े, निर्माण सामग्री, चिकित्सा उपकरणों और आयात लेटर ऑफ़ क्रेडिट को वित्तपोषित करता है। मलेशिया और इंडोनेशिया में इस्लामी बैंक और सहकारी समितियां हलाल फ़ूड-प्रोसेसिंग मशीनरी, कृषि सामग्री और रिटेल स्टॉक के लिए मुराबहा प्रदान करते हैं। ब्रिटेन में लाइसेंस प्राप्त इस्लामी बैंक इंग्लिश कॉन्ट्रैक्ट लॉ के अंतर्गत व्यापारिक संपत्ति और ट्रेड मुराबहा उपलब्ध कराते हैं।\n\nदक्षिण अफ़्रीका और नाइजीरिया में ब्याज-मुक्त बैंक डिलीवरी वैन, सोलर इन्वर्टर और थोक किराना स्टॉक हेतु मुराबहा देते हैं। तुर्की के पार्टिसिपेशन बैंक सीधे आपूर्तिकर्ता को बिल-सत्यापित भुगतान वाले ट्रेड मुराबहा के लिए प्रसिद्ध हैं। पाकिस्तान में कृषि सामग्री, कपास और दवा कच्चे माल हेतु मुराबहा प्रमुख है, जबकि बहुपक्षीय स्तर पर IsDB समूह का ITFC सदस्य देशों के खाद्य और ऊर्जा आयात को सिंडिकेटेड मुराबहा से वित्तपोषित करता है।"
+      ,
+      "keyConcepts": {
+        "en": ["Powers trade LCs, machinery, fleets, and inventory globally", "Turkish participation banks model strict direct-to-vendor payment", "UK licensed Islamic banks operate Murabaha under English law", "IsDB/ITFC uses syndicated Murabaha for strategic sovereign trade"],
+        "ur": ["عالمی سطح پر درآمدی ایل سی، مشینری اور اسٹاک کی خریداری میں مرکزی کردار", "ترکی کے شرکت بینک براہِ راست سپلائر کو ادائیگی کا مثالی ماڈل رکھتے ہیں", "برطانیہ میں لائسنس یافتہ اسلامی بینک انگلش لا کے تحت مرابحہ فراہم کرتے ہیں", "آئی ایس ڈی بی/ITFC اہم خوراک و توانائی کی تجارت میں مرابحہ استعمال کرتا ہے"],
+        "ar": ["يمول الاعتمادات المستندية والآلات والمخزون عبر القارات", "بنوك المشاركة التركية نموذج صارم للسداد المباشر للمورد", "المصارف الإسلامية في بريطانيا تطبق المرابحة وفق القانون الإنجليزي", "مؤسسة ITFC التابعة للبنك الإسلامي للتنمية تمول التجارة الاستراتيجية بالمرابحة"],
+        "hi": ["वैश्विक ट्रेड एलसी, मशीनरी और इन्वेंटरी खरीद का प्रमुख माध्यम", "तुर्की पार्टिसिपेशन बैंक सीधे आपूर्तिकर्ता भुगतान का आदर्श मॉडल हैं", "ब्रिटेन के लाइसेंस प्राप्त इस्लामी बैंक इंग्लिश लॉ के तहत मुराबहा चलाते हैं", "IsDB/ITFC रणनीतिक खाद्य व ऊर्जा व्यापार के लिए सिंडिकेटेड मुराबहा करता है"]
+      },
+      "practicalExample": {
+        "en": "The International Islamic Trade Finance Corporation (ITFC, IsDB Group) structures a $50 million syndicated import Murabaha enabling a West African agricultural cooperative to purchase certified fertilizer directly from producers, with independent port inspection verifying possession before resale.",
+        "ur": "آئی ایس ڈی بی گروپ کا ادارہ ITFC پچاس ملین ڈالر کا مشترکہ درآمدی مرابحہ ترتیب دیتا ہے جس کے ذریعے مغربی افریقہ کی زرعی کوآپریٹو براہِ راست تیار کنندگان سے کھاد حاصل کرتی ہے اور بندرگاہ پر آزاد معائنہ قبضے کی تصدیق کرتا ہے۔",
+        "ar": "تهيكل المؤسسة الدولية الإسلامية لتمويل التجارة (ITFC) مرابحة استيراد مشتركة بقيمة ٥٠ مليون دولار لتمكين تعاونية زراعية في غرب أفريقيا من شراء الأسمدة مباشرةً من المنتجين مع فحص مستقل للقبض في الميناء قبل إعادة البيع.",
+        "hi": "IsDB समूह का ITFC $50 मिलियन का सिंडिकेटेड आयात मुराबहा तैयार करता है जिससे पश्चिम अफ़्रीका की कृषि सहकारी समिति सीधे उत्पादकों से उर्वरक खरीदती है और बंदरगाह पर स्वतंत्र जांच पुनर्विक्रय से पहले क़ब्ज़ा सत्यापित करती है।"
+      },
+      "references": [
+        {
+          "title": "Islamic Development Bank (IsDB) & ITFC Trade Finance Portal",
+          "category": "regulatory_legal",
+          "attribution": "Islamic Development Bank Group",
+          "url": "https://www.isdb.org/"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_warde_2",
+          "title": "Islamic Finance in the Global Economy (2nd ed.)",
+          "author": "Ibrahim Warde",
+          "publisherOrInstitution": "Edinburgh University Press (2010)",
+          "chapterOrStandard": "Chapter 6: Country Differences & Chapter 7: Financial Products",
+          "url": "https://www.jstor.org/stable/10.3366/j.ctv2f4vm3z"
+        }
+      ],
+      "relatedTopics": ["sector_1_retail", "sector_13_import_export"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 16,
+      "title": {
+        "en": "Page 16: Worked Numerical Calculations — Cost Allocation, Deferred Installments, and Early-Settlement Ibra'",
+        "ur": "صفحہ 16: عملی عددی حسابات — لاگت کا تعین، ادھار اقساط اور قبل از وقت ادائیگی پر ابراء",
+        "ar": "الصفحة ١٦: أمثلة حسابية تطبيقية — احتساب التكلفة والأقساط المؤجلة والإبراء المبكر",
+        "hi": "पृष्ठ 16: व्यावहारिक संख्यात्मक गणनाएँ — लागत निर्धारण, स्थगित किस्तें और शीघ्र भुगतान इबरा"
+      },
+      "contentEn": "Translating Murabaha juristic rules into error-free numbers is vital for finance officers and business owners alike. Let us walk through three realistic worked calculations step by step.\n\nExample 1 — Complete Acquisition Cost & Fixed Markup: A bakery in Kuala Lumpur needs an industrial oven listed at $40,000. The Islamic bank purchases it directly from the manufacturer, receives a $1,000 trade cash discount (net invoice = $39,000), pays $1,800 international shipping, $1,200 customs duty, and $400 transit marine takaful. Note that the bank's internal $600 staff processing overhead CANNOT be added to cost. Therefore, the verified disclosed Cost Base (Ra's al-Mal) = $39,000 + $1,800 + $1,200 + $400 = $42,400. The bank and bakery agree on a fixed 10% total markup for a 24-month deferred term: Agreed Profit = $4,240. Total Fixed Murabaha Sale Price = $46,640. Monthly Installment = $46,640 ÷ 24 = $1,943.33. Notice: this $46,640 ceiling is locked permanently.\n\nExample 2 — Partial Pre-Contract Security Deposit (Hamish Jiddiyyah): Suppose the bakery placed $4,240 as hamish jiddiyyah before acquisition. Once the Murabaha Sale Contract is signed at $46,640, the parties mutually agree to apply that $4,240 toward the first payment, leaving net deferred balance = $42,400 across 24 monthly installments ($1,766.67/month).\n\nExample 3 — Voluntary Early Settlement (Ibra'): Suppose after paying 12 months ($23,320 of the $46,640 contract), the bakery receives an export windfall and settles early. Under strict AAOIFI rules, the remaining legal debt is $23,320, and the bank may unilaterally grant a voluntary goodwill rebate (ibra') of, say, $1,800—accepting $21,520 in full settlement—provided this rebate was NEVER made an enforceable pre-contractual condition linked to time.",
+      "contentUr": "مرابحہ کے فقہی اصولوں کو درست حساب کتاب میں ڈھالنا مالیاتی افسران اور کاروباری مالکان دونوں کے لیے نہایت اہم ہے۔ آئیے تین عملی عددی مثالوں کا مرحلہ وار جائزہ لیتے ہیں۔\n\nمثال 1 — اصل لاگت اور متعین نفع کا حساب: کوالالمپور کی ایک بیکری کو صنعتی اوون چاہیے جس کی فہرست قیمت 40,000 ڈالر ہے۔ اسلامی بینک اسے براہِ راست تیار کنندہ سے خریدتا ہے، 1,000 ڈالر کی تجارتی رعایت ملتی ہے (خالص بل = 39,000 ڈالر)، اس پر 1,800 ڈالر شپنگ، 1,200 ڈالر کسٹمز ڈیوٹی اور 400 ڈالر سفری تکافل ادا کرتا ہے۔ بینک کے اپنے دفتر کا 600 ڈالر کا انتظامی خرچ لاگت میں شامل نہیں ہوگا۔ چنانچہ اصل لاگت (رأس المال) = 39,000 + 1,800 + 1,200 + 400 = 42,400 ڈالر۔ دو سال کی مدت پر 10 فیصد مقررہ نفع = 4,240 ڈالر۔ کل حتمی مرابحہ قیمت = 46,640 ڈالر، اور ماہانہ قسط = 1,943.33 ڈالر (24 ماہ)۔ یہ کل قیمت ہمیشہ کے لیے مستقل رہے گی۔\n\nمثال 2 — ہامشِ جدیت کا اطلاق: اگر بیکری نے خریداری سے پہلے 4,240 ڈالر ہامشِ جدیت بطور ضمانت جمع کرائے ہوں تو عقدِ مرابحہ کے بعد باہمی رضامندی سے وہ رقم ابتدائی ادائیگی میں شمار ہو کر بقیہ 42,400 ڈالر کی 24 اقساط (1,766.67 ڈالر ماہانہ) بن جائیں گی۔\n\nمثال 3 — قبل از وقت ادائیگی پر اختیاری ابراء: اگر بیکری بارہ قسطوں (23,320 ڈالر) کے بعد باقی رقم یکمشت ادا کر دے تو ایوفی معیار کے تحت بینک اپنی خوشی سے مثلاً 1,800 ڈالر کی یکطرفہ رعایت (ابراء) دے کر 21,520 ڈالر پر کھاتہ بند کر سکتا ہے، بشرطیکہ یہ رعایت معاہدے میں پیشگی شرط نہ رکھی گئی ہو۔",
+      "contentAr": "يمثل تحويل الضوابط الفقهية للمرابحة إلى حسابات رقمية دقيقة مهارةً ضروريةً للمديرين الماليين ورواد الأعمال. وفيما يلي ثلاثة أمثلة حسابية تطبيقية متكاملة.\n\nالمثال الأول — احتساب التكلفة والربح الثابت: تحتاج مخبزة في كوالالمبور إلى فرن صناعي سعره المعلن ٤٠ ألف دولار. يشتريه المصرف الإسلامي مباشرةً ويحصل على خصم تجاري بقيمة ١٠٠٠ دولار (صافي الفاتورة ٣٩ ألفاً)، ويدفع ١٨٠٠ للشحن و١٢٠٠ للجمارك و٤٠٠ للتكافل أثناء النقل، بينما تُستبعد نفقات الموظفين الداخلية (٦٠٠ دولار). فتصبح التكلفة المفصح عنها ٤٢٬٤٠٠ دولار. وباتفاق على ربح ثابت بنسبة ١٠٪ لمدة ٢٤ شهراً (٤٬٢٤٠ دولاراً)، يصبح الثمن الإجمالي الثابت ٤٦٬٦٤٠ دولاراً، والقسط الشهري ١٬٩٤٣٫٣٣ دولاراً لا يقبل الزيادة أبداً.\n\nالمثال الثاني — تسوية هامش الجدية: إذا أودعت المخبزة ٤٬٢٤٠ دولاراً كهامش جدية قبل التملك، يجوز بعد إبرام عقد المرابحة احتسابه دفعةً أولى ليُقسّط الرصيد المتبقي (٤٢٬٤٠٠ دولار) على ٢٤ قسطاً شهرياً بقيمة ١٬٧٦٦٫٦٧ دولاراً.\n\nالمثال الثالث — الإبراء التطوعي عند السداد المبكر: إذا سددت المخبزة نصف الأقساط (٢٣٬٣٢٠ دولاراً) ثم رغبت بالسداد الكامل مبكراً، يجوز للمصرف وفق معيار أيوفي منح إبراء طوعي غير مشروط مسبقاً بقيمة ١٬٨٠٠ دولار مثلاً، فيستلم ٢١٬٥٢٠ دولاراً لتسوية العقد.",
+      "contentHi": "मुराबहा के फ़िक़ही नियमों को सटीक संख्यात्मक गणना में उतारना वित्त अधिकारियों और व्यवसायियों के लिए आवश्यक है। आइए तीन व्यावहारिक उदाहरण देखते हैं।\n\nउदाहरण 1 — लागत गणना और निश्चित लाभ: कुआलालंपुर की एक बेकरी को $40,000 का औद्योगिक ओवन चाहिए। इस्लामी बैंक इसे सीधे निर्माता से खरीदता है, $1,000 व्यापारिक छूट पाता है (शुद्ध बिल = $39,000), $1,800 शिपिंग, $1,200 सीमा शुल्क और $400 पारगमन तकाफ़ुल चुकाता है। बैंक का अपना $600 आंतरिक प्रशासनिक व्यय लागत में नहीं जुड़ेगा। अतः सत्यापित मूल लागत (रास अल-माल) = $39,000 + $1,800 + $1,200 + $400 = $42,400। 24 माह के लिए तय 10% कुल लाभ = $4,240। कुल निश्चित मुराबहा विक्रय मूल्य = $46,640। मासिक किस्त = $46,640 ÷ 24 = $1,943.33। यह कुल मूल्य स्थायी रूप से स्थिर रहेगा।\n\nउदाहरण 2 — हामिश जिद्दिया समायोजन: यदि बेकरी ने खरीद से पहले $4,240 हामिश जिद्दिया जमा किया था, तो मुराबहा हस्ताक्षर के बाद आपसी सहमति से इसे प्रथम भुगतान मानकर शेष $42,400 की 24 किस्तें ($1,766.67 प्रति माह) बन जाएँगी।\n\nउदाहरण 3 — स्वैच्छिक शीघ्र भुगतान छूट (इबरा): यदि 12 किस्तें ($23,320) चुकाने के बाद बेकरी शेष राशि एकमुश्त चुकाए, तो एएओआईएफ़आई नियमों के अनुसार बैंक स्वेच्छा से $1,800 की एकतरफ़ा छूट (इबरा) देकर $21,520 में खाता बंद कर सकता है—बशर्ते यह छूट अनुबंध में पूर्व-शर्त न रही हो।"
+      ,
+      "keyConcepts": {
+        "en": ["Discounts reduce Ra's al-Mal; internal overhead never adds to it", "Deferred Murabaha price is fixed permanently at contract signing", "Hamish Jiddiyyah converts to down-payment only after sale signing", "Voluntary Ibra' rewards early settlement without violating Riba rules"],
+        "ur": ["رعایت اصل لاگت کم کرتی ہے اور اندرونی اخراجات لاگت میں نہیں جڑتے", "عقد کے وقت طے شدہ کل ادھار قیمت ہمیشہ مستقل رہتی ہے", "ہامشِ جدیت عقدِ بیع کے بعد ہی ابتدائی ادائیگی میں شمار ہو سکتا ہے", "اختیاری ابراء سودی اصول توڑے بغیر جلد ادائیگی میں سہولت دیتا ہے"],
+        "ar": ["الحسم يخفض رأس المال والمصروفات الداخلية لا تُضاف إليه", "يثبت الثمن الإجمالي للمرابحة نهائياً عند التوقيع", "لا يتحول هامش الجدية لدفعة أولى إلا بعد إبرام عقد البيع", "الإبراء التطوعي ييسر السداد المبكر دون الوقوع في شبهة الربا"],
+        "hi": ["छूट से मूल लागत घटती है और आंतरिक खर्च लागत में नहीं जुड़ते", "अनुबंध हस्ताक्षर पर कुल स्थगित मूल्य स्थायी रूप से स्थिर होता है", "हामिश जिद्दिया बिक्री के बाद ही अग्रिम भुगतान में समायोजित होता है", "स्वैच्छिक इबरा बिना रिबा के शीघ्र भुगतान को प्रोत्साहित करता है"]
+      },
+      "practicalExample": {
+        "en": "Build a 5-row verification worksheet for any Murabaha quote before signing: (1) Supplier net invoice, (2) Itemized third-party freight/customs, (3) Verified Ra's al-Mal subtotal, (4) Fixed profit amount, and (5) Locked total price divided by exact installment count.",
+        "ur": "کسی بھی مرابحہ پیشکش پر دستخط سے پہلے پانچ سطروں کی جانچ شیٹ بنائیں: (1) سپلائر کا خالص بل، (2) تیسرے فریق کے کرایہ و کسٹمز، (3) تصدیق شدہ اصل لاگت، (4) متعین نفع، اور (5) حتمی کل قیمت تقسیم قسطوں کی تعداد۔",
+        "ar": "أعدّ جدول تحقق من خمسة بنود قبل توقيع أي عرض مرابحة: صافي فاتورة المورد، والمصروفات الخارجية المفصلة، ومجموع رأس المال الموثق، ومبلغ الربح الثابت، والثمن الإجمالي النهائي مقسوماً على عدد الأقساط.",
+        "hi": "किसी भी मुराबहा प्रस्ताव पर हस्ताक्षर से पहले पाँच-पंक्ति सत्यापन तालिका बनाएं: (1) आपूर्तिकर्ता शुद्ध बिल, (2) तृतीय-पक्ष शिपिंग/सीमा शुल्क, (3) सत्यापित मूल लागत, (4) निश्चित लाभ राशि, और (5) स्थिर कुल मूल्य विभाजित किस्तों की संख्या।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Financial Accounting Standard (FAS) 28 — Murabaha Accounting",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI Accounting Board",
+          "url": "https://aaoifi.com/"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 8: Murabaha — Accounting, Rebate & Calculation Examples",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["contract_murabaha", "contract_musawamah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 17,
+      "title": {
+        "en": "Page 17: Risk Management, Collateral (Rahn), Third-Party Guarantees (Kafalah), and Takaful",
+        "ur": "صفحہ 17: خطرات کا انتظام، رہن، تیسرے فریق کی ضمانت (کفالہ) اور تکافل تحفظ",
+        "ar": "الصفحة ١٧: إدارة المخاطر والرهن والكفالة والتغطية التكافلية في المرابحة",
+        "hi": "पृष्ठ 17: जोखिम प्रबंधन, गिरवी (रहन), तृतीय-पक्ष गारंटी (कफ़ाला) और तकाफ़ुल"
+      },
+      "contentEn": "Because an Islamic financier in Murabaha cannot impose compounding default interest and genuinely holds commodity risk prior to resale, prudent risk management is essential to institutional stability. IFSB risk-management guidelines and Muhammad Ayub's Chapter 15 distinguish four distinct risk exposures in Murabaha and their Shariah-compliant mitigations.\n\n1. Asset & Transit Risk (Pre-Sale Window): Between supplier purchase and Murabaha contract signing, the institution bears full ownership liability. Mitigation: secure immediate marine or cargo Takaful in the institution's name, inspect supplier quality independently, and keep the ownership-to-resale transit window operationally well-coordinated without collapsing legal sequence.\n2. Promise-Breach Risk (Non-Binding vs. Binding Wa'd): If the client refuses delivery after the bank purchases specialized equipment, the bank faces market resale loss. Mitigation: collect a binding unilateral promise (where permitted by the Shariah board) backed by hamish jiddiyyah (trust security deposit) to cover strictly proven actual resale loss.\n\n3. Credit & Default Risk (Post-Sale Receivable): Once sold on deferred terms, the bank holds a fixed debt receivable. Mitigation: Shariah expressly permits taking lawful collateral (rahn—including pledging the sold asset itself AFTER ownership transfers to the buyer, or unrelated real estate), third-party guarantees (kafalah—without charging a fee for the guarantee itself under AAOIFI), post-dated cheques or promissory notes (as evidence of debt, never sold at a discount), and credit Takaful. Crucially, the seller may NEVER sell the Murabaha debt receivable to a third party below face value (bay' al-dayn at a discount), as trading debt for money at a discount constitutes riba under the majority global consensus (AAOIFI & IIFA).",
+      "contentUr": "چونکہ مرابحہ میں اسلامی مالیاتی ادارہ تاخیر پر مرکب سود نہیں لگا سکتا اور فروخت سے پہلے اثاثے کا حقیقی خطرہ بھی اٹھاتا ہے، اس لیے پیشہ ورانہ رسک مینجمنٹ ادارے کے استحکام کے لیے ناگزیر ہے۔ آئی ایف ایس بی کے ضوابط اور محمد ایوب (باب 15) مرابحہ کے چار بنیادی خطرات اور ان کے شرعی حل بیان کرتے ہیں۔\n\n1۔ اثاثے اور ترسیل کا خطرہ (قبل از بیع): سپلائر سے خریداری اور کلائنٹ کو فروخت کے درمیان مکمل ذمہ داری بینک کی ہے۔ حل: اپنے نام پر فوری تکافل کرانا اور آزاد معائنہ یقینی بنانا۔\n2۔ وعدہ خلافی کا خطرہ: اگر خصوصی مشینری منگوانے کے بعد کلائنٹ لینے سے انکار کر دے تو بینک کو بازاری نقصان ہو سکتا ہے۔ حل: شرعی بورڈ کے منظور کردہ ملزم یکطرفہ وعدے کے ساتھ ہامشِ جدیت بطور امانت رکھنا تاکہ صرف حقیقی ثابت شدہ نقصان پورا ہو سکے۔\n\n3۔ ادائیگی میں نادہندگی کا خطرہ (بعد از بیع): بیع کے بعد متعین واجب الادا قرض کے تحفظ کے لیے شریعت درج ذیل ذرائع کی اجازت دیتی ہے: جائز رہن (حتیٰ کہ بیچی گئی شے کو ملکیت کی منتقلی کے بعد رہن رکھنا)، تیسرے فریق کی بلا معاوضہ ضمانت (کفالہ)، پوسٹ ڈیٹڈ چیکس یا پرومیسری نوٹ بطور ثبوتِ قرض، اور کریڈٹ تکافل۔ البتہ جمہور علماء اور ایوفی کے نزدیک مرابحہ کے قرض کو تیسرے فریق کے ہاتھ اصل رقم سے کم قیمت پر فروخت کرنا (بیع الدین بکم) سود ہونے کی بنا پر قطعی حرام ہے۔",
+      "contentAr": "نظراً لأن الممول الإسلامي في المرابحة لا يفرض فوائد مركبة عند التعثر ويتحمل مخاطر السلعة قبل بيعها، تكتسب إدارة المخاطر أهميةً محوريةً للاستقرار المالي. ويحدد مجلس IFSB ومحمد أيوب في الفصل الخامس عشر أربعة مخاطر رئيسية ووسائل التحوط الشرعية لها.\n\n١- مخاطر التلف والنقل قبل البيع: تُدار عبر التغطية التكافلية باسم المؤسسة والفحص الفني المستقل للمورد. ٢- مخاطر نكول العميل عن الوعد: تُعالج بأخذ وعد منفرد ملزم مدعوم بهامش جدية يُستوفى منه الضرر الفعلي المثبت فقط عند البيع لطرف ثالث.\n\n٣- مخاطر الائتمان بعد البيع: تبيح الشريعة توثيق دين المرابحة برهن مشروع (بما في ذلك رهن المبيع نفسه بعد انتقال ملكيته للمشتري)، وكفالة طرف ثالث دون أجر على الكفالة وفق معايير أيوفي، وشيكات أو سندات لأمر لإثبات الحق، وتغطية تكافل ائتماني. كما يحظر الإجماع المؤسسي (أيوفي ومجمع الفقه) بيع دين المرابحة لطرف ثالث بخصم أقل من قيمته الاسمية لأن حسم الديون بالنقد يدخل في الربا.",
+      "contentHi": "चूंकि मुराबहा में इस्लामी वित्तदाता चूक पर चक्रवृद्धि ब्याज नहीं लगा सकता और बिक्री से पहले वस्तु का वास्तविक जोखिम उठाता है, इसलिए सुदृढ़ जोखिम प्रबंधन अत्यंत आवश्यक है। आईएफ़एसबी दिशानिर्देश और मुहम्मद अय्यूब (अध्याय 15) मुराबहा के चार प्रमुख जोखिमों और उनके शरीअत-अनुरूप समाधानों को स्पष्ट करते हैं।\n\n1. संपत्ति व पारगमन जोखिम (बिक्री से पूर्व): आपूर्तिकर्ता खरीद और ग्राहक बिक्री के बीच पूर्ण जिम्मेदारी संस्थान की है। समाधान: संस्थान के नाम समुद्री/कार्गो तकाफ़ुल और स्वतंत्र गुणवत्ता जांच।\n2. वचन-भंग जोखिम: यदि विशेष उपकरण मंगवाने के बाद ग्राहक लेने से मुकर जाए, तो बाज़ार पुनर्विक्रय हानि हो सकती है। समाधान: बाध्यकारी एकतरफ़ा वचन के साथ हामिश जिद्दिया अमानत, जिससे केवल प्रमाणित वास्तविक हानि की भरपाई हो।\n\n3. ऋण चूक जोखिम (बिक्री के बाद): स्थगित बिक्री के बाद देय राशि की सुरक्षा हेतु शरीअत वैध गिरवी (रहन—स्वामित्व अंतरण के बाद स्वयं बेची गई वस्तु को भी गिरवी रखा जा सकता है), निःशुल्क तृतीय-पक्ष गारंटी (कफ़ाला), ऋण प्रमाण हेतु पोस्ट-डेटेड चेक और क्रेडिट तकाफ़ुल की अनुमति देती है। किंतु बहुसंख्यक वैश्विक सहमति (AAOIFI व IIFA) के अनुसार मुराबहा ऋण को अंकित मूल्य से कम पर तीसरे पक्ष को बेचना (बय अल-दैन डिस्काउंट) निषिद्ध रिबा है।"
+      ,
+      "keyConcepts": {
+        "en": ["Transit Takaful protects seller during pre-sale ownership risk", "Rahn (collateral) and fee-free Kafalah lawfully secure receivables", "Sold asset may be pledged as Rahn only AFTER title passes to buyer", "Selling Murabaha debt at a discount (Bay' al-Dayn) is prohibited by AAOIFI/IIFA"],
+        "ur": ["سفری تکافل قبل از بیع ملکیت کے دورانیے میں بائع کو تحفظ دیتا ہے", "رہن اور بلا معاوضہ کفالہ واجب الادا اقساط کے جائز تحفظات ہیں", "فروخت شدہ شے کو ملکیت منتقل ہونے کے بعد ہی رہن رکھا جا سکتا ہے", "مرابحہ کے قرض کو کم قیمت پر فروخت کرنا (بیع الدین) ایوفی و مجمع الفقہ کے نزدیک حرام ہے"],
+        "ar": ["التكافل أثناء النقل يحمي المؤسسة خلال فترة ضمان التملك", "الرهن والكفالة بغير أجر ضمانات شرعية معتمدة للديون", "يجوز رهن المبيع نفسه فقط بعد انتقال ملكيته للمشتري", "يحظر معيار أيوفي ومجمع الفقه بيع دين المرابحة بخصم (بيع الدين)"],
+        "hi": ["पारगमन तकाफ़ुल बिक्री से पूर्व स्वामित्व जोखिम से विक्रेता को बचाता है", "रहन (गिरवी) और निःशुल्क कफ़ाला देय किस्तों के वैध सुरक्षा उपाय हैं", "बेची गई वस्तु स्वामित्व अंतरण के बाद ही रहन रखी जा सकती है", "मुराबहा ऋण को छूट पर तीसरे पक्ष को बेचना AAOIFI/IIFA द्वारा निषिद्ध है"]
+      },
+      "practicalExample": {
+        "en": "In a commercial truck Murabaha in South Africa or Saudi Arabia, once title passes to the logistics company via the signed Murabaha contract, the bank registers a statutory vehicle lien (rahn) on the title deed—giving full legal recovery security without any interest-bearing default penalty.",
+        "ur": "جنوبی افریقہ یا سعودی عرب میں کمرشل ٹرک کے مرابحہ میں جونہی عقدِ بیع سے ملکیت لاجسٹکس کمپنی کو منتقل ہوتی ہے، بینک گاڑی کے کاغذات پر قانونی رہن (Lien) درج کرا لیتا ہے جس سے سود کے بغیر مکمل قانونی تحفظ حاصل ہو جاتا ہے۔",
+        "ar": "في مرابحة شاحنة تجارية بالسعودية أو جنوب أفريقيا، فور انتقال الملكية لشركة النقل بتوقيع عقد المرابحة، يسجل المصرف رهناً نظامياً على استمارة المركبة لتحقيق ضمان قانوني كامل دون فوائد تأخير.",
+        "hi": "दक्षिण अफ़्रीका या सऊदी अरब में कमर्शियल ट्रक मुराबहा में जैसे ही हस्ताक्षरित अनुबंध से स्वामित्व लॉजिस्टिक्स कंपनी को मिलता है, बैंक वाहन दस्तावेज़ पर वैधानिक गिरवी (रहन) दर्ज कर बिना ब्याज दंड के पूर्ण क़ानूनी सुरक्षा प्राप्त करता है।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 5 (Guarantees) & IFSB Risk Management Guiding Principles",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI / IFSB",
+          "url": "https://www.ifsb.org/"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 12: Accessory Contracts (Rahn & Kafalah) & Chapter 15: Risk Management",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["contract_rahn", "contract_kafalah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 18,
+      "title": {
+        "en": "Page 18: Common Misuses & Contemporary Scholarly Debate on Organized Tawarruq (Commodity Murabaha)",
+        "ur": "صفحہ 18: عام غلط استعمال اور منظم تورق (کموڈٹی مرابحہ) پر معاصر علمی بحث",
+        "ar": "الصفحة ١٨: أبرز صور إساءة الاستخدام والجدل الفقهي المعاصر حول التورق المنظم",
+        "hi": "पृष्ठ 18: सामान्य दुरुपयोग और संगठित तवर्रुक़ (कमोडिटी मुराबहा) पर आधुनिक विद्वत विमर्श"
+      },
+      "contentEn": "A balanced university monograph on Murabaha must candidly address its most widely debated contemporary offshoot: Commodity Murabaha, commonly known as Organized Tawarruq (al-Tawarruq al-Munazzam). In genuine trade Murabaha, the buyer actually wants and uses the purchased machine, vehicle, or raw material. In Organized Tawarruq, however, a customer seeking pure cash liquidity asks an institution to sell them a metal warrant (such as London Metal Exchange platinum or Malaysian palm oil) on deferred Murabaha and simultaneously arranges—often through the bank itself as agent—to resell the exact commodity seconds later on the spot market for cash.\n\nThis structure has generated one of the sharpest scholarly divides in modern Islamic finance, documented closely by Ibrahim Warde, Hans Visser, and Muhammad Ayub. In April 2009 (Resolution No. 179, 19/5), the OIC International Islamic Fiqh Academy (IIFA) formally ruled Organized Bank Tawarruq impermissible, reasoning that when the bank arranges the instant cash resale through pre-colluded brokers, the commodity becomes a paper fiction replicating interest-bearing cash lending. Similarly, Mufti Muhammad Taqi Usmani and AAOIFI Shariah Standard No. 30 impose strict limits, emphasizing that classical individual Tawarruq (where a needy buyer independently sells an owned item in the open market without lender collusion) is fundamentally different from automated institutional Tawarruq.\n\nConversely, several national Shariah councils—notably in Malaysia (BNM SAC) and parts of the GCC—have conditionally permitted strictly controlled Commodity Murabaha (especially Bursa Suq Al-Sila' with physical-delivery capability and uncolluded brokers) primarily for interbank liquidity management where few non-interest alternatives exist. For everyday entrepreneurs and retail consumers, the scholarly consensus is unmistakable: always prioritize genuine physical-asset Murabaha, Ijarah, or Musharakah over artificial cash-monetization Tawarruq.",
+      "contentUr": "مرابحہ پر کسی بھی سنجیدہ علمی مطالعے کے لیے اس کی سب سے زیادہ زیرِ بحث شاخ یعنی ’کموڈٹی مرابحہ‘ یا ’منظم تورق‘ (Organized Tawarruq) کا دیانت دارانہ جائزہ لینا ضروری ہے۔ حقیقی تجارتی مرابحہ میں خریدار واقعی اس مشین، گاڑی یا خام مال کو استعمال کرنا چاہتا ہے۔ اس کے برعکس منظم تورق میں نقد رقم کا خواہشمند شخص بینک سے ادھار مرابحہ پر دھات یا پام آئل خریدتا ہے اور بینک ہی بطور وکیل چند سیکنڈ میں اسے نقد بازار میں فروخت کر کے گاہک کو نقد رقم تھما دیتا ہے۔\n\nیہ طریقہ جدید اسلامی مالیات کے سب سے بڑے علمی اختلافات میں سے ایک ہے جسے ابراہیم وردے، ہانس ویزر اور محمد ایوب نے تفصیل سے بیان کیا ہے۔ اپریل 2009 میں او آئی سی کی انٹرنیشنل اسلامک فقہ اکیڈمی (قرارداد 179) نے بینکاری منظم تورق کو ناجائز قرار دیا کیونکہ بینک کی پہلے سے طے شدہ دلالی کے باعث شے محض کاغذی پردہ بن جاتی ہے۔ مفتی محمد تقی عثمانی اور ایوفی معیار نمبر 30 نے بھی نہایت سخت حدود مقرر کی ہیں اور واضح کیا کہ فرد کا آزادانہ ذاتی تورق بینک کے منظم تورق سے بالکل مختلف ہے۔\n\nدوسری طرف ملائیشیا (BNM SAC) اور بعض خلیجی شرعی بورڈز نے بینکوں کے باہمی نقد انتظام (لیکویڈیٹی) کے لیے سخت ضوابط اور حقیقی ترسیل کی صلاحیت کے ساتھ مشروط اجازت دی ہے۔ تاہم عام تاجروں اور صارفین کے لیے واضح علمی نصیحت یہ ہے کہ مصنوعی نقد تورق کے بجائے ہمیشہ حقیقی اثاثہ جاتی مرابحہ، اجارہ یا مشارکہ کو ترجیح دیں۔",
+      "contentAr": "لا تكتمل الدراسة الجامعية المنصفة للمرابحة دون معالجة أبرز تطبيقاتها المثيرة للجدل المعاصر: «مرابحة السلع» أو ما يُعرف بـ «التورق المصرفي المنظم». ففي المرابحة التجارية الحقيقية يريد العميل الانتفاع الفعلي بالآلة أو البضاعة، أما في التورق المنظم فيشتري العميل سلعةً دوليةً (كالمعادن أو زيت النخيل) بالأجل ثم تتولى المؤسسة نفسها بصفتها وكيلاً بيعها نقداً خلال ثوانٍ لتوفير سيولة نقدية.\n\nوقد أثار هذا الهيكل نقاشاً فقهياً عميقاً وثّقه إبراهيم وردة وهانس فيسر ومحمد أيوب؛ إذ أصدر مجمع الفقه الإسلامي الدولي في أبريل ٢٠٠٩ قراره رقم ١٧٩ بتحريم التورق المصرفي المنظم لما فيه من تواطؤ يحوّل السلعة إلى غطاء صوري للتمويل النقدي الربوي، كما وضع معيار أيوفي رقم (٣٠) ضوابط صارمة تفصل بين التورق الفردي الفقهي والتورق المؤسسي المنظم.\n\nفي المقابل، أجازت بعض المجالس الشرعية الوطنية — لا سيما في ماليزيا عبر سوق «برصة سوق السلع» وبعض مؤسسات الخليج — صيغاً مقيدة بضوابط التسليم الفعلي وعدم التواطؤ أساساً لإدارة السيولة بين المصارف. أما لرواد الأعمال والأفراد فتتفق التوجيهات العلمية على أولوية العقود الحقيقية كالمرابحة السلعية والإجارة والمشاركة بدلاً من التورق النقدي.",
+      "contentHi": "मुराबहा पर किसी भी गंभीर शैक्षणिक अध्ययन के लिए इसके सर्वाधिक चर्चित आधुनिक रूप—कमोडिटी मुराबहा या संगठित तवर्रुक़ (Organized Tawarruq)—का निष्पक्ष विश्लेषण आवश्यक है। वास्तविक व्यापार मुराबहा में खरीदार सचमुच उस मशीन, वाहन या कच्चे माल का उपयोग करता है। किंतु संगठित तवर्रुक़ में नकद धन चाहने वाला ग्राहक बैंक से उधार मुराबहा पर धातु या पाम ऑयल खरीदता है और बैंक स्वयं एजेंट बनकर कुछ ही सेकंड में उसे नकद बाज़ार में बेचकर ग्राहक को नकदी सौंप देता है।\n\nइस संरचना ने आधुनिक इस्लामी वित्त में सबसे गहरा विद्वत विमर्श उत्पन्न किया है, जिसे इब्राहीम वर्दे, हंस विसर और मुहम्मद अय्यूब ने दर्ज किया है। अप्रैल 2009 में ओआईसी इंटरनेशनल इस्लामिक फ़िक़्ह अकादमी (प्रस्ताव 179) ने संगठित बैंकिंग तवर्रुक़ को अनुचित ठहराया, क्योंकि पूर्व-व्यवस्थित दलालों के माध्यम से वस्तु केवल कागज़ी पर्दा बन जाती है। मुफ़्ती तक़ी उस्मानी और एएओआईएफ़आई मानक 30 ने भी व्यक्तिगत तवर्रुक़ और संगठित बैंकिंग तवर्रुक़ के बीच कड़ा अंतर किया है।\n\nइसके विपरीत मलेशिया (BNM SAC) और कुछ खाड़ी परिषदों ने मुख्यतः अंतर-बैंक तरलता प्रबंधन हेतु सख़्त नियमों (जैसे बर्सा सूक़ अल-सिला) के तहत सशर्त अनुमति दी है। सामान्य उद्यमियों के लिए स्पष्ट मार्गदर्शन यही है कि कृत्रिम नकद तवर्रुक़ की बजाय सदैव वास्तविक संपत्ति मुराबहा, इजारा या मुशारका चुनें।"
+      ,
+      "keyConcepts": {
+        "en": ["Genuine trade Murabaha transfers assets the buyer actually uses", "IIFA Resolution 179 (2009) prohibited Organized Bank Tawarruq", "Malaysia & select GCC boards allow controlled interbank Commodity Murabaha", "Entrepreneurs should prioritize real-asset contracts over cash Tawarruq"],
+        "ur": ["حقیقی تجارتی مرابحہ میں خریدار واقعی اثاثے کو استعمال کرتا ہے", "مجمع الفقہ الاسلامی (قرارداد 179) نے بینکاری منظم تورق کو ناجائز قرار دیا", "ملائیشیا اور بعض خلیجی بورڈز انٹربینک لیکویڈیٹی کے لیے سخت شرائط پر اجازت دیتے ہیں", "تاجروں کو نقد تورق کے بجائے حقیقی اثاثہ جاتی عقود کو ترجیح دینی چاہیے"],
+        "ar": ["المرابحة الحقيقية تنقل أصولاً ينتفع بها المشتري فعلياً", "قرار مجمع الفقه الدولي ١٧٩ لعام ٢٠٠٩ حرّم التورق المصرفي المنظم", "بعض الهيئات في ماليزيا والخليج تجيزه بقيود صارمة لإدارة السيولة المصرفية", "الأولوية لرواد الأعمال دائماً للعقود المرتبطة بأصول حقيقية"],
+        "hi": ["वास्तविक व्यापार मुराबहा में खरीदार वस्तु का सचमुच उपयोग करता है", "IIFA प्रस्ताव 179 (2009) ने संगठित बैंकिंग तवर्रुक़ को वर्जित किया", "मलेशिया व कुछ खाड़ी बोर्ड अंतर-बैंक तरलता हेतु सख़्त शर्तों पर अनुमति देते हैं", "उद्यमियों को नकद तवर्रुक़ के बजाय वास्तविक संपत्ति अनुबंध चुनने चाहिए"]
+      },
+      "practicalExample": {
+        "en": "Notice the clear difference in practice: a clinic buying an X-ray unit via Murabaha takes real physical delivery of medical hardware (universally valid), whereas a consumer clicking 'instant cash Murabaha' on an app without ever seeing or controlling a real commodity enters disputed Organized Tawarruq requiring strict scholarly caution.",
+        "ur": "عملی فرق بالکل واضح ہے: کلینک کا مرابحہ کے ذریعے ایکسرے مشین خریدنا بالاتفاق جائز حقیقی تجارت ہے، جبکہ موبائل ایپ پر ایک کلک سے بغیر کسی شے کو دیکھے یا قبضے میں لیے ’فوری کیش مرابحہ‘ لینا متنازعہ منظم تورق ہے جس سے اجتناب لازم ہے۔",
+        "ar": "الفارق العملي واضح تماماً: شراء عيادة لجهاز أشعة بالمرابحة تجارة حقيقية مشروعة بالإجماع، بينما النقر على تطبيق للحصول على «مرابحة نقدية فورية» دون رؤية سلعة أو السيطرة عليها يدخل في التورق المنظم المختلف فيه والمحظور لدى المجمع الدولي.",
+        "hi": "व्यावहारिक अंतर स्पष्ट है: क्लिनिक द्वारा मुराबहा से एक्स-रे मशीन खरीदना सर्वसम्मत वैध व्यापार है, जबकि किसी ऐप पर बिना वास्तविक वस्तु देखे या नियंत्रित किए 'तुरंत नकद मुराबहा' लेना विवादित संगठित तवर्रुक़ है जिसमें गंभीर विद्वत सावधानी आवश्यक है।"
+      },
+      "references": [
+        {
+          "title": "IIFA Resolution No. 179 (19/5) on Organized Tawarruq & AAOIFI SS No. 30",
+          "category": "contemporary_resolution",
+          "attribution": "OIC IIFA / AAOIFI",
+          "url": "https://iifa-aifi.org/en/"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_warde_2",
+          "title": "Islamic Finance in the Global Economy (2nd ed.)",
+          "author": "Ibrahim Warde",
+          "publisherOrInstitution": "Edinburgh University Press (2010)",
+          "chapterOrStandard": "Chapter 7: Financial Products & Chapter 12: Interpreting the Shariah",
+          "url": "https://www.jstor.org/stable/10.3366/j.ctv2f4vm3z"
+        },
+        {
+          "bookId": "book_visser",
+          "title": "Islamic Finance: Principles and Practice (3rd ed.)",
+          "author": "Hans Visser",
+          "publisherOrInstitution": "Edward Elgar Publishing (2019)",
+          "chapterOrStandard": "Chapter 4: Forms of Islamic Finance (Murabaha & Tawarruq)",
+          "url": "https://www.e-elgar.com/shop/gbp/islamic-finance-9781786433497.html"
+        }
+      ],
+      "relatedTopics": ["spec_15_cryptocurrency", "contract_musawamah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 19,
+      "title": {
+        "en": "Page 19: Practical B2B, Trade Import, SME Equipment, and Consumer Murabaha Scenarios",
+        "ur": "صفحہ 19: بی ٹو بی، درآمدی تجارت، کاروباری مشینری اور صارف مرابحہ کے عملی منظرنامے",
+        "ar": "الصفحة ١٩: سيناريوهات عملية للمرابحة في التجارة البينية والاستيراد والمعدات والأفراد",
+        "hi": "पृष्ठ 19: बी2बी, आयात व्यापार, एसएमई उपकरण और उपभोक्ता मुराबहा के व्यावहारिक परिदृश्य"
+      },
+      "contentEn": "Beyond bank branches, Murabaha is equally powerful as a direct commercial contract between wholesalers, manufacturers, retailers, and individuals—requiring zero banking license when executed directly on one's own inventory or procured goods. Examining four distinct scenarios demonstrates how to execute Murabaha cleanly in everyday enterprise.\n\nScenario 1 — Direct B2B Wholesale Murabaha (Zero Bank Needed): A grocery wholesaler in Dubai or Cairo buys 500 cartons of certified olive oil from a Spanish farm at $12,000 landed cost, holds them physically in its warehouse for ten days, and sells them to a neighborhood retailer on a transparent cost-plus contract ($12,000 cost + $960 agreed 8% profit = $12,960 payable in 60 days). Because the wholesaler genuinely owned and stored the stock, compliance is effortless and rock-solid.\n\nScenario 2 — Cross-Border Import LC Murabaha: An apparel producer in Indonesia imports automated embroidery machines from Japan via an Islamic bank's Letter of Credit. The bank opens the LC in its own name, receives negotiable shipping documents conveying constructive possession and transit risk, discloses full CIF + duty costs, and executes the deferred Murabaha sale after document arrival.\n\nScenario 3 — SME Fleet & Solar Equipment Murabaha: A cold-chain pharmacy in Nigeria or Pakistan acquires solar panels and battery banks via a local Islamic bank that pays the solar vendor directly upon physical installation verification before signing the final deferred sale.\n\nScenario 4 — Ethical Consumer Home-Appliance or Auto Murabaha: A family in London or Kuala Lumpur finances a car where the Islamic financier purchases the vehicle from the dealership in its own name, registers temporary ownership risk, discloses exact dealer invoice cost, and executes the fixed-price installment sale—with zero hidden late-interest compounding.",
+      "contentUr": "بینک برانچوں کے علاوہ مرابحہ تھوک فروشوں، کارخانہ داروں، ریٹیلرز اور افراد کے درمیان براہِ راست تجارتی معاہدے کے طور پر بھی اتنا ہی مؤثر ہے، اور اپنے مملوکہ سامان پر اس کے لیے کسی بینکنگ لائسنس کی ضرورت نہیں ہوتی۔ چار عملی منظرنامے اس کے درست نفاذ کو واضح کرتے ہیں۔\n\nمنظرنامہ 1 — براہِ راست بی ٹو بی تھوک مرابحہ: دبئی یا قاہرہ کا ایک تھوک تاجر اسپین سے زیتون کے تیل کے 500 کارٹن 12,000 ڈالر کی کل لاگت پر خرید کر دس دن اپنے گودام میں رکھتا ہے اور پھر محلے کے ریٹیلر کو اصل لاگت + 8 فیصد متعین نفع (12,960 ڈالر) پر 60 دن کے ادھار پر فروخت کر دیتا ہے۔ حقیقی ملکیت اور گودام میں قبضے کی وجہ سے یہ مثالی شرعی مرابحہ ہے۔\n\nمنظرنامہ 2 — بین الاقوامی درآمدی ایل سی مرابحہ: انڈونیشیا کی ایک گارمنٹس کمپنی جاپان سے کڑھائی کی مشینیں درآمد کرتی ہے؛ اسلامی بینک اپنے نام ایل سی کھول کر بحری دستاویزات کے ذریعے قبضہ و خطرہ اٹھاتا ہے اور پھر اصل لاگت واضح کر کے ادھار بیع کرتا ہے۔\n\nمنظرنامہ 3 — کاروباری سولر اور گاڑیوں کا مرابحہ: نائیجیریا یا پاکستان میں ایک فارمیسی سولر سسٹم حاصل کرتی ہے جس میں بینک براہِ راست سولر کمپنی کو ادائیگی اور ترسیل کی تصدیق کے بعد حتمی مرابحہ معاہدہ کرتا ہے۔\n\nمنظرنامہ 4 — صارف آٹو مرابحہ: لندن یا کوالالمپور میں ایک خاندان گاڑی حاصل کرتا ہے جہاں اسلامی ادارہ پہلے ڈیلرشپ سے اپنے نام خریداری اور خطرہ قبول کر کے مقررہ قیمت پر قسطوں میں فروخت کرتا ہے۔",
+      "contentAr": "لا يقتصر عقد المرابحة على المصارف فحسب، بل يُعدّ عقداً تجارياً مباشراً بالغ الفعالية بين تجار الجملة والمصانع ومتاجر التجزئة دون حاجة لترخيص مصرفي عند التعامل بمخزون مملوك فعلياً. وتبرز أربعة سيناريوهات عملية التطبيق السليم.\n\nالسيناريو الأول — مرابحة الجملة المباشرة بين الشركات: يشتري تاجر جملة في دبي أو القاهرة ٥٠٠ صندوق زيت زيتون بتكلفة واصلة ١٢ ألف دولار ويخزنها في مستودعه عشرة أيام، ثم يبيعها لمتجر تجزئة بشفافية التكلفة زائد ربح ثابت ٨٪ (١٢٬٩٦٠ دولاراً) لأجل ٦٠ يوماً. السيناريو الثاني — مرابحة الاعتماد المستندي للاستيراد: يستورد مصنع ملابس في إندونيسيا آلات تطريز من اليابان عبر اعتماد مستندي باسم المصرف الإسلامي مع انتقال وثائق الشحن والضمان قبل البيع.\n\nالسيناريو الثالث — مرابحة الطاقة الشمسية وأساطيل الشركات الصغيرة: تقتني صيدلية في نيجيريا أو باكستان منظومة طاقة شمسية يدفع المصرف ثمنها مباشرةً للمورد بعد التحقق من التسليم قبل توقيع البيع المؤجل. السيناريو الرابع — مرابحة المركبات للأفراد في لندن أو كوالالمبور بتملك المؤسسة أولاً من الوكيل والإفصاح عن الفاتورة وثبات القسط النهائي دون فوائد مركبة.",
+      "contentHi": "बैंक शाखाओं के अतिरिक्त मुराबहा थोक विक्रेताओं, निर्माताओं, खुदरा व्यापारियों और व्यक्तियों के बीच सीधे वाणिज्यिक अनुबंध के रूप में भी अत्यंत प्रभावी है—अपने स्वामित्व वाले माल पर इसके लिए बैंकिंग लाइसेंस की आवश्यकता नहीं होती। चार व्यावहारिक परिदृश्य इसका सही क्रियान्वयन दिखाते हैं।\n\nपरिदृश्य 1 — प्रत्यक्ष बी2बी थोक मुराबहा: दुबई या काहिरा का एक थोक व्यापारी $12,000 कुल लागत पर जैतून के तेल के 500 कार्टन खरीदकर दस दिन अपने गोदाम में रखता है, फिर पड़ोस के रिटेलर को $12,000 लागत + 8% तय लाभ ($12,960) पर 60 दिन के उधार में बेचता है। वास्तविक स्वामित्व व क़ब्ज़े के कारण यह आदर्श मुराबहा है।\n\nपरिदृश्य 2 — सीमा-पार आयात एलसी मुराबहा: इंडोनेशिया की एक परिधान कंपनी जापान से कढ़ाई मशीन आयात करती है; इस्लामी बैंक अपने नाम एलसी खोलकर शिपिंग दस्तावेज़ व जोखिम प्राप्त करने के बाद ही स्थगित बिक्री करता है।\n\nपरिदृश्य 3 — एसएमई सोलर व वाहन मुराबहा: नाइजीरिया या पाकिस्तान की एक फ़ार्मेसी सोलर सिस्टम खरीदती है जहाँ बैंक सीधे विक्रेता को भुगतान व सुपुर्दगी जांच के बाद अंतिम अनुबंध करता है।\n\nपरिदृश्य 4 — उपभोक्ता ऑटो मुराबहा: लंदन या कुआलालंपुर में एक परिवार वाहन लेता है जहाँ इस्लामी संस्थान पहले डीलर से अपने नाम खरीदकर स्वामित्व जोखिम उठाता है और स्थिर किस्तों में बेचता है।"
+      ,
+      "keyConcepts": {
+        "en": ["B2B wholesalers can execute direct Murabaha on owned stock", "Import LC Murabaha anchors cross-border manufacturing supply chains", "Direct vendor payment prevents cash diversion in SME equipment deals", "Consumer auto Murabaha guarantees fixed pricing without compounding"],
+        "ur": ["تھوک فروش اپنے مملوکہ اسٹاک پر براہِ راست مرابحہ کر سکتے ہیں", "درآمدی ایل سی مرابحہ عالمی صنعتی سپلائی چین کو سہارا دیتا ہے", "سپلائر کو براہِ راست ادائیگی کاروباری آلات میں رقم کے غلط استعمال کو روکتی ہے", "صارف آٹو مرابحہ بغیر مرکب سود کے مقررہ قیمت کی ضمانت دیتا ہے"],
+        "ar": ["يستطيع تجار الجملة تطبيق المرابحة مباشرة على مخزونهم المملوك", "مرابحة الاعتماد المستندي تدعم سلاسل التوريد الصناعية العابرة للحدود", "السداد المباشر للمورد يمنع تحويل التمويل إلى نقد صرف", "مرابحة المركبات للأفراد تضمن ثبات الثمن وغياب الفوائد المركبة"],
+        "hi": ["थोक व्यापारी अपने स्वामित्व वाले स्टॉक पर सीधा मुराबहा कर सकते हैं", "आयात एलसी मुराबहा अंतरराष्ट्रीय औद्योगिक आपूर्ति श्रृंखला को गति देता है", "सीधे विक्रेता भुगतान से एसएमई उपकरण सौदों में नकद दुरुपयोग रुकता है", "उपभोक्ता ऑटो मुराबहा बिना चक्रवृद्धि ब्याज के स्थिर मूल्य देता है"]
+      },
+      "practicalExample": {
+        "en": "Before signing any retail or corporate Murabaha offer in your country, ask the officer three diagnostic questions: (1) Will you pay the vendor directly? (2) Show me the exact possession document proving your ownership before I sign the Sale Offer. (3) Confirm in writing that total price never increases on delay.",
+        "ur": "اپنے ملک میں کسی بھی مرابحہ معاہدے پر دستخط سے پہلے افسر سے تین تشخیصی سوالات ضرور پوچھیں: (1) کیا رقم براہِ راست سپلائر کو جائے گی؟ (2) میرے دستخط سے پہلے اپنی ملکیت و قبضہ کی دستاویز دکھائیں۔ (3) تحریری تصدیق کریں کہ تاخیر پر کل قیمت کبھی نہیں بڑھے گی۔",
+        "ar": "قبل توقيع أي عرض مرابحة في بلدك، اسأل المسؤول ثلاثة أسئلة كاشفة: هل ستدفع للمورد مباشرةً؟ أرني وثيقة القبض التي تثبت تملككم قبل توقيع البيع، وأكّد كتابياً أن الثمن الإجمالي لا يزيد أبداً عند التأخير.",
+        "hi": "अपने देश में किसी भी मुराबहा प्रस्ताव पर हस्ताक्षर से पहले तीन निर्णायक प्रश्न पूछें: (1) क्या भुगतान सीधे विक्रेता को होगा? (2) मेरे हस्ताक्षर से पहले अपने स्वामित्व व क़ब्ज़े का दस्तावेज़ दिखाएं। (3) लिखित पुष्टि दें कि देरी पर कुल मूल्य कभी नहीं बढ़ेगा।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 8 & Muhammad Ayub — Understanding Islamic Finance",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI / John Wiley & Sons",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": [],
+      "academicSources": [
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 8: Murabaha — Practical Trade & Financing Applications",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        }
+      ],
+      "relatedTopics": ["sector_1_retail", "contract_ijarah"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    },
+    {
+      "itemId": "contract_murabaha",
+      "category": "contract",
+      "pageNumber": 20,
+      "title": {
+        "en": "Page 20: Comprehensive Audit Case Studies, University Exercises, and Verified Bibliography",
+        "ur": "صفحہ 20: جامع شرعی آڈٹ کیس اسٹڈیز، علمی مشقیں اور مستند کتابیات",
+        "ar": "الصفحة ٢٠: دراسات حالة للتدقيق الشرعي وتمارين جامعية والمراجع الموثقة",
+        "hi": "पृष्ठ 20: समग्र ऑडिट केस स्टडीज़, विश्वविद्यालयी अभ्यास और सत्यापित संदर्भ-सूची"
+      },
+      "contentEn": "Audit Case Study A — Detecting Hidden Cost & Timing Violations: An internal Shariah auditor reviews File #M-408 for a $250,000 commercial generator Murabaha. Inspection uncovers three defects: (i) the supplier invoice is dated June 12, yet the Murabaha Sale Contract was signed on June 10; (ii) the vendor gave a $5,000 rebate credited to the bank's commission income instead of deducting it from the client's cost base; and (iii) the contract includes a clause increasing the markup from 9% to 12% if the central bank raises its benchmark rate mid-term.\n\nAudit Verdict: Every single defect breaches AAOIFI Shariah Standard No. 8 and classical Murabaha law. Signing on June 10 violated ownership-before-sale; keeping the $5,000 rebate violated bay' al-amanah cost transparency; and mid-term repricing injected prohibited gharar and riba. The auditor must classify the profit as non-compliant, purify it to verified charity, refund the $5,000 overcharge to the client, and retrain branch officers on locked digital workflow gates.\n\nAudit Case Study B — Valid Restructuring Without Riba: A compliant $60,000 delivery-van Murabaha buyer loses a major contract during a regional flood and cannot pay months 13–18 on time. The Islamic bank verifies genuine hardship, waives any charity undertaking (Quran 2:280), and extends the remaining $30,000 balance over 18 smaller installments at $0 extra price—modeling authentic Islamic commercial mercy.\n\nUniversity Review Exercises: (1) Prepare a complete 5-stage Murabaha checklist with timestamps for importing $80,000 of solar inverters. (2) Explain the exact juristic difference between hamish jiddiyyah and urbun. (3) Compare how the Hanafi, Maliki, Shafi'i, and Hanbali schools resolve seller cost misrepresentation.",
+      "contentUr": "شرعی آڈٹ کیس اسٹڈی (الف) — پوشیدہ لاگت اور زمانی غلطیوں کی نشاندہی: ایک اندرونی شرعی آڈیٹر ڈھائی لاکھ ڈالر کے کمرشل جنریٹر کی مرابحہ فائل کا معائنہ کرتا ہے اور تین سنگین خامیاں پکڑتا ہے: (1) سپلائر کا بل 12 جون کا ہے جبکہ مرابحہ معاہدے پر 10 جون کو دستخط ہو گئے؛ (2) سپلائر کی 5,000 ڈالر کی رعایت گاہک کی لاگت سے گھٹانے کے بجائے بینک کی آمدنی میں ڈال دی گئی؛ اور (3) معاہدے میں شرط رکھی گئی کہ اگر مرکزی بینک شرحِ سود بڑھائے تو مرابحہ نفع 9 فیصد سے 12 فیصد ہو جائے گا۔\n\nآڈٹ فیصلہ: تینوں غلطیاں ایوفی معیار نمبر 8 اور کلاسیکی فقہ کی صریح خلاف ورزی ہیں۔ 10 جون کے دستخط قبل از ملکیت بیع ہیں، رعایت چھپانا امانت میں خیانت ہے، اور دورانِ مدت قیمت بڑھانا غرر و ربا ہے۔ آڈیٹر اس معاملے کا نفع غیر شرعی قرار دے کر خیراتی فنڈ میں منتقل کرائے گا، 5,000 ڈالر گاہک کو واپس دلائے گا اور عملے کی دوبارہ تربیت لازم کرے گا۔\n\nکیس اسٹڈی (ب) — سود کے بغیر درست ری اسٹرکچرنگ: سیلاب کے باعث تنگدست ہو جانے والے مرابحہ خریدار کے بقیہ 30,000 ڈالر کو بینک بغیر ایک پیسہ بڑھائے اور بغیر تاخیری صدقہ لگائے 18 آسان قسطوں میں تقسیم کر دیتا ہے (قرآن 2:280)۔\n\nمشقی سوالات: (1) 80,000 ڈالر کے سولر انورٹرز کے لیے پانچ مرحلہ زمانی آڈٹ فہرست تیار کریں۔ (2) ہامشِ جدیت اور عربون کا فقہی فرق واضح کریں۔ (3) لاگت میں خیانت پر چاروں مذاہب کا موازنہ کریں۔",
+      "contentAr": "دراسة حالة تدقيق شرعي (أ) — كشف مخالفات التوقيت والتكلفة: يفحص مدقق شرعي ملف مرابحة مولد كهربائي بقيمة ٢٥٠ ألف دولار فيكتشف ثلاث مخالفات جسيمة: توقيع عقد البيع يوم ١٠ يونيو قبل تاريخ فاتورة المورد (١٢ يونيو)؛ وحجب حسم المورد البالغ ٥٠٠٠ دولار وإدخاله إيراداً للبنك بدلاً من تخفيض التكلفة؛ وإدراج بند يرفع هامش الربح من ٩٪ إلى ١٢٪ إذا ارتفع المؤشر المرجعي لاحقاً.\n\nقرار التدقيق: تخالف كل نقطة منها معيار أيوفي رقم (٨)؛ فيُجنَّب الربح ليُصرف في الخير، ويُرد مبلغ الـ ٥٠٠٠ دولار للعميل، وتُفرض ضوابط إلكترونية مانعة لتكرار الخلل.\n\nدراسة حالة (ب) — إعادة الجدولة الرحيمة دون ربا: يتعثر مشتري شاحنة مرابحة بسبب فيضان موثق، فيثبت المصرف إعساره الفعلي ويعفيه من أي التزام بالتصدق (البقرة ٢:٢٨٠) ويمدد سداد الرصيد المتبقي دون أي زيادة في الثمن.\n\nتمارين جامعية: (١) صمم قائمة تحقق زمنية من ٥ مراحل لمرابحة استيراد محولات شمسية. (٢) قارن فقهياً بين هامش الجدية والعربون. (٣) لخص موقف المذاهب الأربعة عند ثبوت الخيانة في بيان التكلفة.",
+      "contentHi": "ऑडिट केस स्टडी (क) — छिपी लागत व समय त्रुटियों की पहचान: एक आंतरिक शरीअत ऑडिटर $250,000 के कमर्शियल जनरेटर मुराबहा की फ़ाइल जांचता है और तीन गंभीर त्रुटियाँ पकड़ता है: (1) आपूर्तिकर्ता बिल 12 जून का है जबकि मुराबहा अनुबंध पर 10 जून को हस्ताक्षर हो गए; (2) विक्रेता द्वारा दी गई $5,000 छूट ग्राहक की लागत से घटाने के बजाय बैंक की आय में डाल दी गई; और (3) अनुबंध में शर्त है कि केंद्रीय बैंक दर बढ़ने पर लाभ 9% से 12% हो जाएगा।\n\nऑडिट निर्णय: तीनों त्रुटियाँ एएओआईएफ़आई मानक 8 का उल्लंघन करती हैं। 10 जून के हस्ताक्षर स्वामित्व-पूर्व बिक्री हैं, $5,000 छूट छिपाना विश्वासघात है और मध्य-अवधि मूल्य परिवर्तन निषिद्ध ग़रर व रिबा है। ऑडिटर लाभ को गैर-अनुपालक घोषित कर धर्मार्थ कोष में भेजता है और $5,000 ग्राहक को वापस दिलाता है।\n\nकेस स्टडी (ख) — बिना रिबा के पुनर्गठन: बाढ़ के कारण संकटग्रस्त मुराबहा खरीदार की शेष $30,000 राशि को बैंक बिना एक पैसा बढ़ाए और बिना दान दंड के 18 आसान किस्तों में पुनर्गठित करता है (क़ुरआन 2:280)।\n\nअभ्यास प्रश्न: (1) $80,000 सोलर इन्वर्टर आयात हेतु 5-चरणीय समय-अंकित मुराबहा सूची बनाएं। (2) हामिश जिद्दिया और उर्बून का अंतर समझाएं। (3) लागत धोखाधड़ी पर चारों मज़हबों के समाधान की तुलना करें।"
+      ,
+      "keyConcepts": {
+        "en": ["Chronological, rebate, and repricing breaches invalidate Murabaha profit", "Non-compliant profit must be purified to verified charity", "Hardship rescheduling at $0 extra honors Quran 2:280", "Six core books + AAOIFI/IIFA/IFSB ground every rule in this monograph"],
+        "ur": ["زمانی ترتیب، رعایت چھپانے اور قیمت بدلنے سے مرابحہ کا نفع غیر شرعی ہو جاتا ہے", "غیر شرعی نفع کو خیراتی فنڈ میں تطہیر کے لیے دینا لازم ہے", "تنگدستی میں بغیر اضافی رقم کے مہلت دینا قرآن 2:280 کا عملی نفاذ ہے", "چھ عالمی کتب اور ایوفی/مجمع الفقہ اس پوری کتاب کی مستند بنیاد ہیں"],
+        "ar": ["مخالفات التوقيت والحسم وتعديل الثمن تبطل ربح المرابحة", "يجب تجنيب الربح غير المتوافق وصرفه في وجوه الخير", "إعادة جدولة المعسر بلا زيادة تجسّد توجيه البقرة ٢:٢٨٠", "المراجع الستة ومعايير أيوفي والمجمع وIFSB أساس هذه الدراسة"],
+        "hi": ["कालक्रम, छूट छिपाने व मूल्य परिवर्तन से मुराबहा लाभ अमान्य होता है", "गैर-अनुपालक लाभ को सत्यापित दान में शुद्ध करना अनिवार्य है", "बिना अतिरिक्त राशि संकट पुनर्गठन क़ुरआन 2:280 का पालन है", "छह प्रमुख ग्रंथ व AAOIFI/IIFA/IFSB इस पुस्तक के प्रामाणिक आधार हैं"]
+      },
+      "practicalExample": {
+        "en": "Apply Case Study A's 3-point audit directly to any invoice-backed deferred purchase contract you encounter: verify timestamp order, verify net supplier discount pass-through, and confirm a permanently locked ceiling price.",
+        "ur": "کسی بھی ادھار تجارتی معاہدے پر کیس اسٹڈی الف کے تین نکات لاگو کریں: تاریخوں کی درست ترتیب، سپلائر رعایت کی منتقلی، اور حتمی غیر متبدل قیمت کی تحریری تصدیق۔",
+        "ar": "طبّق فحص النقاط الثلاث من دراسة الحالة (أ) على أي عقد بيع مرابحة تواجهه: التسلسل الزمني، وتنزيل حسومات المورد، وثبات السقف النهائي للثمن.",
+        "hi": "किसी भी उधार विक्रय अनुबंध पर केस स्टडी (क) के तीन नियम जांचें: समय-क्रम की सत्यता, आपूर्तिकर्ता छूट का ग्राहक को लाभ, और स्थायी रूप से स्थिर अंतिम मूल्य।"
+      },
+      "references": [
+        {
+          "title": "AAOIFI Shariah Standard No. 8 & OIC IIFA Resolutions",
+          "category": "contemporary_resolution",
+          "attribution": "AAOIFI / IIFA / IFSB",
+          "url": "https://aaoifi.com/standard/shariah-standards/?lang=en"
+        }
+      ],
+      "quranReferences": [],
+      "hadithReferences": ["bukhari_2079", "bukhari_2400"],
+      "academicSources": [
+        {
+          "bookId": "book_usmani",
+          "title": "An Introduction to Islamic Finance",
+          "author": "Mufti Muhammad Taqi Usmani",
+          "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+          "chapterOrStandard": "Chapter 4: Murabahah",
+          "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+        },
+        {
+          "bookId": "book_saleem",
+          "title": "Islamic Commercial Law",
+          "author": "Muhammad Yusuf Saleem",
+          "publisherOrInstitution": "John Wiley & Sons (ISBN 978-1-118-50406-2)",
+          "chapterOrStandard": "Law of Sale & Trust Contracts Scope",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119198956"
+        },
+        {
+          "bookId": "book_visser",
+          "title": "Islamic Finance: Principles and Practice (3rd ed.)",
+          "author": "Hans Visser",
+          "publisherOrInstitution": "Edward Elgar Publishing (2019)",
+          "chapterOrStandard": "Chapter 4: Forms of Islamic Finance",
+          "url": "https://www.e-elgar.com/shop/gbp/islamic-finance-9781786433497.html"
+        },
+        {
+          "bookId": "book_ayub",
+          "title": "Understanding Islamic Finance",
+          "author": "Muhammad Ayub",
+          "publisherOrInstitution": "John Wiley & Sons (2007)",
+          "chapterOrStandard": "Chapter 8: Murabaha & Chapter 15–16",
+          "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+        },
+        {
+          "bookId": "book_warde_2",
+          "title": "Islamic Finance in the Global Economy (2nd ed.)",
+          "author": "Ibrahim Warde",
+          "publisherOrInstitution": "Edinburgh University Press (2010)",
+          "chapterOrStandard": "Chapters 4, 6, 7 & 12",
+          "url": "https://www.jstor.org/stable/10.3366/j.ctv2f4vm3z"
+        }
+      ],
+      "relatedTopics": ["lesson_l1_m1", "sector_1_retail", "spec_15_cryptocurrency"],
+      "reviewStatus": "COMPLETE_VERIFIED"
+    }
+  ],
+  "coreBooksUsed": [
+    {
+      "bookId": "book_usmani",
+      "title": "An Introduction to Islamic Finance",
+      "author": "Mufti Muhammad Taqi Usmani",
+      "publisherOrInstitution": "Kluwer Law International / Maktaba Ma'ariful Quran",
+      "chapterOrStandard": "Chapter 4: Murabahah",
+      "url": "https://books.google.com/books?id=qtFKEAAAQBAJ"
+    },
+    {
+      "bookId": "book_saleem",
+      "title": "Islamic Commercial Law",
+      "author": "Muhammad Yusuf Saleem",
+      "publisherOrInstitution": "John Wiley & Sons (ISBN 978-1-118-50406-2)",
+      "chapterOrStandard": "Islamic Commercial Sale & Murabaha Scope",
+      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119198956"
+    },
+    {
+      "bookId": "book_visser",
+      "title": "Islamic Finance: Principles and Practice (3rd ed.)",
+      "author": "Hans Visser",
+      "publisherOrInstitution": "Edward Elgar Publishing (2019)",
+      "chapterOrStandard": "Chapters 2 & 4",
+      "url": "https://www.e-elgar.com/shop/gbp/islamic-finance-9781786433497.html"
+    },
+    {
+      "bookId": "book_ayub",
+      "title": "Understanding Islamic Finance",
+      "author": "Muhammad Ayub",
+      "publisherOrInstitution": "John Wiley & Sons (2007)",
+      "chapterOrStandard": "Chapters 5, 8, 12, 15, 16 & 17",
+      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119209096"
+    },
+    {
+      "bookId": "book_warde_2",
+      "title": "Islamic Finance in the Global Economy (2nd ed.)",
+      "author": "Ibrahim Warde",
+      "publisherOrInstitution": "Edinburgh University Press (2010)",
+      "chapterOrStandard": "Chapters 4, 6, 7 & 12",
+      "url": "https://www.jstor.org/stable/10.3366/j.ctv2f4vm3z"
+    }
+  ],
+  "relatedItemIds": ["lesson_l1_m1", "contract_musawamah", "contract_ijarah", "sector_1_retail"]
+}

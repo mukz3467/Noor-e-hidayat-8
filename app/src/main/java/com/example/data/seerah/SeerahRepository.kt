@@ -13,6 +13,7 @@ object SeerahRepository {
     private const val KEY_READ_IDS = "seerah_read_ids"
     private const val KEY_BOOKMARK_IDS = "seerah_bookmark_ids"
     private const val KEY_LAST_READ_ID = "seerah_last_read_id"
+    private const val KEY_READER_TEXT_SCALE = "seerah_reader_text_scale"
 
     val allArticles: List<SeerahArticle> by lazy {
         (SeerahCatalogPart1.articles +
@@ -22,6 +23,12 @@ object SeerahRepository {
             SeerahCatalogPart3c.articles +
             SeerahCatalogPart4a.articles +
             SeerahCatalogPart4b.articles).sortedBy { it.orderIndex }
+    }
+
+    val allReferenceBooks: List<SeerahReferenceBook> by lazy {
+        (SeerahBooksCatalogPart1.books +
+            SeerahBooksCatalogPart2.books +
+            SeerahBooksCatalogPart3.books).sortedBy { it.orderIndex }
     }
 
     private val _progress = MutableStateFlow(SeerahProgressState())
@@ -39,10 +46,12 @@ object SeerahRepository {
         val lastId = prefs.getString(KEY_LAST_READ_ID, null)?.takeIf { id ->
             allArticles.any { it.id == id }
         }
+        val textScale = prefs.getFloat(KEY_READER_TEXT_SCALE, 1.0f).coerceIn(0.85f, 1.45f)
         _progress.value = SeerahProgressState(
             readArticleIds = reads,
             bookmarkedArticleIds = bookmarks,
-            lastReadArticleId = lastId
+            lastReadArticleId = lastId,
+            readerTextScale = textScale
         )
     }
 
@@ -62,11 +71,47 @@ object SeerahRepository {
     fun getArticlesForEra(era: SeerahEra): List<SeerahArticle> =
         allArticles.filter { it.era == era }
 
+    fun getBookById(id: String?): SeerahReferenceBook? =
+        if (id == null) null else allReferenceBooks.firstOrNull { it.id == id }
+
+    fun getBooksForEra(era: SeerahEra): List<Pair<SeerahReferenceBook, List<SeerahBookChapter>>> =
+        allReferenceBooks.mapNotNull { book ->
+            val matchedChapters = book.chapters.filter { era in it.relatedEras }
+            if (matchedChapters.isNotEmpty()) {
+                book to matchedChapters
+            } else if (era in book.coveredEras) {
+                book to book.chapters.take(1)
+            } else {
+                null
+            }
+        }
+
+    fun searchBooks(
+        query: String,
+        tierFilter: SourceCredibilityTier? = null
+    ): List<SeerahReferenceBook> {
+        val q = query.trim().lowercase(Locale.ROOT)
+        return allReferenceBooks.filter { book ->
+            val tierOk = tierFilter == null || book.tier == tierFilter
+            if (!tierOk) return@filter false
+            if (q.isBlank()) return@filter true
+            book.title.values.any { it.lowercase(Locale.ROOT).contains(q) } ||
+                book.originalTitle.lowercase(Locale.ROOT).contains(q) ||
+                book.author.values.any { it.lowercase(Locale.ROOT).contains(q) } ||
+                book.summary.values.any { it.lowercase(Locale.ROOT).contains(q) } ||
+                book.chapters.any { ch ->
+                    ch.title.values.any { it.lowercase(Locale.ROOT).contains(q) } ||
+                        ch.content.values.any { it.lowercase(Locale.ROOT).contains(q) }
+                }
+        }
+    }
+
     fun searchArticles(
         query: String,
         eraFilter: SeerahEra? = null,
         bookmarkedOnly: Boolean = false,
-        language: AppLanguage = AppLanguage.ENGLISH
+        language: AppLanguage = AppLanguage.ENGLISH,
+        extraMatchedIds: Set<String> = emptySet()
     ): List<SeerahArticle> {
         val q = query.trim().lowercase(Locale.ROOT)
         val bookmarks = _progress.value.bookmarkedArticleIds
@@ -75,6 +120,7 @@ object SeerahRepository {
             val bmOk = !bookmarkedOnly || bookmarks.contains(article.id)
             if (!eraOk || !bmOk) return@filter false
             if (q.isBlank()) return@filter true
+            if (extraMatchedIds.contains(article.id)) return@filter true
 
             val titleMatch = article.title.values.any { it.lowercase(Locale.ROOT).contains(q) }
             val overviewMatch = article.overview.values.any { it.lowercase(Locale.ROOT).contains(q) }
@@ -149,6 +195,14 @@ object SeerahRepository {
         return "$title\n$era — $chrono\n\n$overview\n\n$lessons\n\n$refs\n\n— Noor-e-Hidayat"
     }
 
+    fun setReaderTextScale(context: Context, scale: Float) {
+        init(context)
+        val clamped = scale.coerceIn(0.85f, 1.45f)
+        val nextState = _progress.value.copy(readerTextScale = clamped)
+        _progress.value = nextState
+        persist(context, nextState)
+    }
+
     private fun persist(context: Context, state: SeerahProgressState) {
         context.applicationContext
             .getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
@@ -156,6 +210,7 @@ object SeerahRepository {
             .putStringSet(KEY_READ_IDS, state.readArticleIds)
             .putStringSet(KEY_BOOKMARK_IDS, state.bookmarkedArticleIds)
             .putString(KEY_LAST_READ_ID, state.lastReadArticleId)
+            .putFloat(KEY_READER_TEXT_SCALE, state.readerTextScale)
             .apply()
     }
 }

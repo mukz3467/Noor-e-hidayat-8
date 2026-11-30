@@ -180,6 +180,16 @@ object VisualCardShareEngine {
             ResourcesCompat.getFont(context, R.font.noto_naskh_arabic)
         }.getOrNull() ?: Typeface.DEFAULT
 
+        val nastaliqRegularTypeface = runCatching {
+            ResourcesCompat.getFont(context, R.font.noto_nastaliq_urdu_bold)
+        }.getOrNull() ?: runCatching {
+            ResourcesCompat.getFont(context, R.font.noto_nastaliq_urdu)
+        }.getOrNull() ?: naskhTypeface
+
+        val nastaliqBoldTypeface = runCatching {
+            ResourcesCompat.getFont(context, R.font.noto_nastaliq_urdu_bold)
+        }.getOrNull() ?: nastaliqRegularTypeface
+
         val boldSans = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
         val normalSans = Typeface.create(Typeface.SANS_SERIF, Typeface.NORMAL)
 
@@ -187,23 +197,34 @@ object VisualCardShareEngine {
         val contentWidth = (CARD_WIDTH_PX - 2f * (OUTER_MARGIN + INNER_PAD)).toInt()
         val isRtl = isRtlLanguage(spec.language)
         val isArabicLang = spec.language == AppLanguage.ARABIC
-        val rtlUiTypeface = if (isArabicLang) uthmaniTypeface else naskhTypeface
+        val isUrduLang = spec.language == AppLanguage.URDU
+        val rtlUiTypeface = when {
+            isArabicLang -> uthmaniTypeface
+            isUrduLang -> nastaliqRegularTypeface
+            else -> naskhTypeface
+        }
+        val rtlBoldTypeface = when {
+            isArabicLang -> uthmaniTypeface
+            isUrduLang -> nastaliqBoldTypeface
+            else -> naskhTypeface
+        }
+        val rtlUiLineSpacing = if (isUrduLang) 1.65f else 1.35f
 
         // Paints
         val badgePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#FDE68A")
-            textSize = 26f
-            typeface = if (isRtl) rtlUiTypeface else boldSans
+            textSize = if (isUrduLang) 24f else 26f
+            typeface = if (isRtl) rtlBoldTypeface else boldSans
         }
         val titlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.WHITE
-            textSize = 42f
-            typeface = if (isRtl) rtlUiTypeface else boldSans
+            textSize = if (isUrduLang) 38f else 42f
+            typeface = if (isRtl) rtlBoldTypeface else boldSans
             setShadowLayer(8f, 0f, 3f, Color.argb(210, 0, 0, 0))
         }
         val subtitlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#FEF3C7")
-            textSize = 28f
+            textSize = if (isUrduLang) 25f else 28f
             typeface = if (isRtl) rtlUiTypeface else normalSans
             setShadowLayer(6f, 0f, 2f, Color.argb(190, 0, 0, 0))
         }
@@ -221,8 +242,8 @@ object VisualCardShareEngine {
         }
         val sectionLabelPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#FDE68A")
-            textSize = 26f
-            typeface = if (isRtl) rtlUiTypeface else boldSans
+            textSize = if (isUrduLang) 24f else 26f
+            typeface = if (isRtl) rtlBoldTypeface else boldSans
         }
         val bodyPaintLtr = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#F0FDF4")
@@ -231,8 +252,13 @@ object VisualCardShareEngine {
         }
         val bodyPaintRtl = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#F0FDF4")
-            textSize = 33f
+            textSize = if (isUrduLang) 30f else 33f
             typeface = rtlUiTypeface
+        }
+        val bodyPaintUrdu = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#F0FDF4")
+            textSize = 30f
+            typeface = nastaliqRegularTypeface
         }
         val highlightBodyPaintLtr = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#FEF3C7")
@@ -241,22 +267,22 @@ object VisualCardShareEngine {
         }
         val referencePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#D4AF37")
-            textSize = 25f
-            typeface = if (isRtl) rtlUiTypeface else boldSans
+            textSize = if (isUrduLang) 23f else 25f
+            typeface = if (isRtl) rtlBoldTypeface else boldSans
         }
         val footerPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#A7F3D0")
-            textSize = 26f
-            typeface = if (isRtl) rtlUiTypeface else boldSans
+            textSize = if (isUrduLang) 24f else 26f
+            typeface = if (isRtl) rtlBoldTypeface else boldSans
         }
 
         // Pre-measure layouts so card height fits every piece of content cleanly
         val heroTextWidth = contentWidth - 16
         val titleLayout = spec.title?.takeIf { it.isNotBlank() }?.let {
-            buildLayout(it, titlePaint, heroTextWidth, Layout.Alignment.ALIGN_CENTER, isRtl)
+            buildLayout(it, titlePaint, heroTextWidth, Layout.Alignment.ALIGN_CENTER, isRtl, rtlUiLineSpacing)
         }
         val subtitleLayout = spec.subtitle?.takeIf { it.isNotBlank() }?.let {
-            buildLayout(it, subtitlePaint, heroTextWidth, Layout.Alignment.ALIGN_CENTER, isRtl)
+            buildLayout(it, subtitlePaint, heroTextWidth, Layout.Alignment.ALIGN_CENTER, isRtl, rtlUiLineSpacing)
         }
         val arabicBoxPadH = 34f
         val arabicBoxPadV = 30f
@@ -280,12 +306,14 @@ object VisualCardShareEngine {
         val measuredSections = spec.sections
             .filter { it.body.isNotBlank() }
             .map { sec ->
-                val secRtl = sec.isRtl || containsArabicOrUrdu(sec.body)
+                val secHasUrdu = isUrduLang || com.example.ui.theme.containsUrduScript(sec.body)
+                val secRtl = sec.isRtl || secHasUrdu || containsArabicOrUrdu(sec.body)
                 val align = if (secRtl) Layout.Alignment.ALIGN_OPPOSITE else Layout.Alignment.ALIGN_NORMAL
                 val labelLayout = sec.label?.takeIf { it.isNotBlank() }?.let {
-                    buildLayout(it, sectionLabelPaint, contentWidth - 40, align, secRtl, 1.25f)
+                    buildLayout(it, sectionLabelPaint, contentWidth - 40, align, secRtl, if (secHasUrdu) 1.6f else 1.25f)
                 }
                 val paint = when {
+                    secHasUrdu -> bodyPaintUrdu
                     secRtl -> bodyPaintRtl
                     sec.isHighlighted -> highlightBodyPaintLtr
                     else -> bodyPaintLtr
@@ -296,7 +324,11 @@ object VisualCardShareEngine {
                     width = contentWidth - 40,
                     alignment = align,
                     forceRtl = secRtl,
-                    lineSpacingMult = if (secRtl) 1.42f else 1.32f
+                    lineSpacingMult = when {
+                        secHasUrdu -> 1.68f
+                        secRtl -> 1.42f
+                        else -> 1.32f
+                    }
                 )
                 MeasuredSection(sec, labelLayout, bodyLayout)
             }

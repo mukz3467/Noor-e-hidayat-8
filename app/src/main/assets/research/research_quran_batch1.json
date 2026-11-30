@@ -1,0 +1,1073 @@
+{
+  "version": 1,
+  "section": "quran_learning",
+  "batchId": "quran_batch_1",
+  "chapters": [
+    {
+      "lessonId": "s1_l4",
+      "section": "quran_learning",
+      "title": {
+        "ur": "قرآنِ مجید کا جامع تعارف: وحی، نزول، جمع و تدوین، اعجاز اور تلاوت کے حقوق",
+        "en": "Comprehensive Study of the Holy Quran: Revelation, Compilation, Preservation & Believer's Duties"
+      },
+      "subtitle": {
+        "ur": "سورۃ البقرہ، سورۃ الحجر، صحیح بخاری اور تاریخِ جمعِ قرآن کی مستند روشنی میں مکمل تعلیمی باب",
+        "en": "A structured educational chapter grounded in primary Quranic verses, Sahih al-Bukhari, and classical Quranic sciences (Ulum al-Quran)"
+      },
+      "readingTimeMinutes": 10,
+      "urduWordCount": 1710,
+      "researchMethodologyNote": {
+        "ur": "یہ تحقیقی باب قرآنِ مجید کی محکم آیات (Quran.com / Tanzil.net) اور صحیح بخاری و صحیح مسلم کی مستند روایات (Sunnah.com) پر مبنی ہے۔",
+        "en": "Grounded directly in verified Quranic verses (Quran.com / Tanzil.net) and authenticated narrations from Sahih al-Bukhari and Sahih Muslim (Sunnah.com)."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "تعارف اور تعلیمی مقاصد",
+            "en": "Introduction & Learning Objectives"
+          },
+          "body": {
+            "ur": "قرآنِ مجید محض ایک تاریخی کتاب یا محض عبادت کے لیے پڑھے جانے والے الفاظ کا مجموعہ نہیں بلکہ اللہ رب العالمین کا وہ آخری، محفوظ اور زندہ کلام ہے جو تمام انسانیت کی ہدایت کے لیے آخری نبی حضرت محمد ﷺ پر نازل فرمایا گیا۔ بہت سے طلبہ بچپن میں قرآن ناظرہ پڑھ لیتے ہیں لیکن انہیں یہ واضح طور پر معلوم نہیں ہوتا کہ وحی کا آغاز کیسے ہوا، قرآن تئیس سال کے عرصے میں تدریجاً کیوں نازل ہوا، عہدِ نبوی اور خلافتِ راشدہ میں اس کی حفاظت اور تدوین کس غیر معمولی احتیاط سے ہوئی، اور مکی و مدنی سورتوں کے مزاج میں کیا فرق ہے۔ اس باب کا مقصد طالب علم کو قرآنِ مجید کا ایسا مستند، سادہ اور گہرا تعارف فراہم کرنا ہے جس سے اس کا تعلق قرآن کے ساتھ محض رسم نہیں بلکہ فہم، یقین اور عمل کی مضبوط بنیاد پر قائم ہو جائے۔",
+            "en": "The Holy Quran is not merely a historical text; it is the final, preserved, verbatim revelation of Allah sent down to Prophet Muhammad ﷺ as guidance for all humanity. Many learners recite the Quran without understanding how revelation began, why it was revealed gradually over 23 years, how it was preserved through both mass memorization and audited manuscripts, and what distinguishes Makkan and Madinan surahs. This chapter provides a clear, source-verified foundation in the core sciences of the Quran."
+          },
+          "bullets": {
+            "ur": [
+              "قرآنِ مجید کی لغوی و شرعی تعریف اور اس کے معروف ناموں (الکتاب، الفرقان، الذکر، الھدیٰ) کا مفہوم سمجھنا",
+              "وحی کے آغاز (غارِ حرا) اور تئیس سالہ تدریجی نزول کی حکمتیں جاننا",
+              "عہدِ نبوی ﷺ، عہدِ صدیقیؓ اور عہدِ عثمانیؓ میں جمع و تدوینِ قرآن کا مستند تاریخچہ سمجھنا",
+              "مکی اور مدنی سورتوں کی نمایاں خصوصیات اور قرآن کے پانچ بنیادی حقوق پر عمل کا لائحہ عمل بنانا"
+            ],
+            "en": [
+              "Define the Quran precisely and understand its Quranic titles (Al-Kitab, Al-Furqan, Al-Dhikr, Al-Huda)",
+              "Understand the beginning of revelation in Cave Hira and the wisdom of gradual 23-year revelation",
+              "Trace the three documented historical stages of Quranic preservation and compilation",
+              "Distinguish Makkan vs. Madinan surahs and apply the five practical duties toward the Quran"
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "قرآن کی تعریف، ساخت اور بنیادی اعداد و شمار",
+            "en": "Definition, Structure & Verified Composition"
+          },
+          "body": {
+            "ur": "علمائے علومِ قرآن کے متفقہ تعارف کے مطابق «قرآن» اللہ تعالیٰ کا وہ معجز کلام ہے جو حضرت جبریلؑ کے واسطے سے خاتم النبیین حضرت محمد ﷺ کے قلبِ اطہر پر عربی زبان میں نازل ہوا، مصاحف میں محفوظ ہے، ہم تک تواتر (یعنی ہر دور میں اتنی بڑی تعداد کے ذریعے جن کا جھوٹ پر متفق ہونا عقلاً محال ہے) سے پہنچا ہے، جس کی تلاوت عبادت ہے، اور جو سورۃ الفاتحہ سے شروع ہو کر سورۃ الناس پر مکمل ہوتا ہے۔ قرآنِ مجید میں کل 114 سورتیں ہیں اور تلاوت کی آسانی کے لیے بعد کے ادوار میں اسے 30 برابر پاروں (اجزاء) اور 7 منازل میں تقسیم کیا گیا تاکہ مسلمان ایک ماہ یا ایک ہفتے میں باقاعدگی سے ختمِ قرآن کر سکیں۔ واضح رہے کہ پاروں اور رکوعوں کی تقسیم محض قاری کی سہولت کے لیے کی گئی ہے، جبکہ سورتوں کے اندر آیات کی ترتیب خود رسول اللہ ﷺ کی توقیفی (وحی پر مبنی) رہنمائی سے متعین ہوئی۔",
+            "en": "Classical scholars define the Quran as the miraculous verbatim speech of Allah revealed in Arabic to Prophet Muhammad ﷺ through Angel Jibril, written in manuscripts (masahif), transmitted continuously via mass consensus (tawatur), recited as an act of worship, beginning with Surah Al-Fatihah and concluding with Surah Al-Nas. It comprises 114 surahs. Later administrative divisions into 30 equal Juz (parts) and 7 Manazil were introduced solely to aid monthly or weekly recitation, whereas the internal sequence of verses within each surah was fixed directly under Prophetic instruction."
+          },
+          "highlightBox": {
+            "ur": "بنیادی ساخت ایک نظر میں:\n• کل سورتیں: 114 (سب سے طویل: سورۃ البقرہ 286 آیات؛ سب سے مختصر: سورۃ الکوثر 3 آیات)\n• کل آیات (کوفی شمار کے مطابق، جو برصغیر اور مصحفِ مدینہ میں رائج ہے): 6,236 آیات\n• کل پارے (اجزاء): 30 (تلاوت کی سہولت کے لیے)\n• کل سجدۂ تلاوت کے مقامات: 14 (بعض فقہی شمار کے مطابق 15، سورۃ الحج کی دوسری آیت سمیت)",
+            "en": "Verified Structural Overview:\n• Total Surahs: 114 (Longest: Al-Baqarah, 286 ayahs; Shortest: Al-Kawthar, 3 ayahs)\n• Total Ayahs (Kufan numbering used in Mushaf al-Madinah & Tanzil): 6,236\n• Recitation Divisions: 30 Juz (for monthly reading) & 7 Manazil (for weekly reading)\n• Prostration Verses (Sajdah Tilawah): 14 (15 in Shafi'i/Hanbali count including the second prostration in Surah Al-Hajj)"
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "وحی کا آغاز اور تئیس سالہ تدریجی نزول کی حکمت",
+            "en": "Beginning of Revelation & Wisdom of Gradual Descent"
+          },
+          "body": {
+            "ur": "صحیح بخاری (حدیث 3) میں ام المؤمنین حضرت عائشہؓ سے مروی ہے کہ وحی کی ابتدا سچے خوابوں سے ہوئی، پھر غارِ حرا میں رمضان المبارک کے مہینے میں حضرت جبریلؑ تشریف لائے اور سورۃ العلق کی ابتدائی پانچ آیات نازل ہوئیں: «اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ» (پڑھ اپنے رب کے نام سے جس نے پیدا کیا)۔ اللہ تعالیٰ نے پورا قرآن ایک ہی رات میں کتابی صورت میں نازل کرنے کے بجائے تقریباً تئیس برس (13 سال مکہ مکرمہ اور 10 سال مدینہ منورہ) میں حالات، سوالات اور تربیتی ضروریات کے مطابق نازل فرمایا۔ خود قرآنِ مجید (الفرقان 25:32 اور الاسراء 17:106) میں اس تدریجی نزول کی حکمتیں بیان کی گئی ہیں: اول یہ کہ نبی کریم ﷺ کے قلبِ مبارک کو ہر آزمائش میں ثابت قدمی اور تسلی ملے؛ دوم یہ کہ صحابۂ کرامؓ کے لیے یاد کرنا، سمجھنا اور عملی زندگی میں نافذ کرنا آسان ہو؛ اور سوم یہ کہ معاشرے کی صدیوں پرانی بری عادتیں (جیسے شراب نوشی اور سود) بتدریج اور پائیدار طریقے سے ختم کی جائیں۔",
+            "en": "Sahih al-Bukhari (Hadith 3) records via Aishah (RA) that revelation began with true dreams, followed by Angel Jibril's visit in Cave Hira during Ramadan revealing the opening five verses of Surah Al-Alaq (96:1–5). Rather than descending as a single completed scroll at once, the Quran was revealed over roughly 23 years (13 in Makkah, 10 in Madinah). Surahs Al-Furqan (25:32) and Al-Isra (17:106) explain the wisdom: strengthening the Prophet's heart through trials, making memorization and practical internalization feasible for the Companions, and reforming entrenched social vices—such as alcohol and usury—gradually and permanently."
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "حفاظتِ قرآن کا وعدہ اور جمع و تدوین کے تین تاریخی مراحل",
+            "en": "Divine Guarantee of Preservation & Three Historical Stages of Compilation"
+          },
+          "body": {
+            "ur": "اللہ تعالیٰ نے سورۃ الحجر (15:9) میں قرآنِ مجید کی حفاظت کی ذمہ داری خود لی ہے: «إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ» (بے شک ہم نے ہی یہ ذکر نازل کیا ہے اور ہم ہی اس کے محافظ ہیں)۔ تاریخِ اسلام میں قرآن کی حفاظت دو متوازی اور مضبوط ستونوں پر قائم رہی: (1) سینوں میں حفظ (تواترِ قولی) اور (2) کاتبینِ وحی کے ذریعے تحریری کتابت (تواترِ کتابی)۔ صحیح بخاری (حدیث 4986 اور 4987) میں جمعِ قرآن کے تینوں تاریخی مراحل پوری تفصیل سے محفوظ ہیں:\n\nپہلا مرحلہ (عہدِ نبوی ﷺ): جب بھی وحی نازل ہوتی، رسول اللہ ﷺ کاتبینِ وحی (جیسے حضرت زید بن ثابتؓ، حضرت ابی بن کعبؓ، حضرت علیؓ اور حضرت معاویہؓ) کو بلا کر لکھواتے اور فرماتے کہ اس آیت کو فلاں سورت کی فلاں آیات کے درمیان رکھو۔ ساتھ ہی سینکڑوں صحابہ اسے زبانی یاد کرتے اور ہر رمضان حضرت جبریلؑ نبی کریم ﷺ کے ساتھ پورا قرآن دور فرماتے، اور وفات والے سال دو مرتبہ دور فرمایا (صحیح بخاری 4998)۔\n\nدوسرا مرحلہ (عہدِ حضرت ابوبکر صدیقؓ): جنگِ یمامہ میں ستر کے قریب حفاظِ صحابہ شہید ہوئے تو حضرت عمرؓ کے مشورے پر حضرت ابوبکرؓ نے حضرت زید بن ثابتؓ کو حکم دیا کہ تمام متفرق لکھی ہوئی آیات کو ایک مصحف میں جمع کریں۔ حضرت زیدؓ نے سخت ترین معیار قائم کیا: ہر آیت کا زبانی حفظ ہونے کے باوجود وہ اس وقت تک درج نہ کرتے جب تک دو گواہ اس بات کی شہادت نہ دے دیں کہ یہ تحریر براہِ راست رسول اللہ ﷺ کے سامنے لکھی گئی تھی۔ یہ مستند نسخہ حضرت ابوبکرؓ، پھر حضرت عمرؓ، اور ان کے بعد ام المؤمنین حضرت حفصہؓ کی تحویل میں رہا۔\n\nتیسرا مرحلہ (عہدِ حضرت عثمان غنیؓ): جب اسلام دور دراز علاقوں (شام، عراق، آرمینیا، آذربائیجان) تک پھیلا اور نئے مسلمان عربی لہجوں (سبعۃ احرف) کے فرق پر اختلاف کرنے لگے تو حضرت حذیفہ بن یمانؓ کی اطلاع پر حضرت عثمانؓ نے حضرت حفصہؓ سے صدیقی مصحف منگوایا اور چار جلیل القدر صحابہ (زید بن ثابتؓ، عبداللہ بن زبیرؓ، سعید بن العاصؓ، عبدالرحمن بن حارثؓ) کی کمیٹی تشکیل دی تاکہ قریش کے معیاری رسم الخط (رسمِ عثمانی) پر متعدد سرکاری نقول تیار کر کے مختلف صوبوں میں معلمین کے ساتھ بھیجی جائیں اور غیر معیاری ذاتی کاپیاں ختم کر دی جائیں۔ یہی مصحفِ عثمانی آج پوری دنیا میں حرف بہ حرف یکساں موجود ہے۔",
+            "en": "In Surah Al-Hijr (15:9), Allah personally guarantees the Quran's preservation. Historically, preservation relied on two reinforcing pillars: mass oral memorization and strictly audited written transcription, documented in Sahih al-Bukhari (4986, 4987, 4998):\n\nStage 1 (Prophetic Era): Every revelation was immediately dictated to scribes (such as Zayd ibn Thabit, Ali, and Ubayy ibn Ka'b) with explicit placement instructions, while hundreds memorized it. Angel Jibril reviewed the entire Quran with the Prophet ﷺ each Ramadan, and twice in his final year.\n\nStage 2 (Caliphate of Abu Bakr RA): After ~70 memorizers were martyred at Yamamah, Umar (RA) urged Abu Bakr (RA) to compile all written records into one master codex. Zayd ibn Thabit (RA) led the project under a strict two-witness rule verifying that each written fragment had been recorded directly before the Prophet ﷺ.\n\nStage 3 (Caliphate of Uthman RA): As Islam expanded to non-Arab provinces and dialectal disputes arose, Uthman (RA) retrieved the Abu Bakr codex from Hafsah (RA) and appointed a four-Companion committee to produce official standardized copies in the Qurayshi orthography (Rasm Uthmani), dispatching each copy with a master reciter to major cities. Every Mushaf worldwide today preserves that exact text."
+          }
+        },
+        {
+          "number": 5,
+          "heading": {
+            "ur": "مکی اور مدنی سورتوں کا تقابلی مطالعہ",
+            "en": "Distinguishing Makkan & Madinan Surahs"
+          },
+          "body": {
+            "ur": "علمائے تفسیر کے نزدیک مکی سورتیں وہ ہیں جو ہجرتِ مدینہ سے قبل نازل ہوئیں اور مدنی سورتیں وہ ہیں جو ہجرت کے بعد نازل ہوئیں (چاہے مقامِ نزول فتحِ مکہ یا حجۃ الوداع ہی کیوں نہ ہو)۔ اس تقسیم کو سمجھنے سے طالب علم کو اسلامی شریعت کی تدریج اور خطاب کے سیاق و سباق کو درست سمجھنے میں زبردست مدد ملتی ہے۔",
+            "en": "Scholars classify surahs chronologically relative to the Hijrah: Makkan verses were revealed before the migration to Madinah, and Madinan verses after it (regardless of geographic location). Understanding this distinction clarifies the context and developmental arc of Islamic guidance."
+          },
+          "highlightBox": {
+            "ur": "مکی بمقابلہ مدنی سورتوں کی نمایاں علامات:\n• مکی سورتیں (86 سورتیں): عموماً مختصر و پُراثر آیات، توحید، رسالت، آخرت، جنت و جہنم، سابقہ انبیاء کے واقعات، صبر و اخلاقی تربیت، اور «يَا أَيُّهَا النَّاسُ» (اے لوگو!) کا عمومی خطاب۔\n• مدنی سورتیں (28 سورتیں): عموماً طویل آیات، عبادات و معاملات کے تفصیلی قوانین (نماز، زکوٰۃ، نکاح، میراث، تجارت، سود کی حرمت)، اہلِ کتاب سے مکالمہ، منافقین کا تذکرہ، اور «يَا أَيُّهَا الَّذِينَ آمَنُوا» (اے ایمان والو!) کا خطاب۔",
+            "en": "Key Characteristics:\n• Makkan Surahs (86): Shorter, rhythmic verses focusing on Tawheed (monotheism), Prophethood, Resurrection, stories of earlier prophets, moral steadfastness, and universal address ('O mankind').\n• Madinan Surahs (28): Longer verses detailing family law, inheritance, contracts, civic justice, prohibitions like riba, dialogue with People of the Book, and community address ('O you who believe')."
+          }
+        },
+        {
+          "number": 6,
+          "heading": {
+            "ur": "قرآنِ مجید کے پانچ حقوق اور عام غلطیوں کی اصلاح",
+            "en": "The Five Duties Toward the Quran & Common Pitfalls to Avoid"
+          },
+          "body": {
+            "ur": "سورۃ الفرقان (25:30) میں رسول اللہ ﷺ کی یہ شکایت نقل کی گئی ہے: «اے میرے رب! بے شک میری قوم نے اس قرآن کو مہجور (چھوڑا ہوا) بنا رکھا تھا»۔ امام ابن القیمؒ اور دیگر مفسرین نے ترکِ قرآن کی مختلف صورتیں بیان کی ہیں، جن میں تلاوت چھوڑ دینا، تدبر و فہم سے غفلت برتنا، اور احکامِ قرآن پر عمل نہ کرنا شامل ہیں۔ نیز صحیح بخاری (5027) میں رسول اللہ ﷺ نے ارشاد فرمایا: «خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ» (تم میں سب سے بہتر وہ ہے جو قرآن سیکھے اور سکھائے)۔ ایک سنجیدہ طالب علم کو قرآن کے پانچ بنیادی حقوق ادا کرنے چاہئیں: (1) ایمان و تعظیم، (2) تجوید کے ساتھ باقاعدہ تلاوت، (3) مستند ترجمہ و تفسیر کے ذریعے فہم و تدبر، (4) ذاتی و سماجی زندگی میں عملی تطبیق، اور (5) حکمت کے ساتھ دوسروں تک اس کی تعلیم پہنچانا۔",
+            "en": "Surah Al-Furqan (25:30) records the Prophet's lament regarding those who abandoned the Quran (mahjura). Scholars note that abandonment includes neglecting recitation, neglecting reflection and comprehension, and failing to act upon its guidance. In Sahih al-Bukhari (5027), the Prophet ﷺ declared: 'The best among you are those who learn the Quran and teach it.' A believer fulfills five duties: firm belief and reverence, accurate daily recitation, reflective study via authentic tafsir, practical implementation, and wise conveyance to others."
+          },
+          "bullets": {
+            "ur": [
+              "عام غلطی 1: قرآن کو صرف برکت کے لیے اونچے طاق پر سجا کر رکھنا اور روزانہ تلاوت نہ کرنا — اصلاح: روزانہ کم از کم ایک رکوع یا ایک صفحہ پابندی سے پڑھیں۔",
+              "عام غلطی 2: بغیر عربی یا مستند تفسیر کے محض ذاتی رائے سے آیات کے معنی نکالنا — اصلاح: ہمیشہ معتبر تفاسیر (مثلاً تفسیر ابن کثیر، معارف القرآن) اور مستند علماء سے رجوع کریں۔",
+              "عام غلطی 3: تلاوت میں اتنی جلدی کرنا کہ حروف کے مخارج اور اعراب بدل جائیں — اصلاح: ٹھہر ٹھہر کر (ترتیل سے، المزمل 73:4) پڑھنے کی عادت ڈالیں۔"
+            ],
+            "en": [
+              "Common Mistake 1: Keeping the Mushaf on a high shelf solely for blessing without reading it — Fix: Commit to at least one page or one ruku daily.",
+              "Common Mistake 2: Interpreting verses purely by personal opinion without Arabic or Tafsir methodology — Fix: Consult classical commentaries such as Tafsir Ibn Kathir and qualified scholars.",
+              "Common Mistake 3: Rushing recitation so vowels and letters distort meaning — Fix: Recite with measured pace (tartil, Surah Al-Muzzammil 73:4)."
+            ]
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "عہدِ حضرت ابوبکر صدیقؓ اور عہدِ حضرت عثمان غنیؓ میں جمعِ قرآن کا بنیادی فرق کیا تھا؟",
+            "en": "What was the key difference between the compilation under Abu Bakr (RA) and the standardization under Uthman (RA)?"
+          },
+          "modelAnswer": {
+            "ur": "عہدِ صدیقیؓ میں بکھرے ہوئے مستند تحریری اجزاء کو دو گواہوں کی تصدیق اور حفاظ کی شہادت سے ایک مرکزی مصحف میں جمع کیا گیا تاکہ حفاظ کی شہادت کے بعد کوئی آیت ضائع نہ ہو۔ عہدِ عثمانیؓ میں اسی مستند صدیقی مصحف سے قریشی رسم الخط پر سرکاری نقول تیار کر کے مختلف اسلامی صوبوں میں بھیجی گئیں تاکہ لہجوں کے اختلاف سے پیدا ہونے والے تنازعات کا سدباب ہو۔",
+            "en": "Under Abu Bakr (RA), scattered verified written records were compiled into a single master codex using a strict two-witness protocol after the Battle of Yamamah. Under Uthman (RA), official standardized copies were transcribed from that verified codex into the Qurayshi script and dispatched across provinces to prevent dialectal recitation disputes."
+          }
+        },
+        {
+          "question": {
+            "ur": "قرآنِ مجید ایک ہی مرتبہ کے بجائے تئیس سال میں بتدریج کیوں نازل ہوا؟ کوئی سی دو قرآنی حکمتیں بیان کریں۔",
+            "en": "Why was the Quran revealed gradually over 23 years rather than all at once? State two Quranic reasons."
+          },
+          "modelAnswer": {
+            "ur": "(1) رسول اللہ ﷺ کے دل کو ہر مرحلے پر ثابت قدمی اور تسلی بخشنا (الفرقان 25:32)؛ (2) لوگوں کے لیے ٹھہر ٹھہر کر سمجھنا، حفظ کرنا اور معاشرتی برائیوں کو بتدریج ترک کر کے احکام پر عمل کرنا آسان بنانا (الاسراء 17:106)۔",
+            "en": "(1) To strengthen and console the Prophet's heart through ongoing trials (Surah Al-Furqan 25:32); (2) To allow people to memorize, comprehend, and gradually implement commands and abandon entrenched vices sustainably (Surah Al-Isra 17:106)."
+          }
+        },
+        {
+          "question": {
+            "ur": "مکی اور مدنی سورت کی مستند تعریف کیا ہے؟",
+            "en": "What is the authoritative definition of a Makkan vs. Madinan surah?"
+          },
+          "modelAnswer": {
+            "ur": "مستند تعریف زمانۂ ہجرت پر مبنی ہے: جو آیات ہجرتِ مدینہ سے پہلے نازل ہوئیں وہ مکی ہیں اور جو ہجرت کے بعد نازل ہوئیں وہ مدنی ہیں، خواہ مقامِ نزول مکہ مکرمہ یا عرفات ہی کیوں نہ ہو۔",
+            "en": "The primary scholarly criterion is chronological: verses revealed prior to the Hijrah are Makkan, and verses revealed after the Hijrah are Madinan, even if revealed in Makkah or Arafah."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Hijr 15:9 — Divine Preservation of the Quran",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/15/9",
+          "sourceType": "quran",
+          "note": "Primary verse on preservation of the Quranic text"
+        },
+        {
+          "title": "Surah Al-Furqan 25:30-32 — Gradual Revelation & Duty Not to Abandon the Quran",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/25/30-32",
+          "sourceType": "quran",
+          "note": "Explains wisdom of gradual descent and warning against neglecting the Quran"
+        },
+        {
+          "title": "Surah Al-Alaq 96:1-5 — First Revealed Verses",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/96/1-5",
+          "sourceType": "quran",
+          "note": "Opening verses revealed in Cave Hira"
+        },
+        {
+          "title": "Sahih al-Bukhari 3 — Beginning of Revelation",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:3",
+          "sourceType": "hadith",
+          "note": "Narrated by Aishah (RA) on Cave Hira revelation"
+        },
+        {
+          "title": "Sahih al-Bukhari 4986 — Compilation Under Abu Bakr (RA)",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:4986",
+          "sourceType": "hadith",
+          "note": "Primary narration of Zayd ibn Thabit's audited compilation"
+        },
+        {
+          "title": "Sahih al-Bukhari 4987 — Standardization Under Uthman (RA)",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:4987",
+          "sourceType": "hadith",
+          "note": "Primary narration of the Uthmani Mushaf committee"
+        },
+        {
+          "title": "Sahih al-Bukhari 5027 — Excellence of Learning & Teaching the Quran",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:5027",
+          "sourceType": "hadith",
+          "note": "Narrated by Uthman ibn Affan (RA)"
+        },
+        {
+          "title": "Tanzil Verified Quranic Text Project",
+          "publisher": "Tanzil.net",
+          "url": "https://tanzil.net/",
+          "sourceType": "reference",
+          "note": "Standardized digital Quranic text and orthography verification"
+        }
+      ]
+    },
+    {
+      "lessonId": "s2_l3",
+      "section": "quran_learning",
+      "title": {
+        "ur": "مسنون وضو کا مکمل تحقیقی و عملی نصاب: فرائض، سنن، نواقض اور فقہی توازن",
+        "en": "Complete Practical & Jurisprudential Guide to Wudu (Ablution)"
+      },
+      "subtitle": {
+        "ur": "سورۃ المائدہ 5:6، صحیح بخاری، صحیح مسلم اور چاروں فقہی مکاتبِ فکر کے معتبر اصولوں کی روشنی میں",
+        "en": "Verified against Surah Al-Ma'idah 5:6, Sahih al-Bukhari, Sahih Muslim, and balanced Sunni juristic positions"
+      },
+      "readingTimeMinutes": 10,
+      "urduWordCount": 1334,
+      "researchMethodologyNote": {
+        "ur": "اس باب کے تمام احکام سورۃ المائدہ (5:6)، صحیح بخاری (حدیث 159، 163، 164) اور صحیح مسلم (حدیث 223، 226) سے مستند ہیں؛ جہاں فقہاء میں معتبر اختلاف ہے وہاں توازن کے ساتھ واضح کیا گیا ہے۔",
+        "en": "All rulings are verified from Surah Al-Ma'idah (5:6), Sahih al-Bukhari (159, 163, 164), and Sahih Muslim (223, 226), noting recognized madhhab differences neutrally."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "وضو کی حقیقت، روحانی فضیلت اور لازمی حیثیت",
+            "en": "Meaning, Spiritual Virtue & Mandatory Status of Wudu"
+          },
+          "body": {
+            "ur": "لغوی طور پر «وضو» حسن، صفائی اور چمک سے ماخوذ ہے، جبکہ شریعت کی اصطلاح میں پاک پانی کے ساتھ مخصوص اعضاء (چہرہ، کہنیوں سمیت ہاتھ، سر کا مسح اور ٹخنوں سمیت پاؤں) کو اللہ کی عبادت کی نیت سے دھونا وضو کہلاتا ہے۔ وضو نماز کی کلید اور صحت کی بنیادی شرط ہے۔ صحیح بخاری (135) اور صحیح مسلم (225) میں رسول اللہ ﷺ نے ارشاد فرمایا: «لَا تُقْبَلُ صَلَاةُ مَنْ أَحْدَثَ حَتَّى يَتَوَضَّأَ» (بے وضو شخص کی نماز اس وقت تک قبول نہیں ہوتی جب تک وہ وضو نہ کر لے)۔ روحانی اعتبار سے وضو محض جسمانی صفائی نہیں بلکہ صغیرہ گناہوں کی معافی کا ذریعہ ہے؛ صحیح مسلم (244) میں فرمایا گیا کہ جب مومن وضو میں چہرہ، ہاتھ اور پاؤں دھوتا ہے تو پانی کے آخری قطروں کے ساتھ ان اعضاء کے صغیرہ گناہ جھڑ جاتے ہیں۔",
+            "en": "Linguistically, wudu derives from cleanliness and radiance. In Islamic law, it is washing the prescribed limbs with pure water in preparation for worship. It is an indispensable prerequisite for valid prayer: in Sahih al-Bukhari (135) and Sahih Muslim (225), the Prophet ﷺ stated that Allah does not accept the prayer of one without ritual purity until they perform wudu. Spiritually, Sahih Muslim (244) affirms that minor sins committed by the eyes, hands, and feet wash away with the water of sincere ablution."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "قرآنِ مجید میں وضو کے چار بنیادی فرائض (المائدہ 5:6)",
+            "en": "The Four Quranic Obligatory Acts of Wudu (Surah Al-Ma'idah 5:6)"
+          },
+          "body": {
+            "ur": "سورۃ المائدہ کی آیت نمبر 6 میں اللہ تعالیٰ نے وضو کے چار بنیادی ارکان صراحتاً بیان فرمائے ہیں جن پر پوری امت کا اجماع ہے، اور ان میں سے ایک بال برابر جگہ بھی خشک رہ جائے تو وضو مکمل نہیں ہوتا:\n1. پورا چہرہ دھونا: پیشانی کے بالوں کی ابتدا سے ٹھوڑی کے نیچے تک اور ایک کان کی لو سے دوسرے کان کی لو تک۔\n2. دونوں ہاتھ کہنیوں سمیت دھونا: انگلیوں کے سروں سے لے کر کہنیوں کے اوپر تک پانی بہانا؛ اگر تنگ انگوٹھی یا گھڑی کے نیچے پانی نہ پہنچے تو اسے ہلا کر نیچے پانی پہنچانا ضروری ہے۔\n3. سر کا مسح کرنا: گیلے ہاتھ سے سر پر پھیرنا (کتنی مقدار فرض ہے اس میں فقہی مکاتب کا تفصیلی بیان آگے موجود ہے)۔\n4. دونوں پاؤں ٹخنوں سمیت دھونا: ایڑیوں، تلووں اور انگلیوں کے درمیان کا حصہ اچھی طرح دھونا۔ صحیح بخاری (163) میں نبی کریم ﷺ نے خشک ایڑیوں کو دیکھ کر دو یا تین مرتبہ بلند آواز سے فرمایا: «وَيْلٌ لِلْأَعْقَابِ مِنَ النَّارِ» (خشک رہ جانے والی ایڑیوں کے لیے آگ کی ہلاکت ہے)۔",
+            "en": "Surah Al-Ma'idah (5:6) establishes four universally agreed obligatory pillars; leaving even a tiny spot dry invalidates wudu:\n1. Washing the entire face from the hairline to beneath the chin and ear to ear.\n2. Washing both arms including the elbows—moving tight rings or watches so water reaches underneath.\n3. Wiping the head with wet hands.\n4. Washing both feet including the ankles and heels. In Sahih al-Bukhari (163), seeing dry heels on some Companions, the Prophet ﷺ warned emphatically: 'Woe to the heels from the Fire!'"
+          },
+          "highlightBox": {
+            "ur": "فقہی مکاتب میں فرائض کی تعداد کا متوازن خلاصہ:\n• فقہ حنفی: 4 فرائض (چہرہ، کہنیوں سمیت ہاتھ، چوتھائی سر کا مسح، ٹخنوں سمیت پاؤں)؛ نیت، ترتیب اور موالات سنتِ مؤکدہ ہیں۔\n• فقہ شافعی: 6 فرائض (چار قرآنی ارکان + دل میں نیت + ترتیب)؛ سر کے تھوڑے حصے کا مسح فرض اور پورے سر کا مسح سنت ہے۔\n• فقہ مالکی و حنبلی: نیت، ترتیب، موالات (پے در پے دھونا) اور پورے سر کا مسح فرض قرار دیتے ہیں (حنبلی میں کلی و ناک میں پانی ڈالنا اور بسم اللہ کا بھی خاص اہتمام ہے)۔\nعملی مشورہ: اگر طالب علم مکمل مسنون طریقہ اپنائے (نیت، بسم اللہ، کلی، استنشاق، پورے سر و کانوں کا مسح، ترتیب اور پے در پے) تو تمام مکاتبِ فکر کے مطابق اس کا وضو بلا اختلاف کامل و درست ہو جاتا ہے!",
+            "en": "Balanced Summary of Madhhab Positions:\n• Hanafi: 4 obligatory acts (face, arms with elbows, wiping one-fourth of the head, feet with ankles); intention, sequence, and continuity are emphasized Sunnahs.\n• Shafi'i: 6 obligatory acts (the 4 Quranic pillars + intention + sequence); wiping any portion of the head suffices as fard, whole head is Sunnah.\n• Maliki & Hanbali: Include intention, continuity (muwalat), and wiping the entire head as obligatory (Hanbalis also require rinsing mouth/nose).\nPractical Best Practice: Following the complete Prophetic Sunnah sequence satisfies every recognized madhhab without dispute."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "صحیح بخاری (حدیث 159) کے مطابق مکمل مسنون وضو مرحلہ وار",
+            "en": "Complete Step-by-Step Prophetic Wudu (Sahih al-Bukhari 159)"
+          },
+          "body": {
+            "ur": "حضرت عثمان بن عفانؓ نے ایک مرتبہ پانی کا برتن منگوایا اور لوگوں کو عملی طور پر رسول اللہ ﷺ کا کامل وضو کر کے دکھایا (صحیح بخاری 159، صحیح مسلم 226)۔ اسی مسنون ترتیب کے مطابق ہر مسلمان کو وضو اس طرح کرنا چاہیے:",
+            "en": "Uthman ibn Affan (RA) famously demonstrated the Prophet's ﷺ exact ablution step-by-step (Sahih al-Bukhari 159; Sahih Muslim 226):"
+          },
+          "bullets": {
+            "ur": [
+              "مرحلہ 1 (نیت اور بسم اللہ): دل میں طہارت و عبادت کی نیت کریں اور «بِسْمِ اللَّهِ» پڑھیں۔",
+              "مرحلہ 2 (ہتھیلیاں دھونا): دونوں ہاتھ گٹوں (کلائیوں) تک تین مرتبہ دھوئیں اور انگلیوں کا خلال کریں۔",
+              "مرحلہ 3 (کلی اور ناک کی صفائی): تین مرتبہ کلی کریں (مسواک یا برش کرنا افضل سنت ہے) اور تین مرتبہ ناک کے نرم حصے تک پانی چڑھا کر بائیں ہاتھ سے صاف کریں۔ (روزے کی حالت میں ناک میں مبالغہ نہ کریں۔)",
+              "مرحلہ 4 (چہرہ دھونا): پورا چہرہ تین مرتبہ دھوئیں اور گھنی داڑھی ہو تو اس کا خلال کریں۔",
+              "مرحلہ 5 (دونوں بازو کہنیوں سمیت): پہلے دایاں اور پھر بایاں ہاتھ کہنیوں سمیت تین تین مرتبہ دھوئیں۔",
+              "مرحلہ 6 (پورے سر اور کانوں کا مسح): گیلے ہاتھوں سے پیشانی کے بالوں سے گدی تک اور پھر واپس پیشانی تک ایک مرتبہ پورے سر کا مسح کریں، پھر شہادت کی انگلیوں سے کانوں کے اندر اور انگوٹھوں سے کانوں کے پیچھے کا مسح کریں۔",
+              "مرحلہ 7 (دونوں پاؤں ٹخنوں سمیت): پہلے دایاں اور پھر بایاں پاؤں ٹخنوں سمیت تین تین مرتبہ دھوئیں اور چھوٹی انگلی سے پاؤں کی انگلیوں کے درمیان خلال کریں۔",
+              "مرحلہ 8 (وضو کے بعد کی دعا — صحیح مسلم 234): «أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ»۔ (جامع ترمذی میں «اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ» کا اضافہ بھی معروف ہے۔)"
+            ],
+            "en": [
+              "Step 1 (Intention & Bismillah): Form the intention in the heart and say 'Bismillah'.",
+              "Step 2 (Wash Hands): Wash both hands up to the wrists three times, interlacing fingers.",
+              "Step 3 (Mouth & Nose): Rinse the mouth and sniff water gently into the nostrils, blowing it out with the left hand, three times (avoid excess when fasting).",
+              "Step 4 (Wash Face): Wash the entire face thoroughly three times; run wet fingers through a thick beard.",
+              "Step 5 (Wash Arms): Wash the right arm including the elbow three times, then the left arm three times.",
+              "Step 6 (Wipe Head & Ears): Wipe the entire head once from front to back and back to front, then wipe inside and behind the ears.",
+              "Step 7 (Wash Feet): Wash the right foot including the ankle and heel three times, interlacing toes, then repeat for the left foot.",
+              "Step 8 (Closing Supplication — Sahih Muslim 234): Recite the Shahadah after wudu ('Ashhadu an la ilaha illallah...')."
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "نواقضِ وضو (وضو کن چیزوں سے ٹوٹتا ہے؟)",
+            "en": "Nullifiers of Wudu (What Breaks Ablution)"
+          },
+          "body": {
+            "ur": "وضو کن چیزوں سے ٹوٹتا ہے اس کا درست علم نہ ہونے کی وجہ سے بعض لوگ وسوسے کا شکار رہتے ہیں اور بعض بے وضو نماز پڑھ لیتے ہیں۔ متفقہ اور معروف نواقضِ وضو درج ذیل ہیں:",
+            "en": "Knowing precisely what breaks wudu prevents both invalid prayers and unnecessary anxiety (waswasah):"
+          },
+          "bullets": {
+            "ur": [
+              "1. پیشاب، پاخانہ یا ریح (ہوا) کا خارج ہونا (بالاجماع)۔ محض شک یا وسوسے سے وضو نہیں ٹوٹتا جب تک آواز یا بو کا یقین نہ ہو (صحیح بخاری 137، مسلم 361)۔",
+              "2. گہری نیند جس میں انسان کا اختیار و شعور باقی نہ رہے (ٹیک لگا کر یا لیٹ کر سو جانا)؛ البتہ بیٹھے بیٹھے ہلکی سی اونگھ سے وضو نہیں ٹوٹتا۔",
+              "3. بے ہوشی، نشہ یا عقل کا زائل ہو جانا۔",
+              "4. فقہی اختلافی مسائل (مختصر آگاہی): جسم کے کسی زخم سے بہنے والا خون یا منہ بھر کر قے (فقہ حنفی میں ناقضِ وضو ہے، شافعی و مالکی میں نہیں)؛ شرمگاہ کو بلا حائل چھونا (شافعی، مالکی و حنبلی میں ناقض، حنفی میں نہیں)؛ اونٹ کا گوشت کھانا (حنبلی میں ناقض، جمہور میں نہیں)۔"
+            ],
+            "en": [
+              "1. Anything exiting the front or back passages (urine, stool, wind) — unanimous. Mere doubt without certainty (sound or odor) does NOT break wudu (Sahih al-Bukhari 137; Muslim 361).",
+              "2. Deep sleep in which awareness is lost (lying down or leaning heavily); light sitting drowsiness does not break wudu.",
+              "3. Loss of consciousness, fainting, or intoxication.",
+              "4. Recognized Madhhab Differences: Flowing blood/mouthful vomit (breaks wudu in Hanafi fiqh, not in Shafi'i/Maliki); touching private parts directly without barrier (breaks wudu in Shafi'i/Maliki/Hanbali, not in Hanafi); eating camel meat (breaks wudu in Hanbali fiqh, not in the majority)."
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "heading": {
+            "ur": "پانی کی بچت، جدید حائل اشیاء اور عام غلطیوں کی اصلاح",
+            "en": "Water Conservation, Modern Waterproof Barriers & Common Mistakes"
+          },
+          "body": {
+            "ur": "رسول اللہ ﷺ ایک مُد (تقریباً 600 سے 750 ملی لیٹر، یعنی ڈیڑھ سے دو گلاس) پانی سے مکمل وضو فرما لیتے تھے (صحیح بخاری 201)۔ آج مساجد اور گھروں میں نل پورا کھول کر کئی لیٹر پانی بہا دینا سنت کے خلاف اور اسراف ہے۔ اسی طرح جدید دور میں ناخنوں پر عام نیل پالش (جو پانی کو ناخن تک پہنچنے سے روکتی ہے)، جلد پر جمع پینٹ، موم یا گاڑھا واٹر پروف گلو وضو میں رکاوٹ بنتا ہے؛ لہٰذا وضو سے قبل ایسی تہہ ہٹانا ضروری ہے۔ البتہ عام مہندی (حنا) کا رنگ، یا ایسی کریم اور تیل جو جلد میں جذب ہو کر پانی کو نہ روکے، وضو میں مانع نہیں۔",
+            "en": "The Prophet ﷺ performed complete wudu using roughly one mudd (~600–750 ml) of water (Sahih al-Bukhari 201). Leaving taps wide open wastes liters of water and contradicts Prophetic moderation. Modern impermeable layers—such as standard nail polish, dried paint, wax, or waterproof glue—block water from reaching skin/nails and must be removed before wudu, whereas henna stain or absorbed moisturizers do not block water."
+          },
+          "bullets": {
+            "ur": [
+              "غلطی 1: جلدبازی میں ایڑیوں، کہنیوں یا بھنوؤں کے کنارے خشک چھوڑ دینا — اصلاح: ہاتھ پھیر کر تسلی سے پانی پہنچائیں۔",
+              "غلطی 2: ہر عضو کو تین سے زیادہ مرتبہ دھونا اور وسوسے میں پڑنا — اصلاح: تین بار سنت کی انتہا ہے؛ وسوسہ شیطان کی طرف سے ہے، اس پر توجہ نہ دیں۔",
+              "غلطی 3: ہاتھ دھوتے وقت صرف کلائی سے کہنی تک دھونا اور ہتھیلیاں چھوڑ دینا — اصلاح: فرض دھلائی میں انگلیوں کے سروں سے لے کر کہنیوں سمیت پورا ہاتھ دھونا لازم ہے۔"
+            ],
+            "en": [
+              "Mistake 1: Leaving heels, elbows, or edges of the face dry in haste — Fix: Rub water gently across every edge.",
+              "Mistake 2: Washing limbs more than three times out of obsessive doubt (waswasah) — Fix: Stop strictly at three; ignore baseless doubts.",
+              "Mistake 3: Washing only forearms from wrists to elbows and skipping hands — Fix: The obligatory arm wash extends from fingertips through the elbows."
+            ]
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "اگر نماز یا وضو کے دوران صرف یہ شک ہو کہ شاید وضو ٹوٹ گیا ہے مگر یقین نہ ہو تو شرعی حکم کیا ہے؟",
+            "en": "If someone merely suspects during prayer that their wudu broke without certainty, what is the ruling?"
+          },
+          "modelAnswer": {
+            "ur": "صحیح بخاری (137) اور صحیح مسلم (361) کی صریح حدیث کے مطابق محض شک سے وضو نہیں ٹوٹتا؛ فقہی قاعدہ ہے «الیقین لا یزول بالشک» (یقین شک سے زائل نہیں ہوتا)۔ جب تک یقینی علامت نہ ہو وضو برقرار رہتا ہے۔",
+            "en": "According to Sahih al-Bukhari (137) and Sahih Muslim (361), mere doubt does not invalidate wudu. Under the juristic maxim 'certainty is not removed by doubt,' wudu remains valid until certainty of a nullifier exists."
+          }
+        },
+        {
+          "question": {
+            "ur": "وضو کے چار متفقہ قرآنی فرائض کون سے ہیں اور کس آیت میں مذکور ہیں؟",
+            "en": "What are the four universally agreed Quranic pillars of wudu and which verse states them?"
+          },
+          "modelAnswer": {
+            "ur": "سورۃ المائدہ آیت 6 میں چار فرائض بیان ہوئے ہیں: (1) پورا چہرہ دھونا، (2) دونوں ہاتھ کہنیوں سمیت دھونا، (3) سر کا مسح کرنا، (4) دونوں پاؤں ٹخنوں سمیت دھونا۔",
+            "en": "Surah Al-Ma'idah (5:6) specifies: (1) washing the face, (2) washing both arms including the elbows, (3) wiping the head, and (4) washing both feet including the ankles."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Ma'idah 5:6 — Quranic Command for Wudu",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/5/6",
+          "sourceType": "quran",
+          "note": "Establishes the four obligatory acts of ablution"
+        },
+        {
+          "title": "Sahih al-Bukhari 159 — Complete Demonstration of the Prophet's Wudu",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:159",
+          "sourceType": "hadith",
+          "note": "Narrated by Humran from Uthman ibn Affan (RA)"
+        },
+        {
+          "title": "Sahih al-Bukhari 163 — Warning Against Leaving Heels Dry",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:163",
+          "sourceType": "hadith",
+          "note": "Narrated by Abdullah ibn Amr (RA)"
+        },
+        {
+          "title": "Sahih al-Bukhari 137 — Doubt Does Not Break Wudu",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:137",
+          "sourceType": "hadith",
+          "note": "Establishes certainty over waswasah"
+        },
+        {
+          "title": "Sahih al-Bukhari 201 — Moderation in Water Usage (One Mudd)",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:201",
+          "sourceType": "hadith",
+          "note": "Prophetic standard of conserving water during ablution"
+        },
+        {
+          "title": "Sahih Muslim 234 — Supplication After Wudu",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/muslim:234",
+          "sourceType": "hadith",
+          "note": "Narrated by Umar ibn al-Khattab (RA)"
+        }
+      ]
+    },
+    {
+      "lessonId": "s3_l3",
+      "section": "quran_learning",
+      "title": {
+        "ur": "سورۃ الفاتحہ کا گہرا علمی و عملی مطالعہ: نماز کی روح، لفظی فہم اور قراءت کے احکام",
+        "en": "In-Depth Study of Surah Al-Fatihah: Heart of Salah, Linguistic Meaning & Recitation Rules"
+      },
+      "subtitle": {
+        "ur": "حدیثِ قدسی (صحیح مسلم 395)، صحیح بخاری (756) اور تجوید کی عملی غلطیوں کی اصلاح کے ساتھ",
+        "en": "Built on the Hadith Qudsi in Sahih Muslim (395), Sahih al-Bukhari (756), and practical recitation accuracy"
+      },
+      "readingTimeMinutes": 9,
+      "urduWordCount": 939,
+      "researchMethodologyNote": {
+        "ur": "سورۃ الفاتحہ کی آیات (Quran.com/1)، صحیح بخاری (756، 4474) اور صحیح مسلم (395) کی مستند نصوص پر مبنی۔",
+        "en": "Verified against Surah Al-Fatihah (Quran.com/1), Sahih al-Bukhari (756, 4474), and Sahih Muslim (395)."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "سورۃ الفاتحہ کی عظمت اور نماز میں اس کا مقام",
+            "en": "Majesty of Surah Al-Fatihah & Its Central Role in Salah"
+          },
+          "body": {
+            "ur": "سورۃ الفاتحہ قرآنِ مجید کی پہلی سورت ہے جسے خود احادیث میں «ام القرآن» (قرآن کا خلاصہ)، «السبع المثانی» (بار بار پڑھی جانے والی سات آیات، الحجر 15:87) اور «الصلوٰۃ» (نماز) کے القاب سے یاد کیا گیا ہے۔ ایک مسلمان روزانہ صرف فرض نمازوں کی سترہ رکعتوں میں—اور سنتوں و نوافل سمیت تیس سے زائد مرتبہ—یہ سورت اپنے رب کے حضور کھڑے ہو کر پڑھتا ہے۔ صحیح بخاری (756) میں رسول اللہ ﷺ نے ارشاد فرمایا: «لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ» (اس شخص کی نماز نہیں جس نے سورۃ الفاتحہ نہ پڑھی)۔ اگر ہم اس سورت کے ایک ایک لفظ کا مفہوم دل میں بٹھا لیں تو ہماری نماز محض عادت کے بجائے اللہ کے ساتھ زندہ مکالمہ بن جاتی ہے۔",
+            "en": "Surah Al-Fatihah is the opening chapter of the Quran, titled Umm al-Quran (Essence of the Quran) and As-Sab' al-Mathani (the seven oft-repeated verses, Surah Al-Hijr 15:87). A Muslim recites it at least 17 times daily in obligatory prayers alone. In Sahih al-Bukhari (756), the Prophet ﷺ said: 'There is no prayer for the one who does not recite the Opening of the Book.' Mastering its meaning and pronunciation transforms Salah from routine motion into living conversation with Allah."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "بندے اور اللہ کے درمیان براہِ راست مکالمہ (حدیثِ قدسی — صحیح مسلم 395)",
+            "en": "The Direct Dialogue Between Servant and Lord (Sahih Muslim 395)"
+          },
+          "body": {
+            "ur": "صحیح مسلم (حدیث 395) میں حضرت ابوہریرہؓ سے مروی عظیم حدیثِ قدسی میں اللہ تعالیٰ فرماتا ہے: «میں نے نماز (سورۃ الفاتحہ) کو اپنے اور اپنے بندے کے درمیان نصف نصف تقسیم کر دیا ہے، اور میرے بندے کے لیے وہی ہے جو وہ مانگے»۔ چنانچہ جب نمازی ہر آیت پر ہلکا سا وقف کر کے دھیان سے تلاوت کرتا ہے تو اللہ تعالیٰ ہر آیت کا جواب دیتا ہے:",
+            "en": "In the renowned Hadith Qudsi in Sahih Muslim (395), Allah declares: 'I have divided the prayer (Al-Fatihah) into two halves between Myself and My servant, and My servant shall have what he asks for.' Pausing briefly after each verse allows the heart to receive Allah's response:"
+          },
+          "highlightBox": {
+            "ur": "سورۃ الفاتحہ کا آیہ بہ آیہ مکالمہ:\n1. «الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ» (تمام تعریفیں اللہ کے لیے ہیں جو تمام جہانوں کا پروردگار ہے) ← اللہ فرماتا ہے: میرے بندے نے میری حمد بیان کی۔\n2. «الرَّحْمَٰنِ الرَّحِيمِ» (نہایت مہربان، ہمیشہ رحم فرمانے والا) ← اللہ فرماتا ہے: میرے بندے نے میری ثنا کی۔\n3. «مَالِكِ يَوْمِ الدِّينِ» (روزِ جزا کا مالک) ← اللہ فرماتا ہے: میرے بندے نے میری بزرگی بیان کی۔\n4. «إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ» (ہم صرف تیری ہی عبادت کرتے ہیں اور تجھی سے مدد مانگتے ہیں) ← اللہ فرماتا ہے: یہ میرے اور میرے بندے کے درمیان مشترک ہے اور میرے بندے کے لیے وہی ہے جو وہ مانگے۔\n5. «اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ...» (ہمیں سیدھا راستہ دکھا...) ← اللہ فرماتا ہے: یہ میرے بندے کے لیے ہے اور اسے وہی ملے گا جو اس نے مانگا۔",
+            "en": "Verse-by-Verse Dialogue (Sahih Muslim 395):\n1. 'Al-hamdu lillahi Rabbil-'Alamin' → Allah says: My servant has praised Me.\n2. 'Ar-Rahmanir-Rahim' → Allah says: My servant has extolled Me.\n3. 'Maliki Yawmid-Din' → Allah says: My servant has glorified Me.\n4. 'Iyyaka na'budu wa iyyaka nasta'in' → Allah says: This is between Me and My servant, and My servant shall have what he asks.\n5. 'Ihdinas-Siratal-Mustaqim...' → Allah says: This is for My servant, and My servant shall have what he asks."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "سورۃ الفاتحہ میں تجوید کی 6 عام غلطیاں (لحنِ جلی) اور درست ادائیگی",
+            "en": "Six Common Pronunciation Errors in Al-Fatihah & How to Correct Them"
+          },
+          "body": {
+            "ur": "چونکہ سورۃ الفاتحہ ہر رکعت میں پڑھی جاتی ہے، اس لیے اس کے مخارج اور تشدیدات کی اصلاح ہر مسلمان پر اولیت رکھتی ہے۔ تجوید کی اصطلاح میں ایسی واضح غلطی جو حرف یا اعراب کو بدل کر معنی خراب کر دے «لحنِ جلی» کہلاتی ہے، جس سے بچنا لازم ہے:",
+            "en": "Because Al-Fatihah is recited in every rak'ah, eliminating major errors (lahn jali)—mistakes that alter letters, vowels, or meanings—is an urgent priority:"
+          },
+          "bullets": {
+            "ur": [
+              "1. «الْحَمْدُ» میں «ح» کو «ہ» پڑھنا: «ح» حلق کے درمیانی حصے سے صاف ہوا کے ساتھ نکلتی ہے؛ اسے سینے کی «ہ» نہ بنائیں۔",
+              "2. «إِيَّاكَ» کی تشدید (یّ) چھوڑ دینا: تشدید چھوڑ کر «إِيَاكَ» پڑھنے سے معنی بگڑ جاتا ہے؛ یاء پر واضح دباؤ (تشدید) برقرار رکھیں۔",
+              "3. «صِرَاطَ» کے «ص» کو «س» اور «ط» کو «ت» پڑھنا: «ص» اور «ط» دونوں پُر (موٹے/استعلاء) حروف ہیں، انہیں باریک نہ کریں۔",
+              "4. «أَنْعَمْتَ» میں «تَ» پر زبر کے بجائے پیش (تُ) یا زیر (تِ) پڑھ دینا: زبر («أَنْعَمْتَ» = تو نے انعام کیا) بدل کر پیش کرنے سے معنی «میں نے انعام کیا» ہو جاتا ہے، جو سنگین غلطی ہے۔",
+              "5. «غَيْرِ الْمَغْضُوبِ» میں «غ» کو «ق» یا «خ» سے ملا دینا اور «ض» کو «د» یا «ظ» بنا دینا: «ض» زبان کے کنارے کو اوپر کی داڑھوں سے لگا کر موٹا اور لمبا (استطالت کے ساتھ) ادا ہوتا ہے۔",
+              "6. «وَلَا الضَّالِّينَ» میں مدِ لازم (6 حرکات) اور «لّ» کی تشدید چھوڑ دینا: یہاں الف کے بعد مشدد لام آنے کی وجہ سے 6 حرکات کے برابر لمبا کھینچنا (مدِ لازم کلمی مثقل) واجب ہے۔"
+            ],
+            "en": [
+              "1. Confusing 'Ha' (ح) in Al-hamdu with 'ha' (ه): Articulate ح cleanly from the middle throat.",
+              "2. Dropping the shaddah on 'Iyyaka' (إِيَّاكَ): Omitting the double 'y' alters the Arabic meaning; hold the shaddah clearly.",
+              "3. Thinning 'Sad' (ص) and 'Ta' (ط) in 'Sirat': Both are heavy/elevated (isti'la) letters, never light 's' or 't'.",
+              "4. Changing the fatha on 'An'amta' (أَنْعَمْتَ): Saying 'An'amtu' changes 'You blessed' to 'I blessed'—a major grammatical error.",
+              "5. Mispronouncing 'Dad' (ض) in 'Al-Maghdubi' and 'Ad-Dallin': Articulate ض from the side edge of the tongue against the upper molars with elongation (istitalah), not as 'd' or 'z'.",
+              "6. Skipping the 6-count Madd Lazim in 'Wa lad-dallin': Elongate the alif for 6 counts before pressing firmly into the doubled lam (لّ)."
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "مقتدی کے لیے امام کے پیچھے فاتحہ پڑھنے میں فقہی مکاتب کا متوازن بیان",
+            "en": "Balanced Summary: Reciting Al-Fatihah Behind the Imam"
+          },
+          "body": {
+            "ur": "منفرد (اکیلے نماز پڑھنے والے) اور امام کے لیے سورۃ الفاتحہ کی تلاوت بالاتفاق لازم ہے۔ البتہ باجماعت نماز میں مقتدی کے امام کے پیچھے فاتحہ پڑھنے کے بارے میں ائمہ مجتہدین کے درمیان مستند دلائل کی بنیاد پر معتبر اختلاف پایا جاتا ہے، جسے احترام کے ساتھ سمجھنا ضروری ہے:",
+            "en": "All schools agree that an Imam and an individual praying alone must recite Al-Fatihah. For a follower (muqtadi) praying behind an Imam, recognized juristic schools hold well-documented scholarly positions:"
+          },
+          "bullets": {
+            "ur": [
+              "فقہ شافعی: مقتدی پر ہر نماز (جہر و سر دونوں) میں سورۃ الفاتحہ پڑھنا فرض ہے (حدیث «لا صلاة لمن لم يقرأ بفاتحة الكتاب» — بخاری 756 کی بنا پر)۔",
+              "فقہ مالکی و حنبلی: سری نمازوں (ظہر، عصر) اور امام کے خاموش وقفوں میں مقتدی فاتحہ پڑھے، جبکہ جہری نمازوں (فجر، مغرب، عشاء) میں جب امام بلند آواز سے تلاوت کر رہا ہو تو خاموش رہ کر سنے (الاعراف 7:204 کی بنا پر)۔",
+              "فقہ حنفی: امام کی قراءت مقتدی کے لیے کافی ہے، لہٰذا مقتدی جہری اور سری دونوں نمازوں میں خاموش رہے (الاعراف 7:204 اور صحیح مسلم 404 «وَإِذَا قَرَأَ فَأَنْصِتُوا» کی روشنی میں)۔"
+            ],
+            "en": [
+              "Shafi'i School: The follower recites Al-Fatihah in both audible and silent prayers (based on Sahih al-Bukhari 756).",
+              "Maliki & Hanbali Schools: The follower recites in silent prayers (Dhuhr, Asr) or during the Imam's pauses, and listens attentively during audible recitation (combining Surah Al-A'raf 7:204 with Bukhari 756).",
+              "Hanafi School: The Imam's recitation suffices for the follower, who remains silent and listens in both audible and silent congregational prayers (based on Surah 7:204 and Sahih Muslim 404)."
+            ]
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "«أَنْعَمْتَ» میں آخری «ت» کی حرکت بدل دینے سے معنی میں کیا تبدیلی آتی ہے؟",
+            "en": "How does changing the final vowel on 'An'amta' affect the meaning of the verse?"
+          },
+          "modelAnswer": {
+            "ur": "زبر (أَنْعَمْتَ) کا معنی ہے «جن پر تو نے (اے اللہ) انعام کیا»، جبکہ پیش (أَنْعَمْتُ) پڑھنے سے معنی «جن پر میں نے انعام کیا» بن جاتا ہے، جو معنی کو بالکل بدل دینے والی لحنِ جلی ہے۔",
+            "en": "With a fatha ('An'amta') it means 'those upon whom You [Allah] have bestowed favor,' whereas a dammah ('An'amtu') erroneously changes it to 'whom I have favored'—a major meaning-altering error."
+          }
+        },
+        {
+          "question": {
+            "ur": "صحیح مسلم (395) کی حدیثِ قدسی کے مطابق سورۃ الفاتحہ کی کون سی آیت اللہ اور بندے کے درمیان مشترک ہے؟",
+            "en": "According to the Hadith Qudsi in Sahih Muslim (395), which verse of Al-Fatihah is shared between Allah and the servant?"
+          },
+          "modelAnswer": {
+            "ur": "آیت نمبر 5: «إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ» (ہم صرف تیری عبادت کرتے ہیں اور تجھی سے مدد مانگتے ہیں)۔ اس کا پہلا حصہ عبادت (حقِ الٰہی) اور دوسرا حصہ استعانت (بندے کی حاجت) ہے۔",
+            "en": "Verse 5: 'Iyyaka na'budu wa iyyaka nasta'in' (You alone we worship, and You alone we ask for help)—combining Allah's right to worship with the servant's plea for assistance."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Fatihah (1:1-7) — Complete Arabic Text & Translations",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/1",
+          "sourceType": "quran",
+          "note": "Primary Quranic text and word-by-word analysis"
+        },
+        {
+          "title": "Surah Al-A'raf 7:204 — Listening Attentively to Quran Recitation",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/7/204",
+          "sourceType": "quran",
+          "note": "Key verse cited in juristic discussions of congregational recitation"
+        },
+        {
+          "title": "Sahih al-Bukhari 756 — Obligation of Reciting Al-Fatihah in Prayer",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:756",
+          "sourceType": "hadith",
+          "note": "Narrated by Ubadah ibn as-Samit (RA)"
+        },
+        {
+          "title": "Sahih Muslim 395 — Hadith Qudsi on the Division of Surah Al-Fatihah",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/muslim:395",
+          "sourceType": "hadith",
+          "note": "Narrated by Abu Hurairah (RA)"
+        }
+      ]
+    },
+    {
+      "lessonId": "s7_l2",
+      "section": "quran_learning",
+      "title": {
+        "ur": "علمِ تجوید کا مکمل عملی نصاب: 17 مخارج الحروف، نون و میم ساکن اور قواعدِ مد",
+        "en": "Complete Practical Tajweed Curriculum: The 17 Makharij, Noon & Meem Sakinah, and Madd Rules"
+      },
+      "subtitle": {
+        "ur": "امام ابن الجزریؒ کے معروف 17 مخارج اور مستند قرآنی مثالوں کے ساتھ مکمل تعلیمی رہنما",
+        "en": "Based on Imam Ibn al-Jazari's 17 articulation points and verified Quranic recitation rules"
+      },
+      "readingTimeMinutes": 12,
+      "urduWordCount": 1321,
+      "researchMethodologyNote": {
+        "ur": "علمِ تجوید کا یہ نصاب سورۃ المزمل (73:4)، امام ابن الجزریؒ کے مقدمہ جزریہ کے جمہور مسلک (5 عام مقامات، 17 خاص مخارج) اور مستند قرآنی مثالوں (Quran.com) پر مرتب کیا گیا ہے۔",
+        "en": "Structured on Surah Al-Muzzammil (73:4), Imam Ibn al-Jazari's classical Muqaddimah framework (5 regions, 17 specific exit points), and verified Quranic examples (Quran.com)."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "تجوید کی تعریف، شرعی اہمیت اور ترتیل کا قرآنی حکم",
+            "en": "Definition of Tajweed & The Quranic Command of Tartil"
+          },
+          "body": {
+            "ur": "عربی لغت میں «تجوید» کا مطلب کسی کام کو عمدہ اور خوبصورت بنانا ہے، جبکہ علمِ قراءت کی اصطلاح میں ہر عربی حرف کو اس کے درست مخرج (نکلنے کی جگہ) سے اس کی لازمی اور عارضی صفات کے ساتھ ادا کرنا تجوید کہلاتا ہے۔ اللہ تعالیٰ نے سورۃ المزمل (73:4) میں فرمایا: «وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا» (اور قرآن کو خوب ٹھہر ٹھہر کر صاف ادا کرتے ہوئے پڑھو)۔ حضرت علیؓ سے «ترتیل» کی جامع تعریف منقول ہے: «تجویدُ الحروفِ ومعرفةُ الوقوفِ» یعنی حروف کو درست مخارج و صفات کے ساتھ ادا کرنا اور وقف کی جگہوں کو پہچاننا۔ نیز صحیح بخاری (4937) اور صحیح مسلم (798) میں نبی کریم ﷺ نے خوشخبری سنائی کہ جو شخص قرآن کو مہارت سے پڑھتا ہے وہ معزز و مطیع فرشتوں کے ساتھ ہوگا، اور جو اٹک اٹک کر مشقت کے ساتھ سیکھنے کی کوشش کرتا ہے اس کے لیے دوہرا اجر ہے۔",
+            "en": "Linguistically, tajweed means making something excel. Technically, it is giving every Arabic letter its exact articulation point (makhraj) and inherent and conditional qualities (sifaat). Surah Al-Muzzammil (73:4) commands: 'And recite the Quran with measured recitation (tartil).' Ali (RA) summarized tartil as 'perfecting the letters and knowing the stopping points.' In Sahih al-Bukhari (4937) and Sahih Muslim (798), the Prophet ﷺ gave glad tidings that the skilled reciter is in the company of noble angels, while the sincere learner who struggles receives double reward."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "پانچ بنیادی مقامات اور 17 مخارج الحروف (مسلکِ امام ابن الجزریؒ)",
+            "en": "The 5 Primary Regions & 17 Specific Articulation Points (Ibn al-Jazari)"
+          },
+          "body": {
+            "ur": "عربی زبان کے 29 حروف (اور 3 حروفِ مدہ) منہ، حلق اور ناک کے پانچ عمومی حصوں سے نکلتے ہیں، جن کے اندر امام ابن الجزریؒ اور جمہور قراء کے مطابق 17 مخصوص مخارج ہیں۔ کسی بھی حرف کا مخرج عملی طور پر پہچاننے کا آسان طریقہ یہ ہے کہ اس حرف پر جزم (سُکون) لگائیں اور اس سے پہلے ہمزہ متحرکہ (جیسے أَبْ، أَحْ، أَقْ) ملا کر پڑھیں—جہاں آواز آ کر رک جائے وہی اس حرف کا اصل مخرج ہے!",
+            "en": "Following Imam Ibn al-Jazari's widely adopted classification, all Arabic letters originate from 5 primary regions subdivided into 17 specific exit points. To test any consonant's exact makhraj practically, place a sukun on it preceded by a vocalized hamzah (e.g., ab, ah, aq)—where the sound stops is its exact exit point."
+          },
+          "highlightBox": {
+            "ur": "17 مخارج الحروف کا جامع نقشہ:\n1. الجوف (منہ اور حلق کا اندرونی خلا — 1 مخرج): حروفِ مدہ تین ہیں: الف ساکنہ ماقبل زبر، واؤ ساکنہ ماقبل پیش، یاء ساکنہ ماقبل زیر (جیسے: نُوحِيهَا)۔\n2. الحلق (حلق — 3 مخارج، 6 حروف):\n   • اقصیٰ الحلق (حلق کا نچلا/سینے والا حصہ): ء، هـ\n   • وسط الحلق (حلق کا درمیانی حصہ): ع، ح\n   • ادنیٰ الحلق (حلق کا اوپری/منہ والا حصہ): غ، خ\n3. اللسان (زبان — 10 مخارج، 18 حروف):\n   • زبان کی جڑ اور اوپر کا نرم تالو: ق\n   • زبان کی جڑ (ق سے تھوڑا آگے): ک\n   • زبان کا درمیانی حصہ اور اوپر کا تالو: ج، ش، ی (غیر مدہ)\n   • زبان کا ایک یا دونوں کنارے اور اوپر کی داڑھیں: ض\n   • زبان کا اگلا کنارہ اور اوپر کے دانتوں کے مسوڑھے: ل\n   • زبان کی نوک اور اوپر کے اگلے دانتوں کے مسوڑھے: ن (ساتھ غنہ)\n   • نون کے مخرج سے تھوڑا پیچھے زبان کی پشت سمیت: ر\n   • زبان کی نوک اور اوپر کے اگلے دو دانتوں کی جڑ: ط، د، ت\n   • زبان کی نوک اور نیچے و اوپر کے اگلے دانتوں کے درمیان: ص، ز، س (حروفِ صفیر)\n   • زبان کی نوک اور اوپر کے اگلے دو دانتوں کے سرے: ظ، ذ، ث\n4. الشفتان (دونوں ہونٹ — 2 مخارج، 4 حروف):\n   • اوپر کے اگلے دانتوں کے کنارے اور نچلے ہونٹ کا اندرونی تر حصہ: ف\n   • دونوں ہونٹوں کا ملاپ: ب، م، اور ہونٹوں کی گولائی: و (غیر مدہ)\n5. الخیشوم (ناک کا بانسہ — 1 مخرج): غنہ (ناک کی آواز جو نون اور میم کی لازمی صفت ہے)۔",
+            "en": "Complete Map of the 17 Makharij:\n1. Al-Jawf (Oral/Throat Cavity — 1 point): The 3 Madd letters (ا, و, ي) as in نُوحِيهَا.\n2. Al-Halq (Throat — 3 points, 6 letters): Lowest (ء، هـ), Middle (ع، ح), Upper (غ، خ).\n3. Al-Lisan (Tongue — 10 points, 18 letters): Deepest back (ق), Back forward (ك), Middle (ج، ش، ي), Side edge to upper molars (ض), Front edge (ل), Tip to upper gums (ن), Tip/dorsal surface (ر), Tip to upper incisor roots (ط، د، ت), Tip near lower/upper incisors (ص، ز، س), Tip to upper incisor edges (ظ، ذ، ث).\n4. Ash-Shafatan (Lips — 2 points, 4 letters): Upper teeth to wet lower lip (ف); both lips (ب، م، non-madd و).\n5. Al-Khayshum (Nasal Cavity — 1 point): Source of Ghunnah accompanying ن and م."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "نون ساکن (نْ) اور تنوین (ـً ـٍ ـٌ) کے چار بنیادی قواعد",
+            "en": "The Four Classical Rules of Noon Sakinah & Tanween"
+          },
+          "body": {
+            "ur": "نون ساکن (جزم والا نون) اور تنوین (دو زبر، دو زیر، دو پیش جو آواز میں نون ساکن ہی ہوتے ہیں) کے بعد عربی کے 28 حروف میں سے کوئی بھی حرف آئے تو لازماً چار میں سے ایک قاعدہ لاگو ہوتا ہے:",
+            "en": "Whenever a vowelless Noon (نْ) or Tanween (ـً ـٍ ـٌ) is followed by any Arabic letter, one of four classical rules applies:"
+          },
+          "bullets": {
+            "ur": [
+              "1. اظہارِ حلقی (واضح پڑھنا — بغیر غنہ کے): جب نون ساکن یا تنوین کے بعد 6 حروفِ حلقی (ء، هـ، ع، ح، غ، خ) آئیں۔ مثال: «مِنْ خَوْفٍ» (قریش 106:4)، «عَلِيمٌ حَكِيمٌ»۔",
+              "2. ادغام (ملا دینا): جب بعد میں «يَرْمُلُونَ» کے 6 حروف (ی، ر، م، ل، و، ن) دو الگ کلموں میں آئیں۔ اس کی دو قسمیں ہیں: (الف) ادغامِ مع الغنہ (ی، ن، م، و — مجموعہ «يَنْمُو»)، مثلاً «مِنْ يَقُولُ»؛ (ب) ادغامِ بلا غنہ (ل، ر)، مثلاً «مِنْ رَبِّهِمْ»۔ استثناء: اگر ایک ہی لفظ میں آئیں (دُنْيَا، بُنْيَانٌ، صِنْوَانٌ، قِنْوَانٌ) تو ادغام نہیں بلکہ اظہارِ مطلق ہوگا۔",
+              "3. اقلاب (بدل دینا): جب بعد میں صرف حرف «ب» آئے تو نون ساکن/تنوین کو ہلکے میم میں بدل کر 2 حرکات غنہ کے ساتھ پڑھتے ہیں۔ مصحف میں اس پر چھوٹا «م» لکھا ہوتا ہے۔ مثال: «مِنْ بَعْدِ»، «سَمِيعٌ بَصِيرٌ»۔",
+              "4. اخفاءِ حقیقی (چھپا کر غنہ کرنا): باقی 15 حروف (ص، ذ، ث، ك، ج، ش، ق، س، د، ط، ز، ف، ت، ض، ظ) آنے پر نون کو اظہار اور ادغام کے درمیان 2 حرکات غنہ کے ساتھ ادا کیا جاتا ہے؛ اگر اخفاء کا حرف پُر (موٹا) ہو تو غنہ بھی موٹا ہوگا (مثلاً «مِنْ قَبْلُ») اور باریک ہو تو غنہ باریک (مثلاً «كُنْتُمْ»)۔"
+            ],
+            "en": [
+              "1. Izhar Halqi (Clear Pronunciation, no extra ghunnah): Before the 6 throat letters (ء، هـ، ع، ح، غ، خ), e.g., مِنْ خَوْفٍ.",
+              "2. Idgham (Merging across two words): Before ي، ر، م، ل، و، ن. With 2-count ghunnah for ي، ن، م، و (e.g., مِنْ يَقُولُ); without ghunnah for ل، ر (e.g., مِنْ رَبِّهِمْ). Exception: Within a single word (دُنْيَا، بُنْيَانٌ، صِنْوَانٌ، قِنْوَانٌ), pronounce clearly (Izhar Mutlaq).",
+              "3. Iqlab (Conversion): Before ب only—convert into a light meem with 2-count ghunnah (marked by small م in the Mushaf), e.g., مِنْ بَعْدِ.",
+              "4. Ikhfa Haqiqi (Concealment with 2-count ghunnah): Before the remaining 15 letters—e.g., كُنْتُمْ (light ghunnah), مِنْ قَبْلُ (heavy ghunnah before heavy letters)."
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "میم ساکن (مْ)، قلقله اور قواعدِ مد کا خلاصہ",
+            "en": "Meem Sakinah, Qalqalah (Echo) & Core Rules of Madd (Elongation)"
+          },
+          "body": {
+            "ur": "تلاوت میں نکھار اور درست ادائیگی کے لیے میم ساکن کے تین قواعد، قلقله کے پانچ حروف، اور مد کی بنیادی اقسام کو سمجھنا ضروری ہے:\n• میم ساکن کے تین قواعد: (1) ادغامِ شفوی: میم ساکن کے بعد دوسرا «م» آئے تو غنہ کے ساتھ ملائیں (لَهُمْ مَغْفِرَةٌ)؛ (2) اخفاءِ شفوی: بعد میں «ب» آئے تو ہونٹ ملا کر غنہ کریں (تَرْمِيهِمْ بِحِجَارَةٍ)؛ (3) اظہارِ شفوی: باقی 26 حروف پر میم کو صاف اور بغیر غنہ کے پڑھیں (خصوصاً و اور ف کے وقت ہوشیار رہیں)۔\n• قلقله (آواز میں ہلکی گونج): پانچ حروف (ق، ط، ب، ج، د — مجموعہ «قُطْبُ جَدٍّ») جب ساکن ہوں تو مخرج پر آواز ٹکرا کر لوٹتی ہے، جیسے «قُلْ هُوَ اللَّهُ أَحَدٌ» (وقف میں) اور «يَقْطَعُونَ»۔\n• قواعدِ مد (آواز لمبا کرنا): (1) مدِ اصلی/طبعی (2 حرکات): جب حرفِ مدہ کے بعد ہمزہ یا سکون نہ ہو (جیسے قَالَ، يَقُولُ، قِيلَ)؛ (2) مدِ متصل واجب (4 تا 5 حرکات): حرفِ مدہ اور ہمزہ ایک ہی کلمے میں ہوں (جیسے جَاءَ، السَّمَاءِ)؛ (3) مدِ منفصل جائز (4 تا 5 حرکات، طریقِ شاطبیہ میں): حرفِ مدہ پہلے کلمے کے آخر اور ہمزہ دوسرے کے شروع میں ہو (جیسے إِنَّا أَعْطَيْنَاكَ)؛ (4) مدِ لازم (6 حرکات): حرفِ مدہ کے بعد اصلی سکون یا تشدید آئے (جیسے الضَّالِّينَ، الم)۔",
+            "en": "Completing core recitation precision requires three additional pillars:\n• Meem Sakinah (مْ): Idgham Shafawi before م (with ghunnah), Ikhfa Shafawi before ب (with ghunnah), Izhar Shafawi clearly before all other 26 letters.\n• Qalqalah (Echoing bounce): Applies to the 5 letters ق، ط، ب، ج، د when carrying a sukun (mid-word or at stop), e.g., أَحَدْ.\n• Core Madd (Elongation): Natural Madd (2 counts, e.g., قَالَ); Connected Wajib Madd when hamzah follows in the same word (4–5 counts, e.g., السَّمَاءِ); Separated Ja'iz Madd across two words (4–5 counts in Shatibiyyah, e.g., إِنَّا أَعْطَيْنَاكَ); Obligatory Madd Lazim before permanent sukun/shaddah (6 counts, e.g., الضَّالِّينَ)."
+          }
+        },
+        {
+          "number": 5,
+          "heading": {
+            "ur": "عملی مشق کا ہفتہ وار منصوبہ اور استاد سے سنانے کی اہمیت",
+            "en": "Practical Weekly Drill & Necessity of Teacher Verification (Talaqqi)"
+          },
+          "body": {
+            "ur": "تجوید محض کتاب پڑھ کر نہیں آتی بلکہ «تلقّی و مشافہہ» (مستند قاری کو سن کر اور سنا کر اصلاح کروانے) سے پختہ ہوتی ہے۔ روزانہ 15 منٹ کی عملی مشق اس ترتیب سے کریں: پہلے 5 منٹ مشہور قاری (جیسے شیخ محمود خلیل الحصریؒ) کی تلاوت سن کر ایک رکوع پر انگلی رکھیں؛ اگلے 5 منٹ ان ہی آیات میں نون ساکن، میم ساکن، قلقله اور مد پر نشان لگائیں؛ اور آخری 5 منٹ خود بلند آواز سے تلاوت کر کے ریکارڈ کریں اور قاری کی ادائیگی سے موازنہ کریں۔ ہفتے میں کم از کم ایک مرتبہ کسی مقامی مستند قاری یا معلمہ کو سنا کر اپنی خفیہ غلطیاں درست کروائیں۔",
+            "en": "Tajweed is mastered through direct auditory transmission (talaqqi) from a qualified teacher alongside structured daily practice. Follow a 15-minute daily drill: spend 5 minutes listening to a precise reciter (such as Shaykh Mahmud Khalil al-Husary) while tracking the Mushaf; 5 minutes identifying every Noon Sakinah, Meem Sakinah, Qalqalah, and Madd rule in the passage; and 5 minutes reciting aloud and recording yourself for self-review, supplemented by weekly correction from a qualified teacher."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "لفظ «دُنْيَا» میں نون ساکن کے بعد «ی» موجود ہے، پھر یہاں ادغام کیوں نہیں ہوتا؟",
+            "en": "In the word 'Dunya' (دُنْيَا), why does Idgham NOT occur even though ي follows Noon Sakinah?"
+          },
+          "modelAnswer": {
+            "ur": "کیونکہ ادغام کی شرط یہ ہے کہ نون ساکن اور ادغام کا حرف دو الگ کلموں میں ہوں۔ «دُنْيَا» (اور اسی طرح بُنْيَانٌ، صِنْوَانٌ، قِنْوَانٌ) میں دونوں ایک ہی کلمے میں جمع ہیں، اس لیے یہاں ادغام کے بجائے «اظہارِ مطلق» (صاف نون) پڑھا جاتا ہے تاکہ لفظ کا وزن اور معنی خراب نہ ہو۔",
+            "en": "Idgham requires the Noon Sakinah and the following letter to occur across two separate words. In the four single-word Quranic exceptions (دُنْيَا، بُنْيَانٌ، صِنْوَانٌ، قِنْوَانٌ), Izhar Mutlaq (clear pronunciation) is mandatory to preserve word clarity."
+          }
+        },
+        {
+          "question": {
+            "ur": "حروفِ قلقله کتنے اور کون کون سے ہیں، اور یہ قاعدہ کب لاگو ہوتا ہے؟",
+            "en": "Which letters are the Qalqalah letters, and when does Qalqalah apply?"
+          },
+          "modelAnswer": {
+            "ur": "حروفِ قلقله پانچ ہیں: ق، ط، ب، ج، د (جن کا مجموعہ «قُطْبُ جَدٍّ» ہے)۔ یہ قاعدہ اس وقت لاگو ہوتا ہے جب ان میں سے کسی حرف پر اصلی جزم ہو یا وقف کی وجہ سے اسے ساکن کیا جائے۔",
+            "en": "The five Qalqalah letters are ق، ط، ب، ج، د (mnemonic: Qutb Jadd). Qalqalah applies whenever one of them carries a sukun, either permanently inside a word or conditionally when stopping at the end of a word."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Muzzammil 73:4 — Command to Recite with Tartil",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/73/4",
+          "sourceType": "quran",
+          "note": "Foundational verse for measured Tajweed recitation"
+        },
+        {
+          "title": "Sahih al-Bukhari 4937 — Reward of the Skilled & Struggling Reciter",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:4937",
+          "sourceType": "hadith",
+          "note": "Narrated by Aishah (RA)"
+        },
+        {
+          "title": "Sahih Muslim 798 — Companionship of Noble Angels for Skilled Reciters",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/muslim:798",
+          "sourceType": "hadith",
+          "note": "Confirmed parallel narration on Tajweed mastery and sincere effort"
+        },
+        {
+          "title": "Quran.com Tajweed & Recitation Platform",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/",
+          "sourceType": "reference",
+          "note": "Interactive Tajweed Mushaf and verified reciters for auditory practice"
+        }
+      ]
+    },
+    {
+      "lessonId": "s8_l2",
+      "section": "quran_learning",
+      "title": {
+        "ur": "تفسیر و تدبرِ قرآن، اسبابِ نزول اور اصولِ تفسیر کا مستند تعارف",
+        "en": "Responsible Quranic Understanding: Tafsir Methodology, Context & Asbab al-Nuzul"
+      },
+      "subtitle": {
+        "ur": "تفسیر بالماثور، سیاق و سباق، محکم و متشابہ اور ذاتی رائے سے تفسیر کے خطرات",
+        "en": "Mastering classical Tafsir hierarchy, contextual reading, and avoiding arbitrary personal interpretation"
+      },
+      "readingTimeMinutes": 10,
+      "urduWordCount": 839,
+      "researchMethodologyNote": {
+        "ur": "سورۃ ص (38:29)، سورۃ آلِ عمران (3:7)، سورۃ النحل (16:44) اور امام ابن تیمیہؒ و امام ابن کثیرؒ کے معروف اصولِ تفسیر کی روشنی میں۔",
+        "en": "Grounded in Surahs 38:29, 3:7, and 16:44 alongside the classical Principles of Tafsir articulated by Ibn Taymiyyah and Ibn Kathir."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "تفسیر اور تدبر میں فرق اور قرآن سمجھنے کا حکم",
+            "en": "Distinction Between Tafsir (Exegesis) & Tadabbur (Reflection)"
+          },
+          "body": {
+            "ur": "اللہ تعالیٰ نے سورۃ ص (38:29) میں قرآنِ مجید کے نزول کا عظیم مقصد بیان فرمایا: «یہ ایک بابرکت کتاب ہے جو ہم نے آپ کی طرف نازل کی تاکہ لوگ اس کی آیات میں غور و فکر (تدبر) کریں اور عقل والے نصیحت حاصل کریں»۔ یہاں دو اہم اصطلاحات کا فرق سمجھنا نہایت ضروری ہے:\n• تفسیر (Tafsir): آیت کے درست عربی معنی، شرعی حکم، پسِ منظر اور مرادِ الٰہی کو مستند علمی قواعد، عربی لغت، احادیث اور اقوالِ صحابہ کی روشنی میں بیان کرنا۔ یہ ماہر علماء کا علمی میدان ہے۔\n• تدبر (Tadabbur): مستند ترجمے و تفسیر سے آیت کا صحیح مفہوم جان لینے کے بعد اس پر دل سے غور کرنا، اپنا محاسبہ کرنا اور اس سے عملی ہدایت لینا۔ تدبر ہر مسلمان مرد و عورت کے لیے مطلوب و مامور ہے۔",
+            "en": "Surah Sad (38:29) states that the Quran was revealed so people may ponder its verses (tadabbur) and take admonition. Scholars distinguish two essential concepts:\n• Tafsir (Exegesis): Determining the exact linguistic meaning, historical context, and legal import of a verse using Arabic grammar, Hadith, and Companion reports—a specialized scholarly discipline.\n• Tadabbur (Reflection): Contemplating the verified meaning of a verse after consulting sound tafsir to reform one's heart and actions—encouraged for every believer."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "مستند تفسیر (تفسیر بالماثور) کے چار درجات — منہجِ امام ابن کثیرؒ",
+            "en": "The Four-Tier Hierarchy of Authentic Tafsir (Ibn Kathir's Methodology)"
+          },
+          "body": {
+            "ur": "امام ابن کثیرؒ نے اپنی عالمی شہرت یافتہ «تفسیر القرآن العظیم» کے مقدمے میں مستند تفسیر کے چار مرتب درجات بیان فرمائے ہیں جنہیں ہر طالب علم کو جاننا چاہیے:",
+            "en": "In the introduction to his renowned Tafsir al-Quran al-Azim, Imam Ibn Kathir outlined the four authoritative tiers of sound Quranic interpretation:"
+          },
+          "bullets": {
+            "ur": [
+              "درجہ اول — قرآن کی تفسیر خود قرآن سے: قرآن کی ایک جگہ کا اجمال دوسری جگہ کی تفصیل سے واضح ہو جاتا ہے۔ مثلاً سورۃ الفاتحہ کی آیت «صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ» (جن پر تو نے انعام کیا) کی تفسیر سورۃ النساء (4:69) میں خود قرآن نے کر دی کہ انعام یافتہ لوگ انبیاء، صدیقین، شہداء اور صالحین ہیں۔",
+              "درجہ دوم — قرآن کی تفسیر صحیح سنتِ نبوی ﷺ سے: سورۃ النحل (16:44) میں اللہ نے فرمایا کہ آپ ﷺ کو قرآن کی تبیین (وضاحت) کے لیے بھیجا گیا۔ مثلاً قرآن نے نماز، زکوٰۃ اور حج کا حکم دیا اور ان کے مکمل طریقے، رکعتیں اور نصاب نبی کریم ﷺ کی سنت سے معلوم ہوئے۔",
+              "درجہ سوم — اقوالِ صحابۂ کرامؓ: صحابہؓ نزولِ وحی کے عینی شاہد اور عربی زبان کے براہِ راست اہل تھے (جیسے حضرت عبداللہ بن عباسؓ، حضرت عبداللہ بن مسعودؓ اور حضرت ابی بن کعبؓ)۔",
+              "درجہ چہارم — اقوالِ تابعینؒ اور مستند عربی لغت و قواعد: جب پہلے تین درجات میں صراحت نہ ملے تو تابعین (جیسے مجاہدؒ، قتادہؒ، سعید بن جبیرؒ) اور مستند عربی لغت کی طرف رجوع کیا جاتا ہے۔"
+            ],
+            "en": [
+              "Tier 1 — Quran Explaining Quran: A concise verse is clarified by another verse—e.g., 'those You blessed' in 1:7 is explicitly defined in Surah An-Nisa 4:69 as prophets, truthful ones, martyrs, and the righteous.",
+              "Tier 2 — Authentic Sunnah Explaining Quran: Surah An-Nahl (16:44) assigns the Prophet ﷺ the role of elucidating revelation, detailing prayer rak'ahs, Zakat thresholds, and Hajj rites.",
+              "Tier 3 — Statements of the Companions (RA): Eyewitnesses of revelation and native masters of classical Arabic (e.g., Ibn Abbas, Ibn Mas'ud, Ubayy ibn Ka'b).",
+              "Tier 4 — Successors (Tabi'un) & Classical Arabic Linguistics: Consulted systematically when explicit reports from the first three tiers are absent."
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "اسبابِ نزول (شانِ نزول) اور سیاق و سباق کی اہمیت",
+            "en": "Role of Asbab al-Nuzul (Occasions of Revelation) & Context"
+          },
+          "body": {
+            "ur": "«سببِ نزول» سے مراد وہ مخصوص واقعہ یا سوال ہے جس کے موقع پر کوئی آیت نازل ہوئی۔ سببِ نزول کا علم آیت کے اصل مقصود کو سمجھنے میں کلیدی کردار ادا کرتا ہے، مگر اس میں دو اصولی قواعد یاد رکھنا ضروری ہیں:\n1. «العِبْرَةُ بِعُمُومِ اللَّفْظِ لَا بِخُصُوصِ السَّبَبِ»: یعنی شرعی حکم آیت کے عام الفاظ کے اعتبار سے تمام امت کے لیے جاری رہتا ہے، محض اس ایک شخص یا واقعے تک محدود نہیں ہوتا (مثلاً ظہار یا لعان کی آیات خاص واقعات میں نازل ہوئیں مگر ان کا قانون قیامت تک عام ہے)۔\n2. آیت کو سیاق و سباق (پہلی اور بعد کی آیات) سے کاٹ کر پڑھنا سنگین غلط فہمیوں کا سبب بنتا ہے۔ مثال کے طور پر سورۃ الماعون (107:4) کا محض یہ ٹکڑا «فَوَيْلٌ لِلْمُصَلِّينَ» (ہلاکت ہے نمازیوں کے لیے) الگ کر لیا جائے تو معنی الٹ جائے گا، جبکہ اگلی آیت (107:5) فوراً واضح کرتی ہے کہ مراد وہ لوگ ہیں جو اپنی نماز سے غافل رہتے اور دکھاوا کرتے ہیں۔",
+            "en": "Asbab al-Nuzul refers to the verified historical event or question prompting a verse's revelation. Two cardinal principles govern its use:\n1. 'Consideration is given to the generality of the wording, not the specificity of the occasion': rulings revealed for specific incidents remain universal legislation for all believers.\n2. Never isolate a verse from its preceding and following verses (siyaq). Quoting 'Woe to those who pray' (107:4) without the immediately following verse 'who are heedless of their prayer' (107:5) completely distorts the message."
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "بغیر علم تفسیرِ بالرائے سے بچاؤ اور مستند تفاسیر کا انتخاب",
+            "en": "Avoiding Baseless Opinion & Choosing Reliable Tafsirs"
+          },
+          "body": {
+            "ur": "سورۃ البقرہ (2:169) اور سورۃ الاسراء (17:36) میں بغیر علم اللہ کی طرف کوئی بات منسوب کرنے سے سختی سے منع کیا گیا ہے۔ آج سوشل میڈیا پر بہت سے غیر مستند اقتباسات اور من گھڑت «شانِ نزول» کے قصے گردش کرتے ہیں جن کی کوئی صحیح سند نہیں ہوتی۔ ایک ذمہ دار طالب علم کے لیے بہترین لائحہ عمل یہ ہے کہ وہ روزانہ مطالعہ کے لیے چند معتبر اور آسان تفاسیر منتخب کرے: اردو میں معارف القرآن (مفتی محمد شفیعؒ)، تفسیر عثمانی، تفسیر احسن البیان، یا مختصر تفسیر ابن کثیر (اردو ترجمہ)؛ اور انگریزی میں Abridged Tafsir Ibn Kathir یا Maarif-ul-Quran۔ جہاں کسی آیت میں متعدد معتبر علمی آراء ہوں وہاں تعصب کے بجائے وسعتِ قلبی اور ادبِ اختلاف اختیار کرے۔",
+            "en": "Surah Al-Baqarah (2:169) and Al-Isra (17:36) strictly forbid speaking about Allah without verified knowledge. Social media frequently circulates unauthenticated 'stories of revelation' with no valid chain. Responsible learners rely on vetted works—such as Tafsir Ibn Kathir (abridged), Maarif-ul-Quran, and verified academic translations on Quran.com—and respect legitimate scholarly breadth where classical commentators offer multiple compatible nuances."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "اصولِ تفسیر کے معروف قاعدے «العبرة بعموم اللفظ لا بخصوص السبب» کا کیا مطلب ہے؟",
+            "en": "What does the classical tafsir principle 'consideration is given to the generality of the wording, not the specificity of the cause' mean?"
+          },
+          "modelAnswer": {
+            "ur": "اس کا مطلب ہے کہ اگر کوئی آیت کسی خاص فرد یا واقعے کے موقع پر نازل ہوئی ہو تو اس کا حکم صرف اسی فرد تک محدود نہیں رہتا بلکہ آیت کے الفاظ کے عموم کے مطابق قیامت تک تمام مسلمانوں پر لاگو رہتا ہے۔",
+            "en": "Even when a verse is revealed in response to a particular person or incident, its legal and moral ruling applies universally to all Muslims covered by its general wording, not solely to the original individual."
+          }
+        },
+        {
+          "question": {
+            "ur": "تفسیر بالماثور کا سب سے پہلا اور مضبوط ترین ماخذ کون سا ہے؟",
+            "en": "What is the first and highest tier of authentic Tafsir?"
+          },
+          "modelAnswer": {
+            "ur": "تفسیر القرآن بالقرآن، یعنی قرآن کی ایک آیت کی وضاحت خود قرآن کی دوسری واضح آیت سے کرنا (پھر سنتِ نبوی ﷺ، پھر اقوالِ صحابہؓ)۔",
+            "en": "Tafsir al-Quran bil-Quran—explaining one verse of the Quran through another explicit verse of the Quran (followed by authentic Sunnah, then Companion explanations)."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Sad 38:29 — Command to Reflect (Tadabbur) on the Quran",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/38/29",
+          "sourceType": "quran",
+          "note": "Primary verse establishing reflection upon Quranic verses"
+        },
+        {
+          "title": "Surah An-Nahl 16:44 — Prophetic Role in Explaining Revelation",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/16/44",
+          "sourceType": "quran",
+          "note": "Establishes authentic Sunnah as the authoritative explanation of the Quran"
+        },
+        {
+          "title": "Surah Al-Isra 17:36 — Prohibition of Speaking Without Knowledge",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/17/36",
+          "sourceType": "quran",
+          "note": "Basis for avoiding baseless speculation in Tafsir"
+        },
+        {
+          "title": "Surah Al-Ma'un 107:4-5 — Importance of Contextual Reading",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/107/4-5",
+          "sourceType": "quran",
+          "note": "Classic illustration of why verses must never be quoted out of context"
+        }
+      ]
+    },
+    {
+      "lessonId": "s9_l1",
+      "section": "quran_learning",
+      "title": {
+        "ur": "حفظِ قرآن کا پائیدار و مسنون نظام: سبق، سبقی اور منزل کا عملی طریقۂ کار",
+        "en": "Sustainable Quran Memorization (Hifz): The Proven Sabaq, Sabqi & Manzil System"
+      },
+      "subtitle": {
+        "ur": "صحیح بخاری (5031، 5032) کی ہدایات، فاصلاتی دہرائی (Spaced Repetition) اور مصحفِ واحد کے اصول",
+        "en": "Combining Prophetic guidance (Sahih al-Bukhari 5031, 5032) with structured spaced revision and single-Mushaf visual anchoring"
+      },
+      "readingTimeMinutes": 9,
+      "urduWordCount": 905,
+      "researchMethodologyNote": {
+        "ur": "یہ نصاب سورۃ القمر (54:17)، صحیح بخاری (5031، 5032، 5033) اور صدیوں سے آزمائے ہوئے روایتی «سبق، سبقی، منزل» نظامِ حفظ پر مبنی ہے۔",
+        "en": "Grounded in Surah Al-Qamar (54:17), Sahih al-Bukhari (5031–5033), and the time-tested three-tier Sabaq / Sabqi / Manzil memorization framework."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "حفظِ قرآن کی آسانی کا وعدہ اور حفاظتِ حفظ کی تنبیہ",
+            "en": "The Quranic Promise of Ease & The Prophetic Call to Constant Revision"
+          },
+          "body": {
+            "ur": "سورۃ القمر میں اللہ تعالیٰ نے چار مرتبہ یہ عظیم بشارت دہرائی ہے: «وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ» (اور بے شک ہم نے قرآن کو یاد کرنے اور نصیحت کے لیے آسان کر دیا ہے، پس کیا کوئی نصیحت پکڑنے والا ہے؟ — القمر 54:17)۔ ساتھ ہی نبی کریم ﷺ نے حفظ کو قائم رکھنے کے لیے پابندی سے دہرائی (تعاہد) کی غیر معمولی اہمیت بیان فرمائی۔ صحیح بخاری (5031) میں ارشاد ہے: «قرآن کی باقاعدہ نگرانی و دہرائی کرتے رہو؛ اس ذات کی قسم جس کے ہاتھ میں میری جان ہے، یہ رسی میں بندھے ہوئے اونٹوں سے بھی زیادہ تیزی سے (سینوں سے) نکل جاتا ہے»۔ اور صحیح بخاری (5032) میں فرمایا کہ حافظِ قرآن کی مثال اونٹ کے مالک کی سی ہے: اگر باندھ کر رکھے (یعنی روزانہ دہرائی کرے) تو قابو میں رہے گا، اور اگر کھلا چھوڑ دے تو بھاگ جائے گا۔",
+            "en": "Four times in Surah Al-Qamar (e.g., 54:17), Allah affirms: 'And We have certainly made the Quran easy for remembrance.' Simultaneously, the Prophet ﷺ emphasized continuous maintenance: in Sahih al-Bukhari (5031 & 5032), he compared the memorized Quran to a tethered camel—if the owner keeps checking it daily (revision), it stays secure; if neglected, it escapes faster than a camel freed from its rope."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "تین ستونوں پر مبنی آزمودہ نظام: سبق، سبقی اور منزل (دور)",
+            "en": "The Three-Pillar Architecture: Sabaq, Sabqi & Manzil"
+          },
+          "body": {
+            "ur": "دنیا بھر کے کامیاب حفاظ اور مدارس میں جو نظام صدیوں سے بہترین نتائج دیتا آ رہا ہے—اور جو جدید علمی نفسیات کے «فاصلاتی دہرائی» (Spaced Repetition) کے اصول سے مکمل ہم آہنگ ہے—اس کے تین لازمی حصے ہیں:",
+            "en": "The classical three-tier Hifz structure used globally—and fully aligned with modern cognitive spaced-repetition principles—divides every day into three balanced pillars:"
+          },
+          "highlightBox": {
+            "ur": "روزانہ حفظ کا متوازن فارمولا (مثال: روزانہ 45 تا 60 منٹ والے مصروف طالب علم کے لیے):\n1. سبق (نیا یاد کرنا — کل وقت کا ~25%): روزانہ صرف 3 سے 5 آیات یا آدھا صفحہ نیا یاد کریں۔ یاد کرنے سے پہلے کسی مستند قاری کی تلاوت سے درست مخارج سن لیں اور معنی پر نظر ڈال لیں۔\n2. سبقی / پاڑہ (حالیہ یاد کیا ہوا حصہ — کل وقت کا ~35%): گزشتہ 7 دنوں کا یاد کیا ہوا حصہ یا موجودہ پارے کا گزشتہ حصہ روزانہ بلا دیکھے سنائیں تاکہ قلیل مدتی یادداشت طویل مدتی حافظے میں منتقل ہو سکے۔\n3. منزل / دور (پرانا محفوظ حصہ — کل وقت کا ~40%): پہلے سے مکمل یاد شدہ سورتوں یا پاروں کا مقررہ حصہ (مثلاً ایک ربع یا آدھا پارہ) روزانہ پابندی سے دہرائیں۔ یاد رکھیں: نیا سبق ایک دن نہ بھی ہو تو کوئی نقصان نہیں، مگر سبقی اور منزل ہرگز ناغہ نہ کریں!",
+            "en": "Daily Sustainable Formula (Illustrative 45–60 Min Schedule for Busy Learners):\n1. Sabaq (New Memorization — ~25% of time): Memorize 3–5 verses or half a page after listening to a verified reciter and reading the translation.\n2. Sabqi (Recent Consolidation — ~35% of time): Recite the past 7 days' lessons from memory to move them from short-term to long-term memory.\n3. Manzil / Dhor (Old Revision — ~40% of time): Revise previously mastered surahs/juz on a fixed rotating cycle. Golden rule: Pause new Sabaq whenever needed, but NEVER skip Sabqi or Manzil."
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "تکراری جوڑ (Chaining Method) اور ایک ہی مصحف کا سنہری اصول",
+            "en": "The Cumulative Chaining Method & Single-Mushaf Visual Memory"
+          },
+          "body": {
+            "ur": "بہت سے طلبہ ایک آیت یاد کرتے ہیں اور اگلی پر چلے جاتے ہیں، جس سے سورت کے جوڑ کمزور رہ جاتے ہیں۔ اس کا بہترین حل «تکراری جوڑ» (Chaining) ہے:\n• آیت 1 کو دیکھ کر 5 مرتبہ اور پھر زبانی 5 مرتبہ پڑھیں۔\n• آیت 2 کو دیکھ کر 5 مرتبہ اور زبانی 5 مرتبہ پڑھیں۔\n• اب آیت 1 اور 2 کو اکٹھا ملا کر زبانی 5 مرتبہ پڑھیں۔\n• پھر آیت 3 یاد کریں اور 1+2+3 کو ملا کر پڑھیں۔\nدوسرا سنہری اصول «مصحفِ واحد» ہے: حفظ کے دوران کبھی بار بار الگ لے آؤٹ والا قرآن نہ بدلیں۔ ہمیشہ ایک ہی 15 سطری (یا مصحفِ مدینہ) نسخے سے یاد کریں، کیونکہ انسانی دماغ صفحے کی دائیں بائیں سمت اور آیت کے مقام کی تصویر (Visual Memory) محفوظ کر لیتا ہے جو تلاوت کے وقت خودکار مدد کرتی ہے۔",
+            "en": "To prevent forgetting transitions between verses, use Cumulative Chaining: read Ayah 1 five times looking and five times from memory; repeat for Ayah 2; then recite Ayahs 1+2 together five times before moving to Ayah 3 and reciting 1+2+3 together. Second, adhere strictly to ONE Mushaf layout (e.g., standard 15-line Mushaf al-Madinah) throughout your Hifz journey so visual spatial memory anchors each verse's exact position on the page."
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "حفظ کے روحانی آداب اور عام رکاوٹوں کا حل",
+            "en": "Spiritual Etiquette & Overcoming Common Memorization Obstacles"
+          },
+          "body": {
+            "ur": "حفظِ قرآن محض ذہنی مشق نہیں بلکہ اللہ کی توفیق اور دل کی پاکیزگی سے جڑا ہوا عمل ہے۔ فجر کے بعد کا وقت دماغی تازگی اور برکت کے لحاظ سے سب سے بہترین ہے۔ روزانہ یاد کیا ہوا سبق اپنی سنتوں اور نوافل (مثلاً تہجد یا ظہر و مغرب کی سنتوں) میں پڑھنے سے حفظ فولاد کی طرح پختہ ہو جاتا ہے۔ نیز «متشابہات» (ملتی جلتی آیات) کو الگ نوٹ بک میں لکھ کر ان کا فرق ذہن نشین کرنا تلاوت کے دوران الجھن کو ختم کر دیتا ہے۔",
+            "en": "Hifz thrives on sincerity, avoiding sin, and praying with what you memorize. Reciting your daily Sabaq and Sabqi inside voluntary prayers (Sunnahs/Tahajjud) dramatically strengthens retention. Keeping a small notebook for similar verses (mutashabihat) eliminates confusion across long surahs."
+          },
+          "bullets": {
+            "ur": [
+              "رکاوٹ 1: بہت زیادہ مقدار ایک دن میں یاد کرنے کا جوش اور ہفتے بعد ہمت ہار دینا — حل: تھوڑا مگر مستقل (قلیلِ دائم) ہدف مقرر کریں؛ روزانہ صرف 3 آیات سے سال میں 1,095 آیات یاد ہو جاتی ہیں۔",
+              "رکاوٹ 2: بغیر تصحیح خود یاد کرنا جس سے غلط حرکتیں پختہ ہو جائیں — حل: ہر نیا سبق پہلے مستند قاری کی آڈیو سے سنیں اور ہفتے میں ایک بار استاد کو سنائیں۔",
+              "رکاوٹ 3: پرانے سبق کا بھول جانا — حل: نیا سبق عارضی طور پر روک کر پہلے پرانی منزل پکی کریں، پھر آگے بڑھیں۔"
+            ],
+            "en": [
+              "Obstacle 1: Starting with an unsustainable target and burning out — Fix: Choose a modest permanent daily target (just 3 ayahs/day equals 1,095 ayahs/year).",
+              "Obstacle 2: Memorizing vowel mistakes independently — Fix: Always verify pronunciation with a master reciter's audio first and recite weekly to a teacher.",
+              "Obstacle 3: Forgetting earlier surahs — Fix: Temporarily pause new Sabaq until Manzil is solid again."
+            ]
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "حفظ کے نظام میں «سبق»، «سبقی» اور «منزل» سے کیا مراد ہے اور ان میں سب سے زیادہ ناغہ کس سے بچنا چاہیے؟",
+            "en": "Define Sabaq, Sabqi, and Manzil—and which must never be skipped?"
+          },
+          "modelAnswer": {
+            "ur": "سبق روزانہ کا نیا حصہ، سبقی گزشتہ چند دنوں/موجودہ پارے کا حالیہ حصہ، اور منزل پہلے سے مکمل یاد شدہ پرانا حصہ ہے۔ نیا سبق مصروفیت میں ایک دن مؤخر کیا جا سکتا ہے، مگر سبقی اور منزل کا ناغہ ہرگز نہیں کرنا چاہیے کیونکہ یہی حفظ کو محفوظ رکھتے ہیں۔",
+            "en": "Sabaq is today's new portion, Sabqi is the recent past week/current juz, and Manzil is older mastered portions. New Sabaq may be paused if busy, but Sabqi and Manzil should never be skipped."
+          }
+        },
+        {
+          "question": {
+            "ur": "حفظ کے دوران ایک ہی لے آؤٹ والا مصحف استعمال کرنے کا کیا فائدہ ہے؟",
+            "en": "Why should a Hifz student stick to a single Mushaf layout?"
+          },
+          "modelAnswer": {
+            "ur": "ایک ہی مصحف سے بار بار پڑھنے پر دماغ صفحے کی ساخت، دائیں بائیں سمت اور سطر کے مقام کی بصری یادداشت (Visual Memory) محفوظ کر لیتا ہے، جو زبانی تلاوت کے وقت آیات کی ترتیب یاد رکھنے میں غیر معمولی مدد دیتی ہے۔",
+            "en": "Consistently using one layout builds visual spatial memory of where each verse sits on the page, reinforcing recall and preventing verse-order slips."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surah Al-Qamar 54:17 — Promise That the Quran Is Made Easy for Remembrance",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/54/17",
+          "sourceType": "quran",
+          "note": "Encouragement and assurance for every Quran learner"
+        },
+        {
+          "title": "Sahih al-Bukhari 5031 — Importance of Regular Quran Revision",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:5031",
+          "sourceType": "hadith",
+          "note": "Narrated by Abu Musa (RA) on preserving memorization"
+        },
+        {
+          "title": "Sahih al-Bukhari 5032 — Parable of the Tethered Camel for Hifz Maintenance",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:5032",
+          "sourceType": "hadith",
+          "note": "Narrated by Abdullah ibn Umar (RA)"
+        }
+      ]
+    },
+    {
+      "lessonId": "s7_l1",
+      "section": "quran_learning",
+      "title": {
+        "ur": "نورانی قاعدہ اور عربی حروفِ تہجی کی درست شناخت: مبتدی سے روانی تک کا مکمل تعلیمی منہج",
+        "en": "Mastering Qaida Foundations: Arabic Letters, Short & Long Vowels, Sukun, Shaddah & Tanween"
+      },
+      "subtitle": {
+        "ur": "مفرد و مرکب حروف، حرکات، جزم، تشدید، حروفِ مقطعات اور ابتدائی طلبہ کی عام غلطیوں کا سائنسی حل",
+        "en": "A step-by-step pedagogical guide from isolated letters and joining forms to confident multi-syllable Quranic reading"
+      },
+      "readingTimeMinutes": 10,
+      "urduWordCount": 819,
+      "researchMethodologyNote": {
+        "ur": "یہ نصاب نورانی قاعدہ کے کلاسیکی تدریسی تسلسل، Tanzil/Uthmani رسم الخط اور تجوید کے بنیادی صوتی قواعد پر مرتب کیا گیا ہے۔",
+        "en": "Structured on the classical Noorani Qaida pedagogical progression, Uthmani orthography (Tanzil.net), and verified phonetic principles."
+      },
+      "sections": [
+        {
+          "number": 1,
+          "heading": {
+            "ur": "قاعدہ کیوں ناظرہ قرآن کی مضبوط ترین بنیاد ہے؟",
+            "en": "Why Qaida Mastery Is the Indispensable Foundation of Fluent Quran Reading"
+          },
+          "body": {
+            "ur": "بہت سے طلبہ اور بالغ سیکھنے والے جلدی میں نورانی قاعدہ مکمل کیے بغیر براہِ راست پارے یا مصحف پر چلے جاتے ہیں، جس کا نتیجہ یہ ہوتا ہے کہ برسوں تک ان کی تلاوت میں اٹکاؤ، زبر زیر کی غلطیاں، اور ملتے جلتے حروف (جیسے ت اور ط، س اور ص، ح اور هـ) کا خلط ملط باقی رہتا ہے۔ نورانی قاعدہ کوئی محض بچوں کا رسالہ نہیں بلکہ عربی صوتیات (Phonetics) اور رسم الخط (Orthography) کو 15 منظم سیڑھیوں میں سکھانے کا آزمودہ تعلیمی نظام ہے، جس میں ہر سبق کی تمام مثالیں براہِ راست قرآنِ مجید کے الفاظ سے لی گئی ہیں۔",
+            "en": "Learners who rush directly into the Mushaf without completing Qaida often struggle for years with hesitation, vowel errors, and letter confusion (such as ت vs. ط or س vs. ص). Noorani Qaida is a systematic 15-step phonetic curriculum built directly from actual Quranic vocabulary."
+          }
+        },
+        {
+          "number": 2,
+          "heading": {
+            "ur": "مفرد حروف سے مرکبات تک: جڑنے اور نہ جڑنے والے حروف",
+            "en": "Isolated to Joined Forms: Connecting vs. Non-Connecting Letters"
+          },
+          "body": {
+            "ur": "عربی میں 29 حروفِ تہجی ہیں، جن میں سے 23 حروف اپنے آگے اور پیچھے دونوں طرف جڑ جاتے ہیں، جبکہ 6 حروف «غیر متصلہ» (بائیں جانب نہ جڑنے والے) ہیں: ا، د، ذ، ر، ز، و۔ ابتدائی طالب علم کے لیے سب سے بڑا سنگِ میل ان چھ حروف کی پہچان اور باقی حروف کی ابتدائی، درمیانی اور آخری اشکال کو نقطوں کی تعداد اور مقام سے پہچاننا ہے۔ مثلاً «ب، ت، ث، ن، ی» کی بنیادی شکل (دندانہ) ایک جیسی ہوتی ہے اور ان میں فرق صرف نقطوں کے اوپر نیچے اور تعداد سے ہوتا ہے۔",
+            "en": "Of the 29 Arabic letters, 23 connect on both sides while 6 letters—ا، د، ذ، ر، ز، و—never connect to the letter following them on the left. Recognizing initial, medial, and final shapes primarily by dot count and placement (e.g., ب، ت، ث، ن، ي sharing the same tooth-shape) is the first breakthrough in fluent decoding."
+          },
+          "highlightBox": {
+            "ur": "ہم شکل مگر مختلف مخرج حروف کے جوڑے (خصوصی توجہ):\n• ت (باریک، دانتوں کی جڑ) بمقابلہ ط (پُر/موٹا، زبان کی جڑ اوپر اٹھتی ہے)\n• س (باریک سیٹی) بمقابلہ ص (پُر سیٹی) بمقابلہ ث (زبان کی نوک دانتوں کے سرے پر، بغیر سیٹی)\n• ز (سیٹی والا) بمقابلہ ذ (نرم، زبان کی نوک دانتوں کے سرے پر) بمقابلہ ظ (پُر، زبان کی نوک دانتوں کے سرے پر)\n• ک (باریک) بمقابلہ ق (پُر، حلق کے قریب زبان کی جڑ سے)\n• ہ/هـ (سینے کی طرف نچلے حلق سے) بمقابلہ ح (درمیانی حلق سے صاف)",
+            "en": "High-Priority Sound Pairs to Distinguish Early:\n• ت (light) vs. ط (heavy/emphatic)\n• س (light whistle) vs. ص (heavy whistle) vs. ث (soft 'th', tip of tongue at upper teeth edges)\n• ز (buzzing 'z') vs. ذ (soft 'dh') vs. ظ (heavy 'dh')\n• ك (light 'k') vs. ق (deep heavy 'q')\n• هـ (lower throat 'h') vs. ح (clean middle-throat 'ha')"
+          }
+        },
+        {
+          "number": 3,
+          "heading": {
+            "ur": "حرکات، حروفِ مدہ، جزم (سکون) اور تشدید کی درست مقدار",
+            "en": "Precision in Short Vowels, Long Vowels (Madd), Sukun & Shaddah"
+          },
+          "body": {
+            "ur": "قاعدے کے وسطی اسباق میں چار اہم علامتیں تلاوت کا توازن طے کرتی ہیں:\n1. حرکاتِ ثلاثہ (زبر ـَ، زیر ـِ، پیش ـُ): انہیں «ایک حرکت» یعنی بغیر کھینچے اور بغیر جھٹکا دیے جلدی سے ادا کیا جاتا ہے۔ مثلاً «كَتَبَ» کو «کَاتَبَا» کھینچ دینا غلط ہے۔\n2. حروفِ مدہ اور کھڑی حرکات (ـٰ، ـٖ، ـٗ): انہیں ٹھیک «دو حرکات» کے برابر لمبا کیا جاتا ہے، مثلاً «مَالِكِ» میں الفِ مدہ کو دو حرکات کھینچنا۔\n3. جزم / سکون (ـْ): ساکن حرف اپنے پچھلے متحرک حرف سے مل کر ایک مرتبہ پڑھا جاتا ہے، جیسے «أَلَمْ»، «مِنْ»۔ یہاں غلطی یہ ہوتی ہے کہ طالب علم ساکن حرف کو ہلا کر زبر یا زیر کی ہلکی آواز نکال دیتا ہے (سوائے پانچ حروفِ قلقله کے)۔\n4. تشدید (ـّ): مشدد حرف اصل میں دو حروف کا مجموعہ ہوتا ہے (پہلا ساکن، دوسرا متحرک)۔ اسے پچھلے حرف سے مضبوطی سے ملا کر دو مرتبہ پڑھا جاتا ہے، جیسے «إِنَّ»، «رَبِّ»۔ نون اور میم مشدد پر ہمیشہ دو حرکات کے برابر ناک میں غنہ (آواز ٹھہرانا) واجب ہے۔",
+            "en": "Four phonetic markers govern rhythm and accuracy:\n1. Short Vowels (Fatha, Kasra, Damma): Pronounced crisply for 1 count without stretching or jerking (e.g., كَتَبَ).\n2. Madd Letters & Standing Vowels: Elongated steadily for 2 counts (e.g., مَالِكِ).\n3. Sukun (ـْ): Joins the vowelless consonant cleanly to the preceding vowel (e.g., أَلَمْ) without adding an unwanted bounce (except on the 5 Qalqalah letters).\n4. Shaddah (ـّ): Represents a doubled letter (sukun + vowel, e.g., رَبِّ). On مشدّد Noon (نّ) and Meem (مّ), holding a 2-count nasal ghunnah is obligatory."
+          }
+        },
+        {
+          "number": 4,
+          "heading": {
+            "ur": "ہجے (Spelling) سے روان (Flow) تک منتقلی کی عملی حکمتِ عملی",
+            "en": "Transitioning Smoothly From Letter-by-Letter Spelling (Hijje) to Direct Reading"
+          },
+          "body": {
+            "ur": "ابتدائی چند اسباق میں ہجے کرنا (مثلاً «بَ زبر بَ، اَ زبر اَ») مفید ہوتا ہے تاکہ طالب علم حرکت اور حرف کا تعلق سمجھ لے، لیکن آگے چل کر صرف ہجے کی عادت پڑھنے کی رفتار کو سست کر دیتی ہے۔ سبق نمبر 8 (تنوین اور جزم) کے بعد ہر لفظ کو دو مرحلوں میں پڑھیں: پہلے دل میں ہجے کر کے جوڑ بنائیں اور پھر زبان سے پورا کلمہ ایک ساتھ «روان» ادا کریں۔ اسی طرح وقف (آیت کے آخر پر ٹھہرنے) کا بنیادی اصول سیکھ لیں: وقف کی حالت میں آخری حرف کی زبر، زیر، پیش اور دو زیر، دو پیش ساکن ہو جاتے ہیں، جبکہ دو زبر (ـً) ایک الفِ مدہ میں بدل جاتی ہے (مثلاً «عَلِيمًا» وقف میں «عَلِيمَا» پڑھا جاتا ہے) اور گول تاء (ة) ساکن «ہ» میں بدل جاتی ہے (مثلاً «رَحْمَةٌ» وقف میں «رَحْمَهْ»)۔",
+            "en": "Explicit spelling-out (hijje) helps beginners connect symbols and sounds, but over-reliance slows reading fluency. From Lesson 8 onward, decode silently first and pronounce the complete word smoothly aloud. Also master basic stopping (waqf) mechanics early: final single vowels and kasratain/dammatain become sukun, fathatain (ـً) converts to a 2-count alif (عَلِيمًا → عَلِيمَا), and ta marbutah (ة) converts to a silent هْ (رَحْمَةٌ → رَحْمَهْ)."
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "question": {
+            "ur": "عربی کے وہ چھ حروف کون سے ہیں جو اپنے بعد آنے والے حرف سے نہیں جڑتے؟",
+            "en": "Which six Arabic letters never connect to the letter following them?"
+          },
+          "modelAnswer": {
+            "ur": "یہ چھ حروف ہیں: ا (الف)، د (دال)، ذ (ذال)، ر (راء)، ز (زاء)، اور و (واؤ)۔ یہ اپنے پچھلے حرف سے تو جڑ سکتے ہیں مگر اپنے بائیں (اگلے) حرف سے نہیں جڑتے۔",
+            "en": "The six non-connecting letters are ا، د، ذ، ر، ز، and و. They may connect to a preceding letter on the right, never to a following letter on the left."
+          }
+        },
+        {
+          "question": {
+            "ur": "لفظ «غَفُورًا» اور «صَلَاةٌ» پر وقف (ٹھہراؤ) کرتے وقت ان کی آخری آواز کیسے پڑھی جائے گی؟",
+            "en": "How are the endings of 'Ghafuran' (غَفُورًا) and 'Salatun' (صَلَاةٌ) pronounced when stopping?"
+          },
+          "modelAnswer": {
+            "ur": "دو زبر (تنوینِ نصب) وقف میں الفِ مدہ بن جاتی ہے، لہٰذا «غَفُورًا» کو «غَفُورَا» (دو حرکات لمبا) پڑھا جائے گا؛ اور گول تاء (ة) وقف میں ساکن «ہ» بن جاتی ہے، لہٰذا «صَلَاةٌ» کو «صَلَاهْ» پڑھا جائے گا۔",
+            "en": "Fathatain converts to a 2-count alif ('Ghafura'), and ta marbutah converts to a vowelless ha ('Salah')."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Quran.com — Interactive Uthmani & IndoPak Script Reader",
+          "publisher": "Quran.com",
+          "url": "https://quran.com/",
+          "sourceType": "reference",
+          "note": "Allows comparing Uthmani and IndoPak script vowel markers word-by-word"
+        },
+        {
+          "title": "Tanzil.net — Verified Quranic Orthography & Pause Marks",
+          "publisher": "Tanzil.net",
+          "url": "https://tanzil.net/",
+          "sourceType": "reference",
+          "note": "Reference standard for Quranic vowels, waqf signs, and letter forms"
+        },
+        {
+          "title": "Sahih al-Bukhari 5027 — Excellence of Learning the Quran",
+          "publisher": "Sunnah.com",
+          "url": "https://sunnah.com/bukhari:5027",
+          "sourceType": "hadith",
+          "note": "Encouragement for beginners and teachers of Quranic literacy"
+        }
+      ]
+    }
+  ]
+}

@@ -42,6 +42,12 @@ class HuqooqAcademyViewModel(
     private val _selectedGroupFilter = MutableStateFlow("ALL")
     val selectedGroupFilter: StateFlow<String> = _selectedGroupFilter.asStateFlow()
 
+    private val _bookManifestMap = MutableStateFlow<Map<String, HuqooqBookManifestEntry>>(emptyMap())
+    val bookManifestMap: StateFlow<Map<String, HuqooqBookManifestEntry>> = _bookManifestMap.asStateFlow()
+
+    private val _activeBook = MutableStateFlow<HuqooqBookDocument?>(null)
+    val activeBook: StateFlow<HuqooqBookDocument?> = _activeBook.asStateFlow()
+
     val progressMap: StateFlow<Map<String, HuqooqProgressEntity>> =
         repository.observeAllProgress()
             .map { list -> list.associateBy { it.itemId } }
@@ -65,6 +71,21 @@ class HuqooqAcademyViewModel(
         repository.observeMeta()
             .stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
+    val pageProgressMap: StateFlow<Map<String, HuqooqPageProgressEntity>> =
+        repository.observeAllPageProgress()
+            .map { list -> list.associateBy { it.topicId } }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
+
+    val pageBookmarksMap: StateFlow<Map<String, HuqooqPageBookmarkEntity>> =
+        repository.observeAllPageBookmarks()
+            .map { list -> list.associateBy { it.bookmarkKey } }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
+
+    val pageNotesMap: StateFlow<Map<String, HuqooqPageNoteEntity>> =
+        repository.observeAllPageNotes()
+            .map { list -> list.associateBy { it.noteKey } }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
+
     init {
         loadContent()
     }
@@ -73,9 +94,12 @@ class HuqooqAcademyViewModel(
         viewModelScope.launch {
             _uiState.value = HuqooqAcademyUiState.Loading
             try {
-                val ready = withContext(Dispatchers.IO) {
-                    HuqooqContentLoader.loadAll(appContext)
+                val (ready, manifest) = withContext(Dispatchers.IO) {
+                    val loaded = HuqooqContentLoader.loadAll(appContext)
+                    val manifestMap = HuqooqBookContentLoader.loadManifestMap(appContext)
+                    loaded to manifestMap
                 }
+                _bookManifestMap.value = manifest
                 _uiState.value = ready
             } catch (e: Exception) {
                 _uiState.value = HuqooqAcademyUiState.Error(e.message ?: "Failed to load Huqooq-ul-Ibad Academy")
@@ -90,10 +114,31 @@ class HuqooqAcademyViewModel(
 
     fun openLesson(lessonId: String, language: AppLanguage) {
         _routeStack.value = _routeStack.value + HuqooqRoute.LessonDetail(lessonId)
+        loadBookForTopic(lessonId)
         val ready = _uiState.value as? HuqooqAcademyUiState.Ready ?: return
         val lesson = ready.lessons.firstOrNull { it.id == lessonId } ?: return
         viewModelScope.launch(Dispatchers.IO) {
             repository.markLessonOpened(lesson, lesson.title.get(language))
+        }
+    }
+
+    fun openRelatedTopicById(topicId: String, language: AppLanguage) {
+        val ready = _uiState.value as? HuqooqAcademyUiState.Ready ?: return
+        if (ready.lessons.any { it.id == topicId }) {
+            openLesson(topicId, language)
+        }
+    }
+
+    private fun loadBookForTopic(topicId: String) {
+        _activeBook.value = null
+        viewModelScope.launch(Dispatchers.IO) {
+            val entry = _bookManifestMap.value[topicId]
+            val book = if (entry == null || entry.isCompleteVerified) {
+                HuqooqBookContentLoader.loadBook(appContext, topicId)
+            } else {
+                null
+            }
+            _activeBook.value = book
         }
     }
 
@@ -111,7 +156,14 @@ class HuqooqAcademyViewModel(
     fun navigateBack(): Boolean {
         val stack = _routeStack.value
         if (stack.size > 1) {
-            _routeStack.value = stack.dropLast(1)
+            val nextStack = stack.dropLast(1)
+            _routeStack.value = nextStack
+            val top = nextStack.lastOrNull()
+            if (top is HuqooqRoute.LessonDetail) {
+                loadBookForTopic(top.lessonId)
+            } else {
+                _activeBook.value = null
+            }
             return true
         }
         return false
@@ -158,6 +210,26 @@ class HuqooqAcademyViewModel(
         val next = (current + delta).coerceIn(0.85f, 1.50f)
         viewModelScope.launch(Dispatchers.IO) {
             repository.updateLessonTextScale(next)
+        }
+    }
+
+    // --- 20-Page Book Reader Actions ---
+
+    fun recordPageRead(topicId: String, departmentId: String, pageNumber: Int, totalPages: Int) {
+        viewModelScope.launch(Dispatchers.IO) {
+            repository.recordPageRead(topicId, departmentId, pageNumber, totalPages)
+        }
+    }
+
+    fun togglePageBookmark(topicId: String, pageNumber: Int, pageTitleSnapshot: String) {
+        viewModelScope.launch(Dispatchers.IO) {
+            repository.togglePageBookmark(topicId, pageNumber, pageTitleSnapshot)
+        }
+    }
+
+    fun savePageNote(topicId: String, pageNumber: Int, noteText: String) {
+        viewModelScope.launch(Dispatchers.IO) {
+            repository.savePageNote(topicId, pageNumber, noteText)
         }
     }
 

@@ -1,0 +1,665 @@
+{
+  "articleId": "seerah_22_char_mercy",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter studies the Prophet's ﷺ universal mercy (Rahmah) toward believers, infants, elderly people, adversaries, and animals. Primary textual proofs are drawn from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah, supplemented by classical Seerah and Prophetic-guidance works (Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum). Tier-1 Sahih reports are clearly distinguished from Tier-2 historical narratives.",
+    "ur": "یہ باب نبی کریم ﷺ کی عالمگیر رحمت (رحمۃ للعالمین) کا مطالعہ پیش کرتا ہے جو مومنوں، بچوں، ضعیفوں، مخالفین اور حیوانات سب کو محیط ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تاریخی سیاق کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے مدد لی گئی ہے۔ صحیحین کی مستند روایات اور تاریخی بیانات کے درمیان واضح فرق ملحوظ رکھا گیا ہے۔",
+    "ar": "يعرض هذا الفصل الرحمة النبوية الشاملة للمؤمنين والأطفال والضعفاء والمخالفين والحيوانات، استناداً إلى القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية، مع الاستئناس بسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، مع التمييز الدقيق بين الروايات الصحيحة المرفوعة والتقارير السيرية.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ की सार्वभौमिक करुणा (रहमतुल-लिल-आलमीन) का अध्ययन प्रस्तुत करता है जो विश्वासियों, शिशुओं, वृद्धों, विरोधियों और पशु-पक्षियों तक विस्तृत है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह पर आधारित हैं, तथा ऐतिहासिक संदर्भ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम से लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Harshness and Compassion in Seventh-Century Arabia",
+        "ur": "1. تاریخی پس منظر: ساتویں صدی کے عرب میں سنگ دلی اور رحمت کا فقدان",
+        "ar": "1. الخلفية التاريخية: القسوة وغياب الرحمة في جزيرة العرب قبل الإسلام",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: सातवीं सदी के अरब में कठोरता और करुणा का अभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "Pre-Islamic Arabian tribal life prized martial toughness, relentless blood vengeance (tha'r), and rigid social hierarchy. In an arid environment where survival depended on clan loyalty, mercy toward outsiders, captives, orphans, enslaved people, or beasts of burden was frequently dismissed as weakness. Poetry of the Jahiliyyah era glorified unyielding pride and retaliatory violence, while domestic harshness—including even female infanticide among certain tribes and the routine neglect of widows and the impoverished—left the vulnerable exposed.",
+          "Into this severe ethical climate, Islam introduced Rahmah (active, principled compassion) not as a sentimental afterthought, but as the very definition of the Prophet's ﷺ mission. Quranic revelation explicitly named him a mercy to all worlds (Rahmatan lil-Alamin), demonstrating that true moral strength manifests in protecting the weak, easing unnecessary hardship, restraining vengeance when one holds power, and treating every living creature as a creation deserving care."
+        ],
+        "ur": [
+          "قبل از اسلام عرب کے قبائلی ماحول میں جنگی سخت گیری، نسل در نسل انتقام (ثأر) اور سخت طبقاتی امتیاز کو بڑائی سمجھا جاتا تھا۔ صحرائی حالات میں جہاں بقا کا انحصار قبائلی عصبیت پر تھا، وہاں اجنبیوں، قیدیوں، یتیموں، غلاموں یا بے زبان جانوروں پر رحم کرنے کو عموماً کمزوری تصور کیا جاتا تھا۔ جاہلی شاعری میں انتقامی تشدد پر فخر کیا جاتا، جبکہ بعض قبائل میں بچیوں کو زندہ دفن کرنے اور بیواؤں و مساکین کو بے یارومددگار چھوڑ دینے جیسی سنگ دلانہ روایات موجود تھیں۔",
+          "اسی سخت ماحول میں اسلام نے 'رحمت' کو محض ایک جذباتی کیفیت کے طور پر نہیں بلکہ رسالتِ محمدی ﷺ کی اصل شناخت کے طور پر پیش کیا۔ قرآنِ مجید نے آپ کو 'رحمۃ للعالمین' قرار دیا اور عملی سیرت نے ثابت کیا کہ حقیقی اخلاقی قوت کمزوروں کی حفاظت، غیر ضروری مشقت کے ازالے، قدرت کے باوجود انتقام سے درگزر اور ہر جاندار کے ساتھ نرمی میں پنہاں ہے۔"
+        ],
+        "ar": [
+          "سادت في البيئة القبلية قبل الإسلام قيم الشدة القتالية، والأخذ بالثأر الممتد عبر الأجيال، والتراتبية الاجتماعية الصارمة. وفي مجتمع صحراوي كانت العصبية فيه أساس البقاء، كثيراً ما عُدّت الرحمة بالضعفاء والأسرى والأيتام والعبيد والدواب ضرباً من الضعف، وافتخر الشعر الجاهلي بالقسوة والانتقام، بينما عانى الفقراء والأرامل، وبلغت القسوة في بعض القبائل حد وأد البنات.",
+          "في هذا المناخ القاسي جاء الإسلام ليجعل الرحمة—بمعناها الفاعل المنضبط بالعدل—جوهر الرسالة النبوية، فسمّى الله نبيه رحمةً للعالمين. وأثبتت السيرة عملياً أن القوة الأخلاقية الحقيقية تتجلى في رعاية الضعيف، ورفع الحرج، والعفو عند المقدرة، والرفق بكل كائن حي."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब के क़बीलाई जीवन में कठोरता, पीढ़ी-दर-पीढ़ी रक्त-प्रतिशोध और सख़्त सामाजिक भेदभाव को सम्मान का प्रतीक माना जाता था। शुष्क मरुस्थलीय परिस्थितियों में जहाँ अस्तित्व क़बीलाई पक्षपात पर निर्भर था, वहाँ असहायों, बंदियों, अनाथों, दासों या पशुओं पर दया को अक्सर कमज़ोरी समझा जाता था। जाहिलिय्याह काल के काव्य में प्रतिशोधात्मक हिंसा का महिमामंडन किया जाता था और समाज के कमज़ोर वर्ग असुरक्षित रहते थे।",
+          "इस कठोर नैतिक वातावरण में इस्लाम ने 'रहमत' (सक्रिय और सिद्धांत-निष्ठ करुणा) को किसी कोमल भावुकता के रूप में नहीं, बल्कि पैग़म्बर ﷺ के पूरे मिशन की परिभाषा के रूप में प्रस्तुत किया। क़ुरआन ने उन्हें 'संपूर्ण जगत के लिए रहमत' घोषित किया, जिससे सिद्ध हुआ कि वास्तविक नैतिक शक्ति कमज़ोरों की रक्षा, अनावश्यक कष्ट दूर करने, समर्थ होते हुए भी क्षमा करने और प्रत्येक जीवित प्राणी के प्रति कोमलता में निहित है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Anbiya 21:107 (Sent as a mercy to all worlds)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/21/107"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Overview of pre-Islamic Arabian society and the Prophet's compassionate disposition",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Early Roots of Compassion: Orphanhood, Shepherding, and Care for the Vulnerable",
+        "ur": "2. رحمت کی ابتدائی جڑیں: یتیمی، بکریاں چرانا اور کمزوروں کی دادرسی",
+        "ar": "2. الجذور المبكرة للرحمة: اليُتم ورعي الغنم ونصرة الضعفاء",
+        "hi": "2. करुणा की आरंभिक जड़ें: अनाथ जीवन, चरवाही और असहायों की सहायता"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ deep sensitivity to human and animal suffering was nurtured early in life. Growing up as an orphan who lost his father before birth, his mother Aminah at age six, and his grandfather Abd al-Muttalib at eight gave him firsthand empathy for the lonely and unprotected. As he later reminded his companions in Sahih al-Bukhari (2262), every prophet tended sheep, and he himself had pastured sheep for the people of Makkah on modest wages (qararit)—an occupation scholars note cultivated patience, quiet attentiveness, and gentle stewardship over vulnerable creatures.",
+          "Before revelation, his compassion also took civic form through his participation in Hilf al-Fudul (the Pact of the Virtuous), where Makkan clans pledged to defend wronged visitors and vulnerable residents against powerful oppressors, and through his personal habits attested by Khadijah (RA) in Sahih al-Bukhari (3): earning for the destitute, relieving the burdened, hosting guests, and standing beside people struck by misfortune."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے دل میں انسانی و حیوانی تکلیف کا گہرا احساس بچپن ہی سے پروان چڑھا۔ پیدائش سے قبل والد، چھ سال کی عمر میں والدہ آمنہ اور آٹھ برس کی عمر میں دادا عبدالمطلب کی جدائی نے آپ میں یتیموں اور بے سہارا لوگوں کے لیے غیر معمولی ہمدردی پیدا کی۔ صحیح البخاری (2262) کے مطابق آپ نے فرمایا کہ ہر نبی نے بکریاں چرائی ہیں اور خود آپ بھی اہلِ مکہ کی بکریاں معمولی اجرت (قراریط) پر چرایا کرتے تھے—جس کے بارے میں علما بیان کرتے ہیں کہ یہ پیشہ صبر، خاموش نگہداشت اور کمزور مخلوق پر شفقت کی تربیت دیتا ہے۔",
+          "بعثت سے پہلے آپ کی رحم دلی نے سماجی صورت بھی اختیار کی: آپ نے حلف الفضول میں شرکت فرمائی جس میں مکہ کے مظلوموں اور کمزور مسافروں کی مدد کا عہد کیا گیا، اور صحیح البخاری (3) میں حضرت خدیجہ رضی اللہ عنہا کی گواہی کے مطابق آپ ناداروں کی کفالت کرتے، بے بسوں کا بوجھ اٹھاتے اور مصیبت زدوں کے کام آتے تھے۔"
+        ],
+        "ar": [
+          "تعمّق إحساس النبي ﷺ بآلام الخلق منذ سنواته الأولى. فقد نشأ يتيماً فقد أباه قبل مولده، ثم أمه آمنة وهو في السادسة، ثم جده عبد المطلب في الثامنة، فتربى على تعاطف صادق مع اليتيم والضعيف. وفي صحيح البخاري (2262) أخبر ﷺ أن ما من نبي إلا رعى الغنم، وأنه رعاها لأهل مكة على قراريط، وهو عمل يغرس الصبر والرفق والانتباه لحاجات المخلوقات الضعيفة.",
+          "وقبل البعثة تجلت رحمته في الشأن العام بمشاركته في حلف الفضول لنصرة المظلومين، وفي سلوكه اليومي الذي وصفته خديجة رضي الله عنها في صحيح البخاري (3): تحمِل الكَلّ، وتُكسِب المعدوم، وتُقري الضيف، وتُعين على نوائب الحق."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ में मानव और प्राणी-पीड़ा के प्रति गहरी संवेदनशीलता बाल्यावस्था से ही विकसित हुई। जन्म से पूर्व पिता, छह वर्ष की आयु में माता आमिना और आठ वर्ष की आयु में दादा अब्दुल मुत्तलिब के वियोग ने उनमें अनाथों और असहायों के प्रति आत्मीय सहानुभूति उत्पन्न की। सहीह अल-बुख़ारी (2262) के अनुसार उन्होंने बताया कि हर पैग़म्बर ने भेड़ें चराई हैं और वे स्वयं भी मक्का के लोगों की भेड़ें थोड़े पारिश्रमिक पर चराते थे—जिसे विद्वान धैर्य और कोमल संरक्षण के प्रशिक्षण के रूप में देखते हैं।",
+          "नबुव्वत से पहले उनकी करुणा सामाजिक स्तर पर 'हिल्फ़ अल-फ़ुज़ूल' में भागीदारी के रूप में दिखी, जहाँ पीड़ितों और असहायों की रक्षा का संकल्प लिया गया था, तथा सहीह अल-बुख़ारी (3) में ख़दीजा (रज़ि.) की गवाही के अनुसार वे निर्धनों की सहायता करते और विपत्ति में फँसे लोगों का बोझ उठाते थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2262 (Tending sheep for the people of Makkah) and Hadith 3 (Khadijah's testimony to his care for the destitute)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2262"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Vivid Manifestations of Prophetic Mercy in Worship, Adversity, and Daily Life",
+        "ur": "3. عبادت، آزمائش اور روزمرہ زندگی میں رحمتِ نبوی کے درخشاں مناظر",
+        "ar": "3. مشاهد مشرقة من الرحمة النبوية في العبادة والشدائد والحياة اليومية",
+        "hi": "3. इबादत, विपत्ति और दैनिक जीवन में पैग़म्बरी करुणा के जीवंत दृश्य"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ mercy permeated even the most sacred moments of congregational worship. In Sahih al-Bukhari (707 and 709), Anas ibn Malik (RA) and Abu Qatadah (RA) report that the Prophet ﷺ said: 'I stand in prayer intending to prolong it, then I hear the crying of an infant, so I shorten my prayer, disliking to cause distress to the child's mother.' Similarly, when Mu'adh ibn Jabal (RA) led a long evening prayer that exhausted a working laborer, the Prophet ﷺ gently yet firmly corrected him in Sahih al-Bukhari (705), reminding imams that behind them stand the elderly, the weak, and people with urgent needs.",
+          "His mercy shone even brighter under brutal persecution. At Ta'if, after stone-throwing mobs drove him bleeding from the town, the Angel of the Mountains offered to crush the hostile valley between two great peaks. As recorded in Sahih al-Bukhari (3231), the Prophet ﷺ refused, replying: 'Rather, I hope that Allah will bring forth from their descendants people who will worship Allah alone.' Likewise, when his tooth was chipped and his face bloodied at Uhud, and companions urged him to invoke a curse against the polytheists, Sahih Muslim (2599) records his reply: 'I was not sent as a curser; rather, I was sent as a mercy (Inni lam ub'ath la'anan, wa innama bu'ithtu rahmah).'",
+          "No less astonishing was his active compassion toward animals and birds. In Sahih al-Bukhari (2466) and Sahih Muslim (2244), he taught that a person was forgiven by Allah for climbing down a well to draw water in a shoe for a panting, thirsty dog, and warned of grave accountability for a woman who locked up a cat until it starved. In Sahih Muslim (1955), he commanded excellence (ihsan) even in lawful slaughter—sharpening the blade out of sight so the animal does not suffer unnecessarily—and classical Hadith works record him comforting an emaciated, weeping camel in an Ansari garden and rebuking companions who disturbed a mother bird's nestlings until they returned the chicks immediately."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی رحمت باجماعت نماز کے مقدس ترین لمحات میں بھی پوری آب و تاب سے جھلکتی تھی۔ صحیح البخاری (707 اور 709) میں حضرت انس بن مالک اور حضرت ابوقتادہ رضی اللہ عنہما بیان کرتے ہیں کہ آپ ﷺ نے فرمایا: 'میں نماز میں کھڑا ہوتا ہوں اور ارادہ ہوتا ہے کہ اسے طویل کروں، لیکن کسی بچے کے رونے کی آواز سن کر نماز مختصر کر دیتا ہوں کیونکہ مجھے ناپسند ہے کہ اس کی ماں کو تکلیف ہو۔' اسی طرح جب حضرت معاذ بن جبل رضی اللہ عنہ نے عشاء کی طویل قراءت کی جس سے ایک محنت کش مقتدی تھک گیا تو صحیح البخاری (705) میں آپ نے اماموں کو تنبیہ فرمائی کہ پیچھے ضعیف، بوڑھے اور حاجت مند لوگ بھی ہوتے ہیں۔",
+          "سخت ترین اذیت کے لمحات میں آپ کی رحمت اور زیادہ روشن ہو کر سامنے آئی۔ طائف میں پتھراؤ سے لہولہان ہو جانے کے بعد جب پہاڑوں کے فرشتے نے دونوں پہاڑوں کو ملا کر بستی تباہ کرنے کی اجازت مانگی تو صحیح البخاری (3231) کے مطابق آپ نے انکار کر دیا اور فرمایا: 'بلکہ مجھے امید ہے کہ اللہ ان کی نسلوں سے ایسے لوگ پیدا کرے گا جو صرف اللہ کی عبادت کریں گے۔' اسی طرح جب صحابہ نے مشرکین پر بددعا کی درخواست کی تو صحیح مسلم (2599) میں آپ کا جواب تھا: 'میں لعنت کرنے والا بنا کر نہیں بھیجا گیا، بلکہ میں تو سراپا رحمت بنا کر بھیجا گیا ہوں۔'",
+          "بے زبان جانوروں اور پرندوں کے ساتھ آپ کی شفقت بھی بے مثال تھی۔ صحیح البخاری (2466) اور صحیح مسلم (2244) میں آپ نے پیاسے کتے کو جوتے میں پانی پلانے پر مغفرت کی بشارت دی اور بلی کو باندھ کر بھوکا مارنے پر سخت وعید سنائی۔ صحیح مسلم (1955) میں ذبح کے وقت بھی احسان (چھری تیز کرنے اور جانور کو راحت دینے) کا حکم دیا، اور سنن की مستند روایات میں انصاری کے باغ میں بھوکے اونٹ کی فریاد سن کر مالک کو تنبیہ کرنے اور پرندے کے بچے گھونسلے میں واپس رکھوانے کے واقعات محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تغلغلت رحمة النبي ﷺ حتى في أقدس لحظات الصلاة الجماعية. ففي صحيح البخاري (707 و709) عن أنس وأبي قتادة رضي الله عنهما أنه ﷺ قال: إني لأقوم في الصلاة أريد أن أطول فيها، فأسمع بكاء الصبي فأتجوّز في صلاتي كراهية أن أشقّ على أمه. وكذلك حين أطال معاذ بن جبل رضي الله عنه القراءة في صلاة العشاء فشَقّ على عامل منهك، عاتبه النبي ﷺ في صحيح البخاري (705) مذكّراً بأن في المصلين الضعيف والكبير وذا الحاجة.",
+          "وازدهرت رحمته أكثر في ذروة الأذى والاضطهاد. ففي الطائف، بعدما رُجم بالحجارة حتى أُدميت قدماه وعرض عليه مَلَك الجبال أن يُطبق الأخشبين على أهلها، رفض ﷺ كما في صحيح البخاري (3231) قائلاً: بل أرجو أن يخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئاً. وحين قيل له ادعُ على المشركين أجاب في صحيح مسلم (2599): إني لم أُبعث لعّاناً وإنما بُعثت رحمة.",
+          "وامتدت هذه الرحمة لتشمل الحيوانات والطيور. ففي صحيح البخاري (2466) وصحيح مسلم (2244) أخبر بمغفرة الله لمن سقى كلباً يلهث من العطش، وحذّر من عذاب امرأة حبست هرة حتى ماتت جوعاً. وأمر في صحيح مسلم (1955) بالإحسان حتى عند الذبح بإحداد الشفرة وإراحة الذبيحة، وتذكر كتب السنن رحمته بجملٍ هزيلٍ في حائط أنصاري وأمره بإعادة فرخي طائر إلى أمهما."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की करुणा सामूहिक नमाज़ के सबसे पवित्र क्षणों में भी स्पष्ट दिखाई देती थी। सहीह अल-बुख़ारी (707 और 709) में अनस और अबू क़तादा (रज़ि.) से वर्णित है कि पैग़म्बर ﷺ ने फ़रमाया: 'मैं नमाज़ में लंबा क़याम करने के इरादे से खड़ा होता हूँ, पर किसी शिशु के रोने की आवाज़ सुनता हूँ तो नमाज़ संक्षिप्त कर देता हूँ, ताकि उसकी माँ को कष्ट न हो।' इसी प्रकार सहीह अल-बुख़ारी (705) में उन्होंने इमामों को निर्देश दिया कि नमाज़ हल्की पढ़ाएँ क्योंकि पीछे वृद्ध, कमज़ोर और कामकाजी लोग होते हैं।",
+          "भीषण उत्पीड़न के क्षणों में उनकी करुणा और अधिक प्रखर हो उठी। ताइफ़ में पत्थरबाज़ी से लहूलुहान होने के बाद जब पर्वतों के फ़रिश्ते ने दोनों पहाड़ों को मिलाकर बस्ती कुचलने की अनुमति माँगी, तो सहीह अल-बुख़ारी (3231) के अनुसार उन्होंने अस्वीकार कर दिया और कहा: 'बल्कि मुझे आशा है कि अल्लाह उनकी संतानों में ऐसे लोग उत्पन्न करेगा जो केवल एक अल्लाह की इबादत करेंगे।' जब साथियों ने शत्रुओं को श्राप देने का आग्रह किया, तो सहीह मुस्लिम (2599) में उन्होंने उत्तर दिया: 'मैं लानत (श्राप) भेजने वाला बनाकर नहीं भेजा गया, बल्कि मैं तो रहमत बनाकर भेजा गया हूँ।'",
+          "पशु-पक्षियों के प्रति उनकी संवेदना भी उतनी ही असाधारण थी। सहीह अल-बुख़ारी (2466) और सहीह मुस्लिम (2244) में उन्होंने प्यासे कुत्ते को पानी पिलाने वाले की क्षमा और बिल्ली को भूखा मारने वाली स्त्री की कठोर जवाबदेही का वर्णन किया। सहीह मुस्लिम (1955) में उन्होंने वैध ज़बह के समय भी छुरी तेज़ रखने और पशु को अनावश्यक पीड़ा से बचाने (इहसान) का आदेश दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 707 & 709 (Shortening prayer for a crying infant) and Hadith 705 (Easing prayer for the elderly and weak)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:707"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3231 (Refusing to destroy the people of Ta'if) and Hadith 2466 (Mercy to a thirsty dog)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3231"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2599 (Sent as a mercy, not a curser) and Hadith 1955 (Mercy and excellence toward animals)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2599"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Recipients and Witnesses of Prophetic Compassion",
+        "ur": "4. رحمتِ نبوی سے فیض یاب ہونے والی شخصیات اور گواہ",
+        "ar": "4. المستفيدون من الرحمة النبوية والشهود عليها",
+        "hi": "4. पैग़म्बरी करुणा के पात्र और साक्षी"
+      },
+      "paragraphs": {
+        "en": [
+          "Those who experienced the Prophet's ﷺ mercy spanned every demographic layer of society. Mothers praying in the rear rows of al-Masjid an-Nabawi experienced his instinctive care whenever their infants cried. Exhausted agricultural workers like the Ansari man who complained of overly long recitations in Quba saw the Prophet ﷺ immediately defend the rights of working believers. Bedouin newcomers—such as the desert visitor who ignorantly urinated in a corner of the mosque in Sahih al-Bukhari (220 and 6128)—experienced calm protection rather than humiliation, as the Prophet ﷺ halted his alarmed companions, waited until the man finished, ordered water poured over the spot, and explained the sanctity of the mosque with gentle dignity.",
+          "Equally moving was his compassion for people overwhelmed by personal guilt or weakness. When a distressed companion confessed to breaking his Ramadan fast intentionally (Sahih al-Bukhari 1936) and could not afford any form of expiation, the Prophet ﷺ did not shame him; instead, when a basket of dates arrived as charity, he gifted it to the impoverished man to feed his own hungry family. Even tribal enemies—such as the people of Ta'if, the Makkan population at the Conquest of Makkah, and Bedouin tribes like Daws for whom he prayed 'O Allah, guide Daws and bring them' (Sahih al-Bukhari 2937)—witnessed mercy triumphing over bitterness."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی رحمت سے فیض یاب ہونے والے افراد معاشرے کے ہر طبقے سے تعلق رکھتے تھے۔ مسجدِ نبوی کی پچھلی صفوں میں نماز پڑھنے والی مائیں اپنے بچوں کے رونے پر آپ کی فطری شفقت محسوس کرتیں۔ قبا کا وہ محنت کش انصاری جس نے طویل قراءت کی شکایت کی، اس نے دیکھا کہ آپ نے فوراً مزدوروں اور ضعیفوں کے حق کا دفاع فرمایا۔ دیہات سے آنے والا وہ اعرابی جس نے لاعلمی میں مسجد کے کونے میں پیشاب کر دیا (صحیح البخاری 220 اور 6128)، اسے جھڑکنے اور رسوا کرنے کے بجائے آپ نے صحابہ کو روکا، اس کی فراغت کے بعد پانی بہانے کا حکم دیا اور نہایت نرمی سے مسجد کا ادب سکھایا۔",
+          "اسی طرح ندامت اور غربت میں گھرے افراد کے لیے آپ کی شفقت دلوں کو پگھلا دینے والی تھی۔ جب ایک پریشان حال صحابی نے رمضان میں روزہ توڑ دینے کا اعتراف کیا (صحیح البخاری 1936) اور کفارہ ادا کرنے کی استطاعت نہ رکھتا تھا تو آپ نے اسے شرمندہ کرنے کے بجائے صدقے کی کھجوروں کا ٹوکرا اسی کے بھوکے گھرانے کو کھلانے کے لیے عطا فرما دیا۔ حتیٰ کہ قبیلۂ دوس جیسے مخالفین کے لیے بھی بددعا کے بجائے ہدایت کی دعا فرمائی: 'اے اللہ! دوس کو ہدایت عطا فرما اور انہیں لے آ' (صحیح البخاری 2937)۔"
+        ],
+        "ar": [
+          "شملت رحمة النبي ﷺ مختلف فئات المجتمع دون تمييز. فقد لمستها الأمهات في المسجد النبوي حين كان يراعي بكاء أطفالهن، ولمسها العمال المرهقون حين شدد على الأئمة في التخفيف، ولمسها الأعرابي الذي بال في طائفة المسجد جهلاً (صحيح البخاري 220 و6128)؛ إذ نهى النبي ﷺ أصحابه عن زجره، وأمر بصب ذنوب من ماء على الموضع، ثم علّمه حرمة المسجد برفق وحكمة.",
+          "وتجلت رحمته بالمنكسرين والمخطئين حين جاءه رجل هلك بمواقعة أهله في نهار رمضان (صحيح البخاري 1936) وعجز عن الكفارة، فلم يعنّفه بل أعطاه مكتلاً من تمر ليطعمه أهله الفقراء. وحتى القبائل المعاندة مثل قبيلة دوس، لما طُلب منه الدعاء عليها رفع يديه قائلاً: اللهم اهدِ دوساً وأتِ بهم (صحيح البخاري 2937)."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की करुणा का अनुभव समाज के हर वर्ग ने किया। मस्जिद-ए-नबवी में पीछे की पंक्तियों में नमाज़ पढ़ती माताओं ने शिशुओं के रोने पर उनकी सहज संवेदनशीलता देखी। क़ुबा के थके हुए श्रमिक ने देखा कि वे तुरंत कामकाजी और वृद्ध लोगों के अधिकार की रक्षा करते हैं। सहीह अल-बुख़ारी (220 और 6128) के अनुसार जब एक अनजान ग्रामीण ने मस्जिद के कोने में पेशाब कर दिया, तो पैग़म्बर ﷺ ने क्रोधित साथियों को रोका, उसे अपमानित नहीं किया, पानी बहाने को कहा और बड़ी विनम्रता से मस्जिद की पवित्रता समझाई।",
+          "अपराधबोध या निर्धनता से टूटे लोगों के प्रति भी उनकी करुणा हृदयस्पर्शी थी। सहीह अल-बुख़ारी (1936) के अनुसार जब एक निर्धन साथी ने रमज़ान का रोज़ा तोड़ने की गलती स्वीकार की और प्रायश्चित करने में असमर्थ था, तो पैग़म्बर ﷺ ने उसे लज्जित करने के बजाय खजूर की टोकरी उसी के भूखे परिवार को खिलाने के लिए दे दी। यहाँ तक कि दौस क़बीले जैसे विरोधियों के लिए भी उन्होंने श्राप नहीं, बल्कि मार्गदर्शन की दुआ की (सहीह अल-बुख़ारी 2937)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 220 & 6128 (Gentle treatment of the Bedouin in the mosque) and Hadith 2937 (Prayer for the guidance of Daws)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6128"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1936 (Compassionate resolution for the impoverished companion who broke his fast)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1936"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Contexts: The Mosque, the Valley of Ta'if, and Madinan Gardens",
+        "ur": "5. مقامات اور تاریخی تناظر: مسجدِ نبوی، وادیٔ طائف اور مدینہ کے باغات",
+        "ar": "5. الأماكن والسياقات: المسجد النبوي ووادي الطائف وبساتين المدينة",
+        "hi": "5. स्थान और संदर्भ: मस्जिद-ए-नबवी, ताइफ़ की घाटी और मदीना के बाग़"
+      },
+      "paragraphs": {
+        "en": [
+          "The geography of the Prophet's ﷺ mercy reveals that compassion was never seasonal or conditional upon safety. In the rocky mountain town of Ta'if—where he had neither army nor tribal sanctuary—mercy overcame physical injury and public humiliation. Inside the humble palm-trunk courtyard of al-Masjid an-Nabawi in Madinah, mercy shaped community education, prayer leadership, and conflict resolution so that newcomers, women, children, and the elderly felt welcomed rather than policed.",
+          "Out in the date orchards and pathways surrounding Madinah, mercy governed ecological and animal ethics: preventing the overloading of pack animals, forbidding the branding of animals on the face (Sahih Muslim 2117), prohibiting using living creatures as shooting targets (Sahih Muslim 1957), and even protecting trees, non-combatants, women, and children during military campaigns. Every physical space—sanctuary, battlefield, home, and pasture—came under the canopy of Rahmah."
+        ],
+        "ur": [
+          "رحمتِ نبوی کا جغرافیہ بتاتا ہے کہ آپ کی شفقت کسی خاص زمانے یا امن و آسائش کی محتاج نہ تھی۔ طائف کی پتھریلی وادی میں—جہاں نہ کوئی لشکر تھا اور نہ قبائلی پناہ—رحمت نے جسمانی زخموں اور ذلت کے باوجود انتقام پر غلبہ پایا۔ مدینہ میں کھجور کے تنوں سے بنی سادہ مسجدِ نبوی میں اسی رحمت نے تعلیم، امامت اور معاشرتی تربیت کو ایسا ماحول دیا جہاں نووارد، خواتین، بچے اور بزرگ گھٹن کے بجائے اپنائیت محسوس کرتے تھے۔",
+          "مدینہ کے کھجور کے باغات اور راستوں میں یہی رحمت ماحولیاتی اور حیوانی اخلاقیات کی ضامن بنی: جانوروں پر طاقت سے زیادہ بوجھ لادنے سے روکنا، چہرے پر داغنے کی ممانعت (صحیح مسلم 2117)، زندہ جاندار کو نشانہ بازی کا ہدف بنانے کی حرمت (صحیح مسلم 1957)، اور جنگ کے دوران بھی عورتوں، بچوں اور غیر محاربین کی حفاظت۔ مسجد، میدانِ کارزار، گھر اور چراگاہ—ہر جگہ رحمت کے سائے میں تھی۔"
+        ],
+        "ar": [
+          "تبرهن الجغرافيا التي تجلّت فيها الرحمة النبوية أنها لم تكن رهينة الأمن أو الراحة. ففي الطائف، حيث لا جيش ولا حلف يحميه، غلبت رحمته ألم الجراح. وفي المسجد النبوي البسيط بالمدينة صاغت الرحمة أسلوب التعليم والإمامة وحل الخلافات حتى شعر الغريب والطفل والشيخ بالأمان والترحاب.",
+          "وفي بساتين المدينة وطرقاتها حكمت الرحمة أخلاقيات التعامل مع البيئة والحيوان؛ فنهى ﷺ عن وسم الدواب في وجوهها (صحيح مسلم 2117)، وحرّم اتخاذ شيء فيه الروح غرضاً للرمي (صحيح مسلم 1957)، ونهى في الحروب عن قتل النساء والصبيان وغير المقاتلين. وهكذا شملت الرحمة المسجد والسوق والبيت والميدان."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की करुणा का भूगोल यह दर्शाता है कि दया कभी परिस्थिति या सुरक्षा की मोहताज नहीं थी। ताइफ़ की पथरीली घाटी में—जहाँ न कोई सेना थी न क़बीलाई संरक्षण—करुणा ने शारीरिक घावों और अपमान पर विजय पाई। मदीना में खजूर के तनों से बनी मस्जिद-ए-नबवी में इसी करुणा ने शिक्षा, इमामत और सामुदायिक व्यवहार को इतना स्नेहिल बनाया कि नवागंतुक, महिलाएँ, बच्चे और वृद्ध सभी स्वयं को सुरक्षित व सम्मानित महसूस करते थे।",
+          "मदीना के बाग़ों और मार्गों में यही करुणा पर्यावरण और पशु-नैतिकता की मार्गदर्शक बनी: पशुओं के चेहरे पर दाग लगाने की मनाही (सहीह मुस्लिम 2117), जीवित प्राणी को निशानेबाज़ी का लक्ष्य बनाने पर प्रतिबंध (सहीह मुस्लिम 1957), और युद्धों में भी स्त्रियों, बच्चों तथा निहत्थे नागरिकों की सुरक्षा। हर स्थान—मस्जिद, घर, बाज़ार और चरागाह—रहमत की छत्रछाया में था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1957 (Prohibition of targeting living creatures) and Hadith 2117 (Prohibition of branding animals on the face)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1957"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Mercy to All Worlds and Gentleness of Heart",
+        "ur": "6. قرآنی دلائل: رحمۃ للعالمین اور دل کی نرمی",
+        "ar": "6. الأدلة القرآنية: رحمة للعالمين ولين الجانب",
+        "hi": "6. क़ुरआनी प्रमाण: संपूर्ण जगत के लिए रहमत और हृदय की कोमलता"
+      },
+      "paragraphs": {
+        "en": [
+          "Three flagship verses in the Noble Quran define the theology and psychology of prophetic mercy. Surah al-Anbiya (21:107) declares the universal scope of his mission: 'And We have not sent you, [O Muhammad], except as a mercy to the worlds (rahmatan lil-alamin).' Classical commentators such as Ibn Kathir explain that this mercy encompasses believers through guidance and eternal felicity, non-believers through the suspension of immediate total annihilation that befell earlier nations, and creation at large through laws of justice, charity, and compassion.",
+          "Surah at-Tawbah (9:128) describes his emotional solidarity with humanity: 'There has certainly come to you a Messenger from among yourselves; grievous to him is what you suffer; [he is] concerned over you and to the believers is kind and merciful (ra'ufun rahim).' Finally, Surah Aal Imran (3:159) highlights how divine mercy shaped his leadership style after the painful setbacks of Uhud: 'So by mercy from Allah, you were lenient with them; and if you had been rude and harsh in heart, they would have dispersed from around you.'"
+        ],
+        "ur": [
+          "قرآنِ مجید کی تین نمایاں آیات رحمتِ نبوی کی اساس اور وسعت کو واضح کرتی ہیں۔ سورۃ الانبیاء (21:107) آپ کی رسالت کا عالمگیر مقصد بیان کرتی ہے: 'اور ہم نے آپ کو تمام جہانوں کے لیے رحمت بنا کر ہی بھیجا ہے۔' امام ابن کثیر سمیت مفسرین بیان کرتے ہیں کہ یہ رحمت مومنوں کے لیے ہدایت و نجات، منکرین کے لیے فوری عذابِ استیصال کے مؤخر ہونے اور تمام مخلوقات کے لیے عدل و احسان کے قوانین کی صورت میں عام ہے۔",
+          "سورۃ التوبہ (9:128) انسانوں کے لیے آپ کی دلی تڑپ کو بیان کرتی ہے: 'تمہارے پاس تم ہی میں سے ایک رسول آئے ہیں جن پر تمہارا مشقت میں پڑنا گراں گزرتا ہے، وہ تمہاری بھلائی کے شدید خواہش مند اور مومنوں کے حق میں نہایت شفیق و مہربان (رؤوف رحیم) ہیں۔' اور سورۃ آل عمران (3:159) غزوۂ احد کے کٹھن تجربے کے بعد آپ کے طرزِ قیادت کو یوں سراہتی ہے: 'پس اللہ کی رحمت سے آپ ان کے لیے نرم خو ہیں، اور اگر آپ تندخو اور سخت دل ہوتے تو یہ لوگ آپ کے گرد سے منتشر ہو جاتے۔'"
+        ],
+        "ar": [
+          "ترسم ثلاث آيات محورية في القرآن الكريم الإطار الكامل للرحمة النبوية. ففي سورة الأنبياء (21:107) يقرر الله عالمية الرسالة: وما أرسلناك إلا رحمة للعالمين؛ ويوضح المفسرون كابن كثير شمول هذه الرحمة للمؤمنين بالهداية، وللمخالفين برفع عذاب الاستئصال العاجل، ولسائر الخلق بتشريعات العدل والرفق.",
+          "وتصف سورة التوبة (9:128) عمق تعاطفه البشري بقوله تعالى: لقد جاءكم رسول من أنفسكم عزيز عليه ما عنتم حريص عليكم بالمؤمنين رؤوف رحيم. وتبين سورة آل عمران (3:159) أثر هذه الرحمة في القيادة بعد محنة أحد: فبما رحمة من الله لنت لهم ولو كنت فظاً غليظ القلب لانفضوا من حولك."
+        ],
+        "hi": [
+          "क़ुरआन मजीद की तीन प्रमुख आयतें पैग़म्बरी करुणा के धर्मशास्त्र और मानवीय पक्ष को परिभाषित करती हैं। सूरह अल-अंबिया (21:107) उनके मिशन की सार्वभौमिकता घोषित करती है: 'और हमने आपको संपूर्ण जगत के लिए केवल रहमत बनाकर भेजा है।' इब्न कसीर जैसे भाष्यकार बताते हैं कि यह करुणा विश्वासियों के लिए मार्गदर्शन, विरोधियों के लिए तत्काल विनाश के टलने, और संपूर्ण सृष्टि के लिए न्याय व दया के नियमों के रूप में विस्तृत है।",
+          "सूरह अत-तौबा (9:128) मानवता के प्रति उनकी गहरी संवेदना दर्शाती है: 'निःसंदेह तुम्हारे पास तुम्हीं में से एक रसूल आए हैं, तुम्हारा कष्ट में पड़ना उन पर भारी गुज़रता है, वे तुम्हारे कल्याण के लिए अत्यंत लालायित हैं और ईमान वालों के प्रति बड़े दयालु व कृपालु हैं।' वहीं सूरह आल-इमरान (3:159) उहुद के कठिन क्षणों के बाद उनके कोमल नेतृत्व की प्रशंसा करती है कि यदि वे कठोर हृदय होते तो लोग उनसे बिखर जाते।"
+        ]
+      },
+      "arabicQuote": "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ",
+      "quoteTranslation": {
+        "en": "And We have not sent you, [O Muhammad], except as a mercy to the worlds. (Surah al-Anbiya 21:107)",
+        "ur": "اور ہم نے آپ کو تمام جہانوں کے لیے رحمت بنا کر ہی بھیجا ہے۔ (سورۃ الانبیاء 21:107)",
+        "ar": "سورة الأنبياء (21:107): تصريح إلهي بأن جوهر البعثة المحمدية رحمة شاملة للعالمين.",
+        "hi": "और हमने आपको संपूर्ण जगत के लिए केवल रहमत बनाकर भेजा है। (सूरह अल-अंबिया 21:107)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Anbiya 21:107, Surah at-Tawbah 9:128, and Surah Aal Imran 3:159",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/21/107"
+        },
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah 9:128 (Deep concern and mercy of the Messenger toward humanity)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/128"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Reciprocal Mercy and the Principle of Gentleness",
+        "ur": "7. مستند احادیث: مخلوق پر رحم اور نرمی کا نبوی اصول",
+        "ar": "7. الأدلة من الحديث الصحيح: الراحمون يرحمهم الرحمن وفضل الرفق",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: परस्पर दया और कोमलता का सिद्धांत"
+      },
+      "paragraphs": {
+        "en": [
+          "The Sahihain preserve crisp, universal principles articulating the Prophet's ﷺ ethic of mercy. In Sahih al-Bukhari (6013) and Sahih Muslim (2319), Jarir ibn Abdullah (RA) narrates the concise prophetic maxim: 'Allah will not be merciful to the one who is not merciful to people (La yarhamullahu man la yarhamun-nas).' Notice the inclusive word an-nas ('people'—all human beings), not merely one's own clan or social circle. Similarly, in Sahih al-Bukhari (6011) and Sahih Muslim (2586), he compared the believers' mutual love, mercy, and sympathy to a single living body: when one limb aches, the entire body responds with sleeplessness and fever.",
+          "Complementing these teachings is the Prophet's ﷺ praise of gentleness (rifq). In Sahih Muslim (2593–2594), Aishah (RA) narrates his words: 'Indeed, Allah is gentle and loves gentleness, and He grants for gentleness what He does not grant for harshness,' and 'Whenever gentleness is present in anything, it adorns it, and whenever it is removed from anything, it mars it.' Whenever the Prophet ﷺ was given a choice between two permissible matters, Sahih al-Bukhari (3560) testifies that he always chose the easier one so long as it involved no sin."
+        ],
+        "ur": [
+          "صحیحین میں رحمتِ نبوی کے نہایت جامع اور عالمگیر اصول محفوظ ہیں۔ صحیح البخاری (6013) اور صحیح مسلم (2319) میں حضرت جریر بن عبداللہ رضی اللہ عنہ روایت کرتے ہیں کہ نبی کریم ﷺ نے فرمایا: 'اللہ اس شخص پر رحم نہیں فرماتا جو لوگوں پر رحم نہیں کرتا (لا یرحم اللہ من لا یرحم الناس)۔' قابلِ غور بات یہ ہے کہ یہاں 'الناس' (تمام انسان) کا جامع لفظ استعمال ہوا ہے۔ اسی طرح صحیح البخاری (6011) اور صحیح مسلم (2586) میں آپ نے مومنوں کی باہمی محبت اور رحم دلی کو ایک جسم کی مانند قرار دیا کہ اگر ایک عضو میں تکلیف ہو تو پورا جسم بے خوابی اور بخار میں شریک ہو جاتا ہے۔",
+          "ان تعلیمات کے ساتھ نرمی (رفق) کی نبوی فضیلت جڑی ہوئی ہے۔ صحیح مسلم (2593-2594) میں حضرت عائشہ رضی اللہ عنہا روایت کرتی ہیں کہ آپ ﷺ نے فرمایا: 'بے شک اللہ نرمی فرمانے والا ہے اور نرمی کو پسند فرماتا ہے، اور نرمی پر وہ کچھ عطا فرماتا ہے جو سختی پر نہیں دیتا'، اور 'نرمی جس چیز میں بھی ہو اسے زینت بخشتی ہے اور جس سے نکال لی جائے اسے عیب دار بنا دیتی ہے۔' صحیح البخاری (3560) کے مطابق جب بھی آپ کو دو جائز کاموں میں اختیار دیا جاتا تو آپ ہمیشہ آسان تر راستہ منتخب فرماتے، بشرطیکہ اس میں کوئی گناہ نہ ہو۔"
+        ],
+        "ar": [
+          "تحفظ الصحيحان قواعد نبوية جامعة في باب الرحمة. ففي صحيح البخاري (6013) وصحيح مسلم (2319) عن جرير بن عبد الله رضي الله عنه قال النبي ﷺ: لا يرحم الله من لا يرحم الناس—بلفظ الناس العام الشامل للبشر جميعاً. وفي صحيح البخاري (6011) وصحيح مسلم (2586) شبّه تراحم المؤمنين وتوادهم وتعاطفهم بالجسد الواحد إذا اشتكى منه عضو تداعى له سائر الجسد بالسهر والحمى.",
+          "ويتكامل ذلك مع تقريره ﷺ لمبدأ الرفق، ففي صحيح مسلم (2593-2594) عن عائشة رضي الله عنها أنه قال: إن الله رفيق يحب الرفق ويعطي على الرفق ما لا يعطي على العنف، وقال: إن الرفق لا يكون في شيء إلا زانه ولا يُنزع من شيء إلا شانه. وفي صحيح البخاري (3560) أنه ما خُيّر بين أمرين قط إلا أخذ أيسرهما ما لم يكن إثماً."
+        ],
+        "hi": [
+          "सहीहैन में पैग़म्बर ﷺ की करुणा के सार्वभौमिक सिद्धांत संकलित हैं। सहीह अल-बुख़ारी (6013) और सहीह मुस्लिम (2319) में जरीर बिन अब्दुल्लाह (रज़ि.) से वर्णित है कि पैग़म्बर ﷺ ने फ़रमाया: 'अल्लाह उस व्यक्ति पर दया नहीं करता जो लोगों पर दया नहीं करता।' यहाँ 'अन-नास' (संपूर्ण मानवता) शब्द प्रयुक्त हुआ है। इसी प्रकार सहीह अल-बुख़ारी (6011) और सहीह मुस्लिम (2586) में उन्होंने विश्वासियों की आपसी दया और सहानुभूति की तुलना एक शरीर से की कि जब एक अंग पीड़ित होता है तो पूरा शरीर पीड़ा अनुभव करता है।",
+          "इसके साथ ही कोमलता (रिफ़्क़) की प्रशंसा जुड़ी है। सहीह मुस्लिम (2593-2594) में आयशा (रज़ि.) से वर्णित है: 'निःसंदेह अल्लाह कोमल है और कोमलता को पसंद करता है, और कोमलता पर वह देता है जो कठोरता पर नहीं देता,' तथा 'कोमलता जिस चीज़ में होती है उसे संवार देती है और जिससे निकल जाती है उसे बिगाड़ देती है।' सहीह अल-बुख़ारी (3560) के अनुसार जब भी दो वैध विकल्प होते, वे सदैव अधिक सरल विकल्प चुनते।"
+        ]
+      },
+      "arabicQuote": "لَا يَرْحَمُ اللَّهُ مَنْ لَا يَرْحَمُ النَّاسَ",
+      "quoteTranslation": {
+        "en": "Allah will not show mercy to one who does not show mercy to people. (Sahih al-Bukhari 6013; Sahih Muslim 2319)",
+        "ur": "اللہ اس شخص پر رحم نہیں فرماتا جو لوگوں پر رحم نہیں کرتا۔ (صحیح البخاری 6013؛ صحیح مسلم 2319)",
+        "ar": "متفق عليه: صحيح البخاري (6013) وصحيح مسلم (2319) من حديث جرير بن عبد الله رضي الله عنه.",
+        "hi": "अल्लाह उस पर दया नहीं करता जो लोगों पर दया नहीं करता। (सहीह अल-बुख़ारी 6013; सहीह मुस्लिम 2319)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6013 (Mercy to all people), Hadith 6011 (Believers as one body), and Hadith 3560 (Choosing the easier lawful path)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6013"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2319 (Reciprocal mercy) and Hadith 2593–2594 (Gentleness adorns everything)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2594"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Principled Mercy Versus Permissive Weakness",
+        "ur": "8. علمی تشریحات: اصولی رحمت اور بے اصول نرمی میں فرق",
+        "ar": "8. الشروح العلمية: التوازن بين الرحمة المنضبطة والعدل",
+        "hi": "8. विद्वानों की व्याख्या: सिद्धांत-निष्ठ करुणा बनाम निष्क्रिय कमज़ोरी"
+      },
+      "paragraphs": {
+        "en": [
+          "Islamic jurists and Seerah scholars—including Imam Ibn al-Qayyim in Zad al-Ma'ad and Hafiz Ibn Hajar in Fath al-Bari—emphasize that prophetic Rahmah is never weak permissiveness that ignores injustice or lets oppressors prey on the innocent. In Islamic legal theory (Maqasid ash-Shari'ah), Ibn al-Qayyim famously articulated that the entire Shari'ah rests on wisdom and human welfare: 'It is entirely justice, entirely mercy, entirely benefit, and entirely wisdom.' Thus, restraining an aggressor or upholding a judicial right is itself an act of mercy toward the broader community.",
+          "At the same time, scholars highlight the Prophet's ﷺ deliberate pedagogical strategy of Taysir (facilitation): 'Make things easy and do not make them difficult; give glad tidings and do not repel people' (Sahih al-Bukhari 69). True prophetic mercy combines firmness in ethical principles with immense tenderness toward human frailty, distinguishing sharply between stubborn tyranny and ordinary human mistakes, ignorance, fatigue, or grief."
+        ],
+        "ur": [
+          "امام ابن القیم (زاد المعاد) اور حافظ ابن حجر (فتح الباری) جیسے علما واضح کرتے ہیں کہ رحمتِ نبوی کا مطلب بے اصول کمزوری نہیں جو ظلم کو نظرانداز کر دے یا بے گناہوں کو ظالموں کے رحم و کرم پر چھوڑ دے۔ مقاصدِ شریعت کی تشریح کرتے ہوئے امام ابن القیم لکھتے ہیں کہ پوری شریعت سراپا عدل، سراپا رحمت، سراپا مصلحت اور سراپا حکمت ہے۔ چنانچہ ظالم کا ہاتھ روکنا اور مظلوم کو حق دلانا بھی درحقیقت پورے معاشرے پر رحمت ہے۔",
+          "اس کے ساتھ ہی علما نبی کریم ﷺ کے تربیتی اصول 'تیسیر' (آسانی پیدا کرنے) کو اجاگر کرتے ہیں: 'آسانی پیدا کرو اور تنگی نہ ڈالو، خوشخبری دو اور نفرت نہ پھیلاؤ' (صحیح البخاری 69)۔ حقیقی نبوی رحمت اصولوں میں استقامت کے ساتھ انسانی کمزوری، لاعلمی، تھکن اور غم کے لمحات میں غیر معمولی نرمی کا حسین امتزاج ہے۔"
+        ],
+        "ar": [
+          "يؤكد العلماء—وفي مقدمتهم ابن القيم في زاد المعاد وابن حجر في فتح الباري—أن الرحمة النبوية ليست ضعفاً مفرطاً يغض الطرف عن الظلم أو يضيع حقوق المظلومين. وقد لخّص ابن القيم مقاصد الشريعة بقوله إنها عدل كلها، ورحمة كلها، ومصالح كلها، وحكمة كلها؛ فالأخذ على يد المعتدي وإقامة العدل يُعدّان عين الرحمة بالمجتمع.",
+          "وفي الوقت ذاته يبرز العلماء المنهج النبوي في التيسير والرفق التربوي، كما في صحيح البخاري (69): يسّروا ولا تعسّروا، وبشّروا ولا تنفّروا. فالرحمة الحقيقية تجمع بين ثبات المبادئ وعمق الرفق بضعف الإنسان وجهله وتعبه وحزنه."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम (ज़ाद अल-मआद) और हाफ़िज़ इब्न हजर (फ़त्ह अल-बारी) जैसे विद्वान स्पष्ट करते हैं कि पैग़म्बरी करुणा का अर्थ ऐसी कमज़ोरी नहीं है जो अन्याय को अनदेखा कर दे। मक़ासिद अश-शरीअह के सिद्धांत के अंतर्गत इब्न अल-क़य्यिम लिखते हैं कि पूरी शरीअत न्याय, करुणा, लोक-कल्याण और विवेक पर आधारित है; अतः अत्याचारी को रोकना और निर्दोष की रक्षा करना भी समाज के प्रति करुणा ही है।",
+          "साथ ही विद्वान पैग़म्बर ﷺ की 'तैसीर' (सरलीकरण) नीति को रेखांकित करते हैं: 'आसानी पैदा करो और कठिनाई मत डालो; शुभ समाचार दो और लोगों को दूर न भगाओ' (सहीह अल-बुख़ारी 69)। सच्ची पैग़म्बरी करुणा सिद्धांतों की दृढ़ता और मानवीय दुर्बलता के प्रति गहन कोमलता का संतुलन है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 69 (Principle of making religion easy and giving glad tidings)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:69"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Analysis of prophetic gentleness, ease in legislation, and compassionate leadership",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Hadith Documentation",
+        "ur": "9. متعلقہ تاریخی مآخذ اور حدیثی توثیق",
+        "ar": "9. المصادر التاريخية والتوثيق الحديثي",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और हदीस प्रमाणन"
+      },
+      "paragraphs": {
+        "en": [
+          "The portrait of prophetic mercy is among the most heavily attested dimensions of the Seerah at Tier 1. Sahih al-Bukhari dedicates major sub-chapters in Kitab al-Adab (Book of Good Manners) and Kitab as-Salah to mercy toward children, mothers, elderly worshipers, Bedouins, and animals (Hadiths 69, 220, 705, 707, 709, 1936, 2262, 2466, 2937, 3231, 3560, 6011, 6013, 6128), while Sahih Muslim independently preserves parallel and complementary chains (Hadiths 1955, 1957, 2117, 2244, 2319, 2586, 2593–2594, 2599).",
+          "At Tier 2, Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah illuminates his daily demeanor, gentle humor, and accessibility to the humble, while Sunan Abi Dawud and Musnad Ahmad preserve additional authenticated animal-welfare incidents such as the complaining camel in an Ansari garden. Classical Seerah syntheses—Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum—contextualize these narrations within the broader timeline of Ta'if, Uhud, Madinah, and the Conquest of Makkah."
+        ],
+        "ur": [
+          "رحمتِ نبوی سیرت کا وہ پہلو ہے جو درجہ اوّل کے مآخذ میں نہایت کثرت سے ثابت ہے۔ صحیح البخاری میں کتاب الادب اور کتاب الصلاۃ کے تحت بچوں، ماؤں، ضعیف نمازیوں، اعرابیوں اور جانوروں پر رحمت کی مستند روایات (احادیث 69، 220، 705، 707، 709، 1936، 2262، 2466، 2937، 3231، 3560، 6011، 6013، 6128) موجود ہیں، جبکہ صحیح مسلم میں متوازی اور تکمیلی روایات (1955، 1957، 2117، 2244، 2319، 2586، 2593-2594، 2599) محفوظ ہیں۔",
+          "درجہ دوم میں امام ترمذی کی الشمائل المحمدیہ آپ کے روزمرہ نرم برتاؤ اور تواضع کو اجاگر کرتی ہے، جبکہ سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم ان واقعات کو طائف، احد، مدینہ اور فتح مکہ کے تاریخی تسلسل میں پیش کرتی ہیں۔"
+        ],
+        "ar": [
+          "يُعدّ باب الرحمة من أوثق أبواب السيرة في مصادر الدرجة الأولى؛ فقد عقد البخاري أبواباً مستقلة في كتاب الأدب والصلاة للرحمة بالأطفال والأمهات والضعفاء والأعراب والحيوان (69، 220، 705، 707، 709، 1936، 2262، 2466، 2937، 3231، 3560، 6011، 6013، 6128)، وروى مسلم شواهد متكاملة (1955، 1957، 2117، 2244، 2319، 2586، 2593-2594، 2599).",
+          "كما توثق الشمائل المحمدية للترمذي حسن عشرته ولين جانبه، وتضع سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم هذه الوقائع في سياقها الزمني بين الطائف وأحد والمدينة وفتح مكة."
+        ],
+        "hi": [
+          "पैग़म्बरी करुणा सीरत के सबसे अधिक प्रमाणित अध्यायों में से एक है। सहीह अल-बुख़ारी (हदीस 69, 220, 705, 707, 709, 1936, 2262, 2466, 2937, 3231, 3560, 6011, 6013, 6128) और सहीह मुस्लिम (हदीस 1955, 1957, 2117, 2244, 2319, 2586, 2593-2594, 2599) में बच्चों, माताओं, वृद्धों, नवागंतुकों और पशुओं के प्रति दया के अनेक प्रथम-श्रेणी प्रमाण सुरक्षित हैं।",
+          "द्वितीय श्रेणी में इमाम तिर्मिज़ी की अश-शमाइल अल-मुहम्मदिय्याह उनके सहज व कोमल आचरण को दर्शाती है, जबकि सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम इन्हें ताइफ़, उहुद, मदीना और मक्का विजय के ऐतिहासिक क्रम में पिरोते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's gentle character, humility, and compassionate interactions",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Compendium of the Prophet's mercy in Makkah, Ta'if, and Madinah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Clarifications and Scholarly Nuances",
+        "ur": "10. تاریخی وضاحتیں اور علمی باریکیاں",
+        "ar": "10. التوضيحات التاريخية والفروق العلمية",
+        "hi": "10. ऐतिहासिक स्पष्टीकरण और विद्वानों की सूक्ष्मताएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars carefully distinguish authentic reports of prophetic mercy from popular but unverified anecdotes that circulate widely without reliable chains. A classic example is the frequently retold story of an elderly Makkan woman who allegedly threw garbage on the Prophet ﷺ every morning until he visited her when she fell ill; Hadith researchers note that this specific story does not appear with an authentic chain in Sahih al-Bukhari, Sahih Muslim, or the major Sunan collections. In contrast, the authentic Tier-1 reports—visiting the sick Jewish boy in Sahih al-Bukhari (1356), forgiving the people of Ta'if (3231), protecting the ignorant Bedouin in the mosque (6128), and bearing the harshness of Quraysh with prayer for their guidance—establish the Prophet's ﷺ unmatched mercy on bedrock historical proof without needing unverified tales.",
+          "Scholars also harmonize Surah al-Anbiya (21:107) with the Prophet's ﷺ occasional prayers against specific ruthless persecutors—such as the seven Quraysh chiefs who dropped camel entrails on his back while he prostrated at the Ka'bah (Sahih al-Bukhari 240) or the treacherous killers of the seventy Quran reciters at Bi'r Ma'unah. Commentators explain that after Surah Aal Imran (3:128) was revealed ('Not for you is the decision... whether He turns to them in mercy or punishes them'), the Prophet ﷺ ceased invoking curses against individuals and prioritized prayers for guidance and mercy."
+        ],
+        "ur": [
+          "محققین مستند واقعاتِ رحمت اور غیر ثابت شدہ مشہور قصوں کے درمیان واضح فرق کرتے ہیں۔ اس کی ایک معروف مثال وہ قصہ ہے جو عام طور پر سنایا جاتا ہے کہ ایک بوڑھی عورت روزانہ نبی کریم ﷺ پر کوڑا پھینکتی تھی اور بیمار ہونے پر آپ اس کی عیادت کو گئے؛ محدثین واضح کرتے ہیں کہ یہ مخصوص قصہ صحیح البخاری، صحیح مسلم یا صحاحِ ستہ میں کسی مستند سند کے ساتھ ثابت نہیں۔ اس کے برعکس صحیح البخاری کی ٹھوس مستند روایات—بیمار یہودی لڑکے کی عیادت (1356)، طائف والوں کو معاف فرمانا (3231)، اور مسجد میں اعرابی سے نرمی (6128)—غیر مستند قصوں کے بغیر ہی آپ کی بے مثال رحمت کو قطعی طور پر ثابت کرتی ہیں۔",
+          "علما سورۃ الانبیاء (21:107) اور بعض ظالم قاتلوں (مثلاً کعبہ میں سجدے کی حالت میں اوجھڑی رکھنے والے سات سرداروں، صحیح البخاری 240، یا بئرِ معونہ کے ستر قراء کے قاتلوں) پر وقتی قنوتِ نازلہ کے درمیان بھی تطبیق بیان کرتے ہیں کہ سورۃ آل عمران (3:128) کے نزول کے بعد آپ نے مخصوص افراد پر بددعا ترک فرما کر ہدایت و رحمت کی دعا کو ترجیح دی۔"
+        ],
+        "ar": [
+          "يميز المحققون بدقة بين شواهد الرحمة الثابتة والقصص الشعبية التي لا إسناد لها. ومن أبرز الأمثلة قصة المرأة التي كانت ترمي القمامة في طريق النبي ﷺ يومياً فمرضت فعادها؛ إذ ينبّه أهل الحديث إلى عدم ثبوت هذه القصة بإسناد صحيح في الصحيحين أو كتب السنن. وفي المقابل تغنينا الروايات الصحيحة القاطعة—كعيادة الغلام اليهودي المريض (البخاري 1356)، والعفو عن أهل الطائف (3231)، والرفق بالأعرابي في المسجد (6128)—بأقوى برهان تاريخي.",
+          "كما يجمع الشراح بين عموم الرحمة وبين القنوت المؤقت على بعض عتاة القتلة مثل المعتدين في بئر معونة أو من وضعوا سلا الجزور على ظهره ﷺ (البخاري 240)، موضحين أنه بعد نزول قوله تعالى: ليس لك من الأمر شيء (آل عمران 3:128) ترك الدعاء على أعيانهم وغلب جانب الرجاء في هدايتهم."
+        ],
+        "hi": [
+          "हदीस-शोधकर्ता प्रामाणिक करुणा-प्रसंगों और लोकप्रिय किंतु अप्रमाणित लोककथाओं के बीच स्पष्ट भेद करते हैं। उदाहरण के लिए, प्रतिदिन कूड़ा फेंकने वाली बुढ़िया की प्रचलित कहानी सहीह अल-बुख़ारी, सहीह मुस्लिम या प्रमुख सुनन ग्रंथों में किसी प्रामाणिक श्रृंखला से सिद्ध नहीं है। इसके विपरीत, प्रथम-श्रेणी के ठोस प्रमाण—बीमार यहूदी बालक से मिलने जाना (सहीह अल-बुख़ारी 1356), ताइफ़ के लोगों को क्षमा करना (3231), और मस्जिद में ग्रामीण के प्रति कोमलता (6128)—बिना किसी असत्यापित कथा के पैग़म्बर ﷺ की अद्वितीय करुणा को सिद्ध करते हैं।",
+          "विद्वान सूरह अल-अंबिया (21:107) और कुछ क्रूर हत्यारों के विरुद्ध अस्थायी दुआ के बीच भी सामंजस्य स्पष्ट करते हैं कि सूरह आल-इमरान (3:128) के अवतरण के बाद पैग़म्बर ﷺ ने व्यक्तियों के विरुद्ध श्राप छोड़ दिया और मार्गदर्शन व दया की प्रार्थना को प्राथमिकता दी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Aal Imran 3:128 (Revelation guiding the Prophet away from cursing specific adversaries)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/128"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1356 (Visiting a sick Jewish boy in Madinah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1356"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Historical Impact of Prophetic Rahmah",
+        "ur": "11. رحمتِ نبوی کے تاریخی اثرات اور سماجی نتائج",
+        "ar": "11. نتائج الرحمة النبوية وأثرها التاريخي والحضاري",
+        "hi": "11. पैग़म्बरी करुणा के परिणाम और ऐतिहासिक प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ lived mercy dissolved cycles of hostility that military force alone could never have healed. At Ta'if, the very tribe of Thaqif that once stoned him later sent a delegation in 9 AH to embrace Islam voluntarily, and their descendants produced generations of scholars, jurists, and servants of faith—fulfilling his hopeful prayer to the Angel of the Mountains. Within Madinah, the ethic of facilitation and gentle correction transformed fractious desert clans into a cohesive, mutually supportive community.",
+          "Institutionally, prophetic compassion inspired centuries of public welfare endowments (Awqaf) across the Muslim world: free hospitals (bimaristans), soup kitchens, orphanages, wayfarers' lodges, public drinking fountains, and even dedicated charitable endowments for injured birds, stray animals, and retired beasts of burden. Compassion ceased to be merely an individual mood and became an enduring civilizational architecture."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی عملی رحمت نے عداوت کے ایسے سلسلے ختم کیے جنہیں محض عسکری طاقت کبھی نہ مٹا سکتی تھی۔ طائف کا وہی قبیلۂ ثقیف جس نے آپ پر پتھر برسائے تھے، 9 ہجری میں خود بخود وفد کی صورت میں مدینہ آ کر مشرف بہ اسلام ہوا، اور ان کی نسلوں سے دین کے خادم اور علما پیدا ہوئے—یوں پہاڑوں کے فرشتے سے کی گئی آپ کی امید پوری ہوئی۔ مدینہ میں نرمی اور تیسیر کے رویے نے بکھرے ہوئے قبائل کو باہم ہمدرد اور مربوط امت بنا دیا۔",
+          "تہذیبی سطح پر رحمتِ نبوی نے عالمِ اسلام میں صدیوں تک اوقاف (خیراتی اداروں) کی عظیم روایت کو جنم دیا: مفت شفاخانے (بیمارستان)، لنگرخانے، یتیم خانے، مسافر خانے، عوامی سبیلیں اور حتیٰ کہ زخمی پرندوں، بے سہارا جانوروں اور بوڑھے باربردار مویشیوں کی نگہداشت کے لیے خصوصی اوقاف۔ یوں رحمت محض ایک ذاتی جذبہ نہیں رہی بلکہ پائیدار تہذیبی نظام بن گئی۔"
+        ],
+        "ar": [
+          "أذابت الرحمة النبوية العمليّة دوامات العداء التي لا تعالجها القوة وحدها. فقبيلة ثقيف التي رمته بالحجارة في الطائف أرسلت وفدها طواعية في السنة التاسعة للهجرة لتدخل في الإسلام، وخرج من ذريتهم أجيال من أهل الإيمان والعلم، تحقيقاً لرجائه يوم الطائف. وفي المدينة حوّل الرفق والتيسير قبائل متناحرة إلى مجتمع متكافل.",
+          "وحضارياً، ألهمت هذه الرحمة نشوء منظومة الأوقاف الخيرية عبر قرون: البيمارستانات المجانية، ودور الأيتام، والسبل، وخانات عابري السبيل، بل وأوقاف خاصة لرعاية الطيور الجريحة والدواب المسنة. وبذلك تحولت الرحمة إلى بنية مؤسسية دائمة."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की व्यावहारिक करुणा ने शत्रुता के उन चक्रों को समाप्त किया जिन्हें केवल सैन्य शक्ति कभी ठीक नहीं कर सकती थी। ताइफ़ का वही सक़ीफ़ क़बीला जिसने उन पर पत्थर बरसाए थे, 9 हिजरी में स्वेच्छा से इस्लाम स्वीकार करने आया—जिससे पर्वतों के फ़रिश्ते के समक्ष व्यक्त की गई उनकी आशा साकार हुई। मदीना में कोमलता और सरलीकरण ने परस्पर विरोधी क़बीलों को एक सहयोगी समाज में बदल दिया।",
+          "सभ्यतागत स्तर पर इस करुणा ने सदियों तक लोक-कल्याणकारी संस्थाओं (औक़ाफ़) को जन्म दिया: निःशुल्क चिकित्सालय (बीमारिस्तान), अनाथालय, यात्री-निवास, प्याऊ, और यहाँ तक कि घायल पक्षियों तथा वृद्ध पशुओं की देखभाल के लिए समर्पित धर्मार्थ निधियाँ। करुणा व्यक्तिगत भावना से आगे बढ़कर स्थायी सामाजिक व्यवस्था बन गई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+          "author": "Abd al-Malik ibn Hisham",
+          "referenceDetail": "Delegation of Thaqif from Ta'if embracing Islam in 9 AH",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Core Lessons from Prophetic Mercy",
+        "ur": "12. رحمتِ نبوی سے حاصل ہونے والے بنیادی اسباق",
+        "ar": "12. الدروس الأساسية من الرحمة النبوية",
+        "hi": "12. पैग़म्बरी करुणा से मिलने वाली प्रमुख शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, divine mercy is directly tied to how we treat other creatures: wishing for Allah's compassion while acting harshly toward family members, employees, neighbors, or animals contradicts the explicit prophetic rule in Sahih al-Bukhari (6013). Second, religious leadership and teaching must prioritize ease and empathy over rigid severity; shortening a prayer for a crying baby or guiding a newcomer gently without public humiliation reflects the authentic prophetic spirit.",
+          "Third, mercy must extend beyond one's own ingroup. Wishing guidance rather than ruin for hostile communities—and valuing every living being's relief from thirst and pain—elevates Muslim character above sectarian bitterness. Fourth, choosing the gentler option whenever no moral principle is violated is not compromise; it is the Sunnah."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ اللہ کی رحمت کا حصول مخلوق پر رحم کرنے سے مشروط ہے: گھر والوں، ماتحتوں، پڑوسیوں یا جانوروں کے ساتھ سخت رویہ رکھ کر اللہ کی رحمت کی امید رکھنا صحیح البخاری (6013) کے صریح اصول کے خلاف ہے۔ دوسرا سبق یہ ہے کہ دینی قیادت، امامت اور تعلیم میں سختی کے بجائے نرمی اور ہمدردی غالب ہونی چاہیے؛ بچے کے رونے پر نماز مختصر کرنا اور نووارد کو رسوا کیے بغیر سکھانا اصل سنت ہے۔",
+          "تیسرا سبق یہ ہے کہ رحمت صرف اپنے حلقے تک محدود نہیں؛ مخالفین کے لیے بربادی کے بجائے ہدایت کی دعا اور بے زبان جانداروں کی تکلیف کا ازالہ مسلم کردار کو تعصب سے بلند کرتا ہے۔ چوتھا سبق یہ ہے کہ جب کسی شرعی اصول کی خلاف ورزی نہ ہو رہی ہو تو آسان اور نرم راستہ اختیار کرنا کمزوری نہیں بلکہ عینِ سنت ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن رحمة الله مرتبطة برحمة عباده؛ فمن قسا على أهله أو مرؤوسيه أو جيرانه أو الحيوان خالف القاعدة النبوية الصريحة. والدرس الثاني أن القيادة الدينية والتعليمية يجب أن تقوم على التيسير والرفق لا التعسير والتنفير.",
+          "والدرس الثالث أن الرحمة تتجاوز حدود الانتماء الضيق فتشمل الدعاء بالهداية للمخالفين والرفق بكل كائن حي. والدرس الرابع أن اختيار الأيسر والأرفق فيما لا إثم فيه ليس تنازلاً، بل هو هدي النبي ﷺ الثابت."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि ईश्वर की दया सीधे इस बात से जुड़ी है कि हम अन्य प्राणियों से कैसा व्यवहार करते हैं; परिवार, कर्मचारियों, पड़ोसियों या पशुओं के प्रति कठोर रहकर ईश्वरीय कृपा की आशा करना पैग़म्बरी सिद्धांत के विपरीत है। दूसरी शिक्षा यह है कि धार्मिक नेतृत्व और शिक्षा में कठोरता के बजाय कोमलता और सरलता प्रमुख होनी चाहिए।",
+          "तीसरी शिक्षा यह है कि करुणा केवल अपने समूह तक सीमित नहीं होनी चाहिए—विरोधियों के लिए विनाश के बजाय सद्बुद्धि की कामना करना और हर जीव को पीड़ा से बचाना सच्चे चरित्र का प्रमाण है। चौथी शिक्षा यह है कि जहाँ कोई नैतिक सिद्धांत भंग न हो, वहाँ सरल और कोमल मार्ग चुनना ही सुन्नत है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3560 (Choosing the easier of two lawful options)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3560"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Mosques, Workplaces, Online Speech, and Ecology",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: مساجد، دفاتر، سوشل میڈیا اور ماحولیات",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: المساجد والعمل والفضاء الرقمي والبيئة",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: मस्जिद, कार्यस्थल, ऑनलाइन संवाद और पर्यावरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Living prophetic Rahmah today begins inside our homes and mosques: welcoming children and young parents warmly instead of scolding them away from sacred spaces, offering gentle private correction rather than public shaming, and lightening burdens on fatigued spouses, parents, and colleagues. In workplaces and management, compassion translates into humane schedules, fair wages paid promptly, reasonable empathy during illness or bereavement, and refusing toxic humiliation.",
+          "In digital communication, prophetic gentleness challenges online outrage culture: refusing to curse, mock, or pile onto vulnerable individuals, and speaking with dignity even in disagreement. Finally, caring for the environment—reducing water and food waste, placing clean water out for birds and street animals in summer heat, supporting ethical animal treatment, and donating to medical and disaster relief—turns 'Mercy to the Worlds' into tangible daily worship."
+        ],
+        "ur": [
+          "آج رحمتِ نبوی پر عمل کا آغاز ہمارے گھروں اور مساجد سے ہوتا ہے: مساجد میں بچوں اور والدین کو جھڑکنے کے بجائے خوش آمدید کہنا، عوامی رسوائی کے بجائے تنہائی میں نرمی سے اصلاح کرنا، اور تھکے ہوئے شریکِ حیات، والدین اور ساتھیوں کا بوجھ ہلکا کرنا۔ دفاتر اور کاروبار میں رحمت کا تقاضا ہے کہ ملازمین سے انسانی ہمدردی کا برتاؤ ہو، اجرت بروقت ادا ہو اور بیماری یا غم کے وقت رعایت دی جائے۔",
+          "ڈیجیٹل دنیا میں نبوی نرمی ہمیں سوشل میڈیا کی تلخی، لعن طعن اور تضحیک سے روکتی ہے اور اختلاف کے باوجود باوقار گفتگو سکھاتی ہے۔ اسی طرح ماحول کا تحفظ، پانی اور خوراک کے اسراف سے پرہیز، گرمی میں پرندوں اور جانوروں کے لیے پانی رکھنا اور طبی و ہنگامی امداد میں حصہ لینا 'رحمۃ للعالمین' کی عملی پیروی ہے۔"
+        ],
+        "ar": [
+          "يبدأ تطبيق الرحمة النبوية اليوم في بيوتنا ومساجدنا: بالترحيب بالأطفال والأمهات في المساجد بدلاً من زجرهم، وتقديم النصيحة سراً برفق بدلاً من التشهير، وتخفيف الأعباء عن الأسرة والزملاء. وفي بيئة العمل تتجلى الرحمة في العدل في ساعات العمل، وتعجيل الأجور، ومراعاة ظروف المرض والمصائب.",
+          "وفي الفضاء الرقمي تدعونا الرحمة إلى هجر ثقافة اللعن والسخرية والتنمر الإلكتروني والالتزام بالحوار الراقي. كما أن الحفاظ على البيئة، وتقليل هدر الماء والطعام، وسقي الطيور والحيوانات في الحر، ودعم الإغاثة الطبية تجعل الرحمة عبادة يومية ملموسة."
+        ],
+        "hi": [
+          "आज पैग़म्बरी करुणा को जीने की शुरुआत हमारे घरों और मस्जिदों से होती है: मस्जिदों में बच्चों और माता-पिता को डांटने के बजाय उनका स्वागत करना, सार्वजनिक अपमान के बजाय एकांत में विनम्र सुधार करना, और थके हुए परिजनों व सहकर्मियों का बोझ हल्का करना। कार्यस्थल पर करुणा का अर्थ है मानवीय कार्य-समय, समय पर उचित वेतन और बीमारी या शोक के समय सहानुभूति।",
+          "डिजिटल संवाद में यह कोमलता ऑनलाइन कटुता, उपहास और अपशब्दों से दूर रहकर मर्यादित संवाद सिखाती है। अंततः पर्यावरण की रक्षा, जल व भोजन की बर्बादी रोकना, गर्मी में पक्षियों व पशुओं के लिए पानी रखना और चिकित्सा व आपदा राहत में योगदान देना 'रहमतुल-लिल-आलमीन' के संदेश को जीवंत बनाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2466 (Reward for showing mercy to any living creature)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2466"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "Every Quranic passage and Sahih Hadith cited in this chapter can be verified directly on Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah. Historical narratives from Ta'if, Madinah, and the delegation of Thaqif are documented in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum. For further study of the legal maxims of mercy in Islamic jurisprudence, readers may consult Ibn al-Qayyim's I'lam al-Muwaqqi'in and Imam an-Nawawi's Sharh Sahih Muslim in verified print editions."
+        ],
+        "ur": [
+          "اس باب میں مذکور تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ میں براہِ راست دیکھی جا سکتی ہیں۔ طائف، مدینہ اور وفدِ ثقیف کے تاریخی واقعات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں مدون ہیں۔ شریعت میں رحمت کے مقاصد پر مزید مطالعے کے لیے ابن القیم کی اعلام الموقعین اور امام نووی کی شرح صحیح مسلم کے مستند مطبوعہ نسخے مفید ہیں۔"
+        ],
+        "ar": [
+          "يمكن التحقق المباشر من جميع الآيات والأحاديث الصحيحة المذكورة في هذا الفصل عبر Quran.com وSunnah.com في صحيح البخاري وصحيح مسلم والشمائل المحمدية. كما توثق سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم السياقات التاريخية المرتبطة بها، وللاستزادة في فقه الرحمة ومقاصدها يُرجع إلى إعلام الموقعين لابن القيم وشرح صحيح مسلم للنووي في طبعاتهما المحققة."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह में सीधे सत्यापित की जा सकती हैं। ताइफ़, मदीना और सक़ीफ़ प्रतिनिधिमंडल के ऐतिहासिक संदर्भ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sharh Sahih Muslim",
+          "author": "Imam Yahya ibn Sharaf an-Nawawi",
+          "referenceDetail": "Commentary on the Book of Virtue, Gentleness, and Mercy (print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah al-Anbiya 21:107, Surah at-Tawbah 9:128, Surah Aal Imran 3:128 & 3:159",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/21/107"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 69, 220, 705, 707, 709, 1356, 1936, 2262, 2466, 2937, 3231, 3560, 6011, 6013, 6128",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:6013"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 1955, 1957, 2117, 2244, 2319, 2586, 2593–2594, 2599 on mercy and gentleness",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2599"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Portraits of the Prophet's gentle demeanor and compassion",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic guidance on mercy, ease, and leadership",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+      "author": "Abd al-Malik ibn Hisham",
+      "referenceDetail": "Events of Ta'if, Uhud, and the reconciliation of Thaqif",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Historical account of the Prophet's universal mercy",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Synthesis of prophetic mercy across the Makkan and Madinan periods",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

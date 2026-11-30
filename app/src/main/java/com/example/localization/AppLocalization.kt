@@ -5,7 +5,10 @@ import com.example.data.model.AppLanguage
 object AppLocalization {
 
     fun get(key: String, language: AppLanguage): String {
-        val map = strings[key] ?: HuqooqLocalization.strings[key] ?: ShifaLocalization.strings[key]
+        val map = strings[key]
+            ?: HuqooqLocalization.strings[key]
+            ?: ShifaLocalization.strings[key]
+            ?: SinsLocalization.strings[key]
         return map?.get(language) ?: map?.get(AppLanguage.ENGLISH) ?: key
     }
 
@@ -4740,6 +4743,12 @@ object AppLocalization {
             AppLanguage.URDU to "مسجد تلاش کریں",
             AppLanguage.ARABIC to "الباحث عن المساجد",
             AppLanguage.HINDI to "मस्जिद खोजक"
+        ),
+        "mosque_and_qibla_finder" to mapOf(
+            AppLanguage.ENGLISH to "Mosque and Qibla Finder",
+            AppLanguage.URDU to "مسجد اور قبلہ تلاش کریں",
+            AppLanguage.ARABIC to "الباحث عن المساجد والقبلة",
+            AppLanguage.HINDI to "मस्जिद और क़िबला खोजक"
         ),
         "grant_location" to mapOf(
             AppLanguage.ENGLISH to "Allow Location",

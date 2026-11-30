@@ -1,0 +1,614 @@
+{
+  "articleId": "seerah_19_letters_to_rulers",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter on the Prophet's ﷺ Diplomatic Letters and Envoys to World Rulers (late 6 AH – 7 AH / 628 CE) is anchored in Surah Ali 'Imran (3:64), Surah Saba (34:28), and Tier-1 narrations in Sahih al-Bukhari (Hadiths 7, 64, 1245, 2941, 4424, 5872) and Sahih Muslim (Hadiths 951, 1773–1774, 2092). Diplomatic letters, envoy itineraries, and ruler responses are verified through Sirat Ibn Hisham, Ibn Sa'd's at-Tabaqat, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+    "ur": "عالمی حکمرانوں کے نام نبوی دعوتی خطوط اور سفرا (۶–۷ ہجری / ۶۲۸ء) پر یہ تحقیقی باب سورۃ آلِ عمران (۳: ۶۴)، سورۃ سبا (۳۴: ۲۸) اور صحیح بخاری (۷، ۶۴، ۱۲۴۵، ۲۹۴۱، ۴۴۲۴، ۵۸۷۲) و صحیح مسلم (۹۵۱، ۱۷۷۳–۱۷۷۴، ۲۰۹۲) کی مستند روایات پر مبنی ہے۔ خطوط کے متون اور سفارتی تفصیلات کے لیے سیرت ابن ہشام، طبقاتِ ابن سعد، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول رسائل النبي ﷺ وسفرائه إلى ملوك العالم وأمراء العرب (أواخر ٦ هـ - ٧ هـ / ٦٢٨م) إلى سورة آل عمران (٣: ٦٤) وسبأ (٣٤: ٢٨) والروايات الصحيحة في صحيح البخاري (٧، ٦٤، ١٢٤٥، ٢٩٤١، ٤٤٢٤، ٥٨٧٢) وصحيح مسلم (٩٥١، ١٧٧٣-١٧٧٤، ٢٠٩٢)، مع التوثيق التاريخي من سيرة ابن هشام وطبقات ابن سعد والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "विश्व के शासकों को भेजे गए नबवी पत्र और राजदूत (6–7 हिजरी / 628 ई.) पर यह शोध-आधारित अध्याय सूरह आल-इमरान (3:64), सूरह सबा (34:28) तथा सहीह अल-बुखारी (7, 64, 1245, 2941, 4424, 5872) और सहीह मुस्लिम (951, 1773–1774, 2092) की प्रामाणिक हदीसों पर आधारित है। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से सत्यापित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Launching the Universal Global Mission",
+        "ur": "تاریخی پس منظر: اسلام کے عالمگیر پیغام کا بین الاقوامی مرحلہ",
+        "ar": "الخلفية التاريخية: انطلاق المرحلة العالمية للدعوة الإسلامية",
+        "hi": "ऐतिहासिक पृष्ठभूमि: इस्लाम के सार्वभौमिक वैश्विक संदेश का आरंभ"
+      },
+      "paragraphs": {
+        "en": [
+          "From its very inception, the message of Prophet Muhammad ﷺ was never confined to Quraysh or the Arabian Peninsula; the Quran proclaimed him a messenger 'to all mankind' (Surah Saba 34:28) and 'a mercy to all the worlds' (Surah al-Anbiya 21:107). Yet for nineteen years, relentless persecution in Makkah and existential wars against Madinah had occupied the community's immediate survival.",
+          "The ten-year truce of al-Hudaybiyyah (Dhul-Qa'dah 6 AH) finally unlocked the door to global diplomacy. At that exact historical moment (628 CE), the two superpowers surrounding Arabia—the Byzantine Empire under Emperor Heraclius and the Sasanian Persian Empire under Chosroes II (Khosrow Parviz)—had just emerged exhausted from a devastating twenty-six-year imperial war, in which Heraclius had dramatically turned the tide and reclaimed Jerusalem (fulfilling the Quranic prophecy of Surah ar-Rum 30:2–4). Into this pivotal world stage, the Prophet ﷺ dispatched dignified diplomatic letters inviting the world's sovereigns to pure monotheism and peace."
+        ],
+        "ur": [
+          "ابتدائے بعثت ہی سے نبی اکرم ﷺ کی رسالت محض قریش یا جزیرۃ العرب تک محدود نہ تھی؛ قرآن نے آپ ﷺ کو 'تمام انسانوں کے لیے رسول' (سورۃ سبا ۳۴: ۲۸) اور 'تمام جہانوں کے لیے رحمت' (سورۃ الانبیاء ۲۱: ۱۰۷) قرار دیا۔ تاہم انیس سال تک مکی مظالم اور مدنی دفاعی جنگوں نے اولین توجہ بقائے امت پر مرکوز رکھی۔",
+          "ذوالقعدہ ۶ ہجری میں صلح حدیبیہ کے دس سالہ امن نے عالمی سفارت کاری کا دروازہ کھول دیا۔ عین اسی تاریخی موڑ (۶۲۸ء) پر عرب کی دونوں پڑوسی سپر پاورز—ہرقل کی بازنطینی سلطنت اور خسرو پرویز کی ساسانی فارسی سلطنت—چھبیس سالہ تباہ کن جنگ سے نڈھال ہو کر نکلی تھیں جس میں ہرقل نے بیت المقدس واپس حاصل کر لیا تھا (جو سورۃ الروم ۳۰: ۲–۴ کی پیش گوئی کی تکمیل تھی)۔ اسی عالمی منظرنامے میں نبی اکرم ﷺ نے دنیا کے بادشاہوں کو توحید اور امن کی پر وقار تحریری دعوت روانہ فرمائی۔"
+        ],
+        "ar": [
+          "منذ لحظة البعثة الأولى كانت رسالة محمد ﷺ عالمية {وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِّلنَّاسِ} (سبأ ٣٤: ٢٨)، غير أن سنوات الاضطهاد في مكة والدفاع عن المدينة شغلت المرحلة الأولى. ومع إبرام صلح الحديبية (٦ هـ) وتأمين الجبهة الداخلية، بادر النبي ﷺ سنة ٦٢٨م—عقب انتهاء الحرب الطاحنة بين الروم وفارس واستعادة هرقل للقدس تصديقاً لسورة الروم (٣٠: ٢-٤)—إلى توجيه رسائل دبلوماسية رسمية إلى ملوك العالم يدعوهم إلى التوحيد والسلام."
+        ],
+        "hi": [
+          "आरंभ से ही पैग़ंबर मुहम्मद ﷺ का संदेश केवल अरब तक सीमित न होकर संपूर्ण मानवता के लिए था (सूरह सबा 34:28)। हुदैबिया की संधि (6 हिजरी) से शांति मिलते ही 628 ई. में—जब बाइज़ेंटाइन सम्राट हेराक्लियस और फ़ारसी सम्राट खुसरो परवेज़ के बीच लंबा युद्ध समाप्त हुआ था—नबी ﷺ ने विश्व के सम्राटों को एकेश्वरवाद और शांति का गरिमामय कूटनीतिक आमंत्रण भेजा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Saba & Surah ar-Rum",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Saba (34:28) & Surah ar-Rum (30:2–4)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/34/28"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Diplomatic Preparation: The Silver Signet Seal and Selection of Envoys",
+        "ur": "سفارتی تیاری: چاندی کی مہرِ نبوت اور باصلاحیت سفرا کا انتخاب",
+        "ar": "الإعداد الدبلوماسي: نقش خاتم النبوة واختيار السفراء الأكفاء",
+        "hi": "कूटनीतिक तैयारी: चाँदी की मुहर और योग्य राजदूतों का चयन"
+      },
+      "paragraphs": {
+        "en": [
+          "Before dispatching his letters, the Prophet ﷺ demonstrated meticulous mastery of international diplomatic protocol. When Companions informed him that foreign emperors and kings considered any unsealed letter invalid and refused to read it, he immediately commissioned a silver signet ring engraved across three lines from bottom to top—'Muhammad' on the bottom line, 'Rasul' (Messenger) on the middle line, and 'Allah' at the top—so that Allah's exalted Name always stood highest (Sahih al-Bukhari 5872, 5878; Sahih Muslim 2092).",
+          "Equally deliberate was his selection of ambassadors. He chose six to eight articulate, dignified, physically resilient Companions possessing cultural familiarity, poise, and linguistic or regional knowledge of their target courts—such as Dihyah al-Kalbi (renowned for noble bearing) for Byzantium, Hatib ibn Abi Balta'ah (a poised scholar of Christian scripture) for Alexandria, Abdullah ibn Hudhafah for Persia, and Amr ibn al-As (a veteran international trader) for Oman."
+        ],
+        "ur": [
+          "خطوط روانہ کرنے سے قبل نبی اکرم ﷺ نے بین الاقوامی سفارتی آداب کی غیر معمولی رعایت فرمائی۔ جب صحابہؓ نے عرض کیا کہ عجمی بادشاہ بغیر مہر کے خطوط کو مستند نہیں سمجھتے اور نہیں پڑھتے، تو آپ ﷺ نے فوراً چاندی کی انگوٹھی بنوائی جس کے نگینے پر نیچے سے اوپر تین سطروں میں 'محمد'، 'رسول'، 'اللہ' کندہ تھا تاکہ اللہ کا نام مبارک سب سے اوپر رہے (صحیح بخاری ۵۸۷۲، ۵۸۷۸؛ صحیح مسلم ۲۰۹۲)۔",
+          "اسی طرح آپ ﷺ نے سفرا کے انتخاب میں غیر معمولی بصیرت سے کام لیا: خوش رو، فصیح اللسان، باوقار اور علاقائی و ثقافتی سمجھ بوجھ رکھنے والے صحابہؓ منتخب فرمائے—مثلاً روم کے لیے حضرت دحیہ کلبیؓ، مصر کے لیے حضرت حاطب بن ابی بلتعہؓ، فارس کے لیے حضرت عبداللہ بن حذافہؓ اور عمان کے لیے تجربہ کار تاجر حضرت عمرو بن العاصؓ۔"
+        ],
+        "ar": [
+          "قبل إرسال الرسائل راعى النبي ﷺ الأعراف الدبلوماسية الدولية بدقة؛ فلما قيل له إن الملوك لا يقرؤون كتاباً إلا مختوماً، اتخذ خاتماً من فضة نُقش عليه في ثلاثة أسطر من أسفل إلى أعلى: 'محمد'، 'رسول'، 'الله' (صحيح البخاري ٥٨٧٢ ومسلم ٢٠٩٢). كما انتقى سفراءه بعناية فائقة من ذوي الفصاحة والهيبة والمعرفة بالبلاد واللغات."
+        ],
+        "hi": [
+          "पत्र भेजने से पूर्व नबी ﷺ ने अंतर्राष्ट्रीय राजनयिक शिष्टाचार का पूरा ध्यान रखा। जब पता चला कि विदेशी सम्राट बिना मुहर के पत्र नहीं पढ़ते, तो उन्होंने चाँदी की अंगूठी बनवाई जिस पर नीचे से ऊपर तीन पंक्तियों में 'मुहम्मद — रसूल — अल्लाह' अंकित था ताकि ईश्वर का नाम सबसे ऊपर रहे (सहीह अल-बुखारी 5872; सहीह मुस्लिम 2092)। साथ ही उन्होंने प्रत्येक दरबार के लिए सुसंस्कृत, वाक्पटु और उस क्षेत्र के जानकार राजदूत चुने।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Dress (Hadiths 5872, 5878): Engraving of the Prophet's ﷺ silver signet seal for royal letters",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5872"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2092 (Silver signet ring) & Hadith 1774 (Letters to Chosroes, Caesar, and Negus)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2092"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Chronological Survey of the Royal Letters and Sovereign Responses",
+        "ur": "شاہی خطوط اور حکمرانوں کے ردِ عمل کا مفصل جائزہ",
+        "ar": "استعراض مفصل للرسائل النبوية ومواقف الملوك والأمراء",
+        "hi": "शाही पत्रों और सम्राटों की प्रतिक्रियाओं का विस्तृत विवरण"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Letter to Heraclius, Emperor of Byzantium (Sahih al-Bukhari 7; Sahih Muslim 1773): Delivered by Dihyah al-Kalbi (RA) through the governor of Busra while Heraclius was in Jerusalem (Iliya') giving thanks for his victory over Persia. Remarkably, Sahih al-Bukhari preserves the exact verbatim text of the letter: opening 'In the Name of Allah, the Most Gracious, the Most Merciful. From Muhammad, servant of Allah and His Messenger, to Heraclius, Chief of the Romans: Peace be upon whoever follows right guidance! Submit [to Allah] and you will be safe; Allah will grant you a double reward...' and concluding with Surah Ali 'Imran (3:64) calling to the common monotheistic foundation. Heraclius summoned Abu Sufyan—then in Gaza on a Makkan trade caravan during the Hudaybiyyah truce—and subjected him to ten razor-sharp cross-examination questions about the Prophet's ﷺ lineage, truthfulness, followers, and teachings. Concluding from Abu Sufyan's reluctant testimony that Muhammad ﷺ possessed every mark of a true Prophet, Heraclius privately remarked: 'If what you say is true, he will soon possess the very ground beneath my feet; if I could reach him, I would wash his feet!' Yet when he tested his Byzantine nobles behind closed palace doors at Hims, their violent outcry frightened him into prioritizing his imperial crown over open conversion.",
+          "2. Letter to Chosroes II (Khosrow Parviz), Emperor of Persia (Sahih al-Bukhari 64, 4424): Carried by Abdullah ibn Hudhafah as-Sahmi (RA). Enraged that the Prophet's ﷺ name preceded his own, Chosroes ripped the sacred dispatch into shreds and ordered his Yemeni governor Badhan to arrest the Prophet ﷺ. Hearing of the insult, the Prophet ﷺ prayed calmly: 'O Allah, tear his kingdom into shreds!' Soon after, when Badhan's two envoys arrived in Madinah, the Prophet ﷺ informed them via revelation that Chosroes had been assassinated the very night before by his own son Shirawayh (Kavadh II). Upon verifying the exact date from Persia, Badhan and the Persian community in Yemen embraced Islam peacefully.",
+          "3. Letter to an-Najashi (Ashamah, King of Abyssinia): Delivered by Amr ibn Umayyah ad-Damri (RA). Receiving the sealed parchment with deep humility, the righteous king placed it to his eyes, stepped down from his royal throne onto the floor, and testified to Islam. When he passed away in 9 AH, the Prophet ﷺ announced his death in Madinah on the very same day and led the funeral prayer in absentia (Salat al-Gha'ib) for him (Sahih al-Bukhari 1245; Sahih Muslim 951).",
+          "4. Letter to al-Muqawqis, Ruler of Egypt (Alexandria): Delivered by Hatib ibn Abi Balta'ah (RA). Al-Muqawqis conducted a thoughtful theological dialogue with Hatib, placed the Prophet's ﷺ letter respectfully inside an ivory casket sealed for preservation, wrote a gracious reply acknowledging that he knew a final Prophet was awaited, and sent noble gifts including Mariyah al-Qibtiyyah (who became the mother of the Prophet's ﷺ beloved son Ibrahim), her sister Sirin, fine Egyptian linen, honey, and the white mule Duldul.",
+          "5. Letters to Regional Arabian Rulers: Al-Ala' ibn al-Hadrami (RA) carried a letter to al-Mundhir ibn Sawa, ruler of Bahrain, who embraced Islam alongside many citizens while Christian and Zoroastrian residents were guaranteed religious protection. Amr ibn al-As (RA) carried a letter to Jayfar and Abd al-Julanda of Oman, both of whom accepted Islam peacefully. Salit ibn Amr (RA) wrote to Hawdhah ibn Ali of Yamamah (who demanded political kingship as a condition, which the Prophet ﷺ firmly refused), and Shuja' ibn Wahb (RA) delivered a letter to al-Harith ibn Abi Shamir al-Ghassani near Damascus."
+        ],
+        "ur": [
+          "۱۔ قیصرِ روم ہرقل کے نام خط (صحیح بخاری ۷؛ صحیح مسلم ۱۷۷۳): حضرت دحیہ کلبیؓ نے یہ خط حاکمِ بصریٰ کے توسط سے ہرقل تک پہنچایا جب وہ فارس پر فتح کے شکرانے میں بیت المقدس (ایلیا) میں تھا۔ صحیح بخاری میں اس خط کا ہو بہو متن محفوظ ہے: 'اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے۔ اللہ کے بندے اور رسول محمد کی طرف سے روم کے عظیم حکمران ہرقل کے نام! سلام ہو اس پر جو ہدایت کی پیروی کرے! اسلام قبول کرو محفوظ رہو گے، اللہ تمہیں دوگنا اجر دے گا...' اور اختتام سورۃ آلِ عمران (۳: ۶۴) کی دعوتِ کلمۂ سواء پر تھا۔ ہرقل نے غزہ میں موجود ابو سفیان کو دربار میں طلب کر کے نبی اکرم ﷺ کے نسب، صداقت، متبعین اور تعلیمات پر دس نہایت دقیق سوالات کیے اور ابو سفیان کی شہادت پر نتیجہ اخذ کیا: 'اگر تم سچ کہتے ہو تو عنقریب وہ میرے قدموں تلے کی سرزمین کے مالک ہوں گے، اگر میں ان تک پہنچ پاتا تو ان کے پاؤں دھوتا!' تاہم حمص میں درباری امرا کے شدید ردِ عمل سے گھبرا کر وہ اقتدار کی خاطر کھلے عام ایمان نہ لا سکا۔",
+          "۲۔ کسریٰ (خسرو پرویز، شہنشاہِ فارس) کے نام خط (صحیح بخاری ۶۴، ۴۴۲۴): حضرت عبداللہ بن حذافہ سہمیؓ لے کر گئے۔ کسریٰ نے تکبر سے خط پھاڑ دیا اور یمن کے گورنر باذان کو گرفتاری کا حکم بھیجا۔ یہ خبر سن کر نبی اکرم ﷺ نے دعا فرمائی: 'اے اللہ! اس کی سلطنت کو ٹکڑے ٹکڑے کر دے!' جلد ہی باذان کے قاصد مدینہ پہنچے تو آپ ﷺ نے وحی کے ذریعے خبر دی کہ کل رات کسریٰ کو اس کے اپنے بیٹے شیرویہ نے قتل کر دیا ہے۔ تاریخ کی تصدیق ہونے پر گورنر باذان اور اہلِ یمن بخوشی مسلمان ہو گئے۔",
+          "۳۔ نجاشی (شاہِ حبشہ) کے نام خط: حضرت عمرو بن امیہ ضمریؓ لے کر گئے۔ نجاشی نے انتہائی تعظیم سے خط آنکھوں سے لگایا، تخت سے نیچے اترے اور اسلام قبول کیا۔ ۹ ہجری میں ان کی وفات پر نبی اکرم ﷺ نے اسی دن مدینہ میں ان کی غائبانہ نمازِ جنازہ ادا فرمائی (صحیح بخاری ۱۲۴۵؛ صحیح مسلم ۹۵۱)۔",
+          "۴۔ مقوقس (حاکمِ مصر/اسکندریہ) کے نام خط: حضرت حاطب بن ابی بلتعہؓ لے کر گئے۔ مقوقس نے نہایت شائستگی سے گفتگو کی، خط مبارک کو ہاتھی دانت کی ڈبیا میں محفوظ کیا، باوقار جواب لکھا اور تحائف روانہ کیے جن میں حضرت ماریہ قبطیہؓ (جو آپ ﷺ کے صاحبزادے ابراہیم کی والدہ بنیں)، ان کی بہن سیرین، مصری ملبوسات اور سفید خچر دلدل شامل تھے۔",
+          "۵۔ عرب علاقائی حکمرانوں کے نام خطوط: بحرین کے حکمران منذر بن ساویٰ (سفیر: حضرت علاء بن الحضرمیؓ) اور عمان کے حکمران جیفر و عبد الجلندیٰ (سفیر: حضرت عمرو بن العاصؓ) نے بخوشی اسلام قبول کیا؛ یمامہ کے ہوذہ بن علی نے اقتدار کی شرط رکھی جسے آپ ﷺ نے مسترد فرما دیا؛ اور حارث غسانی کے پاس حضرت شجاع بن وہبؓ سفیر بن کر گئے۔"
+        ],
+        "ar": [
+          "١. الرسالة إلى هرقل عظيم الروم (صحيح البخاري ٧ ومسلم ١٧٧٣): حملها دحية الكلبي رضي الله عنه إلى بصرى ومنها إلى هرقل في إيلياء (القدس). وحفظ البخاري نصها الحرفي المختوم بسورة آل عمران (٣: ٦٤). واستدعى هرقل أبا سفيان وطرح عليه عشرة أسئلة دقيقة استخلص منها صدق نبوة محمد ﷺ وقال: 'لئن كان ما تقول حقاً فسيملك موضع قدميّ هاتين، ولو أني أعلم أني أخلص إليه لتجشمت لقاءه ولو كنت عنده لغسلت عن قدمه'، غير أن خوفه على ملكه أمام بطارقة الروم حال دون إعلانه الإسلام.",
+          "٢. الرسالة إلى كسرى أبرويز ملك فارس (البخاري ٦٤، ٤٤٢٤): حملها عبد الله بن حذافة، فمزقها كسرى كبرياءً، فدعا النبي ﷺ: 'اللهم مزق ملكه'، فقتله ابنه شيرويه سريعاً وأسلم باذان عامل اليمن.",
+          "٣. الرسالة إلى النجاشي ملك الحبشة: حملها عمرو بن أمية الضمري، فعظّم الكتاب وأسلم، وصلى عليه النبي ﷺ صلاة الغائب يوم وفاته (البخاري ١٢٤٥ ومسلم ٩٥١).",
+          "٤. الرسالة إلى المقوقس عظيم القبط في مصر: حملها حاطب بن أبي بلتعة، فأكرم الرسالة وحفظها في حق من عاج وأهدى مارية القبطية وسيرين وبغلته دلدل. كما أُرسلت رسائل إلى المنذر بن ساوى بالبحرين وجيفر وعبد الجلندى بعمان فأسلما طوعاً، وإلى هوذة باليمامة والحارث الغساني."
+        ],
+        "hi": [
+          "1. बाइज़ेंटाइन सम्राट हेराक्लियस को पत्र (सहीह अल-बुखारी 7; सहीह मुस्लिम 1773): दह्या अल-कल्बी (रज़ि.) यह पत्र लेकर गए। सहीह अल-बुखारी में इसका मूल पाठ सुरक्षित है, जिसके अंत में सूरह आल-इमरान (3:64) की आमंत्रण आयत थी। हेराक्लियस ने यरूशलम में अबू सुफ़यान से दस तीखे प्रश्न पूछे और निष्कर्ष निकाला कि मुहम्मद ﷺ में सच्चे पैग़ंबर के सभी लक्षण हैं, पर सिंहासन खोने के भय से उसने खुलेआम इस्लाम स्वीकार नहीं किया।",
+          "2. फ़ारसी सम्राट खुसरो परवेज़ को पत्र (सहीह अल-बुखारी 64, 4424): अब्दुल्लाह इब्न हुज़ाफ़ा (रज़ि.) पत्र लेकर गए। खुसरो ने अहंकार में पत्र फाड़ दिया, जिस पर नबी ﷺ ने कहा, 'अल्लाह उसके साम्राज्य के टुकड़े कर दे!' शीघ्र ही उसके अपने पुत्र ने उसकी हत्या कर दी और यमन के फ़ारसी राज्यपाल बाज़ान ने शांतिपूर्वक इस्लाम स्वीकार किया।",
+          "3. अबीसीनिया के राजा नजाशी को पत्र: अम्र इब्न उमय्या (रज़ि.) ले गए; राजा ने पत्र को आँखों से लगाया और इस्लाम क़बूल किया; उनके निधन पर नबी ﷺ ने मदीना में उनकी ग़ायबाना जनाज़ा नमाज़ पढ़ी (सहीह अल-बुखारी 1245; सहीह मुस्लिम 951)।",
+          "4. मिस्र के शासक मुक़ौक़िस को पत्र: हातिब (रज़ि.) ले गए; उन्होंने अत्यंत सम्मान दिखाया, पत्र को हाथीदाँत की डिबिया में सुरक्षित रखा और सम्मानजनक उपहार भेजे जिनमें मारिया अल-क़िब्तिया (रज़ि.) शामिल थीं। साथ ही बहरीन के मुंज़िर इब्न सावा और ओमान के शासकों ने शांतिपूर्वक इस्लाम स्वीकार किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Revelation (Hadith 7): Verbatim letter to Heraclius & complete dialogue with Abu Sufyan",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:7"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4424 (Chosroes tearing the letter) & Hadith 1245 (Funeral prayer for the Negus)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4424"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "The Envoys and World Rulers",
+        "ur": "نبوی سفرا اور عالمی حکمران",
+        "ar": "السفراء النبويون والملوك المخاطَبون",
+        "hi": "नबवी राजदूत और विश्व के सम्राट"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ emerged on the global stage as a confident yet courteous head of state—addressing emperors without flattery or hostility, appealing purely to reason, common monotheistic scripture, and human welfare. His diplomatic corps—Dihyah ibn Khalifah al-Kalbi, Abdullah ibn Hudhafah as-Sahmi, Amr ibn Umayyah ad-Damri, Hatib ibn Abi Balta'ah, al-Ala' ibn al-Hadrami, Amr ibn al-As, Salit ibn Amr, and Shuja' ibn Wahb (RA)—proved fearless, eloquent, and culturally adept in foreign imperial courts.",
+          "Among recipients, the contrast in character was striking: the humble righteousness of Negus Ashamah and al-Mundhir ibn Sawa, the courteous intellect of al-Muqawqis and Heraclius (who perceived truth yet feared political loss), and the fatal hubris of Chosroes II."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ عالمی منظرنامے پر ایک باوقار، پراعتماد اور شائستہ سربراہِ ریاست کے طور پر ابھرے—جنہوں نے شہنشاہوں کو نہ خوشامد سے مخاطب کیا نہ سختی سے، بلکہ عقل، مشترک آسمانی توحید اور انسانی بھلائی کی دعوت دی۔ آپ ﷺ کے سفرا (دحیہ کلبی، عبداللہ بن حذافہ، عمرو بن امیہ، حاطب، علاء بن الحضرمی، عمرو بن العاص، سلیط بن عمرو اور شجاع بن وہبؓ) نے غیر ملکی درباروں میں بے مثال جرات اور سفارتی وقار دکھایا۔",
+          "حکمرانوں کے ردِ عمل انسانی نفسیات کا آئینہ تھے: نجاشی اور منذر بن ساویٰ کی عاجزانہ حق پسندی، مقوقس اور ہرقل کی شائستگی و علمی اعتراف (اگرچہ ہرقل اقتدار کے خوف سے رکا رہا)، اور خسرو پرویز کا ہلاک کر دینے والا تکبر۔"
+        ],
+        "ar": [
+          "برز النبي ﷺ على الساحة الدولية قائداً واثقاً مهذباً يخاطب الأباطرة بالعدل والاحترام والحجة المشتركة، وبرع سفراؤه الثمانية في تمثيل الإسلام بأرقى صورة. كما كشفت ردود الملوك تباين النفوس بين تواضع النجاشي والمنذر بن ساوى، وأدب المقوقس، وبصيرة هرقل المقيدة بالملك، وكبرياء كسرى المهلك."
+        ],
+        "hi": [
+          "नबी ﷺ विश्व मंच पर आत्मविश्वासपूर्ण और शालीन राष्ट्रप्रमुख के रूप में उभरे—जिन्होंने बिना चापलूसी या कटुता के विवेक और साझा एकेश्वरवाद का आह्वान किया। उनके राजदूतों ने विदेशी दरबारों में निर्भीकता और शिष्टता का परिचय दिया, जबकि शासकों की प्रतिक्रियाओं में नजाशी की विनम्रता, मुक़ौक़िस की शालीनता, हेराक्लियस की दुविधा और खुसरो का विनाशकारी अहंकार स्पष्ट दिखाई दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Dedicated section listing the Prophet's ﷺ ambassadors and their target courts",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Geographic Scope: From Madinah to Jerusalem, Ctesiphon, Alexandria, Aksum, and Oman",
+        "ur": "جغرافیائی وسعت: مدینہ سے بیت المقدس، مدائن، اسکندریہ، اکسوم اور عمان تک",
+        "ar": "النطاق الجغرافي: من المدينة إلى القدس والمدائن والإسكندرية وأكسوم وعمان",
+        "hi": "भौगोलिक विस्तार: मदीना से यरूशलम, तिसिफ़ोन, अलेक्ज़ेंड्रिया, अक्सुम और ओमान तक"
+      },
+      "paragraphs": {
+        "en": [
+          "Mapping the routes of the Prophet's ﷺ envoys in 6–7 AH reveals a breathtaking civilizational horizon radiating outward from Madinah across three continents: northwest to Busra (Syria) and Iliya' (Jerusalem) in the Byzantine Levant; northeast to Ctesiphon (al-Mada'in) on the Tigris River in imperial Persia; west across Sinai to Alexandria in Byzantine Egypt; southwest across the Red Sea to the Aksumite capital in Abyssinia (Ethiopia); and east/southeast to Bahrain (Hajar), Yamamah (Najd), and Oman on the Indian Ocean coast."
+        ],
+        "ur": [
+          "۶–۷ ہجری میں نبوی سفرا کے راستوں کا نقشہ مدینہ منورہ سے تین براعظموں تک پھیلتے ہوئے عالمگیر افق کو ظاہر کرتا ہے: شمال مغرب میں بصریٰ اور بیت المقدس (شام)؛ شمال مشرق میں دریائے دجلہ پر ساسانی دارالحکومت مدائن (عراق/ایران)؛ مغرب میں اسکندریہ (مصر)؛ جنوب مغرب میں بحیرۂ احمر کے پار حبشہ (اکسوم)؛ اور مشرق و جنوب مشرق میں بحرین، یمامہ اور عمان تک۔"
+        ],
+        "ar": [
+          "يرسم انتشار السفراء النبويين سنة ٦-٧ هـ خريطة عالمية مذهلة تنطلق من المدينة عبر ثلاث قارات: إلى بصرى والقدس بالشام، والمدائن على دجلة في فارس، والإسكندرية في مصر، وأكسوم في الحبشة، وهجر واليمامة وعمان على ساحل المحيط."
+        ],
+        "hi": [
+          "6–7 हिजरी के इन राजदूतों के मार्ग मदीना से तीन महाद्वीपों तक फैले व्यापक क्षितिज को दर्शाते हैं: उत्तर-पश्चिम में बुसरा और यरूशलम, उत्तर-पूर्व में फ़ारस की राजधानी तिसिफ़ोन (मदाइन), पश्चिम में मिस्र का अलेक्ज़ेंड्रिया, दक्षिण-पश्चिम में इथियोपिया (अक्सुम), और पूर्व-दक्षिण में बहरीन, यमामा व ओमान।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapter on Letters to Kings and Rulers: Geographic overview of all eight diplomatic missions",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: The Common Word of Dialogue (Surah Ali 'Imran 3:64)",
+        "ur": "قرآنی شواہد: بین المذاہب مکالمے کا کلمۂ سواء (سورۃ آلِ عمران ۳: ۶۴)",
+        "ar": "الأدلة القرآنية: كلمة سواء في الحوار الحضاري (آل عمران ٣: ٦٤)",
+        "hi": "क़ुरआनी प्रमाण: संवाद का साझा आधार (सूरह आल-इमरान 3:64)"
+      },
+      "paragraphs": {
+        "en": [
+          "It is deeply significant that the Quranic verse the Prophet ﷺ personally chose to close his diplomatic letters to Christian rulers (Heraclius and al-Muqawqis) was Surah Ali 'Imran (3:64)—the universal charter of respectful interfaith dialogue: inviting the People of the Book to a 'common word' (Kalimatin Sawa') based on worshiping the One God alone without associating partners with Him and refusing to take human rulers as lords besides Allah. Paired with Surah an-Nahl (16:125)—calling with wisdom and gracious preaching—it establishes dignity and rational persuasion as the soul of Islamic diplomacy."
+        ],
+        "ur": [
+          "یہ نہایت معنی خیز حقیقت ہے کہ نبی اکرم ﷺ نے عیسائی حکمرانوں (ہرقل اور مقوقس) کے نام اپنے خطوط کے اختتام کے لیے سورۃ آلِ عمران (۳: ۶۴) کا انتخاب فرمایا—جو باوقار بین المذاہب مکالمے کا آفاقی منشور ہے: اہلِ کتاب کو ایک ایسے 'کلمۂ سواء' (مشترک بات) کی طرف بلانا جو ایک اللہ کی عبادت اور انسانوں کی غلامی سے آزادی پر مبنی ہے۔"
+        ],
+        "ar": [
+          "من أبلغ الدلالات الحضارية أن النبي ﷺ اختار لختام رسائله إلى هرقل والمقوقس آية الحوار الجامع في سورة آل عمران (٣: ٦٤) الداعية إلى 'كلمة سواء' تقوم على توحيد الله وتحرير الإنسان من عبودية البشر، تجسيداً لمنهج الدعوة بالحكمة والموعظة الحسنة."
+        ],
+        "hi": [
+          "यह अत्यंत अर्थपूर्ण है कि नबी ﷺ ने ईसाई शासकों को भेजे अपने पत्रों के समापन के लिए सूरह आल-इमरान (3:64) को चुना—जो सम्मानजनक अंतर-धार्मिक संवाद का सार्वभौमिक सिद्धांत है, जिसमें एक ईश्वर की उपासना के साझा आधार ('कलिमतिन सवा') का आह्वान किया गया है।"
+        ]
+      },
+      "arabicQuote": "قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَىٰ كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا اللَّهَ وَلَا نُشْرِكَ بِهِ شَيْئًا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِّن دُونِ اللَّهِ",
+      "quoteTranslation": {
+        "en": "Say, O People of the Scripture, come to a word that is equitable between us and you—that we will not worship except Allah and not associate anything with Him and not take one another as lords instead of Allah. (Surah Ali 'Imran 3:64)",
+        "ur": "کہہ دیجیے: اے اہلِ کتاب! ایک ایسی بات کی طرف آ جاؤ جو ہمارے اور تمہارے درمیان یکساں ہے، کہ ہم اللہ کے سوا کسی کی عبادت نہ کریں، اس کے ساتھ کسی کو شریک نہ ٹھہرائیں، اور ہم میں سے کوئی اللہ کو چھوڑ کر ایک دوسرے کو رب نہ بنائے۔ (سورۃ آلِ عمران ۳: ۶۴)",
+        "ar": "آية الحوار والدعوة إلى كلمة سواء التي ختم بها النبي ﷺ كتابه إلى هرقل والمقوقس. (آل عمران ٣: ٦٤)",
+        "hi": "कहो, 'ऐ किताब वालो! एक ऐसी बात की ओर आओ जो हमारे और तुम्हारे बीच समान है—कि हम अल्लाह के सिवा किसी की उपासना न करें, उसके साथ किसी को साझी न बनाएँ और हममें से कोई अल्लाह को छोड़कर एक-दूसरे को पालनहार न बनाए।' (सूरह आल-इमरान 3:64)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Ali 'Imran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Ali 'Imran (3:64): Quoted verbatim in the Prophet's ﷺ letter to Heraclius",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/64"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence: Heraclius's Ten Questions to Abu Sufyan",
+        "ur": "مستند احادیث: ہرقل کے ابو سفیان سے دس تاریخی سوالات",
+        "ar": "الأدلة الحديثية الصحيحة: حوار هرقل وأبي سفيان في صحيح البخاري",
+        "hi": "प्रामाणिक हदीसें: हेराक्लियस के अबू सुफ़यान से दस ऐतिहासिक प्रश्न"
+      },
+      "paragraphs": {
+        "en": [
+          "Hadith number 7 of Sahih al-Bukhari—placed right at the opening of the entire Sahih—records the extraordinary courtroom cross-examination of Abu Sufyan (then still an opponent of Islam) by Emperor Heraclius in Jerusalem. Heraclius asked ten empirical questions: about Muhammad's ﷺ noble lineage, whether any ancestor had been king, whether he had ever been accused of lying before claiming Prophethood, whether the poor or arrogant elite followed him, whether his followers were increasing or apostating, whether he ever betrayed a treaty, and what he commanded.",
+          "Abu Sufyan—fearful his own companions would expose him as a liar if he distorted the truth—was forced to testify to every single virtue: Muhammad ﷺ had never been known to lie, never broke a treaty, his followers grew steadily without apostasy, and he commanded worship of One God alone, prayer, truthfulness, chastity, and honoring family ties. Heraclius's deduction remains one of the most compelling independent testimonies to Prophethood in world literature."
+        ],
+        "ur": [
+          "صحیح بخاری کی بالکل ابتدائی حدیث (نمبر ۷) میں بیت المقدس کے دربار میں ہرقل اور ابو سفیان (جو اس وقت ابھی مسلمان نہیں ہوئے تھے) کے درمیان ہونے والی تاریخی جرح محفوظ ہے۔ ہرقل نے دس نہایت معروضی سوالات پوچھے: نسب، شاہی وراثت، دعوائے نبوت سے قبل سچائی، پیروکاروں کا طبقہ، تعداد میں اضافہ یا ارتداد، عہد شکنی اور بنیادی تعلیمات۔",
+          "ابو سفیان اپنے ساتھیوں کے سامنے جھوٹا کہلانے کے خوف سے سچ بولنے پر مجبور ہو گئے کہ محمد ﷺ نے کبھی جھوٹ نہیں بولا، کبھی عہد شکنی نہیں کی، ان کے پیروکار بڑھتے جا رہے ہیں اور وہ ایک اللہ کی عبادت، نماز، سچائی، پاکدامنی اور صلہ رحمی کا حکم دیتے ہیں۔ ہرقل کا یہ علمی استدلال تاریخِ عالم میں نبوت کی ایک زبردست غیر جانبدار شہادت ہے۔"
+        ],
+        "ar": [
+          "يستهل الإمام البخاري صحيحه (حديث رقم ٧) بمحاكمة تاريخية دقيقة أجراها هرقل لأبي سفيان (قبل إسلامه) في القدس عبر عشرة أسئلة موضوعية عن نسب النبي ﷺ وصدقه قبل النبوة وأتباعه ووفائه بالعهود وما يأمر به. فاضطر أبو سفيان للشهادة بصدقه التام ووفائه ودعوته للتوحيد والصلاة والصدق والعفاف والصلة، مما قاد هرقل إلى اليقين بصدق نبوته."
+        ],
+        "hi": [
+          "सहीह अल-बुखारी की प्रारंभिक हदीस (संख्या 7) में सम्राट हेराक्लियस द्वारा यरूशलम में अबू सुफ़यान से पूछे गए दस वस्तुपरक प्रश्न दर्ज हैं। साथियों के सामने झूठा कहलाने के डर से अबू सुफ़यान को हर सच्चाई स्वीकार करनी पड़ी: मुहम्मद ﷺ ने कभी झूठ नहीं बोला, कभी कोई संधि नहीं तोड़ी, उनके अनुयायी निरंतर बढ़ रहे हैं और वे एक ईश्वर की उपासना, सत्य, पवित्रता और रिश्तों को निभाने की शिक्षा देते हैं।"
+        ]
+      },
+      "arabicQuote": "فَقَدْ سَأَلْتُكَ هَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ، فَزَعَمْتَ أَنْ لَا، فَقَدْ أَعْرِفُ أَنَّهُ لَمْ يَكُنْ لِيَذَرَ الكَذِبَ عَلَى النَّاسِ وَيَكْذِبَ عَلَى اللَّهِ",
+      "quoteTranslation": {
+        "en": "I asked you whether you ever accused him of lying before he made this claim, and you stated no; so I know well that he would not refrain from lying to people only to lie against Allah! (Heraclius's deduction, Sahih al-Bukhari 7)",
+        "ur": "میں نے تم سے پوچھا کہ کیا دعوائے نبوت سے پہلے تم نے کبھی ان پر جھوٹ کا الزام لگایا، تم نے کہا نہیں؛ چنانچہ میں جان گیا کہ جو شخص لوگوں پر جھوٹ بولنا چھوڑ دے وہ اللہ پر جھوٹ کیسے بول سکتا ہے! (ہرقل کا استدلال، صحیح بخاری ۷)",
+        "ar": "من استدلال هرقل المنطقي على صدق نبوة محمد ﷺ في صحيح البخاري (٧).",
+        "hi": "मैंने तुमसे पूछा कि क्या इस दावे से पहले तुमने कभी उन पर झूठ का आरोप लगाया, और तुमने कहा नहीं; अतः मैं जानता हूँ कि जो मनुष्य लोगों से झूठ नहीं बोलता वह ईश्वर के नाम पर झूठ कैसे बोल सकता है! (सहीह अल-बुखारी 7)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Revelation (Hadith 7): Complete text of Heraclius's ten questions and logical deduction",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:7"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Prophetic Diplomatic Etiquette and International Relations",
+        "ur": "علما کی تشریحات: نبوی سفارتی آداب اور بین الاقوامی تعلقات",
+        "ar": "الشروح العلمية: آداب الدبلوماسية النبوية والعلاقات الدولية",
+        "hi": "विद्वानों की व्याख्या: नबवी राजनयिक शिष्टाचार और अंतर्राष्ट्रीय संबंध"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars such as Imam Ibn Hajar in Fath al-Bari and Imam Ibn al-Qayyim in Zad al-Ma'ad highlight extraordinary lessons in Prophetic diplomacy. First, the Prophet ﷺ addressed every non-Muslim ruler with respectful, truthful honorifics ('Azim ar-Rum' — Chief/Great One of the Romans; 'Azim al-Qibt' — Chief of the Copts) without compromising monotheism or using insults—showing that Islamic diplomacy combines firm truth with dignified courtesy.",
+          "Second, notice the remarkable conciseness, clarity, and absence of coercion in every letter: each message fit on a single sealed parchment, invited the ruler to peace and faith, appealed to shared scripture where applicable, and left each sovereign free to answer.",
+          "Third, jurists note that the Prophet ﷺ accepted lawful diplomatic gifts from non-Muslim heads of state (such as al-Muqawqis) and upheld absolute diplomatic immunity for foreign envoys—even when two hostile envoys of the false claimant Musaylimah spoke insolently in Madinah, the Prophet ﷺ declared: 'Were it not that envoys are never killed, I would have executed you' (Sunan Abi Dawud 2761), cementing ambassadorial immunity as a sacred principle of Islamic law."
+        ],
+        "ur": [
+          "حافظ ابن حجرؒ (فتح الباری) اور امام ابن القیمؒ (زاد المعاد) نے نبوی سفارت کاری کے اعلیٰ آداب کو نمایاں کیا ہے۔ اول، آپ ﷺ نے غیر مسلم حکمرانوں کو ان کے باوقار القاب ('عظیم الروم'، 'عظیم القبط') سے مخاطب فرمایا—بغیر خوشامد اور بغیر کسی بدکلامی کے، جو سکھاتا ہے کہ اسلامی سفارت کاری میں حق گوئی اور شائستگی ساتھ ساتھ چلتی ہیں۔",
+          "دوم، ہر خط میں کمال اختصار، وضاحت اور جبر کی نفی تھی؛ ہر حکمران کو امن، توحید اور مشترکہ آسمانی بنیاد پر غور کی آزادانہ دعوت دی گئی۔ سوم، فقہا اس بات کو نمایاں کرتے ہیں کہ آپ ﷺ نے غیر مسلم حکمرانوں (جیسے مقوقس) کے جائز سفارتی تحائف قبول فرمائے اور غیر ملکی سفیروں کے لیے مکمل سفارتی استثنا (Diplomatic Immunity) قائم فرمایا۔"
+        ],
+        "ar": [
+          "يبرز ابن حجر في فتح الباري وابن القيم في زاد المعاد أصول الدبلوماسية النبوية في هذه الرسائل: مخاطبة الملوك بألقابهم اللائقة ('عظيم الروم'، 'عظيم القبط') بأدب رفيع بلا تملق ولا إساءة؛ الإيجاز والوضوح والخلو من الإكراه؛ وقبول الهدايا الدبلوماسية المشروعة؛ وإرساء الحصانة الدبلوماسية المطلقة للسفراء ('لولا أن الرسل لا تُقتل')."
+        ],
+        "hi": [
+          "इमाम इब्न हजर और इमाम इब्न अल-क़य्यिम नबवी कूटनीति के उच्च आदर्शों को रेखांकित करते हैं: अन्य धर्मों के सम्राटों को सम्मानजनक उपाधियों ('रोम के महान प्रमुख') से संबोधित करना, संक्षिप्त व स्पष्ट संदेश बिना किसी दबाव के भेजना, सद्भावनापूर्ण राजनयिक उपहार स्वीकार करना और विदेशी राजदूतों को पूर्ण राजनयिक सुरक्षा प्रदान करना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Diplomatic etiquette, ambassadorial immunity, and royal correspondence analysis",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Primary Tier-1 evidence rests on Sahih al-Bukhari (Hadiths 7, 64, 1245, 2941, 4424, 5872, 5878) and Sahih Muslim (Hadiths 951, 1773–1774, 2092). Complete collections of the diplomatic dispatches and envoy biographies are preserved in Sirat Ibn Hisham, Ibn Sa'd's at-Tabaqat al-Kubra, at-Tabari's Tarikh, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum, and Dr. Muhammad Hamidullah's monumental documentary compilation *Majmu'at al-Watha'iq as-Siyasiyyah*."
+        ],
+        "ur": [
+          "درجہ اول کے مآخذ صحیح بخاری (۷، ۶۴، ۱۲۴۵، ۲۹۴۱، ۴۴۲۴، ۵۸۷۲) اور صحیح مسلم (۹۵۱، ۱۷۷۳–۱۷۷۴، ۲۰۹۲) ہیں۔ دیگر خطوط کے متون اور سفارتی تفصیلات سیرت ابن ہشام، طبقاتِ ابن سعد، تاریخِ طبری، البدایہ والنہایہ، زاد المعاد، الرحیق المختوم اور ڈاکٹر محمد حمیداللہ کی 'مجموعۃ الوثائق السیاسیہ' میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تُستمد أدلة الطبقة الأولى من صحيح البخاري (٧، ٦٤، ١٢٤٥، ٤٤٢٤، ٥٨٧٢) وصحيح مسلم (٩٥١، ١٧٧٣-١٧٧٤، ٢٠٩٢)، وتُوثّق نصوص سائر الرسائل في سيرة ابن هشام وطبقات ابن سعد وتاريخ الطبري والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "प्राथमिक प्रमाण सहीह अल-बुखारी (7, 64, 1245, 4424, 5872) और सहीह मुस्लिम (951, 1773–1774, 2092) में हैं, जबकि अन्य पत्रों के पाठ सीरत इब्न हिशाम, तबक़ात इब्न साद, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम में सुरक्षित हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 7, 64, 1245, 4424, 5872",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:7"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Chapter on sending envoys to the kings of the earth in late 6 AH / 7 AH",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات",
+        "ar": "اختلافات المؤرخين والروايات التاريخية",
+        "hi": "ऐतिहासिक विवरणों के बीच विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars transparently document two historical nuances. First is the identity of the Negus (an-Najashi) addressed in Sahih Muslim (1774), where Anas (RA) notes that the Prophet ﷺ wrote to 'the Negus—not the one over whom the Prophet ﷺ prayed the funeral prayer.' Imam Ibn al-Qayyim and Imam Ibn Hajar reconcile this carefully: the Prophet ﷺ wrote first to the righteous Negus Ashamah (who had sheltered the early Muhajirun, embraced Islam, and for whom the Prophet ﷺ prayed Salat al-Gha'ib in 9 AH), and later sent another letter to his successor after Ashamah's passing—explaining both reports accurately.",
+          "Second, historians note that while the main wave of letters was dispatched in late Dhul-Hijjah 6 AH / Muharram 7 AH right after Hudaybiyyah, regional dispatches such as the letter to Oman (carried by Amr ibn al-As, who embraced Islam in Safar 8 AH) were sent slightly later in 8 AH—confirming that royal outreach was a sustained multi-year diplomatic program rather than a single day's mailing."
+        ],
+        "ur": [
+          "محقق علما دو اہم تاریخی نکات کی وضاحت کرتے ہیں۔ اول، صحیح مسلم (۱۷۷۴) میں مذکور ہے کہ آپ ﷺ نے جس نجاشی کو خط لکھا وہ وہ نہیں تھے جن کی غائبانہ نمازِ جنازہ پڑھی گئی۔ امام ابن القیم اور حافظ ابن حجرؒ نے اس کی عمدہ تطبیق یوں کی کہ نبی اکرم ﷺ نے پہلے نیک دل نجاشی اصحمہ کو خط لکھا جو مسلمان ہوئے اور ۹ ہجری میں ان کی غائبانہ نمازِ جنازہ پڑھی گئی، اور ان کی وفات کے بعد ان کے جانشین نجاشی کو بھی دوسرا دعوتی خط روانہ فرمایا۔",
+          "دوم، اگرچہ بڑے شہنشاہوں کو خطوط کی پہلی لہر ذوالحجہ ۶ ہجری / محرم ۷ ہجری میں روانہ ہوئی، تاہم عمان جیسے بعض علاقائی خطوط (جن کے سفیر حضرت عمرو بن العاصؓ تھے جو صفر ۸ ہجری میں مسلمان ہوئے) ۸ ہجری میں بھیجے گئے—جو ثابت کرتا ہے کہ عالمی سفارت کاری ایک مستقل کثیر سالہ پروگرام تھا۔"
+        ],
+        "ar": [
+          "يوضح المحققون مسألتين مهمتين: الأولى حول النجاشي المذكور في صحيح مسلم (١٧٧٤) وأنه غير الذي صلى عليه النبي ﷺ، وقد جمع ابن القيم وابن حجر بأن النبي ﷺ كتب أولاً للنجاشي أصحمة الذي أسلم وصلى عليه صلاة الغائب سنة ٩ هـ، ثم كتب لاحقاً لخليفته بعد وفاته. والثانية أن الرسائل أُرسلت على مراحل متتابعة بين أواخر ٦ هـ وسنة ٨ هـ (مثل رسالة عمان مع عمرو بن العاص بعد إسلامه سنة ٨ هـ)."
+        ],
+        "hi": [
+          "विद्वान दो ऐतिहासिक बिंदुओं को स्पष्ट करते हैं: पहला, सहीह मुस्लिम (1774) में नजाशी के संदर्भ पर इमाम इब्न अल-क़य्यिम और इब्न हजर स्पष्ट करते हैं कि नबी ﷺ ने पहले नेक राजा असहमा को पत्र भेजा (जिन्होंने इस्लाम स्वीकार किया और जिनकी ग़ायबाना जनाज़ा नमाज़ 9 हिजरी में हुई) तथा उनके निधन के बाद उनके उत्तराधिकारी को दूसरा पत्र भेजा। दूसरा, प्रमुख सम्राटों को पत्र 6–7 हिजरी में भेजे गए जबकि ओमान जैसे कुछ क्षेत्रीय पत्र 8 हिजरी में भेजे गए—जो दर्शाता है कि यह एक सतत कूटनीतिक अभियान था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1774 (Letters to Chosroes, Caesar, and the successor Negus)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1774"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Global Civilizational Impact",
+        "ur": "نتائج اور عالمی تہذیبی اثرات",
+        "ar": "النتائج والآثار الحضارية العالمية",
+        "hi": "परिणाम और वैश्विक सभ्यतागत प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ letters placed Islam permanently on the geopolitical map of the civilized world. Peaceful conversions in Bahrain, Oman, Yemen, and Abyssinia expanded the Islamic commonwealth without a single battle; courtesy from Egypt opened cordial ties with the Coptic people (whom the Prophet ﷺ specifically commended to Muslims' kindness in Sahih Muslim 2543); and even inside Byzantium and Persia, the message of pure monotheism had been formally delivered to the highest thrones on earth."
+        ],
+        "ur": [
+          "نبوی خطوط نے اسلام کو مستقل طور پر مہذب دنیا کے عالمی نقشے پر نمایاں کر دیا۔ بحرین، عمان، یمن اور حبشہ میں بغیر کسی جنگ کے پرامن قبولِ اسلام ہوا؛ مصر کے ساتھ خوشگوار تعلقات قائم ہوئے اور نبی اکرم ﷺ نے قبطیوں کے ساتھ حسنِ سلوک کی خصوصی وصیت فرمائی (صحیح مسلم ۲۵۴۳)؛ اور روم و فارس کے اعلیٰ ترین ایوانوں تک توحید کی حجت تمام ہو گئی۔"
+        ],
+        "ar": [
+          "وضعت الرسائل النبوية الإسلام بقوة على خريطة العالم المتمدن؛ فدخلت البحرين وعمان واليمن والحبشة في السلام والإسلام دون قتال، وتأسست علاقة مودة مع أهل مصر الذين أوصى بهم النبي ﷺ خيراً (صحيح مسلم ٢٥٤٣)، وقامت الحجة البالغة على أعظم عروش الأرض."
+        ],
+        "hi": [
+          "इन पत्रों ने इस्लाम को विश्व मानचित्र पर सम्मानपूर्वक स्थापित किया। बहरीन, ओमान, यमन और अबीसीनिया में बिना युद्ध के शांतिपूर्ण स्वीकार्यता मिली, मिस्र के साथ सौहार्दपूर्ण संबंध बने (सहीह मुस्लिम 2543), और रोम व फ़ारस के सर्वोच्च सिंहासनों तक एकेश्वरवाद का संदेश पहुँच गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2543: Prophet's ﷺ special counsel to treat the people of Egypt with kindness",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2543"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Royal Letters",
+        "ur": "شاہی خطوط سے حاصل ہونے والے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من الرسائل النبوية إلى الملوك",
+        "hi": "शाही पत्रों से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Speak Truth with Courteous Dignity: Never flatter power and never insult others; address every human being with clarity and respect.",
+          "2. Build Bridges on Shared Values ('Kalimatin Sawa''): Begin interfaith and intercultural outreach from common ground rather than polemics.",
+          "3. Master Professionalism and Cultural Fluency: Commissioning a silver seal and selecting culturally fluent ambassadors shows that noble missions deserve top-tier professionalism.",
+          "4. Beware Letting Status Blind You to Truth: Heraclius recognized truth intellectually yet hesitated out of fear for his throne, while Negus Ashamah stepped down from his throne to embrace truth."
+        ],
+        "ur": [
+          "۱۔ حق بات باوقار شائستگی سے کہیں: نہ خوشامد کریں اور نہ بدکلامی۔",
+          "۲۔ مشترکہ اقدار (کلمۂ سواء) پر مکالمے کے پل تعمیر کریں۔",
+          "۳۔ پیشہ ورانہ معیار اور ثقافتی فہم اپنائیں: چاندی کی مہر بنوانا اور موزوں سفرا چننا سکھاتا ہے کہ عظیم پیغام بہترین نظم و ضبط کا مستحق ہے۔",
+          "۴۔ عہدے اور وقار کی محبت کو حق قبول کرنے میں رکاوٹ نہ بننے دیں: ہرقل تخت کے خوف سے رکا رہا اور نجاشی تخت سے اتر کر حق پر فدا ہو گئے۔"
+        ],
+        "ar": [
+          "١. الجمع بين الصدق واللباقة الدبلوماسية دون تملق أو جفاء.",
+          "٢. الانطلاق في الحوار الحضاري من القواسم المشتركة (كلمة سواء).",
+          "٣. الإتقان المهني ومراعاة الأعراف العالمية في إيصال الرسالة.",
+          "٤. الحذر من أن يمنع حب الجاه والمنصب الإنسان من اتباع الحق كما حدث لهرقل."
+        ],
+        "hi": [
+          "1. सत्य को शालीनता और गरिमा से कहें—न चापलूसी करें, न अपमान।",
+          "2. साझा मूल्यों ('कलिमतिन सवा') के आधार पर संवाद के सेतु बनाएँ।",
+          "3. उच्च व्यावसायिकता और सांस्कृतिक समझ अपनाएँ।",
+          "4. पद और प्रतिष्ठा के मोह को सत्य स्वीकारने में बाधक न बनने दें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah Ali 'Imran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Ali 'Imran (3:64)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/64"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "In a globally connected digital world, every Muslim is an informal ambassador of the Prophetic message. Emulating the Letters to Rulers means communicating with clarity, brevity, cultural intelligence, and impeccable courtesy—starting dialogues with colleagues and neighbors of other faiths from shared ethical ground (Surah Ali 'Imran 3:64), maintaining high professional presentation (like the Prophet's ﷺ silver seal), and living with such transparent truthfulness that even critics must testify to our integrity just as Abu Sufyan testified before Heraclius."
+        ],
+        "ur": [
+          "عالمی طور پر جڑی ہوئی آج کی ڈیجیٹل دنیا میں ہر مسلمان پیغامِ نبوی کا عملی سفیر ہے۔ شاہی خطوط کی پیروی کا تقاضا ہے کہ ہم وضاحت، اختصار، ثقافتی فہم اور اعلیٰ شائستگی سے گفتگو کریں، دیگر مذاہب کے پڑوسیوں اور رفقائے کار کے ساتھ مشترکہ اخلاقی بنیادوں (کلمۂ سواء) سے مکالمہ کریں، اعلیٰ پیشہ ورانہ معیار قائم رکھیں، اور ایسی سچائی سے زندگی گزاریں کہ ناقدین بھی ہماری دیانت کی گواہی دینے پر مجبور ہوں۔"
+        ],
+        "ar": [
+          "في عالمنا الرقمي المترابط، يمثّل كل مسلم سفيراً لرسالة الإسلام بأخلاقه وتواصله؛ فيلتزم بالوضوح والإيجاز واللباقة، وينطلق مع الآخرين من القواسم المشتركة، ويعيش بصدق يجعل حتى خصومه يشهدون بنزاهته."
+        ],
+        "hi": [
+          "आज की जुड़ी हुई वैश्विक दुनिया में हर मुसलमान अपने आचरण से इस्लाम का दूत है। इन शाही पत्रों की सीख अपनाने का अर्थ है स्पष्टता, संक्षिप्तता और अत्यंत शिष्टता से संवाद करना, अन्य धर्मों के मित्रों से साझा नैतिक मूल्यों पर संवाद करना और इतनी सत्यनिष्ठा से जीवन जीना कि आलोचक भी आपकी ईमानदारी की गवाही दें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 7 (Abu Sufyan's involuntary testimony to the Prophet's ﷺ lifelong truthfulness)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:7"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Consult the verified primary Hadith narratives in Sahih al-Bukhari and Sahih Muslim along with the classical Seerah works below to study the texts and diplomacy of the Prophet's ﷺ international letters."
+        ],
+        "ur": [
+          "عالمی حکمرانوں کے نام نبوی خطوط کے اصل متون اور سفارتی آداب کے مطالعے کے لیے ذیل میں درج مستند حوالہ جات سے رجوع کریں۔"
+        ],
+        "ar": [
+          "للمزيد من التوسع حول الرسائل النبوية إلى ملوك العالم يُرجى مراجعة المصادر الموثقة أدناه."
+        ],
+        "hi": [
+          "विश्व के शासकों को भेजे गए पत्रों के मूल पाठ और कूटनीतिक विवरण हेतु नीचे दिए गए प्रामाणिक स्रोत देखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 7 (Heraclius), 64 & 4424 (Chosroes), 1245 (Negus), 5872 (Signet seal)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:7"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadiths 951, 1773–1774, 2092, 2543",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1773"
+        },
+        {
+          "bookTitle": "The Noble Quran — Surah Ali 'Imran (3:64)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Verse of the Common Word quoted in the Prophet's ﷺ letters",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/3/64"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "Sahih al-Bukhari — Hadith 7",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Letter to Heraclius & Abu Sufyan dialogue",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:7"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim",
+      "referenceDetail": "Hadiths 1773–1774, 2092, 951",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1773"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Prophetic ambassadors and letters to monarchs",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Verified synthesis of the Prophet's ﷺ royal correspondence",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "version": 1,
+  "categoryId": "financial_business_sins",
+  "entries": [
+    {
+      "id": "bribery_rishwah",
+      "arabicName": "الرشوة وأكل أموال الناس بالباطل",
+      "urduName": "رشوت لینا، دینا اور اس کی دلالی کرنا",
+      "englishName": "Bribery & Corrupt Kickbacks (Rishwah)",
+      "hindiName": "रिश्वत लेना, देना और उसकी दलाली करना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "corruption_fraud",
+      "subcategoryLabel": { "ur": "بدعنوانی اور کاروباری دھوکہ دہی", "en": "Corruption & Commercial Fraud", "ar": "الفساد والغش التجاري", "hi": "भ्रष्टाचार और व्यापारिक धोखाधड़ी" },
+      "definition": {
+        "ur": "ناحق فیصلہ کروانے، کسی کا حق مارنے یا غیر قانونی فائدہ حاصل کرنے کے لیے کسی حاکم، افسر یا اہلکار کو مال یا تحفہ دینا یا قبول کرنا۔",
+        "en": "Offering, accepting, or mediating money, gifts, or favors to corrupt justice, bypass rules unfairly, or usurp others' rights.",
+        "ar": "بذل المال أو المنفعة للحاكم أو الموظف لإبطال حق أو إحقاق باطل أو نيل ما لا يستحقه.",
+        "hi": "अन्यायपूर्ण निर्णय कराने, किसी का हक़ मारने या अवैध लाभ पाने के लिए किसी अधिकारी को धन या उपहार देना या लेना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (البقرہ 2:188) میں آپس میں باطل طریقے سے مال کھانے اور حاکموں کو رشوت پہنچا کر دوسروں کا مال ہڑپ کرنے سے صراحتاً منع کیا گیا ہے۔ جامع الترمذی (1337، حسن صحیح) میں رشوت لینے والے اور دینے والے دونوں پر رسول اللہ ﷺ کی لعنت وارد ہوئی ہے۔",
+        "en": "The Quran (2:188) explicitly forbids consuming wealth unjustly and offering bribes to authorities to devour a portion of others' property. Jami at-Tirmidhi (1337, Hasan Sahih) records the Prophet's curse upon both the giver and taker of bribes in judgment.",
+        "ar": "نهى الله عن الإدلاء بالأموال إلى الحكام لأكل أموال الناس بالإثم (2:188)، ولعن النبي ﷺ الراشي والمرتشي في الحكم (الترمذي 1337 - حسن صحيح).",
+        "hi": "क़ुरआन (2:188) में अन्याय से माल खाने और अधिकारियों को रिश्वत देने से स्पष्ट मना किया गया है, और तिर्मिज़ी (1337) में रिश्वत लेने व देने वाले दोनों पर लानत बताई गई है।"
+      },
+      "examples": {
+        "ur": ["ٹینڈر، ٹھیکہ، لائسنس یا ملازمت میرٹ کے خلاف حاصل کرنے کے لیے کمیشن یا 'تحفہ' دینا۔", "سرکاری یا نجی افسر کا اپنی تنخواہ کے علاوہ جائز فائل آگے بڑھانے کے لیے پیسے مانگنا۔", "عدالت، پولیس یا ٹیکس کے معاملات میں فیصلہ اپنے حق میں کرانے کے لیے رشوت دینا۔"],
+        "en": ["Paying kickbacks or disguised 'gifts' to win business tenders, permits, or jobs unfairly.", "An official or employee demanding extra payment to process routine lawful work.", "Bribing court, police, or regulatory personnel to escape accountability."],
+        "ar": ["دفع عمولات سرية للفوز بمناقصات أو وظائف بغير استحقاق.", "طلب الموظف مالاً إضافياً لإنجاز معاملة واجبة عليه.", "رشوة القضاء أو المسؤولين لتغيير الحقائق."],
+        "hi": ["टेंडर, लाइसेंस या नौकरी योग्यता के विरुद्ध पाने के लिए रिश्वत या कमीशन देना।", "किसी अधिकारी द्वारा सामान्य काम करने के लिए अतिरिक्त पैसे माँगना।", "क़ानूनी कार्यवाही से बचने के लिए रिश्वत देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ رشوت عدل و میرٹ کو قتل کرتی ہے، کمزور کا حق چھینتی ہے، عوامی اداروں کو کھوکھلا کرتی ہے اور حرام خوری کا سبب ہے۔",
+        "en": "Because bribery kills merit and justice, robs the deserving, rots public institutions, and feeds unlawful income.",
+        "ar": "لأنها تهدم العدل وتضيّع حقوق المستحقين وتنشر الفساد وأكل السحت.",
+        "hi": "क्योंकि रिश्वत न्याय व योग्यता को नष्ट करती है, ग़रीबों का हक़ छीनती है और संस्थाओं को खोखला करती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:188) اور جامع الترمذی (1337، حسن صحیح) میں لعنت کی صریح وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on Quran (2:188) and the curse in Jami at-Tirmidhi (1337, Hasan Sahih).",
+        "ar": "من الكبائر بالإجماع بنص القرآن (2:188) ولعن الراشي والمرتشي (الترمذي 1337).",
+        "hi": "क़ुरआन (2:188) और तिर्मिज़ी (1337) की स्पष्ट लानत के आधार पर यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 188, "endAyah": 188, "contextNote": { "ur": "آپس میں باطل طریقے سے مال نہ کھاؤ اور نہ حاکموں تک پہنچاؤ کہ لوگوں کا مال گناہ سے کھا جاؤ۔", "en": "Do not consume one another's wealth unjustly or send it to rulers to sinfully consume a portion of people's wealth.", "ar": "ولا تأكلوا أموالكم بينكم بالباطل وتدلوا بها إلى الحكام.", "hi": "आपस में अवैध तरीके से माल न खाओ और न अधिकारियों को रिश्वत देकर दूसरों का हक़ मारो।" } }
+      ],
+      "hadithIds": ["tirmidhi_1337"],
+      "worldlyConsequences": {
+        "ur": "رزق سے برکت کا اٹھنا، ناقص عمارتیں و خدمات، معاشی تباہی اور قانونی گرفتاری۔",
+        "en": "Loss of Barakah, substandard public infrastructure, economic collapse, and criminal prosecution.",
+        "ar": "محق البركة وفساد المشاريع والانهيار الاقتصادي والمساءلة القانونية.",
+        "hi": "रोज़ी से बरकत का अंत, घटिया सार्वजनिक सेवाएँ और क़ानूनी दंड।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ اور رسول ﷺ کی لعنت، حرام مال سے پلے ہوئے جسم پر جہنم کی وعید اور دعاؤں کی قبولیت سے محرومی۔",
+        "en": "Curse of Allah and His Messenger, severe warning of the Fire for unlawful wealth, and rejected prayers.",
+        "ar": "اللعنة والوعيد بالنار لأكل السحت وعدم استجابة الدعاء.",
+        "hi": "अल्लाह व रसूल की लानत, हराम कमाई पर जहन्नम की चेतावनी और दुआ अस्वीकार होने का ख़तरा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "باصلاحیت لوگ محروم رہ جاتے ہیں، نااہل مسلط ہوتے ہیں اور پورا معاشرہ کرپشن کی دلدل میں دھنس جاتا ہے۔",
+        "en": "Locks qualified people out, empowers incompetence, and traps entire nations in systemic corruption.",
+        "ar": "يُقصي الكفاءات ويُولي غير الأكفاء ويشيع الفساد المالي.",
+        "hi": "योग्य लोग वंचित रह जाते हैं और पूरा समाज भ्रष्टाचार के दलदल में फँस जाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["ملازمین اور افسران اپنے عہدے کی وجہ سے ملنے والے ہر مشکوک تحفے یا کمیشن کو سختی سے رد کریں۔", "کاروبار میں شفاف بولی اور حلال معاہدے اختیار کریں۔", "کرپشن کی حوصلہ شکنی کریں اور متعلقہ قانونی اینٹی کرپشن فورم استعمال کریں۔"],
+        "en": ["Refuse all questionable gifts, kickbacks, or 'facilitation fees' tied to your office.", "Conduct business strictly through transparent bidding and lawful contracts.", "Report extortion through legitimate anti-corruption channels."],
+        "ar": ["رفض هدايا العمال والعمولات المشبوهة رفضاً قاطعاً.", "الشفافية الكاملة في العقود والمناقصات.", "الإبلاغ عن الابتزاز عبر القنوات النظامية."],
+        "hi": ["अपने पद से जुड़े किसी भी संदिग्ध उपहार या कमीशन को अस्वीकार करें।", "पारदर्शी और ईमानदार व्यापार करें।", "भ्रष्टाचार की शिकायत वैध मंचों पर करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً رشوت کا لین دین بند کریں اور اللہ سے سچی توبہ کریں۔", "رشوت لینے والا اگر مجبور کر کے کسی سے مال لیا ہو تو اسے اس کے مالک کو واپس کرے، اور اگر ناجائز کام کے لیے رشوت لی تھی تو اس حرام مال کو بغیر ثواب کی نیت کے فقراء میں نکال کر تخلص کرے۔", "ناحق حاصل کردہ ٹھیکے یا نقصان کی تلافی کرے۔"],
+        "en": ["Stop all bribery immediately and repent sincerely to Allah.", "If you extorted money from someone for their rightful due, return it directly to them; if taken for unlawful favors, dispose of it to charity without expecting reward to cleanse your wealth.", "Correct any unjust harm caused to rightful claimants."],
+        "ar": ["التوقف الفوري والتوبة النصوح.", "رد المال لصاحبه إن أُخذ منه ظلماً لحقه، أو التخلص منه في مصالح الفقراء إن أُخذ لإبطال حق.", "إصلاح ما ترتب من ظلم."],
+        "hi": ["तुरंत रिश्वतखोरी बंद कर सच्ची तौबा करें, किसी से ज़बरदस्ती लिया गया धन लौटाएँ या अवैध धन को बिना सवाब की नीयत के ग़रीबों में निकाल दें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "مظلوم سے لیا گیا مال براہِ راست لوٹانا، ناجائز رشوت کے مال سے مکمل تخلص اور جس کا حق مارا گیا ہو اس کی بحالی لازم ہے۔",
+        "en": "Return extorted sums directly, purge illicit bribes from your wealth, and restore rights denied to others.",
+        "ar": "رد المال للمضطر والتخلص من السحت وجبر حقوق من ظُلم.",
+        "hi": "पीड़ित का धन सीधे लौटाएँ, अवैध राशि से स्वयं को पाक करें और छीने गए अधिकार बहाल करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "جمہور فقہاء کے نزدیک اگر کسی مظلوم کا قطعی جائز حق روک لیا جائے یا ظلم دفع کرنے کا کوئی اور قانونی راستہ باقی نہ رہے تو مجبوری میں دینے والے پر گناہ نہیں ہوتا، البتہ لینے والے پر ظلم اور رشوت کا دوہرا سنگین گناہ ہوتا ہے۔",
+        "en": "Majority of jurists rule that if a person is genuinely coerced and has no other lawful means to recover an indisputable right or repel oppression, the sin rests entirely on the extortionist official—never on the coerced victim.",
+        "ar": "يرى جمهور الفقهاء أن المضطر لدفع مال لاستخلاص حقه الثابت أو دفع ظلم محقق بلا سبيل آخر لا يأثم، والإثم واللعنة على الآخذ الظالم وحده.",
+        "hi": "अधिकांश विद्वानों के अनुसार यदि किसी का स्पष्ट वैध हक़ रोक लिया जाए और कोई अन्य रास्ता न हो, तो विवशता में देने वाले पर नहीं बल्कि लेने वाले ज़ालिम पर दोहरा गुनाह होता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:188", "url": "https://quran.com/2/188" },
+        { "title": "Jami at-Tirmidhi 1337", "url": "https://sunnah.com/tirmidhi:1337" }
+      ],
+      "relatedSinIds": ["unlawful_earnings_haram_income", "abuse_of_authority_governance", "unjust_judging_bias"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "cheating_measures_weights",
+      "arabicName": "التطفيف في الكيل والميزان",
+      "urduName": "ناپ تول، گنتی اور مقدار میں کمی کرنا (تطفیف)",
+      "englishName": "Cheating in Weights, Measures & Quantities (Tatfif)",
+      "hindiName": "नाप-तोल और मात्रा में कमी करना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "corruption_fraud",
+      "subcategoryLabel": { "ur": "بدعنوانی اور کاروباری دھوکہ دہی", "en": "Corruption & Commercial Fraud", "ar": "الفساد والغش التجاري", "hi": "भ्रष्टाचार और व्यापारिक धोखाधड़ी" },
+      "definition": {
+        "ur": "خریدتے وقت پورا لینا لیکن بیچتے یا ادا کرتے وقت وزن، پیمائش، وقت یا مقدار میں جان بوجھ کر ڈنڈی مارنا اور کمی کرنا۔",
+        "en": "Demanding full measure when receiving, yet deliberately giving short weight, volume, quantity, or contracted work hours when delivering.",
+        "ar": "البخس في الوزن أو الكيل أو المقاس أو ساعات العمل عند الإعطاء مع استيفاء الحق كاملاً عند الأخذ.",
+        "hi": "लेते समय पूरा माँगना, लेकिन बेचते या देते समय जानबूझकर वज़न, माप, गिनती या काम के समय में कमी करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید میں پوری ایک سورت (المطففین 83:1-3) ناپ تول میں کمی کرنے والوں کے لیے 'ویل' (ہلاکت و عذاب) کی وعید سے شروع ہوتی ہے، اور (17:35) میں سیدھی ترازو سے پورا تولنے کا حکم دیا گیا ہے۔ صحیح مسلم (102) میں فرمایا گیا: 'جس نے ہمیں دھوکہ دیا وہ ہم میں سے نہیں۔'",
+        "en": "An entire Surah of the Quran—Al-Mutaffifin (83:1-3)—opens with 'Woe to those who give less in measure,' and (17:35) commands full measure and fair scales. Sahih Muslim (102) declares: 'Whoever cheats us is not one of us.'",
+        "ar": "افتتح الله سورة المطففين بالويل لمن يبخسون الكيل والوزن (83:1-3) وأمر بإيفاء الكيل (17:35)، وفي مسلم (102): من غشّ فليس مني.",
+        "hi": "क़ुरआन की पूरी सूरह अल-मुतफ़्फ़िफ़ीन (83:1-3) नाप-तोल में कमी करने वालों की बर्बादी की चेतावनी से शुरू होती है और मुस्लिम (102) में धोखा देने से सख़्त मनाही है।"
+      },
+      "examples": {
+        "ur": ["دکان یا پیٹرول پمپ پر ترازو یا میٹر میں ردوبدل کر کے کم مقدار دینا۔", "پیکنگ پر 1 کلو لکھ کر اندر 900 گرام مال بھرنا۔", "ملازم کا پوری تنخواہ لے کر کام کے مقررہ اوقات میں جان بوجھ کر چوری کرنا۔"],
+        "en": ["Rigging shop scales or fuel pumps to dispense less than paid for.", "Labeling packaged goods as 1 kg while filling only 900 grams.", "Collecting full salary while deliberately shirking contracted working hours."],
+        "ar": ["التلاعب بالموازين أو عدادات الوقود.", "تعبئة سلع بوزن أقل من المكتوب على العبوة.", "تضييع ساعات العمل المتفق عليها مع أخذ الراتب كاملاً."],
+        "hi": ["दुकान के तराज़ू या पेट्रोल पंप के मीटर में हेराफेरी करना।", "पैकेट पर 1 किलो लिखकर कम सामान भरना।", "पूरी तनख़्वाह लेकर तय काम के घंटों में कामचोरी करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ خفیہ چوری، صریح دھوکہ اور قرآن کی سخت ترین وعید کا موجب ہے، اور حضرت شعیبؑ کی قوم کی تباہی کا بڑا سبب یہی جرم تھا۔",
+        "en": "Because it is disguised theft and deceit, incurs one of the sternest Quranic warnings, and caused the downfall of Shu'ayb's people.",
+        "ar": "لأنه سرقة خفية وغش وظلم وسبب لهلاك الأمم السابقة كقوم شعيب.",
+        "hi": "क्योंकि यह छिपी हुई चोरी और धोखाधड़ी है, और इसी अपराध के कारण हज़रत शुऐब (अ.) की क़ौम बर्बाद हुई थी।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (83:1-3، 17:35) میں 'ویل' کی صریح وعید اور صحیح مسلم (102) کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on the explicit Quranic warning of 'Wayl' (83:1-3, 17:35) and Sahih Muslim (102).",
+        "ar": "من الكبائر بالإجماع لوعيد الويل في القرآن (83:1-3) ومسلم (102).",
+        "hi": "क़ुरआन (83:1-3, 17:35) और मुस्लिम (102) के अनुसार सर्वसम्मति से बड़ा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 83, "startAyah": 1, "endAyah": 3, "contextNote": { "ur": "ناپ تول میں کمی کرنے والوں کے لیے تباہی ہے۔", "en": "Woe to those who give less in measure and weight.", "ar": "ويل للمطففين الذين إذا اكتالوا على الناس يستوفون وإذا كالوهم أو وزنوهم يخسرون.", "hi": "नाप-तोल में कमी करने वालों के लिए बर्बादी है।" } },
+        { "surahNumber": 17, "startAyah": 35, "endAyah": 35, "contextNote": { "ur": "جب ناپو تو پورا ناپو اور سیدھی ترازو سے تولو۔", "en": "Give full measure when you measure, and weigh with an even balance.", "ar": "وأوفوا الكيل إذا كلتم وزنوا بالقسطاس المستقيم.", "hi": "जब नापो तो पूरा नापो और सही तराज़ू से तोलो।" } }
+      ],
+      "hadithIds": ["muslim_102"],
+      "worldlyConsequences": {
+        "ur": "کاروبار کی برکت و ساکھ کا خاتمہ، صارفین کا نقصان اور قانونی کارروائی۔",
+        "en": "Destroys business reputation and blessings and leads to consumer protection penalties.",
+        "ar": "ذهاب البركة وسمعة التاجر والمساءلة القانونية.",
+        "hi": "व्यापार की साख और बरकत का नाश तथा क़ानूनी कार्यवाही।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ المطففین میں ہلاکت اور رب العالمین کے سامنے کھڑے ہو کر حساب دینے کی سخت تنبیہ ہے۔",
+        "en": "Surah al-Mutaffifin warns of 'Wayl' and standing before the Lord of the Worlds on a tremendous Day.",
+        "ar": "الوعيد بالويل والوقوف للحساب يوم يقوم الناس لرب العالمين.",
+        "hi": "सूरह अल-मुतफ़्फ़िफ़ीन में बर्बादी और क़यामत के दिन कड़े हिसाब की चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بازار سے دیانتداری اٹھ جاتی ہے، مہنگائی و بے اعتمادی بڑھتی ہے اور عام صارفین کا استحصال ہوتا ہے۔",
+        "en": "Erodes marketplace honesty, raises hidden costs, and exploits ordinary buyers.",
+        "ar": "يُفقد الأسواق الأمانة ويظلم المستهلكين.",
+        "hi": "बाज़ार से ईमानदारी समाप्त होती है और आम ग्राहकों का शोषण होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["ترازو، باٹ اور پیمائشی آلات کی باقاعدگی سے جانچ کریں اور تولتے وقت جھکتا ہوا پورا تولیں۔", "پیکنگ پر درج وزن اور حقیقی وزن 100 فیصد یکساں رکھیں۔", "اپنے کام، وقت اور وعدوں میں بھی پورا حق ادا کریں۔"],
+        "en": ["Calibrate scales and meters regularly and always give full or slightly generous measure.", "Ensure printed package weights match actual contents accurately.", "Apply the same fairness to working hours, deadlines, and services."],
+        "ar": ["معايرة الموازين دورياً وإرجاح الكيل قليلاً احتياطاً.", "مطابقة الوزن الحقيقي لما هو مكتوب على العبوة.", "الوفاء بساعات العمل والحقوق."],
+        "hi": ["तराज़ू व मापक यंत्र नियमित जाँचें और हमेशा पूरा तोलें।", "पैकेट पर लिखा और वास्तविक वज़न बिल्कुल समान रखें।", "काम के समय और सेवाओं में भी पूरी ईमानदारी बरतें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً ناقص ترازو یا ہیرا پھیری درست کریں اور اللہ سے سچی توبہ کریں۔", "جن گاہکوں کا حق معلوم ہو انہیں کمی پوری کر کے لوٹائیں؛ اگر گاہک نامعلوم ہوں تو اندازے سے ان کی طرف سے اتنی رقم فقراء میں صدقہ کریں۔"],
+        "en": ["Fix tampered scales or short-weight packaging immediately and repent sincerely.", "Reimburse identifiable customers; for unknown past customers, estimate the shortfall generously and give that amount in charity on their behalf."],
+        "ar": ["إصلاح الموازين فوراً والتوبة النصوح.", "رد الحقوق لمن عُرف من العملاء، والتصدق بالمقدار المقدر عن المجهولين بنية إبراء الذمة."],
+        "hi": ["तुरंत तराज़ू सुधारें और सच्ची तौबा करें; जिन ग्राहकों का पता हो उन्हें भरपाई करें और अज्ञात ग्राहकों की ओर से अनुमानित राशि ग़रीबों में सदक़ा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "معلوم گاہکوں کو براہِ راست واپسی اور نامعلوم صارفین کے حق کی ادائیگی ان کی نیت سے صدقے کے ذریعے لازم ہے۔",
+        "en": "Direct reimbursement to known customers and charitable restitution on behalf of unknown ones.",
+        "ar": "الرد المباشر للمعروفين والصدقة عن المجهولين مع التوبة.",
+        "hi": "ज्ञात ग्राहकों को सीधी वापसी और अज्ञात ग्राहकों की ओर से सदक़ा करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علماء بیان کرتے ہیں کہ تطفیف صرف غلے اور سبزی کے وزن تک محدود نہیں بلکہ ڈیجیٹل سروسز، ڈیٹا پیکجز، تعمیراتی میٹریل اور ملازمت کے اوقات میں کمی بھی اسی میں داخل ہے۔",
+        "en": "Scholars note Tatfif applies far beyond market produce—it covers construction specs, digital services, billable hours, and any contracted measure.",
+        "ar": "يشمل التطفيف كل حق مقدّر كالخدمات الهندسية والرقمية وساعات العمل والمواصفات المتفق عليها.",
+        "hi": "विद्वान बताते हैं कि यह नियम केवल अनाज-सब्ज़ी तक नहीं, बल्कि निर्माण सामग्री, डिजिटल सेवा और कार्य-घंटों में कमी पर भी लागू है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 83:1-3", "url": "https://quran.com/83/1-3" },
+        { "title": "Quran 17:35", "url": "https://quran.com/17/35" },
+        { "title": "Sahih Muslim 102", "url": "https://sunnah.com/muslim:102" }
+      ],
+      "relatedSinIds": ["commercial_fraud_adulteration", "concealing_defects_in_sales", "unlawful_earnings_haram_income"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "commercial_fraud_adulteration",
+      "arabicName": "الغش التجاري والتدليس في السلع",
+      "urduName": "کاروباری دھوکہ دہی، ملاوٹ اور جعلی اشیاء فروخت کرنا",
+      "englishName": "Commercial Fraud, Adulteration & Counterfeit Goods",
+      "hindiName": "व्यापारिक धोखाधड़ी, मिलावट और नक़ली सामान बेचना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "corruption_fraud",
+      "subcategoryLabel": { "ur": "بدعنوانی اور کاروباری دھوکہ دہی", "en": "Corruption & Commercial Fraud", "ar": "الفساد والغش التجاري", "hi": "भ्रष्टाचार और व्यापारिक धोखाधड़ी" },
+      "definition": {
+        "ur": "کھانے پینے کی چیزوں، ادویات یا کسی بھی مصنوعات میں ملاوٹ کرنا، نقلی مال کو اصلی کہہ کر بیچنا یا کاروباری معاہدوں میں فریب دینا۔",
+        "en": "Adulterating food, medicine, or products, selling counterfeit items as genuine, or deceiving buyers in business contracts.",
+        "ar": "خلط السلع الجيدة بالرديئة أو بيع المقلّد على أنه أصلي أو التزوير في العقود والمنتجات.",
+        "hi": "खाद्य पदार्थों, दवाइयों या उत्पादों में मिलावट करना, नक़ली माल को असली बताकर बेचना या व्यापारिक अनुबंध में धोखा देना।"
+      },
+      "explanation": {
+        "ur": "قرآن (4:29) میں باطل طریقے سے مال کھانے کی حرمت اور باہمی سچی رضامندی سے تجارت کا حکم ہے۔ صحیح مسلم (102) میں نبی کریم ﷺ نے غلے کے ڈھیر کے نیچے گیلا اناج چھپانے والے تاجر سے فرمایا: 'جس نے ہمیں دھوکہ دیا وہ ہم میں سے نہیں۔' ادویات یا خوراک میں ملاوٹ تو انسانی جانوں سے کھیلنے کے مترادف ہے۔",
+        "en": "The Quran (4:29) forbids devouring wealth unjustly and requires honest mutual consent in trade. In Sahih Muslim (102), when the Prophet ﷺ discovered wet grain hidden beneath dry grain in a market, he declared: 'Whoever cheats us is not one of us.' Adulterating food or medicine additionally endangers human lives.",
+        "ar": "حرّم القرآن أكل الأموال بالباطل (4:29)، وفي قصة الصبرة المبتلة في صحيح مسلم (102): من غشّ فليس مني، ويزداد الجرم فداحة عند غش الدواء والغذاء.",
+        "hi": "क़ुरआन (4:29) और सहीह मुस्लिम (102) में व्यापारिक धोखे और मिलावट को सख़्त हराम बताया गया है; भोजन और दवाओं में मिलावट तो मानव जीवन से खिलवाड़ है।"
+      },
+      "examples": {
+        "ur": ["دودھ، تیل، مسالوں یا ادویات میں ملاوٹ اور مضر کیمیکل شامل کرنا۔", "ایکسپائر مصنوعات کی تاریخ بدل کر یا نقلی برانڈ کا لیبل لگا کر بیچنا۔", "آن لائن شاپنگ میں اصلی تصویر دکھا کر گھٹیا اور مختلف چیز بھیجنا یا جعلی سرمایہ کاری اسکیم چلانا۔"],
+        "en": ["Mixing water or harmful chemicals into milk, oil, spices, or medicines.", "Altering expiry dates or sticking genuine brand labels onto counterfeit products.", "Showing high-grade photos online while shipping inferior goods, or running Ponzi/investment scams."],
+        "ar": ["غش الحليب والأغذية والأدوية.", "تغيير تواريخ الانتهاء وتزوير العلامات التجارية.", "خداع المشترين عبر المتاجر الإلكترونية أو الاحتيال المالي."],
+        "hi": ["दूध, तेल, मसालों या दवाओं में मिलावट करना।", "एक्सपायरी तिथि बदलकर या नक़ली लेबल लगाकर सामान बेचना।", "ऑनलाइन अच्छी तस्वीर दिखाकर घटिया सामान भेजना या फ़र्ज़ी निवेश योजना चलाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ دھوکہ دہی اسلامی اخوت کے منافی ہے، حرام کمائی پیدا کرتی ہے اور ملاوٹ سے انسانی صحت و جان کو سنگین خطرہ لاحق ہوتا ہے۔",
+        "en": "Because fraud violates honesty and consent, generates unlawful income, and—in adulteration—directly threatens public health and life.",
+        "ar": "لأنه أكل للمال بالباطل وإضرار بصحة الناس ومخالفة صريحة للسنة.",
+        "hi": "क्योंकि यह हराम कमाई है और मिलावट लोगों के स्वास्थ्य व जीवन के लिए घातक है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:29) اور صحیح مسلم (102) میں 'وہ ہم میں سے نہیں' کی سخت نبوی وعید کی بنا پر کاروباری دھوکہ دہی و ملاوٹ کبیرہ گناہ ہے۔",
+        "en": "Classified as a major sin based on Quran (4:29) and the severe disavowal in Sahih Muslim (102).",
+        "ar": "من الكبائر لقوله ﷺ: من غشّ فليس مني (مسلم 102) والقرآن (4:29).",
+        "hi": "क़ुरआन (4:29) और सहीह मुस्लिम (102) की कठोर चेतावनी के अनुसार यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 29, "endAyah": 29, "contextNote": { "ur": "آپس میں باطل طریقے سے مال نہ کھاؤ سوائے باہمی رضامندی کی جائز تجارت کے۔", "en": "Do not consume one another's wealth unjustly, but only in lawful business by mutual consent.", "ar": "لا تأكلوا أموالكم بينكم بالباطل إلا أن تكون تجارة عن تراض منكم.", "hi": "आपस में अवैध तरीके से माल न खाओ सिवाय आपसी सहमति के वैध व्यापार के।" } }
+      ],
+      "hadithIds": ["muslim_102"],
+      "worldlyConsequences": {
+        "ur": "کاروبار کی بربادی، فوجداری سزائیں، برکت کا خاتمہ اور متاثرین کی بددعائیں۔",
+        "en": "Loss of customers and Barakah, heavy fines or imprisonment, and the supplications of those harmed.",
+        "ar": "خسارة البركة والثقة والعقوبات الجنائية ودعوة المظلومين.",
+        "hi": "व्यापार का पतन, क़ानूनी सज़ा, बरकत की समाप्ति और पीड़ितों की बद्दुआ।"
+      },
+      "afterlifeWarnings": {
+        "ur": "نبوی براءت ('وہ ہم میں سے نہیں')، حرام مال پر عذاب اور ملاوٹ سے بیمار ہونے والوں کا سخت حساب۔",
+        "en": "Prophetic disavowal ('not of us'), punishment for unlawful gain, and accountability for every person harmed in health or wealth.",
+        "ar": "الوعيد الشديد بقوله ليس مني، وتحمل وزر كل من تضرر بالغش.",
+        "hi": "नबवी चेतावनी और मिलावट से बीमार या ठगे गए हर व्यक्ति का आख़िरत में हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "جان لیوا بیماریاں پھیلتی ہیں، معیشت تباہ ہوتی ہے اور تجارتی اعتبار عالمی سطح پر مجروح ہوتا ہے۔",
+        "en": "Causes widespread illness, undermines economic trust, and damages national and community integrity.",
+        "ar": "ينشر الأمراض المزمنة ويدمّر الثقة الاقتصادية في الأسواق.",
+        "hi": "घातक बीमारियाँ फैलती हैं और पूरे बाज़ार का विश्वास समाप्त हो जाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["خالص، معیاری اور محفوظ اشیاء ہی فروخت کریں خواہ منافع کم ہو۔", "آن لائن اور آف لائن مصنوعات کی مکمل سچی تفصیل، معیار اور قیمت واضح لکھیں۔", "کوئی چیز نقلی یا کم معیار کی ہو تو صاف بتا کر مناسب قیمت پر بیچیں۔"],
+        "en": ["Sell only pure, safe, and authentic products even if margins are smaller.", "Provide 100% accurate descriptions, ingredients, and terms online and in-store.", "If selling lower-grade or replica goods, disclose it openly and never falsely brand them."],
+        "ar": ["بيع السلع النقية المطابقة للمواصفات.", "الشفافية التامة في وصف المنتجات والعقود.", "عدم التستر على أي عيب أو تقليد."],
+        "hi": ["कम लाभ होने पर भी केवल शुद्ध और सुरक्षित वस्तुएँ बेचें।", "उत्पाद का सही विवरण व शर्तें स्पष्ट बताएँ।", "कम गुणवत्ता वाला माल हो तो स्पष्ट बताकर बेचें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً ملاوٹ اور فراڈ بند کریں اور ناقص یا مضر اسٹاک تلف کریں۔", "دھوکے سے کمایا گیا مال معلوم گاہکوں کو واپس کریں یا ان سے حلال کروائیں، اور نامعلوم گاہکوں کا اندازہ لگا کر ان کی طرف سے صدقہ نکالیں۔", "اللہ سے سچی توبہ کریں۔"],
+        "en": ["Immediately halt all adulteration and scams and destroy unsafe stock.", "Refund cheated customers directly, or give estimated illicit profits to charity on behalf of untraceable buyers.", "Repent sincerely to Allah."],
+        "ar": ["إيقاف الغش وإتلاف السلع المضرة فوراً.", "رد المال للمغشوشين أو التصدق به عن المجهولين.", "التوبة النصوح."],
+        "hi": ["तुरंत मिलावट व धोखाधड़ी बंद करें, हानिकारक माल नष्ट करें, ठगे गए ग्राहकों को धन लौटाएँ (या अज्ञात की ओर से सदक़ा करें) और सच्ची तौबा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ گاہکوں کو رقم کی واپسی یا متبادل خالص مال دینا، اور نامعلوم متاثرین کی طرف سے ناجائز منافع صدقہ کرنا لازم ہے۔",
+        "en": "Refund or replace defrauded buyers' goods, and donate untraceable fraudulent gains on their behalf.",
+        "ar": "رد الثمن أو استبدال السلعة للمعروفين والتصدق بالربح المحرم عن المجهولين.",
+        "hi": "ज्ञात ग्राहकों को पैसे लौटाना या सही सामान देना और अज्ञात ग्राहकों की ओर से अवैध लाभ सदक़ा करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "رسول اللہ ﷺ کا فرمان 'فلیس منی' (وہ مجھ سے نہیں) کفر کے معنی میں نہیں بلکہ نبی ﷺ کے طریقے اور کامل ایمان سے دوری اور گناہ کی شدید سنگینی کے بیان کے لیے ہے۔",
+        "en": "Scholars clarify that 'is not of us' does not mean excommunication (Takfir), but rather a severe warning that the act violates the Prophetic way and is a major sin.",
+        "ar": "قوله ﷺ (ليس مني) ليس تكفيراً، بل تغليظ للذنب أي ليس على هدينا وطريقتنا الكاملة.",
+        "hi": "विद्वान स्पष्ट करते हैं कि 'वह हम में से नहीं' का अर्थ काफ़िर कहना नहीं, बल्कि गुनाह की अत्यधिक गंभीरता बताना है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:29", "url": "https://quran.com/4/29" },
+        { "title": "Sahih Muslim 102", "url": "https://sunnah.com/muslim:102" }
+      ],
+      "relatedSinIds": ["cheating_measures_weights", "concealing_defects_in_sales", "unlawful_earnings_haram_income"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "breach_of_trust_khiyanah",
+      "arabicName": "خيانة الأمانة",
+      "urduName": "امانت میں خیانت اور بددیانتی کرنا",
+      "englishName": "Breach of Trust & Embezzlement (Khiyanah)",
+      "hindiName": "अमानत में ख़यानत और बेईमानी करना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "trust_contracts",
+      "subcategoryLabel": { "ur": "امانت، قرض اور شراکت کے حقوق", "en": "Trusts, Debts & Partnerships", "ar": "الأمانات والديون والشراكات", "hi": "अमानत, क़र्ज़ और साझेदारी के अधिकार" },
+      "definition": {
+        "ur": "کسی کے رکھوائے ہوئے مال، شراکت کے سرمایے، کمپنی کے فنڈ یا سونپی گئی ذمہ داری میں بددیانتی کرنا یا اس سے انکار کر دینا۔",
+        "en": "Misappropriating, embezzling, damaging through negligence, or denying money, property, company funds, or responsibilities entrusted to your care.",
+        "ar": "التصرف بغير حق في المال المودع أو أموال الشراكة والعمل أو جحودها وتضييع المسؤولية.",
+        "hi": "किसी की रखी हुई अमानत, साझेदारी की पूँजी, कंपनी के धन या सौंपी गई ज़िम्मेदारी में हेराफेरी करना या उससे मुकर जाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:58، الانفال 8:27) میں امانتیں ان کے حقداروں کو لوٹانے کا فرض بیان کیا گیا ہے اور جانتے بوجھتے امانتوں میں خیانت سے منع فرمایا گیا ہے۔ متفق علیہ حدیث (بخاری 33، مسلم 59) میں امانت میں خیانت کو منافق کی تین بنیادی علامات میں شمار کیا گیا ہے۔",
+        "en": "The Quran commands rendering trusts to whom they are due (4:58) and forbids knowingly betraying trusts (8:27). Sahih al-Bukhari (33) and Sahih Muslim (59) name betraying a trust among the three classic signs of hypocrisy.",
+        "ar": "أمر الله بأداء الأمانات إلى أهلها (4:58) ونهى عن خيانة الأمانات (8:27)، وجعل الصحيحان خيانة الأمانة من آيات المنافق (البخاري 33، مسلم 59).",
+        "hi": "क़ुरआन (4:58, 8:27) में अमानत लौटाने का आदेश और ख़यानत से मनाही है, और बुख़ारी (33) व मुस्लिम (59) में इसे मुनाफ़िक़ की निशानी बताया गया है।"
+      },
+      "examples": {
+        "ur": ["کسی کی رکھی ہوئی رقم یا زیور اجازت کے بغیر خرچ کر لینا یا واپس کرنے سے مکر جانا۔", "کاروباری شراکت (Partnership) میں خفیہ حساب کتاب رکھ کر شریک کا منافع کھانا۔", "کمپنی یا ادارے کے فنڈز، جعلی بلوں یا اثاثوں میں غبن (Embezzlement) کرنا۔"],
+        "en": ["Spending someone's deposited savings without permission or denying receipt.", "Falsifying partnership accounts to cheat a business partner out of profit.", "Embezzling company funds or inflating expense invoices at work."],
+        "ar": ["التصرف في وديعة بغير إذن صاحبها أو إنكارها.", "التلاعب بحسابات الشراكة التجارية لأكل حق الشريك.", "اختلاس أموال الشركة أو تزوير الفواتير."],
+        "hi": ["किसी की अमानत बिना अनुमति ख़र्च कर देना या मुकर जाना।", "साझेदारी के हिसाब में हेराफेरी कर पार्टनर का मुनाफ़ा मारना।", "कंपनी के फंड या बिलों में ग़बन करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ امانت داری ایمان کی علامت ہے؛ خیانت کاروباری اعتماد، خاندانی رشتوں اور معاشی نظام کو تباہ کر دیتی ہے۔",
+        "en": "Because trustworthiness is a hallmark of faith; betrayal destroys commercial reliability, family peace, and economic order.",
+        "ar": "لأن الأمانة من كمال الإيمان، وخيانتها تهدم الثقة وتُفسد الشراكات والمجتمع.",
+        "hi": "क्योंकि ईमानदारी ईमान की पहचान है; ख़यानत व्यापारिक और सामाजिक विश्वास को नष्ट कर देती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:58، 8:27) اور متفق علیہ حدیث (بخاری 33، مسلم 59) کی رو سے مالی و اہم امانت میں خیانت کبیرہ گناہ ہے۔",
+        "en": "Major sin based on Quran (4:58, 8:27), Sahih al-Bukhari (33), and Sahih Muslim (59).",
+        "ar": "من الكبائر بنص القرآن (4:58، 8:27) والصحيحين (البخاري 33، مسلم 59).",
+        "hi": "क़ुरआन (4:58, 8:27) और सहीह बुख़ारी (33) व मुस्लिम (59) के अनुसार यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 58, "endAyah": 58, "contextNote": { "ur": "بے شک اللہ تمہیں حکم دیتا ہے کہ امانتیں ان کے حقداروں کو ادا کرو۔", "en": "Indeed, Allah commands you to render trusts to whom they are due.", "ar": "إن الله يأمركم أن تؤدوا الأمانات إلى أهلها.", "hi": "निश्चय ही अल्लाह तुम्हें आदेश देता है कि अमानतें उनके हक़दारों को लौटाओ।" } },
+        { "surahNumber": 8, "startAyah": 27, "endAyah": 27, "contextNote": { "ur": "جانتے بوجھتے اپنی امانتوں میں خیانت نہ کرو۔", "en": "Do not betray your trusts while you know.", "ar": "ولا تخونوا أماناتكم وأنتم تعلمون.", "hi": "जानते-बूझते अपनी अमानतों में ख़यानत न करो।" } }
+      ],
+      "hadithIds": ["bukhari_33", "muslim_59"],
+      "worldlyConsequences": {
+        "ur": "ملازمت و شراکت کی بربادی، فوجداری مقدمات اور معاشرے میں دائمی بدنامی۔",
+        "en": "Job loss, collapsed partnerships, criminal fraud charges, and ruined credibility.",
+        "ar": "فقدان العمل والشراكة والملاحقة القضائية وسقوط السمعة.",
+        "hi": "नौकरी व साझेदारी की बर्बादी, आपराधिक मुक़दमे और स्थायी बदनामी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "عملی نفاق کی علامت، اللہ کی ناراضی اور قیامت کے دن امانت کے ذرے ذرے کا حساب۔",
+        "en": "Sign of hypocrisy, divine wrath, and strict accountability for every misappropriated penny on Judgment Day.",
+        "ar": "الاتصاف بخصال النفاق والمحاسبة الشديدة على كل درهم خُين فيه.",
+        "hi": "निफ़ाक़ की निशानी, अल्लाह की नाराज़गी और क़यामत के दिन एक-एक पैसे का हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "سرمایہ کاری اور مشترکہ کاروبار رک جاتے ہیں اور لوگ ایک دوسرے پر بھروسہ کرنا چھوڑ دیتے ہیں۔",
+        "en": "Paralyzes investment and joint ventures as people lose faith in trusting one another.",
+        "ar": "يعطّل الاستثمارات والشراكات ويزرع الشك في المجتمع.",
+        "hi": "निवेश और संयुक्त व्यापार रुक जाते हैं तथा लोगों का आपसी भरोसा टूटता है।"
+      },
+      "preventionSteps": {
+        "ur": ["امانت کے مال کو ہمیشہ اپنے ذاتی مال سے الگ محفوظ رکھیں۔", "شراکت اور کمپنی کے تمام حسابات تحریری، شفاف اور قابلِ آڈٹ رکھیں۔", "اگر کسی کے ساتھ پہلے بھی بددیانتی کا شبہ ہو تو بدلے میں خیانت ہرگز نہ کریں۔"],
+        "en": ["Always keep entrusted funds strictly separated from personal accounts.", "Maintain transparent, written, auditable partnership and business books.", "Never retaliate against someone else's dishonesty with dishonesty of your own."],
+        "ar": ["فصل مال الأمانة تماماً عن المال الشخصي.", "الشفافية والتوثيق الكتابي في كل الشراكات.", "أداء الأمانة حتى لمن خانك."],
+        "hi": ["अमानत का धन अपने निजी धन से हमेशा अलग रखें।", "साझेदारी व कंपनी का पूरा हिसाब लिखित व पारदर्शी रखें।", "किसी की बेईमानी के बदले में कभी ख़यानत न करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً خیانت بند کریں اور اللہ کے حضور سچی توبہ کریں۔", "خیانت شدہ پوری رقم یا چیز مالک، شریک یا کمپنی کو واپس کریں (اگر براہِ راست بتانے سے بڑا فتنہ ہو تو کسی معتبر بالواسطہ طریقے سے اصل حقدار تک پہنچا دیں)۔"],
+        "en": ["Cease all misappropriation immediately and repent sincerely to Allah.", "Return the entire misappropriated sum or asset to the rightful owner, partner, or company (directly, or indirectly via a reliable method so the rightful owner definitely receives it)."],
+        "ar": ["التوقف الفوري والتوبة النصوح.", "رد كامل المال لصاحبه أو للشركة مباشرة أو بأي وسيلة تضمن وصول الحق لأهله."],
+        "hi": ["तुरंत बेईमानी बंद करें, सच्ची तौबा करें और पूरा धन असली मालिक, पार्टनर या कंपनी को लौटाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "پوری امانت کی واپسی، غبن شدہ رقم کی تلافی اور صاحبِ حق سے معذرت توبہ کی بنیادی شرط ہے۔",
+        "en": "Full return of entrusted assets and compensation for any embezzled funds are mandatory for valid repentance.",
+        "ar": "رد كامل الأمانة والمال المختلس لأصحابه شرط لا بد منه لتمام التوبة.",
+        "hi": "पूरी अमानत व ग़बन की गई राशि लौटाना तौबा की अनिवार्य शर्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر امین کی کسی کوتاہی اور تعدی کے بغیر کوئی آسمانی آفت یا ناگہانی حادثہ پیش آ کر امانت ضائع ہو جائے تو امین پر ضمانت (تاوان) نہیں؛ گناہ اور ضمانت خیانت یا لاپروائی کی صورت میں لازم آتی ہے۔",
+        "en": "If a trustee exercises reasonable care and the deposit is lost purely due to an unavoidable calamity without negligence or misuse, there is no sin or liability; liability arises from misuse or negligence.",
+        "ar": "الأمين لا يضمن ما تلف بغير تعدٍّ ولا تفريط، وإنما يأثم ويضمن عند الخيانة أو الإهمال.",
+        "hi": "यदि अमीन की किसी लापरवाही के बिना कोई प्राकृतिक आपदा आ जाए तो उस पर दोष या हर्जाना नहीं; दोष ख़यानत या लापरवाही पर होता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:58", "url": "https://quran.com/4/58" },
+        { "title": "Quran 8:27", "url": "https://quran.com/8/27" },
+        { "title": "Sahih al-Bukhari 33", "url": "https://sunnah.com/bukhari:33" },
+        { "title": "Sahih Muslim 59", "url": "https://sunnah.com/muslim:59" }
+      ],
+      "relatedSinIds": ["embezzling_public_funds_ghulul", "breaking_promises", "consuming_orphan_wealth"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "willful_debt_default",
+      "arabicName": "مطل الغني وأخذ الدين بنية عدم السداد",
+      "urduName": "استطاعت کے باوجود قرض واپسی میں ٹال مٹول یا ہڑپ کرنا",
+      "englishName": "Willful Delay or Default on Repaying Debts",
+      "hindiName": "सामर्थ्य होते हुए क़र्ज़ लौटाने में टालमटोल या हड़पना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "trust_contracts",
+      "subcategoryLabel": { "ur": "امانت، قرض اور شراکت کے حقوق", "en": "Trusts, Debts & Partnerships", "ar": "الأمانات والديون والشراكات", "hi": "अमानत, क़र्ज़ और साझेदारी के अधिकार" },
+      "definition": {
+        "ur": "مالی استطاعت ہونے کے باوجود قرض، ادھار یا کاروباری واجبات کی ادائیگی میں جان بوجھ کر ٹال مٹول کرنا، یا قرض لیتے وقت ہی واپس نہ کرنے کی نیت رکھنا۔",
+        "en": "Deliberately procrastinating or refusing to repay a debt despite having the financial ability, or borrowing with the intention of defaulting.",
+        "ar": "تأخير سداد الدين مع القدرة عليه (مطل الغني)، أو الاستدانة بنية إتلاف أموال الناس وعدم الوفاء.",
+        "hi": "आर्थिक क्षमता होते हुए भी जानबूझकर क़र्ज़ या व्यापारिक बकाया न चुकाना, या न लौटाने की नीयत से उधार लेना।"
+      },
+      "explanation": {
+        "ur": "قرآن (2:283) میں جس پر اعتماد کیا جائے اسے امانت ادا کرنے کا حکم ہے، اور متفق علیہ حدیث (بخاری 2400، مسلم 1564) میں رسول اللہ ﷺ نے فرمایا: 'مالی استطاعت رکھنے والے کا قرض کی ادائیگی میں ٹال مٹول کرنا ظلم ہے۔' قرض نہ چکانے کی سنگینی اتنی زیادہ ہے کہ شہید کے باقی گناہ معاف ہو جاتے ہیں مگر قرض معاف نہیں ہوتا (تاکہ حقوق العباد کی اہمیت واضح رہے)۔",
+        "en": "The Quran (2:283) commands the trusted debtor to fulfill their obligation faithfully. Sahih al-Bukhari (2400) and Sahih Muslim (1564) record the Prophet's words: 'Procrastination in repaying debts by a wealthy/able person is injustice (Zulm).' Note: someone facing genuine poverty and hardship is NOT sinful and deserves leniency (2:280).",
+        "ar": "أمر القرآن من اؤتمن أن يؤدي أمانته (2:283)، وفي الصحيحين (البخاري 2400، مسلم 1564): مطل الغني ظلم. أما المعسر الحقيقي فلا إثم عليه ويُنظَر إلى ميسرة (2:280).",
+        "hi": "क़ुरआन (2:283) और सहीह बुख़ारी (2400) व मुस्लिम (1564) के अनुसार सक्षम व्यक्ति द्वारा क़र्ज़ लौटाने में टालमटोल करना खुला ज़ुल्म है। वास्तविक तंगी वाले को मोहलत देना सुन्नत है (2:280)।"
+      },
+      "examples": {
+        "ur": ["پیسے موجود ہونے کے باوجود قرض خواہ کا فون نہ اٹھانا اور بہانے بنانا۔", "کاروباری سپلائر سے ادھار مال لے کر فروخت کر دینا لیکن بل ادا نہ کرنا۔", "عیش و عشرت اور مہنگے شوق پر خرچ کرنا مگر واجب قرض نہ اتارنا۔"],
+        "en": ["Ignoring a lender's calls and making excuses despite having cash to pay.", "Taking inventory on credit from suppliers, selling it, and withholding payment.", "Spending on luxuries and vacations while leaving overdue debts unpaid."],
+        "ar": ["التهرب من الدائن والمماطلة رغم توفر المال.", "أخذ بضاعة بالأجل وبيعها وعدم سداد المورّد.", "الإنفاق على الكماليات مع إهمال الديون الحالة."],
+        "hi": ["पैसे होने के बावजूद क़र्ज़ देने वाले का फ़ोन न उठाना और बहाने बनाना।", "सप्लायर से उधार माल लेकर भुगतान न करना।", "ऐशो-आराम पर ख़र्च करना पर वाजिब क़र्ज़ न चुकाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ قرض خواہ کی نیکی کا بدلہ ظلم سے دینا ہے، معاشی گردش روکتا ہے اور لوگ محتاجوں کو قرضِ حسنہ دینے سے ڈرنے لگتے ہیں۔",
+        "en": "Because it repays kindness with injustice, disrupts business cash flow, and discourages people from extending interest-free loans (Qard Hasan).",
+        "ar": "لأنه ظلم ومقابلة للإحسان بالإساءة وتعطيل لقروض الإحسان بين الناس.",
+        "hi": "क्योंकि यह भलाई के बदले अन्याय है और इससे लोग ज़रूरतमंदों को बिना ब्याज क़र्ज़ देने से कतराने लगते हैं।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (2400) و مسلم (1564) میں اسے صریح 'ظلم' قرار دیا گیا ہے؛ جان بوجھ کر قرض ہڑپ کرنا یا استطاعت کے باوجود مستقل ٹال مٹول کبیرہ گناہ ہے۔",
+        "en": "Explicitly called injustice (Zulm) in Bukhari (2400) and Muslim (1564); willfully defaulting or refusing to repay when able is a major sin.",
+        "ar": "من الكبائر عند القصد للإتلاف أو الإصرار على المطل مع القدرة (البخاري 2400، مسلم 1564).",
+        "hi": "सहीह बुख़ारी (2400) और मुस्लिम (1564) में इसे स्पष्ट ज़ुल्म बताया गया है; जानबूझकर क़र्ज़ हड़पना बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 283, "endAyah": 283, "contextNote": { "ur": "جس پر اعتماد کیا جائے اسے چاہیے کہ اپنی امانت ادا کرے اور اللہ سے ڈرے۔", "en": "Let him who is entrusted discharge his trust faithfully and fear Allah his Lord.", "ar": "فليؤد الذي اؤتمن أمانته وليتق الله ربه.", "hi": "जिस पर भरोसा किया गया है, वह अपनी अमानत पूरी तरह अदा करे और अल्लाह से डरे।" } }
+      ],
+      "hadithIds": ["bukhari_2400", "muslim_1564"],
+      "worldlyConsequences": {
+        "ur": "کاروباری اعتبار کا خاتمہ، قانونی دعوے، قرض خواہ کی بددعا اور مال سے برکت کا زوال۔",
+        "en": "Ruined credit and business reputation, lawsuits, and loss of Allah's help in repayment.",
+        "ar": "سقوط السمعة التجارية والملاحقة القضائية وزوال عون الله في السداد.",
+        "hi": "व्यापारिक साख की समाप्ति, क़ानूनी कार्यवाही और बरकत का उठना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قرض کے حقوق آخرت میں نیکیوں سے ادا کیے جائیں گے اور قرض کی ذمہ داری موت سے بھی معاف نہیں ہوتی جب تک ادا یا معاف نہ ہو۔",
+        "en": "Unpaid debts are settled from one's good deeds on the Day of Judgment and remain pending until paid or forgiven by the creditor.",
+        "ar": "تؤخذ الحسنات يوم القيامة وفاءً للدين، والدين لا يسقط إلا بالأداء أو الإبراء.",
+        "hi": "बिना चुकाया क़र्ज़ क़यामत के दिन नेकियों से चुकाया जाएगा जब तक अदा या माफ़ न हो जाए।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بھائی چارے کے قرضِ حسنہ کا نظام ٹوٹ جاتا ہے اور لوگ مجبوراً سودی قرضوں کی طرف دھکیل دیے جاتے ہیں۔",
+        "en": "Destroys trust-based Qard Hasan in communities, pushing desperate people toward interest-bearing loans.",
+        "ar": "يقضي على القرض الحسن ويدفع المضطرين نحو البنوك الربوية.",
+        "hi": "समाज में बिना ब्याज क़र्ज़ (क़र्ज़-ए-हसना) की व्यवस्था टूटती है और लोग सूदी क़र्ज़ की ओर मजबूर होते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["قرض ہمیشہ تحریری معاہدے اور گواہوں کے ساتھ لیں (البقرہ 2:282)۔", "اتنا ہی قرض لیں جس کی واپسی کا واضح منصوبہ ہو اور سچی نیت رکھیں۔", "واپسی میں عارضی تنگدستی ہو تو چھپنے کے بجائے قرض خواہ سے سچ بول کر مہلت یا اقساط طے کریں۔"],
+        "en": ["Document every debt and deadline in writing (Quran 2:282).", "Borrow only what you truly need and have a realistic plan and sincere intention to repay.", "If genuine hardship strikes, communicate honestly with the lender to arrange installments rather than disappearing."],
+        "ar": ["كتابة الدين وتحديد أجله (2:282).", "الاستدانة بنية صادقة للوفاء وبقدر القدرة.", "مصارحة الدائن عند الإعسار والاتفاق على جدولة."],
+        "hi": ["क़र्ज़ हमेशा लिखित समझौते के साथ लें (2:282)।", "केवल उतना ही उधार लें जिसे चुकाने की सच्ची नीयत व योजना हो।", "तंगी होने पर छिपने के बजाय ईमानदारी से किस्तें तय करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["ٹال مٹول پر اللہ سے توبہ کریں اور قرض کی ادائیگی کو ہر غیر ضروری خرچ پر مقدم کریں۔", "فوراً قرض خواہ سے رابطہ کر کے مکمل رقم یا طے شدہ اقساط ادا کریں اور تاخیر پر معذرت کریں۔", "اپنی وصیت میں تمام واجب الادا قرض واضح لکھ کر رکھیں۔"],
+        "en": ["Repent for past stalling and prioritize debt repayment over all non-essential spending.", "Contact creditors immediately to pay in full or follow a committed payment plan and apologize.", "Keep an updated written record of all debts in your will."],
+        "ar": ["التوبة وتقديم السداد على الكماليات.", "التواصل الفوري مع الدائنين للسداد والاعتذار عن المطل.", "توثيق كل الديون في الوصية."],
+        "hi": ["टालमटोल से तौबा करें, क़र्ज़ चुकाने को सर्वोच्च प्राथमिकता दें, तुरंत भुगतान या किस्तें शुरू करें और अपनी वसीयत में सभी क़र्ज़ लिखकर रखें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اصل قرض کی مکمل ادائیگی (یا قرض خواہ کا خوش دلی سے معاف کرنا) لازم ہے۔ اگر قرض خواہ وفات پا چکا ہو تو اس کے ورثاء کو ادا کریں۔",
+        "en": "Full repayment of the principal debt (or creditor's willing pardon) is mandatory; if the creditor passed away, pay their legal heirs.",
+        "ar": "سداد أصل الدين كاملاً لصاحبه أو لورثته عند وفاته.",
+        "hi": "मूल क़र्ज़ की पूरी अदायगी (या क़र्ज़दाता के वारिसों को भुगतान) अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "مالی تنگی کا شکار واقعی نادار (مُعسر) پر گناہ نہیں بلکہ قرآن (2:280) میں قرض خواہ کو اسے آسانی تک مہلت دینے کا حکم ہے۔ تاخیر پر سودی جرمانہ لگانا شرعاً جائز نہیں۔",
+        "en": "A genuinely insolvent debtor is NOT sinful, and Quran 2:280 instructs lenders to grant respite until ease. Charging interest penalties for late payment is prohibited as Riba.",
+        "ar": "المعسر العاجز حقاً لا يأثم ويُنظَر إلى ميسرة (2:280)، ولا يجوز فرض غرامات ربوية على التأخير.",
+        "hi": "वास्तव में असमर्थ व्यक्ति पर गुनाह नहीं बल्कि उसे मोहलत देने का आदेश है (2:280); देरी पर सूद लगाना हराम है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:283", "url": "https://quran.com/2/283" },
+        { "title": "Sahih al-Bukhari 2400", "url": "https://sunnah.com/bukhari:2400" },
+        { "title": "Sahih Muslim 1564", "url": "https://sunnah.com/muslim:1564" }
+      ],
+      "relatedSinIds": ["riba_usury", "breach_of_trust_khiyanah", "withholding_workers_wages"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "withholding_workers_wages",
+      "arabicName": "أكل أجر الأجير والمماطلة فيه",
+      "urduName": "مزدور اور ملازم کی اجرت روکنا یا کھا جانا",
+      "englishName": "Withholding or Exploiting a Worker's Wages",
+      "hindiName": "मज़दूर या कर्मचारी की मज़दूरी रोकना या मार लेना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "labor_fairness",
+      "subcategoryLabel": { "ur": "مزدوروں، وراثت اور بازار کے حقوق", "en": "Workers, Inheritance & Market Justice", "ar": "حقوق العمال والمواريث والأسواق", "hi": "श्रमिकों, विरासत और बाज़ार के अधिकार" },
+      "definition": {
+        "ur": "مزدور، گھریلو ملازم یا کمپنی کے کارکن سے پورا کام لے کر طے شدہ تنخواہ یا اجرت نہ دینا، ناجائز کٹوتی کرنا یا بلاوجہ مہینوں روک رکھنا۔",
+        "en": "Having a laborer, domestic helper, or employee complete their work and then refusing to pay their agreed wage, making unfair deductions, or stalling payment.",
+        "ar": "استيفاء العمل من الأجير أو الموظف ثم منعه أجره المتفق عليه أو بخسه أو تأخيره ظلماً.",
+        "hi": "मज़दूर, घरेलू सहायक या कर्मचारी से पूरा काम लेकर तय वेतन न देना, अनुचित कटौती करना या अनावश्यक देरी करना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (2227) میں حدیثِ قدسی ہے کہ اللہ تعالیٰ فرماتا ہے: 'تین اشخاص کے خلاف قیامت کے دن میں خود مدعی (مخالف) ہوں گا... ان میں سے تیسرا وہ شخص ہے جس نے کسی مزدور کو اجرت پر رکھا، اس سے پورا کام لیا اور پھر اس کی مزدوری نہ دی۔' یہ مزدور کے حقوق کے تحفظ پر اسلام کی شدید ترین وعید ہے۔",
+        "en": "In a powerful Hadith Qudsi in Sahih al-Bukhari (2227), Allah declares: 'I will be the adversary of three people on the Day of Resurrection... and a man who hired a laborer, received full work from him, yet did not pay him his wage.' This establishes labor justice as a sacred obligation.",
+        "ar": "في الحديث القدسي في صحيح البخاري (2227): ثلاثة أنا خصمهم يوم القيامة ... ورجل استأجر أجيراً فاستوفى منه ولم يعطه أجره.",
+        "hi": "सहीह बुख़ारी (2227) की हदीस-ए-क़ुदसी में अल्लाह फ़रमाता है कि क़यामत के दिन मैं स्वयं उस व्यक्ति के विरुद्ध वादी बनूँगा जिसने मज़दूर से पूरा काम लिया और उसकी मज़दूरी न दी।"
+      },
+      "examples": {
+        "ur": ["مزدور، مستری، ڈرائیور یا گھریلو ملازمہ کا کام مکمل ہونے کے بعد پیسے دینے میں ٹال مٹول کرنا یا کم دینا۔", "کمپنیوں کا فنڈز ہونے کے باوجود ملازمین کی تنخواہیں مہینوں روک رکھنا۔", "فری لانسر یا ٹھیکے دار سے کام کروا کر بلا عذر معاہدے سے مکر جانا۔"],
+        "en": ["Shortchanging or stalling daily laborers, drivers, or domestic workers after they finish their work.", "Employers delaying staff salaries for months despite having revenue.", "Receiving deliverables from freelancers or contractors and refusing to pay the invoice."],
+        "ar": ["المماطلة في أجور العمال والخدم أو الانتقاص منها.", "تأخير رواتب الموظفين شهوراً مع القدرة.", "أخذ عمل المستقلين والمقاولين دون دفع مستحقاتهم."],
+        "hi": ["मज़दूर, मिस्त्री या घरेलू सहायक का काम पूरा होने पर कम पैसे देना या टालना।", "कंपनी द्वारा पैसे होने पर भी महीनों वेतन रोकना।", "फ़्रीलांसर या ठेकेदार से काम लेकर भुगतान से मुकर जाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ مزدور کے گھر کا چولہا اس کی اجرت سے چلتا ہے؛ اس کا حق روکنا کمزور پر شدید ظلم اور اللہ کو اپنا مدعی بنا لینا ہے (بخاری 2227)۔",
+        "en": "Because workers depend on their wages to feed their families; withholding pay is severe oppression of the vulnerable that makes Allah Himself one's prosecutor (Bukhari 2227).",
+        "ar": "لأنه ظلم للضعفاء وتجويع لأسرهم، ويجعل الله تعالى خصماً للظالم يوم القيامة.",
+        "hi": "क्योंकि मज़दूर के परिवार की रोज़ी इसी पर निर्भर है; इसे रोकना कमज़ोरों पर घोर अन्याय है (बुख़ारी 2227)।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (2227) میں قیامت کے دن خود اللہ تعالیٰ کے مدعی بننے کی شدید وعید کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin based on the Hadith Qudsi in Sahih al-Bukhari (2227).",
+        "ar": "من أكبر الكبائر لكون الله تعالى خصماً لفاعله يوم القيامة (البخاري 2227).",
+        "hi": "सहीह बुख़ारी (2227) की अत्यंत कठोर चेतावनी के अनुसार यह सर्वसम्मति से बड़ा गुनाह है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_2227"],
+      "worldlyConsequences": {
+        "ur": "کاروبار کی برکت کا زوال، مزدوروں کی بددعا، لیبر کورٹ کے مقدمات اور عملے کی بددلی۔",
+        "en": "Destroys workplace morale and business blessings, invites labor-law penalties, and draws the prayers of the oppressed.",
+        "ar": "محق بركة العمل ودعوة المظلوم والملاحقة القضائية العمالية.",
+        "hi": "व्यापार से बरकत का अंत, मज़दूर की बद्दुआ और श्रम न्यायालय में क़ानूनी कार्यवाही।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن خود اللہ تعالیٰ اس ظالم کے خلاف مدعی ہوں گے، اور جس کا مدعی اللہ ہو وہ کبھی کامیاب نہیں ہو سکتا (بخاری 2227)۔",
+        "en": "Allah Himself will stand as the prosecutor against the employer on Judgment Day (Bukhari 2227).",
+        "ar": "مخاصمة الله تعالى له يوم القيامة (البخاري 2227).",
+        "hi": "क़यामत के दिन स्वयं अल्लाह उस ज़ालिम के विरुद्ध वादी होगा (बुख़ारी 2227)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مزدوروں کے خاندان فاقہ کشی اور قرض میں ڈوب جاتے ہیں اور طبقاتی نفرت بڑھتی ہے۔",
+        "en": "Drives working families into hunger and debt and deepens class resentment.",
+        "ar": "يُفقر أسر العمال ويزرع الكراهية الطبقية في المجتمع.",
+        "hi": "मज़दूरों के परिवार भुखमरी व क़र्ज़ में डूबते हैं और सामाजिक असंतोष बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کام شروع کرنے سے پہلے اجرت، وقت اور شرائط واضح طور پر طے کر لیں۔", "کام مکمل ہوتے ہی یا مقررہ تاریخ پر فوراً پوری اجرت ادا کریں۔", "مزدور کے ساتھ وقار، نرمی اور انصاف کا سلوک کریں۔"],
+        "en": ["Agree clearly on wages, scope, and pay date before work begins.", "Pay full wages promptly upon completion or on the exact payday.", "Treat all workers with dignity, gratitude, and fairness."],
+        "ar": ["تحديد الأجر والعمل بوضوح قبل البدء.", "المبادرة بصرف الأجر كاملاً فور الاستحقاق.", "معاملة العمال بالرحمة والإنصاف."],
+        "hi": ["काम शुरू करने से पहले मज़दूरी और शर्तें स्पष्ट तय करें।", "काम पूरा होते ही या तय तारीख़ पर तुरंत पूरा वेतन दें।", "कर्मचारियों के साथ सम्मान और न्याय का व्यवहार करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً تمام رکی ہوئی اجرتیں اور تنخواہیں مکمل ادا کریں۔", "مزدور یا ملازم سے تاخیر و زیادتی پر معذرت کریں اور اللہ سے سچی توبہ کریں۔", "اگر مزدور نہ مل سکے تو خوب تلاش کے بعد اس کے ورثاء کو دیں، ورنہ اس کی طرف سے صدقہ کریں۔"],
+        "en": ["Immediately pay every cent of withheld wages and overdue salaries.", "Apologize to the worker for the delay or unfairness and repent sincerely to Allah.", "If the worker cannot be found after thorough search, pay their heirs or give the sum in charity on their behalf."],
+        "ar": ["أداء كامل الأجر المستحق فوراً.", "الاعتذار للعامل والتوبة النصوح.", "التصدق بالأجر عنه إن تعذّر العثور عليه أو على ورثته بعد البحث الجاد."],
+        "hi": ["तुरंत पूरा बकाया वेतन अदा करें, मज़दूर से क्षमा माँगें और सच्ची तौबा करें; यदि वह न मिले तो उसके वारिसों को दें या उसकी ओर से सदक़ा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "مکمل رکی ہوئی اجرت کی فوری ادائیگی (یا ورثاء/تلاش کے بعد صدقہ) اور معذرت توبہ کی لازمی شرط ہے۔",
+        "en": "Full payment of withheld wages to the worker (or their heirs) is mandatory alongside repentance.",
+        "ar": "إيصال الأجر كاملاً للعامل أو ورثته شرط لتمام التوبة.",
+        "hi": "पूरी बकाया मज़दूरी श्रमिक या उसके वारिसों को लौटाना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "یہ حکم صحیح بخاری (2227) سے قطعی ثابت ہے؛ اس میں سرکاری، نجی، گھریلو اور فری لانس ہر قسم کے کارکن کی اجرت شامل ہے۔",
+        "en": "Decisively established by Bukhari (2227); covers every category of worker—manual laborers, domestic staff, corporate employees, and freelancers.",
+        "ar": "يشمل الحكم كل أنواع الأجراء والموظفين والعمال المنزليين والمستقلين دون استثناء.",
+        "hi": "यह नियम सहीह बुख़ारी (2227) से निश्चित है और हर प्रकार के मज़दूर, घरेलू सहायक, कर्मचारी व फ़्रीलांसर पर लागू है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 2227", "url": "https://sunnah.com/bukhari:2227" }
+      ],
+      "relatedSinIds": ["mistreating_employees_servants", "willful_debt_default", "general_oppression_zulm"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "hoarding_monopolizing_ihtikar",
+      "arabicName": "الاحتكار والتضييق على الناس في الأقوات",
+      "urduName": "ذخیرہ اندوزی اور مصنوعی قلت پیدا کرنا (احتکار)",
+      "englishName": "Unlawful Hoarding & Market Monopolization (Ihtikar)",
+      "hindiName": "जमाखोरी और कृत्रिम महंगाई पैदा करना (इह्तिकार)",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "labor_fairness",
+      "subcategoryLabel": { "ur": "مزدوروں، وراثت اور بازار کے حقوق", "en": "Workers, Inheritance & Market Justice", "ar": "حقوق العمال والمواريث والأسواق", "hi": "श्रमिकों, विरासत और बाज़ार के अधिकार" },
+      "definition": {
+        "ur": "عوام کی ضروریاتِ زندگی (خصوصاً خوراک اور ادویات) کو مارکیٹ سے خرید کر اس غرض سے روک لینا کہ مصنوعی قلت اور مہنگائی پیدا کر کے ناجائز منافع کمایا جائے۔",
+        "en": "Buying up essential goods (especially food, fuel, or medicine) and withholding them from the market to engineer artificial scarcity and price-gouge the public.",
+        "ar": "شراء السلع الضرورية وحبسها عن السوق وقت الحاجة لرفع أسعارها والإضرار بالناس.",
+        "hi": "आवश्यक वस्तुओं (भोजन, दवा आदि) को बाज़ार से खरीदकर रोक लेना ताकि कृत्रिम कमी और महंगाई बढ़ाकर अनुचित मुनाफ़ा कमाया जाए।"
+      },
+      "explanation": {
+        "ur": "صحیح مسلم (1605) میں رسول اللہ ﷺ کا واضح فرمان ہے: 'ذخیرہ اندوزی صرف گناہگار (خاطئ) شخص ہی کرتا ہے۔' فقہاء واضح کرتے ہیں کہ عام حالات میں کسان کا اپنی فصل محفوظ رکھنا یا تاجر کا معمول کا اسٹاک رکھنا احتکار نہیں، بلکہ ضرورت کے وقت عوام کو نقصان پہنچا کر قیمتیں چڑھانے کے لیے مال روکنا حرام احتکار ہے۔",
+        "en": "In Sahih Muslim (1605), the Prophet ﷺ declared: 'No one hoards except a sinner (Khati).' Jurists clarify that normal inventory storage or a farmer storing their harvest is NOT hoarding; prohibited Ihtikar is deliberately withholding essentials during scarcity to inflate prices and harm consumers.",
+        "ar": "في صحيح مسلم (1605): لا يحتكر إلا خاطئ (أي عاصٍ آثم). والتخزين التجاري المعتاد غير المضر بالسوق ليس احتكاراً، وإنما المحرم حبس الضروريات للإضرار بالناس ورفع الأسعار.",
+        "hi": "सहीह मुस्लिम (1605) में नबी ﷺ ने फ़रमाया कि जमाखोरी केवल गुनहगार ही करता है। सामान्य भंडारण नहीं, बल्कि ज़रूरत के समय कृत्रिम कमी कर महंगाई बढ़ाना हराम जमाखोरी है।"
+      },
+      "examples": {
+        "ur": ["رمضان، قحط یا وبا کے موقع پر آٹا، چینی، تیل یا جان بچانے والی ادویات گوداموں میں چھپا دینا۔", "چند تاجروں کا گٹھ جوڑ (Cartel) بنا کر سپلائی روکنا تاکہ قیمتیں دوگنی ہو جائیں۔", "عوام کی مجبوری کے وقت ضروری اشیاء پر بے تحاشا منافع خوری کرنا۔"],
+        "en": ["Hiding flour, sugar, oil, or life-saving medicines in warehouses during Ramadan, shortages, or emergencies.", "Forming business cartels to choke supply and double market prices.", "Price-gouging desperate families during disasters or crises."],
+        "ar": ["إخفاء المواد الغذائية أو الأدوية في الأزمات والمواسم لرفع سعرها.", "تواطؤ التجار لحبس السلع وإحداث أزمة مفتعلة.", "استغلال حاجة الناس في الكوارث."],
+        "hi": ["संकट, महामारी या रमज़ान में आटा, चीनी, तेल या ज़रूरी दवाएँ गोदामों में छिपा देना।", "व्यापारियों का गुट बनाकर आपूर्ति रोकना और दाम बढ़ाना।", "आपदा में लोगों की मजबूरी का लाभ उठाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ ذخیرہ اندوزی غریبوں کے منہ سے نوالہ چھیننے، پورے معاشرے پر اجتماعی ظلم کرنے اور معاشی بحران پیدا کرنے کا سبب ہے۔",
+        "en": "Because hoarding inflicts collective oppression on the public, starves the poor, and destabilizes the economy.",
+        "ar": "لأنه ظلم جماعي وتضييق على الفقراء وإفساد للسوق.",
+        "hi": "क्योंकि जमाखोरी ग़रीबों का निवाला छीनती है और पूरे समाज पर सामूहिक अन्याय है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "صحیح مسلم (1605) میں 'خاطئ' (سنگین گناہگار) کی وعید اور عوام کو شدید اجتماعی ضرر پہنچانے کی بنا پر کبیرہ گناہ شمار ہوتا ہے۔",
+        "en": "Classified as a major sin based on Sahih Muslim (1605) and the severe collective harm inflicted on society.",
+        "ar": "يعدّه كثير من العلماء من الكبائر لنص مسلم (1605) وعظم الضرر العام على الأمة.",
+        "hi": "सहीह मुस्लिम (1605) और समाज को होने वाली व्यापक क्षति के कारण इसे बड़ा गुनाह माना जाता है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["muslim_1605"],
+      "worldlyConsequences": {
+        "ur": "مال سے برکت کا خاتمہ، عوام کی نفرت و بددعا اور حکومت کی طرف سے قانونی ضبطگی و سزا۔",
+        "en": "Loss of blessings, public outrage, and legal seizure or prosecution by state authorities.",
+        "ar": "محق البركة وسخط الناس ومصادرة البضاعة قانونياً.",
+        "hi": "बरकत की समाप्ति, जनता की बद्दुआ और सरकार द्वारा क़ानूनी ज़ब्ती व दंड।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صحیح مسلم (1605) میں گناہگار (خاطئ) قرار دیے جانے کی وعید اور متاثرہ عوام پر ظلم کا حساب۔",
+        "en": "Declared sinful in Sahih Muslim (1605) with accountability for every needy family harmed.",
+        "ar": "إثم عظيم وحساب على التضييق على عباد الله.",
+        "hi": "सहीह मुस्लिम (1605) में गुनहगार ठहराए जाने की चेतावनी और पीड़ितों के हक़ का हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مہنگائی کا طوفان آتا ہے، کم آمدنی والے گھرانے فاقوں پر مجبور ہوتے ہیں اور سماجی بے چینی پھیلتی ہے۔",
+        "en": "Triggers runaway inflation, pushes low-income families into hardship, and fuels social unrest.",
+        "ar": "يُشعل الغلاء ويُفقر الأسر ذات الدخل المحدود ويزعزع الاستقرار.",
+        "hi": "महंगाई बढ़ती है, कम आय वाले परिवार संकट में पड़ते हैं और सामाजिक अशांति फैलती है।"
+      },
+      "preventionSteps": {
+        "ur": ["ضروری اشیاء کو بروقت مناسب منافع کے ساتھ مارکیٹ میں سپلائی کریں۔", "بحران کے وقت منافع خوری کے بجائے عوام کی سہولت کو ترجیح دیں۔", "تجارت میں اللہ کی برکت اور عوام کی دعاؤں کو سرمایہ سمجھیں۔"],
+        "en": ["Release essential goods steadily to the market at fair profit margins.", "Prioritize serving the community during shortages rather than exploiting crises.", "Value Allah's Barakah and people's goodwill over short-term windfalls."],
+        "ar": ["طرح السلع في السوق بسعر عادل دون حبس.", "التيسير على الناس في أوقات الشدة.", "طلب البركة الحلال لا الاستغلال."],
+        "hi": ["उचित लाभ पर आवश्यक वस्तुएँ समय पर बाज़ार में उपलब्ध कराएँ।", "संकट के समय मुनाफ़ाखोरी के बजाय जनसेवा को प्राथमिकता दें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً ذخیرہ شدہ مال کو منصفانہ بازار نرخ پر فروخت کے لیے نکال دیں۔", "اللہ سے سچی توبہ کریں اور آئندہ منصفانہ تجارت کا عہد کریں۔"],
+        "en": ["Immediately release hoarded stock to the market at fair prices.", "Repent sincerely to Allah and commit to ethical trade."],
+        "ar": ["إخراج السلع المحتكرة للسوق فوراً بسعر عادل.", "التوبة النصوح والالتزام بالإنصاف التجاري."],
+        "hi": ["तुरंत जमा किया गया माल उचित मूल्य पर बाज़ार में निकालें और सच्ची तौबा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "مال فوراً مارکیٹ میں لانا اور اگر احتکار سے کسی متعین خریدار سے ناجائز دھوکہ کیا ہو تو تلافی کرنا؛ عام عوام کے نقصان کی تلافی کے لیے کثرت سے صدقہ و خیرخواہی کرنا۔",
+        "en": "Release stock at fair prices immediately and give generously in charity to help affected needy families.",
+        "ar": "طرح البضاعة بسعر المثل والتصدق والإحسان للفقراء المتضررين.",
+        "hi": "उचित दाम पर माल बाज़ार में लाना और प्रभावित ग़रीबों के लिए दान व सहयोग करना।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء کے نزدیک اگر ذخیرہ اندوز مال نکالنے سے انکار کرے تو مجاز حکمران/عدالت اسے مناسب قیمت پر فروخت کرنے پر مجبور کر سکتی ہے۔ بعض فقہاء احتکار کو غذائی اجناس تک جبکہ مالکیہ و امام ابو یوسفؒ ہر اس شے تک وسیع کرتے ہیں جس کی قلت سے عوام کو ضرر ہو۔",
+        "en": "Jurists affirm that legitimate state authorities may compel hoarders to sell essential stock at fair market value. While some schools focus on staple foods, Maliki jurists and Imam Abu Yusuf extend the prohibition to any essential commodity whose withholding harms the public.",
+        "ar": "لولي الأمر إجبار المحتكر على البيع بسعر المثل؛ ويوسّع المالكية وأبو يوسف التحريم ليشمل كل ما يضر الناس حبسه.",
+        "hi": "वैध सरकार जमाखोर को उचित दाम पर माल बेचने के लिए बाध्य कर सकती है; अनेक विद्वानों के अनुसार यह नियम हर आवश्यक वस्तु पर लागू है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih Muslim 1605", "url": "https://sunnah.com/muslim:1605" }
+      ],
+      "relatedSinIds": ["commercial_fraud_adulteration", "excessive_love_of_dunya", "general_oppression_zulm"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "unjust_inheritance_denial",
+      "arabicName": "حرمان الورثة من الميراث الشرعي",
+      "urduName": "وراثت میں حق مارنا (خصوصاً بہنوں اور بیٹیوں کا حصہ دبانا)",
+      "englishName": "Denying Rightful Inheritance Shares (Especially Women's Shares)",
+      "hindiName": "विरासत में हक़ मारना (विशेषकर बहनों व बेटियों का हिस्सा दबाना)",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "labor_fairness",
+      "subcategoryLabel": { "ur": "مزدوروں، وراثت اور بازار کے حقوق", "en": "Workers, Inheritance & Market Justice", "ar": "حقوق العمال والمواريث والأسواق", "hi": "श्रमिकों, विरासत और बाज़ार के अधिकार" },
+      "definition": {
+        "ur": "میت کے ترکے کی تقسیم میں اللہ کے مقرر کردہ شرعی حصے (خصوصاً بیٹیوں، بہنوں، بیوہ یا کمزور ورثاء کے حصے) نہ دینا، جذباتی دباؤ سے معاف کروانا یا جعلی انتقال کر لینا۔",
+        "en": "Depriving rightful heirs—especially daughters, sisters, widows, or younger siblings—of their Quranically fixed inheritance shares through refusal, emotional pressure, or forged transfers.",
+        "ar": "منع بعض الورثة المستحقين (لا سيما الإناث أو الصغار) من نصيبهم الشرعي المفروض في القرآن أو التحايل لحرمانهم.",
+        "hi": "मृतक की संपत्ति के बँटवारे में अल्लाह द्वारा तय हिस्से (विशेषकर बेटियों, बहनों, विधवा या छोटे वारिसों के हिस्से) न देना या दबाव डालकर हड़प लेना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:11-14) میں اللہ تعالیٰ نے وراثت کے حصے خود تفصیل سے مقرر فرمائے اور آیت 14 میں واضح وعید سنائی کہ جو اللہ کی مقرر کردہ حدود سے تجاوز کرے گا اسے جہنم کی آگ اور رسوا کن عذاب کا سامنا ہوگا۔ صحیح بخاری (6732) میں فرائض (مقررہ حصے) حقداروں کو پہنچانے کا تاکیدی حکم دیا گیا ہے۔",
+        "en": "In Surah al-Nisa (4:11-14), Allah Himself legislated exact inheritance shares and immediately warned in verse 14 that whoever transgresses His limits faces the Fire and a humiliating punishment. Sahih al-Bukhari (6732) commands delivering the prescribed shares directly to those entitled to them.",
+        "ar": "قسّم الله المواريث بنفسه في سورة النساء (4:11-14) وتوعّد من يتعدى حدوده بالنار والعذاب المهين، وأمر البخاري (6732) بإلحاق الفرائض بأهلها.",
+        "hi": "क़ुरआन (4:11-14) में अल्लाह ने स्वयं विरासत के हिस्से तय किए हैं और आयत 14 में इन सीमाओं का उल्लंघन करने वालों के लिए अपमानजनक अज़ाब की चेतावनी दी है (बुख़ारी 6732)।"
+      },
+      "examples": {
+        "ur": ["رسم و رواج یا 'جہیز دے دیا ہے' کے بہانے بہنوں اور بیٹیوں کو زمین یا مکان سے محروم کرنا۔", "باپ کا زندگی میں بیٹوں کے نام ساری جائیداد کر کے بیٹیوں یا کسی بچے کو محروم کرنے کی نیت سے وصیت یا ہبہ کرنا۔", "وراثت تقسیم کرنے میں دہائیوں تک ٹال مٹول کر کے کمزور ورثاء کا حق کھا جانا۔"],
+        "en": ["Depriving sisters and daughters of land or property citing custom or saying 'we already paid for her wedding/dowry.'", "Transferring all assets to sons alone before death specifically to disinherit daughters.", "Stalling estate division for decades while controlling and profiting from family property."],
+        "ar": ["حرمان الأخوات والبنات من العقار والأراضي بحجة العرف أو جهاز الزواج.", "تخصيص الذكور بالهبة في الحياة بقصد حرمان الإناث.", "تأخير قسمة التركة سنوات للانتفاع بنصيب الضعفاء."],
+        "hi": ["रिवाज या 'दहेज दे दिया' कहकर बहनों व बेटियों को ज़मीन-जायदाद से वंचित करना।", "बेटियों को वंचित करने की नीयत से केवल बेटों के नाम संपत्ति करना।", "संपत्ति के बँटवारे में वर्षों टालमटोल कर कमज़ोर वारिसों का हक़ खाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ وراثت اللہ کا مقرر کردہ قطعی قانون ہے؛ حق مارنا حرام خوری، رشتہ داری توڑنے اور قرآنی حدود پامال کرنے کے مترادف ہے۔",
+        "en": "Because inheritance shares are fixed directly by Allah; denying them combines usurpation, breaking family ties, and defying explicit Quranic limits.",
+        "ar": "لأنه تعدٍّ على حدود الله الصريحة وأكل لمال حرام وقطيعة للرحم.",
+        "hi": "क्योंकि विरासत के हिस्से स्वयं अल्लाह ने तय किए हैं; इन्हें दबाना हरामखोरी, रिश्ते तोड़ना और क़ुरआनी सीमा का उल्लंघन है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:11-14) میں جہنم اور عذابِ مہین کی صریح وعید اور بخاری (6732) کی بنا پر بالاتفاق کبیرہ گناہ۔",
+        "en": "Unanimously a major sin given the explicit Fire warning directly following inheritance verses in Quran (4:14) and Bukhari (6732).",
+        "ar": "من أشد الكبائر بالإجماع بنص القرآن (4:14) والبخاري (6732).",
+        "hi": "क़ुरआन (4:14) की कठोर चेतावनी और बुख़ारी (6732) के अनुसार यह सर्वसम्मति से बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 11, "endAyah": 14, "contextNote": { "ur": "وراثت کے حصے اللہ کی مقرر کردہ حدود ہیں، ان سے تجاوز کرنے والوں پر سخت عذاب کی وعید ہے۔", "en": "Inheritance shares are Allah's limits; transgressing them carries severe punishment.", "ar": "تلك حدود الله ... ومن يعص الله ورسوله ويتعد حدوده يدخله ناراً.", "hi": "विरासत के हिस्से अल्लाह की तय सीमाएँ हैं; इनका उल्लंघन करने वालों के लिए कठोर अज़ाब की चेतावनी है।" } }
+      ],
+      "hadithIds": ["bukhari_6732"],
+      "worldlyConsequences": {
+        "ur": "بھائی بہنوں میں دائمی دشمنیاں، نسل در نسل عدالتی مقدمات اور ناجائز قبضے والے مال سے برکت کا خاتمہ۔",
+        "en": "Triggers lifelong sibling feuds, generational lawsuits, and strips blessings from the usurped estate.",
+        "ar": "عداوات دائمة بين الإخوة ومنازعات قضائية ومحق البركة.",
+        "hi": "भाई-बहनों में स्थायी दुश्मनी, वर्षों के मुक़दमे और हड़पी संपत्ति से बरकत का अंत।"
+      },
+      "afterlifeWarnings": {
+        "ur": "سورۃ النساء (4:14) میں حدودِ الٰہی توڑنے پر جہنم اور رسوا کن عذاب کی سخت ترین وعید ہے۔",
+        "en": "Quran 4:14 warns of the Fire and a humiliating punishment for transgressing Allah's inheritance laws.",
+        "ar": "الوعيد الشديد بالنار والعذاب المهين في سورة النساء (4:14).",
+        "hi": "सूरह अन-निसा (4:14) में जहन्नम और अपमानजनक अज़ाब की कड़ी चेतावनी है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خواتین اور بیوائیں معاشی طور پر بے سہارا ہوتی ہیں اور خاندانی رشتے ٹوٹ کر بکھر جاتے ہیں۔",
+        "en": "Leaves women, widows, and orphans financially vulnerable and shatters extended families.",
+        "ar": "يُضعف النساء والأرامل والأيتام ويقطّع الأرحام.",
+        "hi": "महिलाएँ, विधवाएँ और अनाथ आर्थिक रूप से असहाय हो जाते हैं तथा परिवार बिखर जाते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["میت کے انتقال کے فوراً بعد مستند عالم یا اسلامی وراثت کے قانون کے مطابق تمام ترکہ شفافیت سے تقسیم کریں۔", "بہنوں اور بیٹیوں پر کبھی جذباتی یا خاندانی دباؤ ڈال کر حصہ معاف نہ کروائیں۔", "اولاد کے درمیان تحائف و عطیات میں عدل و انصاف برقرار رکھیں۔"],
+        "en": ["Divide the estate transparently according to Islamic inheritance law promptly after death.", "Never use guilt, custom, or family pressure to make sisters or daughters 'forgive' their shares.", "Maintain fairness among children when giving lifetime gifts."],
+        "ar": ["المبادرة بقسمة التركة وفق الشرع بعد الوفاة دون تأخير.", "عدم إحراج الإناث أو الضغط عليهن للتنازل.", "العدل بين الأولاد في العطايا."],
+        "hi": ["मृत्यु के तुरंत बाद शरीअत के अनुसार पारदर्शिता से विरासत बाँटें।", "बहनों-बेटियों पर कभी भावनात्मक दबाव डालकर हिस्सा माफ़ न करवाएँ।", "संतानों के बीच न्याय बनाए रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ کے حضور سچی توبہ کریں۔", "جن ورثاء کا حق دبایا یا روکا ہو انہیں ان کا پورا شرعی حصہ (اور اس عرصے میں اس حصے سے حاصل شدہ منافع/کرایہ) حوالے کریں اور معافی مانگیں۔", "اگر کوئی وارث وفات پا چکا ہو تو اس کا حصہ اس کے ورثاء کو ادا کریں۔"],
+        "en": ["Repent sincerely to Allah.", "Deliver the full rightful share—plus fair accounting of income generated from it—to every excluded heir and ask forgiveness.", "If an excluded heir has died, pay their share directly to their heirs."],
+        "ar": ["التوبة النصوح إلى الله.", "تسليم كل وارث نصيبه الشرعي كاملاً مع ما نتج عنه من عوائد وطلب عفوه.", "تسليم النصيب لورثة الوارث إن كان قد توفي."],
+        "hi": ["सच्ची तौबा करें, वंचित वारिसों (या उनके वारिसों) को उनका पूरा शरई हिस्सा और उसका लाभ सौंपकर क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "ہر محروم وارث (یا اس کی اولاد) کو اس کا پورا شرعی حصہ ادا کرنا توبہ کی لازمی اور ناقابلِ معافی شرط ہے۔",
+        "en": "Full restoration of every deprived heir's Quranic share (or to their heirs) is strictly mandatory.",
+        "ar": "رد النصيب الشرعي الكامل لكل وارث محروم أو لورثته شرط حتمي لتمام التوبة.",
+        "hi": "प्रत्येक वंचित वारिस को उसका पूरा क़ुरआनी हिस्सा लौटाना तौबा के लिए अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "علماء نے واضح کیا ہے کہ شرم، مروت یا خاندانی خوف کی وجہ سے بہن یا بیٹی کا زبانی 'معاف کر دیا' کہنا شرعاً معتبر رضا مندی نہیں جب تک پہلے اس کا حصہ الگ کر کے اس کے اختیار میں نہ دیا جائے۔",
+        "en": "Scholars warn that a sister's verbal 'waiver' made out of social shame or fear of losing family ties is NOT genuine consent unless she is freely offered full ownership first.",
+        "ar": "التنازل عن الميراث حياءً أو تحت ضغط العرف لا يُطيب المال لآخذه؛ بل تُملّك حقها كاملاً أولاً باختيار حر.",
+        "hi": "विद्वान स्पष्ट करते हैं कि सामाजिक संकोच या पारिवारिक दबाव में बहन-बेटी द्वारा 'माफ़' कहना सच्ची सहमति नहीं है; पहले उन्हें पूरा अधिकार सौंपना आवश्यक है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:11-14", "url": "https://quran.com/4/11-14" },
+        { "title": "Sahih al-Bukhari 6732", "url": "https://sunnah.com/bukhari:6732" }
+      ],
+      "relatedSinIds": ["consuming_orphan_wealth", "severing_family_ties", "usurpation_land_ghasb"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "unlawful_earnings_haram_income",
+      "arabicName": "أكل السحت والكسب الحرام",
+      "urduName": "حرام کمائی اور ناجائز ذرائع سے رزق حاصل کرنا",
+      "englishName": "Earning & Consuming Unlawful Income (Haram Earnings)",
+      "hindiName": "हराम कमाई और अवैध स्रोतों से धन अर्जित करना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "unlawful_trade",
+      "subcategoryLabel": { "ur": "حرام کمائی اور ناجائز کاروباری طریقے", "en": "Unlawful Income & Trade Practices", "ar": "الكسب الحرام والبيوع المنهي عنها", "hi": "हराम कमाई और अवैध व्यापार" },
+      "definition": {
+        "ur": "شریعت کے ممنوع ذرائع (سود، رشوت، جوا، فراڈ، شراب، فحاشی، چوری یا حرام اشیاء کی تجارت) سے دولت کمانا اور استعمال کرنا۔",
+        "en": "Acquiring and consuming income from Islamically prohibited sources such as riba, bribery, gambling, scams, alcohol, theft, or illicit trade.",
+        "ar": "تحصيل المال من وجوه محرمة شرعاً كالربا والرشوة والقمار والاحتيال وبيع المحرمات.",
+        "hi": "सूद, रिश्वत, जुआ, धोखाधड़ी, शराब, चोरी या अन्य हराम स्रोतों से धन कमाना और उपयोग करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (2:188، 4:29) میں باطل طریقوں سے مال کھانے کی قطعی ممانعت ہے۔ صحیح بخاری (2059) میں اس فتنے سے خبردار کیا گیا کہ ایک وقت آئے گا جب آدمی پرواہ نہیں کرے گا کہ مال حلال سے آیا یا حرام سے، اور صحیح مسلم (1015) میں فرمایا گیا کہ اللہ پاک ہے اور پاک مال ہی قبول فرماتا ہے، اور حرام کھانے پہننے والے کی دعا قبول نہیں ہوتی۔",
+        "en": "The Quran (2:188, 4:29) categorically forbids devouring wealth unjustly. Bukhari (2059) warns of a time when people stop caring whether their income is Halal or Haram, and Sahih Muslim (1015) states that Allah is Pure and accepts only what is pure, illustrating how unlawful food and clothing block the acceptance of supplications.",
+        "ar": "حرّم الله أكل المال بالباطل (2:188)، وحذّر البخاري (2059) من زمان لا يبالي المرء فيه أمن حلال أخذ المال أم من حرام، وبيّن مسلم (1015) أن الحرام مانع من إجابة الدعاء.",
+        "hi": "क़ुरआन (2:188, 4:29), सहीह बुख़ारी (2059) और मुस्लिम (1015) में स्पष्ट है कि अल्लाह केवल पाक और हलाल कमाई ही क़बूल करता है और हराम खाने से दुआएँ रुक जाती हैं।"
+      },
+      "examples": {
+        "ur": ["شراب، منشیات، جوا، فحش پلیٹ فارمز یا سودی کاروبار سے آمدنی حاصل کرنا۔", "آن لائن فراڈ، ہیکنگ، پائریسی یا جعلی اسکیموں کے ذریعے پیسے کمانا۔", "حلال اور حرام کی تمیز کیے بغیر صرف زیادہ منافع کو معیار بنانا۔"],
+        "en": ["Profiting from alcohol, narcotics, gambling, explicit media, or interest-based lending.", "Earning through online scams, phishing, hacking, or fraudulent schemes.", "Choosing jobs or investments purely by return without verifying Halal compliance."],
+        "ar": ["التكسب من الخمور أو المخدرات أو القمار أو الربا.", "الاحتيال الإلكتروني والاختراق والمخططات الوهمية.", "اللامبالاة بمصدر الدخل طالما يدرّ ربحاً."],
+        "hi": ["शराब, नशा, जुआ, अश्लीलता या सूद के कारोबार से कमाई।", "ऑनलाइन ठगी, हैकिंग या फ़र्ज़ी योजनाओं से धन कमाना।", "हलाल-हराम देखे बिना केवल अधिक मुनाफ़े को लक्ष्य बनाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ حرام رزق دعاؤں اور عبادات کی قبولیت میں رکاوٹ بنتا ہے، دل کو سخت کرتا ہے اور خاندان کی برکت و تربیت تباہ کر دیتا ہے۔",
+        "en": "Because unlawful sustenance blocks answered prayers, hardens the heart, and strips blessings from one's home and family.",
+        "ar": "لأنه يمنع إجابة الدعاء ويُقسي القلب ويُذهب بركة الأهل والأولاد.",
+        "hi": "क्योंकि हराम रोज़ी दुआओं की क़बूलियत रोकती है, दिल सख़्त करती है और परिवार की बरकत मिटा देती है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (2:188، 4:29) اور صحیح بخاری (2059) و مسلم (1015) کی رو سے حرام کمائی بالاتفاق کبیرہ گناہ ہے۔",
+        "en": "Unanimously a major sin based on Quran (2:188, 4:29), Sahih al-Bukhari (2059), and Sahih Muslim (1015).",
+        "ar": "من الكبائر بالإجماع بنص القرآن (2:188، 4:29) وصحيح مسلم (1015).",
+        "hi": "क़ुरआन (2:188, 4:29) और सहीह मुस्लिम (1015) के अनुसार यह सर्वसम्मति से बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 188, "endAyah": 188, "contextNote": { "ur": "آپس میں ناحق طریقے سے مال کھانے کی قطعی ممانعت۔", "en": "Categorical prohibition against devouring wealth unjustly.", "ar": "ولا تأكلوا أموالكم بينكم بالباطل.", "hi": "आपस में अवैध तरीके से माल खाने की स्पष्ट मनाही।" } },
+        { "surahNumber": 4, "startAyah": 29, "endAyah": 29, "contextNote": { "ur": "صرف باہمی رضامندی کی حلال تجارت ہی جائز ہے۔", "en": "Only lawful commerce by mutual consent is permissible.", "ar": "إلا أن تكون تجارة عن تراض منكم.", "hi": "केवल आपसी सहमति का हलाल व्यापार ही जायज़ है।" } }
+      ],
+      "hadithIds": ["muslim_1015", "bukhari_2059"],
+      "worldlyConsequences": {
+        "ur": "دعاؤں کی عدم قبولیت، دولت ہونے کے باوجود بے سکونی اور برکت کا مٹ جانا۔",
+        "en": "Unanswered prayers, inner emptiness despite wealth, and frequent calamities draining the money.",
+        "ar": "ردّ الدعاء والضيق النفسي ومحق البركة رغم كثرة المال.",
+        "hi": "दुआओं का क़बूल न होना, दौलत होने पर भी बेचैनी और बरकत का ख़त्म होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن مال کے ذرائع آمدنی اور خرچ دونوں کے بارے میں سخت حساب ہوگا، اور حرام مال پر جہنم کی وعید ہے۔",
+        "en": "Strict reckoning on Judgment Day regarding how wealth was earned and spent, with grave warnings for unlawful consumption.",
+        "ar": "السؤال الشديد عن المال من أين اكتسبه وفيم أنفقه، والوعيد بالنار.",
+        "hi": "क़यामत के दिन धन कहाँ से कमाया और कहाँ ख़र्च किया, दोनों का कड़ा हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "حرام رزق سے پلنے والی نسل میں دینی حساسیت کمزور ہوتی ہے اور معاشرے میں کرپشن و لالچ پھیلتا ہے۔",
+        "en": "Weakens moral sensitivity within households and normalizes unethical shortcuts across society.",
+        "ar": "يُفسد تربية الأبناء ويُشيع الفساد المالي في المجتمع.",
+        "hi": "परिवार की नैतिक संवेदनशीलता कमज़ोर होती है और समाज में भ्रष्टाचार बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کوئی بھی نیا کاروبار، سرمایہ کاری یا ملازمت شروع کرنے سے پہلے اس کے حلال ہونے کی شرعی تحقیق کریں۔", "مشتبہ ذرائع سے بچیں اور کم مگر پاک حلال رزق پر قناعت کریں۔", "اللہ سے حلال و کشادہ رزق کی دعا کرتے رہیں۔"],
+        "en": ["Verify Islamic permissibility before starting any job, trade, or investment.", "Avoid doubtful income streams and be content with modest pure Halal provision.", "Supplicate regularly for pure, lawful sustenance."],
+        "ar": ["السؤال عن الحكم الشرعي قبل أي مشروع أو استثمار.", "تجنب الشبهات والقناعة بالحلال ولو قلّ.", "الدعاء بالرزق الحلال الطيب."],
+        "hi": ["कोई भी नया काम या निवेश शुरू करने से पहले उसके हलाल होने की पुष्टि करें।", "संदिग्ध कमाई से बचें और कम पर शुद्ध हलाल रोज़ी पर संतोष रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً حرام کمائی کا ذریعہ ترک کر کے حلال روزگار تلاش کریں۔", "جو حرام مال کسی متعین شخص سے چھینا یا دھوکے سے لیا ہو اسے مالک کو لوٹائیں؛ اور جو حرام کاروبار (جیسے سود/جوا) سے حاصل ہو اس کا موجودہ بچا ہوا حصہ فقراء یا فلاحی کاموں میں بغیر ثواب کی نیت کے نکال کر تخلص کریں۔"],
+        "en": ["Leave the unlawful source immediately and seek Halal livelihood.", "Return any wealth usurped from specific people to its owners; purge remaining proceeds of inherently Haram trades by giving them to the poor/public welfare without expecting charity reward."],
+        "ar": ["ترك مصدر الكسب الحرام فوراً.", "رد ما أُخذ ظلماً لأصحابه، والتخلص من سائر المال الحرام بصرفه في مصالح الفقراء تخلصاً.", "التوبة النصوح."],
+        "hi": ["तुरंत हराम कमाई छोड़ें, किसी का हड़पा धन मालिक को लौटाएँ और शेष अवैध धन को बिना सवाब की नीयत के ग़रीबों में निकालकर सच्ची तौबा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "مظلوموں کے حقوق کی واپسی، حرام مال سے تخلص، اور آئندہ 100 فیصد حلال آمدنی کا التزام لازم ہے۔",
+        "en": "Return wronged parties' money, purge unlawful balances, and commit strictly to Halal earnings.",
+        "ar": "رد المظالم والتخلص من السحت والالتزام بالكسب الطيب.",
+        "hi": "पीड़ितों के हक़ लौटाना, अवैध धन से छुटकारा पाना और हलाल कमाई अपनाना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "جو حرام مال لاعلمی یا توبہ سے پہلے کھا پی کر خرچ ہو چکا ہو، سچی توبہ سے اللہ اسے معاف فرما دیتا ہے (بشرطیکہ کسی بندے کا متعین حق نہ ہو، ورنہ اس کا ادا کرنا لازم ہے)۔",
+        "en": "Scholars clarify that Haram wealth spent before repentance (when not owed to specific wronged people) is forgiven upon sincere repentance, while remaining Haram balances must be purged and human rights restored.",
+        "ar": "ما استُهلك قبل التوبة من كسب محرم ليس فيه حق لآدمي يغفره الله بالتوبة، أما الباقي بيده فيتخلص منه، وحقوق العباد لا بد من ردّها.",
+        "hi": "विद्वानों के अनुसार तौबा से पहले ख़र्च हो चुका धन (जिसमें किसी इंसान का हक़ न हो) सच्ची तौबा से माफ़ हो जाता है, जबकि बचा हुआ अवैध धन निकालना और इंसानों के हक़ लौटाना अनिवार्य है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:188", "url": "https://quran.com/2/188" },
+        { "title": "Quran 4:29", "url": "https://quran.com/4/29" },
+        { "title": "Sahih Muslim 1015", "url": "https://sunnah.com/muslim:1015" },
+        { "title": "Sahih al-Bukhari 2059", "url": "https://sunnah.com/bukhari:2059" }
+      ],
+      "relatedSinIds": ["riba_usury", "bribery_rishwah", "gambling_maysir"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "false_swearing_to_sell_goods",
+      "arabicName": "الحلف الكاذب لترويج السلعة",
+      "urduName": "مال بیچنے کے لیے جھوٹی قسمیں کھانا",
+      "englishName": "Swearing False Oaths to Sell Merchandise",
+      "hindiName": "सामान बेचने के लिए झूठी क़समें खाना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "unlawful_trade",
+      "subcategoryLabel": { "ur": "حرام کمائی اور ناجائز کاروباری طریقے", "en": "Unlawful Income & Trade Practices", "ar": "الكسب الحرام والبيوع المنهي عنها", "hi": "हराम कमाई और अवैध व्यापार" },
+      "definition": {
+        "ur": "خریدار کو قائل کرنے اور سامان مہنگا بیچنے کے لیے مال کی قیمتِ خرید، معیار یا اصلیت پر اللہ کی جھوٹی قسم کھانا۔",
+        "en": "Swearing false oaths in Allah's Name about cost price, quality, or origin of goods to persuade buyers and boost sales.",
+        "ar": "الحلف بالله كذباً على ثمن السلعة أو جودتها لترغيب المشتري وترويج البضاعة.",
+        "hi": "ग्राहक को मनाने और सामान बेचने के लिए लागत, गुणवत्ता या असलियत पर अल्लाह की झूठी क़सम खाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (3:77) میں اللہ کی قسموں کو تھوڑی قیمت کے بدلے بیچنے پر سخت وعید ہے، صحیح بخاری (2087) میں فرمایا گیا کہ جھوٹی قسم مال تو بکوا دیتی ہے لیکن برکت مٹا دیتی ہے، اور صحیح مسلم (106) میں جھوٹی قسم سے مال بیچنے والے کو ان تین افراد میں شمار کیا گیا جن سے قیامت کے دن اللہ رحمت کے ساتھ کلام نہیں فرمائے گا۔",
+        "en": "The Quran (3:77) condemns trading Allah's oaths for a paltry gain. Sahih al-Bukhari (2087) warns that false swearing may sell the merchandise, yet it wipes out all blessing (Barakah). Sahih Muslim (106) lists the seller who promotes goods via false oaths among three people Allah will neither speak to mercifully nor purify on Judgment Day.",
+        "ar": "في البخاري (2087): الحلف منفقَة للسلعة ممحقة للبركة، وفي مسلم (106) المنفق سلعته بالحلف الكاذب من الثلاثة الذين لا يكلمهم الله يوم القيامة ولا يزكيهم.",
+        "hi": "सहीह बुख़ारी (2087) में झूठी क़सम से सामान की बरकत मिटने और मुस्लिम (106) में क़यामत के दिन अल्लाह की रहमत से वंचित होने की कठोर चेतावनी है।"
+      },
+      "examples": {
+        "ur": ["دکاندار کا جھوٹ بول کر قسم کھانا کہ 'واللہ مجھے خود اتنے کی پڑی ہے' حالانکہ کم میں خریدی ہو۔", "استعمال شدہ یا نقلی چیز پر اللہ کی قسم کھا کر اصلی یا نئی بتانا۔", "بازار میں گاہک کو قائل کرنے کے لیے بات بات پر جھوٹی قسمیں کھانا۔"],
+        "en": ["A shopkeeper swearing 'By Allah, this cost me this exact price' when they bought it for less.", "Swearing by Allah that a refurbished or fake item is brand new and original.", "Habitually invoking Allah's Name falsely during sales pitches."],
+        "ar": ["حلف البائع كذباً على سعر الشراء.", "الحلف أن السلعة أصلية أو جديدة وهي مستعملة أو مقلدة.", "كثرة الحلف الكاذب لجذب الزبائن."],
+        "hi": ["दुकानदार का झूठी क़सम खाना कि 'क़सम से मुझे इतने की ही पड़ी है।'", "पुरानी या नक़ली चीज़ को क़सम खाकर असली बताना।", "ग्राहक को लुभाने के लिए बार-बार झूठी क़समें खाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اس میں چند روپوں کی خاطر اللہ کے عظیم نام کی توہین، خریدار سے فریب اور برکت کی تباہی شامل ہے۔",
+        "en": "Because it cheapens Allah's sacred Name for trivial profit, deceives the buyer, and destroys all Barakah.",
+        "ar": "لما فيه من الاستهانة باسم الله العظيم لأجل عرض دنيوي وخداع المشتري.",
+        "hi": "क्योंकि इसमें थोड़े से लाभ के लिए अल्लाह के पवित्र नाम का अनादर और ग्राहक से धोखा शामिल है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (3:77) اور صحیح مسلم (106) میں اللہ کی رحمت سے دوری و دردناک عذاب کی وعید کی بنا پر کبیرہ گناہ۔",
+        "en": "Major sin based on Quran (3:77), Sahih al-Bukhari (2087), and the severe warning in Sahih Muslim (106).",
+        "ar": "من الكبائر بنص القرآن (3:77) والوعيد الشديد في صحيح مسلم (106).",
+        "hi": "क़ुरआन (3:77) और सहीह मुस्लिम (106) की कठोर चेतावनी के अनुसार यह बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 3, "startAyah": 77, "endAyah": 77, "contextNote": { "ur": "اپنی قسموں کے بدلے تھوڑی قیمت خریدنے والوں کے لیے دردناک عذاب کی وعید۔", "en": "Severe warning against exchanging Allah's oaths for a paltry worldly price.", "ar": "إن الذين يشترون بعهد الله وأيمانهم ثمناً قليلاً.", "hi": "अपनी क़समों के बदले थोड़ा सांसारिक लाभ लेने वालों के लिए दर्दनाक अज़ाब की चेतावनी।" } }
+      ],
+      "hadithIds": ["bukhari_2087", "muslim_106"],
+      "worldlyConsequences": {
+        "ur": "کمائی سے برکت کا مٹ جانا (بخاری 2087) اور دھوکہ کھلنے پر گاہکوں کا اعتماد ختم ہونا۔",
+        "en": "Wipes out blessing from earnings (Bukhari 2087) and destroys customer loyalty when discovered.",
+        "ar": "محق البركة في التجارة وسقوط ثقة الزبائن.",
+        "hi": "कमाई से बरकत का मिटना (बुख़ारी 2087) और ग्राहकों का भरोसा टूटना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن اللہ ان سے رحمت کے ساتھ کلام نہ فرمائے گا، نہ پاک کرے گا اور ان کے لیے دردناک عذاب ہوگا (مسلم 106)۔",
+        "en": "Allah will not speak to them mercifully, nor purify them, and they face painful punishment (Muslim 106).",
+        "ar": "لا يكلمهم الله يوم القيامة ولا ينظر إليهم ولا يزكيهم ولهم عذاب أليم (مسلم 106).",
+        "hi": "क़यामत के दिन अल्लाह उनसे रहमत से बात न करेगा और दर्दनाक अज़ाब होगा (मुस्लिम 106)।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "بازار میں سچائی اور اعتماد کا ماحول ختم ہوتا ہے اور تاجروں کی ساکھ متاثر ہوتی ہے۔",
+        "en": "Creates distrust in marketplaces and stains the reputation of honest merchants.",
+        "ar": "يفسد أخلاق السوق ويُضعف الثقة بين البائع والمشتري.",
+        "hi": "बाज़ार में सच्चाई और भरोसे का माहौल समाप्त होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["خرید و فروخت میں قسم کھانا بالکل ترک کر دیں (سچی قسم بھی کثرت سے کھانا ناپسندیدہ ہے)۔", "مال کی صحیح خوبی اور مناسب قیمت سچائی سے بیان کریں۔", "سچے اور امانت دار تاجر کے بلند مرتبے کو یاد رکھیں۔"],
+        "en": ["Stop swearing oaths altogether during sales—even truthful oaths should be avoided in business.", "State product quality and fair prices honestly without exaggeration.", "Remember the lofty rank of the honest, trustworthy merchant."],
+        "ar": ["ترك الحلف تماماً في البيع والشراء.", "الاكتفاء بالصدق والبيان في عرض السلع.", "استحضار فضل التاجر الصدوق الأمين."],
+        "hi": ["खरीद-फ़रोख़्त में क़सम खाना पूरी तरह छोड़ दें।", "सच्चाई से सामान की गुणवत्ता और उचित मूल्य बताएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی ندامت اور توبہ کریں۔", "اگر کسی گاہک کو جھوٹی قسم سے دھوکہ دیا ہو تو اسے رقم واپس کرنے یا سودا منسوخ کرنے کا اختیار دیں (اور نامعلوم گاہکوں کا اضافی دھوکہ صدقہ کریں)۔"],
+        "en": ["Repent sincerely to Allah.", "Offer misled buyers a refund or fair price adjustment; for untraceable buyers, give estimated overcharges to charity on their behalf."],
+        "ar": ["التوبة النصوح.", "رد الفرق أو تخيير المشتري المخدوع في الفسخ، والتصدق عن المجهولين."],
+        "hi": ["अल्लाह से सच्ची तौबा करें, ठगे गए ग्राहक को पैसा लौटाएँ या सौदा रद्द करने का विकल्प दें और अज्ञात ग्राहकों की ओर से सदक़ा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "دھوکہ کھانے والے خریدار کا حق بحال کرنا (رقم واپسی یا واپسی کا اختیار) اور سچی توبہ لازم ہے۔",
+        "en": "Offer refunds or compensation to deceived buyers alongside sincere repentance.",
+        "ar": "إرجاع الحق للمشتري المخدوع ورد الفرق المالي إن وُجد.",
+        "hi": "धोखा खाए ग्राहक का हक़ लौटाना और सच्ची तौबा करना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "تاجر کے لیے اپنی قیمتِ خرید بتانا ضروری نہیں؛ وہ سیدھی قیمتِ فروخت بتا کر حلال منافع لے سکتا ہے، لہٰذا جھوٹ یا قسم کی کوئی ضرورت ہی نہیں۔",
+        "en": "A seller is never obligated to disclose their wholesale cost; simply state your selling price honestly and earn lawful profit without ever lying or swearing.",
+        "ar": "لا يجب على البائع إخبار المشتري بسعر التكلفة، فيكفي أن يذكر سعر البيع بصدق دون كذب ولا حلف.",
+        "hi": "व्यापारी के लिए खरीद मूल्य बताना आवश्यक नहीं है; वह सीधे विक्रय मूल्य बताकर ईमानदारी से हलाल लाभ कमा सकता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 3:77", "url": "https://quran.com/3/77" },
+        { "title": "Sahih al-Bukhari 2087", "url": "https://sunnah.com/bukhari:2087" },
+        { "title": "Sahih Muslim 106", "url": "https://sunnah.com/muslim:106" }
+      ],
+      "relatedSinIds": ["false_oath_yameen_ghamoos", "concealing_defects_in_sales", "commercial_fraud_adulteration"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "najsh_fake_bidding",
+      "arabicName": "النجش والتلاعب المصطنع بالأسعار",
+      "urduName": "نجش (قیمت چڑھانے کے لیے جعلی بولی لگانا اور جعلی ریویوز)",
+      "englishName": "Fake Bidding, Shill Reviews & Price Manipulation (Najsh)",
+      "hindiName": "नजश (कीमत बढ़ाने के लिए नक़ली बोली और फ़र्ज़ी रिव्यू)",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "unlawful_trade",
+      "subcategoryLabel": { "ur": "حرام کمائی اور ناجائز کاروباری طریقے", "en": "Unlawful Income & Trade Practices", "ar": "الكسب الحرام والبيوع المنهي عنها", "hi": "हराम कमाई और अवैध व्यापार" },
+      "definition": {
+        "ur": "خود خریدنے کا ارادہ نہ ہونے کے باوجود محض دوسرے خریدار کو دھوکہ دے کر قیمت بڑھوانے کے لیے جعلی بولی لگانا یا جھوٹی تعریف و جعلی ریویوز لکھوانا۔",
+        "en": "Placing fake bids in auctions without intending to buy, or posting fabricated positive reviews and shill endorsements purely to inflate prices and lure real buyers.",
+        "ar": "الزيادة في ثمن السلعة ممن لا يريد شراءها ليغرّ غيره، ومثله التقييمات الوهمية لتضليل المشترين.",
+        "hi": "स्वयं खरीदने का इरादा न होने पर भी केवल दाम बढ़ाने के लिए नक़ली बोली लगाना या ग्राहकों को फँसाने के लिए फ़र्ज़ी रिव्यू लिखवाना।"
+      },
+      "explanation": {
+        "ur": "متفق علیہ حدیث (بخاری 2142، مسلم 1516) میں رسول اللہ ﷺ نے 'نجش' سے صراحتاً منع فرمایا ہے۔ جدید کاروبار میں پراپرٹی یا نیلامی میں اپنے آدمی بٹھا کر بولی چڑھوانا، یا ای کامرس ویب سائٹس پر پیسے دے کر جعلی 5-اسٹار ریویوز خریدنا عین نجش اور دھوکہ دہی ہے۔",
+        "en": "In Sahih al-Bukhari (2142) and Sahih Muslim (1516), the Prophet ﷺ explicitly forbade Najsh (shill bidding). In modern commerce, planting fake bidders in real-estate/auto auctions or paying for fake 5-star product reviews online directly mirrors prohibited Najsh.",
+        "ar": "نهى النبي ﷺ في الصحيحين عن النجش (البخاري 2142، مسلم 1516)، ومن صوره المعاصرة المزادات الوهمية وشراء التقييمات الكاذبة في المتاجر الإلكترونية.",
+        "hi": "सहीह बुख़ारी (2142) और मुस्लिम (1516) में नबी ﷺ ने 'नजश' से स्पष्ट मना किया है। आधुनिक व्यापार में नीलामी में नक़ली बोली लगवाना या ऑनलाइन फ़र्ज़ी 5-स्टार रिव्यू खरीदना इसी श्रेणी में आता है।"
+      },
+      "examples": {
+        "ur": ["پراپرٹی، گاڑی یا منڈی کی نیلامی میں بیچنے والے کے ساتھی کا جعلی اونچی بولی لگانا۔", "آن لائن اسٹور یا ایپ پر پیسے دے کر جھوٹے 5-اسٹار ریویوز اور جعلی آرڈرز بنوانا۔", "مارکیٹ میں مصنوعی مانگ دکھانے کے لیے جھوٹا ہجوم یا جعلی خریدار کھڑے کرنا۔"],
+        "en": ["Having a seller's accomplice place fake high bids at a property, car, or livestock auction.", "Buying fake 5-star reviews and staged testimonials on e-commerce platforms.", "Staging fake queues or hype to trick buyers into overpaying."],
+        "ar": ["اتفاق البائع مع شخص لرفع السعر في المزاد دون نية الشراء.", "شراء تقييمات وتعليقات وهمية لمنتجات إلكترونية.", "إيهام الناس بإقبال كاذب لرفع السعر."],
+        "hi": ["प्रॉपर्टी या गाड़ी की नीलामी में विक्रेता के साथी द्वारा नक़ली ऊँची बोली लगाना।", "ऑनलाइन स्टोर पर पैसे देकर नक़ली 5-स्टार रिव्यू लिखवाना।", "दाम बढ़ाने के लिए बनावटी भीड़ या माँग दिखाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ خریدار کے ساتھ کھلا فریب، قیمتوں میں مصنوعی بگاڑ اور حرام تعاون پر مبنی دھوکہ ہے۔",
+        "en": "Because it manipulates buyers through collusion, distorts fair market pricing, and violates honest trade.",
+        "ar": "لأنه خداع وتغرير بالمشتري وتعاون على الإثم والغش.",
+        "hi": "क्योंकि यह मिलीभगत से ग्राहक को ठगना और बाज़ार मूल्य में कृत्रिम हेराफेरी करना है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (2142) اور مسلم (1516) سے بالاتفاق حرام ہے؛ جعلی بولی سے اگر خریدار کو بڑا مالی نقصان (غبنِ فاحش) ہو تو گناہ کی شدت کبیرہ تک پہنچ جاتی ہے۔",
+        "en": "Unanimously prohibited by Bukhari (2142) and Muslim (1516); classified as a serious sin that escalates to major sin when causing significant financial exploitation.",
+        "ar": "محرم بالإجماع (البخاري 2142، مسلم 1516)، ويعظم إثمه بقدر الغبن والضرر الواقع على المشتري.",
+        "hi": "सहीह बुख़ारी (2142) और मुस्लिम (1516) के अनुसार यह सर्वसम्मति से हराम है और बड़ा आर्थिक नुक़सान होने पर गंभीर गुनाह बन जाता है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_2142", "muslim_1516"],
+      "worldlyConsequences": {
+        "ur": "خریدار کا مالی نقصان، کاروباری ساکھ کی تباہی اور پلیٹ فارم یا قانون کی طرف سے پابندیاں۔",
+        "en": "Financial harm to buyers, loss of merchant credibility, platform bans, and consumer fraud penalties.",
+        "ar": "خسارة المشتري وسقوط سمعة البائع وحظر الحسابات والمساءلة.",
+        "hi": "ग्राहक का आर्थिक नुक़सान, व्यापारिक साख की हानि और क़ानूनी व प्लेटफ़ॉर्म प्रतिबंध।"
+      },
+      "afterlifeWarnings": {
+        "ur": "صریح نبوی ممانعت کی خلاف ورزی، دھوکہ دہی اور ناحق کمائے گئے زائد مال کا حساب۔",
+        "en": "Accountability for violating an explicit Prophetic ban and consuming inflated unlawful gains.",
+        "ar": "مخالفة النهي النبوي وأكل الفارق المالي بالخداع.",
+        "hi": "स्पष्ट नबवी मनाही का उल्लंघन और धोखे से कमाए अतिरिक्त धन का हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "نیلامیوں اور آن لائن خریداری سے لوگوں کا اعتماد ختم ہو جاتا ہے۔",
+        "en": "Destroys consumer confidence in auctions, real estate, and online marketplaces.",
+        "ar": "يفقد الناس الثقة في المزادات والتجارة الإلكترونية.",
+        "hi": "नीलामियों और ऑनलाइन व्यापार से आम लोगों का भरोसा उठ जाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["نیلامی میں صرف اسی وقت بولی لگائیں جب آپ واقعی خریدنا چاہتے ہوں۔", "صرف حقیقی صارفین کے سچے ریویوز ہی شائع ہونے دیں۔", "ایسی کسی مارکیٹنگ یا ایجنسی سروس سے انکار کریں جو جعلی ریویوز بیچے۔"],
+        "en": ["Bid in auctions only when you genuinely intend to purchase.", "Allow only authentic reviews from real verified customers.", "Refuse marketing services that sell fake reviews or shill engagement."],
+        "ar": ["عدم المزايدة إلا بنية الشراء الحقيقية.", "الاقتصار على تقييمات العملاء الحقيقيين.", "رفض خدمات التقييمات الوهمية."],
+        "hi": ["नीलामी में तभी बोली लगाएँ जब वास्तव में खरीदना हो।", "केवल वास्तविक ग्राहकों के सच्चे रिव्यू ही रखें।", "फ़र्ज़ी रिव्यू बेचने वाली सेवाओं से दूर रहें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً جعلی بولی اور جعلی ریویوز کا سلسلہ بند کریں اور جعلی ریویوز حذف کروائیں۔", "اگر کسی خریدار سے جعلی بولی کے ذریعے مارکیٹ ریٹ سے زیادہ رقم لی ہو تو اسے فرق واپس کریں یا واپسی کا اختیار دیں۔", "اللہ سے سچی توبہ کریں۔"],
+        "en": ["Immediately stop shill bidding and remove fake reviews.", "Refund excess overcharges to deceived buyers or grant them the right to cancel the sale.", "Repent sincerely to Allah."],
+        "ar": ["إيقاف النجش وحذف التقييمات الكاذبة فوراً.", "رد الغبن للمشتري أو تخييره في فسخ البيع.", "التوبة النصوح."],
+        "hi": ["तुरंत नक़ली बोली व फ़र्ज़ी रिव्यू बंद करें, ठगे गए ग्राहक को अतिरिक्त राशि लौटाएँ या सौदा रद्द करने का विकल्प दें और सच्ची तौबा करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "خریدار کو غبنِ فاحش کی صورت میں سودا منسوخ کرنے کا حق یا زائد رقم کی واپسی لازم ہے۔",
+        "en": "Deceived buyers who suffered excessive overpricing must be offered cancellation or refund of the unfair difference.",
+        "ar": "إثبات خيار الفسخ للمشتري أو رد فارق الغبن.",
+        "hi": "धोखे से अधिक दाम देने वाले ग्राहक को सौदा रद्द करने का अधिकार या अतिरिक्त राशि की वापसी अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "معمول کی سچی نیلامی (بیعِ مزایدہ) جس میں تمام بولی لگانے والے حقیقی خریدار ہوں، بالاتفاق جائز ہے؛ حرام صرف جعلی بولی (نجش) ہے۔",
+        "en": "Genuine open auctions where all bidders sincerely intend to buy are completely lawful; only shill bidding (Najsh) is prohibited.",
+        "ar": "بيع المزايدة الحقيقي جائز بالإجماع؛ وإنما المحرم هو النجش الصوري.",
+        "hi": "सच्ची नीलामी जिसमें सभी बोली लगाने वाले वास्तविक खरीदार हों, पूरी तरह जायज़ है; केवल नक़ली बोली हराम है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 2142", "url": "https://sunnah.com/bukhari:2142" },
+        { "title": "Sahih Muslim 1516", "url": "https://sunnah.com/muslim:1516" }
+      ],
+      "relatedSinIds": ["commercial_fraud_adulteration", "concealing_defects_in_sales", "false_swearing_to_sell_goods"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "concealing_defects_in_sales",
+      "arabicName": "كتمان عيوب السلعة عند البيع",
+      "urduName": "بیچتے وقت سامان کا عیب چھپانا",
+      "englishName": "Concealing Defects in Merchandise During a Sale",
+      "hindiName": "सामान बेचते समय उसका दोष छिपाना",
+      "categoryId": "financial_business_sins",
+      "subcategoryId": "unlawful_trade",
+      "subcategoryLabel": { "ur": "حرام کمائی اور ناجائز کاروباری طریقے", "en": "Unlawful Income & Trade Practices", "ar": "الكسب الحرام والبيوع المنهي عنها", "hi": "हराम कमाई और अवैध व्यापार" },
+      "definition": {
+        "ur": "کسی چیز (گاڑی، مکان، موبائل، جانور یا سامان) کا معلوم عیب یا نقص خریدار سے جان بوجھ کر چھپا کر فروخت کرنا۔",
+        "en": "Knowingly hiding a defect, accident history, or malfunction in an item (car, home, phone, goods) from a buyer to complete a sale.",
+        "ar": "إخفاء عيب معلوم في المبيع (كسيارة أو عقار أو جهاز) عن المشتري بقصد إتمام الصفقة.",
+        "hi": "किसी वस्तु (गाड़ी, मकान, मोबाइल या सामान) की ज्ञात खराबी को ग्राहक से जानबूझकर छिपाकर बेचना।"
+      },
+      "explanation": {
+        "ur": "قرآن (4:29) میں باہمی سچی رضامندی کی تجارت کا حکم ہے، اور صحیح بخاری (2079) میں رسول اللہ ﷺ نے فرمایا: 'اگر خریدار اور بیچنے والا سچ بولیں اور (عیب و خوبی) واضح کر دیں تو ان کی تجارت میں برکت ڈال دی جاتی ہے، اور اگر عیب چھپائیں اور جھوٹ بولیں تو ان کے سودے کی برکت مٹا دی جاتی ہے۔' نیز صحیح مسلم (102) میں دھوکہ دہی پر سخت ممانعت ہے۔",
+        "en": "The Quran (4:29) requires genuine mutual consent in trade. Sahih al-Bukhari (2079) teaches: 'If buyer and seller speak the truth and make everything clear, their transaction will be blessed; but if they conceal and lie, the blessing of their transaction will be wiped out.' Sahih Muslim (102) reinforces the ban on all deceit.",
+        "ar": "في البخاري (2079): فإن صدقا وبيّنا بورك لهما في بيعهما وإن كتما وكذبا محقت بركة بيعهما، وفي مسلم (102) النهي القاطع عن الغش.",
+        "hi": "सहीह बुख़ारी (2079) के अनुसार सच बोलने और दोष स्पष्ट करने से व्यापार में बरकत होती है, जबकि दोष छिपाने और झूठ बोलने से सौदे की बरकत मिट जाती है।"
+      },
+      "examples": {
+        "ur": ["حادثہ زدہ گاڑی کا رنگ و پینٹ کر کے یا میٹر پیچھے کر کے 'بے عیب' کہہ کر بیچنا۔", "خراب موبائل، لیپ ٹاپ یا مشینری کی مرمت چھپا کر نئی یا مکمل درست بتا کر فروخت کرنا۔", "مکان کی سیم، لیکیج یا قانونی تنازعے کو خریدار سے مخفی رکھنا۔"],
+        "en": ["Repainting an accident-damaged car or rolling back its odometer to sell it as untouched.", "Hiding water damage or repairs in a used phone or appliance.", "Concealing structural leaks, dampness, or legal disputes when selling a house."],
+        "ar": ["إخفاء حوادث السيارة أو التلاعب بعداد الكيلومترات.", "بيع جهاز مستعمل به عطل خفي دون بيانه.", "كتمان عيوب البناء أو النزاعات القانونية عند بيع عقار."],
+        "hi": ["दुर्घटनाग्रस्त गाड़ी का पेंट या मीटर बदलकर उसे बेदाग़ बताकर बेचना।", "ख़राब मोबाइल या मशीन की खराबी छिपाकर बेचना।", "मकान की सीलन या क़ानूनी विवाद खरीदार से छिपाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ عیب چھپانا دھوکہ دہی ہے، خریدار کی رضامندی کو باطل کرتا ہے اور کاروبار سے برکت ختم کر دیتا ہے (بخاری 2079)۔",
+        "en": "Because concealing defects deceives the buyer, invalidates informed consent, and wipes out blessing from the transaction (Bukhari 2079).",
+        "ar": "لأنه غش يُبطل الرضا الحقيقي ويمحق بركة البيع (البخاري 2079).",
+        "hi": "क्योंकि दोष छिपाना धोखाधड़ी है, ग्राहक की सही सहमति नष्ट करता है और व्यापार की बरकत मिटा देता है।"
+      },
+      "classification": "major",
+      "classificationEvidence": {
+        "ur": "قرآن (4:29)، بخاری (2079) اور مسلم (102)؛ عمداً بڑا عیب چھپا کر خریدار کو نقصان پہنچانا دھوکہ دہی کے باب میں کبیرہ گناہ ہے۔",
+        "en": "Based on Quran (4:29), Bukhari (2079), and Muslim (102); knowingly concealing material defects to defraud a buyer falls under prohibited commercial fraud.",
+        "ar": "يدخل في الغش المحرم بنص البخاري (2079) ومسلم (102) ويعظم إثمه بقدر ضرر العيب.",
+        "hi": "क़ुरआन (4:29), बुख़ारी (2079) और मुस्लिम (102) के अनुसार जानबूझकर बड़ा दोष छिपाना गंभीर धोखाधड़ी है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 29, "endAyah": 29, "contextNote": { "ur": "باہمی سچی رضامندی سے تجارت کی جائے، باطل طریقے سے مال نہ کھایا جائے۔", "en": "Trade must be by genuine informed mutual consent, never unjust consumption.", "ar": "إلا أن تكون تجارة عن تراض منكم.", "hi": "व्यापार आपसी सच्ची सहमति से होना चाहिए, धोखे से नहीं।" } }
+      ],
+      "hadithIds": ["bukhari_2079", "muslim_102"],
+      "worldlyConsequences": {
+        "ur": "برکت کا خاتمہ، جھگڑے، عدالتی واپسی اور تاجر کی ساکھ کی تباہی۔",
+        "en": "Loss of Barakah, bitter disputes, legal returns, and ruined trust.",
+        "ar": "محق البركة والنزاعات القضائية وخسارة ثقة العملاء.",
+        "hi": "बरकत का अंत, झगड़े और व्यापारी की साख का नुक़सान।"
+      },
+      "afterlifeWarnings": {
+        "ur": "دھوکہ دہی پر نبوی وعید (مسلم 102) اور خریدار کے مالی نقصان کا آخرت میں حساب۔",
+        "en": "Warning of deceit (Muslim 102) and accountability for the buyer's financial loss on Judgment Day.",
+        "ar": "وعيد الغش والمحاسبة على إضرار المشتري يوم القيامة.",
+        "hi": "धोखे की नबवी चेतावनी और ग्राहक के नुक़सान का आख़िरत में हिसाब।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خریدار محنت کی کمائی کھو بیٹھتے ہیں اور گاڑیوں یا عمارتوں کے خفیہ عیب جان لیوا حادثات کا سبب بھی بن سکتے ہیں۔",
+        "en": "Drains buyers' hard-earned savings, and hidden mechanical or structural defects can even cause fatal accidents.",
+        "ar": "يُضيّع مدخرات الناس وقد تسبب العيوب المخفية في السيارات والمباني حوادث قاتلة.",
+        "hi": "ग्राहकों की मेहनत की कमाई डूबती है और गाड़ियों या इमारतों के छिपे दोष जानलेवा हादसे भी करा सकते हैं।"
+      },
+      "preventionSteps": {
+        "ur": ["فروخت سے پہلے ہر معلوم خامی یا مرمت خریدار کو واضح طور پر بتا دیں۔", "اپنے بھائی کے لیے وہی پسند کریں جو اپنے لیے پسند کرتے ہیں۔", "خریدار کو معائنہ (Inspection) کا پورا موقع دیں۔"],
+        "en": ["Disclose every known flaw, repair, or history openly before finalizing the sale.", "Treat buyers with the exact honesty you wish for when buying.", "Give buyers full opportunity to inspect the item fairly."],
+        "ar": ["بيان كل عيب معلوم للمشتري بوضوح قبل العقد.", "محبة الخير للمشتري كما تحبه لنفسك.", "تمكين المشتري من الفحص الكامل."],
+        "hi": ["बेचने से पहले हर ज्ञात खराबी व मरम्मत स्पष्ट बता दें।", "ग्राहक के साथ वही ईमानदारी बरतें जो आप स्वयं खरीदते समय चाहते हैं।", "ग्राहक को जाँच का पूरा अवसर दें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اللہ سے سچی توبہ کریں۔", "خریدار سے رابطہ کر کے عیب واضح کریں اور اسے پورا اختیار دیں کہ چاہے سامان واپس کر کے پوری رقم لے لے یا عیب کی قیمت (ارْش) واپس لے کر راضی ہو جائے۔"],
+        "en": ["Repent sincerely to Allah.", "Contact the buyer, disclose the defect honestly, and offer them the choice to return the item for a full refund or receive fair price compensation."],
+        "ar": ["التوبة النصوح.", "إخبار المشتري بالعيب وتخييره بين ردّ المبيع واسترداد الثمن أو أخذ تعويض العيب (الأرش)."],
+        "hi": ["सच्ची तौबा करें, ग्राहक को दोष स्पष्ट बताएँ और उसे सामान लौटाकर पूरा पैसा लेने या उचित मुआवज़ा पाने का विकल्प दें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "خریدار کو 'خیارِ عیب' (سامان واپسی یا نقصان کے برابر رقم واپسی) دینا شرعاً لازم ہے؛ اگر خریدار نہ ملے تو عیب کے بقدر رقم اس کی طرف سے صدقہ کریں۔",
+        "en": "Granting the buyer the Islamic right of return (Khiyar al-Ayb) or fair price reduction is mandatory; if unreachable, donate the unfair difference on their behalf.",
+        "ar": "إعطاء المشتري خيار العيب (الفسخ أو الأرش)، والتصدق بقيمة الفرق عنه إن تعذّر الوصول إليه.",
+        "hi": "ग्राहक को वापसी का अधिकार या दोष के बराबर मुआवज़ा देना अनिवार्य है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر کوئی ایسا خفیہ عیب ہو جس کا خود بیچنے والے کو بھی بالکل علم نہ تھا تو بیچنے والا گناہگار نہیں ہوتا، البتہ ظاہر ہونے پر خریدار کو شریعت کے مطابق واپسی (خیارِ عیب) کا حق حاصل رہتا ہے۔",
+        "en": "If the seller genuinely did not know about a hidden defect, they bear no sin; however, once discovered, Islamic commercial law still grants the buyer the right of return or adjustment (Khiyar al-Ayb).",
+        "ar": "إذا لم يعلم البائع بالعيب فلا إثم عليه، ويبقى للمشتري حق خيار العيب عند اكتشافه.",
+        "hi": "यदि विक्रेता को स्वयं दोष का पता न हो तो उस पर गुनाह नहीं होता, लेकिन पता चलने पर ग्राहक को वापसी का अधिकार मिलता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:29", "url": "https://quran.com/4/29" },
+        { "title": "Sahih al-Bukhari 2079", "url": "https://sunnah.com/bukhari:2079" },
+        { "title": "Sahih Muslim 102", "url": "https://sunnah.com/muslim:102" }
+      ],
+      "relatedSinIds": ["commercial_fraud_adulteration", "false_swearing_to_sell_goods", "najsh_fake_bidding"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    }
+  ]
+}

@@ -1,0 +1,3667 @@
+{
+  "libraryName": "Noor-e-Hidayat-7 Complete Huqooq-ul-Ibad Educational Library",
+  "schemaVersion": 1,
+  "totalTopics": 146,
+  "pagesPerTopicTarget": 20,
+  "languagesSupported": [
+    "ur",
+    "en",
+    "ar",
+    "hi"
+  ],
+  "totalTargetPageInstances": 11680,
+  "verifiedCompletedTopics": 146,
+  "referenceRegistry": [
+    {
+      "bookId": "book_uthaymeen_rights",
+      "title": "Rights and Duties in Islam (The Innate Rights According to Islamic Laws)",
+      "author": "Shaykh Muhammad ibn Salih al-Uthaymeen",
+      "publisherOrInstitution": "IslamHouse",
+      "url": "https://islamhouse.com/en/books/2827777/",
+      "pdfUrl": "https://d1.islamhouse.com/data/en/ih_books/single2/en_Rights_and_duties_in_islam.pdf",
+      "accessNote": "Verified bibliographic metadata, 10-chapter structure (including Third Right: Parents), and public chapter summaries."
+    },
+    {
+      "bookId": "book_ashsheha_human_rights",
+      "title": "Human Rights in Islam and Common Misconceptions",
+      "author": "Dr. Abd Ar-Rahman bin Abd Al-Karim Ash-Sheha",
+      "publisherOrInstitution": "IslamLand",
+      "url": "https://www.islamland.com/bis/books/human-rights-in-islam-and-common-misconceptions-1432798897",
+      "accessNote": "Verified structure covering Five Essential Necessities (Daruriyyat), Parents and Family Rights, Public Duties, and Misconception Replies."
+    },
+    {
+      "bookId": "book_sachedina_ethics",
+      "title": "Islamic Ethics: Fundamental Aspects of Human Conduct",
+      "author": "Abdulaziz Sachedina",
+      "publisherOrInstitution": "Oxford University Press (2022)",
+      "url": "https://academic.oup.com/book/43872",
+      "accessNote": "Verified publisher table of contents and chapter abstracts; copyrighted full text not directly reproduced."
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "rights_01_parents",
+      "departmentId": "dept_rights",
+      "order": 1,
+      "title": {
+        "en": "1. Parents' Rights (Huqooq-ul-Walidayn)",
+        "ur": "1. والدین کے حقوق (حقوق الوالدین)",
+        "ar": "١. حقوق الوالدين",
+        "hi": "1. माता-पिता के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_01_parents.json"
+    },
+    {
+      "topicId": "rights_02_children",
+      "departmentId": "dept_rights",
+      "order": 2,
+      "title": {
+        "en": "2. Children's Rights (Huqooq-ul-Awlad)",
+        "ur": "2. اولاد کے حقوق (حقوقِ اولاد)",
+        "ar": "٢. حقوق الأبناء والبنات",
+        "hi": "2. संतान के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_02_children.json.gz"
+    },
+    {
+      "topicId": "rights_03_husband",
+      "departmentId": "dept_rights",
+      "order": 3,
+      "title": {
+        "en": "3. Husband's Rights & Mutual Partnership",
+        "ur": "3. شوہر کے حقوق اور باہمی رفاقت",
+        "ar": "٣. حقوق الزوج وضوابطها",
+        "hi": "3. पति के अधिकार और सीमाएं"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_03_husband.json.gz"
+    },
+    {
+      "topicId": "rights_04_wife",
+      "departmentId": "dept_rights",
+      "order": 4,
+      "title": {
+        "en": "4. Wife's Rights (Huqooq-uz-Zawjah)",
+        "ur": "4. بیوی کے حقوق (حقوقِ زوجہ)",
+        "ar": "٤. حقوق الزوجة",
+        "hi": "4. पत्नी के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_04_wife.json.gz"
+    },
+    {
+      "topicId": "rights_05_siblings",
+      "departmentId": "dept_rights",
+      "order": 5,
+      "title": {
+        "en": "5. Siblings' Rights (Brothers & Sisters)",
+        "ur": "5. بہن بھائیوں کے حقوق",
+        "ar": "٥. حقوق الإخوة والأخوات",
+        "hi": "5. भाई-बहनों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_05_siblings.json.gz"
+    },
+    {
+      "topicId": "rights_06_relatives",
+      "departmentId": "dept_rights",
+      "order": 6,
+      "title": {
+        "en": "6. Extended Relatives' Rights (Silah Rahmi)",
+        "ur": "6. رشتہ داروں کے حقوق (صلہ رحمی)",
+        "ar": "٦. صلة الرحم وحقوق الأقارب",
+        "hi": "6. रिश्तेदारों के अधिकार (सिला रहमी)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_06_relatives.json.gz"
+    },
+    {
+      "topicId": "rights_07_neighbors",
+      "departmentId": "dept_rights",
+      "order": 7,
+      "title": {
+        "en": "7. Neighbors' Rights (Huqooq-ul-Jar)",
+        "ur": "7. ہمسایوں کے حقوق (حقوقِ جار)",
+        "ar": "٧. حقوق الجار",
+        "hi": "7. पड़ोसियों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_07_neighbors.json.gz"
+    },
+    {
+      "topicId": "rights_08_guests_hosts",
+      "departmentId": "dept_rights",
+      "order": 8,
+      "title": {
+        "en": "8. Guests' & Hosts' Mutual Rights",
+        "ur": "8. مہمان اور میزبان کے باہمی حقوق",
+        "ar": "٨. حقوق الضيف والمضيف",
+        "hi": "8. मेहमान और मेज़बान के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_08_guests_hosts.json.gz"
+    },
+    {
+      "topicId": "rights_09_orphans",
+      "departmentId": "dept_rights",
+      "order": 9,
+      "title": {
+        "en": "9. Orphans' Rights (Huqooq-ul-Yatama)",
+        "ur": "9. یتیموں کے حقوق (حقوقِ یتامیٰ)",
+        "ar": "٩. حقوق الأيتام",
+        "hi": "9. अनाथों (यतीमों) के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_09_orphans.json.gz"
+    },
+    {
+      "topicId": "rights_10_widows",
+      "departmentId": "dept_rights",
+      "order": 10,
+      "title": {
+        "en": "10. Widows' Rights (Huqooq-ul-Aramil)",
+        "ur": "10. بیواؤں کے حقوق",
+        "ar": "١٠. حقوق الأرامل",
+        "hi": "10. विधवाओं के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_10_widows.json.gz"
+    },
+    {
+      "topicId": "rights_11_poor_indebted",
+      "departmentId": "dept_rights",
+      "order": 11,
+      "title": {
+        "en": "11. Poor, Needy & Indebted Persons' Rights",
+        "ur": "11. غریبوں، مسکینوں اور مقروضوں کے حقوق",
+        "ar": "١١. حقوق الفقراء والمساكين والغارمين",
+        "hi": "11. ग़रीबों, ज़रूरतमंदों और क़र्ज़दारों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_11_poor_indebted.json.gz"
+    },
+    {
+      "topicId": "rights_12_elders",
+      "departmentId": "dept_rights",
+      "order": 12,
+      "title": {
+        "en": "12. Elders' & Senior Citizens' Rights",
+        "ur": "12. بزرگوں کے حقوق",
+        "ar": "١٢. حقوق كبار السن",
+        "hi": "12. बुज़ुर्गों और वरिष्ठ नागरिकों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_12_elders.json.gz"
+    },
+    {
+      "topicId": "rights_13_sick",
+      "departmentId": "dept_rights",
+      "order": 13,
+      "title": {
+        "en": "13. Sick Persons' Rights (Iyadat-ul-Mareed)",
+        "ur": "13. مریضوں کے حقوق (عیادتِ مریض)",
+        "ar": "١٣. حقوق المرضى وآداب العيادة",
+        "hi": "13. बीमार व्यक्तियों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_13_sick.json.gz"
+    },
+    {
+      "topicId": "rights_14_disabled",
+      "departmentId": "dept_rights",
+      "order": 14,
+      "title": {
+        "en": "14. Persons With Disabilities' Rights",
+        "ur": "14. معذور (خصوصی) افراد کے حقوق",
+        "ar": "١٤. حقوق ذوي الإعاقة والهمم",
+        "hi": "14. दिव्यांग व्यक्तियों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_14_disabled.json.gz"
+    },
+    {
+      "topicId": "rights_15_travelers",
+      "departmentId": "dept_rights",
+      "order": 15,
+      "title": {
+        "en": "15. Travelers' & Wayfarers' Rights (Ibn as-Sabil)",
+        "ur": "15. مسافروں اور راہگیروں کے حقوق (ابن السبیل)",
+        "ar": "١٥. حقوق المسافر وابن السبيل",
+        "hi": "15. यात्रियों और राहगीरों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_15_travelers.json.gz"
+    },
+    {
+      "topicId": "rights_16_workers",
+      "departmentId": "dept_rights",
+      "order": 16,
+      "title": {
+        "en": "16. Workers', Laborers' & Employees' Rights",
+        "ur": "16. مزدوروں اور ملازمین کے حقوق",
+        "ar": "١٦. حقوق العمال والموظفين",
+        "hi": "16. मज़दूरों और कर्मचारियों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_16_workers.json.gz"
+    },
+    {
+      "topicId": "rights_17_employers",
+      "departmentId": "dept_rights",
+      "order": 17,
+      "title": {
+        "en": "17. Employers' & Business Owners' Rights",
+        "ur": "17. آجر اور کاروباری مالکان کے حقوق",
+        "ar": "١٧. حقوق أرباب العمل والمؤسسات",
+        "hi": "17. नियोक्ता और व्यापार मालिकों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_17_employers.json.gz"
+    },
+    {
+      "topicId": "rights_18_inheritance_debts",
+      "departmentId": "dept_rights",
+      "order": 18,
+      "title": {
+        "en": "18. Inheritance, Debts & Contracts Rights",
+        "ur": "18. وراثت، قرض اور معاہدوں کے حقوق",
+        "ar": "١٨. حقوق الميراث والديون والعقود",
+        "hi": "18. विरासत, कर्ज़ और अनुबंधों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_18_inheritance_debts.json.gz"
+    },
+    {
+      "topicId": "rights_19_teachers",
+      "departmentId": "dept_rights",
+      "order": 19,
+      "title": {
+        "en": "19. Teachers' & Scholars' Rights",
+        "ur": "19. اساتذہ اور علماء کے حقوق",
+        "ar": "١٩. حقوق المعلمين والعلماء",
+        "hi": "19. शिक्षकों और विद्वानों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_19_teachers.json.gz"
+    },
+    {
+      "topicId": "rights_20_students",
+      "departmentId": "dept_rights",
+      "order": 20,
+      "title": {
+        "en": "20. Students' Rights",
+        "ur": "20. طلبہ کے حقوق",
+        "ar": "٢٠. حقوق الطلاب والطالبات",
+        "hi": "20. छात्रों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_20_students.json.gz"
+    },
+    {
+      "topicId": "rights_21_friends",
+      "departmentId": "dept_rights",
+      "order": 21,
+      "title": {
+        "en": "21. Friends' & Companions' Rights",
+        "ur": "21. دوستوں اور ساتھیوں کے حقوق",
+        "ar": "٢١. حقوق الأصدقاء والصحبة",
+        "hi": "21. मित्रों और साथियों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_21_friends.json.gz"
+    },
+    {
+      "topicId": "rights_22_leaders_judges",
+      "departmentId": "dept_rights",
+      "order": 22,
+      "title": {
+        "en": "22. Leaders', Judges' & Public Officials' Duties",
+        "ur": "22. حکمرانوں، قاضیوں اور سرکاری عہدیداروں کے حقوق و فرائض",
+        "ar": "٢٢. واجبات القضاة والحكام والموظفين العموميين",
+        "hi": "22. शासकों, न्यायाधीशों व लोक अधिकारियों के कर्तव्य"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_22_leaders_judges.json.gz"
+    },
+    {
+      "topicId": "rights_23_citizens",
+      "departmentId": "dept_rights",
+      "order": 23,
+      "title": {
+        "en": "23. Citizens' & Community Members' Rights",
+        "ur": "23. شہریوں اور اہلِ محلہ کے حقوق",
+        "ar": "٢٣. حقوق المواطنين والمجتمع المدني",
+        "hi": "23. नागरिकों और समुदाय के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_23_citizens.json.gz"
+    },
+    {
+      "topicId": "rights_24_minorities",
+      "departmentId": "dept_rights",
+      "order": 24,
+      "title": {
+        "en": "24. Non-Muslim Citizens' & Minorities' Rights",
+        "ur": "24. غیر مسلم شہریوں اور اقلیتوں کے حقوق",
+        "ar": "٢٤. حقوق المواطنين غير المسلمين والأقليات",
+        "hi": "24. ग़ैर-मुस्लिम नागरिकों और अल्पसंख्यकों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_24_minorities.json.gz"
+    },
+    {
+      "topicId": "rights_25_refugees",
+      "departmentId": "dept_rights",
+      "order": 25,
+      "title": {
+        "en": "25. Refugees' & Displaced Persons' Rights",
+        "ur": "25. مہاجرین اور بے گھر افراد کے حقوق",
+        "ar": "٢٥. حقوق اللاجئين والنازحين",
+        "hi": "25. शरणार्थियों और विस्थापित व्यक्तियों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_25_refugees.json.gz"
+    },
+    {
+      "topicId": "rights_26_prisoners",
+      "departmentId": "dept_rights",
+      "order": 26,
+      "title": {
+        "en": "26. Prisoners' & Accused Persons' Rights",
+        "ur": "26. قیدیوں اور ملزمان کے حقوق",
+        "ar": "٢٦. حقوق السجناء والمتهمين",
+        "hi": "26. क़ैदियों और अभियुक्तों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_26_prisoners.json.gz"
+    },
+    {
+      "topicId": "rights_27_consumers",
+      "departmentId": "dept_rights",
+      "order": 27,
+      "title": {
+        "en": "27. Consumers' & Buyers' Rights",
+        "ur": "27. صارفین اور خریداروں کے حقوق",
+        "ar": "٢٧. حقوق المستهلكين والمشترين",
+        "hi": "27. उपभोक्ताओं और खरीदारों के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_27_consumers.json.gz"
+    },
+    {
+      "topicId": "rights_28_dignity_privacy",
+      "departmentId": "dept_rights",
+      "order": 28,
+      "title": {
+        "en": "28. Human Dignity & Digital/Home Privacy",
+        "ur": "28. انسانی وقار اور نجی زندگی کا تحفظ",
+        "ar": "٢٨. كرامة الإنسان وحماية الخصوصية",
+        "hi": "28. मानव गरिमा और निजता (प्राइवेसी) के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_28_dignity_privacy.json.gz"
+    },
+    {
+      "topicId": "rights_29_deceased",
+      "departmentId": "dept_rights",
+      "order": 29,
+      "title": {
+        "en": "29. Rights of the Deceased (Janazah, Debts & Honor)",
+        "ur": "29. میت کے حقوق: تجہیز و تکفین، قرض، وصیت اور احترام",
+        "ar": "٢٩. حقوق الميت: التجهيز والديون والوصية والستر",
+        "hi": "29. दिवंगत (मय्यित) के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_29_deceased.json.gz"
+    },
+    {
+      "topicId": "rights_30_environment",
+      "departmentId": "dept_rights",
+      "order": 30,
+      "title": {
+        "en": "30. Animals, Plants, Water & Environmental Rights",
+        "ur": "30. جانوروں، پودوں، پانی اور ماحول کے حقوق",
+        "ar": "٣٠. حقوق الحيوان والنبات والماء والبيئة",
+        "hi": "30. पशुओं, वृक्षों, जल और पर्यावरण के अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_uthaymeen_rights",
+        "book_ashsheha_human_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/rights_30_environment.json.gz"
+    },
+    {
+      "topicId": "faraid_01",
+      "departmentId": "dept_faraid",
+      "order": 1,
+      "title": {
+        "en": "What is Ilm-ul-Faraid (Science of Inheritance)?",
+        "ur": "علم الفرائض (وراثت کا شرعی علم) کیا ہے؟",
+        "ar": "ما هو علم الفرائض والمواريث؟",
+        "hi": "इल्म-उल-फ़राइज़ (विरासत का विज्ञान) क्या है?"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_01.json.gz"
+    },
+    {
+      "topicId": "faraid_02",
+      "departmentId": "dept_faraid",
+      "order": 2,
+      "title": {
+        "en": "Importance in Quran & Sunnah (Boundaries of Allah)",
+        "ur": "قرآن و سنت میں وراثت کی اہمیت (حدود اللہ)",
+        "ar": "أهمية المواريث في القرآن والسنة (حدود الله)",
+        "hi": "क़ुरआन और सुन्नत में विरासत का महत्व (अल्लाह की सीमाएं)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_02.json.gz"
+    },
+    {
+      "topicId": "faraid_03",
+      "departmentId": "dept_faraid",
+      "order": 3,
+      "title": {
+        "en": "Four Duties Before Distributing the Estate",
+        "ur": "ترکہ تقسیم کرنے سے پہلے چار لازمی حقوق",
+        "ar": "الحقوق الأربعة المتعلقة بالتركة بالترتيب",
+        "hi": "संपत्ति वितरण से पहले चार अनिवार्य दायित्व"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_03.json.gz"
+    },
+    {
+      "topicId": "faraid_04",
+      "departmentId": "dept_faraid",
+      "order": 4,
+      "title": {
+        "en": "Funeral Expenses & Settling Debts Honestly",
+        "ur": "تجہیز و تکفین اور قرضوں کی دیانت دارانہ ادائیگی",
+        "ar": "مؤونة التجهيز وقضاء الديون بأمانة",
+        "hi": "अंतिम संस्कार खर्च और ईमानदारी से कर्ज़ चुकाना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_04.json.gz"
+    },
+    {
+      "topicId": "faraid_05",
+      "departmentId": "dept_faraid",
+      "order": 5,
+      "title": {
+        "en": "Limits of Wasiyyat (Max 1/3 & Not to an Heir)",
+        "ur": "وصیت کی شرعی حدود (زیادہ سے زیادہ 1/3 اور غیر وارث کے لیے)",
+        "ar": "حدود الوصية الشرعية (لا تتجاوز الثلث ولا وصية لوارث)",
+        "hi": "वसीयत की शरीअत सीमाएं (अधिकतम 1/3 व गैर-वारिस)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_05.json.gz"
+    },
+    {
+      "topicId": "faraid_06",
+      "departmentId": "dept_faraid",
+      "order": 6,
+      "title": {
+        "en": "Pillars & Conditions of Inheritance (Arkan wa Shuroot)",
+        "ur": "وراثت کے ارکان اور شرائط",
+        "ar": "أركان الميراث وشروطه الشرعية",
+        "hi": "विरासत के स्तंभ और शर्तें"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_06.json.gz"
+    },
+    {
+      "topicId": "faraid_07",
+      "departmentId": "dept_faraid",
+      "order": 7,
+      "title": {
+        "en": "Three Causes of Inheritance (Nikah, Nasab, Wala)",
+        "ur": "وراثت کے تین اسباب (نکاح، نسب، ولاء)",
+        "ar": "أسباب الميراث الثلاثة (النكاح، النسب، الولاء)",
+        "hi": "विरासत के तीन कारण (निकाह, नसब, वला)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_07.json.gz"
+    },
+    {
+      "topicId": "faraid_08",
+      "departmentId": "dept_faraid",
+      "order": 8,
+      "title": {
+        "en": "Impediments to Inheritance (Mawani' al-Irth)",
+        "ur": "موانعِ وراثت (کن اسباب سے وارث محروم ہوتا ہے)",
+        "ar": "موانع الإرث الشرعية",
+        "hi": "विरासत में अवरोध (मवानि-उल-इर्स)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_08.json.gz"
+    },
+    {
+      "topicId": "faraid_09",
+      "departmentId": "dept_faraid",
+      "order": 9,
+      "title": {
+        "en": "Ashab-ul-Furood (The Six Quranic Fixed Fractions)",
+        "ur": "اصحاب الفروض (قرآن کے چھ مقررہ حصے)",
+        "ar": "أصحاب الفروض الستة في القرآن",
+        "hi": "असहाब-उल-फ़ुरूद (क़ुरआन के छह निश्चित हिस्से)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_09.json.gz"
+    },
+    {
+      "topicId": "faraid_10",
+      "departmentId": "dept_faraid",
+      "order": 10,
+      "title": {
+        "en": "Asabah (Residuary Heirs & Bukhari 6732)",
+        "ur": "عصبہ (باقی ماندہ ترکے کے حقدار اور حدیثِ بخاری 6732)",
+        "ar": "العصبات وأقسامها (حديث البخاري ٦٧٣٢)",
+        "hi": "असबा (शेष संपत्ति के वारिस व बुखारी 6732)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_10.json.gz"
+    },
+    {
+      "topicId": "faraid_11",
+      "departmentId": "dept_faraid",
+      "order": 11,
+      "title": {
+        "en": "Dhawil-Arham (Distant Kindred & Mufti Review)",
+        "ur": "ذوی الارحام (دور کے رشتہ دار اور مفتی کی رہنمائی)",
+        "ar": "ذوو الأرحام وضوابط إرثهم",
+        "hi": "ज़विल-अरहाम (दूर के रिश्तेदार व मुफ़्ती समीक्षा)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_11.json.gz"
+    },
+    {
+      "topicId": "faraid_12",
+      "departmentId": "dept_faraid",
+      "order": 12,
+      "title": {
+        "en": "Hajb (Exclusion & Reduction Rules)",
+        "ur": "حجب کے اصول (مکمل محجوبی اور حصے کی کمی)",
+        "ar": "أحكام الحجب (حجب الحرمان وحجب النقصان)",
+        "hi": "हजब के नियम (पूर्ण बहिष्करण और कमी)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_12.json.gz"
+    },
+    {
+      "topicId": "faraid_13",
+      "departmentId": "dept_faraid",
+      "order": 13,
+      "title": {
+        "en": "Inheritance of the Husband (Quran 4:12)",
+        "ur": "شوہر کا وراثتی حصہ (سورۂ نساء 4:12)",
+        "ar": "ميراث الزوج (النساء ١٢)",
+        "hi": "पति का विरासत हिस्सा (क़ुरआन 4:12)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_13.json.gz"
+    },
+    {
+      "topicId": "faraid_14",
+      "departmentId": "dept_faraid",
+      "order": 14,
+      "title": {
+        "en": "Inheritance of the Wife / Wives & Widow Protection",
+        "ur": "بیوی (یا بیویوں) کا حصہ اور بیوہ کے حقوق کا تحفظ",
+        "ar": "ميراث الزوجة والزوجات وحماية حق الأرملة",
+        "hi": "पत्नी / पत्नियों का हिस्सा और विधवा अधिकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_14.json.gz"
+    },
+    {
+      "topicId": "faraid_15",
+      "departmentId": "dept_faraid",
+      "order": 15,
+      "title": {
+        "en": "Father, Mother & Umariyyatayn Cases",
+        "ur": "والد اور والدہ کے حصے اور مسئلۂ عمریتین",
+        "ar": "ميراث الأب والأم ومسألتا العمريتين",
+        "hi": "पिता और माता के हिस्से व उमरिय्यतैन नियम"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_15.json.gz"
+    },
+    {
+      "topicId": "faraid_16",
+      "departmentId": "dept_faraid",
+      "order": 16,
+      "title": {
+        "en": "Sons & Daughters (Understanding 2:1 Equity)",
+        "ur": "بیٹوں اور بیٹیوں کے حصے اور 2:1 کی حکمت",
+        "ar": "ميراث الأبناء والبنات وحكمة التفاوت في التكاليف",
+        "hi": "बेटों और बेटियों के हिस्से व 2:1 का न्याय"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_16.json.gz"
+    },
+    {
+      "topicId": "faraid_17",
+      "departmentId": "dept_faraid",
+      "order": 17,
+      "title": {
+        "en": "Grandsons & Granddaughters (Son's Children & Bukhari 6736)",
+        "ur": "پوتے اور پوتیوں کی وراثت (تکمیلِ ثلثین)",
+        "ar": "ميراث أولاد الابن (ابناء وبنات الابن)",
+        "hi": "पोते और पोतियों की विरासत (बुखारी 6736)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_17.json.gz"
+    },
+    {
+      "topicId": "faraid_18",
+      "departmentId": "dept_faraid",
+      "order": 18,
+      "title": {
+        "en": "Grandparents (Grandfather & Grandmothers)",
+        "ur": "دادا، دادی اور نانی کی وراثت",
+        "ar": "ميراث الجد والجدات",
+        "hi": "दादा, दादी और नानी की विरासत"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_18.json.gz"
+    },
+    {
+      "topicId": "faraid_19",
+      "departmentId": "dept_faraid",
+      "order": 19,
+      "title": {
+        "en": "Full Siblings (Brothers & Sisters from Same Parents)",
+        "ur": "حقیقی (سگے) بھائی اور بہنوں کی وراثت",
+        "ar": "ميراث الإخوة والأخوات الأشقاء",
+        "hi": "सगे भाई-बहनों की विरासत"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_19.json.gz"
+    },
+    {
+      "topicId": "faraid_20",
+      "departmentId": "dept_faraid",
+      "order": 20,
+      "title": {
+        "en": "Half-Siblings: Paternal (Consanguine) vs Maternal (Uterine)",
+        "ur": "علاتی (باپ شریک) اور اخیافی (ماں شریک) بہن بھائی",
+        "ar": "الإخوة لأب والإخوة لأم (فروق جوهرية)",
+        "hi": "सौतेले भाई-बहन: पितृ पक्ष (अलाती) बनाम मातृ पक्ष (अख़याफ़ी)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_20.json.gz"
+    },
+    {
+      "topicId": "faraid_21",
+      "departmentId": "dept_faraid",
+      "order": 21,
+      "title": {
+        "en": "Meaning of Kalalah (Quran 4:12 vs Quran 4:176)",
+        "ur": "کلالہ کا مفہوم (سورۂ نساء 4:12 بمقابلہ 4:176)",
+        "ar": "معنى الكلالة والفرق بين آيتي النساء ١٢ و١٧٦",
+        "hi": "कलालह का अर्थ (क़ुरआन 4:12 बनाम 4:176)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_21.json.gz"
+    },
+    {
+      "topicId": "faraid_22",
+      "departmentId": "dept_faraid",
+      "order": 22,
+      "title": {
+        "en": "Principle of Awl (Proportional Reduction)",
+        "ur": "اصولِ عول (مجموعی حصوں کے 100% سے بڑھ جانے پر متناسب کمی)",
+        "ar": "العول (النقص النسبي عند زيادة السهام على أصل المسألة)",
+        "hi": "औल सिद्धांत (कुल हिस्से 100% से अधिक होने पर आनुपातिक कमी)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_22.json.gz"
+    },
+    {
+      "topicId": "faraid_23",
+      "departmentId": "dept_faraid",
+      "order": 23,
+      "title": {
+        "en": "Principle of Radd (Return of Surplus & Spouse Exclusion)",
+        "ur": "اصولِ رد (بقیہ ترکے کی واپسی اور میاں بیوی کے حصے کا حکم)",
+        "ar": "الرد على أصحاب الفروض وحكم الزوجين",
+        "hi": "रद्द सिद्धांत (शेष की वापसी व जीवनसाथी नियम)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_23.json.gz"
+    },
+    {
+      "topicId": "faraid_24",
+      "departmentId": "dept_faraid",
+      "order": 24,
+      "title": {
+        "en": "Protecting Women's Inheritance Rights (Against Coercion)",
+        "ur": "خواتین کے حقِ وراثت کا تحفظ اور جبری دستبرداری کی ممانعت",
+        "ar": "حماية حق المرأة في الميراث ومنع الإكراه على التنازل",
+        "hi": "महिलाओं के विरासत अधिकार की रक्षा (ज़बरन त्याग के विरुद्ध)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_24.json.gz"
+    },
+    {
+      "topicId": "faraid_25",
+      "departmentId": "dept_faraid",
+      "order": 25,
+      "title": {
+        "en": "Practical Worked Examples (Nuclear Family, Kalalah & Awl)",
+        "ur": "وراثت کے عملی حل شدہ نمونے (خاندان، کلالہ اور عول)",
+        "ar": "أمثلة تطبيقية محلولة في المواريث",
+        "hi": "विरासत के हल किए गए व्यावहारिक उदाहरण"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_25.json.gz"
+    },
+    {
+      "topicId": "faraid_26",
+      "departmentId": "dept_faraid",
+      "order": 26,
+      "title": {
+        "en": "Common Mistakes & Complex Cases Requiring a Qualified Mufti",
+        "ur": "عام غلطیاں اور پیچیدہ مسائل جن میں مستند مفتی سے رجوع لازم ہے",
+        "ar": "أخطاء شائعة ومسائل معقدة توجب مراجعة المفتي",
+        "hi": "आम ग़लतियां व जटिल मामले जिनमें मुफ़्ती की समीक्षा आवश्यक है"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "classical_faraid_fiqh",
+        "book_ashsheha_human_rights"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/faraid_26.json.gz"
+    },
+    {
+      "topicId": "islah_01",
+      "departmentId": "dept_islah",
+      "order": 1,
+      "title": {
+        "en": "1. Dowry Pressure & Wedding Extravagance",
+        "ur": "1. جہیز کا دباؤ اور شادیوں میں فضول خرچی",
+        "ar": "١. ضغط المهر والتجهيز والإسراف في الأعراس",
+        "hi": "1. दहेज का दबाव और शादी में फ़िज़ूलख़र्ची"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_01.json.gz"
+    },
+    {
+      "topicId": "islah_02",
+      "departmentId": "dept_islah",
+      "order": 2,
+      "title": {
+        "en": "2. Delaying Marriage Unnecessarily",
+        "ur": "2. بلاوجہ نکاح میں تاخیر اور بے جا شرائط",
+        "ar": "٢. تأخير الزواج وتشديد الشروط بلا مبرر",
+        "hi": "2. अनावश्यक विवाह में देरी और कठिन शर्तें"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_02.json.gz"
+    },
+    {
+      "topicId": "islah_03",
+      "departmentId": "dept_islah",
+      "order": 3,
+      "title": {
+        "en": "3. Domestic Abuse & Emotional Cruelty",
+        "ur": "3. گھریلو تشدد اور ذہنی ایذا رسانی",
+        "ar": "٣. العنف الأسري والإيذاء النفسي",
+        "hi": "3. घरेलू हिंसा और मानसिक क्रूरता"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_03.json.gz"
+    },
+    {
+      "topicId": "islah_04",
+      "departmentId": "dept_islah",
+      "order": 4,
+      "title": {
+        "en": "4. Forced Marriage & Denial of Consent",
+        "ur": "4. جبری شادی اور رضامندی کا انکار",
+        "ar": "٤. الإكراه على الزواج وحرمان المرأة من حق القبول",
+        "hi": "4. जबरन विवाह और सहमति से वंचित करना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_04.json.gz"
+    },
+    {
+      "topicId": "islah_05",
+      "departmentId": "dept_islah",
+      "order": 5,
+      "title": {
+        "en": "5. Arbitrary Divorce & Irresponsible Triple Talaq",
+        "ur": "5. بلاوجہ طلاق اور غصے میں ایک ساتھ تین طلاقیں",
+        "ar": "٥. الطلاق التعسفي والطلاق الثلاث المتسرع",
+        "hi": "5. मनमाना तलाक़ और लापरवाह तीन तलाक़"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_05.json.gz"
+    },
+    {
+      "topicId": "islah_06",
+      "departmentId": "dept_islah",
+      "order": 6,
+      "title": {
+        "en": "6. Stigma Against Widows & Divorced Women",
+        "ur": "6. بیواؤں اور مطلقہ خواتین سے بدسلوکی اور دوسری شادی میں رکاوٹ",
+        "ar": "٦. التضييق على الأرامل والمطلقات ومنعهن من الزواج",
+        "hi": "6. विधवा व तलाक़शुदा महिलाओं के प्रति दुर्व्यवहार और पुनर्विवाह में बाधा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_06.json.gz"
+    },
+    {
+      "topicId": "islah_07",
+      "departmentId": "dept_islah",
+      "order": 7,
+      "title": {
+        "en": "7. In-Law Interference & Joint Family Oppression",
+        "ur": "7. سسرالی مداخلت اور مشترکہ خاندان میں ظلم",
+        "ar": "٧. تدخلات الأصهار وظلم العائلة الممتدة",
+        "hi": "7. ससुराल का अनुचित हस्तक्षेप और संयुक्त परिवार में उत्पीड़न"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_07.json.gz"
+    },
+    {
+      "topicId": "islah_08",
+      "departmentId": "dept_islah",
+      "order": 8,
+      "title": {
+        "en": "8. Abandoning Elderly Parents in Old Age",
+        "ur": "8. بڑھاپے میں والدین کو بے یارومددگار چھوڑ دینا",
+        "ar": "٨. عقوق الوالدين وإهمالهما في الكبر",
+        "hi": "8. बुढ़ापे में माता-पिता को अकेला छोड़ देना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_08.json.gz"
+    },
+    {
+      "topicId": "islah_09",
+      "departmentId": "dept_islah",
+      "order": 9,
+      "title": {
+        "en": "9. Neglecting Children's Moral & Emotional Upbringing",
+        "ur": "9. بچوں کی اخلاقی و جذباتی تربیت سے غفلت",
+        "ar": "٩. إهمال تربية الأبناء الأخلاقية والعاطفية",
+        "hi": "9. बच्चों के नैतिक और भावनात्मक पालन-पोषण की उपेक्षा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_09.json.gz"
+    },
+    {
+      "topicId": "islah_10",
+      "departmentId": "dept_islah",
+      "order": 10,
+      "title": {
+        "en": "10. Favoritism Between Sons & Daughters",
+        "ur": "10. بیٹوں اور بیٹیوں میں تفریق اور ناانصافی",
+        "ar": "١٠. التمييز والتفضيل بين البنين والبنات",
+        "hi": "10. बेटों और बेटियों में भेदभाव और पक्षपात"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_10.json.gz"
+    },
+    {
+      "topicId": "islah_11",
+      "departmentId": "dept_islah",
+      "order": 11,
+      "title": {
+        "en": "11. Depriving Sisters & Daughters of Inheritance",
+        "ur": "11. بہنوں اور بیٹیوں کو وراثت سے محروم کرنا",
+        "ar": "١١. حرمان الأخوات والبنات من الميراث",
+        "hi": "11. बहनों और बेटियों को विरासत से वंचित करना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_11.json.gz"
+    },
+    {
+      "topicId": "islah_12",
+      "departmentId": "dept_islah",
+      "order": 12,
+      "title": {
+        "en": "12. Coerced Relinquishment Deeds (Haq Bakhshwana)",
+        "ur": "12. بہنوں سے زبردستی 'حق معاف' کرانا",
+        "ar": "١٢. الإكراه على التنازل عن الميراث بالحياء والضغط",
+        "hi": "12. बहनों से ज़बरन या दबाव में त्याग-पत्र (हक़ बख़्शवाना)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_12.json.gz"
+    },
+    {
+      "topicId": "islah_13",
+      "departmentId": "dept_islah",
+      "order": 13,
+      "title": {
+        "en": "13. Land Grabbing & Encroachment (Qabza)",
+        "ur": "13. ناجائز قبضہ مافیا اور زمین ہتھیانا",
+        "ar": "١٣. غصب الأراضي والاعتداء على الحدود",
+        "hi": "13. ज़मीन कब्ज़ा और अवैध अतिक्रमण"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_13.json.gz"
+    },
+    {
+      "topicId": "islah_14",
+      "departmentId": "dept_islah",
+      "order": 14,
+      "title": {
+        "en": "14. Delaying Estate Distribution for Years",
+        "ur": "14. وراثت کی تقسیم میں برسوں کی تاخیر",
+        "ar": "١٤. المماطلة وتأخير قسمة التركة لسنوات",
+        "hi": "14. मृत्यु के बाद संपत्ति वितरण में वर्षों की देरी"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_14.json.gz"
+    },
+    {
+      "topicId": "islah_15",
+      "departmentId": "dept_islah",
+      "order": 15,
+      "title": {
+        "en": "15. Unfair Division of Joint Family Business",
+        "ur": "15. مشترکہ خاندانی کاروبار کی غیر منصفانہ تقسیم",
+        "ar": "١٥. قسمة الشركات العائلية المختلطة بغير عدل",
+        "hi": "15. संयुक्त पारिवारिक व्यापार का अन्यायपूर्ण बंटवारा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_15.json.gz"
+    },
+    {
+      "topicId": "islah_16",
+      "departmentId": "dept_islah",
+      "order": 16,
+      "title": {
+        "en": "16. Fraudulent Documents & Fake Witnesses",
+        "ur": "16. جعلی دستاویزات اور جھوٹی گواہی",
+        "ar": "١٦. التزوير وشهادة الزور",
+        "hi": "16. जाली दस्तावेज़ और झूठी गवाही"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_16.json.gz"
+    },
+    {
+      "topicId": "islah_17",
+      "departmentId": "dept_islah",
+      "order": 17,
+      "title": {
+        "en": "17. Usurping Orphans' Property",
+        "ur": "17. یتیموں کا مال ہڑپ کرنا",
+        "ar": "١٧. أكل أموال اليتامى ظلماً",
+        "hi": "17. अनाथों की संपत्ति हड़पना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_17.json.gz"
+    },
+    {
+      "topicId": "islah_18",
+      "departmentId": "dept_islah",
+      "order": 18,
+      "title": {
+        "en": "18. Bribery & Kickbacks (Rishwah)",
+        "ur": "18. رشوت اور کمیشن خوری",
+        "ar": "١٨. الرشوة والعمولات المحرمة",
+        "hi": "18. रिश्वत और अवैध कमीशन"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_18.json.gz"
+    },
+    {
+      "topicId": "islah_19",
+      "departmentId": "dept_islah",
+      "order": 19,
+      "title": {
+        "en": "19. Interest (Riba) & Predatory Loan Traps",
+        "ur": "19. سود (ربا) اور استحصالی قرض کے جال",
+        "ar": "١٩. الربا وفخ القروض الاستغلالية",
+        "hi": "19. सूद (रिबा) और शोषक कर्ज़ के जाल"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_19.json.gz"
+    },
+    {
+      "topicId": "islah_20",
+      "departmentId": "dept_islah",
+      "order": 20,
+      "title": {
+        "en": "20. Short-Measuring, Adulteration & Fake Goods",
+        "ur": "20. ناپ تول میں کمی، ملاوٹ اور نقلی اشیاء",
+        "ar": "٢٠. التطفيف والغش التجاري والسلع المقلدة",
+        "hi": "20. नाप-तौल में कमी, मिलावट और नकली सामान"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_20.json.gz"
+    },
+    {
+      "topicId": "islah_21",
+      "departmentId": "dept_islah",
+      "order": 21,
+      "title": {
+        "en": "21. Hoarding & Artificial Inflation (Ihtikar)",
+        "ur": "21. ذخیرہ اندوزی اور مصنوعی مہنگائی (احتکار)",
+        "ar": "٢١. الاحتكار ورفع الأسعار المصطنع",
+        "hi": "21. जमाखोरी और कृत्रिम महंगाई (इह्तिकार)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_21.json.gz"
+    },
+    {
+      "topicId": "islah_22",
+      "departmentId": "dept_islah",
+      "order": 22,
+      "title": {
+        "en": "22. Delaying Wages & Exploiting Labor",
+        "ur": "22. مزدور کی اجرت میں تاخیر اور استحصال",
+        "ar": "٢٢. تأخير أجور العمال واستغلالهم",
+        "hi": "22. मजदूरों की मजदूरी में देरी और शोषण"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_22.json.gz"
+    },
+    {
+      "topicId": "islah_23",
+      "departmentId": "dept_islah",
+      "order": 23,
+      "title": {
+        "en": "23. Child Labor & Hazardous Exploitation",
+        "ur": "23. بچوں سے مشقت اور خطرناک مزدوری",
+        "ar": "٢٣. عمالة الأطفال واستغلالهم الشاق",
+        "hi": "23. बाल श्रम और खतरनाक शोषण"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_23.json.gz"
+    },
+    {
+      "topicId": "islah_24",
+      "departmentId": "dept_islah",
+      "order": 24,
+      "title": {
+        "en": "24. Electricity, Water & Public Utility Theft",
+        "ur": "24. بجلی، گیس، پانی اور عوامی وسائل کی چوری",
+        "ar": "٢٤. سرقة الكهرباء والمياه والمال العام",
+        "hi": "24. बिजली, पानी और सार्वजनिक उपयोगिता की चोरी"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_24.json.gz"
+    },
+    {
+      "topicId": "islah_25",
+      "departmentId": "dept_islah",
+      "order": 25,
+      "title": {
+        "en": "25. Nepotism & Unqualified Hiring",
+        "ur": "25. اقرباء پروری، سفارش اور نااہل بھرتیاں",
+        "ar": "٢٥. المحسوبية وتولية غير الأكفاء",
+        "hi": "25. भाई-भतीजावाद, पक्षपात और अयोग्य नियुक्तियाँ"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_25.json.gz"
+    },
+    {
+      "topicId": "islah_26",
+      "departmentId": "dept_islah",
+      "order": 26,
+      "title": {
+        "en": "26. Workplace Harassment & Abuse of Authority",
+        "ur": "26. کام کی جگہ ہراسانی اور اختیار کا ناجائز استعمال",
+        "ar": "٢٦. التحرش الوظيفي واستغلال النفوذ",
+        "hi": "26. कार्यस्थल उत्पीड़न और सत्ता का दुरुपयोग"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_26.json.gz"
+    },
+    {
+      "topicId": "islah_27",
+      "departmentId": "dept_islah",
+      "order": 27,
+      "title": {
+        "en": "27. Time Theft & Shirking Duties",
+        "ur": "27. دفتری وقت کی چوری اور کام چوری",
+        "ar": "٢٧. سرقة وقت العمل والتقصير في الأداء",
+        "hi": "27. कार्यसमय की चोरी और काम में लापरवाही"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_27.json.gz"
+    },
+    {
+      "topicId": "islah_28",
+      "departmentId": "dept_islah",
+      "order": 28,
+      "title": {
+        "en": "28. Scam Calls, Digital Fraud & Pyramid Schemes",
+        "ur": "28. آن لائن فراڈ، اسکیم کالز اور پیرامڈ اسکیمیں",
+        "ar": "٢٨. الاحتيال الإلكتروني والتسويق الهرمي",
+        "hi": "28. फ़ोन ठगी, डिजिटल धोखाधड़ी और पिरामिड स्कीम"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_28.json.gz"
+    },
+    {
+      "topicId": "islah_29",
+      "departmentId": "dept_islah",
+      "order": 29,
+      "title": {
+        "en": "29. Breaking Promises & Delaying Loan Repayment",
+        "ur": "29. وعدہ خلافی اور استطاعت کے باوجود قرض نہ لوٹانا",
+        "ar": "٢٩. إخلاف الوعد ومماطلة القادر في سداد الدين",
+        "hi": "29. वादाखिलाफ़ी और क्षमता के बावजूद कर्ज़ न लौटाना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_29.json.gz"
+    },
+    {
+      "topicId": "islah_30",
+      "departmentId": "dept_islah",
+      "order": 30,
+      "title": {
+        "en": "30. Backbiting, Gossip & Character Assassination",
+        "ur": "30. غیبت، چغل خوری اور کردار کشی",
+        "ar": "٣٠. الغيبة والنميمة وتدمير السمعة",
+        "hi": "30. गीबत (पीठ पीछे बुराई), चुगली और चरित्र हनन"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_30.json.gz"
+    },
+    {
+      "topicId": "islah_31",
+      "departmentId": "dept_islah",
+      "order": 31,
+      "title": {
+        "en": "31. Spreading Fake News & Unverified Rumors",
+        "ur": "31. جھوٹی خبریں اور غیر مصدقہ افواہیں پھیلانا",
+        "ar": "٣١. نشر الشائعات والأخبار غير الموثقة",
+        "hi": "31. फर्जी खबरें और अपुष्ट अफवाहें फैलाना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_31.json.gz"
+    },
+    {
+      "topicId": "islah_32",
+      "departmentId": "dept_islah",
+      "order": 32,
+      "title": {
+        "en": "32. Cyberbullying, Trolling & Online Shaming",
+        "ur": "32. سائبر بُلنگ، ٹرولنگ اور آن لائن تذلیل",
+        "ar": "٣٢. التنمر الإلكتروني والتشهير الرقمي",
+        "hi": "32. साइबर बुलिंग, ट्रोलिंग और ऑनलाइन अपमान"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_32.json.gz"
+    },
+    {
+      "topicId": "islah_33",
+      "departmentId": "dept_islah",
+      "order": 33,
+      "title": {
+        "en": "33. Pornography & Immodest Content Addiction",
+        "ur": "33. فحش مواد اور بے حیائی کی لت",
+        "ar": "٣٣. إدمان المحتوى الإباحي والفاحش",
+        "hi": "33. अश्लील सामग्री और बेहयाई की लत"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_33.json.gz"
+    },
+    {
+      "topicId": "islah_34",
+      "departmentId": "dept_islah",
+      "order": 34,
+      "title": {
+        "en": "34. Screen Addiction Neglecting Family & Salah",
+        "ur": "34. اسکرین کی لت سے نماز اور خاندان سے غفلت",
+        "ar": "٣٤. إدمان الشاشات وإهمال الصلاة والأسرة",
+        "hi": "34. स्क्रीन की लत से नमाज़ और परिवार की उपेक्षा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_34.json.gz"
+    },
+    {
+      "topicId": "islah_35",
+      "departmentId": "dept_islah",
+      "order": 35,
+      "title": {
+        "en": "35. Leaking Private Chats, Secrets & Photos",
+        "ur": "35. نجی چیٹ، راز اور تصاویر لیک کرنا",
+        "ar": "٣٥. تسريب المحادثات الخاصة والصور والأسرار",
+        "hi": "35. निजी चैट, राज़ और तस्वीरें लीक करना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_35.json.gz"
+    },
+    {
+      "topicId": "islah_36",
+      "departmentId": "dept_islah",
+      "order": 36,
+      "title": {
+        "en": "36. Public Humiliation & Sarcastic Mocking",
+        "ur": "36. عوامی تذلیل اور طنزیہ مذاق",
+        "ar": "٣٦. التوبيخ العلني والسخرية الجارحة",
+        "hi": "36. सार्वजनिक अपमान और व्यंग्यात्मक मज़ाक"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_36.json.gz"
+    },
+    {
+      "topicId": "islah_37",
+      "departmentId": "dept_islah",
+      "order": 37,
+      "title": {
+        "en": "37. Envy, Evil Eye & Show-Off Comparison",
+        "ur": "37. حسد، نظرِ بد اور سوشل میڈیا نمائش",
+        "ar": "٣٧. الحسد والعين وهوس الاستعراض الرقمي",
+        "hi": "37. ईर्ष्या (हसद), नज़र और सोशल मीडिया दिखावा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_37.json.gz"
+    },
+    {
+      "topicId": "islah_38",
+      "departmentId": "dept_islah",
+      "order": 38,
+      "title": {
+        "en": "38. Sectarian Hatred & Reckless Takfir",
+        "ur": "38. فرقہ وارانہ نفرت اور بلاوجہ تکفیر",
+        "ar": "٣٨. التعصب الطائفي والتكفير المتهور",
+        "hi": "38. सांप्रदायिक नफ़रत और जल्दबाज़ तकफ़ीर"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_38.json.gz"
+    },
+    {
+      "topicId": "islah_39",
+      "departmentId": "dept_islah",
+      "order": 39,
+      "title": {
+        "en": "39. Drug Abuse, Vaping & Crystal Meth Addiction",
+        "ur": "39. منشیات، آئس/کرسٹل میتھ اور ویپ کی تباہی",
+        "ar": "٣٩. المخدرات والشبو والتدخين الإلكتروني",
+        "hi": "39. नशा, क्रिस्टल मेथ (आइस) और वेप की लत"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_39.json.gz"
+    },
+    {
+      "topicId": "islah_40",
+      "departmentId": "dept_islah",
+      "order": 40,
+      "title": {
+        "en": "40. Gambling, Betting Apps & Online Casinos",
+        "ur": "40. جوا، سٹہ بازی ایپس اور آن لائن کیسینو",
+        "ar": "٤٠. القمار وتطبيقات المراهنات والألعاب المأجورة",
+        "hi": "40. जुआ, सट्टा ऐप्स और ऑनलाइन कैसीनो"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_40.json.gz"
+    },
+    {
+      "topicId": "islah_41",
+      "departmentId": "dept_islah",
+      "order": 41,
+      "title": {
+        "en": "41. Exam Cheating & Buying Fake Degrees",
+        "ur": "41. امتحانات میں نقل اور جعلی ڈگریاں خریدنا",
+        "ar": "٤١. الغش في الامتحانات وشراء الشهادات المزورة",
+        "hi": "41. परीक्षाओं में नकल और फर्जी डिग्री खरीदना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_41.json.gz"
+    },
+    {
+      "topicId": "islah_42",
+      "departmentId": "dept_islah",
+      "order": 42,
+      "title": {
+        "en": "42. Peer Pressure & Toxic Friend Groups",
+        "ur": "42. بری صحبت اور دوستوں کا غلط دباؤ",
+        "ar": "٤٢. ضغط الأقران ورفقة السوء",
+        "hi": "42. गलत संगति और साथियों का नकारात्मक दबाव"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_42.json.gz"
+    },
+    {
+      "topicId": "islah_43",
+      "departmentId": "dept_islah",
+      "order": 43,
+      "title": {
+        "en": "43. Aimlessness, Laziness & Unemployment Despair",
+        "ur": "43. بے مقصد زندگی، کاہلی اور مایوسی",
+        "ar": "٤٣. البطالة النفسية والكسل وفقدان الأمل",
+        "hi": "43. लक्ष्यहीनता, आलस्य और बेरोजगारी से निराशा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_43.json.gz"
+    },
+    {
+      "topicId": "islah_44",
+      "departmentId": "dept_islah",
+      "order": 44,
+      "title": {
+        "en": "44. Online Grooming, Catfishing & Blackmail Traps",
+        "ur": "44. آن لائن دھوکہ دہی، بلیک میلنگ اور ناجائز تعلقات کے جال",
+        "ar": "٤٤. الاستدراج العاطفي الرقمي والابتزاز الإلكتروني",
+        "hi": "44. ऑनलाइन ग्रूमिंग, फेक प्रोफ़ाइल और प्रेम-जाल ब्लैकमेल"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_44.json.gz"
+    },
+    {
+      "topicId": "islah_45",
+      "departmentId": "dept_islah",
+      "order": 45,
+      "title": {
+        "en": "45. Disrespect Toward Teachers & Elders",
+        "ur": "45. اساتذہ اور بزرگوں کی بے ادبی",
+        "ar": "٤٥. عقوق المعلمين وتوقير كبار السن",
+        "hi": "45. शिक्षकों और बुज़ुर्गों का अनादर"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_45.json.gz"
+    },
+    {
+      "topicId": "islah_46",
+      "departmentId": "dept_islah",
+      "order": 46,
+      "title": {
+        "en": "46. Neglecting Skill Building & Vocational Dignity",
+        "ur": "46. ہنرمندی سے دوری اور دستی کاموں کو حقیر سمجھنا",
+        "ar": "٤٦. إهمال المهارات واحتقار المهن الحرفية",
+        "hi": "46. कौशल विकास की उपेक्षा और श्रम की गरिमा न समझना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_46.json.gz"
+    },
+    {
+      "topicId": "islah_47",
+      "departmentId": "dept_islah",
+      "order": 47,
+      "title": {
+        "en": "47. Casteism, Racism & Tribal Pride",
+        "ur": "47. ذات پات، نسلی تعصب اور برادری کا غرور",
+        "ar": "٤٧. العصبية القبلية والتمييز العنصري والطبقية",
+        "hi": "47. जातिवाद, नस्लवाद और कबीलाई अहंकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_47.json.gz"
+    },
+    {
+      "topicId": "islah_48",
+      "departmentId": "dept_islah",
+      "order": 48,
+      "title": {
+        "en": "48. Looking Down on the Poor & Manual Workers",
+        "ur": "48. غریبوں اور محنت کشوں کو حقیر سمجھنا",
+        "ar": "٤٨. احتقار الفقراء والعمال اليدويين",
+        "hi": "48. गरीबों और मेहनतकश लोगों को हेय समझना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_48.json.gz"
+    },
+    {
+      "topicId": "islah_49",
+      "departmentId": "dept_islah",
+      "order": 49,
+      "title": {
+        "en": "49. Mistreatment of Domestic Workers & Maids",
+        "ur": "49. گھریلو ملازمین اور خادماؤں پر ظلم",
+        "ar": "٤٩. الإساءة للخدم والعاملات المنزليات",
+        "hi": "49. घरेलू सहायकों और नौकरानियों के साथ दुर्व्यवहार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_49.json.gz"
+    },
+    {
+      "topicId": "islah_50",
+      "departmentId": "dept_islah",
+      "order": 50,
+      "title": {
+        "en": "50. Vigilante Mob Violence & Taking Law in Hand",
+        "ur": "50. ہجومی تشدد اور قانون ہاتھ میں لینا",
+        "ar": "٥٠. عنف الغوغاء وأخذ القانون باليد",
+        "hi": "50. भीड़ हिंसा (मॉब लिंचिंग) और कानून हाथ में लेना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_50.json.gz"
+    },
+    {
+      "topicId": "islah_51",
+      "departmentId": "dept_islah",
+      "order": 51,
+      "title": {
+        "en": "51. Honor Killings & Tribal Blood Feuds",
+        "ur": "51. غیرت کے نام پر قتل اور خاندانی دشمنیاں",
+        "ar": "٥١. جرائم الشرف والثأر القبلي المحرم",
+        "hi": "51. सम्मान के नाम पर हत्या (ऑनर किलिंग) और कबीलाई दुश्मनी"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_51.json.gz"
+    },
+    {
+      "topicId": "islah_52",
+      "departmentId": "dept_islah",
+      "order": 52,
+      "title": {
+        "en": "52. Dowry Violence & In-Law Bride Harassment",
+        "ur": "52. جہیز پر تشدد اور سسرال میں بہو کو ستانا",
+        "ar": "٥٢. إيذاء الزوجة بسبب الجهاز وتسلط أهل الزوج",
+        "hi": "52. दहेज उत्पीड़न और ससुराल में बहू को प्रताड़ना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_52.json.gz"
+    },
+    {
+      "topicId": "islah_53",
+      "departmentId": "dept_islah",
+      "order": 53,
+      "title": {
+        "en": "53. Neglecting Persons with Disabilities",
+        "ur": "53. معذور اور خصوصی افراد کی حق تلفی",
+        "ar": "٥٣. إهمال ذوي الاحتياجات الخاصة وتهميشهم",
+        "hi": "53. दिव्यांग व्यक्तियों की उपेक्षा और उपहास"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_53.json.gz"
+    },
+    {
+      "topicId": "islah_54",
+      "departmentId": "dept_islah",
+      "order": 54,
+      "title": {
+        "en": "54. School, Madaris & Workplace Bullying",
+        "ur": "54. اسکولوں، مدارس اور کام پر بُلنگ و تشدد",
+        "ar": "٥٤. التنمر والعنف الجسدي في المدارس والمعاهد",
+        "hi": "54. स्कूल, मदरसे और कार्यस्थल पर बुलिंग व मारपीट"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_54.json.gz"
+    },
+    {
+      "topicId": "islah_55",
+      "departmentId": "dept_islah",
+      "order": 55,
+      "title": {
+        "en": "55. Harassment & Unsafe Streets for Minorities",
+        "ur": "55. اقلیتوں کی ہراسانی اور عدمِ تحفظ کا خاتمہ",
+        "ar": "٥٥. حماية الأقليات وحفظ أمن غير المسلمين المسالمين",
+        "hi": "55. अल्पसंख्यकों का उत्पीड़न और असुरक्षित माहौल"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_55.json.gz"
+    },
+    {
+      "topicId": "islah_56",
+      "departmentId": "dept_islah",
+      "order": 56,
+      "title": {
+        "en": "56. Severing Kinship Over Ego & Petty Disputes",
+        "ur": "56. انا اور معمولی تنازعات پر قطع رحمی",
+        "ar": "٥٦. قطيعة الرحم بسبب الأنانية والخلافات التافهة",
+        "hi": "56. अहंकार और छोटे विवादों पर रिश्तेदारी तोड़ना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_56.json.gz"
+    },
+    {
+      "topicId": "islah_57",
+      "departmentId": "dept_islah",
+      "order": 57,
+      "title": {
+        "en": "57. Littering, Open Garbage & Neighborhood Filth",
+        "ur": "57. گلیوں میں کچرا پھینکنا اور ماحول گندا کرنا",
+        "ar": "٥٧. إلقاء النفايات وإيذاء الطرقات والأحياء",
+        "hi": "57. कचरा फैलाना और मोहल्ले में गंदगी"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_57.json.gz"
+    },
+    {
+      "topicId": "islah_58",
+      "departmentId": "dept_islah",
+      "order": 58,
+      "title": {
+        "en": "58. Traffic Violations, Wrong-Way Driving & Road Rage",
+        "ur": "58. ٹریفک قوانین کی خلاف ورزی، ون وے توڑنا اور روڈ ریج",
+        "ar": "٥٨. مخالفة أنظمة السير والسير عكس الاتجاه",
+        "hi": "58. यातायात नियम तोड़ना, रॉन्ग-साइड ड्राइविंग और रोड रेज"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_58.json.gz"
+    },
+    {
+      "topicId": "islah_59",
+      "departmentId": "dept_islah",
+      "order": 59,
+      "title": {
+        "en": "59. Wasting Water & Electricity",
+        "ur": "59. پانی اور بجلی کا ضیاع (اسراف)",
+        "ar": "٥٩. الإسراف في الماء والكهرباء والموارد",
+        "hi": "59. पानी और बिजली की बर्बादी (इसराफ़)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_59.json.gz"
+    },
+    {
+      "topicId": "islah_60",
+      "departmentId": "dept_islah",
+      "order": 60,
+      "title": {
+        "en": "60. Noise Pollution & Disturbing Neighbors",
+        "ur": "60. شور کی آلودگی اور بیماروں و پڑوسیوں کو ایذا",
+        "ar": "٦٠. التلوث الضوضائي وإيذاء المرضى والجيران",
+        "hi": "60. ध्वनि प्रदूषण और बीमारों व पड़ोसियों को परेशानी"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_60.json.gz"
+    },
+    {
+      "topicId": "islah_61",
+      "departmentId": "dept_islah",
+      "order": 61,
+      "title": {
+        "en": "61. Encroaching Public Roads & Sidewalks",
+        "ur": "61. عوامی سڑکوں اور فٹ پاتھوں پر ناجائز قبضہ",
+        "ar": "٦١. التعدي على الطرق والأرصفة العامة",
+        "hi": "61. सार्वजनिक सड़कों और फुटपाथों पर अतिक्रमण"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_61.json.gz"
+    },
+    {
+      "topicId": "islah_62",
+      "departmentId": "dept_islah",
+      "order": 62,
+      "title": {
+        "en": "62. Vandalizing Public Property, Buses & Parks",
+        "ur": "62. سرکاری املاک، بسوں اور پارکوں میں توڑ پھوڑ",
+        "ar": "٦٢. تخريب الممتلكات العامة والحدائق والمواصلات",
+        "hi": "62. सार्वजनिक संपत्ति, बसों और पार्कों में तोड़फोड़"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_62.json.gz"
+    },
+    {
+      "topicId": "islah_63",
+      "departmentId": "dept_islah",
+      "order": 63,
+      "title": {
+        "en": "63. Cruelty to Stray & Working Animals",
+        "ur": "63. بے زبان جانوروں اور پرندوں پر ظلم",
+        "ar": "٦٣. القسوة على الحيوانات الضالة والدواب العاملة",
+        "hi": "63. आवारा और बोझ ढोने वाले पशुओं पर क्रूरता"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_63.json.gz"
+    },
+    {
+      "topicId": "islah_64",
+      "departmentId": "dept_islah",
+      "order": 64,
+      "title": {
+        "en": "64. Neglecting Mosque Care & Community Welfare",
+        "ur": "64. مساجد کی صفائی، ادب اور اجتماعی فلاح سے غفلت",
+        "ar": "٦٤. إهمال نظافة المساجد والعمل الاجتماعي الخيري",
+        "hi": "64. मस्जिद स्वच्छता और सामुदायिक कल्याण की उपेक्षा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_64.json.gz"
+    },
+    {
+      "topicId": "islah_65",
+      "departmentId": "dept_islah",
+      "order": 65,
+      "title": {
+        "en": "65. Food Waste at Weddings, Iftar & Buffets",
+        "ur": "65. شادیوں، افطار اور ہوٹلوں میں کھانے کا ضیاع",
+        "ar": "٦٥. هدر الطعام في الولائم والأعراس والبوفيهات",
+        "hi": "65. शादियों, इफ़्तार और बुफ़े में भोजन की बर्बादी"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_ashsheha_human_rights",
+        "book_uthaymeen_rights",
+        "book_sachedina_ethics"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/islah_65.json.gz"
+    },
+    {
+      "topicId": "akhlaq_01",
+      "departmentId": "dept_akhlaq",
+      "order": 1,
+      "title": {
+        "en": "1. Truthfulness (Sidq)",
+        "ur": "1. سچائی (صدق)",
+        "ar": "١. الصدق",
+        "hi": "1. सच्चाई (सिदक़)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_01.json.gz"
+    },
+    {
+      "topicId": "akhlaq_02",
+      "departmentId": "dept_akhlaq",
+      "order": 2,
+      "title": {
+        "en": "2. Honesty & Fulfilling Promises",
+        "ur": "2. دیانت داری اور ایفائے عہد",
+        "ar": "٢. الأمانة والوفاء بالعهود",
+        "hi": "2. ईमानदारी और वादे निभाना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_02.json.gz"
+    },
+    {
+      "topicId": "akhlaq_03",
+      "departmentId": "dept_akhlaq",
+      "order": 3,
+      "title": {
+        "en": "3. Modesty & Dignity (Haya)",
+        "ur": "3. حیا اور وقار",
+        "ar": "٣. الحياء والعفة",
+        "hi": "3. शालीनता और गरिमा (हया)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_03.json.gz"
+    },
+    {
+      "topicId": "akhlaq_04",
+      "departmentId": "dept_akhlaq",
+      "order": 4,
+      "title": {
+        "en": "4. Patience & Perseverance (Sabr)",
+        "ur": "4. صبر و استقامت",
+        "ar": "٤. الصبر والثبات",
+        "hi": "4. धैर्य और दृढ़ता (सब्र)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_04.json.gz"
+    },
+    {
+      "topicId": "akhlaq_05",
+      "departmentId": "dept_akhlaq",
+      "order": 5,
+      "title": {
+        "en": "5. Gratitude (Shukr to Allah & People)",
+        "ur": "5. شکر گزاری (اللہ اور بندوں کا شکر)",
+        "ar": "٥. الشكر والامتنان",
+        "hi": "5. कृतज्ञता (अल्लाह व लोगों का शुक्रिया)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_05.json.gz"
+    },
+    {
+      "topicId": "akhlaq_06",
+      "departmentId": "dept_akhlaq",
+      "order": 6,
+      "title": {
+        "en": "6. Humility (Tawadu') vs Arrogance",
+        "ur": "6. عاجزی و انکساری بمقابلہ تکبر",
+        "ar": "٦. التواضع وذم الكبر",
+        "hi": "6. विनम्रता बनाम अहंकार"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_06.json.gz"
+    },
+    {
+      "topicId": "akhlaq_07",
+      "departmentId": "dept_akhlaq",
+      "order": 7,
+      "title": {
+        "en": "7. Mercy & Gentleness (Rahmah & Rifq)",
+        "ur": "7. رحم دلی اور نرمی",
+        "ar": "٧. الرحمة والرفق",
+        "hi": "7. दया और सौम्यता (रहम और रिफ़्क़)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_07.json.gz"
+    },
+    {
+      "topicId": "akhlaq_08",
+      "departmentId": "dept_akhlaq",
+      "order": 8,
+      "title": {
+        "en": "8. Forgiveness & Overlooking Faults (Afw & Safh)",
+        "ur": "8. معافی و درگزر",
+        "ar": "٨. العفو والصفح الجميل",
+        "hi": "8. क्षमा और गलतियों को नज़रअंदाज़ करना"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_08.json.gz"
+    },
+    {
+      "topicId": "akhlaq_09",
+      "departmentId": "dept_akhlaq",
+      "order": 9,
+      "title": {
+        "en": "9. Anger Control & Self-Restraint",
+        "ur": "9. غصے پر قابو اور حلم",
+        "ar": "٩. كظم الغيظ وضبط الغضب",
+        "hi": "9. क्रोध पर नियंत्रण और संयम"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_09.json.gz"
+    },
+    {
+      "topicId": "akhlaq_10",
+      "departmentId": "dept_akhlaq",
+      "order": 10,
+      "title": {
+        "en": "10. Justice & Fairness (Adl & Insaaf)",
+        "ur": "10. عدل و انصاف",
+        "ar": "١٠. العدل والإنصاف",
+        "hi": "10. न्याय और निष्पक्षता (अदल व इंसाफ़)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_10.json.gz"
+    },
+    {
+      "topicId": "akhlaq_11",
+      "departmentId": "dept_akhlaq",
+      "order": 11,
+      "title": {
+        "en": "11. Guarding the Tongue & Avoiding Gossip",
+        "ur": "11. زبان کی حفاظت اور غیبت سے اجتناب",
+        "ar": "١١. حفظ اللسان واجتناب الغيبة والنميمة",
+        "hi": "11. वाणी की रक्षा और चुगली-बुराई से बचाव"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_11.json.gz"
+    },
+    {
+      "topicId": "akhlaq_12",
+      "departmentId": "dept_akhlaq",
+      "order": 12,
+      "title": {
+        "en": "12. Good Opinion of Others (Husn az-Zann)",
+        "ur": "12. حسنِ ظن اور بدگمانی سے بچاؤ",
+        "ar": "١٢. حسن الظن واجتناب سوء الظن",
+        "hi": "12. दूसरों के प्रति अच्छा विचार (हुस्न-ए-ज़न्न)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_12.json.gz"
+    },
+    {
+      "topicId": "akhlaq_13",
+      "departmentId": "dept_akhlaq",
+      "order": 13,
+      "title": {
+        "en": "13. Sincere Counsel with Wisdom (Nasihah)",
+        "ur": "13. حکمت کے ساتھ خیر خواہی (نصیحت)",
+        "ar": "١٣. النصيحة بالحكمة والأدب",
+        "hi": "13. बुद्धिमत्ता से सच्ची सलाह (नसीहत)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_13.json.gz"
+    },
+    {
+      "topicId": "akhlaq_14",
+      "departmentId": "dept_akhlaq",
+      "order": 14,
+      "title": {
+        "en": "14. Respecting Elders & Mercy to Youth",
+        "ur": "14. بڑوں کا ادب اور چھوٹوں پر شفقت",
+        "ar": "١٤. توقير الكبير ورحمة الصغير",
+        "hi": "14. बड़ों का सम्मान और छोटों से स्नेह"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_14.json.gz"
+    },
+    {
+      "topicId": "akhlaq_15",
+      "departmentId": "dept_akhlaq",
+      "order": 15,
+      "title": {
+        "en": "15. Entering Homes & Privacy Manners (Isti'dhan)",
+        "ur": "15. گھروں میں داخلے اور رازداری کے آداب",
+        "ar": "١٥. آداب الاستئذان وحرمة البيوت",
+        "hi": "15. घरों में प्रवेश व निजता के आदाब (इस्तिज़ान)"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_15.json.gz"
+    },
+    {
+      "topicId": "akhlaq_16",
+      "departmentId": "dept_akhlaq",
+      "order": 16,
+      "title": {
+        "en": "16. Spreading Peace & Greeting (Salam)",
+        "ur": "16. سلام کو عام کرنا اور جواب کے آداب",
+        "ar": "١٦. إفشاء السلام وآدابه",
+        "hi": "16. सलाम फैलाना और अभिवादन के आदाब"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_16.json.gz"
+    },
+    {
+      "topicId": "akhlaq_17",
+      "departmentId": "dept_akhlaq",
+      "order": 17,
+      "title": {
+        "en": "17. Manners of Gathering & Conversation",
+        "ur": "17. مجلس اور گفتگو کے آداب",
+        "ar": "١٧. آداب المجالس والحديث",
+        "hi": "17. सभा और बातचीत के आदाब"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_17.json.gz"
+    },
+    {
+      "topicId": "akhlaq_18",
+      "departmentId": "dept_akhlaq",
+      "order": 18,
+      "title": {
+        "en": "18. Eating, Drinking & Hosting Manners",
+        "ur": "18. کھانے پینے اور میزبانی کے آداب",
+        "ar": "١٨. آداب الطعام والشراب والضيافة",
+        "hi": "18. खान-पान और मेहमाननवाज़ी के आदाब"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_18.json.gz"
+    },
+    {
+      "topicId": "akhlaq_19",
+      "departmentId": "dept_akhlaq",
+      "order": 19,
+      "title": {
+        "en": "19. Cleanliness, Hygiene & Personal Presentation",
+        "ur": "19. طہارت، صفائی اور پاکیزہ ظاہری وضع قطع",
+        "ar": "١٩. الطهارة والنظافة الشخصية",
+        "hi": "19. स्वच्छता, पवित्रता और व्यक्तिगत सफ़ाई"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_19.json.gz"
+    },
+    {
+      "topicId": "akhlaq_20",
+      "departmentId": "dept_akhlaq",
+      "order": 20,
+      "title": {
+        "en": "20. Travel, Road & Public Space Manners",
+        "ur": "20. سفر، سڑک اور عوامی مقامات کے آداب",
+        "ar": "٢٠. آداب الطريق والسفر والأماكن العامة",
+        "hi": "20. यात्रा, सड़क और सार्वजनिक स्थानों के आदाब"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_20.json.gz"
+    },
+    {
+      "topicId": "akhlaq_21",
+      "departmentId": "dept_akhlaq",
+      "order": 21,
+      "title": {
+        "en": "21. Mosque & Congregation Manners",
+        "ur": "21. مسجد اور جماعت کے آداب",
+        "ar": "٢١. آداب المسجد وصلاة الجماعة",
+        "hi": "21. मस्जिद और जमाअत के आदाब"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_21.json.gz"
+    },
+    {
+      "topicId": "akhlaq_22",
+      "departmentId": "dept_akhlaq",
+      "order": 22,
+      "title": {
+        "en": "22. Social Media & Digital Communication Manners",
+        "ur": "22. سوشل میڈیا اور ڈیجیٹل گفتگو کے آداب",
+        "ar": "٢٢. آداب التواصل الرقمي ووسائل التواصل",
+        "hi": "22. सोशल मीडिया और डिजिटल संवाद के आदाब"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_22.json.gz"
+    },
+    {
+      "topicId": "akhlaq_23",
+      "departmentId": "dept_akhlaq",
+      "order": 23,
+      "title": {
+        "en": "23. Caring for Animals & Preventing Cruelty",
+        "ur": "23. جانوروں پر رحم اور ظلم سے بچاؤ",
+        "ar": "٢٣. الرفق بالحيوان ومنع القسوة عليه",
+        "hi": "23. पशुओं पर दया और क्रूरता से बचाव"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_23.json.gz"
+    },
+    {
+      "topicId": "akhlaq_24",
+      "departmentId": "dept_akhlaq",
+      "order": 24,
+      "title": {
+        "en": "24. Protecting the Environment, Water & Trees",
+        "ur": "24. ماحول، پانی اور درختوں کا تحفظ",
+        "ar": "٢٤. حماية البيئة والمياه وغرس الأشجار",
+        "hi": "24. पर्यावरण, जल और वृक्षों की रक्षा"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_24.json.gz"
+    },
+    {
+      "topicId": "akhlaq_25",
+      "departmentId": "dept_akhlaq",
+      "order": 25,
+      "title": {
+        "en": "25. Everyday Manners in Business & Public Life",
+        "ur": "25. تجارت، ملازمت اور خرید و فروخت کے روزمرہ آداب",
+        "ar": "٢٥. آداب البيع والشراء والعمل اليومي",
+        "hi": "25. व्यापार, क्रय-विक्रय और कार्यस्थल के दैनिक आदाब"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referenceVerificationStatus": "VERIFIED",
+      "mappedReferenceBooks": [
+        "quran_primary",
+        "sunnah_primary",
+        "book_sachedina_ethics",
+        "book_uthaymeen_rights",
+        "classical_akhlaq_adab"
+      ],
+      "completionStatus": "COMPLETE_VERIFIED",
+      "bookAssetPath": "huqooq/books/akhlaq_25.json.gz"
+    }
+  ]
+}

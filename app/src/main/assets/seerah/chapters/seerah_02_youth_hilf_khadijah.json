@@ -1,0 +1,666 @@
+{
+  "articleId": "seerah_02_youth_hilf_khadijah",
+  "estimatedPages": 14,
+  "readingTimeMinutes": 24,
+  "methodologyNote": {
+    "en": "This chapter draws on primary Quranic verses (Surah ad-Duha 93:6-8, Surah al-Qalam 68:4) and Tier-1 Sahih Hadith (Sahih al-Bukhari 2262, 3816, 3818, 3821; Sahih Muslim 2435) alongside classical Seerah accounts in Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. Historical debates—such as Khadijah's (RA) exact age at marriage and the Bahira narration—are presented transparently according to their source tier.",
+    "ur": "یہ باب بنیادی قرآنی آیات (سورۃ الضحیٰ 93:6-8، سورۃ القلم 68:4) اور صحیح بخاری و مسلم کی درجہ اول احادیث (بخاری 2262، 3816، 3818، 3821؛ مسلم 2435) کو سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم کے مستند تاریخی بیانات کے ساتھ پیش کرتا ہے۔ تاریخی اختلافات—مثلاً نکاح کے وقت حضرت خدیجہؓ کی عمر اور راہب بحیرا کے واقعے کی اسنادی حیثیت—کو دیانت داری سے واضح کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل إلى النصوص القرآنية (سورة الضحى 93:6-8، القلم 68:4) وأحاديث الصحيحين (البخاري 2262، 3816، 3818، 3821؛ ومسلم 2435) مع روايات السيرة في سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم، مع عرض الفروق التاريخية كعمر السيدة خديجة رضي الله عنها عند الزواج وقصة بحيرا بأمانة علمية.",
+    "hi": "यह अध्याय मूल कुरआनी आयतों (सूरह अद-दुहा 93:6-8, सूरह अल-क़लम 68:4) और सहीह अल-बुख़ारी व मुस्लिम की प्रथम-श्रेणी प्रामाणिक हदीसों (बुख़ारी 2262, 3816, 3818, 3821; मुस्लिम 2435) को सीरत इब्न हिशाम, अल-बिदायह वन-निहायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम के साथ प्रस्तुत करता है। ऐतिहासिक मतभेदों को पारदर्शिता के साथ स्पष्ट किया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Makkan Society, Trade Caravans & Civic Vulnerability",
+        "ur": "1. تاریخی پس منظر: مکی معاشرہ، تجارتی قافلے اور شہری عدمِ تحفظ",
+        "ar": "1. الخلفية التاريخية: مجتمع مكة وقوافل التجارة وغياب العدالة المنظمة",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: मक्का का समाज, व्यापारिक क़ाफ़िले और नागरिक असुरक्षा"
+      },
+      "paragraphs": {
+        "en": [
+          "Late sixth-century Makkah stood at the crossroads of Arabian religious pilgrimage and long-distance caravan commerce. Situated in a barren valley without agriculture, its leading tribe—Quraysh—sustained its economy through two annual trade journeys immortalized in Surah Quraysh (106:1-2): winter caravans south to Yemen and summer caravans north to ash-Sham (Greater Syria). Wealth, tribal honor, and prestige flowed from these caravans, yet Makkah lacked an impartial judiciary or centralized state.",
+          "Without formal courts, foreign merchants visiting Makkah during the sacred months risked exploitation if they lacked a powerful local clan protector. Within Makkan youth culture, wine-drinking, gambling, boastful poetry, and inter-tribal feuds such as the Harb al-Fijar (Sacrilegious War) were widespread. Into this environment grew Muhammad ibn Abdullah ﷺ—orphaned of both parents by age six and raised in the modest household of his loving uncle Abu Talib—who walked through Makkah's markets untouched by its moral corruption.",
+          "Rather than living in isolation, the young Muhammad ﷺ participated actively in honest labor, civic peacemaking, and international trade. His decades before revelation became the living proof of his truthfulness, earning him the unanimous public titles as-Sadiq (the Truthful) and al-Amin (the Trustworthy) long before he ever spoke a single verse of the Quran."
+        ],
+        "ur": [
+          "چھٹی صدی عیسوی کے اواخر میں مکہ مکرمہ عرب کے مذہبی حج اور طویل فاصلے کی تجارتی شاہراہوں کا مرکز تھا۔ ایک بنجر اور غیر زرعی وادی میں آباد قریش کی معیشت کا دارومدار دو سالانہ تجارتی سفروں پر تھا جن کا ذکر سورۃ قریش (106:1-2) میں آیا ہے: سردیوں میں یمن اور گرمیوں میں شام کے قافلے۔ دولت اور قبائلی وجاہت اسی تجارت سے وابستہ تھی، تاہم مکہ میں کوئی غیر جانبدار عدالت یا مرکزی حکومت موجود نہ تھی۔",
+          "منظم عدالت کے بغیر باہر سے آنے والے تاجر اگر کسی طاقتور مقامی قبیلے کی پناہ نہ رکھتے تو استحصال کا شکار ہو جاتے تھے۔ مکہ کے نوجوانوں میں شراب نوشی، جوا، فخریہ شاعری اور حربِ فجار جیسی قبائلی جنگیں عام تھیں۔ اسی ماحول میں چھ برس کی عمر تک والدین کے سائے سے محروم ہو جانے والے محمد بن عبد اللہ ﷺ اپنے شفیق چچا ابو طالب کے متوسط گھرانے میں پروان چڑھے، مگر جاہلی اخلاقی بگاڑ سے مکمل طور پر محفوظ رہے۔",
+          "تنہائی اختیار کرنے کے بجائے نوجوان محمد ﷺ نے محنت مزدوری، سماجی صلح جوئی اور دیانت دارانہ تجارت میں عملی حصہ لیا۔ نبوت سے پہلے کی چالیس سالہ پاکیزہ زندگی ان کی صداقت کی زندہ دلیل بنی اور وحی کے نزول سے بہت پہلے پورے مکہ نے متفقہ طور پر آپ ﷺ کو الصادق اور الامین کے القاب عطا کیے۔"
+        ],
+        "ar": [
+          "كانت مكة في أواخر القرن السادس الميلادي ملتقى الحج العربي وطرق القوافل التجارية الكبرى. ولأنها تقع في وادٍ غير ذي زرع، قام اقتصاد قريش على رحلتي الشتاء إلى اليمن والصيف إلى الشام كما خلدتهما سورة قريش (106:1-2). ومع ازدهار التجارة غاب القضاء المحايد والدولة المركزية، فكان الغريب أو التاجر الزائر عرضة للظلم إن لم يحظَ بحليف قوي.",
+          "وفي مجتمع شاع فيه شرب الخمر والميسر والعصبية القبلية وحرب الفجار، نشأ محمد بن عبد الله ﷺ يتيماً في كنف عمه أبي طالب رغم ضيق حاله، فحفظه الله من أدران الجاهلية وعبادة الأوثان، وانخرط في العمل الشريف والسعي لإحقاق الحق وإصلاح ذات البين.",
+          "وهكذا أصبحت أربعون عاماً من السيرة النقية قبل البعثة أعظم برهان عملي على صدقه ﷺ، حتى أجمع أهل مكة على تلقيبه بالصادق الأمين قبل أن يصدع بكلمة واحدة من الوحي."
+        ],
+        "hi": [
+          "छठी शताब्दी के उत्तरार्ध में मक्का अरब के धार्मिक तीर्थ और लंबी दूरी के व्यापारिक क़ाफ़िलों का प्रमुख केंद्र था। कृषि-विहीन बंजर घाटी में बसे क़ुरैश की अर्थव्यवस्था दो वार्षिक यात्राओं—सर्दी में यमन और गर्मी में शाम (सीरिया)—पर टिकी थी, जिसका उल्लेख सूरह क़ुरैश (106:1-2) में है। किंतु मक्का में कोई निष्पक्ष न्यायालय या केंद्रीय शासन नहीं था।",
+          "ऐसे माहौल में जहाँ शराब, जुआ और 'हर्ब अल-फ़िजार' जैसे क़बायली युद्ध आम थे, छह वर्ष की आयु तक माता-पिता को खो चुके मुहम्मद इब्न अब्दुल्लाह ﷺ अपने स्नेही चाचा अबू तालिब के साधारण घर में पले-बढ़े, फिर भी जाहिलियत की बुराइयों से सर्वथा पवित्र रहे।",
+          "एकांत में भागने के बजाय युवा मुहम्मद ﷺ ने ईमानदार श्रम, सामाजिक न्याय और अंतरराष्ट्रीय व्यापार में सक्रिय भाग लिया। पैग़ंबरी से पूर्व के चालीस निष्कलंक वर्ष आपकी सच्चाई का जीवित प्रमाण बने और पूरे मक्का ने आपको 'अस-सादिक़' (सत्यवादी) और 'अल-अमीन' (विश्वसनीय) की उपाधियाँ दीं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah Quraysh 106:1-2 (winter and summer trade caravans of Quraysh)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/106/1-2"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapters on Makkan social life, guardianship of Abu Talib, and the Prophet's ﷺ youth",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Preceding Events: Orphanhood, Abu Talib's Care & Shepherding in the Hills of Makkah",
+        "ur": "2. پیشگی واقعات: یتیمی، ابو طالب کی کفالت اور مکہ کی وادیوں میں بکریاں چرانا",
+        "ar": "2. الأحداث السابقة: اليتم وكفالة أبي طالب ورعي الغنم في شعاب مكة",
+        "hi": "2. पूर्ववर्ती घटनाएँ: अनाथ जीवन, अबू तालिब का संरक्षण और मक्का की घाटियों में चरवाही"
+      },
+      "paragraphs": {
+        "en": [
+          "Following the passing of his grandfather Abd al-Muttalib when Muhammad ﷺ was eight years old, guardianship passed to his paternal uncle Abu Talib. Though Abu Talib possessed immense tribal respect, he had a large family and modest financial resources. Keen to ease his uncle's burden and earn his own living with dignity, the young Muhammad ﷺ worked as a shepherd grazing flocks for the inhabitants of Makkah for modest wages (qararit).",
+          "In Sahih al-Bukhari (2262), the Prophet ﷺ later recalled this chapter of his youth with quiet pride: 'Allah did not send any prophet except that he shepherded sheep.' When his Companions asked, 'And you too, O Messenger of Allah?' he replied, 'Yes, I used to shepherd them for a few qirats for the people of Makkah.'",
+          "Classical Seerah works also mention his early childhood journey with Abu Talib to Busra in southern Syria around age twelve (the encounter with the Christian monk Bahira) and his limited defensive participation as a youth during the Sacrilegious War (Harb al-Fijar), where he gathered arrows for his uncles without engaging in unjust bloodshed—an experience that deeply sharpened his aversion to tribal violence and prepared him for Hilf al-Fudul."
+        ],
+        "ur": [
+          "آٹھ برس کی عمر میں دادا عبد المطلب کے انتقال کے بعد کفالت کی ذمہ داری چچا ابو طالب نے سنبھالی۔ ابو طالب قبائلی وجاہت کے مالک تھے مگر کثیر العیال اور کم وسائل رکھتے تھے۔ اپنے چچا کا بوجھ ہلکا کرنے اور باعزت روزگار کمانے کے لیے نوجوان محمد ﷺ نے معمولی اجرت (قراریط) پر اہلِ مکہ کی بکریاں چرا کر محنت کی۔",
+          "صحیح بخاری (2262) میں نبی اکرم ﷺ نے اپنی جوانی کے اس دور کا وقار سے ذکر فرمایا: 'اللہ نے کوئی نبی ایسا نہیں بھیجا جس نے بکریاں نہ چرائی ہوں۔' صحابہؓ نے عرض کیا: کیا آپ ﷺ نے بھی؟ فرمایا: 'ہاں، میں چند قیراط کے بدلے اہلِ مکہ کی بکریاں چراتا تھا۔'",
+          "کتبِ سیرت میں تقریباً بارہ برس کی عمر میں ابو طالب کے ساتھ بصریٰ (شام) کے تجارتی سفر اور راہب بحیرا سے ملاقات کا تذکرہ بھی آتا ہے، نیز حربِ فجار میں محدود دفاعی شرکت (اپنے چچاؤں کو تیر اٹھا کر دینا) کا ذکر ملتا ہے، جس نے آپ ﷺ کے دل میں قبائلی خونریزی سے نفرت اور حلف الفضول جیسے امن معاہدے کا جذبہ مزید پختہ کیا۔"
+        ],
+        "ar": [
+          "بعد وفاة جده عبد المطلب وهو في الثامنة من عمره، انتقلت كفالته إلى عمه أبي طالب الذي كان ذا مكانة لكنه قليل المال كثير العيال. فسعى الفتى محمد ﷺ لتخفيف العبء عن عمه وكسب قوته بعرق جبينه، فعمل في رعي الغنم لأهل مكة مقابل قراريط يسيرة.",
+          "وقد ذكر النبي ﷺ هذه المرحلة بفخر تربوي في صحيح البخاري (2262) بقوله: «ما بعث الله نبياً إلا رعى الغنم»، فقال أصحابه: وأنت؟ فقال: «نعم، كنت أرعاها على قراريط لأهل مكة».",
+          "كما تذكر كتب السيرة رحلته المبكرة مع عمه إلى بصرى الشام في نحو الثانية عشرة من عمره، وحضوره المحدود لحرب الفجار حيث كان ينبل على أعمامه دون عدوان، وهو ما عمّق بغضه للحروب القبلية ومهّد لمشاركته الفاعلة في حلف الفضول."
+        ],
+        "hi": [
+          "आठ वर्ष की आयु में दादा अब्दुल मुत्तलिब के निधन के बाद पालन-पोषण का दायित्व चाचा अबू तालिब ने संभाला। अबू तालिब का परिवार बड़ा और संसाधन सीमित थे। चाचा का बोझ कम करने और स्वाभिमान से आजीविका कमाने के लिए युवा मुहम्मद ﷺ ने मक्का के लोगों की बकरियाँ चराने का कार्य किया।",
+          "सहीह अल-बुख़ारी (2262) में आपने इस दौर को गरिमा के साथ स्मरण किया: 'अल्लाह ने कोई ऐसा पैग़ंबर नहीं भेजा जिसने बकरियाँ न चराई हों।' जब सहाबा ने पूछा कि क्या आपने भी, तो आपने कहा: 'हाँ, मैं थोड़े-से क़ीरात के बदले मक्का वालों की बकरियाँ चराता था।'",
+          "सीरत ग्रंथों में लगभग बारह वर्ष की आयु में अबू तालिब के साथ शाम के बुसरा की व्यापारिक यात्रा और हर्ब अल-फ़िजार में सीमित रक्षात्मक उपस्थिति का भी उल्लेख आता है, जिसने क़बायली हिंसा के प्रति आपकी विरक्ति और न्यायपूर्ण संधि 'हिल्फ़ अल-फ़ुज़ूल' की भावना को सुदृढ़ किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2262 (The Prophet ﷺ shepherding flocks for the people of Makkah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2262"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Abu Talib's guardianship, journey to Busra, and Harb al-Fijar",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Chronological Account: Hilf al-Fudul, Trade to Syria, Marriage to Khadijah (RA) & Rebuilding the Ka'bah",
+        "ur": "3. ترتیب وار تفصیل: حلف الفضول، تجارتِ شام، نکاحِ خدیجہؓ اور حجرِ اسود کی تنصیب",
+        "ar": "3. السرد التاريخي: حلف الفضول والتجارة والزواج من خديجة رضي الله عنها وبناء الكعبة",
+        "hi": "3. कालानुक्रमिक विवरण: हिल्फ़ अल-फ़ुज़ूल, शाम व्यापार, ख़दीजा (रज़ि.) से विवाह और हजर-ए-असवद की स्थापना"
+      },
+      "paragraphs": {
+        "en": [
+          "First: Hilf al-Fudul (The Pact of the Virtuous, ~590 CE, age ~20). Shortly after the Harb al-Fijar, a merchant from Zabid in Yemen brought goods to Makkah and sold them to the powerful chief al-As ibn Wa'il, who refused to pay him. When the wronged stranger stood atop Mount Abu Qubays crying out for justice, honorable clans of Quraysh—Banu Hashim, Banu al-Muttalib, Banu Asad, Banu Zuhrah, and Banu Taym—assembled in the house of Abdullah ibn Jud'an and swore a solemn pact to stand together against oppression for every resident or visitor in Makkah until the wronged received their rights. They immediately marched to al-As ibn Wa'il and recovered the Yemeni merchant's full payment. Decades later, after prophethood, Muhammad ﷺ praised this pact warmly, declaring that he would not exchange his participation in it for a herd of prized red camels, and if invited to such a pact in Islam he would readily answer.",
+          "Second: Commercial Partnership with Khadijah bint Khuwaylid (RA) (~595 CE, age 25). Khadijah (RA) was one of Makkah's wealthiest, wisest, and most respected merchants, known as at-Tahirah (the Pure). Hearing widespread testimony of Muhammad's ﷺ unmatched honesty, reliability, and noble character, she invited him to lead her trade caravan to Syria accompanied by her attendant Maysarah. Conducting every transaction with scrupulous integrity and skill, he returned with exceptional profit—and Maysarah reported to Khadijah (RA) his remarkable moral poise, truthfulness, and calm grace throughout the journey.",
+          "Third: Marriage to Khadijah (RA) (age 25). Deeply impressed by his character, Khadijah (RA) sent her confidante Nafisah bint Munyah to convey her proposal of marriage. Muhammad ﷺ consulted his uncles; Abu Talib and Hamzah (RA) formally met Khadijah's uncle Amr ibn Asad to conclude the marriage contract. For twenty-five years—until her passing in the Year of Sorrow—their marriage remained a sanctuary of mutual devotion, trust, and partnership, blessed with six children: al-Qasim, Abdullah, Zaynab, Ruqayyah, Umm Kulthum, and Fatimah (RA). He took no other wife during her lifetime.",
+          "Fourth: Rebuilding the Ka'bah & Arbitrating the Black Stone (~605 CE, age 35). When torrential floods cracked the walls of the Ka'bah, Quraysh decided to rebuild it using only lawfully earned wealth. When the walls reached the level of the Black Stone (al-Hajar al-Aswad), clans nearly erupted into bloodshed over who would hold the honor of placing it. The senior elder Abu Umayyah ibn al-Mughirah proposed letting the next person to enter the sanctuary arbitrate. When Muhammad ﷺ walked through the gate, the clans cried in relief: 'This is al-Amin! We accept him!' He spread a cloak on the ground, placed the Black Stone at its center, invited a representative from every major clan to lift an edge together, and then placed the stone into its corner with his own blessed hands—averting war and uniting every tribe in shared honor."
+        ],
+        "ur": [
+          "اول: حلف الفضول (تقریباً 590ء، عمر تقریباً 20 برس)۔ حربِ فجار کے فوراً بعد یمن کے علاقے زبید سے ایک تاجر مکہ آیا اور اپنا مال بااثر سردار عاص بن وائل کو فروخت کیا، مگر اس نے قیمت ادا کرنے سے انکار کر دیا۔ جب اس مظلوم اجنبی نے جبلِ ابو قبیس پر چڑھ کر انصاف کی دہائی دی تو قریش کے شرفاء—بنو ہاشم، بنو المطلب، بنو اسد، بنو زہرہ اور بنو تیم—عبد اللہ بن جدعان کے گھر جمع ہوئے اور عہد کیا کہ مکہ میں کسی بھی مقامی یا اجنبی پر ظلم ہوگا تو سب مل کر مظلوم کو اس کا حق دلائیں گے۔ انہوں نے فوراً عاص بن وائل سے اس تاجر کا پورا حق وصول کروایا۔ نبوت کے کئی برس بعد بھی آپ ﷺ نے اس معاہدے کو بڑی محبت سے یاد فرمایا کہ مجھے اس کی جگہ سرخ اونٹ بھی پسند نہیں، اور اگر اسلام میں بھی ایسے عہد کی طرف بلایا جائے تو میں ضرور لبیک کہوں گا۔",
+          "دوم: حضرت خدیجہ بنت خویلدؓ کے ساتھ تجارتی شراکت (تقریباً 595ء، عمر 25 برس)۔ حضرت خدیجہؓ مکہ کی نہایت معزز، باوقار اور مالدار خاتون تاجر تھیں۔ محمد ﷺ کی بے مثال امانت و صداقت کی شہرت سن کر انہوں نے آپ ﷺ کو اپنا تجارتی قافلہ لے کر شام جانے کی پیشکش کی اور اپنے غلام میسرہ کو ہمراہ بھیجا۔ آپ ﷺ نے مکمل دیانت اور مہارت سے تجارت کی اور غیر معمولی منافع کے ساتھ واپس آئے؛ میسرہ نے حضرت خدیجہؓ کو پورے سفر میں آپ ﷺ کے اخلاق، وقار اور سچائی کی گواہی دی۔",
+          "سوم: حضرت خدیجہؓ سے نکاح (عمر 25 برس)۔ آپ ﷺ کے پاکیزہ کردار سے متاثر ہو کر حضرت خدیجہؓ نے اپنی سہیلی نفیسہ بنت منیہ کے ذریعے نکاح کا پیغام بھیجا۔ آپ ﷺ نے اپنے چچاؤں سے مشورہ کیا اور ابو طالب و حمزہؓ نے حضرت خدیجہؓ کے چچا عمرو بن اسد کے پاس جا کر نکاح طے کیا۔ پچیس برس تک—حضرت خدیجہؓ کے وصال تک—یہ ازدواجی رشتہ محبت، اعتماد اور رفاقت کا مثالی گہوارہ رہا، آپ ﷺ نے ان کی حیات میں دوسرا نکاح نہ فرمایا، اور اللہ نے انہیں چھ اولادیں (قاسم، عبد اللہ، زینب، رقیہ، ام کلثوم اور فاطمہؓ) عطا فرمائیں۔",
+          "چہارم: تعمیرِ کعبہ اور حجرِ اسود کی تحکیم (تقریباً 605ء، عمر 35 برس)۔ شدید سیلاب سے کعبہ کی دیواریں کمزور ہو گئیں تو قریش نے صرف حلال کمائی سے اس کی از سرِ نو تعمیر کا فیصلہ کیا۔ جب حجرِ اسود رکھنے کا مرحلہ آیا تو قبائل میں شرف کی خاطر خونریزی کی نوبت آ گئی۔ معمر سردار ابو امیہ بن مغیرہ کی تجویز پر طے پایا کہ جو شخص سب سے پہلے حرم میں داخل ہو وہ فیصلہ کرے۔ جب محمد ﷺ تشریف لائے تو سب پکار اٹھے: 'یہ تو الامین ہیں، ہم ان کے فیصلے پر راضی ہیں!' آپ ﷺ نے اپنی چادر بچھائی، حجرِ اسود اس کے وسط میں رکھا، ہر قبیلے کے نمائندے سے چادر کے کونے اٹھوائے اور خود اپنے دستِ مبارک سے حجرِ اسود کو نصب فرما کر ممکنہ جنگ کو امن و اتحاد میں بدل دیا۔"
+        ],
+        "ar": [
+          "أولاً: حلف الفضول (نحو 590م، في العشرين من عمره). عقب حرب الفجار قدم تاجر من زبيد باليمن إلى مكة فاشترى منه العاص بن وائل بضاعته ومطله حقه، فاستغاث التاجر بأهل المروءة، فاجتمعت بطون من قريش (بنو هاشم وبنو المطلب وبنو أسد وبنو زهرة وبنو تيم) في دار عبد الله بن جدعان وتعاهدوا على نصرة كل مظلوم في مكة من أهلها أو غيرهم حتى يُردّ إليه حقه، فانتزعوا حق اليماني فوراً. وقد اعتز النبي ﷺ بهذا الحلف بعد البعثة وقال إنه ما يحب أن له به حمر النعم، ولو دُعي به في الإسلام لأجاب.",
+          "ثانياً: المتاجرة بمال خديجة بنت خويلد رضي الله عنها (نحو 595م، عمره 25 عاماً). كانت خديجة من أشرف نساء قريش وأكثرهن مالاً وحكمة، فلما بلغها صدق محمد ﷺ وأمانته عرضت عليه الخروج في تجارتها إلى الشام مع غلامها ميسرة، فعاد بربح وفير وشهادة صادقة من ميسرة بحسن خلقه وأمانته.",
+          "ثالثاً: الزواج المبارك بالسيدة خديجة رضي الله عنها (عمره 25 عاماً). أرسلت إليه نفيسة بنت منية تعرض الزواج، فاستشار أعمامه وتولى أبو طالب الخطبة، فعاشا معاً خمساً وعشرين سنة من المودة والسكينة لم يتزوج عليها غيرها طوال حياتها، ورُزقا بأولاده الستة: القاسم وعبد الله وزينب ورقية وأم كلثوم وفاطمة رضي الله عنهم.",
+          "رابعاً: تجديد بناء الكعبة وتحكيمه في الحجر الأسود (نحو 605م، عمره 35 عاماً). حين تصدعت جدران الكعبة بالسيول جددت قريش بناءها بمال حلال، وكادت تقع حرب بين القبائل حول شرف وضع الحجر الأسود، فارتضوا حكم أول داخل من باب المسجد. فلما أقبل محمد ﷺ هتفوا: «هذا الأمين رضينا به»، فبسط رداءه ووضع الحجر في وسطه وأشرك رؤساء القبائل في رفعه ثم وضعه بيده الشريفة في موضعه فحقن الدماء ووحد القلوب."
+        ],
+        "hi": [
+          "प्रथम: हिल्फ़ अल-फ़ुज़ूल (लगभग 590 ई., आयु ~20 वर्ष)। हर्ब अल-फ़िजार के बाद यमन के ज़बीद से आए एक व्यापारी का माल शक्तिशाली सरदार अल-आस इब्न वाइल ने लेकर मूल्य देने से मना कर दिया। तब क़ुरैश के सज्जन कुलों ने अब्दुल्लाह इब्न जुदआन के घर एकत्र होकर शपथ ली कि मक्का में किसी भी स्थानीय या अजनबी के साथ अन्याय नहीं होने देंगे और उस व्यापारी को उसका पूरा हक़ दिलाया। पैग़ंबरी के बाद भी आपने इस संधि की भूरि-भूरि प्रशंसा की।",
+          "द्वितीय: ख़दीजा बिन्त ख़ुवैलद (रज़ि.) के साथ व्यापार (लगभग 595 ई., आयु 25 वर्ष)। मक्का की अत्यंत सम्मानित और समृद्ध व्यापारिणी ख़दीजा (रज़ि.) ने मुहम्मद ﷺ की ईमानदारी की ख्याति सुनकर उन्हें अपने सेवक मैसरा के साथ शाम के व्यापार पर भेजा। आपने पूरी निष्ठा से व्यापार किया और असाधारण लाभ के साथ लौटे।",
+          "तृतीय: ख़दीजा (रज़ि.) से विवाह (आयु 25 वर्ष)। आपके चरित्र से प्रभावित होकर ख़दीजा (रज़ि.) ने अपनी सखी नफ़ीसा के माध्यम से विवाह का प्रस्ताव भेजा। पच्चीस वर्षों तक यह दांपत्य प्रेम, विश्वास और सहभागिता का अनुपम आदर्श रहा; उनके जीवनकाल में आपने दूसरा विवाह नहीं किया।",
+          "चतुर्थ: काबा का पुनर्निर्माण और हजर-ए-असवद की मध्यस्थता (लगभग 605 ई., आयु 35 वर्ष)। बाढ़ से काबा की दीवारें क्षतिग्रस्त होने पर क़ुरैश ने केवल वैध धन से पुनर्निर्माण किया। हजर-ए-असवद रखने के सम्मान पर रक्तपात की नौबत आ गई तो सभी ने प्रथम प्रवेश करने वाले को मध्यस्थ मानने पर सहमति दी। मुहम्मद ﷺ के प्रवेश पर सब पुकार उठे: 'ये अल-अमीन हैं, हम इनसे सहमत हैं!' आपने अपनी चादर पर पत्थर रखकर सभी क़बीलों के प्रतिनिधियों से उसे एक साथ उठवाया और स्वयं अपने हाथों से स्थापित कर युद्ध टाल दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Accounts of Hilf al-Fudul, Syrian trade, marriage to Khadijah (RA), and rebuilding the Ka'bah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Detailed chronicle of the Prophet's ﷺ pre-prophetic adulthood and arbitration of the Black Stone",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. Key Personalities Shaping This Formative Era",
+        "ur": "4. اس تربیتی دور کی اہم شخصیات",
+        "ar": "4. أبرز الشخصيات في هذه المرحلة التأسيسية",
+        "hi": "4. इस निर्माणकारी काल के प्रमुख व्यक्तित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "At the heart of this period stand three people of immense loyalty and stature: Abu Talib, the protective uncle who raised Muhammad ﷺ as his own son and stood by him throughout his Makkan youth; Khadijah bint Khuwaylid (RA), the wise entrepreneur and Mother of the Believers whose trust, serenity, and emotional fortitude became the bedrock of the Prophet's ﷺ household; and Zayd ibn Harithah (RA), whom Khadijah (RA) gifted to the Prophet ﷺ and whom he immediately freed and loved so deeply that Zayd chose to stay with Muhammad ﷺ even when his own biological father came to ransom him.",
+          "Other notable figures include az-Zubayr ibn Abd al-Muttalib and Abdullah ibn Jud'an (host of Hilf al-Fudul), Maysarah (the faithful commercial assistant who witnessed the Prophet's ﷺ character on the caravan to Syria), Nafisah bint Munyah (who facilitated the marriage proposal with dignity), Abu Bakr as-Siddiq (RA)—already a close friend and fellow upright merchant in Makkah—and Ali ibn Abi Talib (RA), whom the Prophet ﷺ took into his own home as a child during a Makkan famine to relieve Abu Talib's financial strain."
+        ],
+        "ur": [
+          "اس دور کے مرکز میں تین نہایت باوفا اور عظیم شخصیات نمایاں ہیں: چچا ابو طالب جنہوں نے محمد ﷺ کو اپنی اولاد سے بڑھ کر پالا؛ ام المؤمنین حضرت خدیجہ بنت خویلدؓ جن کا اعتماد، دانائی اور رفاقت آپ ﷺ کے گھر کی بنیاد بنی؛ اور حضرت زید بن حارثہؓ جنہیں حضرت خدیجہؓ نے آپ ﷺ کو ہدیہ کیا اور آپ ﷺ نے فوراً آزاد فرما کر اتنی شفقت دی کہ جب ان کے حقیقی والد انہیں لینے آئے تو زیدؓ نے نبی اکرم ﷺ کی رفاقت کو ترجیح دی۔",
+          "دیگر اہم شخصیات میں زبیر بن عبد المطلب اور عبد اللہ بن جدعان (حلف الفضول کے میزبان)، تجارتی رفیق میسرہ، نکاح کا پیغام لانے والی نفیسہ بنت منیہ، مکہ کے دیانت دار تاجر اور قریبی دوست حضرت ابو بکر صدیقؓ، اور حضرت علی بن ابی طالبؓ شامل ہیں جنہیں مکہ کے قحط کے دوران ابو طالب کا بوجھ ہلکا کرنے کے لیے نبی اکرم ﷺ نے اپنی کفالت میں لے لیا تھا۔"
+        ],
+        "ar": [
+          "تبرز في هذه المرحلة ثلاث شخصيات عظيمة الوفاء: العم أبو طالب الذي رعى محمداً ﷺ كأحد أبنائه، وأم المؤمنين خديجة بنت خويلد رضي الله عنها التي كانت سكنه وملاذه، وزيد بن حارثة رضي الله عنه الذي وهبته خديجة له فأعتقه وأحبّه حتى اختار البقاء معه على العودة إلى أهله.",
+          "كما يبرز الزبير بن عبد المطلب وعبد الله بن جدعان في حلف الفضول، وميسرة شاهد أمانته في التجارة، ونفيسة بنت منية، وصديقه التاجر الأمين أبو بكر الصديق رضي الله عنه، وعلي بن أبي طالب رضي الله عنه الذي كفله النبي ﷺ في بيته صبياً تخفيفاً عن عمه أبي طالب في عام أزمة."
+        ],
+        "hi": [
+          "इस काल के केंद्र में तीन निष्ठावान व्यक्तित्व हैं: संरक्षक चाचा अबू तालिब; बुद्धिमती व्यापारिणी और विश्वासियों की माता ख़दीजा बिन्त ख़ुवैलद (रज़ि.); तथा ज़ैद इब्न हारिसा (रज़ि.) जिन्हें आपने मुक्त कर इतना स्नेह दिया कि वे अपने जन्मदाता पिता के आने पर भी आपके साथ ही रहे।",
+          "अन्य प्रमुख व्यक्तियों में हिल्फ़ अल-फ़ुज़ूल के मेज़बान अब्दुल्लाह इब्न जुदआन, व्यापार सहायक मैसरा, नफ़ीसा बिन्त मुन्या, घनिष्ठ मित्र अबू बक्र अस-सिद्दीक़ (रज़ि.) और बालक अली इब्न अबी तालिब (रज़ि.) शामिल हैं जिन्हें आपने अकाल के समय अबू तालिब की सहायता हेतु अपने घर में पाला।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3816, 3818 & 3821 (Virtues and lifelong devotion of Khadijah RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3818"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Geographic Context: Makkah's Hills, the Syrian Caravan Route & the Sacred Precinct",
+        "ur": "5. جغرافیائی تناظر: مکہ کی گھاٹیاں، شام کی تجارتی شاہراہ اور حرمِ کعبہ",
+        "ar": "5. السياق الجغرافي: شعاب مكة وطريق قوافل الشام ورحاب الكعبة",
+        "hi": "5. भौगोलिक संदर्भ: मक्का की पहाड़ियाँ, शाम का व्यापारिक मार्ग और काबा का प्रांगण"
+      },
+      "paragraphs": {
+        "en": [
+          "The landscapes of Muhammad's ﷺ youth stretched from the rocky pastoral slopes around Makkah (such as Ajyad and nearby valleys where flocks grazed) to the long northern caravan corridor connecting Hijaz to Busra in southern Syria—a journey spanning over a thousand kilometers across desert oases, tribal territories, and Byzantine border markets.",
+          "Inside Makkah itself, three specific landmarks anchored these events: the house of Abdullah ibn Jud'an near the Ka'bah where Hilf al-Fudul was sworn; Khadijah's (RA) house near al-Marwah, which became the Prophet's ﷺ warm family home for twenty-five years and the cradle of early Islam; and the courtyard of al-Masjid al-Haram, where the rebuilding of the Ka'bah and the Black Stone arbitration revealed his unmatched civic credibility."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ کی جوانی کا جغرافیائی دائرہ مکہ کے گرد و نواح کی چراگاہوں (مثلاً اجیاد اور قریبی گھاٹیوں) سے لے کر حجاز کو جنوبی شام کے شہر بصریٰ سے ملانے والی ایک ہزار کلومیٹر سے طویل تجارتی شاہراہ تک پھیلا ہوا تھا۔",
+          "خود مکہ مکرمہ کے اندر تین مقامات اس عہد کی علامت بنے: عبد اللہ بن جدعان کا گھر جہاں حلف الفضول طے پایا؛ مروہ کے قریب حضرت خدیجہؓ کا گھر جو پچیس سال تک آپ ﷺ کا پُرسکون مسکن اور اسلام کا اولین گہوارہ رہا؛ اور مسجدِ حرام کا صحن جہاں حجرِ اسود کی تنصیب نے آپ ﷺ کے عوامی اعتماد کو نمایاں کیا۔"
+        ],
+        "ar": [
+          "امتد الفضاء الجغرافي لشباب النبي ﷺ من شعاب مكة ومراعيها القريبة كأجياد إلى طريق القوافل الشمالي الممتد أكثر من ألف كيلومتر نحو بصرى الشام، عبر الواحات والأسواق التجارية على تخوم بلاد الشام.",
+          "وفي داخل مكة ارتكزت هذه المحطات في ثلاثة معالم رئيسية: دار عبد الله بن جدعان حيث أُبرم حلف الفضول، وبيت السيدة خديجة رضي الله عنها قرب المروة الذي ظل سكنه المبارك ربع قرن، ورحاب المسجد الحرام حيث تجلت ثقة قريش المطلقة بأمانته يوم بناء الكعبة."
+        ],
+        "hi": [
+          "मुहम्मद ﷺ की युवावस्था का भूगोल मक्का के आसपास की चरागाहों से लेकर हिजाज़ को दक्षिणी सीरिया के बुसरा से जोड़ने वाले एक हज़ार किलोमीटर से अधिक लंबे कारवाँ मार्ग तक फैला था।",
+          "मक्का के भीतर तीन स्थल प्रमुख रहे: अब्दुल्लाह इब्न जुदआन का घर जहाँ हिल्फ़ अल-फ़ुज़ूल हुआ; मरवा के निकट ख़दीजा (रज़ि.) का घर जो पच्चीस वर्षों तक आपका स्नेहपूर्ण परिवार-आवास रहा; तथा मस्जिद-अल-हरम का प्रांगण जहाँ हजर-ए-असवद की मध्यस्थता हुई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Geography of Makkan caravan routes and the rebuilding of the Ka'bah",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Primary Quranic Evidence: Divine Care for the Orphan & Four Decades of Proven Character",
+        "ur": "6. قرآنی دلائل: یتیم کی الٰہی سرپرستی اور چالیس سالہ بے داغ کردار",
+        "ar": "6. الأدلة القرآنية: الرعاية الإلهية لليتيم وشهادة الأربعين عاماً",
+        "hi": "6. प्रमुख कुरआनी प्रमाण: अनाथ पर ईश्वरीय संरक्षण और चालीस वर्षों का निष्कलंक चरित्र"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran directly reflects upon the Prophet's ﷺ early years in Surah ad-Duha (93:6-8), reminding him of Allah's tender providence: 'Did He not find you an orphan and give you refuge? And He found you unaware [of scripture] and guided you. And He found you poor and made you self-sufficient.' Classical exegetes such as Ibn Kathir note that the third blessing—making him self-sufficient—was realized concretely through honest labor, dignified commerce, and his blessed partnership with Khadijah (RA).",
+          "Furthermore, Surah Yunus (10:16) invokes his forty pre-prophetic years as decisive public evidence of his truthfulness: 'Indeed, I have stayed among you a lifetime before it—will you not then reason?' Had there been even a single stain of deceit, treachery, or ambition during his youth, his opponents would have exposed it immediately. Instead, Surah al-Qalam (68:4) affirms: 'And indeed, you are of a great moral character.'"
+        ],
+        "ur": [
+          "قرآن مجید سورۃ الضحیٰ (93:6-8) میں نبی اکرم ﷺ کے ابتدائی دور پر اللہ کی خاص عنایت کا ذکر فرماتا ہے: 'کیا اس نے آپ کو یتیم نہیں پایا پھر ٹھکانا دیا؟ اور آپ کو راہ سے ناآشنا پایا تو ہدایت دی؟ اور آپ کو تنگ دست پایا تو غنی کر دیا؟' امام ابن کثیرؒ جیسے مفسرین بیان کرتے ہیں کہ غنی کرنے کی نعمت محنت، دیانت دارانہ تجارت اور حضرت خدیجہؓ کی بابرکت رفاقت کے ذریعے ظاہر ہوئی۔",
+          "مزید برآں سورۃ یونس (10:16) میں آپ ﷺ کی قبل از نبوت چالیس سالہ زندگی کو صداقت کی قطعی دلیل بنا کر پیش کیا گیا: 'بے شک میں اس سے پہلے تمہارے درمیان ایک پوری عمر گزار چکا ہوں، کیا پھر بھی تم عقل سے کام نہیں لیتے؟' اور سورۃ القلم (68:4) نے گواہی دی: 'اور بے شک آپ اخلاق کے عظیم مرتبے پر فائز ہیں۔'"
+        ],
+        "ar": [
+          "تتأمل سورة الضحى (93:6-8) نشأة النبي ﷺ ورعاية الله اللطيفة له منذ يتمه حتى استغنائه بقوله تعالى: «أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ ۝ وَوَجَدَكَ ضَالًّا فَهَدَىٰ ۝ وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ»، ويشير المفسرون كابن كثير إلى أن من مظاهر الإغناء بركة عمله الشريف وتجارته وزواجه المبارك بالسيدة خديجة رضي الله عنها.",
+          "وتحتج سورة يونس (10:16) بأربعين عاماً من السيرة النظيفة قبل الوحي حجةً دامغة على صدقه: «فَقَدْ لَبِثْتُ فِيكُمْ عُمُرًا مِّن قَبْلِهِ ۚ أَفَلَا تَعْقِلُونَ»، وتختم سورة القلم (68:4) بالشهادة الإلهية: «وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ»."
+        ],
+        "hi": [
+          "कुरआन सूरह अद-दुहा (93:6-8) में पैग़ंबर ﷺ के प्रारंभिक जीवन पर ईश्वरीय कृपा का स्मरण कराता है: 'क्या उसने तुम्हें अनाथ न पाया और शरण दी? और तुम्हें मार्ग से अनभिज्ञ पाया तो मार्गदर्शन दिया? और तुम्हें निर्धन पाया तो आत्मनिर्भर बना दिया?' टीकाकारों के अनुसार आत्मनिर्भरता का यह वरदान ईमानदार श्रम, व्यापार और ख़दीजा (रज़ि.) के साथ शुभ विवाह के माध्यम से प्रकट हुआ।",
+          "साथ ही सूरह यूनुस (10:16) आपके पैग़ंबरी-पूर्व जीवन को सच्चाई का प्रमाण बनाती है: 'निःसंदेह मैं इससे पहले तुम्हारे बीच एक पूरी आयु बिता चुका हूँ—क्या तुम बुद्धि से काम नहीं लेते?' और सूरह अल-क़लम (68:4) घोषित करती है: 'निःसंदेह तुम महान नैतिक चरित्र पर हो।'"
+        ]
+      },
+      "arabicQuote": "أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ ۝ وَوَجَدَكَ ضَالًّا فَهَدَىٰ ۝ وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ",
+      "quoteTranslation": {
+        "en": "Did He not find you an orphan and give you refuge? And He found you unaware and guided you. And He found you poor and made you self-sufficient. (Surah ad-Duha 93:6-8)",
+        "ur": "کیا اس نے آپ کو یتیم نہیں پایا پھر ٹھکانا دیا؟ اور آپ کو ناآشنا پایا تو ہدایت دی؟ اور آپ کو تنگ دست پایا تو غنی کر دیا؟ (سورۃ الضحیٰ 93:6-8)",
+        "ar": "القرآن الكريم — سورة الضحى، الآيات 6-8: الامتنان الإلهي بالإيواء والهداية والإغناء.",
+        "hi": "क्या उसने तुम्हें अनाथ नहीं पाया और शरण दी? और तुम्हें अनभिज्ञ पाया तो मार्गदर्शन दिया? और तुम्हें निर्धन पाया तो आत्मनिर्भर बना दिया? (सूरह अद-दुहा 93:6-8)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah ad-Duha 93:6-8, Surah Yunus 10:16, and Surah al-Qalam 68:4",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/93/6-8"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Dignity of Labor & Lifelong Honor of Khadijah (RA)",
+        "ur": "7. صحیح احادیث کے دلائل: محنت کی عظمت اور حضرت خدیجہؓ کی دائمی تکریم",
+        "ar": "7. الأدلة من الصحيحين: شرف العمل وفضل السيدة خديجة رضي الله عنها",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: श्रम की गरिमा और ख़दीजा (रज़ि.) का आजीवन सम्मान"
+      },
+      "paragraphs": {
+        "en": [
+          "Sahih al-Bukhari (2262) preserves the Prophet's ﷺ own testimony that he shepherded flocks for the people of Makkah just as every prophet before him had done, establishing manual labor as a school of patience and leadership. Regarding his twenty-five-year marriage to Khadijah (RA), Sahih al-Bukhari (3816, 3818, 3821) and Sahih Muslim (2435) record Aishah's (RA) moving report that the Prophet ﷺ never ceased mentioning Khadijah with devotion, honoring her friends after her death, and praising her as the finest woman of her era—to whom Angel Jibril (AS) conveyed greetings of peace from Allah and glad tidings of a palace of pearl in Paradise free of noise or fatigue (Sahih al-Bukhari 3820).",
+          "Regarding the rebuilding of the Ka'bah, Sahih al-Bukhari (3829) also records that the young Prophet ﷺ physically carried stones alongside his uncle al-Abbas during the reconstruction, demonstrating his modest, hands-on participation in civic service."
+        ],
+        "ur": [
+          "صحیح بخاری (2262) میں نبی اکرم ﷺ کا اپنا فرمان محفوظ ہے کہ آپ ﷺ نے دیگر انبیاءؑ کی طرح اہلِ مکہ کی بکریاں چرائیں، جو محنت مزدوری کو صبر و قیادت کی تربیت گاہ ثابت کرتا ہے۔ حضرت خدیجہؓ کے ساتھ پچیس سالہ رفاقت کے بارے میں صحیح بخاری (3816، 3818، 3820، 3821) اور صحیح مسلم (2435) میں حضرت عائشہؓ کی روایت ہے کہ آپ ﷺ ساری عمر حضرت خدیجہؓ کو محبت سے یاد فرماتے، ان کے انتقال کے بعد ان کی سہیلیوں کا اکرام کرتے، اور حضرت جبریلؑ نے انہیں اللہ کا سلام اور جنت میں موتی کے ایسے محل کی بشارت دی جس میں نہ شور ہوگا نہ تھکن۔",
+          "تعمیرِ کعبہ کے حوالے سے صحیح بخاری (3829) میں یہ بھی مروی ہے کہ آپ ﷺ اپنے چچا حضرت عباسؓ کے ساتھ خود پتھر اٹھا کر لاتے تھے، جو آپ ﷺ کی عاجزی اور عملی سماجی شرکت کی گواہی ہے۔"
+        ],
+        "ar": [
+          "يحفظ صحيح البخاري (2262) شهادة النبي ﷺ برعيه الغنم لأهل مكة أسوةً بسائر الأنبياء، مما يرسخ شرف الكسب الحلال. وفي فضل السيدة خديجة رضي الله عنها يروي البخاري (3816، 3818، 3820، 3821) ومسلم (2435) وفاءه الدائم لها، وإكرامه لصديقاتها بعد وفاتها، وبشارة جبريل لها ببيت في الجنة من قصب لا صخب فيه ولا نصب.",
+          "كما يروي صحيح البخاري (3829) مشاركة النبي ﷺ العملية في نقل الحجارة مع عمه العباس أثناء تجديد بناء الكعبة."
+        ],
+        "hi": [
+          "सहीह अल-बुख़ारी (2262) में पैग़ंबर ﷺ का स्वयं का कथन सुरक्षित है कि आपने अन्य पैग़ंबरों की भाँति मक्का के लोगों की बकरियाँ चराईं। ख़दीजा (रज़ि.) के साथ पच्चीस वर्षीय विवाह के संबंध में सहीह अल-बुख़ारी (3816, 3818, 3820, 3821) और सहीह मुस्लिम (2435) में आयशा (रज़ि.) का वर्णन है कि आप आजीवन ख़दीजा का स्नेहपूर्वक स्मरण करते, उनकी सखियों का सम्मान करते, और जिब्रील (अलै.) ने उन्हें ईश्वर का सलाम व जन्नत में शांतिपूर्ण महल की शुभ सूचना दी थी।",
+          "सहीह अल-बुख़ारी (3829) में यह भी दर्ज है कि काबा के पुनर्निर्माण में आपने स्वयं अपने चाचा अब्बास के साथ पत्थर ढोए।"
+        ]
+      },
+      "arabicQuote": "مَا بَعَثَ اللَّهُ نَبِيًّا إِلَّا رَعَى الْغَنَمَ، فَقَالَ أَصْحَابُهُ: وَأَنْتَ؟ فَقَالَ: نَعَمْ، كُنْتُ أَرْعَاهَا عَلَى قَرَارِيطَ لِأَهْلِ مَكَّةَ",
+      "quoteTranslation": {
+        "en": "Allah did not send any prophet except that he shepherded sheep. His Companions asked, 'And you too?' He replied, 'Yes, I used to shepherd them for a few qirats for the people of Makkah.' (Sahih al-Bukhari 2262)",
+        "ur": "اللہ نے کوئی نبی نہیں بھیجا جس نے بکریاں نہ چرائی ہوں۔ صحابہؓ نے عرض کیا: اور آپ ﷺ نے بھی؟ فرمایا: ہاں، میں چند قیراط کے بدلے اہلِ مکہ کی بکریاں چراتا تھا۔ (صحیح بخاری 2262)",
+        "ar": "صحيح البخاري (2262) — حديث أبي هريرة رضي الله عنه في رعي النبي ﷺ للغنم قبل البعثة.",
+        "hi": "अल्लाह ने कोई ऐसा पैग़ंबर नहीं भेजा जिसने बकरियाँ न चराई हों। सहाबा ने पूछा: 'और आपने भी?' आपने कहा: 'हाँ, मैं थोड़े क़ीरात के बदले मक्का वालों की बकरियाँ चराता था।' (सहीह अल-बुख़ारी 2262)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2262 (shepherding), Hadith 3820 (Khadijah RA), Hadith 3829 (carrying stones for the Ka'bah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3820"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2435 (virtues and faithfulness toward Khadijah RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2435"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Divine Preparation Through Shepherding, Commerce & Justice",
+        "ur": "8. علماء کی تشریحات: بکریاں چرانے، تجارت اور عدل کے ذریعے الٰہی تربیت",
+        "ar": "8. شروح العلماء: الإعداد الرباني بالرعي والتجارة ونصرة المظلوم",
+        "hi": "8. विद्वानों की व्याख्याएँ: चरवाही, व्यापार और न्याय द्वारा दैवीय प्रशिक्षण"
+      },
+      "paragraphs": {
+        "en": [
+          "Ibn Hajar al-Asqalani in Fath al-Bari explained the deep wisdom behind every prophet beginning as a shepherd: tending vulnerable flocks across rugged hills trains a future leader in patience, vigilance, tenderness toward the weak, and protecting the group from danger without arrogance. When the young Prophet ﷺ later transitioned to caravan commerce, he added practical mastery of contracts, accounting, negotiation, and cross-cultural diplomacy.",
+          "Commenting on Hilf al-Fudul, Ibn al-Qayyim in Zad al-Ma'ad and modern scholars such as Mubarakpuri noted a crucial Islamic legal principle: Islam affirms universal justice even when initiated by non-Muslims prior to revelation. The Prophet's ﷺ lifelong pride in Hilf al-Fudul establishes that Muslims should actively join ethical civic coalitions dedicated to defending the oppressed and upholding public fairness."
+        ],
+        "ur": [
+          "حافظ ابن حجر عسقلانیؒ نے فتح الباری میں ہر نبی کے بکریاں چرانے کی حکمت یہ بیان فرمائی کہ کمزور ریوڑ کی نگہداشت مستقبل کے قائد میں صبر، بیداری، کمزوروں پر شفقت اور تواضع پیدا کرتی ہے۔ بعد ازاں تجارتی اسفار نے آپ ﷺ میں معاہدات، حساب کتاب اور مختلف اقوام سے معاملہ فہمی کی عملی مہارت کو مزید نکھارا۔",
+          "حلف الفضول کی شرح میں علامہ ابن قیمؒ (زاد المعاد) اور مولانا مبارکپوریؒ نے یہ اہم اصول اخذ کیا کہ اسلام ہر اس عدل و انصاف کی تائید کرتا ہے جو مظلوم کی مدد کے لیے ہو، خواہ اس کا آغاز غیر مسلموں نے کیا ہو۔ نبی اکرم ﷺ کا ساری عمر اس عہد پر فخر کرنا مسلمانوں کو فلاحی اور انصاف پسند شہری معاہدوں میں شریک ہونے کی ترغیب دیتا ہے۔"
+        ],
+        "ar": [
+          "بيّن الحافظ ابن حجر في فتح الباري حكمة رعي الأنبياء للغنم؛ إذ يدرب القائد على الصبر واليقظة والرفق بالضعيف والتواضع، ثم أضافت التجارة للنبي ﷺ خبرة عملية في العقود والأمانة والتعامل مع مختلف المجتمعات.",
+          "وفي تحليل حلف الفضول أبرز ابن القيم في زاد المعاد وغيره قاعدة فقهية وحضارية كبرى: وهي أن الإسلام يقرّ كل ميثاق عادل لنصرة المظلوم ولو عُقد قبل الإسلام، مما يشجع المسلمين على المشاركة في كل تعاون مدني صادق لرفع الظلم."
+        ],
+        "hi": [
+          "इब्न हजर अल-असक़लानी ने 'फ़त्ह अल-बारी' में प्रत्येक पैग़ंबर के चरवाहा बनने का मर्म स्पष्ट किया: कमज़ोर झुंड की देखभाल भावी नेतृत्व में धैर्य, सतर्कता, विनम्रता और करुणा विकसित करती है। इसके बाद व्यापार ने अनुबंध, ईमानदारी और जन-संपर्क का व्यावहारिक अनुभव जोड़ा।",
+          "हिल्फ़ अल-फ़ुज़ूल की व्याख्या में इब्न अल-क़य्यिम और मुबारकपूरी ने महत्वपूर्ण सिद्धांत रेखांकित किया कि इस्लाम अन्याय के विरुद्ध प्रत्येक न्यायपूर्ण नागरिक गठबंधन का समर्थन करता है, चाहे उसकी शुरुआत इस्लाम से पहले ही क्यों न हुई हो।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Analysis of the Prophet's ﷺ pre-prophetic character, Hilf al-Fudul, and marriage to Khadijah (RA)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Source Verification Across Hadith and Classical Seerah Works",
+        "ur": "9. کتبِ حدیث اور کلاسیکی سیرت میں مصادر کی توثیق",
+        "ar": "9. توثيق المصادر بين كتب الحديث والسيرة الكلاسيكية",
+        "hi": "9. हदीस और शास्त्रीय सीरत ग्रंथों में स्रोतों का सत्यापन"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ shepherding (Sahih al-Bukhari 2262), his participation in carrying stones for the Ka'bah (Sahih al-Bukhari 3829), and the supreme virtues and lifelong honor of Khadijah (RA) (Sahih al-Bukhari 3816–3821; Sahih Muslim 2435) are verified Tier-1 Sahih reports. The Prophet's ﷺ explicit praise of Hilf al-Fudul is widely transmitted in Musnad Ahmad, Sunan al-Bayhaqi, Sirat Ibn Hisham, and Al-Bidaya wa al-Nihaya, and graded authentic/strong in aggregate by classical Hadith critics.",
+          "Detailed narrative sequences—including the exact dialogue of the Yemeni merchant, Maysarah's trade journey, Nafisah's mediation, and the cloak arbitration of the Black Stone—are preserved in Tier-2/3 classical Seerah works (Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Mubarakpuri's Ar-Raheeq Al-Makhtum)."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ کا بکریاں چرانا (بخاری 2262)، تعمیرِ کعبہ میں پتھر اٹھانا (بخاری 3829)، اور حضرت خدیجہؓ کے فضائل (بخاری 3816-3821، مسلم 2435) درجہ اول کی صحیح احادیث سے ثابت ہیں۔ حلف الفضول کی نبوی تحسین مسند احمد، سنن بیہقی، سیرت ابن ہشام اور البدایہ والنہایہ میں معروف و معتبر اسانید سے منقول ہے۔",
+          "جبکہ یمنی تاجر، میسرہ کے تجارتی سفر، نفیسہ بنت منیہ کی وساطت اور حجرِ اسود کی چادر والی تحکیم کی تفصیلات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم جیسے مستند تاریخی مصادر میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تثبت روايات رعي الغنم (البخاري 2262) ونقل حجارة الكعبة (البخاري 3829) وفضائل خديجة رضي الله عنها (البخاري 3816-3821، مسلم 2435) في الطبقة الأولى من الصحيحين، كما ورد ثناء النبي ﷺ على حلف الفضول في مسند أحمد والبيهقي وسيرة ابن هشام.",
+          "أما تفاصيل قصة التاجر الزبيدي وسفر ميسرة ووساطة نفيسة ورفع الحجر الأسود بالرداء فمحفوظة في أمهات السيرة كسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "बकरियाँ चराने (बुख़ारी 2262), काबा के लिए पत्थर ढोने (बुख़ारी 3829) और ख़दीजा (रज़ि.) के गुणों (बुख़ारी 3816-3821, मुस्लिम 2435) के विवरण प्रथम-श्रेणी सहीह हदीसों में स्थापित हैं, तथा हिल्फ़ अल-फ़ुज़ूल की प्रशंसा मुसनद अहमद और सीरत इब्न हिशाम में वर्णित है।",
+          "यमनी व्यापारी, मैसरा की यात्रा, नफ़ीसा की मध्यस्थता और हजर-ए-असवद के चादर-निर्णय के विस्तृत वृत्तांत सीरत इब्न हिशाम, अल-बिदायह वन-निहायह, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में सुरक्षित हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 2262, 3816, 3818, 3820, 3821, and 3829",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3829"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham (d. 218 AH)",
+          "referenceDetail": "Early Seerah record of Hilf al-Fudul, marriage to Khadijah, and the Black Stone",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Differences Explained Honestly",
+        "ur": "10. تاریخی اختلافات کی دیانت دارانہ وضاحت",
+        "ar": "10. الاختلافات التاريخية وبيانها بأمانة",
+        "hi": "10. ऐतिहासिक मतभेदों का निष्पक्ष स्पष्टीकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical historians noted three well-known historical discussions regarding this period. First, Khadijah's (RA) age at marriage: the majority classical view (transmitted by al-Waqidi and echoed widely in Ibn Sa'd and later Seerah summaries) places her at 40 years old, whereas early chains from Ibn Abbas (RA) cited by al-Bayhaqi and discussed by Ibn Kathir in Al-Bidaya wa al-Nihaya mention 28 years old (noting she subsequently bore six children). Presenting both classical reports transparently avoids treating a debated demographic detail as indisputable dogma.",
+          "Second, regarding the childhood meeting with the monk Bahira in Busra: while preserved in Jami' at-Tirmidhi and Sirat Ibn Hisham, classical Hadith critics including adh-Dhahabi and Ibn al-Qayyim pointed out anomalies in parts of the chain (such as mentioning Abu Bakr and Bilal traveling with him at age twelve when Bilal was not yet owned by Abu Bakr), advising caution about subsidiary embellishments.",
+          "Third, historians differed slightly on the Prophet's ﷺ exact age during Harb al-Fijar (estimates range between 14, 15, and 20 years because the conflict spanned multiple seasons) and whether Khadijah's father Khuwaylid was still alive or her uncle Amr ibn Asad acted as her marriage guardian (the stronger historical view favors Amr ibn Asad because Khuwaylid had passed away before Harb al-Fijar)."
+        ],
+        "ur": [
+          "مؤرخین نے اس دور سے متعلق تین معروف تاریخی اختلافات درج کیے ہیں۔ اول، نکاح کے وقت حضرت خدیجہؓ کی عمر: جمہور کتبِ سیرت میں مشہور قول چالیس برس ہے، جبکہ بیہقی و ابن کثیرؒ (البدایہ والنہایہ) نے حضرت ابن عباسؓ سے اٹھائیس برس کی روایت بھی نقل کی ہے (اور چھ اولادوں کی ولادت کے تناظر میں اس پر گفتگو کی ہے)۔ دونوں اقوال کی صراحت علمی دیانت کا تقاضا ہے۔",
+          "دوم، بچپن میں بصریٰ کے مقام پر راہب بحیرا سے ملاقات کا واقعہ: اگرچہ یہ جامع ترمذی اور سیرت ابن ہشام میں مذکور ہے، لیکن امام ذہبیؒ اور علامہ ابن قیمؒ جیسے محدثین نے بعض جزئیات (مثلاً بارہ سال کی عمر میں حضرت ابو بکرؓ اور بلالؓ کے ہمراہ ہونے کے ذکر) پر اسنادی نقد کیا ہے اور زائد تفصیلات میں احتیاط کی تلقین کی ہے۔",
+          "سوم، حربِ فجار کے وقت آپ ﷺ کی عمر کے بارے میں 14، 15 اور 20 برس کے اقوال ملتے ہیں کیونکہ یہ جنگ کئی موسموں پر پھیلی تھی؛ نیز نکاح میں حضرت خدیجہؓ کے ولی کے بارے میں راجح قول ان کے چچا عمرو بن اسد کا ہے کیونکہ والد خویلد کا انتقال اس سے قبل ہو چکا تھا۔"
+        ],
+        "ar": [
+          "سجّل المؤرخون ثلاثة فروق تاريخية معروفة في هذه المرحلة. أولاً: عمر السيدة خديجة رضي الله عنها عند الزواج؛ فالمشهور في كثير من كتب السيرة أنها كانت في الأربعين، بينما وردت روايات عن ابن عباس عند البيهقي وابن كثير في البداية والنهاية أنها كانت في الثامنة والعشرين، وذكر القولين بأمانة هو المنهج العلمي القويم.",
+          "ثانياً: قصة لقاء الراهب بحيرا في بصرى؛ فعلى الرغم من ورودها في الترمذي وسيرة ابن هشام، فقد أشار نقاد كالذهبي وابن القيم إلى علل في بعض ألفاظها كذكر بلال مع أبي بكر في تلك الرحلة المبكرة، مما يقتضي التثبت في التفاصيل الفرعية.",
+          "ثالثاً: تفاوتت التقديرات في عمره ﷺ أثناء حرب الفجار بين الرابعة عشرة والعشرين لامتداد الحرب عدة مواسم، كما رجّح المحققون أن ولي زواج خديجة كان عمها عمرو بن أسد لوفاة والدها خويلد قبل ذلك."
+        ],
+        "hi": [
+          "इतिहासकारों ने इस अवधि के तीन प्रमुख ऐतिहासिक मतभेद दर्ज किए हैं। प्रथम, विवाह के समय ख़दीजा (रज़ि.) की आयु: अधिकांश सीरत विवरण 40 वर्ष बताते हैं, जबकि इब्न अब्बास से प्राप्त और अल-बिदायह वन-निहायह में चर्चित परंपरा 28 वर्ष का उल्लेख करती है।",
+          "द्वितीय, बुसरा में संन्यासी बहीरा से भेंट की कथा पर इमाम ज़हबी और इब्न अल-क़य्यिम जैसे हदीस समीक्षकों ने कुछ उप-विवरणों (जैसे बिलाल की उपस्थिति) पर ऐतिहासिक प्रश्न उठाए हैं।",
+          "तृतीय, हर्ब अल-फ़िजार के कई वर्षों तक चलने के कारण आपकी आयु 14 से 20 वर्ष के बीच भिन्न-भिन्न बताई गई है, और ख़दीजा के विवाह में उनके चाचा अम्र इब्न असद के अभिभावक होने का मत अधिक प्रबल माना जाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir (d. 774 AH)",
+          "referenceDetail": "Discussion of Khadijah's age at marriage and critical review of pre-prophetic narratives",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+          "referenceDetail": "Critical notes on the Bahira report and Khadijah's marriage guardian",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Historical Consequences: Moral Capital That Anchored the Prophetic Mission",
+        "ur": "11. تاریخی نتائج: وہ اخلاقی ساکھ جس نے دعوتِ نبوت کو استحکام بخشا",
+        "ar": "11. الآثار التاريخية: الرصيد الأخلاقي الذي مهّد لرسالة الإسلام",
+        "hi": "11. ऐतिहासिक परिणाम: वह नैतिक पूँजी जिसने पैग़ंबरी मिशन को आधार दिया"
+      },
+      "paragraphs": {
+        "en": [
+          "The moral reputation built during these decades became one of the decisive historical forces behind the early acceptance of Islam. When Muhammad ﷺ later stood on Mount Safa to proclaim monotheism, even his bitterest future enemies admitted publicly that they had never heard a single lie from him. Honest citizens like Abu Bakr, Khadijah, Zayd, and Ali (RA) embraced his message instantly because they had lived beside his integrity for years.",
+          "Equally enduring was the emotional and financial stability provided by his marriage to Khadijah (RA). Freed from crushing daily want, he found both time for spiritual reflection in the Cave of Hira and an unwavering partner who consoled, believed in, and supported him the moment revelation descended."
+        ],
+        "ur": [
+          "ان دہائیوں میں تعمیر ہونے والی اخلاقی ساکھ اسلام کی ابتدائی قبولیت کا سب سے بڑا سماجی ستون بنی۔ جب آپ ﷺ نے بعد میں کوہِ صفا پر توحید کی دعوت دی تو سخت ترین مخالفین نے بھی کھل کر اعتراف کیا کہ انہوں نے آپ ﷺ سے کبھی جھوٹ نہیں سنا۔ حضرت خدیجہؓ، ابو بکرؓ، زیدؓ اور علیؓ نے بغیر کسی تردد کے ایمان قبول کیا کیونکہ وہ برسوں سے آپ ﷺ کی سچائی کے شاہد تھے۔",
+          "اسی طرح حضرت خدیجہؓ سے نکاح نے آپ ﷺ کو وہ ذہنی سکون اور گھریلو استحکام بخشا جس کی بدولت آپ ﷺ غارِ حرا میں یکسوئی سے عبادت کر سکے اور نزولِ وحی کے لمحے میں سب سے پہلی اور مضبوط تائید میسر آئی۔"
+        ],
+        "ar": [
+          "شكّل الرصيد الأخلاقي الذي بناه النبي ﷺ خلال هذه العقود ركيزة كبرى لقبول الدعوة؛ فعندما وقف لاحقاً على الصفا أقرّ له خصومه أنفسهم بأنهم ما جربوا عليه كذباً قط، وسارع الصادقون كخديجة وأبي بكر وزيد وعلي رضي الله عنهم إلى التصديق الفوري لمعايشتهم أمانته سنوات طويلة.",
+          "كما وفر زواجه المبارك بالسيدة خديجة رضي الله عنها الاستقرار الأسري والنفسي الذي أتاح له الخلوة والتأمل في غار حراء، وهيّأ له أعظم سند بشري لحظة نزول الوحي."
+        ],
+        "hi": [
+          "इन दशकों में अर्जित नैतिक विश्वसनीयता इस्लाम की प्रारंभिक स्वीकृति की सबसे बड़ी शक्ति बनी। जब आपने बाद में सफ़ा पहाड़ी पर एकेश्वरवाद का संदेश दिया, तो कटुतम विरोधियों ने भी स्वीकार किया कि उन्होंने आपसे कभी असत्य नहीं सुना।",
+          "ख़दीजा (रज़ि.) के साथ विवाह ने वह पारिवारिक और मानसिक स्थिरता प्रदान की जिससे आप हीरा की गुफा में चिंतन कर सके और वह्य के प्रथम क्षण में आपको अटूट संबल मिला।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Significance of al-Amin reputation and Khadijah's support before revelation",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons for Youth, Leadership & Character Building",
+        "ur": "12. نوجوانوں، قیادت اور کردار سازی کے دائمی اسباق",
+        "ar": "12. الدروس الخالدة للشباب والقيادة وبناء الشخصية",
+        "hi": "12. युवाओं, नेतृत्व और चरित्र निर्माण के लिए शाश्वत शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, no honest work is beneath a believer's dignity. The greatest Messenger of Allah began by tending flocks for small wages and carrying stones in his own garment, teaching young people that self-reliance and lawful labor build character far better than entitlement.",
+          "Second, trust is earned slowly through consistency before it is ever tested in crisis. Quraysh accepted Muhammad ﷺ as sole arbitrator of the Black Stone not because of wealth or army, but because thirty-five years of spotless honesty made every faction trust his fairness.",
+          "Third, creative peacemaking honors everyone's dignity while protecting principles. By letting every clan hold an edge of the cloak carrying the Black Stone, he transformed a zero-sum tribal ego clash into a shared triumph."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ کوئی بھی حلال محنت مومن کے وقار کے خلاف نہیں۔ اللہ کے عظیم ترین رسول ﷺ نے کم اجرت پر بکریاں چرا کر اور تعمیرِ کعبہ میں پتھر اٹھا کر نوجوانوں کو خودداری اور محنت کا درس دیا۔",
+          "دوسرا سبق یہ ہے کہ اعتماد برسوں کی استقامت سے کمایا جاتا ہے۔ قریش نے حجرِ اسود کے نازک فیصلے پر آپ ﷺ کو کسی دولت یا فوج کی بنا پر نہیں بلکہ پینتیس سالہ بے داغ امانت کی بنیاد پر ثالث مانا۔",
+          "تیسرا سبق یہ ہے کہ حکیمانہ صلح جوئی سب کے وقار کو محفوظ رکھتی ہے۔ چادر کے کونوں میں ہر قبیلے کو شریک کر کے آپ ﷺ نے قبائلی انا کی جنگ کو مشترکہ اعزاز میں بدل دیا۔"
+        ],
+        "ar": [
+          "أول الدروس أن العمل الحلال شرف لا ينتقص من مكانة الإنسان؛ فقد بدأ خير الخلق برعي الغنم ونقل الحجارة، ليربي الشباب على الاستقلال والكسب الطيب.",
+          "وثانيها أن الثقة المجتمعية تُبنى بالتراكم والاستقامة؛ فلم ترتضِ قريش تحكيمه في الحجر الأسود لسلطة أو مال بل لخمس وثلاثين سنة من الصدق والأمانة.",
+          "وثالثها أن القيادة الحكيمة تبتكر حلولاً تحفظ كرامة الجميع وتحقن الدماء، كما فعل ﷺ حين أشرك كل القبائل في رفع الرداء."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि कोई भी ईमानदार श्रम छोटा नहीं होता; स्वयं पैग़ंबर ﷺ ने चरवाही और पत्थर ढोने से स्वावलंबन का आदर्श प्रस्तुत किया।",
+          "दूसरी शिक्षा यह है कि विश्वास वर्षों की निरंतर सच्चाई से बनता है; 35 वर्षों की निष्कलंक ईमानदारी के कारण ही सभी क़बीलों ने हजर-ए-असवद पर आपका निर्णय स्वीकार किया।",
+          "तीसरी शिक्षा यह है कि रचनात्मक शांति-निर्माण सबकी गरिमा की रक्षा करते हुए विवाद समाप्त करता है, जैसा आपने चादर के चारों कोने उठवाकर किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2262 (dignity of shepherding) & Hadith 3829 (service at the Ka'bah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2262"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Practical Application Today: Ethical Careers, Civic Alliances & Respectful Marriage",
+        "ur": "13. آج کے دور میں عملی تطبیق: دیانت دارانہ روزگار، سماجی اتحاد اور باوقار نکاح",
+        "ar": "13. التطبيق العملي اليوم: النزاهة المهنية والتحالفات المدنية والزواج القائم على الاحترام",
+        "hi": "13. आज के जीवन में व्यावहारिक अनुप्रयोग: नैतिक आजीविका, नागरिक सहयोग और सम्मानजनक विवाह"
+      },
+      "paragraphs": {
+        "en": [
+          "For students and young professionals today, this chapter offers a clear roadmap: build a reputation as 'al-Amin' in your workplace, startup, or trade by keeping every promise, reporting numbers honestly, and treating employers, clients, and assistants (like Maysarah) with complete transparency.",
+          "In public life, the spirit of Hilf al-Fudul invites Muslims to collaborate with principled neighbors and institutions of all backgrounds in legal aid, anti-exploitation work, consumer protection, and defending vulnerable strangers. And in family life, the marriage of Muhammad ﷺ and Khadijah (RA) models deep respect for a wife's intellect, economic dignity, and emotional partnership—free of vanity or age-based prejudice."
+        ],
+        "ur": [
+          "آج کے طلبہ اور نوجوان پیشہ ور افراد کے لیے یہ باب واضح رہنمائی دیتا ہے: اپنے دفتر، کاروبار یا ملازمت میں وعدہ وفائی، شفاف حساب کتاب اور ماتحتوں سے حسنِ سلوک کے ذریعے اپنی 'الامین' شناخت قائم کریں۔",
+          "سماجی زندگی میں حلف الفضول کی روح ہمیں سکھاتی ہے کہ مظلوموں کے تحفظ، قانونی امداد اور استحصال کے خاتمے کے لیے تمام نیک نیت شہریوں کے ساتھ تعاون کریں۔ اور خاندانی زندگی میں آپ ﷺ اور حضرت خدیجہؓ کا نکاح اہلیہ کی ذہانت، وقار اور باہمی رفاقت کے احترام کا ابدی نمونہ ہے۔"
+        ],
+        "ar": [
+          "يقدم هذا الفصل للطلاب والشباب المهنيين خارطة واضحة: أن يبنوا سمعة «الأمين» في أعمالهم وتجارتهم بالوفاء بالعقود وصدق التعامل واحترام الزملاء والعمال.",
+          "وفي الحياة المدنية تلهمنا روح حلف الفضول المشاركة الإيجابية مع كل أهل العدل لحماية الضعفاء ومناهضة الاستغلال، كما يجسد زواجه ﷺ بالسيدة خديجة رضي الله عنها نموذج الشراكة الزوجية القائمة على التقدير العميق لعقل المرأة ومكانتها وكرامتها."
+        ],
+        "hi": [
+          "आज के विद्यार्थियों और युवा पेशेवरों के लिए यह अध्याय स्पष्ट मार्ग दिखाता है: कार्यस्थल और व्यापार में ईमानदारी, पारदर्शिता और वचनबद्धता से 'अल-अमीन' की प्रतिष्ठा अर्जित करें।",
+          "सार्वजनिक जीवन में हिल्फ़ अल-फ़ुज़ूल की भावना शोषण के विरुद्ध और न्याय के पक्ष में सभी सद्भावी नागरिकों के साथ सहयोग की प्रेरणा देती है, तथा ख़दीजा (रज़ि.) के साथ विवाह सम्मान, बौद्धिक साझेदारी और निष्ठा का आदर्श प्रस्तुत करता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Qalam 68:4 (supreme moral character as foundation of credibility)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/68/4"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. Verified References & Further Reading",
+        "ur": "14. مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "14. المراجع الموثقة ومصادر التوسع",
+        "hi": "14. प्रमाणित संदर्भ एवं अतिरिक्त पठन"
+      },
+      "paragraphs": {
+        "en": [
+          "Verify all primary scriptural and Hadith proofs directly online via Quran.com (Surah ad-Duha 93:6-8, Surah Yunus 10:16, Surah Quraysh 106:1-2, Surah al-Qalam 68:4) and Sunnah.com (Sahih al-Bukhari 2262, 3816, 3818, 3820, 3821, 3829; Sahih Muslim 2435).",
+          "For extended historical study of Hilf al-Fudul, the Syrian caravan, Khadijah (RA), and rebuilding the Ka'bah, consult the verified records below for Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس سبق کے تمام بنیادی قرآنی و حدیثی دلائل کی براہِ راست تصدیق Quran.com اور Sunnah.com پر کی جا سکتی ہے، اور مزید تفصیلی مطالعے کے لیے ذیل میں درج مستند کتبِ سیرت کے روابط ملاحظہ کریں۔"
+        ],
+        "ar": [
+          "يمكن مراجعة جميع النصوص الأساسية مباشرة على Quran.com وSunnah.com، والرجوع إلى المصادر الكلاسيكية الموثقة أدناه للتوسع في أحداث الشباب وحلف الفضول وبناء الكعبة."
+        ],
+        "hi": [
+          "सभी प्राथमिक प्रमाण सीधे Quran.com और Sunnah.com पर देखे जा सकते हैं, तथा विस्तृत अध्ययन के लिए नीचे दिए गए शास्त्रीय सीरत स्रोतों का उपयोग करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah ad-Duha 93:6-8 & Surah Quraysh 106:1-2",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/93/6-8"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 2262, 3818, 3820, and 3829",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2262"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah ad-Duha 93:6-8",
+      "author": "Divine Revelation",
+      "referenceDetail": "Divine care for the Prophet's ﷺ orphanhood and self-sufficiency",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/93/6-8"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Book of Virtues of the Companions",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 2262, 3816–3821, and 3829",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:3818"
+    },
+    {
+      "bookTitle": "Sahih Muslim — Virtues of Khadijah (RA)",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadith 2435",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2435"
+    },
+    {
+      "bookTitle": "Sirat Ibn Hisham",
+      "author": "Ibn Hisham (d. 218 AH)",
+      "referenceDetail": "Hilf al-Fudul, Syrian trade, Khadijah (RA), and rebuilding the Ka'bah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir (d. 774 AH)",
+      "referenceDetail": "Pre-prophetic youth, marriage to Khadijah, and Black Stone arbitration",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Ibn Qayyim al-Jawziyyah (d. 751 AH)",
+      "referenceDetail": "Critical notes on the Prophet's ﷺ early years and Hilf al-Fudul",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum (The Sealed Nectar)",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Youth of the Prophet ﷺ, Hilf al-Fudul, and rebuilding the Ka'bah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

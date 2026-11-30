@@ -57,6 +57,7 @@ import com.example.ui.screens.seerah.SeerahScreen
 import com.example.ui.screens.business.BusinessAcademyScreen
 import com.example.ui.screens.huqooq.HuqooqAcademyScreen
 import com.example.ui.screens.shifa.ShifaRuqyahScreen
+import com.example.ui.screens.sins.SinsEncyclopediaScreen
 import com.example.ui.theme.NooreHidayatTheme
 
 sealed class Screen {
@@ -86,6 +87,7 @@ sealed class Screen {
     data class BusinessAcademy(val returnToMoreHub: Boolean = false) : Screen()
     object HuqooqAcademy : Screen()
     object ShifaRuqyah : Screen()
+    object SinsEncyclopedia : Screen()
     object Settings : Screen()
 }
 
@@ -101,6 +103,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        com.example.ui.theme.preloadUrduFonts(applicationContext)
         preferencesRepo = UserPreferencesRepository(applicationContext)
         MediaImageLoaderConfig.installIfNeeded(applicationContext)
         QuranData.init(applicationContext)
@@ -151,7 +154,8 @@ class MainActivity : ComponentActivity() {
                         is Screen.Seerah,
                         is Screen.MissedSalahTracker,
                         is Screen.StoriesOfProphets,
-                        is Screen.ShifaRuqyah -> Screen.MoreHub
+                        is Screen.ShifaRuqyah,
+                        is Screen.SinsEncyclopedia -> Screen.MoreHub
                         else -> Screen.Home
                     }
                 }
@@ -236,10 +240,10 @@ class MainActivity : ComponentActivity() {
                                             "duas" -> Screen.Duas()
                                             "tasbeeh" -> Screen.Tasbeeh
                                             "prayer_times" -> Screen.PrayerTimes(openAzanSettings = false)
-                                            "qibla" -> Screen.Qibla
+                                            "qibla" -> Screen.MosqueFinder
                                             "zakat" -> Screen.Zakat
                                             "calendar" -> Screen.Calendar
-                                            "podcasts" -> Screen.Podcasts
+                                            "podcasts" -> Screen.Lectures()
                                             "bookmarks" -> Screen.Bookmarks
                                             "ramadan_companion" -> Screen.RamadanCompanion
                                             "asma_ul_husna" -> Screen.AsmaUlHusna
@@ -250,6 +254,7 @@ class MainActivity : ComponentActivity() {
                                             "stories_prophets" -> Screen.StoriesOfProphets
                                             "business_academy" -> Screen.BusinessAcademy(returnToMoreHub = true)
                                             "shifa_ruqyah" -> Screen.ShifaRuqyah
+                                            "sins_encyclopedia" -> Screen.SinsEncyclopedia
                                             "settings" -> Screen.Settings
                                             else -> Screen.Home
                                         }
@@ -367,7 +372,8 @@ class MainActivity : ComponentActivity() {
                             is Screen.StoriesOfProphets -> {
                                 StoriesOfProphetsScreen(
                                     language = language,
-                                    onBack = { currentScreen = Screen.MoreHub }
+                                    onBack = { currentScreen = Screen.MoreHub },
+                                    onOpenSeerah = { currentScreen = Screen.Seerah }
                                 )
                             }
                             is Screen.BusinessAcademy -> {
@@ -386,6 +392,12 @@ class MainActivity : ComponentActivity() {
                             }
                             is Screen.ShifaRuqyah -> {
                                 ShifaRuqyahScreen(
+                                    language = language,
+                                    onBack = { currentScreen = Screen.MoreHub }
+                                )
+                            }
+                            is Screen.SinsEncyclopedia -> {
+                                SinsEncyclopediaScreen(
                                     language = language,
                                     onBack = { currentScreen = Screen.MoreHub }
                                 )

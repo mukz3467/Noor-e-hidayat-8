@@ -60,6 +60,11 @@ fun BusinessAcademyScreen(
     val notesMap by vm.notesMap.collectAsStateWithLifecycle()
     val startupStepsMap by vm.startupStepsMap.collectAsStateWithLifecycle()
     val certificatePath by vm.certificatePath.collectAsStateWithLifecycle()
+    val bookManifestMap by vm.bookManifestMap.collectAsStateWithLifecycle()
+    val activeBook by vm.activeBook.collectAsStateWithLifecycle()
+    val pageProgressMap by vm.pageProgressMap.collectAsStateWithLifecycle()
+    val pageBookmarksMap by vm.pageBookmarksMap.collectAsStateWithLifecycle()
+    val pageNotesMap by vm.pageNotesMap.collectAsStateWithLifecycle()
 
     AppDirectionProvider(language = language) {
         val ready = uiState as? BusinessAcademyUiState.Ready
@@ -84,7 +89,17 @@ fun BusinessAcademyScreen(
                             onToggleCompleted = { vm.toggleCompleted(lesson.id, "lesson") },
                             onSaveNote = { vm.saveNote(lesson.id, "lesson", it) },
                             onSaveQuizScore = { s, t -> vm.saveQuizScore(lesson.id, "lesson", s, t) },
-                            onBack = { vm.closeDetail() }
+                            onBack = { vm.closeDetail() },
+                            bookDocument = activeBook?.takeIf { it.itemId == lesson.id },
+                            pageProgress = pageProgressMap[lesson.id],
+                            pageBookmarksMap = pageBookmarksMap,
+                            pageNotesMap = pageNotesMap,
+                            resolveQuranCitations = { vm.resolveQuranCitations(it) },
+                            resolveRelatedTitle = { vm.resolveItemTitle(it, language) },
+                            onRecordPageRead = { pg, total -> vm.recordPageRead(lesson.id, "lesson", pg, total) },
+                            onTogglePageBookmark = { pg, title -> vm.togglePageBookmark(lesson.id, "lesson", pg, title) },
+                            onSavePageNote = { pg, txt -> vm.savePageNote(lesson.id, "lesson", pg, txt) },
+                            onOpenRelatedItem = { vm.openRelatedItemById(it) }
                         )
                         return@AppDirectionProvider
                     }
@@ -106,7 +121,17 @@ fun BusinessAcademyScreen(
                             onToggleCompleted = { vm.toggleCompleted(contract.id, "contract") },
                             onSaveNote = { vm.saveNote(contract.id, "contract", it) },
                             onSaveQuizScore = { s, t -> vm.saveQuizScore(contract.id, "contract", s, t) },
-                            onBack = { vm.closeDetail() }
+                            onBack = { vm.closeDetail() },
+                            bookDocument = activeBook?.takeIf { it.itemId == contract.id },
+                            pageProgress = pageProgressMap[contract.id],
+                            pageBookmarksMap = pageBookmarksMap,
+                            pageNotesMap = pageNotesMap,
+                            resolveQuranCitations = { vm.resolveQuranCitations(it) },
+                            resolveRelatedTitle = { vm.resolveItemTitle(it, language) },
+                            onRecordPageRead = { pg, total -> vm.recordPageRead(contract.id, "contract", pg, total) },
+                            onTogglePageBookmark = { pg, title -> vm.togglePageBookmark(contract.id, "contract", pg, title) },
+                            onSavePageNote = { pg, txt -> vm.savePageNote(contract.id, "contract", pg, txt) },
+                            onOpenRelatedItem = { vm.openRelatedItemById(it) }
                         )
                         return@AppDirectionProvider
                     }
@@ -128,7 +153,17 @@ fun BusinessAcademyScreen(
                             onToggleCompleted = { vm.toggleCompleted(sector.id, "sector") },
                             onSaveNote = { vm.saveNote(sector.id, "sector", it) },
                             onSaveQuizScore = { s, t -> vm.saveQuizScore(sector.id, "sector", s, t) },
-                            onBack = { vm.closeDetail() }
+                            onBack = { vm.closeDetail() },
+                            bookDocument = activeBook?.takeIf { it.itemId == sector.id },
+                            pageProgress = pageProgressMap[sector.id],
+                            pageBookmarksMap = pageBookmarksMap,
+                            pageNotesMap = pageNotesMap,
+                            resolveQuranCitations = { vm.resolveQuranCitations(it) },
+                            resolveRelatedTitle = { vm.resolveItemTitle(it, language) },
+                            onRecordPageRead = { pg, total -> vm.recordPageRead(sector.id, "sector", pg, total) },
+                            onTogglePageBookmark = { pg, title -> vm.togglePageBookmark(sector.id, "sector", pg, title) },
+                            onSavePageNote = { pg, txt -> vm.savePageNote(sector.id, "sector", pg, txt) },
+                            onOpenRelatedItem = { vm.openRelatedItemById(it) }
                         )
                         return@AppDirectionProvider
                     }
@@ -150,7 +185,17 @@ fun BusinessAcademyScreen(
                             onToggleCompleted = { vm.toggleCompleted(topic.id, "specialized") },
                             onSaveNote = { vm.saveNote(topic.id, "specialized", it) },
                             onSaveQuizScore = { s, t -> vm.saveQuizScore(topic.id, "specialized", s, t) },
-                            onBack = { vm.closeDetail() }
+                            onBack = { vm.closeDetail() },
+                            bookDocument = activeBook?.takeIf { it.itemId == topic.id },
+                            pageProgress = pageProgressMap[topic.id],
+                            pageBookmarksMap = pageBookmarksMap,
+                            pageNotesMap = pageNotesMap,
+                            resolveQuranCitations = { vm.resolveQuranCitations(it) },
+                            resolveRelatedTitle = { vm.resolveItemTitle(it, language) },
+                            onRecordPageRead = { pg, total -> vm.recordPageRead(topic.id, "specialized", pg, total) },
+                            onTogglePageBookmark = { pg, title -> vm.togglePageBookmark(topic.id, "specialized", pg, title) },
+                            onSavePageNote = { pg, txt -> vm.savePageNote(topic.id, "specialized", pg, txt) },
+                            onOpenRelatedItem = { vm.openRelatedItemById(it) }
                         )
                         return@AppDirectionProvider
                     }
@@ -197,11 +242,14 @@ fun BusinessAcademyScreen(
                         val quizzesPassedCount = quizResultsMap.values.count { it.totalQuestions > 0 && it.bestScore * 2 >= it.totalQuestions }
                         val stepsCompletedCount = startupStepsMap.values.count { it.isCompleted }
 
+                        val completedBooksCount = bookManifestMap.values.count { it.isCompletedBook }
+
                         // Hero Banner Card
                         BusinessHeroHeader(
                             language = language,
                             completedCount = completedCount,
-                            totalCount = totalCount
+                            totalCount = totalCount,
+                            verifiedBooksCount = completedBooksCount
                         )
 
                         // Offline Search Bar
@@ -250,6 +298,8 @@ fun BusinessAcademyScreen(
                                             isCompleted = progressMap[hit.id]?.isCompleted == true,
                                             isBookmarked = bookmarksSet.contains(hit.id),
                                             tag = "search_hit_${hit.id}",
+                                            verifiedBookBadge = if (bookManifestMap[hit.id]?.isCompletedBook == true) BusinessBookStrings.verifiedBookBadge(language) else null,
+                                            pageProgressLabel = pageProgressMap[hit.id]?.let { "P.${it.lastReadPage}/${it.totalPages}" },
                                             onClick = { openByTypeAndId(vm, hit.id, hit.type) }
                                         )
                                     }
@@ -294,6 +344,8 @@ fun BusinessAcademyScreen(
                                     language = language,
                                     progressMap = progressMap,
                                     bookmarksSet = bookmarksSet,
+                                    bookManifestMap = bookManifestMap,
+                                    pageProgressMap = pageProgressMap,
                                     onSelectLevel = { vm.selectLevel(it) },
                                     onOpenLesson = { vm.openDetail(BusinessDetailDestination.Lesson(it)) },
                                     onOpenSector = { vm.openDetail(BusinessDetailDestination.Sector(it)) }
@@ -312,6 +364,8 @@ fun BusinessAcademyScreen(
                                             isCompleted = progressMap[c.id]?.isCompleted == true,
                                             isBookmarked = bookmarksSet.contains(c.id),
                                             tag = "contract_card_${c.id}",
+                                            verifiedBookBadge = if (bookManifestMap[c.id]?.isCompletedBook == true) BusinessBookStrings.verifiedBookBadge(language) else null,
+                                            pageProgressLabel = pageProgressMap[c.id]?.let { "P.${it.lastReadPage}/${it.totalPages}" },
                                             onClick = { vm.openDetail(BusinessDetailDestination.Contract(c.id)) }
                                         )
                                     }
@@ -330,6 +384,8 @@ fun BusinessAcademyScreen(
                                             isCompleted = progressMap[s.id]?.isCompleted == true,
                                             isBookmarked = bookmarksSet.contains(s.id),
                                             tag = "sector_card_${s.id}",
+                                            verifiedBookBadge = if (bookManifestMap[s.id]?.isCompletedBook == true) BusinessBookStrings.verifiedBookBadge(language) else null,
+                                            pageProgressLabel = pageProgressMap[s.id]?.let { "P.${it.lastReadPage}/${it.totalPages}" },
                                             onClick = { vm.openDetail(BusinessDetailDestination.Sector(s.id)) }
                                         )
                                     }
@@ -352,6 +408,8 @@ fun BusinessAcademyScreen(
                                             isCompleted = progressMap[t.id]?.isCompleted == true,
                                             isBookmarked = bookmarksSet.contains(t.id),
                                             tag = "specialized_card_${t.id}",
+                                            verifiedBookBadge = if (bookManifestMap[t.id]?.isCompletedBook == true) BusinessBookStrings.verifiedBookBadge(language) else null,
+                                            pageProgressLabel = pageProgressMap[t.id]?.let { "P.${it.lastReadPage}/${it.totalPages}" },
                                             onClick = { vm.openDetail(BusinessDetailDestination.Specialized(t.id)) }
                                         )
                                     }
@@ -395,14 +453,15 @@ private fun openByTypeAndId(vm: BusinessAcademyViewModel, id: String, type: Stri
 private fun BusinessHeroHeader(
     language: AppLanguage,
     completedCount: Int,
-    totalCount: Int
+    totalCount: Int,
+    verifiedBooksCount: Int = 0
 ) {
     Card(
         shape = RoundedCornerShape(18.dp),
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp, vertical = 8.dp)
-            .height(130.dp)
+            .height(144.dp)
     ) {
         Box(modifier = Modifier.fillMaxSize()) {
             Image(
@@ -414,7 +473,7 @@ private fun BusinessHeroHeader(
             Box(
                 modifier = Modifier
                     .fillMaxSize()
-                    .background(MaterialTheme.colorScheme.scrim.copy(alpha = 0.56f))
+                    .background(MaterialTheme.colorScheme.scrim.copy(alpha = 0.58f))
             )
             Column(
                 verticalArrangement = Arrangement.SpaceBetween,
@@ -447,8 +506,20 @@ private fun BusinessHeroHeader(
                         text = AppLocalization.get("ba_hero_subtitle", language),
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
                         color = MaterialTheme.colorScheme.onPrimary,
-                        maxLines = 2
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
+                    if (totalCount > 0) {
+                        Spacer(modifier = Modifier.height(2.dp))
+                        Text(
+                            text = BusinessBookStrings.libraryProgressSummary(language, verifiedBooksCount, totalCount),
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                            color = Color(0xFFE5C158),
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.testTag("business_library_progress_summary")
+                        )
+                    }
                     Spacer(modifier = Modifier.height(6.dp))
                     LinearProgressIndicator(
                         progress = { if (totalCount == 0) 0f else completedCount.toFloat() / totalCount },
@@ -468,6 +539,8 @@ private fun CurriculumTab(
     language: AppLanguage,
     progressMap: Map<String, BusinessProgressEntity>,
     bookmarksSet: Set<String>,
+    bookManifestMap: Map<String, BusinessBookManifestEntry>,
+    pageProgressMap: Map<String, BusinessPageProgressEntity>,
     onSelectLevel: (Int) -> Unit,
     onOpenLesson: (String) -> Unit,
     onOpenSector: (String) -> Unit
@@ -512,6 +585,8 @@ private fun CurriculumTab(
                         isCompleted = progressMap[s.id]?.isCompleted == true,
                         isBookmarked = bookmarksSet.contains(s.id),
                         tag = "curriculum_sector_${s.id}",
+                        verifiedBookBadge = if (bookManifestMap[s.id]?.isCompletedBook == true) BusinessBookStrings.verifiedBookBadge(language) else null,
+                        pageProgressLabel = pageProgressMap[s.id]?.let { "P.${it.lastReadPage}/${it.totalPages}" },
                         onClick = { onOpenSector(s.id) }
                     )
                 }
@@ -532,6 +607,8 @@ private fun CurriculumTab(
                         isCompleted = progressMap[l.id]?.isCompleted == true,
                         isBookmarked = bookmarksSet.contains(l.id),
                         tag = "lesson_card_${l.id}",
+                        verifiedBookBadge = if (bookManifestMap[l.id]?.isCompletedBook == true) BusinessBookStrings.verifiedBookBadge(language) else null,
+                        pageProgressLabel = pageProgressMap[l.id]?.let { "P.${it.lastReadPage}/${it.totalPages}" },
                         onClick = { onOpenLesson(l.id) }
                     )
                 }
@@ -549,6 +626,8 @@ private fun AcademyItemCard(
     isCompleted: Boolean,
     isBookmarked: Boolean,
     tag: String,
+    verifiedBookBadge: String? = null,
+    pageProgressLabel: String? = null,
     onClick: () -> Unit
 ) {
     val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
@@ -618,6 +697,35 @@ private fun AcademyItemCard(
                                 color = goldAccent,
                                 modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.dp)
                             )
+                        }
+                        if (verifiedBookBadge != null) {
+                            Surface(
+                                shape = RoundedCornerShape(6.dp),
+                                color = Color(0xFF14532D).copy(alpha = 0.88f),
+                                border = BorderStroke(0.6.dp, Color(0xFF4ADE80).copy(alpha = 0.65f))
+                            ) {
+                                Text(
+                                    text = verifiedBookBadge,
+                                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                    color = Color(0xFFBBF7D0),
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        }
+                        if (pageProgressLabel != null) {
+                            Surface(
+                                shape = RoundedCornerShape(6.dp),
+                                color = Color.White.copy(alpha = 0.16f)
+                            ) {
+                                Text(
+                                    text = pageProgressLabel,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = Color.White,
+                                    modifier = Modifier.padding(horizontal = 5.dp, vertical = 2.dp)
+                                )
+                            }
                         }
                         if (isCompleted) {
                             Icon(

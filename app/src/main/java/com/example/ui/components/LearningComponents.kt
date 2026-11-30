@@ -570,7 +570,11 @@ fun WordByWordAyahCard(
                     ) {
                         Text(
                             text = fullTrans,
-                            style = MaterialTheme.typography.bodyMedium.copy(lineHeight = 22.sp),
+                            style = if (language == AppLanguage.URDU) {
+                                MaterialTheme.typography.bodyMedium
+                            } else {
+                                MaterialTheme.typography.bodyMedium.copy(lineHeight = 22.sp)
+                            },
                             color = MaterialTheme.colorScheme.onSurface,
                             modifier = Modifier.padding(10.dp)
                         )
@@ -1096,30 +1100,16 @@ fun IslamicReferenceSection(
                 )
             }
             Spacer(modifier = Modifier.height(8.dp))
-            references.forEach { ref ->
-                Surface(
-                    shape = RoundedCornerShape(8.dp),
-                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(vertical = 3.dp)
-                ) {
-                    Column(modifier = Modifier.padding(10.dp)) {
-                        Text(
-                            text = "${ref.sourceName} — ${ref.citation}",
-                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                            color = MaterialTheme.colorScheme.onSurface
-                        )
-                        val note = ref.noteFor(language)
-                        if (note.isNotBlank()) {
-                            Spacer(modifier = Modifier.height(2.dp))
-                            Text(
-                                text = note,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                    }
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                references.forEachIndexed { idx, ref ->
+                    val resolvedUrl = resolveIslamicReferenceUrl(ref)
+                    ClickableSourceLinkCard(
+                        title = "${ref.sourceName} — ${ref.citation}",
+                        subtitle = ref.noteFor(language),
+                        url = resolvedUrl,
+                        language = language,
+                        testTagId = "learning_ref_$idx"
+                    )
                 }
             }
         }

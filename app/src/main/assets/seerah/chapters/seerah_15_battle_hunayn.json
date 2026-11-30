@@ -1,0 +1,654 @@
+{
+  "articleId": "seerah_15_battle_hunayn",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter on the Battle of Hunayn, the Siege of Ta'if, and the Distribution at al-Ji'ranah (Shawwal 8 AH / February 630 CE) is grounded primarily in Surah at-Tawbah (9:25–27) and Tier-1 eyewitness narrations in Sahih al-Bukhari (Kitab al-Maghazi, Chapters on Ghazwat Hunayn and Ta'if, Hadiths 4314–4339) and Sahih Muslim (Kitab al-Jihad wa's-Siyar 1775–1778; Kitab az-Zakah 1059–1061). Strategic details and biographical accounts draw on Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+    "ur": "غزوہ حنین، محاصرۂ طائف اور جعرانہ کی تقسیم (شوال ۸ ہجری / فروری ۶۳۰ء) پر یہ تحقیقی باب بنیادی طور پر سورۃ التوبہ (۹: ۲۵–۲۷) اور صحیح بخاری (کتاب المغازی، ابواب غزوۃ حنین و طائف ۴۳۱۴–۴۳۳۹) و صحیح مسلم (۱۷۷۵–۱۷۷۸، ۱۰۵۹–۱۰۶۱) کی مستند روایات پر مبنی ہے۔ تاریخی تفصیلات اور تجزیے کے لیے سیرت ابن ہشام، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم) اور الرحیق المختوم (مبارکپوری) سے استفادہ کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول غزوة حنين وحصار الطائف وتوزيع الغنائم بالجعرانة (شوال سنة ٨ هـ) أساساً إلى سورة التوبة (٩: ٢٥-٢٧) والروايات الصحيحة في صحيح البخاري (كتاب المغازي، باب غزوة حنين وباب غزوة الطائف ٤٣١٤-٤٣٣٩) وصحيح مسلم، مع التوثيق التاريخي من سيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري.",
+    "hi": "हुनैन युद्ध, ताइफ़ की घेराबंदी और जिरआना वितरण (शव्वाल 8 हिजरी / फरवरी 630 ई.) पर यह शोध-आधारित अध्याय मुख्य रूप से सूरह अत-तौबा (9:25–27) तथा सहीह अल-बुखारी (किताब अल-मग़ाज़ी 4314–4339) और सहीह मुस्लिम (1775–1778, 1059–1061) की प्रामाणिक हदीसों पर आधारित है। ऐतिहासिक संदर्भ सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Mobilization of Hawazin and Thaqif",
+        "ur": "تاریخی پس منظر: ہوازن اور ثقیف کے قبائل کی جنگی تیاری",
+        "ar": "الخلفية التاريخية: استنفار قبيلتي هوازن وثقيف",
+        "hi": "ऐतिहासिक पृष्ठभूमि: हवाज़िन और सक़ीफ़ क़बीलों की सैन्य तैयारी"
+      },
+      "paragraphs": {
+        "en": [
+          "The bloodless Conquest of Makkah in Ramadan 8 AH sent shockwaves across the remaining pagan strongholds of the Hijaz. Barely two weeks after Makkah entered Islam, two proud, fiercely martial confederations to the east and southeast of Makkah—Hawazin and Thaqif of the fortified highland city of Ta'if—decided to strike preemptively before the Prophet's ﷺ influence could consolidate. Remembering that Thaqif had once driven the Prophet ﷺ out of Ta'if with stones ten years earlier, their leaders feared losing regional prestige and tribal independence.",
+          "Under the impetuous young commander Malik ibn Awf an-Nasri, over twenty thousand warriors from Hawazin, Thaqif, Nasr, Jusham, and Sa'd ibn Bakr assembled in the valley of Awtas. Against the urgent warning of the century-old veteran strategist Durayd ibn as-Simmah—who warned that women, children, and flocks cannot stop a routed army and would only fall captive if defeated—Malik ordered every warrior to bring his family, women, children, camels, and sheep behind the battle lines so that men would fight to the death rather than flee."
+        ],
+        "ur": [
+          "رمضان ۸ ہجری میں فتحِ مکہ کی پرامن کامیابی نے حجاز کے باقی ماندہ مشرک قبائل میں شدید کھلبلی مچا دی۔ فتحِ مکہ کو ابھی دو ہفتے بھی نہ گزرے تھے کہ مکہ کے مشرق اور جنوب مشرق میں آباد دو طاقتور جنگجو قبائل—ہوازن اور طائف کے قبیلہ ثقیف—نے اسلامی اثر و رسوخ کے مستحکم ہونے سے قبل اچانک حملے کا فیصلہ کیا۔",
+          "نوجوان اور پرجوش سردار مالک بن عوف نصری کی قیادت میں ہوازن، ثقیف، نصر، جشم اور سعد بن بکر کے بیس ہزار سے زائد جنگجو وادیِ اوطاس میں جمع ہو گئے۔ سو سالہ تجربہ کار جنگی ماہر درید بن الصمہ کے سخت مشورے کے برخلاف—جس نے خبردار کیا تھا کہ شکست کی صورت میں عورتیں، بچے اور مویشی بھاگتی فوج کو نہیں روک سکتے بلکہ خود قیدی بن جائیں گے—مالک بن عوف نے ہر سپاہی کو حکم دیا کہ وہ اپنے اہل و عیال اور مال مویشی میدانِ جنگ میں ساتھ لائے تاکہ کوئی بھاگنے کا تصور بھی نہ کرے۔"
+        ],
+        "ar": [
+          "أحدث الفتح السلمي لمكة في رمضان سنة ٨ هـ صدمة كبرى لدى بقية معاقل الشرك في الحجاز؛ فلم يمضِ أسبوعان حتى بادرت قبيلتا هوازن وثقيف (أهل الطائف) إلى حشد قوة عسكرية ضخمة لمهاجمة المسلمين استباقياً.",
+          "وتجمع تحت قيادة الشاب مالك بن عوف النصري أكثر من عشرين ألف مقاتل في وادي أوطاس. وخلافاً لنصيحة القائد المخضرم دريد بن الصمة الذي حذر من اصطحاب النساء والذراري والمواشي إلى ساحة القتال، أصرّ مالك على إخراج الأسر والأموال خلف الصفوف لدفع المقاتلين إلى القتال المستميت."
+        ],
+        "hi": [
+          "रमज़ान 8 हिजरी में मक्का की शांतिपूर्ण विजय के दो सप्ताह के भीतर ही मक्का के पूर्व और दक्षिण-पूर्व में स्थित दो शक्तिशाली क़बीलों—हवाज़िन और ताइफ़ के सक़ीफ़—ने इस्लामी प्रभाव के विस्तार से पहले आक्रमण करने का निश्चय किया।",
+          "युवा सेनापति मालिक इब्न औफ़ अन-नसरी के नेतृत्व में बीस हज़ार से अधिक योद्धा औतास घाटी में एकत्र हुए। अनुभवी रणनीतिकार दुरैद इब्न अस-सिम्मा की चेतावनी को अनसुना करते हुए मालिक ने प्रत्येक योद्धा को अपने परिवार, महिलाएँ, बच्चे और मवेशी युद्धभूमि में साथ लाने का आदेश दिया ताकि कोई पीछे न हटे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Chapter on Ghazwat Hunayn: Mobilization of Hawazin and Thaqif and Durayd ibn as-Simmah's warning",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Events Before the Ambush: Twelve Thousand Men and the Test of Overconfidence",
+        "ur": "معرکے سے قبل کے واقعات: بارہ ہزار کا لشکر اور کثرت پر اعتماد کی آزمائش",
+        "ar": "الأحداث قبل الكمين: اثنا عشر ألفاً واختبار الإعجاب بالكثرة",
+        "hi": "घात से पहले की घटनाएँ: बारह हज़ार सैनिक और संख्या के अभिमान की परीक्षा"
+      },
+      "paragraphs": {
+        "en": [
+          "Informed by his scout Abdullah ibn Abi Hadrad al-Aslami of Malik's mobilization, the Prophet ﷺ borrowed one hundred suits of armor and weapons on full guarantee of return from Safwan ibn Umayyah—who had not yet formally embraced Islam—and marched out of Makkah on 6 Shawwal 8 AH at the head of 12,000 soldiers: the 10,000 veterans who had conquered Makkah joined by 2,000 newly Muslim Makkans (at-Tulaqa').",
+          "Never before had the Muslim community fielded an army of such breathtaking scale. Looking back across the vast columns glittering with armor, some voices in the ranks exclaimed with quiet pride: 'We shall never be defeated today on account of small numbers!' That subtle shift of reliance from Allah alone onto numerical strength distressed the Prophet ﷺ—and set the stage for an unforgettable divine lesson recorded permanently in Surah at-Tawbah (9:25).",
+          "Meanwhile, Malik ibn Awf executed a masterful pre-dawn trap: knowing the Muslim vanguard would march through the steep, shadowed canyon of Wadi Hunayn before sunrise, he concealed thousands of elite Hawazin archers along the rocky cliffs and ravines flanking both sides of the narrow pass."
+        ],
+        "ur": [
+          "اپنے مخبر حضرت عبداللہ بن ابی حدرد اسلمیؓ سے مالک کی تیاریوں کی اطلاع پاتے ہی نبی اکرم ﷺ نے صفوان بن امیہ (جو ابھی باضابطہ مسلمان نہیں ہوئے تھے) سے واپسی کی مکمل ضمانت پر سو زرہیں اور ہتھیار عاریتاً لیے اور ۶ شوال ۸ ہجری کو بارہ ہزار کے لشکر کے ساتھ مکہ سے روانہ ہوئے: دس ہزار فتحِ مکہ کے مجاہدین اور دو ہزار نو مسلم اہلِ مکہ (طلقاء)۔",
+          "مسلمانوں نے اس سے پہلے اتنا عظیم الشان لشکر کبھی نہیں دیکھا تھا۔ کثیر تعداد کو دیکھ کر بعض لوگوں کی زبان سے فخر کے انداز میں نکل گیا: 'آج ہم قلتِ تعداد کے باعث ہرگز شکست نہیں کھائیں گے!' اللہ پر کامل توکل سے ہٹ کر کثرتِ تعداد پر یہ ناز نبی اکرم ﷺ کو ناگوار گزرا، اور یہی بات سورۃ التوبہ (۹: ۲۵) میں بیان کی گئی عظیم تربیتی آزمائش کا پیش خیمہ بنی۔",
+          "دوسری جانب مالک بن عوف نے ایک خطرناک عسکری کمین گاہ تیار کر لی تھی: یہ جانتے ہوئے کہ مسلم لشکر صبح کے اندھیرے میں وادیِ حنین کے تنگ اور گہرے درے سے گزرے گا، اس نے ہزاروں ماہر تیر اندازوں کو درے کے دونوں اطراف کی پہاڑی چٹانوں اور گھاٹیوں میں چھپا دیا۔"
+        ],
+        "ar": [
+          "بعد أن تأكد النبي ﷺ من حشود هوازن عبر عينه عبد الله بن أبي حدرد الأسلمي، استعار مائة درع مضمونة من صفوان بن أمية (قبل إسلامه)، وخرج من مكة في ٦ شوال سنة ٨ هـ في اثني عشر ألف مقاتل: عشرة آلاف من أهل الفتح وألفان من مسلمة الفتح.",
+          "ولم ير المسلمون من قبل جيشاً بهذه الضخامة، فأعجبت بعضهم كثرتهم وقال قائلهم: 'لن نُغلب اليوم من قلة!'، فشق ذلك على النبي ﷺ، فكان تمهيداً للدرس الإيماني العظيم في سورة التوبة (٩: ٢٥). وفي الأثناء، أحكم مالك بن عوف كميناً خطيراً بنشر آلاف الرماة المهرة على شعاب ومضايق وادي حنين قبل الفجر."
+        ],
+        "hi": [
+          "गुप्तचर अब्दुल्लाह इब्न अबी हदरद से सूचना मिलने पर नबी ﷺ ने सफ़वान इब्न उमय्या से वापसी की पूरी गारंटी पर सौ कवच उधार लिए और 6 शव्वाल 8 हिजरी को 12,000 सैनिकों के साथ मक्का से कूच किया (10,000 पुराने साथी और 2,000 नए मुस्लिम मक्का निवासी)।",
+          "इतनी विशाल सेना देखकर कुछ लोगों के मुँह से निकल पड़ा, 'आज हम कम संख्या के कारण हरगिज़ नहीं हारेंगे!' ईश्वर पर निर्भरता से हटकर संख्या पर यह भरोसा एक कठोर परीक्षा की भूमिका बन गया जिसका उल्लेख सूरह अत-तौबा (9:25) में हुआ। उधर मालिक इब्न औफ़ ने भोर से पहले हुनैन घाटी के सँकरे दर्रे की दोनों पहाड़ी ढलानों पर हज़ारों निपुण तीरंदाज़ छिपा दिए थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapter on Ghazwat Hunayn: 12,000-strong force, Safwan's borrowed armor, and the pre-dawn ambush",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Chronological Account: The Ambush, Prophetic Valor, Siege of Ta'if, and Mercy at al-Ji'ranah",
+        "ur": "واقعات کا زمانی تسلسل: وادیِ حنین کی کمین گاہ، شجاعتِ نبوی، محاصرۂ طائف اور جعرانہ کی رحمت",
+        "ar": "السرد الزمني: كمين حنين وشجاعة النبي ﷺ وحصار الطائف ورحمة الجعرانة",
+        "hi": "कालानुक्रमिक विवरण: हुनैन का घात, नबवी वीरता, ताइफ़ घेराबंदी और जिरआना की दया"
+      },
+      "paragraphs": {
+        "en": [
+          "As the Muslim vanguard led by Khalid ibn al-Walid entered the dark, narrow gorge of Hunayn in the pre-dawn twilight of 10 Shawwal 8 AH, a blinding storm of arrows erupted from the surrounding cliffs while Hawazin warriors charged downhill in unison. Startled horses bolted backward through the narrow defile, triggering a chain-reaction panic that swept the entire 12,000-man army into headlong retreat—leaving the vast earth feeling constricting to them, exactly as Surah at-Tawbah (9:25) describes.",
+          "In that moment of supreme chaos, Prophet Muhammad ﷺ displayed the most awe-inspiring personal courage recorded in military history. Riding his white mule Duldul straight forward into the hail of enemy weapons with only a tiny handful of steadfast family and Companions beside him—his uncle al-Abbas holding the mule's bridle, Abu Sufyan ibn al-Harith holding the stirrup, alongside Abu Bakr, Umar, Ali, al-Fadl ibn Abbas, Ayman ibn Ubayd, and the courageous woman Umm Sulaym (RA)—the Prophet ﷺ proclaimed loudly toward the advancing foes: 'I am the Prophet, no lie! I am the son of Abd al-Muttalib!' (Sahih al-Bukhari 4315; Sahih Muslim 1776).",
+          "Commanding his loud-voiced uncle al-Abbas (RA) to cry out across the canyon—'O Companions of the Acacia Tree (Bay'at ar-Ridwan)! O People of Surah al-Baqarah!'—the Prophet ﷺ watched the call pierce every faithful heart. Answering 'Labbayk! Labbayk!' (Here we are!), the Ansar and Muhajirun wheeled their mounts around—some leaping off unruly camels with drawn swords to run back on foot—and rallied around the Prophet ﷺ in a fierce countercharge. Taking a handful of dust from the ground, the Prophet ﷺ cast it toward Hawazin saying 'May their faces be disfigured!' (Sahih Muslim 1777). Allah sent down tranquility (Sakinah) and unseen angelic hosts; within hours Hawazin's lines broke completely, leaving behind 6,000 captives, 24,000 camels, 40,000 sheep, and 4,000 ounces of silver.",
+          "Pursuing the defeated remnants under Malik ibn Awf into the walled mountain fortress of Ta'if, the Prophet ﷺ besieged Ta'if for roughly fifteen to twenty days using catapults and wooden shields (dabbabat). When his Companions saw the stronghold would require prolonged bloodshed and asked him to invoke Allah's curse upon Thaqif, the Prophet ﷺ instead raised his hands and prayed: 'O Allah, guide Thaqif and bring them to Islam!' (reported by at-Tirmidhi and classical Seerah sources) and gracefully lifted the siege. His mercy bore miraculous fruit: within a few months, Thaqif's delegation arrived voluntarily in Madinah to embrace Islam.",
+          "Returning to al-Ji'ranah where the captives and spoils were held, the Prophet ﷺ waited patiently for Hawazin to come in peace. When their delegation arrived—alongside the poignant recognition of his childhood foster-sister Shayma' bint al-Harith from Banu Sa'd—the Prophet ﷺ stood before the army and set the example by freeing his and Banu Abd al-Muttalib's share of captives unconditionally, inspiring the entire army to release all 6,000 women and children free of ransom (Sahih al-Bukhari 4318–4319). Finally, to heal newly converted Makkan hearts (al-Mu'allafatu Qulubuhum), the Prophet ﷺ distributed generous livestock shares to Quraysh's former leaders while giving the Ansar none of the herds. When some younger Ansar felt momentary hurt, the Prophet ﷺ gathered them privately and delivered one of the most moving speeches in human history (Sahih al-Bukhari 4330): 'O gathering of Ansar! Are you not pleased that the people return home with sheep and camels, while you return to your homes with the Messenger of Allah ﷺ? If all mankind walked in one valley and the Ansar walked in a narrow pass, I would walk in the pass of the Ansar!' The Ansar wept until their beards were soaked, crying: 'We are content with the Messenger of Allah ﷺ as our share and portion!'"
+        ],
+        "ur": [
+          "۱۰ شوال ۸ ہجری کی صبحِ صادق کے جھٹپٹے میں جب حضرت خالد بن ولیدؓ کی قیادت میں مسلم ہراول دستہ وادیِ حنین کے تنگ درے میں داخل ہوا، تو دونوں جانب کی چٹانوں سے اچانک تیروں کی بارش برس پڑی اور ہوازن کے جنگجو بیک وقت ٹوٹ پڑے۔ تنگ درے میں گھوڑے بدک کر پیچھے پلٹے جس سے بارہ ہزار کا پورا لشکر افراتفری میں بکھر گیا—اور زمین اپنی وسعت کے باوجود تنگ پڑ گئی، جیسا کہ سورۃ التوبہ (۹: ۲۵) نے بیان کیا۔",
+          "اس شدید ہنگامے کے لمحے میں نبی اکرم ﷺ نے عسکری تاریخ کی بے مثال ترین شجاعت کا مظاہرہ فرمایا۔ اپنے سفید خچر 'دلدل' پر سوار ہو کر آپ ﷺ براہِ راست دشمن کے سامنے ڈٹ گئے؛ آپ ﷺ کے گرد محض مٹھی بھر جاں نثار—حضرت عباسؓ لگام تھامے، ابو سفیان بن الحارث رکاب پکڑے، اور حضرت ابوبکرؓ، عمرؓ، علیؓ، فضل بن عباسؓ، ایمن بن عبیدؓ اور بہادر صحابیہ حضرت ام سلیمؓ—موجود تھے۔ آپ ﷺ بلند آواز سے رجز پڑھتے ہوئے آگے بڑھے: 'میں سچا نبی ہوں، اس میں کوئی جھوٹ نہیں! میں عبد المطلب کا بیٹا ہوں!' (صحیح بخاری ۴۳۱۵، صحیح مسلم ۱۷۷۶)۔",
+          "آپ ﷺ نے بلند آواز چچا حضرت عباسؓ کو پکارنے کا حکم دیا: 'اے اصحابِ سمرہ (بیعتِ رضوان والو)! اے سورۃ البقرہ والو!' یہ آواز وادی میں گونجی تو انصار و مہاجرین 'لبیک، لبیک' پکارتے ہوئے پلٹے—جن کے اونٹ نہ مڑ سکے وہ زرہ اور تلوار لے کر پیدل دوڑ پڑے—اور نبی اکرم ﷺ کے گرد جمع ہو کر جوابی حملہ کیا۔ آپ ﷺ نے مٹھی بھر مٹی دشمن کی طرف پھینک کر فرمایا: 'چہرے بگڑ جائیں!' (صحیح مسلم ۱۷۷۷)۔ اللہ نے سکینت اور غیبی فرشتے نازل فرمائے اور چند گھنٹوں میں شکست شاندار فتح میں بدل گئی، جس میں چھ ہزار قیدی، چوبیس ہزار اونٹ، چالیس ہزار بکریاں اور چار ہزار اوقیہ چاندی ہاتھ آئی۔",
+          "فرار ہو کر طائف کے مضبوط قلعے میں پناہ لینے والے ثقیف کا پندرہ سے بیس دن تک محاصرہ کیا گیا۔ جب صحابہؓ نے ثقیف پر بددعا کی درخواست کی تو رحمتِ عالم ﷺ نے ہاتھ اٹھا کر دعا فرمائی: 'اے اللہ! ثقیف کو ہدایت عطا فرما اور انہیں اسلام میں لے آ!' اور محاصرہ اٹھا لیا۔ چند ہی ماہ بعد ثقیف کا وفد خود مدینہ آ کر بخوشی مسلمان ہو گیا۔",
+          "جعرانہ واپسی پر جب ہوازن کا وفد اور آپ ﷺ کی رضاعی بہن شیماء بنت الحارث آئیں، تو نبی اکرم ﷺ نے بنو سعد کے رضاعی رشتے کا پاس رکھتے ہوئے پہلے اپنے اور بنو عبد المطلب کے حصے کے قیدی آزاد کیے، جس کے اثر سے پورے لشکر نے تمام چھ ہزار عورتیں اور بچے بلا فدیہ آزاد کر دیے (صحیح بخاری ۴۳۱۸–۴۳۱۹)۔ آخر میں جب تالیفِ قلب کے لیے نو مسلم مکی سرداروں کو بکثرت مال دیا گیا اور بعض نوجوان انصار کے دل میں خلش پیدا ہوئی، تو نبی اکرم ﷺ نے انصار کو الگ جمع کر کے تاریخ کا رقت انگیز ترین خطاب فرمایا (صحیح بخاری ۴۳۳۰): 'اے انصار کی جماعت! کیا تم اس پر راضی نہیں کہ لوگ اونٹ اور بکریاں لے کر گھروں کو لوٹیں اور تم اللہ کے رسول ﷺ کو اپنے ساتھ اپنے گھروں میں لے کر لوٹو؟ اگر تمام لوگ ایک وادی میں چلیں اور انصار ایک گھاٹی میں، تو میں انصار کی گھاٹی میں چلوں گا!' یہ سن کر انصار اتنا روئے کہ ان کی داڑھیاں آنسوؤں سے تر ہو گئیں اور پکار اٹھے: 'ہم اللہ کے رسول ﷺ کو اپنا حصہ پا کر راضی ہیں!'"
+        ],
+        "ar": [
+          "عند دخول مقدمة الجيش بقيادة خالد بن الوليد مضيق حنين في غبش الفجر (١٠ شوال سنة ٨ هـ)، أمطرتهم هوازن بوابل من السهام من كل جانب وشدّت عليهم شدة رجل واحد، ففزعت الخيل وانهزم الجيش المكون من اثني عشر ألفاً، وضاقت عليهم الأرض بما رحبت كما وصفت سورة التوبة (٩: ٢٥).",
+          "وفي تلك اللحظة العصيبة تجلّت أشجع مواقف التاريخ النبوي؛ فقد ثبت النبي ﷺ على بغلته البيضاء الشهباء متجهاً نحو العدو وحوله نفر قليل—العباس آخذ بلجامها، وأبو سفيان بن الحارث آخذ بركابها، ومعهم أبو بكر وعمر وعلي والفضل بن العباس وأيمن بن عبيد وأم سليم رضي الله عنهم—وهو يرتجز بثبات لا يتزعزع: 'أنا النبي لا كذب، أنا ابن عبد المطلب!' (صحيح البخاري ٤٣١٥ ومسلم ١٧٧٦).",
+          "وأمر النبي ﷺ عمه العباس الجهوري الصوت أن ينادي: 'يا أصحاب السمرة! يا أصحاب سورة البقرة!'، فتراجع الأنصار والمهاجرون مجيبين 'لبيك لبيك' واقتحم بعضهم القتال مشياً على الأقدام. وأخذ النبي ﷺ قبضة من تراب فرمى بها وجوه القوم قائلاً 'شاهت الوجوه' (صحيح مسلم ١٧٧٧)، فأنزل الله السكينة وجنوداً من الملائكة، وانقلبت المعركة إلى نصر ساحق وغنم المسلمون ستة آلاف سبي و٢٤ ألف بعير و٤٠ ألف شاة.",
+          "وتعقب النبي ﷺ فلول ثقيف إلى الطائف وحاصرها نحو خمس عشرة إلى عشرين ليلة؛ ولما سأله بعض الصحابة أن يدعو على ثقيف، رفع يديه قائلاً: 'اللهم اهدِ ثقيفاً وأتِ بهم' ورفع الحصار، فما لبثت ثقيف أن قدمت مسلمةً طائعة بعد أشهر قليلة.",
+          "وعند الجعرانة، ردّ النبي ﷺ لوفد هوازن—مع إكرامه لأخته من الرضاعة الشيماء—جميع السبايا الستة آلاف تكرماً ورحمة (صحيح البخاري ٤٣١٨-٤٣١٩). ثم وزع الغنائم على المؤلفة قلوبهم من مسلمة الفتح، فلما وجد بعض شباب الأنصار في أنفسهم، خطب فيهم خطبته البالغة الخالدة (صحيح البخاري ٤٣٣٠): 'يا معشر الأنصار، أما ترضون أن يذهب الناس بالشاة والبعير وترجعون برسول الله إلى رحالكم؟ لو سلك الناس وادياً وسلكت الأنصار شعباً لسلكت شعب الأنصار'، فبكى الأنصار حتى أخضلوا لحاهم وقالوا: رضينا برسول الله قسماً وحظاً."
+        ],
+        "hi": [
+          "10 शव्वाल 8 हिजरी की भोर के धुँधलके में जब ख़ालिद इब्न अल-वलीद के नेतृत्व में मुस्लिम अग्रिम टुकड़ी हुनैन के सँकरे दर्रे में दाखिल हुई, तो चट्टानों से अचानक तीरों की वर्षा शुरू हो गई और हवाज़िन योद्धा टूट पड़े। घबराए घोड़े पीछे भागे और पूरी 12,000 की सेना में भगदड़ मच गई—जैसा सूरह अत-तौबा (9:25) में वर्णित है कि विस्तृत धरती भी उन पर तंग हो गई।",
+          "उस चरम संकट में पैग़ंबर मुहम्मद ﷺ ने सैन्य इतिहास का अद्वितीय साहस दिखाया। अपने सफ़ेद खच्चर पर सवार होकर वे सीधे शत्रु की ओर डटकर खड़े रहे; उनके पास केवल मुट्ठी भर साथी (अब्बास, अबू सुफ़यान इब्न अल-हारिस, अबू बक्र, उमर, अली, फ़ज़ल और साहसी महिला उम्मे सुलैम रज़ि.) थे। नबी ﷺ ऊँचे स्वर में बोले: 'मैं सच्चा नबी हूँ, इसमें कोई झूठ नहीं! मैं अब्दुल मुत्तलिब का पुत्र हूँ!' (सहीह अल-बुखारी 4315; सहीह मुस्लिम 1776)।",
+          "उन्होंने बुलंद आवाज़ वाले चाचा अब्बास (रज़ि.) से पुकार लगवाई: 'ऐ बबूल के वृक्ष (बैअत-ए-रिज़वान) के साथियो!' यह पुकार सुनते ही अंसार और मुहाजिर 'लब्बैक, लब्बैक' कहते हुए पलटे और भयंकर पलटवार किया। नबी ﷺ ने मुट्ठी भर मिट्टी शत्रुओं की ओर फेंकी (सहीह मुस्लिम 1777); अल्लाह ने शांति और अदृश्य फ़रिश्ते उतारे तथा कुछ ही घंटों में पराजय पूर्ण विजय में बदल गई, जिसमें 6,000 बंदी, 24,000 ऊँट और 40,000 भेड़ें प्राप्त हुईं।",
+          "पराजित सक़ीफ़ के पीछे नबी ﷺ ने लगभग 15–20 दिन ताइफ़ की घेराबंदी की। जब साथियों ने सक़ीफ़ को शाप देने को कहा, तो दयालु नबी ﷺ ने हाथ उठाकर दुआ माँगी: 'ऐ अल्लाह! सक़ीफ़ को मार्गदर्शन दे और उन्हें इस्लाम में ले आ!' और घेराबंदी उठा ली। कुछ ही महीनों में सक़ीफ़ का प्रतिनिधिमंडल स्वयं मदीना आकर स्वेच्छा से मुसलमान हो गया।",
+          "जिरआना लौटने पर हवाज़िन के प्रतिनिधिमंडल और अपनी दूध-शरीक बहन शैमा के सम्मान में नबी ﷺ ने उदाहरण प्रस्तुत करते हुए सभी 6,000 बंदियों को बिना फिरौती रिहा करा दिया (सहीह अल-बुखारी 4318–4319)। जब नए मक्का वासियों का दिल जीतने के लिए उन्हें अधिक मवेशी दिए गए और कुछ युवा अंसार को क्षणिक दुःख हुआ, तो नबी ﷺ ने उन्हें अलग बुलाकर हृदयस्पर्शी भाषण दिया (सहीह अल-बुखारी 4330): 'ऐ अंसार! क्या तुम इस बात से प्रसन्न नहीं कि लोग भेड़-ऊँट लेकर लौटें और तुम अल्लाह के रसूल ﷺ को अपने साथ अपने घर ले जाओ?' अंसार फूट-फूट कर रो पड़े और बोले, 'हम अपने हिस्से के रूप में अल्लाह के रसूल ﷺ से पूर्ण संतुष्ट हैं!'"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadiths 4315, 4318, 4319, 4330): Prophetic courage at Hunayn, freeing 6,000 captives, and the Ansar address",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4330"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadiths 1776–1777 (Stand at Hunayn, Abbas's call, casting dust) and 1059–1061 (Address to the Ansar)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1776"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Personalities Involved",
+        "ur": "اہم شخصیات اور ان کا کردار",
+        "ar": "أبرز الشخصيات المشاركة وأدوارها",
+        "hi": "प्रमुख व्यक्ति और उनकी भूमिकाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ displayed unmatched valor in the storm of Hunayn, extraordinary mercy in praying for Ta'if's guidance and releasing 6,000 captives, and tender emotional intelligence in healing the Ansar's hearts at al-Ji'ranah.",
+          "Al-Abbas ibn Abd al-Muttalib (RA) stood literally at the bridle of the Prophet's ﷺ mount and used his legendary carrying voice to rally the scattered Companions back to victory. Abu Sufyan ibn al-Harith (RA), the Prophet's ﷺ newly converted cousin who had once mocked him in poetry, clung loyally to his stirrup in the deadliest moment. Umm Sulaym bint Milhan (RA), mother of Anas ibn Malik, stood armed with a dagger near the Prophet ﷺ while pregnant, ready to defend him if any enemy broke through (Sahih Muslim 1809).",
+          "Shayma' bint al-Harith, the Prophet's ﷺ foster-sister from Banu Sa'd, was greeted with deep affection as the Prophet ﷺ spread his own cloak on the ground for her to sit upon, honoring the memory of his childhood foster-mother Halimah as-Sa'diyyah. Even Malik ibn Awf an-Nasri, commander of the defeated enemy coalition, was won over by the Prophet's ﷺ magnanimous offer to restore his family and property plus a hundred camels—embracing Islam sincerely and becoming a staunch defender of his tribe."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے حنین کے طوفان میں بے مثال شجاعت، طائف کے لیے ہدایت کی دعا، چھ ہزار قیدیوں کی رہائی میں بے پناہ رحمت، اور جعرانہ میں انصار کے دل جیتنے میں اعلیٰ ترین جذباتی بصیرت کا مظاہرہ فرمایا۔",
+          "حضرت عباس بن عبد المطلبؓ نبی اکرم ﷺ کے خچر کی لگام تھامے کھڑے رہے اور اپنی بلند آواز سے بکھرے ہوئے لشکر کو واپس بلایا۔ حضرت ابو سفیان بن الحارثؓ نے سخت ترین لمحے میں رکاب تھام کر ماضی کی تمام مخالفت کا کفارہ ادا کر دیا۔ حضرت انسؓ کی والدہ حضرت ام سلیمؓ حاملہ ہونے کے باوجود خنجر لیے نبی اکرم ﷺ کے دفاع میں ثابت قدم کھڑی رہیں (صحیح مسلم ۱۸۰۹)۔",
+          "بنو سعد سے آپ ﷺ کی رضاعی بہن شیماء بنت الحارث آئیں تو آپ ﷺ نے ان کے احترام میں اپنی چادر مبارک زمین پر بچھا دی۔ حتیٰ کہ شکست خوردہ دشمن سپہ سالار مالک بن عوف نصری بھی نبی اکرم ﷺ کی فیاضی (اپنا خاندان، مال اور سو اونٹوں کی پیشکش) سے متاثر ہو کر سچے دل سے مسلمان ہو گیا۔"
+        ],
+        "ar": [
+          "أظهر النبي ﷺ في حنين شجاعة لا نظير لها، ورحمة فائقة في الدعاء لثقيف وإطلاق ستة آلاف أسير، ووفاءً عاطفياً عميقاً للأنصار في الجعرانة.",
+          "وثبت العباس بن عبد المطلب ممسكاً بلجام بغلة النبي ﷺ ومنادياً بالصحابة، ولزم أبو سفيان بن الحارث الركاب بشجاعة نادرة، وثبتت أم سليم بنت ملحان رضي الله عنها ومعها خنجر تدافع به عن النبي ﷺ وهي حامل (صحيح مسلم ١٨٠٩).",
+          "وأكرم النبي ﷺ أخته من الرضاعة الشيماء فبسط لها رداءه وفاءً لمرضعته حليمة السعدية. وحتى قائد العدو مالك بن عوف النصري أسلم طائعاً لما بلغه حلم النبي ﷺ وكرمه بعرض رد أهله وماله وإعطائه مائة من الإبل."
+        ],
+        "hi": [
+          "नबी ﷺ ने हुनैन में अद्वितीय वीरता, ताइफ़ के लिए दुआ और 6,000 बंदियों की रिहाई में अपार करुणा तथा अंसार के साथ संवाद में गहन संवेदनशीलता का परिचय दिया।",
+          "हज़रत अब्बास (रज़ि.) ने अपनी बुलंद आवाज़ से बिखरी सेना को एकजुट किया, अबू सुफ़यान इब्न अल-हारिस ने कठिन क्षण में रकाब थामी, और गर्भवती होते हुए भी हज़रत उम्मे सुलैम (रज़ि.) नबी ﷺ की रक्षा में खंजर लिए डटी रहीं (सहीह मुस्लिम 1809)।",
+          "अपनी दूध-शरीक बहन शैमा के सम्मान में नबी ﷺ ने अपनी चादर बिछा दी। यहाँ तक कि शत्रु सेनापति मालिक इब्न औफ़ भी नबी ﷺ की उदारता से प्रभावित होकर सच्चे दिल से मुसलमान हो गए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1809 (Courage of Umm Sulaym RA at Hunayn) and Hadith 1775–1776 (Abbas and Abu Sufyan ibn al-Harith)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1809"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Geographic Context: Wadi Hunayn, Awtas, Ta'if, and al-Ji'ranah",
+        "ur": "مقامات اور جغرافیائی پس منظر: وادیِ حنین، اوطاس، طائف اور جعرانہ",
+        "ar": "الأماكن والسياق الجغرافي: حنين وأوطاس والطائف والجعرانة",
+        "hi": "स्थान और भौगोलिक पृष्ठभूमि: हुनैन घाटी, औतास, ताइफ़ और जिरआना"
+      },
+      "paragraphs": {
+        "en": [
+          "Wadi Hunayn (near modern ash-Shara'i') is a steep, winding rocky valley roughly 20–26 kilometers northeast of Makkah on the ancient road ascending toward the Sarawat mountains and Ta'if. Its narrow ravines and towering basalt cliffs made it an ideal ambush terrain against a large column marching in pre-dawn darkness.",
+          "Awtas lay further east along the Hawazin encampment valley where Abu Amir al-Ash'ari (RA) and Abu Musa al-Ash'ari (RA) secured the remaining fleeing forces (Sahih al-Bukhari 4323). Ta'if perched high atop the cool, fertile Sarawat plateau roughly 75–80 kilometers southeast of Makkah, surrounded by thick stone fortifications and vineyards. Al-Ji'ranah, situated northeast of Makkah between Makkah and Ta'if, served as the secure logistics camp where the captives were respectfully housed, the spoils distributed, and from where the Prophet ﷺ entered Ihram to perform his third Umrah before returning to Madinah."
+        ],
+        "ur": [
+          "وادیِ حنین (موجودہ الشرائع کے قریب) مکہ مکرمہ سے شمال مشرق کی جانب طائف کے قدیم راستے پر تقریباً بیس تا چھبیس کلومیٹر دور ایک تنگ، نشیبی اور پہاڑی وادی ہے۔ اس کے بل کھاتے درے اور بلند چٹانیں صبح کے اندھیرے میں کمین گاہ کے لیے نہایت موزوں تھیں۔",
+          "اس سے آگے وادیِ اوطاس میں ہوازن کا بڑا کیمپ تھا جہاں حضرت ابو عامر اشعریؓ اور حضرت ابو موسیٰ اشعریؓ نے مہم سر کی (صحیح بخاری ۴۳۲۳)۔ طائف مکہ سے جنوب مشرق میں بلند پہاڑی سطح مرتفع پر تقریباً پچھتر تا اسی کلومیٹر کے فاصلے پر مضبوط فصیلوں والا شہر تھا۔ جعرانہ، مکہ کے شمال مشرق میں وہ محفوظ پڑاؤ تھا جہاں قیدیوں کی رہائی اور غنائم کی تقسیم ہوئی، اور یہیں سے نبی اکرم ﷺ نے احرام باندھ کر اپنا تیسرا عمرہ ادا فرمایا۔"
+        ],
+        "ar": [
+          "يقع وادي حنين (قرب الشرائع حالياً) على بعد نحو ٢٠-٢٦ كيلومتراً شمال شرق مكة على الطريق المؤدي إلى الطائف، وهو وادٍ عميق ذو شعاب ومضايق صخرية سهّلت نصب الكمين في غبش الفجر.",
+          "وإلى الشرق منه تقع أوطاس حيث طارد أبو عامر وأبو موسى الأشعري فلول هوازن (صحيح البخاري ٤٣٢٣). وتقع الطائف على هضبة السروات الجبلية الحصينة جنوب شرق مكة، بينما كانت الجعرانة المعسكر الآمن الذي أُطلق فيه السبي ووزعت الغنائم وأحرم منه النبي ﷺ لعمرته الثالثة."
+        ],
+        "hi": [
+          "हुनैन घाटी मक्का से लगभग 20–26 किलोमीटर उत्तर-पूर्व में ताइफ़ के प्राचीन मार्ग पर स्थित एक सँकरी पथरीली घाटी है, जिसकी ऊँची चट्टानों के कारण भोर के अंधेरे में घात लगाना आसान था।",
+          "औतास में हवाज़िन का मुख्य शिविर था (सहीह अल-बुखारी 4323)। ताइफ़ मक्का से लगभग 75–80 किमी दक्षिण-पूर्व में ऊँचे पर्वतीय पठार पर क़िलेबंद नगर था। जिरआना वह सुरक्षित पड़ाव था जहाँ बंदियों को मुक्त किया गया, वितरण हुआ और जहाँ से नबी ﷺ ने एहराम बाँधकर अपना तीसरा उमराह अदा किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4323 (Expedition to Awtas) and Hadiths 4324–4330 (Ta'if and al-Ji'ranah)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4323"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah at-Tawbah (9:25–27)",
+        "ur": "قرآنی شواہد: سورۃ التوبہ (۹: ۲۵–۲۷)",
+        "ar": "الأدلة القرآنية: سورة التوبة (٩: ٢٥-٢٧)",
+        "hi": "क़ुरआनी प्रमाण: सूरह अत-तौबा (9:25–27)"
+      },
+      "paragraphs": {
+        "en": [
+          "Surah at-Tawbah (9:25–27) explicitly names the 'Day of Hunayn'—one of the very few battles mentioned directly by name in the Quran alongside Badr. The verses deliver a timeless theological correction to human overconfidence: 'Allah has already given you victory in many regions and even on the day of Hunayn, when your great number pleased you, but it did not avail you at all, and the earth was confining for you with its vastness; then you turned back, fleeing.'",
+          "Verse 26 immediately reveals the true source of deliverance: 'Then Allah sent down His tranquility (Sakinah) upon His Messenger and upon the believers and sent down soldiers [angels] whom you did not see.' Finally, verse 27 crowns the passage with hope and mercy—'Then Allah will accept repentance after that for whom He wills; and Allah is Forgiving and Merciful'—foretelling the voluntary conversion of Hawazin and Thaqif."
+        ],
+        "ur": [
+          "سورۃ التوبہ (۹: ۲۵–۲۷) میں بدر کی طرح 'یومِ حنین' کا صریح نام لے کر ذکر آیا ہے۔ ان آیات میں انسانی غرور اور کثرتِ اسباب پر اعتماد کی دائمی اصلاح فرمائی گئی: 'بے شک اللہ نے بہت سے موقعوں پر تمہاری مدد کی، اور حنین کے دن بھی جب تمہیں اپنی کثرت پر ناز ہو گیا تھا مگر وہ تمہارے کچھ کام نہ آئی اور زمین اپنی وسعت کے باوجود تم پر تنگ ہو گئی، پھر تم پیٹھ پھیر کر بھاگ نکلے۔'",
+          "آیت ۲۶ نے فتح کے اصل سرچشمے کی نشان دہی کی: 'پھر اللہ نے اپنے رسول اور مومنوں پر اپنی سکینت نازل فرمائی اور ایسے لشکر (فرشتے) اتارے جنہیں تم نے نہیں دیکھا۔' اور آیت ۲۷ نے رحمت و مغفرت کی بشارت دی جو ہوازن اور ثقیف کے بعد ازاں بخوشی اسلام لانے کی صورت میں پوری ہوئی۔"
+        ],
+        "ar": [
+          "تذكر سورة التوبة (٩: ٢٥-٢٧) 'يوم حنين' بالاسم الصريح، لتقرر قاعدة إيمانية خالدة ضد الاغترار بالأسباب والعدد: {وَيَوْمَ حُنَيْنٍ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنكُمْ شَيْئًا وَضَاقَتْ عَلَيْكُمُ الْأَرْضُ بِمَا رَحُبَتْ ثُمَّ وَلَّيْتُم مُّدْبِرِينَ}.",
+          "ثم تبيّن الآية ٢٦ مصدر النصر الحقيقي بنزول السكينة والجنود من الملائكة، وتختم الآية ٢٧ بفتح باب التوبة والرحمة، وهو ما تحقق بدخول هوازن وثقيف لاحقاً في الإسلام."
+        ],
+        "hi": [
+          "सूरह अत-तौबा (9:25–27) में बद्र की तरह 'हुनैन के दिन' का स्पष्ट नाम लिया गया है। यह आयतें संख्या के अभिमान पर शाश्वत शिक्षा देती हैं: 'हुनैन के दिन जब तुम्हारी अधिक संख्या ने तुम्हें प्रसन्न कर दिया, किंतु वह तुम्हारे किसी काम न आई और विशाल धरती तुम पर तंग हो गई, फिर तुम पीठ फेरकर भागे।'",
+          "आयत 26 बताती है कि वास्तविक विजय तब आई जब अल्लाह ने अपने रसूल और ईमान वालों पर शांति (सकीनत) और अदृश्य फ़रिश्ते उतारे, और आयत 27 क्षमा व दया का द्वार खोलती है जो हवाज़िन व सक़ीफ़ के स्वेच्छा से इस्लाम लाने में साकार हुई।"
+        ]
+      },
+      "arabicQuote": "لَقَدْ نَصَرَكُمُ اللَّهُ فِي مَوَاطِنَ كَثِيرَةٍ ۙ وَيَوْمَ حُنَيْنٍ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنكُمْ شَيْئًا وَضَاقَتْ عَلَيْكُمُ الْأَرْضُ بِمَا رَحُبَتْ ثُمَّ وَلَّيْتُم مُّدْبِرِينَ ۝ ثُمَّ أَنزَلَ اللَّهُ سَكِينَتَهُ عَلَىٰ رَسُولِهِ وَعَلَى الْمُؤْمِنِينَ",
+      "quoteTranslation": {
+        "en": "Allah has already given you victory in many regions and even on the day of Hunayn, when your great number pleased you, but it did not avail you at all, and the earth was confining for you with its vastness; then you turned back, fleeing. Then Allah sent down His tranquility upon His Messenger and upon the believers. (Surah at-Tawbah 9:25–26)",
+        "ur": "بے شک اللہ نے بہت سے مقامات پر تمہاری مدد کی، اور حنین کے دن بھی جب تمہیں اپنی کثرت اچھی لگی مگر وہ تمہارے کچھ کام نہ آئی اور زمین باوجود اپنی کشادگی کے تم پر تنگ ہو گئی، پھر تم پیٹھ پھیر کر پھرے؛ پھر اللہ نے اپنے رسول اور مومنوں پر اپنی سکینت نازل فرمائی۔ (سورۃ التوبہ ۹: ۲۵–۲۶)",
+        "ar": "توثيق قرآني صريح لدرس يوم حنين ونزول السكينة على النبي ﷺ والمؤمنين. (سورة التوبة ٩: ٢٥-٢٦)",
+        "hi": "निश्चय ही अल्लाह ने अनेक अवसरों पर तुम्हारी सहायता की और हुनैन के दिन भी, जब तुम्हें अपनी अधिक संख्या पर गर्व हुआ किंतु वह तुम्हारे कुछ काम न आई और विशाल धरती तुम पर तंग हो गई; फिर अल्लाह ने अपने रसूल और ईमान वालों पर अपनी शांति उतारी। (सूरह अत-तौबा 9:25–26)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah at-Tawbah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah (9:25–27), explicit Quranic commentary on the Day of Hunayn",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/25-27"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence on Hunayn, the Captives, and the Ansar",
+        "ur": "حنین، قیدیوں کی رہائی اور انصار سے خطاب پر مستند احادیث",
+        "ar": "الأدلة الحديثية الصحيحة في حنين والسبايا وخطبة الأنصار",
+        "hi": "हुनैन, बंदियों की रिहाई और अंसार के संबोधन पर प्रामाणिक हदीसें"
+      },
+      "paragraphs": {
+        "en": [
+          "Al-Bara' ibn Azib (RA) was once asked whether the Companions fled on the Day of Hunayn; with transparent honesty, he replied in Sahih al-Bukhari (4315): 'Yes, but the Messenger of Allah ﷺ did not flee! By Allah, when the fighting grew fierce, we used to seek shelter behind him, and the bravest among us was the one who stood parallel to him.'",
+          "In Sahih al-Bukhari (4330) and Sahih Muslim (1061), Abdullah ibn Zayd (RA) and Anas ibn Malik (RA) preserve every tender sentence of the Prophet's ﷺ private address to the Ansar at al-Ji'ranah—ending with his heartfelt prayer: 'O Allah, have mercy upon the Ansar, the children of the Ansar, and the grandchildren of the Ansar!' Equally authentic in Sahih al-Bukhari (4318–4319) is the Prophet's ﷺ patient, consensus-based approach in freeing Hawazin's 6,000 captives: rather than confiscating anyone's legal share by force, he sent representatives to every clan to verify each soldier's willing consent—and compensated anyone who wished with six camels per captive from future revenues."
+        ],
+        "ur": [
+          "حضرت براء بن عازبؓ سے پوچھا گیا کہ کیا حنین کے دن لوگ بھاگ گئے تھے؟ انہوں نے دیانت داری سے جواب دیا (صحیح بخاری ۴۳۱۵): 'ہاں، لیکن رسول اللہ ﷺ نہیں ہٹے! اللہ کی قسم، جب جنگ شدت اختیار کرتی تو ہم آپ ﷺ کی آڑ لیا کرتے تھے، اور ہم میں سب سے بہادر وہ ہوتا تھا جو آپ ﷺ کے برابر کھڑا ہو سکے۔'",
+          "صحیح بخاری (۴۳۳۰) اور صحیح مسلم (۱۰۶۱) میں جعرانہ کے مقام پر انصار سے آپ ﷺ کے اس تاریخی خطاب کے ایک ایک لفظ کے ساتھ یہ دعا محفوظ ہے: 'اے اللہ! انصار پر، انصار کے بیٹوں پر اور انصار کے پوتوں پر رحم فرما!' اسی طرح صحیح بخاری (۴۳۱۸–۴۳۱۹) میں ہوازن کے چھ ہزار قیدیوں کی رہائی کا عدل پر مبنی طریقہ مذکور ہے کہ آپ ﷺ نے کسی کا حصہ زبردستی ضبط نہیں کیا بلکہ ہر قبیلے کے نمائندوں کے ذریعے باہمی رضامندی حاصل فرمائی اور جو چاہے اس کے لیے آئندہ آمدنی سے معاوضہ مقرر فرمایا۔"
+        ],
+        "ar": [
+          "سُئل البراء بن عازب رضي الله عنه: أفررتم عن رسول الله ﷺ يوم حنين؟ فأجاب بصدق في صحيح البخاري (٤٣١٥): 'لكن رسول الله ﷺ لم يفرّ... وكنا والله إذا احمرّ البأس نتقي به، وإن الشجاع منا للذي يحاذي به'.",
+          "ويحفظ صحيح البخاري (٤٣٣٠) وصحيح مسلم (١٠٦١) خطبة الأنصار الكاملة في الجعرانة ودعاءه المؤثر: 'اللهم ارحم الأنصار وأبناء الأنصار وأبناء أبناء الأنصار'. كما يوثق البخاري (٤٣١٨-٤٣١٩) منهجه العادل في ردّ السبايا بالتراضي والمشاورة مع العرفاء دون مصادرة حق أحد."
+        ],
+        "hi": [
+          "जब बरा इब्न आज़िब (रज़ि.) से पूछा गया कि क्या हुनैन के दिन लोग भागे थे, तो उन्होंने ईमानदारी से उत्तर दिया (सहीह अल-बुखारी 4315): 'हाँ, किंतु अल्लाह के रसूल ﷺ नहीं हटे! जब युद्ध चरम पर होता था तो हम उन्हीं की आड़ लेते थे।'",
+          "सहीह अल-बुखारी (4330) और सहीह मुस्लिम (1061) में जिरआना में अंसार के लिए नबी ﷺ की दुआ दर्ज है: 'ऐ अल्लाह! अंसार, अंसार के बच्चों और अंसार के पोतों पर दया कर!' इसी प्रकार सहीह अल-बुखारी (4318–4319) में 6,000 बंदियों को बिना बलप्रयोग के सभी की आपसी सहमति से रिहा कराने की न्यायपूर्ण प्रक्रिया का वर्णन है।"
+        ]
+      },
+      "arabicQuote": "أَمَا تَرْضَوْنَ أَنْ يَذْهَبَ النَّاسُ بِالشَّاءِ وَالبَعِيرِ، وَتَرْجِعُونَ بِرَسُولِ اللَّهِ إِلَى رِحَالِكُمْ؟",
+      "quoteTranslation": {
+        "en": "Are you not pleased that the people return with sheep and camels, while you return to your homes with the Messenger of Allah ﷺ? (Sahih al-Bukhari 4330)",
+        "ur": "کیا تم اس بات پر راضی نہیں کہ لوگ بکریاں اور اونٹ لے کر جائیں اور تم اللہ کے رسول ﷺ کو اپنے گھروں میں لے کر لوٹو؟ (صحیح بخاری ۴۳۳۰)",
+        "ar": "من خطبة النبي ﷺ المؤثرة للأنصار في الجعرانة، صحيح البخاري (٤٣٣٠).",
+        "hi": "क्या तुम इस बात से संतुष्ट नहीं कि लोग भेड़-ऊँट लेकर जाएँ और तुम अल्लाह के रसूल ﷺ को अपने साथ अपने घर ले जाओ? (सहीह अल-बुखारी 4330)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 4315, 4318, 4319, 4330 (Hunayn bravery, consensual release of captives, address to the Ansar)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4315"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Winning Hearts, Property Rights, and Spiritual Realism",
+        "ur": "علما کی تشریحات: تالیفِ قلب، حقوقِ ملکیت اور روحانی حقیقت پسندی",
+        "ar": "الشروح العلمية: تأليف القلوب وحقوق الملكية والواقعية الإيمانية",
+        "hi": "विद्वानों की व्याख्या: हृदय जीतना, संपत्ति अधिकार और आध्यात्मिक यथार्थवाद"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam Ibn al-Qayyim in Zad al-Ma'ad identifies four profound legal and educational lessons in the Hunayn–Ta'if–Ji'ranah arc. First, the temporary setback at Hunayn teaches a law of spiritual realism: victory in Islam is never automatic upon large numbers or past triumphs (such as Makkah's conquest two weeks earlier); every challenge requires fresh humility, tactical vigilance, and reliance on Allah.",
+          "Second, the Prophet's ﷺ distribution to the newly converted leaders of Makkah (al-Mu'allafatu Qulubuhum, Surah at-Tawbah 9:60) illustrates enlightened political psychology: giving generous material gifts to those whose faith was still fragile anchored them in Islam, while relying on the deep, mature faith of the Ansar—who valued his presence infinitely above livestock.",
+          "Third, even when releasing the Hawazin captives out of compassion, the Prophet ﷺ refused to override individual soldiers' legal entitlements by unilateral decree; he sent clan representatives (urafa') to secure genuine individual consent—a remarkable demonstration of constitutional respect for private property rights."
+        ],
+        "ur": [
+          "امام ابن القیم نے زاد المعاد میں حنین، طائف اور جعرانہ سے چار گہرے علمی اصول مستنبط کیے ہیں۔ اول، حنین کی ابتدائی ہزیمت روحانی حقیقت پسندی سکھاتی ہے کہ فتح محض بڑی تعداد یا ماضی کی کامیابیوں (جیسے دو ہفتے پہلے کی فتحِ مکہ) سے خود بخود نہیں ملتی، بلکہ ہر معرکے میں نئے سرے سے عاجزی، چوکسی اور توکل درکار ہوتا ہے۔",
+          "دوم، نو مسلم مکی سرداروں کو تالیفِ قلب (سورۃ التوبہ ۹: ۶۰) کے تحت کثیر مال دینا سیاسی و نفسیاتی بصیرت کی اعلیٰ مثال ہے: کمزور ایمان والوں کو مال سے جوڑا گیا اور پختہ ایمان والے انصار کو رفاقتِ نبوی کے عظیم شرف سے مطمئن فرمایا گیا۔",
+          "سوم، ہوازن کے قیدیوں کو رہا کرتے وقت بھی آپ ﷺ نے کسی سپاہی کا قانونی حق جبراً سلب نہیں کیا بلکہ قبائلی نمائندوں (عرفاء) کے ذریعے حقیقی انفرادی رضامندی حاصل کی—جو اسلامی نظام میں نجی ملکیت کے احترام کا شاندار ثبوت ہے۔"
+        ],
+        "ar": [
+          "يستخلص ابن القيم في زاد المعاد دروساً تشريعية وتربوية عميقة من حنين والطائف والجعرانة: أولها أن النصر لا يرتبط بالكثرة العددية ولا بالأمجاد السابقة، بل بتجديد التوكل واليقظة الميدانية.",
+          "وثانيها سياسة تأليف القلوب (التوبة ٩: ٦٠)؛ حيث قُدم العطاء المادي لحديثي العهد بالإسلام تثبيتاً لهم، بينما خُصّ الأنصار بمكانة الصحبة والوفاء الأبدي. وثالثها احترام الملكية الفردية حين اشترط النبي ﷺ رضا العرفاء والأفراد قبل رد السبايا دون مصادرة قسرية."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम ने ज़ाद अल-मआद में हुनैन, ताइफ़ और जिरआना से गहन शिक्षाएँ निकाली हैं। पहली यह कि विजय केवल बड़ी संख्या या पिछली सफलताओं से स्वतः नहीं मिलती, बल्कि हर चुनौती में नई सतर्कता और विनम्रता आवश्यक है।",
+          "दूसरी, नए मक्का वासियों के हृदय जीतने (तालीफ़-ए-क़ल्ब, सूरह अत-तौबा 9:60) की नीति परिपक्व मनोविज्ञान दर्शाती है। तीसरी, बंदियों की रिहाई में भी किसी सैनिक का वैधानिक अधिकार बलपूर्वक न छीनकर प्रतिनिधियों के माध्यम से सच्ची सहमति लेना व्यक्तिगत संपत्ति अधिकारों के प्रति अद्भुत संवैधानिक सम्मान दर्शाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Juristic and leadership lessons from Hunayn, Ta'if, and al-Ji'ranah",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Primary documentation rests on Surah at-Tawbah (9:25–27) and the extensive eyewitness chapters in Sahih al-Bukhari (Kitab al-Maghazi, Hadiths 4314–4339) and Sahih Muslim (Kitab al-Jihad 1775–1778, 1809 and Kitab az-Zakah 1059–1061). Classical Seerah and history authorities—Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum—preserve the complete chronological record including Hawazin's council, the siege of Ta'if, and Malik ibn Awf's subsequent conversion."
+        ],
+        "ur": [
+          "بنیادی مآخذ میں سورۃ التوبہ (۹: ۲۵–۲۷)، صحیح بخاری (کتاب المغازی ۴۳۱۴–۴۳۳۹) اور صحیح مسلم (کتاب الجہاد ۱۷۷۵–۱۷۷۸، ۱۸۰۹؛ کتاب الزکوٰۃ ۱۰۵۹–۱۰۶۱) شامل ہیں۔ کلاسیکی سیرت کی کتب—سیرت ابن ہشام، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم) اور الرحیق المختوم (مبارکپوری)—ہوازن کی مشاورت، محاصرۂ طائف اور مالک بن عوف کے اسلام کی مکمل تفصیلات محفوظ کرتی ہیں۔"
+        ],
+        "ar": [
+          "تستند التوثيقات الأولية إلى سورة التوبة (٩: ٢٥-٢٧) وأبواب حنين والطائف في صحيح البخاري (٤٣١٤-٤٣٣٩) وصحيح مسلم، وتستكملها سيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري."
+        ],
+        "hi": [
+          "प्राथमिक प्रमाण सूरह अत-तौबा (9:25–27), सहीह अल-बुखारी (4314–4339) और सहीह मुस्लिम में सुरक्षित हैं। सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम संपूर्ण ऐतिहासिक विवरण प्रदान करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Chapters on Hunayn and Ta'if (Hadiths 4314–4339)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Shawwal 8 AH: Hunayn, Awtas, Ta'if, and al-Ji'ranah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات",
+        "ar": "اختلافات المؤرخين والروايات التاريخية",
+        "hi": "ऐतिहासिक विवरणों के बीच विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars note three secondary variations in classical sources. First, regarding the exact number of Companions who remained standing immediately beside the Prophet ﷺ during the initial shock of the ambush: some eyewitness reports mention roughly 8 to 12 close relatives and senior Companions right beside his mule, while slightly wider perimeter counts mention 80 or 100 who halted and rallied first—a natural difference between the innermost ring holding his reins and the first rallying wave.",
+          "Second, estimates of the Siege of Ta'if range from fifteen or eighteen nights (Ibn Sa'd / Sahih-aligned estimates) to roughly twenty or slightly over twenty nights (Ibn Ishaq / Ibn Kathir). Third, regarding the encounter with his foster-sister Shayma' bint al-Harith, while the Prophet's ﷺ general release of all Hawazin captives and respect for his Banu Sa'd foster ties are firmly attested in Sahih al-Bukhari (4318–4319), the detailed poignant dialogue with Shayma' is transmitted primarily in classical Seerah works (Ibn Hisham and al-Bayhaqi)."
+        ],
+        "ur": [
+          "محققین تین ذیلی اختلافات کی وضاحت کرتے ہیں۔ اول، ابتدائی بھگدڑ میں نبی اکرم ﷺ کے بالکل قریب ثابت قدم رہنے والوں کی تعداد بعض روایات میں آٹھ تا بارہ اور وسیع تر دائرے میں اسی تا سو بیان ہوئی ہے، جو قریب ترین حلقے اور اولین پلٹنے والے دستے کے فرق پر مبنی ہے۔",
+          "دوم، محاصرۂ طائف کی مدت مختلف مؤرخین کے ہاں پندرہ، اٹھارہ یا بیس سے کچھ زائد دن بیان ہوئی ہے۔ سوم، ہوازن کے قیدیوں کی رہائی اور رضاعی رشتے کا لحاظ صحیح بخاری (۴۳۱۸–۴۳۱۹) سے قطعی ثابت ہے، جبکہ رضاعی بہن شیماء کے تفصیلی مکالمے کا مآخذ بنیادی طور پر سیرت ابن ہشام اور بیہقی ہیں۔"
+        ],
+        "ar": [
+          "يشير المحققون إلى ثلاثة اختلافات فرعية: الأول في عدد الثابتين حول النبي ﷺ لحظة الكمين بين نحو عشرة ملاصقين لبغلته ونحو ثمانين إلى مائة في الدائرة الأولى؛ والثاني في مدة حصار الطائف بين خمس عشرة ليلة ونحو عشرين ليلة؛ والثالث أن أصل ردّ سبايا هوازن ومراعاة حق الرضاعة ثابت في صحيح البخاري (٤٣١٨-٤٣١٩)، بينما وردت تفاصيل لقاء الشيماء أساساً في سيرة ابن هشام ودلائل البيهقي."
+        ],
+        "hi": [
+          "विद्वान तीन गौण अंतरों को रेखांकित करते हैं: पहला, आरंभिक भगदड़ में नबी ﷺ के ठीक पास डटे साथियों की संख्या सबसे निकट घेरे में लगभग 8–12 और पहले पलटने वाले समूह सहित 80–100 बताई गई है; दूसरा, ताइफ़ की घेराबंदी की अवधि 15 से लगभग 20 दिन बताई गई है; और तीसरा, बंदियों की रिहाई सहीह अल-बुखारी (4318–4319) से सिद्ध है जबकि बहन शैमा के साथ विस्तृत संवाद सीरत इब्न हिशाम में दर्ज है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Accounts of the rallying ring at Hunayn, duration of the Ta'if siege, and Shayma' bint al-Harith",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Final Unification of the Hijaz",
+        "ur": "نتائج اور پورے حجاز کا مکمل اتحاد",
+        "ar": "النتائج وتوحيد الحجاز الكامل",
+        "hi": "परिणाम और हिजाज़ का पूर्ण एकीकरण"
+      },
+      "paragraphs": {
+        "en": [
+          "With the decisive victory over Hawazin at Hunayn and the subsequent peaceful conversion of both Hawazin and Thaqif of Ta'if within months, the last organized pagan military opposition in the Arabian Peninsula vanished completely. Even more remarkably, the Prophet's ﷺ unmatched generosity at al-Ji'ranah—returning 6,000 captives without ransom and honoring former foes like Malik ibn Awf and Safwan ibn Umayyah—turned proud desert warriors into devoted champions of Islam.",
+          "Simultaneously, the emotional bond between the Prophet ﷺ and the Ansar was sealed for eternity by his al-Ji'ranah speech, proving that despite conquering Makkah and commanding all of Arabia, his heart and home remained faithfully anchored in Madinah."
+        ],
+        "ur": [
+          "حنین کی فیصلہ کن فتح اور چند ہی ماہ میں ہوازن و ثقیف کے بخوشی قبولِ اسلام کے ساتھ جزیرۃ العرب میں شرک کی آخری منظم عسکری مزاحمت ہمیشہ کے لیے ختم ہو گئی۔ جعرانہ میں چھ ہزار قیدیوں کی بلا فدیہ رہائی اور مالک بن عوف و صفوان بن امیہ جیسے سابق مخالفین کی دلجوئی نے جنگجو قبائل کو اسلام کا مخلص محافظ بنا دیا۔",
+          "اس کے ساتھ ہی جعرانہ کے رقت انگیز خطاب نے نبی اکرم ﷺ اور انصار کے رشتے کو ابدی استقامت عطا کی اور ثابت کر دیا کہ مکہ کی فتح کے باوجود آپ ﷺ کا قیام اور وفاداری مدینہ منورہ کے ساتھ جڑی رہی۔"
+        ],
+        "ar": [
+          "بنصر حنين ثم إسلام هوازن وثقيف طوعاً خلال أشهر قليلة، زالت آخر قوة عسكرية وثنية منظمة في جزيرة العرب، وحوّل كرم النبي ﷺ في الجعرانة خصوم الأمس إلى حماة مخلصين للإسلام، كما وثّقت خطبة الأنصار رباط الوفاء الأبدي بين النبي ﷺ وأهل المدينة."
+        ],
+        "hi": [
+          "हुनैन की निर्णायक विजय और कुछ ही महीनों में हवाज़िन व सक़ीफ़ के स्वेच्छा से इस्लाम स्वीकार करने से अरब में अंतिम संगठित विरोधी शक्ति समाप्त हो गई। जिरआना में 6,000 बंदियों की निःशुल्क रिहाई ने कल के शत्रुओं को इस्लाम का निष्ठावान समर्थक बना दिया, और अंसार के साथ संबोधन ने मदीना के प्रति शाश्वत वफ़ादारी पर मुहर लगा दी।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Impact of Hunayn, voluntary conversion of Thaqif, and unification of the Hijaz",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from Hunayn and Ta'if",
+        "ur": "غزوہ حنین اور طائف سے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من حنين والطائف",
+        "hi": "हुनैन और ताइफ़ से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Never Rely on Numbers Over Allah: Twelve thousand troops momentarily scattered when pride crept into a few hearts, proving that spiritual humility and preparation matter more than sheer size.",
+          "2. True Courage Stands Calm When Everyone Else Panics: The Prophet's ﷺ lone stand in the valley of Hunayn defines leadership—being the immovable anchor around whom a shaken community regroups.",
+          "3. Pray for Guidance Rather Than Destruction: Lifting the siege of Ta'if with a prayer for Thaqif's guidance achieved peacefully what prolonged bombardment could not.",
+          "4. Spiritual Kinship Outweighs Material Wealth: The Ansar's tears at al-Ji'ranah teach every believer that the companionship and guidance of the Prophet ﷺ are worth infinitely more than any worldly gain."
+        ],
+        "ur": [
+          "۱۔ اللہ کے بجائے محض کثرت پر بھروسہ نہ کریں: بارہ ہزار کا لشکر معمولی ناز کی وجہ سے وقتی طور پر بکھر گیا، جو سکھاتا ہے کہ اصل طاقت عاجزی، تیاری اور توکل میں ہے۔",
+          "۲۔ سچی قیادت افراتفری میں ثابت قدم رہتی ہے: حنین کی وادی میں نبی اکرم ﷺ کی تنہا استقامت وہ محور بنی جس کے گرد پورا لشکر دوبارہ متحد ہو گیا۔",
+          "۳۔ ہلاکت کے بجائے ہدایت کی دعا: طائف کے لیے ہدایت کی دعا نے وہ کامیابی پرامن طور پر حاصل کر لی جو طویل خونریزی سے ممکن نہ تھی۔",
+          "۴۔ مادی دولت پر روحانی نسبت کی برتری: جعرانہ میں انصار کے آنسو سکھاتے ہیں کہ رسول اللہ ﷺ کی نسبت اور ہدایت دنیا کی ہر دولت سے بیش قیمت ہے۔"
+        ],
+        "ar": [
+          "١. الحذر من الاغترار بالكثرة والأسباب دون التوكل على الله.",
+          "٢. القيادة الحقيقية هي الثبات الهادئ حين يضطرب الآخرون.",
+          "٣. الدعاء بالهداية أجدى وأعمق أثراً من الدعاء بالهلاك كما تجلى مع ثقيف.",
+          "٤. القرب من رسول الله ﷺ ومنهجه أعظم من كل مكاسب الدنيا كما جسّده الأنصار."
+        ],
+        "hi": [
+          "1. ईश्वर के बजाय केवल संख्या पर भरोसा न करें: थोड़ी-सी अहंकार की भावना ने विशाल सेना को डगमगा दिया।",
+          "2. सच्चा साहस संकट में अडिग रहना है: हुनैन में नबी ﷺ की एकाकी दृढ़ता ने पूरी सेना को फिर एकजुट कर दिया।",
+          "3. विनाश नहीं, मार्गदर्शन की प्रार्थना: ताइफ़ के लिए दुआ ने शांति से वह हासिल किया जो लंबे युद्ध से संभव न था।",
+          "4. भौतिक संपत्ति से ऊपर आध्यात्मिक संबंध: अंसार के आँसू सिखाते हैं कि पैग़ंबर का मार्गदर्शन हर सांसारिक लाभ से बड़ा है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah at-Tawbah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah at-Tawbah (9:25–26): Core spiritual lesson of Hunayn",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/25-26"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "Whenever a believer experiences a major milestone—a booming business, high academic honors, or strong community numbers—Hunayn sounds a gentle, protective alarm: never let past victories breed complacency or arrogance, for Allah's help accompanies humble hearts, not boastful ones. Likewise, when sudden setbacks strike a family, workplace, or community, avoid blaming or despairing; stand calm like an anchor, rally loyal voices, and turn adversity around with composure.",
+          "Finally, the Prophet's ﷺ prayer for Ta'if and tender gratitude to the Ansar guide our daily relationships: pray for the guidance of stubborn critics rather than wishing them harm, express open appreciation to longtime loyal friends and family members so they never feel taken for granted, and remember those who showed kindness in our childhood just as the Prophet ﷺ spread his cloak for his foster-sister Shayma'."
+        ],
+        "ur": [
+          "جب بھی کسی مومن کو بڑی کامیابی—کاروباری ترقی، تعلیمی اعزاز یا بڑی افرادی قوت—حاصل ہو، تو حنین کا سبق ایک محافظ تنبیہ دیتا ہے کہ کبھی غرور یا غفلت کا شکار نہ ہوں کیونکہ اللہ کی مدد عاجز دلوں کے ساتھ ہوتی ہے۔ اور جب اچانک کوئی بحران آئے تو گھبرانے کے بجائے سکون اور ثابت قدمی سے حالات کو سنبھالیں۔",
+          "آخر میں، طائف کے لیے ہدایت کی دعا اور انصار کی دلجوئی ہمیں روزمرہ تعلقات کا سلیقہ سکھاتی ہے: مخالفین کے لیے بددعا کے بجائے ہدایت کی دعا کریں، پرانے مخلص ساتھیوں اور اہلِ خانہ کی کھل کر قدر افزائی کریں تاکہ وہ کبھی نظرانداز محسوس نہ کریں، اور بچپن کے محسنوں کا احترام ہمیشہ یاد رکھیں۔"
+        ],
+        "ar": [
+          "حين يحقق المسلم نجاحاً كبيراً أو ثراءً أو وجاهة، يذكره درس حنين بألا يغتر بالأسباب بل يجدد التواضع والتوكل؛ وحين تقع نكسة مفاجئة يثبت بهدوء ليعيد ترتيب الصفوف.",
+          "كما يعلّمنا الدعاء لثقيف وخطبة الأنصار وإكرام الشيماء أن ندعو بالهداية لمن خالفنا، ونُشعر الأوفياء بتقديرنا الدائم، ولا ننسى فضل من أحسنوا إلينا في طفولتنا."
+        ],
+        "hi": [
+          "जब भी जीवन में बड़ी सफलता, समृद्धि या बड़ी टीम मिले, तो हुनैन हमें सचेत करता है कि कभी अहंकार या लापरवाही न आने दें। और जब अचानक संकट आए, तो घबराने के बजाय शांत रहकर परिस्थितियों को संभालें।",
+          "साथ ही, ताइफ़ के लिए दुआ और अंसार के प्रति कृतज्ञता हमें सिखाती है कि विरोधियों के लिए भी सद्बुद्धि की प्रार्थना करें, अपने पुराने वफ़ादार साथियों व परिजनों के प्रति खुलकर आभार जताएँ और बचपन में उपकार करने वालों को सदा सम्मान दें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4330 (Honoring loyal companions with heartfelt appreciation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4330"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Consult the verified Quranic verses, Sahih al-Bukhari and Sahih Muslim Hadith texts, and classical Seerah books below for complete primary study of Hunayn, Ta'if, and al-Ji'ranah."
+        ],
+        "ur": [
+          "غزوہ حنین، طائف اور جعرانہ کے مزید تحقیقی مطالعے کے لیے ذیل میں درج مستند قرآنی، حدیثی اور کلاسیکی سیرت کے حوالہ جات سے رجوع کریں۔"
+        ],
+        "ar": [
+          "للمزيد من التوسع والتوثيق حول غزوة حنين والطائف والجعرانة يُرجى مراجعة المصادر الموثقة أدناه."
+        ],
+        "hi": [
+          "हुनैन, ताइफ़ और जिरआना के गहन अध्ययन के लिए नीचे दिए गए प्रामाणिक स्रोतों का अवलोकन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah at-Tawbah (9:25–27)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Primary Quranic narrative of the Day of Hunayn",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/9/25-27"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi — Hunayn & Ta'if (Hadiths 4314–4339)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4330"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadiths 1776–1777, 1809, and 1059–1061",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1776"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Catalog entry on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah at-Tawbah (9:25–27)",
+      "author": "Divine Revelation",
+      "referenceDetail": "Quranic verses on the Day of Hunayn",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/9/25-27"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Hunayn & Ta'if",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Hadiths 4314–4339",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:4330"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim",
+      "referenceDetail": "Hadiths 1776, 1809, 1061",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1776"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Lessons from Hunayn, Ta'if, and al-Ji'ranah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Verified narrative of Hunayn and Ta'if",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

@@ -76,6 +76,10 @@ import com.example.data.lectures.DurationVerificationStatus
 import com.example.data.lectures.LectureDurationConfig
 import com.example.data.lectures.LectureLanguageGroup
 import com.example.data.model.AppLanguage
+import com.example.data.podcast.PodcastCatalogBridge
+import com.example.data.podcast.PodcastLanguage
+import com.example.data.podcast.PodcastScholarProfile
+import com.example.data.podcast.PodcastScholarRegistry
 import com.example.data.repository.FeedLoadStatus
 import com.example.data.repository.LectureCategory
 import com.example.data.repository.VerifiedIslamicChannel
@@ -86,6 +90,7 @@ import com.example.ui.components.InAppYouTubePlayer
 import com.example.ui.viewmodel.LectureLibraryTab
 import com.example.ui.viewmodel.LecturesUiState
 import com.example.ui.viewmodel.LecturesViewModel
+import com.example.ui.viewmodel.PodcastLibraryTab
 import java.util.Locale
 
 private val OTT_SERIES_ORDERED_CATEGORIES: List<LectureCategory> = listOf(
@@ -134,6 +139,46 @@ fun LecturesScreen(
     var showDirectoryDialog by remember { mutableStateOf(false) }
     var seeAllSheetTitle by remember { mutableStateOf<String?>(null) }
     var seeAllSheetChannels by remember { mutableStateOf<List<OttChannelSuggestion>>(emptyList()) }
+
+    // Merged Islamic Podcasts state inside Islamic Lectures
+    var showPodcastsMode by remember { mutableStateOf(false) }
+    var pendingPodcastLanguage by remember { mutableStateOf<PodcastLanguage?>(null) }
+    var pendingPodcastScholar by remember { mutableStateOf<PodcastScholarProfile?>(null) }
+    var pendingPodcastTab by remember { mutableStateOf<PodcastLibraryTab?>(null) }
+    var seeAllPodcastSheetTitle by remember { mutableStateOf<String?>(null) }
+    var seeAllPodcastProfiles by remember { mutableStateOf<List<PodcastScholarProfile>>(emptyList()) }
+
+    val openPodcastsMode: (PodcastLanguage?, PodcastScholarProfile?, PodcastLibraryTab?) -> Unit =
+        { podLang, scholar, tab ->
+            resolvedViewModel.closeActiveVideo()
+            pendingPodcastLanguage = podLang
+            pendingPodcastScholar = scholar
+            pendingPodcastTab = tab
+            showPodcastsMode = true
+        }
+
+    if (showPodcastsMode) {
+        BackHandler(enabled = true) {
+            showPodcastsMode = false
+            pendingPodcastLanguage = null
+            pendingPodcastScholar = null
+            pendingPodcastTab = null
+        }
+        PodcastsScreen(
+            language = language,
+            onBack = {
+                showPodcastsMode = false
+                pendingPodcastLanguage = null
+                pendingPodcastScholar = null
+                pendingPodcastTab = null
+            },
+            embeddedInLectures = true,
+            initialPodcastLanguage = pendingPodcastLanguage,
+            initialScholarProfile = pendingPodcastScholar,
+            initialLibraryTab = pendingPodcastTab
+        )
+        return
+    }
 
     LaunchedEffect(initialQuery) {
         resolvedViewModel.applyInitialQueryIfNeeded(initialQuery)
@@ -187,6 +232,23 @@ fun LecturesScreen(
             "muslim_heritage", "zamana_gawah_hai"
         )
         allVerifiedChannels.filter { it.key in storyKeys }
+    }
+
+    // Merged Podcast scholars & channels pools (Urdu, English, Arabic)
+    val podcastUrduProfiles = remember(context) {
+        val curated = PodcastScholarRegistry.profilesForLanguage(PodcastLanguage.URDU).filter { it.isAvailable }
+        val extras = PodcastCatalogBridge.extraCatalogChannelsForLanguage(context, PodcastLanguage.URDU)
+        (curated + extras).distinctBy { it.id }
+    }
+    val podcastEnglishProfiles = remember(context) {
+        val curated = PodcastScholarRegistry.profilesForLanguage(PodcastLanguage.ENGLISH).filter { it.isAvailable }
+        val extras = PodcastCatalogBridge.extraCatalogChannelsForLanguage(context, PodcastLanguage.ENGLISH)
+        (curated + extras).distinctBy { it.id }
+    }
+    val podcastArabicProfiles = remember(context) {
+        val curated = PodcastScholarRegistry.profilesForLanguage(PodcastLanguage.ARABIC).filter { it.isAvailable }
+        val extras = PodcastCatalogBridge.extraCatalogChannelsForLanguage(context, PodcastLanguage.ARABIC)
+        (curated + extras).distinctBy { it.id }
     }
 
     val activeVideos: List<YouTubeVideoItem> = remember(uiState, hasActiveSelection) {
@@ -274,6 +336,24 @@ fun LecturesScreen(
                     badgeTopRight = "FULL SERIES",
                     fallbackDrawable = R.drawable.img_makkah_madinah_hero,
                     watchButtonLabel = "Watch Now"
+                ),
+                OttHeroItem(
+                    id = "podcast_hero_urdu",
+                    title = "Urdu Islamic Podcasts • اردو پوڈکاسٹ",
+                    subtitle = "Dr. Israr • Dr. Zakir Naik • Peer Ajmal • Tariq Jamil",
+                    badgeTopLeft = "ISLAMIC PODCASTS",
+                    badgeTopRight = "URDU",
+                    fallbackDrawable = R.drawable.img_ott_podcast_studio,
+                    watchButtonLabel = if (language == AppLanguage.URDU) "ابھی دیکھیں" else "Watch Now"
+                ),
+                OttHeroItem(
+                    id = "podcast_hero_en_ar",
+                    title = "English & Arabic Podcasts • بودكاست إسلامي",
+                    subtitle = "Mufti Menk • Omar Suleiman • Nouman Ali Khan • عثمان الخميس",
+                    badgeTopLeft = "ISLAMIC PODCASTS",
+                    badgeTopRight = "EN • AR",
+                    fallbackDrawable = R.drawable.img_ott_podcast_studio,
+                    watchButtonLabel = if (language == AppLanguage.URDU) "ابھی دیکھیں" else "Watch Now"
                 )
             )
         }
@@ -390,6 +470,27 @@ fun LecturesScreen(
                                 testTag = "lang_chip_${group.id}"
                             )
                         }
+                        item(key = "tab_podcasts") {
+                            OttPillTab(
+                                label = when (language) {
+                                    AppLanguage.URDU -> "پوڈکاسٹ • Podcasts"
+                                    AppLanguage.ARABIC -> "بودكاست • Podcasts"
+                                    AppLanguage.HINDI -> "पॉडकास्ट • Podcasts"
+                                    AppLanguage.ENGLISH -> "Podcasts"
+                                },
+                                selected = false,
+                                onClick = {
+                                    val defaultLang = when (uiState.selectedLanguageGroup) {
+                                        LectureLanguageGroup.URDU_HINDI -> PodcastLanguage.URDU
+                                        LectureLanguageGroup.ENGLISH -> PodcastLanguage.ENGLISH
+                                        LectureLanguageGroup.ARABIC -> PodcastLanguage.ARABIC
+                                        else -> null
+                                    }
+                                    openPodcastsMode(defaultLang, null, null)
+                                },
+                                testTag = "tab_lectures_podcasts"
+                            )
+                        }
                         item(key = "tab_saved") {
                             OttPillTab(
                                 label = "${AppLocalization.get("lectures_saved_favorites", language)} (${uiState.favoriteLectures.size})",
@@ -415,14 +516,19 @@ fun LecturesScreen(
                         OttHeroPosterCarousel(
                             items = heroItems,
                             onWatchNow = { hero ->
-                                if (hero.id.startsWith("series_")) {
-                                    val catId = hero.id.removePrefix("series_")
-                                    val cat = LectureCategory.entries.firstOrNull { it.id == catId }
-                                        ?: LectureCategory.STORIES_OF_PROPHETS
-                                    resolvedViewModel.selectCategory(cat)
-                                } else {
-                                    val vid = activeVideos.firstOrNull { it.id == hero.id }
-                                    if (vid != null) resolvedViewModel.selectAndPlay(vid)
+                                when {
+                                    hero.id == "podcast_hero_urdu" -> openPodcastsMode(PodcastLanguage.URDU, null, null)
+                                    hero.id == "podcast_hero_en_ar" -> openPodcastsMode(PodcastLanguage.ENGLISH, null, null)
+                                    hero.id.startsWith("series_") -> {
+                                        val catId = hero.id.removePrefix("series_")
+                                        val cat = LectureCategory.entries.firstOrNull { it.id == catId }
+                                            ?: LectureCategory.STORIES_OF_PROPHETS
+                                        resolvedViewModel.selectCategory(cat)
+                                    }
+                                    else -> {
+                                        val vid = activeVideos.firstOrNull { it.id == hero.id }
+                                        if (vid != null) resolvedViewModel.selectAndPlay(vid)
+                                    }
                                 }
                             },
                             onToggleSave = { hero ->
@@ -634,6 +740,85 @@ fun LecturesScreen(
                     }
                 }
 
+                // 6B. MERGED ISLAMIC PODCASTS RAIL (Urdu, English, Arabic & History Podcast Series)
+                item(key = "merged_islamic_podcasts_rail") {
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        OttSectionHeader(
+                            title = if (language == AppLanguage.URDU) "اسلامی پوڈکاسٹ • ISLAMIC PODCASTS" else "ISLAMIC PODCASTS • اسلامی پوڈکاسٹ",
+                            countBadge = "UR • EN • AR",
+                            onSeeAll = { openPodcastsMode(null, null, null) },
+                            seeAllTag = "lectures_podcasts_see_all"
+                        )
+                        LazyRow(
+                            contentPadding = PaddingValues(horizontal = 16.dp),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("lectures_merged_podcasts_row")
+                        ) {
+                            item(key = "merged_pod_urdu") {
+                                OttSeriesPosterCard(
+                                    title = if (language == AppLanguage.URDU) "اردو اسلامی پوڈکاسٹ" else "Urdu Podcasts • اردو",
+                                    subtitle = "${podcastUrduProfiles.size} Scholars & Channels",
+                                    badgeLabel = "PODCASTS",
+                                    posterDrawable = R.drawable.img_ott_ulma_minbar,
+                                    isSelected = false,
+                                    onClick = { openPodcastsMode(PodcastLanguage.URDU, null, null) },
+                                    testTag = "merged_podcast_card_urdu"
+                                )
+                            }
+                            item(key = "merged_pod_english") {
+                                OttSeriesPosterCard(
+                                    title = if (language == AppLanguage.URDU) "انگلش اسلامی پوڈکاسٹ" else "English Podcasts",
+                                    subtitle = "${podcastEnglishProfiles.size} Scholars & Channels",
+                                    badgeLabel = "PODCASTS",
+                                    posterDrawable = R.drawable.img_ott_podcast_studio,
+                                    isSelected = false,
+                                    onClick = { openPodcastsMode(PodcastLanguage.ENGLISH, null, null) },
+                                    testTag = "merged_podcast_card_english"
+                                )
+                            }
+                            item(key = "merged_pod_arabic") {
+                                OttSeriesPosterCard(
+                                    title = if (language == AppLanguage.URDU) "عربی اسلامی پوڈکاسٹ" else "Arabic Podcasts • بودكاست",
+                                    subtitle = "${podcastArabicProfiles.size} Scholars & Channels",
+                                    badgeLabel = "PODCASTS",
+                                    posterDrawable = R.drawable.img_ott_seerah_madinah,
+                                    isSelected = false,
+                                    onClick = { openPodcastsMode(PodcastLanguage.ARABIC, null, null) },
+                                    testTag = "merged_podcast_card_arabic"
+                                )
+                            }
+                            item(key = "merged_pod_history") {
+                                OttSeriesPosterCard(
+                                    title = if (language == AppLanguage.URDU) "عظیم اسلامی تاریخ پوڈکاسٹ" else "Great History of Islam",
+                                    subtitle = "Prophets • Sahaba • Battles",
+                                    badgeLabel = "PODCAST SERIES",
+                                    posterDrawable = R.drawable.img_ott_islamic_history,
+                                    isSelected = false,
+                                    onClick = {
+                                        val greatHistory = PodcastScholarRegistry.findById("ch_great_history_of_islam")
+                                        if (greatHistory != null) openPodcastsMode(greatHistory.language, greatHistory, null)
+                                        else openPodcastsMode(PodcastLanguage.URDU, null, null)
+                                    },
+                                    testTag = "merged_podcast_card_history"
+                                )
+                            }
+                            item(key = "merged_pod_saved") {
+                                OttSeriesPosterCard(
+                                    title = if (language == AppLanguage.URDU) "محفوظ پوڈکاسٹ" else "Saved Podcasts",
+                                    subtitle = "Bookmarked Episodes",
+                                    badgeLabel = "LIBRARY",
+                                    posterDrawable = R.drawable.img_ott_podcast_studio,
+                                    isSelected = false,
+                                    onClick = { openPodcastsMode(null, null, PodcastLibraryTab.FAVORITES) },
+                                    testTag = "merged_podcast_card_saved"
+                                )
+                            }
+                        }
+                    }
+                }
+
                 // 7. FEATURED ULMA & SCHOLARS Portrait Poster Suggestions Rail
                 item(key = "featured_ulma_rail") {
                     val featuredUlma = remember(filteredChannels, language) {
@@ -803,6 +988,85 @@ fun LecturesScreen(
                         }
                     }
                 }
+
+                // 10. MERGED PODCAST SCHOLARS & CHANNELS BY LANGUAGE (Full Podcast Directory Mixed In)
+                if ((uiState.selectedLanguageGroup == LectureLanguageGroup.ALL || uiState.selectedLanguageGroup == LectureLanguageGroup.URDU_HINDI) && podcastUrduProfiles.isNotEmpty()) {
+                    item(key = "merged_podcast_urdu_scholars_rail") {
+                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            OttSectionHeader(
+                                title = "URDU PODCAST ULMA & CHANNELS • اردو پوڈکاسٹ",
+                                countBadge = "${podcastUrduProfiles.size}",
+                                onSeeAll = {
+                                    seeAllPodcastSheetTitle = "Urdu Podcast Scholars & Channels"
+                                    seeAllPodcastProfiles = podcastUrduProfiles
+                                }
+                            )
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = 16.dp),
+                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                items(podcastUrduProfiles.take(24), key = { "pod_ur_${it.id}" }) { prof ->
+                                    OttScholarPosterCard(
+                                        channel = prof.toOttPodcastSuggestion(includeTestTag = false),
+                                        onClick = { openPodcastsMode(prof.language, prof, null) }
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                if ((uiState.selectedLanguageGroup == LectureLanguageGroup.ALL || uiState.selectedLanguageGroup == LectureLanguageGroup.ENGLISH) && podcastEnglishProfiles.isNotEmpty()) {
+                    item(key = "merged_podcast_english_scholars_rail") {
+                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            OttSectionHeader(
+                                title = "ENGLISH PODCAST ULMA & CHANNELS",
+                                countBadge = "${podcastEnglishProfiles.size}",
+                                onSeeAll = {
+                                    seeAllPodcastSheetTitle = "English Podcast Scholars & Channels"
+                                    seeAllPodcastProfiles = podcastEnglishProfiles
+                                }
+                            )
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = 16.dp),
+                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                items(podcastEnglishProfiles.take(24), key = { "pod_en_${it.id}" }) { prof ->
+                                    OttScholarPosterCard(
+                                        channel = prof.toOttPodcastSuggestion(includeTestTag = false),
+                                        onClick = { openPodcastsMode(prof.language, prof, null) }
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                if ((uiState.selectedLanguageGroup == LectureLanguageGroup.ALL || uiState.selectedLanguageGroup == LectureLanguageGroup.ARABIC) && podcastArabicProfiles.isNotEmpty()) {
+                    item(key = "merged_podcast_arabic_scholars_rail") {
+                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            OttSectionHeader(
+                                title = "ARABIC PODCAST ULMA & CHANNELS • بودكاست عربي",
+                                countBadge = "${podcastArabicProfiles.size}",
+                                onSeeAll = {
+                                    seeAllPodcastSheetTitle = "Arabic Podcast Scholars & Channels"
+                                    seeAllPodcastProfiles = podcastArabicProfiles
+                                }
+                            )
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = 16.dp),
+                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                items(podcastArabicProfiles.take(24), key = { "pod_ar_${it.id}" }) { prof ->
+                                    OttScholarPosterCard(
+                                        channel = prof.toOttPodcastSuggestion(includeTestTag = false),
+                                        onClick = { openPodcastsMode(prof.language, prof, null) }
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
             }
         }
     }
@@ -864,6 +1128,25 @@ fun LecturesScreen(
                 resolvedViewModel.selectChannel(ch.id)
             },
             onDismiss = { seeAllSheetTitle = null }
+        )
+    }
+
+    // See All Merged Podcast Scholars & Channels Modal Sheet
+    if (seeAllPodcastSheetTitle != null) {
+        val podSuggestions = remember(seeAllPodcastProfiles) {
+            seeAllPodcastProfiles.map { it.toOttPodcastSuggestion(includeTestTag = false) }
+        }
+        OttSeeAllChannelsSheet(
+            title = seeAllPodcastSheetTitle!!,
+            channels = podSuggestions,
+            onSelectChannel = { ch ->
+                val prof = seeAllPodcastProfiles.firstOrNull { it.id == ch.id }
+                seeAllPodcastSheetTitle = null
+                if (prof != null) {
+                    openPodcastsMode(prof.language, prof, null)
+                }
+            },
+            onDismiss = { seeAllPodcastSheetTitle = null }
         )
     }
 
@@ -980,12 +1263,18 @@ private fun OttLectureGridPosterCard(
                 }
             }
             Column(modifier = Modifier.padding(10.dp)) {
+                val activeLang = com.example.ui.theme.LocalAppSettings.current.language
                 Text(
                     text = video.title,
+                    style = com.example.ui.theme.adaptiveUrduTextStyle(
+                        text = video.title,
+                        base = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                        activeLanguage = activeLang,
+                        fontSizeSp = 12f,
+                        nonUrduLineHeightSp = 16f,
+                        urduLineHeightMultiplier = 1.98f
+                    ),
                     color = OttPalette.TextPrimary,
-                    fontSize = 12.sp,
-                    lineHeight = 16.sp,
-                    fontWeight = FontWeight.Bold,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -1000,9 +1289,14 @@ private fun OttLectureGridPosterCard(
                     Spacer(modifier = Modifier.width(4.dp))
                     Text(
                         text = video.channel,
+                        style = com.example.ui.theme.adaptiveUrduTextStyle(
+                            text = video.channel,
+                            base = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                            activeLanguage = activeLang,
+                            fontSizeSp = 10f,
+                            urduLineHeightMultiplier = 1.9f
+                        ),
                         color = OttPalette.AccentGold,
-                        fontSize = 10.sp,
-                        fontWeight = FontWeight.SemiBold,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )

@@ -66,7 +66,7 @@ data class CityPreset(
 
 object AppLocationManager {
 
-    const val GPS_TIMEOUT_MS = 4_500L
+    const val GPS_TIMEOUT_MS = 9_000L
     const val POOR_ACCURACY_THRESHOLD_METERS = 100f
 
     fun isPoorAccuracy(accuracyMeters: Float?): Boolean =
@@ -376,7 +376,8 @@ object AppLocationManager {
 
         val current = _currentLocation.value
         val ageMinutes = (System.currentTimeMillis() - current.timestamp) / 60000
-        if (!forceFresh && current.isGpsFix && ageMinutes < 15) {
+        val hasGoodAccuracy = !isPoorAccuracy(current.accuracyMeters)
+        if (!forceFresh && current.isGpsFix && ageMinutes < 15 && hasGoodAccuracy) {
             _locationError.value = null
             onComplete?.invoke(true, "Using recent location fix (${ageMinutes}m old).")
             return
@@ -456,16 +457,18 @@ object AppLocationManager {
     ) {
         try {
             val lm = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager
-            val gpsLoc = if (hasFineLocationPermission(context)) {
-                lm?.getLastKnownLocation(LocationManager.GPS_PROVIDER)
-            } else null
-            val netLoc = lm?.getLastKnownLocation(LocationManager.NETWORK_PROVIDER)
-            val bestLoc = when {
-                gpsLoc != null && netLoc != null -> if (gpsLoc.time > netLoc.time) gpsLoc else netLoc
-                gpsLoc != null -> gpsLoc
-                netLoc != null -> netLoc
-                else -> null
+            val candidates = mutableListOf<Location>()
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
+                runCatching { lm?.getLastKnownLocation(LocationManager.FUSED_PROVIDER) }
+                    .getOrNull()?.let { candidates.add(it) }
             }
+            if (hasFineLocationPermission(context)) {
+                runCatching { lm?.getLastKnownLocation(LocationManager.GPS_PROVIDER) }
+                    .getOrNull()?.let { candidates.add(it) }
+            }
+            runCatching { lm?.getLastKnownLocation(LocationManager.NETWORK_PROVIDER) }
+                .getOrNull()?.let { candidates.add(it) }
+            val bestLoc = selectBestFallbackLocation(candidates)
 
             if (bestLoc != null) {
                 processNewLocation(context, bestLoc)
@@ -488,6 +491,19 @@ object AppLocationManager {
             _isLocating.value = false
             _locationError.value = "Could not obtain location fix: ${e.message}"
             onComplete?.invoke(false, "Could not obtain location fix.")
+        }
+    }
+
+    private fun selectBestFallbackLocation(candidates: List<Location>): Location? {
+        if (candidates.isEmpty()) return null
+        if (candidates.size == 1) return candidates.first()
+        val nowMs = System.currentTimeMillis()
+        // Prefer an accurate recent GPS/fused fix over a wildly inaccurate cell-tower fix
+        return candidates.minByOrNull { loc ->
+            val ageSec = ((nowMs - loc.time).coerceAtLeast(0L) / 1000.0).coerceAtMost(3600.0)
+            val accMeters = if (loc.hasAccuracy() && loc.accuracy > 0f) loc.accuracy.toDouble() else 250.0
+            // Score combines accuracy meters + gentle age penalty (0.4 m per second old)
+            accMeters + (ageSec * 0.4)
         }
     }
 
@@ -541,6 +557,78 @@ object AppLocationManager {
 
         _currentLocation.value = updated
         persistLocation(context, updated)
+    }
+
+    @Volatile
+    private var lastLiveGeocodeLat: Double = Double.NaN
+    @Volatile
+    private var lastLiveGeocodeLon: Double = Double.NaN
+    @Volatile
+    private var lastLiveGeocodeMs: Long = 0L
+
+    /**
+     * Ingests a real-time continuous GPS/Fused fix immediately (never blocking the main thread).
+     * Coordinates, Qibla bearing, and Kaaba distance update instantly even when travelling 20+ km,
+     * while Geocoder city lookup is throttled cleanly to >= 400m movement or >= 30s intervals.
+     */
+    fun updateFromLiveLocation(context: Context, location: Location) {
+        val appCtx = context.applicationContext
+        val lat = location.latitude
+        val lon = location.longitude
+        if (!lat.isFinite() || !lon.isFinite()) return
+
+        val accuracy = if (location.hasAccuracy()) location.accuracy else null
+        val isPrecise = hasFineLocationPermission(appCtx) &&
+            (location.provider == LocationManager.GPS_PROVIDER || (accuracy != null && accuracy <= 150f))
+        val source = if (isPrecise) LocationSource.GPS else LocationSource.NETWORK
+
+        val prev = _currentLocation.value
+        val nowMs = System.currentTimeMillis()
+        val movedFromGeocodeMeters = if (lastLiveGeocodeLat.isFinite() && lastLiveGeocodeLon.isFinite()) {
+            val d = FloatArray(1)
+            Location.distanceBetween(lastLiveGeocodeLat, lastLiveGeocodeLon, lat, lon, d)
+            d[0]
+        } else {
+            Float.MAX_VALUE
+        }
+        val shouldGeocode = movedFromGeocodeMeters >= 400f ||
+            (nowMs - lastLiveGeocodeMs) >= 30_000L ||
+            prev.cityName == "Location Not Set" ||
+            prev.cityName == "Detected Location"
+
+        val immediate = UserLocation(
+            latitude = lat,
+            longitude = lon,
+            cityName = if (movedFromGeocodeMeters < 5_000f && prev.cityName != "Location Not Set") {
+                prev.cityName
+            } else {
+                findClosestPreset(lat, lon)?.let { preset ->
+                    val d = FloatArray(1)
+                    Location.distanceBetween(lat, lon, preset.latitude, preset.longitude, d)
+                    if (d[0] <= 100_000f) preset.nameEn else "Detected Location"
+                } ?: "Detected Location"
+            },
+            countryName = if (movedFromGeocodeMeters < 5_000f) prev.countryName else "",
+            timeZoneId = prev.timeZoneId.ifBlank { TimeZone.getDefault().id },
+            accuracyMeters = accuracy,
+            isGpsFix = true,
+            timestamp = nowMs,
+            sourceType = source
+        )
+        _currentLocation.value = immediate
+        _locationError.value = null
+        _isLocating.value = false
+
+        if (shouldGeocode) {
+            lastLiveGeocodeLat = lat
+            lastLiveGeocodeLon = lon
+            lastLiveGeocodeMs = nowMs
+            CoroutineScope(Dispatchers.IO).launch {
+                processNewLocation(appCtx, location)
+            }
+        } else {
+            persistLocation(appCtx, immediate)
+        }
     }
 
     fun selectPresetCity(context: Context, preset: CityPreset) {

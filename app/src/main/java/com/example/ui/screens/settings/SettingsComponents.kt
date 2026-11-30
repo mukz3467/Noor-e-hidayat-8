@@ -499,10 +499,15 @@ internal fun Settings3DOptionRow(
             .padding(horizontal = 12.dp, vertical = 10.dp)
     ) {
         Column(modifier = Modifier.weight(1f)) {
+            val activeLang = LocalAppSettings.current.language
             Text(
                 text = title,
-                style = MaterialTheme.typography.titleSmall.copy(
-                    fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold
+                style = com.example.ui.theme.adaptiveUrduTextStyle(
+                    text = title,
+                    base = MaterialTheme.typography.titleSmall.copy(
+                        fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold
+                    ),
+                    activeLanguage = activeLang
                 ),
                 color = if (selected) Feature3DGoldAccent else Settings3DTextPrimary
             )

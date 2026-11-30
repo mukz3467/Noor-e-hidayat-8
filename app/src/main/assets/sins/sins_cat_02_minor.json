@@ -1,0 +1,1124 @@
+{
+  "version": 1,
+  "categoryId": "minor_sins",
+  "entries": [
+    {
+      "id": "persistence_on_minor_sins",
+      "arabicName": "الإصرار على الصغائر",
+      "urduName": "صغیرہ گناہوں پر اصرار اور تسلسل",
+      "englishName": "Persistence in Minor Sins",
+      "hindiName": "छोटे गुनाहों पर लगातार अड़े रहना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "nature_of_minor_sins",
+      "subcategoryLabel": { "ur": "صغیرہ گناہوں کی نوعیت اور خطرہ", "en": "Nature & Danger of Minor Sins", "ar": "حقيقة الصغائر وخطر الإصرار", "hi": "छोटे गुनाहों की प्रकृति" },
+      "definition": {
+        "ur": "چھوٹے گناہوں کو توبہ اور ندامت کے بغیر بار بار دہرانا اور ان پر قائم رہنا۔",
+        "en": "Repeatedly committing minor sins without remorse, restraint, or sincere repentance.",
+        "ar": "المداومة على فعل الذنوب الصغائر دون توبة أو ندم.",
+        "hi": "तौबा और पछतावे के बिना छोटे गुनाहों को बार-बार दोहराते रहना।"
+      },
+      "explanation": {
+        "ur": "شریعت میں وہ گناہ صغیرہ کہلاتے ہیں جن پر قرآن و سنت میں حد، لعنت یا خاص شدید وعید وارد نہ ہوئی ہو، اور نیک اعمال و اجتنابِ کبائر سے ان کی معافی کی امید ہوتی ہے (4:31)۔ لیکن اگر بندہ صغیرہ گناہ پر اصرار کرے تو علماء کے نزدیک یہی اصرار اسے سنگین اور کبیرہ کے قریب کر دیتا ہے۔",
+        "en": "Minor sins (Sagha'ir) are offenses that do not carry a prescribed legal punishment, curse, or specific severe warning in primary texts, and avoiding major sins together with good deeds helps expiate them (4:31). However, scholars emphasize that stubborn persistence transforms minor lapses into a grave spiritual hazard.",
+        "ar": "الصغائر هي الذنوب التي لم يرد فيها حد ولا لعن ولا وعيد خاص، وتُكفّر باجتناب الكبائر والأعمال الصالحة، لكن الإصرار عليها يجعلها خطيرة وقد يلحقها بالكبائر.",
+        "hi": "छोटे गुनाह बड़े गुनाहों से बचने और नेक अमल से माफ़ हो जाते हैं, लेकिन उन पर लगातार अड़े रहना उन्हें गंभीर बना देता है।"
+      },
+      "examples": {
+        "ur": ["کسی چھوٹے گناہ کو عادت بنا لینا اور توبہ کی پرواہ نہ کرنا۔", "روزانہ چھوٹی کوتاہیوں کو معمولی سمجھ کر دہرانا۔", "دل میں یہ خیال رکھنا کہ چھوٹے گناہ سے کوئی فرق نہیں پڑتا۔"],
+        "en": ["Turning a minor lapse into a daily habit without intending to stop.", "Repeatedly committing small wrongs while ignoring sincere repentance.", "Dismissing warnings with the excuse that the act is only minor."],
+        "ar": ["تحويل المعصية الصغيرة إلى عادة يومية.", "تكرار الزلات دون استغفار.", "الاستهانة بالمعصية بحجة أنها صغيرة."],
+        "hi": ["छोटे गुनाह को आदत बना लेना।", "बार-बार तौबा के बिना छोटी गलतियाँ दोहराना।", "उन्हें मामूली समझकर नज़रअंदाज़ करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ قرآنِ مجید (3:135) نے متقین کی صفت یہ بیان کی ہے کہ وہ گناہ پر جانتے بوجھتے اصرار نہیں کرتے، اور چھوٹے گناہ جمع ہو کر دل کو سخت کر دیتے ہیں۔",
+        "en": "Because the Quran (3:135) praises the righteous for not knowingly persisting in wrong, and accumulated small sins gradually harden the heart.",
+        "ar": "لأن الله مدح المتقين بأنهم لا يصرّون على ما فعلوا، وتراكم الصغائر يُهلك القلب.",
+        "hi": "क्योंकि क़ुरआन (3:135) में नेक लोगों की पहचान यह बताई गई है कि वे जानबूझकर गुनाह पर अड़े नहीं रहते।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (3:135، 4:31) اور بخاری (6492) و مسلم (233) کی روشنی میں، بہت سے فقہاء کے نزدیک صغیرہ پر اصرار کبیرہ بن جاتا ہے جبکہ بعض اسے سنگین معصیت قرار دیتے ہیں۔",
+        "en": "Grounded in Quran (3:135, 4:31), Bukhari 6492, and Muslim 233. Classical scholars famously note that 'there is no minor sin with persistence,' though details of when it becomes major are discussed in jurisprudence.",
+        "ar": "بناءً على القرآن (3:135، 4:31) والبخاري (6492)؛ ويرى كثير من العلماء أن الإصرار على الصغيرة يصيرها كبيرة.",
+        "hi": "क़ुरआन (3:135, 4:31) और बुख़ारी (6492) के अनुसार विद्वान छोटे गुनाह पर अड़े रहने को अत्यंत गंभीर मानते हैं।"
+      },
+      "quranReferences": [
+        { "surahNumber": 3, "startAyah": 135, "endAyah": 135, "contextNote": { "ur": "متقین گناہ پر جانتے بوجھتے اصرار نہیں کرتے۔", "en": "The righteous do not knowingly persist in what they have done.", "ar": "المتقون لا يصرون على ما فعلوا وهم يعلمون.", "hi": "नेक लोग जानबूझकर गुनाह पर अड़े नहीं रहते।" } },
+        { "surahNumber": 4, "startAyah": 31, "endAyah": 31, "contextNote": { "ur": "کبیرہ گناہوں سے بچنے پر صغیرہ گناہوں کی معافی کا وعدہ۔", "en": "Avoiding major sins leads to expiation of minor misdeeds.", "ar": "اجتناب الكبائر سبب لتكفير السيئات.", "hi": "बड़े गुनाहों से बचने पर छोटे गुनाह माफ़ होते हैं।" } }
+      ],
+      "hadithIds": ["bukhari_6492", "muslim_233"],
+      "worldlyConsequences": {
+        "ur": "دل پر غفلت کا پردہ پڑنا، عبادت کی لذت ختم ہونا اور بڑے گناہوں کی طرف راستہ کھلنا۔",
+        "en": "Spiritual numbness, loss of sweetness in worship, and gradual desensitization toward major sins.",
+        "ar": "قسوة القلب وذهاب حلاوة العبادة والتدرج إلى الكبائر.",
+        "hi": "दिल का सख़्त होना, इबादत का आनंद समाप्त होना और बड़े गुनाहों का रास्ता खुलना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اگر توبہ نہ کی جائے تو معمولی سمجھے جانے والے گناہ جمع ہو کر آخرت میں انسان کے لیے ہلاکت کا سبب بن سکتے ہیں (بخاری 6492)۔",
+        "en": "Unrepented minor sins accumulate and can become spiritually ruinous on the Day of Judgment (Bukhari 6492).",
+        "ar": "تراكم المحقرات دون توبة قد يوبق صاحبها يوم القيامة.",
+        "hi": "बिना तौबा छोटे गुनाह इकट्ठे होकर आख़िरत में बड़ा नुक़सान पहुँचा सकते हैं।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "فرد میں تقویٰ کی حس کمزور ہوتی ہے اور خاندان و معاشرے میں دینی حدود کے احترام میں کمی آتی ہے۔",
+        "en": "Weakens personal God-consciousness and normalizes carelessness toward moral boundaries in family and society.",
+        "ar": "يُضعف التقوى في النفس ويهوّن حدود الشرع في المجتمع.",
+        "hi": "व्यक्तिगत तक़वा कमज़ोर होता है और समाज में नैतिक सीमाओं के प्रति लापरवाही बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["ہر رات سونے سے پہلے اپنے دن کا مختصر محاسبہ کریں۔", "پانچ وقت کی نماز اور استغفار کی پابندی کریں (مسلم 233)۔", "کسی بھی گناہ کو چھوٹا نہ سمجھیں بلکہ اس کی عظمت دیکھیں جس کی نافرمانی ہو رہی ہے۔"],
+        "en": ["Perform a brief daily self-accountability check before sleeping.", "Maintain the five daily prayers and frequent Istighfar (Muslim 233).", "Look not at the smallness of the sin, but at the greatness of the One disobeyed."],
+        "ar": ["محاسبة النفس يومياً قبل النوم.", "المحافظة على الصلوات الخمس وكثرة الاستغفار.", "النظر إلى عظم من عُصي لا إلى صغر المعصية."],
+        "hi": ["रोज़ रात सोने से पहले आत्म-निरीक्षण करें।", "पाँच वक्त की नमाज़ और इस्तिग़फ़ार की पाबंदी करें।", "गुनाह को छोटा न समझें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["فوراً اس عادت کو ترک کرنے کا پختہ ارادہ کریں۔", "اللہ سے سچی ندامت کے ساتھ معافی مانگیں۔", "اس گناہ کے بعد کوئی نیک عمل مثلاً صدقہ یا نفل نماز ادا کریں۔"],
+        "en": ["Resolve immediately to break the recurring habit.", "Seek Allah's forgiveness with genuine regret.", "Follow up any slip with a righteous deed such as charity or voluntary prayer."],
+        "ar": ["العزم الفوري على ترك العادة السيئة.", "الاستغفار والندم الصادق.", "إتباع السيئة بالحسنة لتمحوها."],
+        "hi": ["तुरंत उस आदत को छोड़ने का संकल्प लें।", "सच्चे दिल से अल्लाह से माफ़ी माँगें।", "ग़लती के बाद कोई नेक अमल करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر صغیرہ گناہ کسی بندے کے حق سے متعلق ہو تو معذرت یا حق کی واپسی بھی لازم ہے؛ ورنہ سچی توبہ اور نیک اعمال کفارہ بن جاتے ہیں۔",
+        "en": "If the recurring lapse affected another person's rights, apologize and restore them; otherwise sincere repentance and good deeds suffice.",
+        "ar": "إن تعلق بحق مخلوق لزم التحلل منه، وإلا كفت التوبة الصادقة والحسنات.",
+        "hi": "यदि किसी इंसान का हक़ प्रभावित हुआ हो तो माफ़ी माँगें और हक़ लौटाएँ; अन्यथा सच्ची तौबा पर्याप्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "امام غزالی، امام نووی اور دیگر فقہاء نے واضح کیا ہے کہ صغیرہ گناہ اصرار، خوشی منانے یا اعلانیہ کرنے سے سنگین صورت اختیار کر لیتا ہے۔",
+        "en": "Scholars such as Imam al-Nawawi and Imam al-Ghazali highlight that persistence, boasting about the act, or treating it lightly elevates a minor sin's gravity.",
+        "ar": "بيّن العلماء كالنووي والغزالي أن الإصرار أو المجاهرة أو الاستصغار يغلّظ الذنب الصغير.",
+        "hi": "विद्वानों ने स्पष्ट किया है कि बार-बार दोहराने और गर्व करने से छोटा गुनाह गंभीर हो जाता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 3:135", "url": "https://quran.com/3/135" },
+        { "title": "Quran 4:31", "url": "https://quran.com/4/31" },
+        { "title": "Sahih al-Bukhari 6492", "url": "https://sunnah.com/bukhari:6492" },
+        { "title": "Sahih Muslim 233", "url": "https://sunnah.com/muslim:233" }
+      ],
+      "relatedSinIds": ["belittling_sins", "boasting_openly_about_sins", "feeling_secure_allah_punishment"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "belittling_sins",
+      "arabicName": "الاستهانة بالذنوب واستصغارها",
+      "urduName": "گناہوں کو معمولی اور ہلکا سمجھنا",
+      "englishName": "Belittling and Trivializing Sins",
+      "hindiName": "गुनाहों को मामूली और हल्का समझना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "nature_of_minor_sins",
+      "subcategoryLabel": { "ur": "صغیرہ گناہوں کی نوعیت اور خطرہ", "en": "Nature & Danger of Minor Sins", "ar": "حقيقة الصغائر وخطر الإصرار", "hi": "छोटे गुनाहों की प्रकृति" },
+      "definition": {
+        "ur": "اللہ تعالیٰ کی نافرمانی کو ہلکا، بے ضرر یا معمولی سمجھ کر دل سے اس کا خوف نکال دینا۔",
+        "en": "Viewing disobedience to Allah as insignificant, harmless, or trivial rather than approaching it with spiritual caution.",
+        "ar": "استحقار المعصية وعدم المبالاة بها مع ضعف تعظيم أمر الله.",
+        "hi": "अल्लाह की नाफ़रमानी को छोटा और बेअसर समझकर उसका डर खो देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النور 24:15) میں ایسی بات کو معمولی سمجھنے پر تنبیہ کی گئی ہے جو اللہ کے نزدیک بڑی ہو۔ حضرت انسؓ کی روایت (بخاری 6492) میں مومن اور غافل کے رویے کا واضح فرق بیان ہوا ہے کہ مومن اپنے گناہ کو پہاڑ جیسا بھاری سمجھتا ہے۔",
+        "en": "The Quran (24:15) warns against thinking something is insignificant when it is grave in the sight of Allah. In Sahih al-Bukhari (6492), Anas ibn Malik warned the next generation against actions they deemed thinner than a hair that the Companions considered destructive.",
+        "ar": "حذّر القرآن من حسبان الذنب هيّناً وهو عند الله عظيم، ونبّه أنس رضي الله عنه في البخاري (6492) من التهاون بالأعمال التي يُظن أنها دقيقة.",
+        "hi": "क़ुरआन (24:15) में ऐसी बात को हल्का समझने से रोका गया है जो अल्लाह के नज़दीक बड़ी है।"
+      },
+      "examples": {
+        "ur": ["کسی حرام یا مکروہ عمل کو 'آج کل سب کرتے ہیں' کہہ کر ہلکا سمجھنا۔", "جھوٹ یا غیبت پر ندامت کے بجائے ہنس کر ٹال دینا۔", "نصیحت کرنے والے کو شدت پسند کہہ کر بات رد کر دینا۔"],
+        "en": ["Excusing a sin by saying 'everyone does it nowadays.'", "Laughing off a lie or backbiting instead of feeling remorse.", "Dismissing sincere religious reminders as overly strict."],
+        "ar": ["تبرير المعصية بانتشارها بين الناس.", "الضحك على الذنب بدل الندم عليه.", "رد النصيحة بدعوى أن الأمر يسير."],
+        "hi": ["'आजकल सब करते हैं' कहकर गुनाह को हल्का समझना।", "ग़लती पर पछताने के बजाय हँस देना।", "सही नसीहत को टाल देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ گناہ کو ہلکا سمجھنا اللہ تعالیٰ کے احکام کی تعظیم میں کمی کی علامت ہے اور توبہ کے راستے میں سب سے بڑی رکاوٹ بنتا ہے۔",
+        "en": "Because trivializing sin reflects weakened reverence for Allah's commands and prevents a person from seeking repentance.",
+        "ar": "لأنه يدل على ضعف تعظيم الله ويمنع العبد من التوبة.",
+        "hi": "क्योंकि यह अल्लाह के आदेशों के सम्मान में कमी को दर्शाता है और तौबा से रोकता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (24:15) اور صحیح بخاری (6492) کی بنیاد پر علماء اسے دل کی خطرناک بیماری قرار دیتے ہیں؛ اگر یہ حکمِ شرعی کے استہزا تک نہ پہنچے تو معصیت ہے، اور استہزا کفر کے خطرناک دائرے میں آتا ہے۔",
+        "en": "Based on Quran (24:15) and Bukhari (6492), scholars treat careless trivialization as a dangerous spiritual disease whose severity varies by the degree of disrespect in the heart.",
+        "ar": "استناداً للقرآن (24:15) والبخاري (6492)، وتتفاوت خطورته بحسب ما في القلب من تهاون أو استخفاف.",
+        "hi": "क़ुरआन (24:15) और बुख़ारी (6492) के आधार पर विद्वान इसे दिल की गंभीर बीमारी मानते हैं।"
+      },
+      "quranReferences": [
+        { "surahNumber": 24, "startAyah": 15, "endAyah": 15, "contextNote": { "ur": "تم اسے ہلکا سمجھ رہے تھے حالانکہ وہ اللہ کے نزدیک بڑی بات تھی۔", "en": "You thought it was insignificant while it was tremendous in the sight of Allah.", "ar": "تحسبونه هيّناً وهو عند الله عظيم.", "hi": "तुम उसे हल्का समझ रहे थे जबकि वह अल्लाह के यहाँ बड़ी बात थी।" } }
+      ],
+      "hadithIds": ["bukhari_6492"],
+      "worldlyConsequences": {
+        "ur": "ضمیر کی حساسیت ختم ہو جانا اور دینی غیرت و احتیاط کا زوال۔",
+        "en": "Dulling of moral conscience and erosion of spiritual mindfulness.",
+        "ar": "تبلّد الضمير وضعف المراقبة.",
+        "hi": "अंतरात्मा की संवेदनशीलता कम होना और धार्मिक सतर्कता समाप्त होना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جو گناہ دنیا میں ہلکے سمجھے گئے، اللہ کے حضور ان کا حساب سنگین ثابت ہو سکتا ہے۔",
+        "en": "Acts dismissed as trivial in this world may weigh heavily in the Hereafter.",
+        "ar": "ما استُهين به في الدنيا قد يعظم حسابه يوم القيامة.",
+        "hi": "जिन्हें दुनिया में छोटा समझा गया, आख़िरत में उनका हिसाब भारी हो सकता है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں گناہ عام ہو جاتے ہیں اور نئی نسل حلال و حرام کے فرق سے غافل ہونے لگتی ہے۔",
+        "en": "Normalizes misconduct in the community and blurs the distinction between lawful and unlawful for younger generations.",
+        "ar": "يُشيع التهاون بالمحرمات ويُضعف حسّ الحلال والحرام لدى الناشئة.",
+        "hi": "समाज में गुनाह आम हो जाते हैं और नई पीढ़ी में हलाल-हराम की समझ कम होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["اللہ تعالیٰ کی عظمت اور اس کے علمِ محیط کا استحضار رکھیں۔", "نیک اور متقی لوگوں کی صحبت اختیار کریں۔", "جب بھی کوئی خطا ہو فوراً استغفار پڑھیں۔"],
+        "en": ["Reflect regularly on Allah's majesty and all-encompassing knowledge.", "Keep company with conscientious, God-fearing people.", "Respond immediately to any slip with Istighfar."],
+        "ar": ["استحضار عظمة الله ومراقبته.", "مصاحبة الصالحين.", "المبادرة إلى الاستغفار عند كل زلة."],
+        "hi": ["अल्लाह की महानता का ध्यान रखें।", "नेक लोगों की संगत अपनाएँ।", "हर ग़लती पर तुरंत इस्तिग़फ़ार करें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["ماضی کے معمولی سمجھے گئے گناہوں پر بھی ندامت و استغفار کریں۔", "دل میں اللہ کے احکام کی تعظیم پیدا کرنے کی دعا کریں۔", "گناہ کے اسباب اور غفلت کی مجالس سے دور رہیں۔"],
+        "en": ["Repent for past sins even those once brushed aside as minor.", "Supplicate for reverence and vigilance toward Allah's commands.", "Step away from environments that joke about or normalize sin."],
+        "ar": ["التوبة من الذنوب السابقة وإن صغرت.", "الدعاء بتعظيم شعائر الله.", "تجنب مجالس الغفلة والاستخفاف."],
+        "hi": ["पिछले छोटे गुनाहों से भी सच्ची तौबा करें।", "दिल में तक़वा के लिए दुआ करें।", "लापरवाही की महफ़िलों से बचें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ قلبی رویے کا گناہ ہے؛ سچی توبہ اور آئندہ احتیاط کے ساتھ اگر کسی کو گناہ پر آمادہ کیا ہو تو اس کی اصلاح کریں۔",
+        "en": "Primarily a sin of attitude toward Allah; repent sincerely and correct anyone you encouraged to take sins lightly.",
+        "ar": "يُصلَح بالتوبة وتعظيم أمر الله وتصحيح من شجّعته على التهاون.",
+        "hi": "सच्ची तौबा करें और यदि किसी को गुनाह को हल्का समझने की सलाह दी हो तो उसे सही बात बताएँ।"
+      },
+      "scholarlyNotes": {
+        "ur": "حضرت بلال بن سعدؒ کا معروف قول ہے: گناہ کی صغارت نہ دیکھو بلکہ یہ دیکھو کہ تم کس کی نافرمانی کر رہے ہو۔",
+        "en": "Bilal ibn Sa'd famously advised: 'Do not look at the smallness of the sin, but look at the greatness of the One you are disobeying.'",
+        "ar": "قال بلال بن سعد رحمه الله: لا تنظر إلى صغر الخطيئة ولكن انظر إلى عظم من عصيت.",
+        "hi": "विद्वान कहते हैं: गुनाह के छोटेपन को नहीं, बल्कि उस रब की महानता को देखो जिसकी नाफ़रमानी हो रही है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 24:15", "url": "https://quran.com/24/15" },
+        { "title": "Sahih al-Bukhari 6492", "url": "https://sunnah.com/bukhari:6492" }
+      ],
+      "relatedSinIds": ["persistence_on_minor_sins", "feeling_secure_allah_punishment", "mocking_religion_verses"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "wasting_time_heedlessness",
+      "arabicName": "تضييع الأوقات في الغفلة واللغو",
+      "urduName": "وقت کا ضیاع اور غفلت میں عمر گزارنا",
+      "englishName": "Squandering Time in Heedlessness",
+      "hindiName": "लापरवाही और बेकार कामों में समय बर्बाद करना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "heedlessness_etiquette",
+      "subcategoryLabel": { "ur": "غفلت اور بے فائدہ مشاغل", "en": "Heedlessness & Idle Pursuits", "ar": "الغفلة وتضييع العمر", "hi": "लापरवाही और व्यर्थ कार्य" },
+      "definition": {
+        "ur": "اللہ کی عطا کردہ عمر، صحت اور فرصت کو مسلسل لایعنی اور بے فائدہ مشاغل میں ضائع کرنا یہاں تک کہ فرائض میں کوتاہی ہونے لگے۔",
+        "en": "Habitually wasting God-given time, health, and leisure in heedless, futile pursuits, especially at the expense of obligations.",
+        "ar": "إضاعة العمر والفراغ في ما لا ينفع في دين ولا دنيا حتى يؤدي للتقصير في الواجبات.",
+        "hi": "अल्लाह द्वारा दिए गए समय और स्वास्थ्य को निरंतर व्यर्थ कार्यों में नष्ट करना।"
+      },
+      "explanation": {
+        "ur": "جائز آرام اور مباح تفریح اسلام میں ممنوع نہیں، لیکن صحت اور فراغت جیسی نعمتوں کو مسلسل غفلت میں برباد کرنا بخاری (6412) میں بہت بڑا خسارہ قرار دیا گیا ہے۔ اگر وقت کے ضیاع سے نماز، رزقِ حلال یا خاندانی ذمہ داریاں متاثر ہوں تو یہ گناہ بن جاتا ہے۔",
+        "en": "Wholesome rest and lawful recreation are permitted in Islam, but habitually squandering health and free time in heedlessness is described as a grave loss in Bukhari (6412), and becomes sinful when it causes neglect of religious or family duties.",
+        "ar": "الراحة المباحة جائزة، لكن إهدار نعمتي الصحة والفراغ في الغفلة غبن عظيم كما في البخاري (6412)، ويأثم إذا أخلّ بالواجبات.",
+        "hi": "जायज़ आराम की अनुमति है, लेकिन लगातार व्यर्थ में समय गँवाना और ज़िम्मेदारियों में कमी करना गुनाह बनता है।"
+      },
+      "examples": {
+        "ur": ["گھنٹوں بے مقصد اسکرولنگ میں مصروف رہ کر فرائض مؤخر کرنا۔", "بے فائدہ بحثوں اور لایعنی گپ شپ میں راتیں گزارنا۔", "صحت اور جوانی کی فرصت کو کسی دینی یا دنیوی فائدے کے بغیر ضائع کرنا۔"],
+        "en": ["Endless aimless scrolling that delays prayers or family duties.", "Spending late nights in pointless chatter that causes missing Fajr.", "Wasting youth and free time with no spiritual, moral, or lawful worldly benefit."],
+        "ar": ["الإفراط في تصفح الهواتف حتى تضيع الواجبات.", "السهر في لغو الكلام مما يضيع صلاة الفجر.", "إهدار الشباب والفراغ بلا نفع."],
+        "hi": ["बेवजह फ़ोन चलाकर नमाज़ और कर्तव्यों में देरी करना।", "व्यर्थ बातों में रात बिताकर फ़ज्र छोड़ देना।", "बिना किसी लाभ के समय बर्बाद करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ وقت انسان کا سب سے قیمتی سرمایہ ہے اور سورۃ العصر (103:1-3) میں زمانے کی قسم کھا کر خسارے سے بچنے کا راستہ ایمان، عملِ صالح اور حق کی نصیحت بتایا گیا ہے۔",
+        "en": "Because time is a believer's finite capital; Surah al-Asr (103:1-3) warns that humanity is in loss except those who invest life in faith, righteous deeds, and mutual counsel.",
+        "ar": "لأن العمر رأس مال الإنسان، وقد أقسم الله بالعصر مبيناً أن الإنسان في خسر إلا من آمن وعمل صالحاً.",
+        "hi": "क्योंकि समय सबसे बड़ा धन है और सूरह अल-अस्र (103:1-3) में इसके सही उपयोग की चेतावनी दी गई है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "مباح وقت کا محض ضیاع مکروہ یا صغیرہ درجے میں آتا ہے، لیکن اگر اس سے فرض نماز یا واجب حقوق ضائع ہوں تو گناہ کی شدت بڑھ جاتی ہے (103:1-3، بخاری 6412)۔",
+        "en": "Idle waste without neglecting duties is generally discouraged or minor, whereas wasting time in a way that violates obligations becomes sinful according to the duty neglected (103:1-3, Bukhari 6412).",
+        "ar": "مكروه أو صغيرة ما لم يفضِ إلى تضييع واجب فيشتد إثمه بحسب الواجب المضاع.",
+        "hi": "यदि कर्तव्य न छूटें तो यह मकरूह या छोटा गुनाह है, और फ़र्ज़ छूटने पर गंभीर हो जाता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 103, "startAyah": 1, "endAyah": 3, "contextNote": { "ur": "زمانے کی قسم، انسان خسارے میں ہے سوائے ایمان اور عملِ صالح والوں کے۔", "en": "By time, mankind is in loss except those who believe and do righteous deeds.", "ar": "والعصر إن الإنسان لفي خسر إلا الذين آمنوا وعملوا الصالحات.", "hi": "समय की क़सम, इंसान घाटे में है सिवाय ईमान और नेक अमल वालों के।" } }
+      ],
+      "hadithIds": ["bukhari_6412"],
+      "worldlyConsequences": {
+        "ur": "زندگی میں بے برکتی، علمی و عملی پسماندگی اور ندامت۔",
+        "en": "Loss of productivity, missed opportunities for growth, and deep personal regret.",
+        "ar": "ذهاب البركة وتأخر النجاح والندم على ما فات.",
+        "hi": "जीवन में बरकत की कमी, पिछड़ापन और पछतावा।"
+      },
+      "afterlifeWarnings": {
+        "ur": "قیامت کے دن عمر اور جوانی کے استعمال کا حساب ہوگا اور غافل شخص ضائع شدہ لمحوں پر حسرت کرے گا۔",
+        "en": "Every believer will be questioned about how life and youth were spent, and heedless moments will bring regret in the Hereafter.",
+        "ar": "حسرة الغافل يوم القيامة على أوقات أضاعها بلا طاعة.",
+        "hi": "क़यामत के दिन उम्र और जवानी के उपयोग का हिसाब देना होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "خاندانی ذمہ داریاں ادھوری رہتی ہیں اور امت کی تعمیری صلاحیت کمزور پڑتی ہے۔",
+        "en": "Leads to neglected family care and weakens community productivity and service.",
+        "ar": "يُهمل واجبات الأسرة ويُضعف عطاء المجتمع.",
+        "hi": "पारिवारिक ज़िम्मेदारियाँ अधूरी रह जाती हैं और समाज की प्रगति रुकती है।"
+      },
+      "preventionSteps": {
+        "ur": ["روزانہ تلاوت، ذکر اور مفید کاموں کے لیے متعین وقت مقرر کریں۔", "موبائل اور تفریح کے لیے واضح حد بندی کریں۔", "ہر فرصت کے وقت کو نعمت سمجھ کر شکر اور مفید عمل میں لگائیں۔"],
+        "en": ["Schedule fixed daily times for Quran, remembrance, and productive work.", "Set clear screen-time limits for phone and entertainment.", "Treat free moments as a trust to invest in lawful benefit or worship."],
+        "ar": ["تنظيم الوقت اليومي للقرآن والذكر والعمل النافع.", "تحديد ساعات استخدام الهاتف.", "اغتنام الفراغ قبل الشغل."],
+        "hi": ["तिलावत, ज़िक्र और उपयोगी कामों का समय तय करें।", "मोबाइल उपयोग की सीमा निर्धारित करें।", "खाली समय को नेक कामों में लगाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["ماضی کی غفلت پر استغفار کریں۔", "آج سے اپنے اوقات کو نماز اور مفید ذمہ داریوں کے گرد منظم کریں۔", "بے فائدہ مشاغل کی جگہ علم اور خدمتِ خلق اپنائیں۔"],
+        "en": ["Seek forgiveness for past heedlessness.", "Reorganize daily routines around prayer times and responsibilities.", "Replace idle habits with beneficial learning and service."],
+        "ar": ["الاستغفار عن الغفلة السابقة.", "ترتيب اليوم حول أوقات الصلاة.", "استبدال اللغو بالعلم والعمل النافع."],
+        "hi": ["पिछली लापरवाही से तौबा करें।", "दिनचर्या को नमाज़ के समय के अनुसार व्यवस्थित करें।", "व्यर्थ आदतों की जगह उपयोगी कार्य अपनाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر وقت کے ضیاع سے کسی ملازمت یا ذمہ داری کا حق مارا گیا ہو تو اس کی تلافی کریں۔",
+        "en": "If wasting time occurred during paid working hours or harmed family obligations, make up for the neglected duties.",
+        "ar": "إن أضاع وقت عمل مأجور أو حق أسرة فعليه التدارك والاستحلال.",
+        "hi": "यदि ड्यूटी या परिवार के समय में लापरवाही हुई हो तो उसकी भरपाई करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اسلام توازن سکھاتا ہے؛ جسم، اہلِ خانہ اور جائز آرام کا بھی حق ہے، مذمت صرف بے لگام غفلت اور ضیاعِ عمر کی ہے۔",
+        "en": "Islam teaches balance: rest, family time, and lawful relaxation are encouraged; only heedless waste and neglect of obligations are censured.",
+        "ar": "الإسلام دين التوازن؛ فالراحة المباحة وحق الأهل مشروعان، وإنما المذموم الغفلة المضيّعة للواجبات.",
+        "hi": "इस्लाम संतुलन सिखाता है; जायज़ आराम सही है, केवल कर्तव्य भुलाने वाली लापरवाही की निंदा है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 103:1-3", "url": "https://quran.com/103/1-3" },
+        { "title": "Sahih al-Bukhari 6412", "url": "https://sunnah.com/bukhari:6412" }
+      ],
+      "relatedSinIds": ["excessive_joking_frivolity", "persistence_on_minor_sins", "delaying_salah_without_missing"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "excessive_joking_frivolity",
+      "arabicName": "الإفراط في اللغو والهزل",
+      "urduName": "حد سے زیادہ ہنسی مذاق اور لغو باتیں",
+      "englishName": "Excessive Frivolity & Idle Talk (Laghw)",
+      "hindiName": "अत्यधिक हँसी-मज़ाक़ और व्यर्थ बातें",
+      "categoryId": "minor_sins",
+      "subcategoryId": "heedlessness_etiquette",
+      "subcategoryLabel": { "ur": "غفلت اور بے فائدہ مشاغل", "en": "Heedlessness & Idle Pursuits", "ar": "الغفلة وتضييع العمر", "hi": "लापरवाही और व्यर्थ कार्य" },
+      "definition": {
+        "ur": "بے فائدہ، لایعنی یا بے وقار گفتگو اور حد سے بڑھے ہوئے مذاق میں پڑنا جس سے دل غافل ہو یا دوسروں کی تضحیک کا اندیشہ ہو۔",
+        "en": "Indulging excessively in frivolous talk, idle chatter, or reckless joking that dulls spiritual awareness or risks hurting others.",
+        "ar": "الخوض المفرط في الكلام الفارغ والهزل غير المنضبط المؤدي للغفلة أو الأذى.",
+        "hi": "व्यर्थ बातचीत और अनियंत्रित मज़ाक़ में हद से बढ़ना जिससे दिल ग़ाफ़िल हो या दूसरों को दुख पहुँचे।"
+      },
+      "explanation": {
+        "ur": "سچا اور شائستہ مزاح سنت سے ثابت ہے، لیکن قرآن (23:3، 25:72) میں کامیاب مومنوں کی علامت لغو باتوں سے اعراض بتائی گئی ہے۔ بخاری (6477) میں خبردار کیا گیا ہے کہ انسان کبھی اللہ کی ناراضی کا کلمہ بے پروائی سے کہہ دیتا ہے اور اس کے انجام سے غافل رہتا ہے۔",
+        "en": "Truthful, gentle humor is Sunnah, yet the Quran (23:3, 25:72) characterizes successful believers by turning away from Laghw (idle/vain talk). Bukhari (6477) warns that a person may casually utter a careless word that displeases Allah without realizing its gravity.",
+        "ar": "المزاح الصادق اللطيف جائز، أما اللغو والهزل المفرط فقد مدح القرآن الإعراض عنه، وحذّر البخاري (6477) من الكلمة يلقيها المرء لا يلقي لها بالاً.",
+        "hi": "सच्चा और शालीन मज़ाक़ जायज़ है, लेकिन व्यर्थ बातों से बचना क़ुरआन में सफल मोमिनों की पहचान बताई गई है।"
+      },
+      "examples": {
+        "ur": ["لوگوں کو ہنسانے کے لیے مبالغہ آرائی یا جھوٹے لطیفے بنانا۔", "سنجیدہ دینی مجالس میں بے جا ٹھٹھا مذاق کرنا۔", "کسی کی شکل، لہجے یا کمزوری کو مذاق کا موضوع بنانا۔"],
+        "en": ["Exaggerating or inventing falsehoods just to make people laugh.", "Disrupting serious or religious gatherings with constant clowning.", "Turning someone's appearance, accent, or weakness into a punchline."],
+        "ar": ["اختلاق القصص لإضحاك الناس.", "الاستهتار والهزل في المجالس الجادة.", "جعل عيوب الناس مادة للضحك."],
+        "hi": ["हँसाने के लिए झूठे क़िस्से बनाना।", "गंभीर महफ़िलों में बेवजह मज़ाक़ करना।", "किसी की कमी का मज़ाक़ उड़ाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ بے لگام مذاق وقار کو ختم کرتا ہے، جھوٹ اور تمسخر کا دروازہ کھولتا ہے اور دل کی نرمی کو زائل کرتا ہے۔",
+        "en": "Because unrestrained frivolity erodes dignity, opens the door to lying and mockery, and hardens the heart.",
+        "ar": "لأنه يُذهب المروءة ويفتح باب الكذب والسخرية ويُقسي القلب.",
+        "hi": "क्योंकि अनियंत्रित मज़ाक़ गरिमा घटाता है और झूठ व उपहास का रास्ता खोलता है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "قرآن (23:3، 25:72) اور بخاری (6477)؛ محض لغو مکروہ یا صغیرہ ہے، لیکن اگر مذاق میں جھوٹ، دل آزاری یا دین کا تمسخر شامل ہو جائے تو گناہ سخت ہو جاتا ہے۔",
+        "en": "Based on Quran (23:3, 25:72) and Bukhari (6477). Idle talk itself is discouraged/minor, while joking involving lies, hurting others, or mocking religion escalates into serious sin.",
+        "ar": "اللغو المجرد مكروه أو صغيرة، فإن تضمّن كذباً أو أذى أو استهزاء بالدين اشتد إثمه.",
+        "hi": "सामान्य व्यर्थ बातें मकरूह/छोटा गुनाह हैं, पर झूठ या अपमान जुड़ने पर यह गंभीर हो जाता है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 23, "startAyah": 3, "endAyah": 3, "contextNote": { "ur": "کامیاب مومن لغو باتوں سے منہ موڑنے والے ہیں۔", "en": "Successful believers turn away from ill and idle speech.", "ar": "والذين هم عن اللغو معرضون.", "hi": "सफल मोमिन व्यर्थ बातों से दूर रहते हैं।" } },
+        { "surahNumber": 25, "startAyah": 72, "endAyah": 72, "contextNote": { "ur": "رحمان کے بندے لغو کے پاس سے وقار کے ساتھ گزر جاتے ہیں۔", "en": "When the servants of the Most Merciful pass by idle talk, they pass by with dignity.", "ar": "وإذا مروا باللغو مروا كراما.", "hi": "रहमान के बंदे व्यर्थ बातों के पास से गरिमा के साथ गुज़र जाते हैं।" } }
+      ],
+      "hadithIds": ["bukhari_6477"],
+      "worldlyConsequences": {
+        "ur": "لوگوں کی نظروں میں سنجیدگی و وقار میں کمی اور باہمی رنجشیں۔",
+        "en": "Loss of respect and credibility among people, along with avoidable hurt feelings.",
+        "ar": "سقوط الهيبة ووقوع الوحشة بين الناس.",
+        "hi": "लोगों में सम्मान की कमी और आपसी मनमुटाव।"
+      },
+      "afterlifeWarnings": {
+        "ur": "بے احتیاطی سے کہی گئی ایک ناپسندیدہ بات بھی آخرت میں شدید خسارے کا باعث بن سکتی ہے (بخاری 6477)۔",
+        "en": "Even a single careless, displeasing remark spoken without thought can carry serious weight in the Hereafter (Bukhari 6477).",
+        "ar": "رب كلمة غير مسؤولة يُكتب بها سخط الله.",
+        "hi": "बिना सोचे बोली गई एक अनुचित बात भी आख़िरत में भारी पड़ सकती है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مجالس میں سنجیدگی اور علم کی قدر کم ہوتی ہے اور طنز و تضحیک کا ماحول پھیلتا ہے۔",
+        "en": "Degrades the tone of social gatherings and fosters a culture of sarcasm and insensitivity.",
+        "ar": "يُفسد أجواء المجالس وينشر ثقافة السخرية.",
+        "hi": "महफ़िलों की गंभीरता घटती है और व्यंग्य-उपहास की संस्कृति बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["بولنے سے پہلے سوچیں کہ بات سچی اور مفید ہے یا نہیں۔", "مذاق میں بھی صرف سچ بولنے کا التزام کریں۔", "لغو مجالس سے وقار کے ساتھ کنارہ کش ہو جائیں۔"],
+        "en": ["Pause before speaking to check whether your words are true and beneficial.", "Commit to speaking only truth even when joking.", "Step away gracefully from gatherings dominated by idle chatter."],
+        "ar": ["التفكر قبل الكلام.", "الصدق حتى في المزاح.", "الانسحاب بكرامة من مجالس اللغو."],
+        "hi": ["बोलने से पहले सोचें कि बात सच्ची और लाभकारी है या नहीं।", "मज़ाक़ में भी सच ही बोलें।", "व्यर्थ महफ़िलों से शालीनता से अलग हो जाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["لغو اور بے احتیاط گفتگو پر اللہ سے استغفار کریں۔", "اگر کسی کا دل مذاق میں دکھایا ہو تو فوراً معافی مانگیں۔", "زبان کو ذکرِ الٰہی اور اچھی گفتگو کا عادی بنائیں۔"],
+        "en": ["Ask Allah's forgiveness for careless speech.", "Apologize promptly to anyone hurt by your jokes.", "Train the tongue with remembrance of Allah and constructive speech."],
+        "ar": ["الاستغفار عن فضول الكلام.", "الاعتذار لمن تضرر من المزاح.", "إشغال اللسان بالذكر والكلام الطيب."],
+        "hi": ["लापरवाह बातों पर अल्लाह से माफ़ी माँगें।", "यदि मज़ाक़ से किसी का दिल दुखा हो तो तुरंत क्षमा माँगें।", "ज़बान को ज़िक्र में लगाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "کسی کی دل آزاری یا تضحیک ہوئی ہو تو اس سے معذرت اور عزت بحال کرنا ضروری ہے۔",
+        "en": "If someone's feelings or dignity were wounded, apologize directly and affirm their respect.",
+        "ar": "إن آذى أحداً بمزاحه وجب الاعتذار وطلب المسامحة.",
+        "hi": "यदि किसी का सम्मान आहत हुआ हो तो उससे सीधे माफ़ी माँगें।"
+      },
+      "scholarlyNotes": {
+        "ur": "رسول اللہ ﷺ کا مزاح ہمیشہ سچائی، نرمی اور اعتدال پر مبنی ہوتا تھا، لہٰذا شائستہ مزاح ہرگز ممنوع نہیں۔",
+        "en": "The Prophet's humor was always truthful, kind, and moderate; thus balanced, gentle humor is completely permissible.",
+        "ar": "كان مزاح النبي ﷺ حقاً وصدقاً، فالمزاح اللطيف المنضبط لا حرج فيه.",
+        "hi": "नबी ﷺ का मज़ाक़ हमेशा सच्चा और कोमल होता था; इसलिए शालीन हँसी-मज़ाक़ जायज़ है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 23:3", "url": "https://quran.com/23/3" },
+        { "title": "Quran 25:72", "url": "https://quran.com/25/72" },
+        { "title": "Sahih al-Bukhari 6477", "url": "https://sunnah.com/bukhari:6477" }
+      ],
+      "relatedSinIds": ["mocking_ridiculing_people", "lying_kadhib", "wasting_time_heedlessness"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "secret_whispering_najwa",
+      "arabicName": "التناجي بين اثنين دون الثالث",
+      "urduName": "تین افراد میں دو کا تیسرے کو چھوڑ کر سرگوشی کرنا",
+      "englishName": "Secret Whispering Excluding a Third Person",
+      "hindiName": "तीन लोगों में दो का तीसरे को छोड़कर कानाफूसी करना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "social_etiquette_minor",
+      "subcategoryLabel": { "ur": "مجلس اور معاشرتی آداب کی خلاف ورزی", "en": "Breaches of Social & Gathering Etiquette", "ar": "مخالفات آداب المجالس", "hi": "सामाजिक शिष्टाचार का उल्लंघन" },
+      "definition": {
+        "ur": "جب تین افراد ایک ساتھ ہوں تو دو کا آپس میں چپکے سے بات کرنا یا ایسی زبان بولنا جسے تیسرا نہ سمجھے اور اسے تکلیف پہنچے۔",
+        "en": "Two people whispering privately in the presence of a third person without permission, causing the third person distress or suspicion.",
+        "ar": "تناجي اثنين سراً بحضرة ثالث دون إذنه لما في ذلك من إحزانه.",
+        "hi": "तीन लोगों की मौजूदगी में दो का आपस में फुसफुसाकर बात करना जिससे तीसरे को दुख या संदेह हो।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (المجادلہ 58:9-10) میں گناہ اور دشمنی کی سرگوشی سے منع کیا گیا ہے، اور صحیحین (بخاری 6290، مسلم 2184) میں واضح حکم ہے کہ جب تم تین ہو تو دو تیسرے کو چھوڑ کر سرگوشی نہ کریں کیونکہ یہ اسے غمگین کر دیتا ہے، الا یہ کہ اس سے اجازت لے لی جائے یا دیگر لوگ مل جائیں۔",
+        "en": "The Quran (58:9-10) forbids secret counsels of sin and hostility, and Sahih al-Bukhari (6290) and Sahih Muslim (2184) explicitly prohibit two people from whispering privately in front of a third without permission because it grieves him.",
+        "ar": "نهى القرآن عن نجوى الإثم والعدوان، وجاء في الصحيحين النهي الصريح عن تناجي اثنين دون الثالث لأن ذلك يحزنه، إلا بإذنه أو عند اختلاط الناس.",
+        "hi": "सहीह बुख़ारी (6290) और मुस्लिम (2184) में तीन लोगों में से दो के अलग से कानाफूसी करने से स्पष्ट मना किया गया है क्योंकि इससे तीसरे को दुख होता है।"
+      },
+      "examples": {
+        "ur": ["تین دوست بیٹھے ہوں اور دو آپس میں سرگوشی یا پیغام رسانی شروع کر دیں۔", "ایسی زبان میں بات کرنا جو تیسرے ساتھی کو سمجھ نہ آئے بغیر عذر کے۔", "کسی مجلس میں گروہ بندی کر کے ایک فرد کو نظر انداز اور رنجیدہ کرنا۔"],
+        "en": ["Two friends whispering or texting privately about the room while a third sits alone.", "Switching to a language the third person does not understand without need or permission.", "Deliberately excluding one member of a small group in conversation."],
+        "ar": ["التهامس بين صديقين وترك الثالث وحيداً.", "التحدث بلغة لا يفهمها الثالث بلا حاجة ولا إذن.", "تعمد إقصاء أحد الحاضرين في جلسة صغيرة."],
+        "hi": ["तीन दोस्तों में से दो का आपस में फुसफुसाना।", "बिना ज़रूरत ऐसी भाषा में बोलना जो तीसरे को समझ न आए।", "किसी एक व्यक्ति को जानबूझकर अलग-थलग करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ تیسرے شخص کے دل میں رنج، تنہائی اور بدگمانی پیدا کرتا ہے اور اسلامی اخوت کے خلاف ہے۔",
+        "en": "Because it triggers sadness, alienation, and suspicion in the excluded person, harming Islamic brotherhood.",
+        "ar": "لما يُحدثه في قلب الثالث من حزن ووسوسة وسوء ظن.",
+        "hi": "क्योंकि इससे तीसरे व्यक्ति के मन में दुख, अकेलापन और शक पैदा होता है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "قرآن (58:9-10) اور بخاری (6290) و مسلم (2184)؛ جمہور علماء اسے حرام (صغیرہ درجے میں) قرار دیتے ہیں جب تک تیسرے کی اجازت نہ ہو۔",
+        "en": "Established by Quran (58:9-10), Bukhari (6290), and Muslim (2184). Majority of scholars regard unpermitted exclusive whispering of two before a third as a prohibited minor sin.",
+        "ar": "ثابت بالقرآن (58:9-10) والصحيحين، ويرى الجمهور تحريمه ما لم يأذن الثالث.",
+        "hi": "क़ुरआन (58:9-10) और सहीह बुख़ारी (6290) व मुस्लिम (2184) से प्रमाणित छोटा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 58, "startAyah": 9, "endAyah": 10, "contextNote": { "ur": "گناہ اور زیادتی کی سرگوشی سے ممانعت اور نیکی و تقویٰ کی تلقین۔", "en": "Prohibition of secret counsel for sin and hostility, commanding counsel in righteousness.", "ar": "النهي عن التناجي بالإثم والعدوان والأمر بالتناجي بالبر والتقوى.", "hi": "गुनाह और दुश्मनी की कानाफूसी से मनाही।" } }
+      ],
+      "hadithIds": ["bukhari_6290", "muslim_2184"],
+      "worldlyConsequences": {
+        "ur": "دوستیوں اور خاندانوں میں بداعتمادی، غلط فہمی اور دلوں کی دوری۔",
+        "en": "Breeds mistrust, awkwardness, and estrangement among friends and family.",
+        "ar": "يورث الوحشة وسوء الظن وتنافر القلوب.",
+        "hi": "दोस्तों और परिवार में अविश्वास और दूरी बढ़ती है।"
+      },
+      "afterlifeWarnings": {
+        "ur": "کسی مسلمان کو بلاوجہ رنجیدہ کرنا اور نبوی ممانعت کی خلاف ورزی آخرت میں بازپرس کا سبب ہے۔",
+        "en": "Causing avoidable hurt to a fellow believer and violating a clear Prophetic prohibition incurs accountability.",
+        "ar": "إيذاء المسلم وإحزانه بغير حق ومخالفة النهي النبوي مما يُحاسب عليه العبد.",
+        "hi": "बिना कारण किसी को दुखी करना और नबवी आदेश का उल्लंघन हिसाब का कारण बनता है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "باہمی محبت و اعتماد کمزور ہوتا ہے اور محفلوں میں کھنچاؤ پیدا ہوتا ہے۔",
+        "en": "Erodes social warmth, mutual trust, and harmony in gatherings.",
+        "ar": "يُضعف الألفة والمحبة في المجالس والأسر.",
+        "hi": "आपसी प्रेम और विश्वास कमज़ोर होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["مختصر محفل میں سب کے سامنے واضح بات کریں۔", "ضروری نجی بات ہو تو تیسرے شخص سے شائستگی سے اجازت لیں۔", "ایسی زبان بولیں جو تمام حاضرین سمجھ سکیں۔"],
+        "en": ["Speak openly in small groups so everyone feels included.", "Politely ask the third person's permission if a truly private word is necessary.", "Use a shared language understood by all present whenever possible."],
+        "ar": ["التحدث علناً في المجالس الصغيرة.", "الاستئذان بأدب من الثالث عند الضرورة.", "استخدام لغة يفهمها الجميع."],
+        "hi": ["छोटे समूह में खुलकर बात करें।", "यदि निजी बात ज़रूरी हो तो तीसरे से विनम्रता से अनुमति लें।", "सभी की समझ में आने वाली भाषा बोलें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اس عمل پر استغفار کریں اور آئندہ مجلس کے آداب کا خیال رکھیں۔", "جس شخص کو رنج پہنچا ہو اس سے معذرت کر کے دل جوئی کریں۔"],
+        "en": ["Seek Allah's forgiveness and resolve to observe gathering etiquette.", "Apologize warmly to the person left out and reassure them."],
+        "ar": ["الاستغفار والالتزام بآداب المجلس.", "الاعتذار للثالث وتطييب خاطره."],
+        "hi": ["अल्लाह से माफ़ी माँगें और शिष्टाचार अपनाएँ।", "जिसे दुख पहुँचा हो उससे माफ़ी माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "متاثرہ شخص سے معافی مانگ کر غلط فہمی دور کرنا حق العباد کی ادائیگی ہے۔",
+        "en": "Reassuring and apologizing to the person who felt excluded fulfills their right.",
+        "ar": "الاعتذار للثالث وإزالة ما في نفسه من أذى.",
+        "hi": "जिस व्यक्ति को अलग-थलग महसूस हुआ हो, उससे माफ़ी माँगकर बात साफ़ करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "امام نوویؒ نے واضح کیا کہ اگر تیسرا شخص خوش دلی سے اجازت دے دے یا محفل میں چار یا زیادہ افراد ہوں تو یہ ممانعت لاگو نہیں ہوتی۔",
+        "en": "Imam al-Nawawi explains that the prohibition does not apply if the third person willingly gives permission or when there are four or more people present so no one is left alone.",
+        "ar": "بيّن النووي أن النهي يزول بإذن الثالث أو بوجود جماعة لا ينفرد فيها أحد.",
+        "hi": "इमाम नववी के अनुसार तीसरे की अनुमति होने या अधिक लोगों की मौजूदगी में यह मनाही लागू नहीं होती।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 58:9-10", "url": "https://quran.com/58/9-10" },
+        { "title": "Sahih al-Bukhari 6290", "url": "https://sunnah.com/bukhari:6290" },
+        { "title": "Sahih Muslim 2184", "url": "https://sunnah.com/muslim:2184" }
+      ],
+      "relatedSinIds": ["evil_suspicion_su_al_zann", "breaking_minor_etiquette_guests", "backbiting_gheebah"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "eating_drinking_left_hand",
+      "arabicName": "الأكل والشرب بالشمال بغير عذر",
+      "urduName": "بغیر عذر کے بائیں ہاتھ سے کھانا پینا",
+      "englishName": "Eating or Drinking with the Left Hand Without Excuse",
+      "hindiName": "बिना मजबूरी के बाएँ हाथ से खाना-पीना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "daily_etiquette",
+      "subcategoryLabel": { "ur": "روزمرہ اسلامی آداب", "en": "Daily Islamic Etiquette", "ar": "الآداب اليومية", "hi": "दैनिक इस्लामी शिष्टाचार" },
+      "definition": {
+        "ur": "کسی شرعی یا جسمانی عذر کے بغیر جان بوجھ کر بائیں ہاتھ سے کھانا یا پینا۔",
+        "en": "Deliberately eating or drinking with the left hand when there is no physical disability or valid excuse.",
+        "ar": "تعمد الأكل أو الشرب باليد اليسرى مع القدرة على استخدام اليمنى دون عذر.",
+        "hi": "बिना किसी शारीरिक मजबूरी या कारण के जानबूझकर बाएँ हाथ से खाना या पीना।"
+      },
+      "explanation": {
+        "ur": "صحیح مسلم (2020) میں رسول اللہ ﷺ نے فرمایا کہ تم میں سے کوئی بائیں ہاتھ سے نہ کھائے اور نہ پیے کیونکہ شیطان بائیں ہاتھ سے کھاتا اور پیتا ہے۔ اگر کسی کا دایاں ہاتھ زخمی، معذور یا کسی کام میں مصروف ہونے کے بجائے حقیقی عذر رکھتا ہو تو بائیں ہاتھ کے استعمال میں کوئی حرج نہیں۔",
+        "en": "In Sahih Muslim (2020), the Prophet ﷺ instructed believers not to eat or drink with the left hand, noting that Shaytan eats and drinks with his left hand. Anyone with an injury, disability, or valid excuse preventing use of the right hand is completely excused.",
+        "ar": "في صحيح مسلم (2020) نهى النبي ﷺ عن الأكل والشرب بالشمال لأن الشيطان يأكل ويشرب بشماله، ويعذر من به مرض أو عجز في يده اليمنى.",
+        "hi": "सहीह मुस्लिम (2020) में बाएँ हाथ से खाने-पीने से मना किया गया है। यदि दाएँ हाथ में चोट या मजबूरी हो तो कोई गुनाह नहीं।"
+      },
+      "examples": {
+        "ur": ["دایاں ہاتھ درست ہونے کے باوجود تکبر یا لاپروائی سے بائیں ہاتھ سے پینا۔", "کھاتے وقت دایاں ہاتھ فون پر مصروف رکھ کر بائیں ہاتھ سے پینا۔", "بچوں کو کھانے پینے کے نبوی آداب نہ سکھانا۔"],
+        "en": ["Drinking with the left hand out of carelessness or pride while the right hand is healthy.", "Holding a phone in the right hand while drinking with the left out of habit.", "Neglecting to gently teach children to eat with their right hand."],
+        "ar": ["الشرب بالشمال تهاوناً مع سلامة اليمنى.", "إشغال اليمنى بالهاتف والشرب باليسرى.", "عدم تعويد الأطفال على الأكل باليمين."],
+        "hi": ["दायाँ हाथ ठीक होने के बावजूद लापरवाही से बाएँ हाथ से पीना।", "दाएँ हाथ में फ़ोन रखकर बाएँ से खाना-पीना।", "बच्चों को सही आदत न सिखाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ حدیث میں صریح ممانعت ہے اور اس میں شیطانی طریقے سے مشابہت سے بچنے کا حکم دیا گیا ہے، نیز دایاں ہاتھ عزت و برکت والے کاموں کے لیے ہے۔",
+        "en": "Because authentic Hadith explicitly prohibits it to avoid resembling Shaytan and to honor the right hand for clean, blessed actions.",
+        "ar": "للنهي النبوي الصريح، ولأنه تشبّه بالشيطان، واليمين للأمور الكريمة.",
+        "hi": "क्योंकि सहीह हदीस में इससे मना किया गया है और दाएँ हाथ को सम्मानजनक कार्यों के लिए चुना गया है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "صحیح مسلم (2020)؛ بعض علماء (مثلاً امام شافعیؒ کا ایک قول اور ظاہریہ و کئی محققین) اسے حرام (صغیرہ) کہتے ہیں جبکہ جمہور فقہاء اسے مکروہ قرار دیتے ہیں۔",
+        "en": "Based on Sahih Muslim (2020). Scholars differ: many jurists consider it discouraged (Makruh), while others hold it to be a prohibited minor sin when done deliberately without excuse.",
+        "ar": "ثابت في صحيح مسلم (2020)؛ اختلف الفقهاء بين القول بالتحريم (صغيرة) والقول بالكراهة، والاجتناب أولى وأحوط.",
+        "hi": "सहीह मुस्लिम (2020) के आधार पर विद्वानों में मकरूह और छोटा गुनाह होने पर मतभेद है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["muslim_2020"],
+      "worldlyConsequences": {
+        "ur": "سنتِ نبوی کی برکت سے محرومی اور روزمرہ زندگی میں اسلامی آداب سے دوری۔",
+        "en": "Missing out on the blessing of following the Sunnah in everyday routines.",
+        "ar": "فوات بركة اتباع السنة في الحياة اليومية.",
+        "hi": "दैनिक जीवन में सुन्नत की बरकत से वंचित रहना।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جان بوجھ کر سنت کی مخالفت اور خاص طور پر تکبر کے ساتھ انکار سنگین وبال کا باعث ہے۔",
+        "en": "Deliberate disregard of Prophetic guidance—and especially refusal out of arrogance—incurs spiritual blame.",
+        "ar": "مخالفة السنة عمداً أو كبراً توجب الملامة والوزر.",
+        "hi": "जानबूझकर और अहंकार से सुन्नत की अनदेखी करना भारी दोष का कारण है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھر میں سنت کے ماحول اور بچوں کی تربیت پر اثر پڑتا ہے۔",
+        "en": "Weakens the practice of everyday Sunnah etiquette within the household.",
+        "ar": "يُضعف إحياء السنن اليومية في الأسرة وتربية الأبناء.",
+        "hi": "घर में सुन्नत के माहौल और बच्चों की तर्बियत पर असर पड़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["کھانے پینے سے پہلے بسم اللہ پڑھ کر دایاں ہاتھ استعمال کرنے کی عادت پختہ کریں۔", "اگر بائیں ہاتھ میں گلاس ہو تو آرام سے دائیں میں منتقل کر لیں۔", "بچوں کو محبت اور نرمی سے سکھائیں۔"],
+        "en": ["Begin meals with Bismillah and consciously use the right hand.", "Switch your cup or utensil to the right hand whenever you notice.", "Gently remind children with encouragement rather than harshness."],
+        "ar": ["التسمية وتعويد النفس على اليمنى.", "نقل الإناء لليمنى عند التذكر.", "تعليم الأطفال برفق."],
+        "hi": ["खाने से पहले बिस्मिल्लाह कहें और दायाँ हाथ इस्तेमाल करें।", "ध्यान आते ही गिलास दाएँ हाथ में ले लें।", "बच्चों को प्यार से सिखाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["غفلت پر استغفار کریں اور سنت کی پیروی کی نیت تازہ کریں۔", "آئندہ ہر کھانے پینے میں دائیں ہاتھ کا اہتمام کریں۔"],
+        "en": ["Seek forgiveness for past carelessness and renew intention to follow the Sunnah.", "Consistently eat and drink with the right hand going forward."],
+        "ar": ["الاستغفار وتجديد نية اتباع السنة.", "الحرص على اليمنى في كل طعام وشراب."],
+        "hi": ["लापरवाही पर इस्तिग़फ़ार करें और आगे से दाएँ हाथ से खाने-पीने की आदत डालें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "یہ اللہ اور سنتِ نبوی کے حق سے متعلق ہے؛ سچی ندامت اور عمل کی اصلاح کافی ہے۔",
+        "en": "No human restitution is needed; sincere repentance and reforming the habit suffice.",
+        "ar": "لا يتعلق بحق مخلوق؛ تكفي التوبة وتصحيح العادة.",
+        "hi": "इसमें किसी इंसान का हक़ शामिल नहीं है; तौबा और आदत सुधारना पर्याप्त है।"
+      },
+      "scholarlyNotes": {
+        "ur": "قرآن میں اس کی الگ مستقیم آیت نہیں ہے؛ حکم صحیح حدیث (مسلم 2020) سے ثابت ہے۔ عذر کی حالت میں بایاں ہاتھ بالاتفاق جائز ہے۔",
+        "en": "There is no separate direct Quranic verse on this specific point; the ruling is established by Sahih Muslim (2020). All scholars agree that left-handed use is permissible when there is a physical excuse.",
+        "ar": "الدليل من السنة الصحيحة (مسلم 2020)، ويتفق العلماء على الجواز عند وجود عذر في اليمنى.",
+        "hi": "इसका प्रमाण सहीह मुस्लिम (2020) से है; शारीरिक मजबूरी में बायाँ हाथ पूरी तरह जायज़ है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih Muslim 2020", "url": "https://sunnah.com/muslim:2020" }
+      ],
+      "relatedSinIds": ["arrogance_kibr", "ignoring_cleanliness_etiquette", "persistence_on_minor_sins"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "missing_returning_salam",
+      "arabicName": "ترك ردّ السلام الواجب",
+      "urduName": "سلام کا جواب نہ دینا",
+      "englishName": "Failing to Return a Greeting of Salam",
+      "hindiName": "सलाम का जवाब न देना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "social_etiquette_minor",
+      "subcategoryLabel": { "ur": "مجلس اور معاشرتی آداب کی خلاف ورزی", "en": "Breaches of Social & Gathering Etiquette", "ar": "مخالفات آداب المجالس", "hi": "सामाजिक शिष्टाचार का उल्लंघन" },
+      "definition": {
+        "ur": "کسی مسلمان کے سلام کو سن کر بغیر شرعی عذر کے جان بوجھ کر جواب نہ دینا۔",
+        "en": "Deliberately failing to return a fellow Muslim's greeting of Salam after hearing it without a valid reason.",
+        "ar": "تعمد ترك ردّ السلام على من سلّم عليك مع سماعه دون عذر شرعي.",
+        "hi": "सलाम सुनने के बावजूद बिना किसी वैध कारण के जानबूझकर जवाब न देना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (النساء 4:86) میں سلام کے جواب کو بہتر یا مساوی الفاظ میں لوٹانے کا حکم ہے، اور صحیح بخاری (1240) میں سلام کا جواب دینا مسلمان کے پانچ بنیادی حقوق میں شمار کیا گیا ہے۔",
+        "en": "The Quran (4:86) commands returning a greeting with one better or at least equal, and Sahih al-Bukhari (1240) lists returning Salam among the five core rights of a Muslim upon another Muslim.",
+        "ar": "أمر القرآن بردّ التحية بأحسن منها أو بمثلها (4:86)، وعدّ البخاري (1240) ردّ السلام من حقوق المسلم الخمسة على أخيه.",
+        "hi": "क़ुरआन (4:86) और सहीह बुख़ारी (1240) में सलाम का जवाब देना मुसलमान का आवश्यक अधिकार बताया गया है।"
+      },
+      "examples": {
+        "ur": ["کسی کے سلام کو تکبر، ناراضی یا حقارت کی وجہ سے نظر انداز کرنا۔", "سلام سن کر خاموش رہنا جبکہ کوئی شرعی رکاوٹ (جیسے نماز) نہ ہو۔", "تحریری یا پیغام میں آئے واضح سلام کا جواب جان بوجھ کر ترک کرنا۔"],
+        "en": ["Ignoring someone's Salam out of pride, resentment, or looking down on them.", "Remaining silent after hearing Salam when not in prayer or an excused state.", "Deliberately refusing to answer a greeting because of a petty grudge."],
+        "ar": ["تجاهل السلام كبراً أو غضباً.", "السكوت عن ردّ السلام بلا عذر كالصلاة.", "الإعراض عن السلام بسبب القطيعة."],
+        "hi": ["घमंड या नाराज़गी के कारण सलाम को अनसुना करना।", "बिना किसी कारण सलाम सुनकर चुप रहना।", "रंजिश की वजह से जवाब न देना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ سلام کا جواب دینا واجب ہے اور اس کا ترک کرنا مسلمان کے حق کی تلفی اور دلوں میں کدورت کا سبب بنتا ہے۔",
+        "en": "Because returning Salam is obligatory, and withholding it violates a fellow believer's right and breeds ill will.",
+        "ar": "لأن ردّ السلام واجب وتركه تفريط في حق المسلم وسبب للتنافر.",
+        "hi": "क्योंकि सलाम का जवाब देना वाजिब है और इसे छोड़ने से दिलों में दूरी आती है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "قرآن (4:86) اور صحیح بخاری (1240) کی رو سے سلام کا جواب واجب ہے، اس کا ترک کرنا گناہِ صغیرہ ہے (اگر تکبر یا تین دن سے زیادہ قطع تعلق کے ساتھ ہو تو مزید سنگین)۔",
+        "en": "Established by Quran (4:86) and Bukhari (1240). Neglecting the obligatory return of Salam is a minor sin, becoming more severe if coupled with arrogance or unlawful boycotting.",
+        "ar": "ردّ السلام فرض عين على المنفرد وفرض كفاية على الجماعة؛ فتركه بغير عذر صغيرة.",
+        "hi": "क़ुरआन (4:86) और बुख़ारी (1240) से प्रमाणित; बिना कारण इसे छोड़ना छोटा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 86, "endAyah": 86, "contextNote": { "ur": "جب تمہیں سلام کیا جائے تو اس سے بہتر یا اسی کے برابر جواب دو۔", "en": "When you are greeted with a greeting, greet in return with one better or return the same.", "ar": "وإذا حييتم بتحية فحيوا بأحسن منها أو ردوها.", "hi": "जब तुम्हें सलाम किया जाए तो उससे बेहतर या वैसा ही जवाब दो।" } }
+      ],
+      "hadithIds": ["bukhari_1240"],
+      "worldlyConsequences": {
+        "ur": "باہمی محبت میں کمی، دلوں میں رنجش اور تعلقات میں کشیدگی۔",
+        "en": "Reduces warmth between people and creates unnecessary tension and resentment.",
+        "ar": "ذهاب المحبة ووقوع الجفاء والوحشة.",
+        "hi": "आपसी प्रेम में कमी और संबंधों में तनाव।"
+      },
+      "afterlifeWarnings": {
+        "ur": "مسلمان کے شرعی حق میں کوتاہی اور واجب کے ترک پر آخرت میں جواب دہی ہے۔",
+        "en": "Withholding an obligatory right of a fellow Muslim carries accountability before Allah.",
+        "ar": "التقصير في حق المسلم وترك الواجب يُسأل عنه العبد.",
+        "hi": "वाजिब हक़ अदा न करने पर आख़िरत में जवाबदेही होगी।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرتی سلامتی اور اخوت کا رشتہ کمزور ہوتا ہے اور بدگمانی پھیلتی ہے۔",
+        "en": "Weakens social peace and goodwill in neighborhoods and families.",
+        "ar": "يُضعف روح السلام والأخوة في المجتمع.",
+        "hi": "समाज में शांति और भाईचारे की भावना कमज़ोर होती है।"
+      },
+      "preventionSteps": {
+        "ur": ["سلام سنتے ہی خندہ پیشانی اور واضح آواز میں جواب دیں۔", "خود سلام میں پہل کرنے کی عادت ڈالیں۔", "غصے یا اختلاف کے وقت بھی سلام کا حق ادا کریں۔"],
+        "en": ["Respond warmly and audibly as soon as you hear Salam.", "Cultivate the habit of initiating Salam first.", "Return greetings even when you have a disagreement with someone."],
+        "ar": ["المبادرة لردّ السلام بوجه طلق وصوت مسموع.", "البدء بالسلام.", "ردّ السلام حتى عند الخلاف."],
+        "hi": ["सलाम सुनते ही मुस्कराकर और स्पष्ट आवाज़ में जवाब दें।", "ख़ुद सलाम में पहल करें।", "मतभेद होने पर भी सलाम का जवाब दें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اس کوتاہی پر استغفار کریں۔", "اس شخص سے مل کر خوش اخلاقی سے سلام کریں اور دل صاف کریں۔"],
+        "en": ["Seek Allah's forgiveness for neglecting the greeting.", "Greet that person warmly at the next opportunity to clear any hurt."],
+        "ar": ["الاستغفار عن التقصير.", "المبادرة بالسلام على ذلك الشخص وتطييب خاطره."],
+        "hi": ["इस कमी पर इस्तिग़फ़ार करें और उस व्यक्ति को अगली बार प्रेम से सलाम करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر کسی کو تکبر یا ناراضی کی بنا پر نظر انداز کیا ہو تو دوبارہ مل کر سلام و معذرت کریں۔",
+        "en": "Greet the person warmly and apologize if your silence caused hurt.",
+        "ar": "ملاقاته بالسلام والاعتذار إن تسبب الترك في أذى.",
+        "hi": "यदि आपकी ख़ामोशी से किसी को दुख हुआ हो तो उनसे माफ़ी माँगें और सलाम करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "اگر سلام ایک جماعت کو کیا جائے تو کسی ایک کا جواب دینا فرضِ کفایہ ادا کر دیتا ہے، لیکن تنہا شخص پر جواب دینا فرضِ عین ہے۔",
+        "en": "Jurists note that returning Salam is an individual obligation (Fard Ayn) when addressed to one person, and a communal obligation (Fard Kifayah) when addressed to a group.",
+        "ar": "ردّ السلام فرض عين على الواحد وفرض كفاية على الجماعة، ويُعذر من كان في صلاة أو حالة تمنع الكلام.",
+        "hi": "अकेले व्यक्ति पर सलाम का जवाब देना फ़र्ज़-ए-ऐन है और समूह में किसी एक का जवाब पर्याप्त होता है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:86", "url": "https://quran.com/4/86" },
+        { "title": "Sahih al-Bukhari 1240", "url": "https://sunnah.com/bukhari:1240" }
+      ],
+      "relatedSinIds": ["unjustified_boycott_desertion", "arrogance_kibr", "breaking_minor_etiquette_guests"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    },
+    {
+      "id": "unnecessary_argumentation",
+      "arabicName": "المراء واللدد في الخصومة",
+      "urduName": "بے جا جھگڑالو پن اور فضول بحث",
+      "englishName": "Quarrelsomeness & Unnecessary Argumentation",
+      "hindiName": "बेवजह झगड़ालूपन और व्यर्थ बहस",
+      "categoryId": "minor_sins",
+      "subcategoryId": "social_etiquette_minor",
+      "subcategoryLabel": { "ur": "مجلس اور معاشرتی آداب کی خلاف ورزی", "en": "Breaches of Social & Gathering Etiquette", "ar": "مخالفات آداب المجالس", "hi": "सामाजिक शिष्टाचार का उल्लंघन" },
+      "definition": {
+        "ur": "محض اپنی برتری جتانے یا سامنے والے کو نیچا دکھانے کے لیے ضدی اور جھگڑالو بحث کرنا۔",
+        "en": "Engaging in stubborn, combative arguing merely to win, show superiority, or defeat others rather than seeking truth.",
+        "ar": "الجدال العقيم واللدد في الخصومة طلباً للغلبة لا للحق.",
+        "hi": "सत्य खोजने के बजाय केवल जीतने या दूसरों को नीचा दिखाने के लिए ज़िद्दी बहस करना।"
+      },
+      "explanation": {
+        "ur": "صحیح بخاری (2457) میں رسول اللہ ﷺ نے فرمایا کہ اللہ کے نزدیک سب سے ناپسندیدہ شخص وہ ہے جو سخت جھگڑالو (اللد الخصم) ہو۔ شائستہ علمی گفتگو اور حق کی وضاحت مطلوب ہے، لیکن ضد اور ہٹ دھرمی سے بحث کرنا دلوں میں بغض پیدا کرتا ہے۔",
+        "en": "In Sahih al-Bukhari (2457), the Prophet ﷺ said that the most disliked person to Allah is the fiercely quarrelsome adversary. Respectful dialogue to clarify truth is praiseworthy, whereas obstinate bickering breeds animosity.",
+        "ar": "في صحيح البخاري (2457): أبغض الرجال إلى الله الألدّ الخصم. والحوار الهادئ لبيان الحق محمود، أما المراء واللدد فمذموم.",
+        "hi": "सहीह बुख़ारी (2457) में अत्यधिक झगड़ालू व्यक्ति को अल्लाह के यहाँ सबसे नापसंद बताया गया है।"
+      },
+      "examples": {
+        "ur": ["معمولی معاملات پر گھنٹوں ضد اور تلخ بحث کرنا۔", "سوشل میڈیا پر محض دوسروں کو ہرا کر خوش ہونے کے لیے جھگڑنا۔", "حق واضح ہونے کے باوجود محض انا کی خاطر بات نہ ماننا۔"],
+        "en": ["Turning trivial disagreements into heated, prolonged arguments.", "Starting combative comment wars online just to score points.", "Refusing to concede even after the truth becomes clear out of ego."],
+        "ar": ["الخصومة الشديدة في مسائل تافهة.", "إثارة الجدال العقيم على الإنترنت للانتصار للنفس.", "رفض الحق بعد ظهوره عناداً."],
+        "hi": ["छोटी बातों पर लंबी और कड़वी बहस करना।", "सोशल मीडिया पर केवल जीतने के लिए झगड़ना।", "सच स्पष्ट होने के बाद भी अहंकारवश न मानना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ جھگڑالو پن دل میں کبر و حسد کو بھڑکاتا ہے، حق کے قبول میں رکاوٹ بنتا ہے اور اللہ کی ناراضی کا سبب ہے (بخاری 2457)۔",
+        "en": "Because quarrelsomeness fuels ego and resentment, blocks acceptance of truth, and incurs Allah's displeasure (Bukhari 2457).",
+        "ar": "لأنه يغذي الكبر والعداوة ويصد عن قبول الحق ويجلب بغض الله.",
+        "hi": "क्योंकि झगड़ालूपन अहंकार और वैर बढ़ाता है तथा सत्य को स्वीकार करने से रोकता है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "صحیح بخاری (2457)؛ محض فضول بحث مکروہ یا صغیرہ ہے، لیکن اگر جانتے بوجھتے باطل کی حمایت یا ظلم کی خاطر جھگڑا ہو تو یہ کبیرہ گناہ کے قریب ہو جاتا ہے۔",
+        "en": "Based on Bukhari (2457). Petty arguing is generally a minor sin or discouraged, while fiercely arguing to defend falsehood or usurp rights escalates into major sin.",
+        "ar": "ثابت في البخاري (2457)؛ الجدال العقيم مكروه أو صغيرة، أما الخصومة بالباطل لإبطال حق فمعصية عظيمة.",
+        "hi": "बुख़ारी (2457) से प्रमाणित; व्यर्थ बहस छोटा गुनाह है, जबकि असत्य के समर्थन में झगड़ा गंभीर गुनाह है।"
+      },
+      "quranReferences": [],
+      "hadithIds": ["bukhari_2457"],
+      "worldlyConsequences": {
+        "ur": "خاندانی اور دوستی کے تعلقات میں بگاڑ، ذہنی تناؤ اور برکت کا ختم ہونا۔",
+        "en": "Strains marriages, friendships, and workplaces while causing constant stress.",
+        "ar": "تصدع العلاقات وكثرة التوتر والضغائن.",
+        "hi": "रिश्तों में दरार, मानसिक तनाव और शांति की कमी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "جھگڑالو اور ہٹ دھرم مزاج اللہ کی ناپسندیدگی کا باعث ہے اور ناحق بحث کا حساب ہوگا۔",
+        "en": "Obstinate quarrelsomeness draws divine displeasure and accountability for every unjust word.",
+        "ar": "بغض الله للألد الخصم والمحاسبة على كل كلمة عدوان.",
+        "hi": "ज़िद्दी झगड़ालू स्वभाव अल्लाह की नाराज़गी का कारण बनता है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں تحمل اور مکالمے کی فضا ختم ہوتی ہے اور فرقہ واریت و نفرت بڑھتی ہے۔",
+        "en": "Destroys patience and constructive dialogue, fueling polarization in families and communities.",
+        "ar": "يُفسد ثقافة الحوار وينشر التفرق والخصومة.",
+        "hi": "समाज में सहिष्णुता समाप्त होती है और आपसी कटुता बढ़ती है।"
+      },
+      "preventionSteps": {
+        "ur": ["جب بحث تلخی کی طرف جائے تو حق پر ہونے کے باوجود خاموش ہو جائیں۔", "گفتگو کا مقصد سیکھنا اور اصلاح رکھیں، جیتنا نہیں۔", "اختلاف کے وقت نرمی اور شائستگی اختیار کریں۔"],
+        "en": ["Step back calmly when a conversation turns heated, even if you believe you are right.", "Aim for understanding and sincerity rather than winning.", "Maintain gentle manners during disagreements."],
+        "ar": ["ترك المراء ولو كان محقاً إذا اشتد الجدل.", "جعل القصد طلب الحق لا الغلبة.", "التزام الرفق عند الاختلاف."],
+        "hi": ["बहस कड़वी होते ही सही होने पर भी शांत हो जाएँ।", "जीतने के बजाय सीखने का उद्देश्य रखें।", "मतभेद में विनम्रता बनाए रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["جھگڑالو رویے اور انا پرستی پر استغفار کریں۔", "جن لوگوں سے تلخ کلامی ہوئی ہو ان سے معذرت کریں۔", "حق بات کو تواضع کے ساتھ قبول کرنے کی عادت بنائیں۔"],
+        "en": ["Seek forgiveness for ego-driven arguing.", "Apologize to anyone subjected to harsh or stubborn disputation.", "Practice humility by readily accepting truth from anyone."],
+        "ar": ["الاستغفار عن المراء والتعصب للنفس.", "الاعتذار لمن آذاه بالخصومة.", "التدرب على قبول الحق بتواضع."],
+        "hi": ["अहंकारी बहस के लिए अल्लाह से माफ़ी माँगें।", "जिनसे कड़वी बात हुई हो उनसे क्षमा माँगें।", "विनम्रता से सत्य स्वीकार करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر بحث میں کسی کی تضحیک یا حق تلفی ہوئی ہو تو اس سے معافی اور حق کی بحالی ضروری ہے۔",
+        "en": "If your arguing insulted someone or deprived them of a right, apologize and restore their right.",
+        "ar": "إن تضمنت الخصومة إساءة أو تضييع حق وجب الاعتذار ورد الحق.",
+        "hi": "यदि बहस में किसी का अपमान या नुक़सान हुआ हो तो माफ़ी माँगकर उसकी भरपाई करें।"
+      },
+      "scholarlyNotes": {
+        "ur": "حق کا دفاع، ظلم کے خلاف قانونی چارہ جوئی اور شائستہ علمی بحث مذموم نہیں؛ مذمت صرف کج بحثی اور ہٹ دھرمی کی ہے۔",
+        "en": "Lawfully defending rights and engaging in respectful scholarly discussion are not blamed; only obstinate, ego-driven quarrelsomeness is censured.",
+        "ar": "الدفاع المشروع عن الحق والحوار العلمي الهادئ غير مذموم؛ وإنما المذموم اللدد والخصومة بالباطل.",
+        "hi": "सत्य की रक्षा और शालीन चर्चा उचित है; केवल अहंकार और हठधर्मिता वाली बहस निंदनीय है।"
+      },
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 2457", "url": "https://sunnah.com/bukhari:2457" }
+      ],
+      "relatedSinIds": ["abusive_language_sabb", "arrogance_kibr", "excessive_joking_frivolity"],
+      "verificationStatus": { "verifiedAgainstQuran": false, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "delaying_salah_without_missing",
+      "arabicName": "تأخير الصلاة إلى آخر وقتها بلا عذر",
+      "urduName": "بغیر عذر کے نماز کو آخری وقت تک مؤخر کرنا",
+      "englishName": "Habitually Delaying Prayer to the Very End of Its Time",
+      "hindiName": "बिना कारण नमाज़ को आख़िरी समय तक टालना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "worship_carelessness",
+      "subcategoryLabel": { "ur": "عبادات میں سستی اور غفلت", "en": "Slackness in Worship", "ar": "التهاون في العبادات", "hi": "इबादत में सुस्ती" },
+      "definition": {
+        "ur": "بغیر کسی شرعی عذر کے نماز کو مستحب وقت سے ٹال کر مکروہ یا بالکل آخری لمحے تک مؤخر کرنا۔",
+        "en": "Habitually procrastinating obligatory prayer without excuse until its disliked closing moments (such as delaying Asr until the sun turns pale).",
+        "ar": "تأخير الصلاة المفروضة بلا عذر عن وقتها المختار حتى تضيق أو تدخل وقت الكراهة.",
+        "hi": "बिना किसी वैध कारण के फ़र्ज़ नमाज़ को टालते हुए उसके आख़िरी या मकरूह समय तक ले जाना।"
+      },
+      "explanation": {
+        "ur": "قرآن (4:103) میں نماز کو مقررہ اوقات پر فرض کیا گیا ہے اور سورۃ الماعون (107:4-5) میں نماز سے غفلت برتنے والوں پر وعید ہے۔ صحیح مسلم (622) میں عصر کو سورج زرد ہونے تک مؤخر کر کے جلدی سے پڑھنے کو منافق کی نماز قرار دیا گیا ہے۔",
+        "en": "The Quran (4:103) prescribes prayer at fixed times and warns those heedless of their prayers (107:4-5). Sahih Muslim (622) sharply censures waiting until the sun turns yellow to quickly peck through Asr prayer.",
+        "ar": "قال تعالى إن الصلاة كانت على المؤمنين كتاباً موقوتاً، وفي صحيح مسلم (622) وصف تأخير العصر حتى تصفر الشمس ثم نقرها بأنها صلاة المنافق.",
+        "hi": "क़ुरआन (4:103) में नमाज़ का समय निर्धारित है और सहीह मुस्लिम (622) में असर की नमाज़ को सूरज पीला होने तक टालने की कड़ी निंदा की गई है।"
+      },
+      "examples": {
+        "ur": ["عصر کی نماز کو غروب کے قریب مکروہ وقت تک ٹالتے رہنا۔", "موبائل، کھیل یا بات چیت میں لگ کر نماز کو آخری منٹوں تک مؤخر کرنا۔", "بلا عذر جماعت چھوڑ کر بالکل آخر میں جلدی جلدی نماز پڑھنا۔"],
+        "en": ["Repeatedly delaying Asr until just before sunset.", "Putting off prayer for entertainment or scrolling until only minutes remain.", "Rushing through prayer at the last minute without serenity."],
+        "ar": ["تأخير العصر حتى اصفرار الشمس بغير عذر.", "الانشغال باللهو حتى يضيق وقت الصلاة.", "أداء الصلاة على عجل في الدقائق الأخيرة."],
+        "hi": ["असर की नमाज़ को सूर्यास्त के बिल्कुल क़रीब तक टालना।", "मनोरंजन के कारण नमाज़ में देरी करना।", "आख़िरी मिनटों में जल्दबाज़ी से नमाज़ पढ़ना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ یہ نماز کی عظمت سے غفلت، خشوع کے خاتمے اور وقت نکل جانے کے خطرے کا باعث بنتی ہے۔",
+        "en": "Because it reflects heedlessness toward the pillar of Islam, destroys concentration (Khushu), and risks missing the prayer altogether.",
+        "ar": "لأنه تهاون بركن الإسلام ويُذهب الخشوع ويعرّض الصلاة للفوات.",
+        "hi": "क्योंकि यह नमाज़ के प्रति लापरवाही है, ख़ुशू समाप्त करती है और नमाज़ क़ज़ा होने का ख़तरा बढ़ाती है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "وقت کے اندر محض اول وقت سے تاخیر (مکروہ وقت سے پہلے) جائز مگر خلافِ اولیٰ ہے، جبکہ مکروہ وقت تک تاخیر (مسلم 622) کو بعض فقہاء مکروہ تحریمی/صغیرہ گناہ اور اگر وقت نکل جائے تو بالاتفاق کبیرہ گناہ قرار دیتے ہیں۔",
+        "en": "Delaying within the valid preferred window is permissible though less optimal; delaying into the disliked closing window (Muslim 622) is considered sinful/prohibitively disliked by many jurists, while letting the prayer time expire altogether without excuse is a major sin.",
+        "ar": "التأخير داخل الوقت المختار جائز، أما التأخير إلى وقت الكراهة بغير عذر فمذموم ومحرّم عند كثير من الفقهاء، وإخراجها عن وقتها كبيرة.",
+        "hi": "मकरूह समय तक टालना (मुस्लिम 622) अनेक विद्वानों के अनुसार गुनाह है, और समय निकल जाना बड़ा गुनाह है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 4, "startAyah": 103, "endAyah": 103, "contextNote": { "ur": "نماز مومنوں پر مقررہ اوقات میں فرض ہے۔", "en": "Indeed, prayer has been decreed upon the believers at specified times.", "ar": "إن الصلاة كانت على المؤمنين كتاباً موقوتاً.", "hi": "नमाज़ मोमिनों पर तय समय पर फ़र्ज़ है।" } },
+        { "surahNumber": 107, "startAyah": 4, "endAyah": 5, "contextNote": { "ur": "اپنی نمازوں سے غفلت برتنے والوں کے لیے وعید۔", "en": "Warning to those who are heedless of their prayers.", "ar": "فويل للمصلين الذين هم عن صلاتهم ساهون.", "hi": "अपनी नमाज़ों से लापरवाही करने वालों के लिए चेतावनी।" } }
+      ],
+      "hadithIds": ["muslim_622"],
+      "worldlyConsequences": {
+        "ur": "نماز میں عجلت، بے سکونی اور رفتہ رفتہ نماز قضا ہونے کی عادت۔",
+        "en": "Rushed prayers lacking peace and a slippery slope toward missing prayers completely.",
+        "ar": "ذهاب الطمأنينة والانزلاق إلى تضييع الصلوات.",
+        "hi": "नमाज़ में जल्दबाज़ी, बेचैनी और धीरे-धीरे नमाज़ छूटने की आदत।"
+      },
+      "afterlifeWarnings": {
+        "ur": "حدیث (مسلم 622) میں آخری لمحے میں جلدی سے پڑھی جانے والی نماز کی شدید مذمت کی گئی ہے۔",
+        "en": "Hadith (Muslim 622) severely warns against habitually delaying prayer to the closing moments and pecking through it heedlessly.",
+        "ar": "وُصفت هذه الصفة في الحديث بأنها تشبه صلاة المنافق.",
+        "hi": "हदीस (मुस्लिम 622) में आख़िरी समय में जल्दबाज़ी से नमाज़ पढ़ने की कठोर निंदा है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "گھر کے بچوں اور افراد میں نماز کی اہمیت کم ہو جاتی ہے۔",
+        "en": "Diminishes the prominence and reverence of prayer within the household.",
+        "ar": "يُضعف تعظيم وقت الصلاة في البيت.",
+        "hi": "घर के बच्चों और सदस्यों में नमाज़ का महत्व कम हो जाता है।"
+      },
+      "preventionSteps": {
+        "ur": ["اذان سنتے ہی وضو اور نماز کی تیاری شروع کریں۔", "کام اور ملاقاتوں کو نماز کے اوقات کے مطابق ترتیب دیں۔", "نورِ ہدایت کے اذان یاددہانی (الارم) کو فعال رکھیں۔"],
+        "en": ["Prepare for Wudu and prayer as soon as the Adhan sounds.", "Plan work and appointments around prayer times.", "Keep prayer time reminders active."],
+        "ar": ["المبادرة للوضوء والصلاة عند الأذان.", "تنظيم الأعمال حول أوقات الصلاة.", "تفعيل تنبيهات أوقات الصلاة."],
+        "hi": ["अज़ान सुनते ही वुज़ू और नमाज़ की तैयारी करें।", "अपने काम नमाज़ के समय के अनुसार तय करें।", "नमाज़ अलार्म चालू रखें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["نمازوں میں سستی پر اللہ سے معافی مانگیں۔", "اول وقت میں خشوع و اطمینان سے نماز ادا کرنے کا عہد کریں۔"],
+        "en": ["Seek forgiveness for past procrastination in prayer.", "Commit to offering prayers early with calmness and presence of heart."],
+        "ar": ["الاستغفار عن التهاون في الأوقات.", "العزم على أداء الصلاة في أول وقتها بخشوع."],
+        "hi": ["नमाज़ में सुस्ती के लिए तौबा करें और समय के आरंभ में सुकून से नमाज़ पढ़ने का संकल्प लें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "اگر نماز وقت کے اندر ادا ہو گئی ہو تو سچی توبہ اور آئندہ اصلاح کافی ہے؛ اگر وقت نکل گیا ہو تو قضا کے ساتھ توبہ لازم ہے۔",
+        "en": "If prayed before the time expired, sincere repentance and reform suffice; if the time passed, make up the missed prayer alongside repentance.",
+        "ar": "إن أُديت في الوقت كفت التوبة والإصلاح، وإن خرج وقتها وجبت التوبة والقضاء عند الجمهور.",
+        "hi": "समय के भीतर पढ़ी गई हो तो तौबा और सुधार पर्याप्त है; समय निकल जाने पर क़ज़ा भी आवश्यक है।"
+      },
+      "scholarlyNotes": {
+        "ur": "فقہاء نے بیان کیا ہے کہ ظہر شدید گرمی میں ٹھنڈا کر کے پڑھنا اور عشاء کو رات کے پہلے تہائی سے پہلے تک مؤخر کرنا مشروع رخصت ہے، جبکہ عصر کو سورج زرد ہونے تک ٹالنا منع ہے۔",
+        "en": "Jurists clarify that delaying Dhuhr briefly in extreme heat or delaying Isha slightly (when not burdensome) is Sunnah, whereas delaying Asr until the sun turns pale without excuse is explicitly disliked/prohibited.",
+        "ar": "يستثنى ما وردت به السنة كالإبراد بالظهر وتأخير العشاء ما لم يشق، بخلاف تأخير العصر حتى اصفرار الشمس.",
+        "hi": "गर्मी में ज़ुहर को थोड़ा ठंडा करके पढ़ना सुन्नत है, जबकि असर को सूरज पीला होने तक टालना मना है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 4:103", "url": "https://quran.com/4/103" },
+        { "title": "Quran 107:4-5", "url": "https://quran.com/107/4-5" },
+        { "title": "Sahih Muslim 622", "url": "https://sunnah.com/muslim:622" }
+      ],
+      "relatedSinIds": ["abandoning_salah", "rushing_salah_no_tumaninah", "missing_jumuah_without_excuse"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "extravagance_water_ablution",
+      "arabicName": "الإسراف في ماء الوضوء والغسل",
+      "urduName": "وضو اور غسل میں پانی کا اسراف کرنا",
+      "englishName": "Wasting Water During Ablution and Bathing",
+      "hindiName": "वुज़ू और ग़ुस्ल में पानी बर्बाद करना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "worship_carelessness",
+      "subcategoryLabel": { "ur": "عبادات میں سستی اور غفلت", "en": "Slackness in Worship", "ar": "التهاون في العبادات", "hi": "इबादत में सुस्ती" },
+      "definition": {
+        "ur": "وضو یا غسل کے دوران ضرورت سے زیادہ پانی بہانا یا نل کھلا چھوڑ کر پانی ضائع کرنا۔",
+        "en": "Using excessive water beyond what is needed for valid Wudu or Ghusl, or leaving taps running wastefully.",
+        "ar": "مجاوزة الحد المشروع في استعمال الماء للوضوء والغسل وترك الصنبور مفتوحاً دون حاجة.",
+        "hi": "वुज़ू या ग़ुस्ल में आवश्यकता से अधिक पानी बहाना या नल खुला छोड़कर पानी बर्बाद करना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (الاعراف 7:31) میں کھانے پینے اور نعمتوں کے استعمال میں اسراف سے منع کیا گیا ہے اور اللہ مسرفین کو پسند نہیں کرتا۔ عبادت جیسے وضو اور غسل میں بھی نل تیز کھول کر پانی ضائع کرنا شریعت کے اصولِ اعتدال کے خلاف ہے۔",
+        "en": "The Quran (7:31) prohibits extravagance and states that Allah does not love the wasteful. Even in acts of worship like Wudu and Ghusl, letting taps gush unnecessarily violates Islamic conservation principles.",
+        "ar": "نهى الله عن الإسراف عموماً (7:31)، ويشمل ذلك الإسراف في الماء أثناء الوضوء والغسل، وقد كان النبي ﷺ يتوضأ بالمد ويغتسل بالصاع.",
+        "hi": "क़ुरआन (7:31) में फ़िज़ूलख़र्ची से मना किया गया है। वुज़ू और ग़ुस्ल जैसी इबादत में भी पानी बर्बाद करना अनुचित है।"
+      },
+      "examples": {
+        "ur": ["وضو کے دوران اعضاء دھوتے ہوئے نل پوری رفتار سے کھلا رکھنا۔", "تین مرتبہ سے زیادہ اعضاء دھونے کی وسوسے والی عادت۔", "مساجد کے وضو خانوں میں غیر ضروری پانی بہانا۔"],
+        "en": ["Leaving the faucet running at full pressure throughout Wudu.", "Washing limbs more than three times due to obsessive doubts (Waswasah).", "Wasting communal water at mosque ablution stations."],
+        "ar": ["ترك الصنبور يندفق بقوة طوال الوضوء.", "الزيادة على الثلاث غسلات بسبب الوسوسة.", "إهدار المياه في مواضئ المساجد."],
+        "hi": ["वुज़ू के दौरान नल तेज़ी से खुला छोड़ना।", "वसवसे के कारण तीन से अधिक बार अंग धोना।", "मस्जिद के वुज़ूख़ाने में पानी बर्बाद करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ پانی اللہ کی عظیم نعمت اور تمام مخلوقات کی حیات کا ذریعہ ہے؛ اس کا اسراف ناشکری اور اجتماعی نقصان ہے۔",
+        "en": "Because water is a vital blessing sustaining all life; wasting it shows ingratitude and harms the wider community.",
+        "ar": "لأن الماء نعمة عظيمة وحياة للمخلوقات، والإسراف فيه ينافي الشكر ويضر بالناس.",
+        "hi": "क्योंकि पानी अल्लाह की महान नेमत है और इसकी बर्बादी नाशुक्री तथा समाज के लिए हानिकारक है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "قرآن (7:31) کی عمومیت کی رو سے فقہاء اسے مکروہ یا صغیرہ گناہ قرار دیتے ہیں؛ اگر پانی وقف (جیسے مسجد) کا ہو تو اس کا ناجائز ضیاع اور زیادہ سنگین ہو جاتا ہے۔",
+        "en": "Based on Quran (7:31), jurists classify excessive water use in Wudu as Makruh or a minor sin, becoming more serious if the water is communal/endowed (Waqf) property such as a mosque.",
+        "ar": "منصوص على كراهته أو تحريمه عموماً في القرآن (7:31)، ويشتد الإثم إذا كان الماء موقوفاً كماء المساجد.",
+        "hi": "क़ुरआन (7:31) के अनुसार विद्वान इसे मकरूह या छोटा गुनाह मानते हैं, और मस्जिद के पानी की बर्बादी अधिक गंभीर है।"
+      },
+      "quranReferences": [
+        { "surahNumber": 7, "startAyah": 31, "endAyah": 31, "contextNote": { "ur": "کھاؤ پیو اور اسراف نہ کرو، بے شک اللہ اسراف کرنے والوں کو پسند نہیں کرتا۔", "en": "Eat and drink, but be not excessive; indeed He likes not those who commit excess.", "ar": "وكلوا واشربوا ولا تسرفوا إنه لا يحب المسرفين.", "hi": "खाओ-पियो लेकिन फ़िज़ूलख़र्ची न करो, अल्लाह फ़िज़ूलख़र्चों को पसंद नहीं करता।" } }
+      ],
+      "hadithIds": [],
+      "worldlyConsequences": {
+        "ur": "پانی کی قلت میں اضافہ، وسوسوں کا بڑھنا اور اجتماعی وسائل کا نقصان۔",
+        "en": "Contributes to water scarcity, worsens obsessive doubts in purification, and wastes community resources.",
+        "ar": "تبديد الموارد المائية وتفاقم الوسوسة في الطهارة.",
+        "hi": "पानी की कमी बढ़ना, वसवसे बढ़ना और सामुदायिक संसाधनों की हानि।"
+      },
+      "afterlifeWarnings": {
+        "ur": "اللہ تعالیٰ کی نعمتوں کے ضیاع اور اسراف پر آخرت میں سوال ہوگا۔",
+        "en": "Every blessing—including water—will be accounted for before Allah.",
+        "ar": "المساءلة عن تبديد النعم ومخالفة النهي عن الإسراف.",
+        "hi": "अल्लाह की नेमतों की बर्बादी का आख़िरत में हिसाब होगा।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرتی وسائل پر بوجھ پڑتا ہے اور ماحولیاتی ذمہ داری کا شعور کمزور ہوتا ہے۔",
+        "en": "Strains shared water supplies and weakens environmental stewardship.",
+        "ar": "يُرهق الموارد المشتركة ويُضعف الوعي بحفظ النعمة.",
+        "hi": "साझा जल संसाधनों पर बोझ बढ़ता है और पर्यावरण संरक्षण की भावना घटती है।"
+      },
+      "preventionSteps": {
+        "ur": ["نل کو ہلکی دھار پر کھولیں اور صابن یا مسح کے وقت بند کر دیں۔", "ہر عضو کو سنت کے مطابق زیادہ سے زیادہ تین مرتبہ دھوئیں۔", "وسوسے کی طرف توجہ نہ دیں اور یقین پر عمل کریں۔"],
+        "en": ["Turn the tap to a gentle stream and shut it off while rubbing or wiping.", "Limit washing each limb to the Sunnah maximum of three times.", "Ignore obsessive doubts once you have washed properly."],
+        "ar": ["فتح الصنبور بقدر الحاجة وإغلاقه أثناء الدلك والمسح.", "الالتزام بغسل الأعضاء ثلاثاً دون زيادة.", "الإعراض عن الوسوسة."],
+        "hi": ["नल को धीमी धार पर चलाएँ और बीच में बंद कर दें।", "प्रत्येक अंग को सुन्नत के अनुसार अधिकतम तीन बार धोएँ।", "वसवसे पर ध्यान न दें।"]
+      },
+      "repentanceSteps": {
+        "ur": ["پانی ضائع کرنے کی عادت پر استغفار کریں۔", "آج ہی سے کم پانی میں مکمل اور مسنون وضو کی مشق کریں۔"],
+        "en": ["Seek forgiveness for past wastefulness.", "Practice performing complete Sunnah Wudu with minimal water starting today."],
+        "ar": ["الاستغفار عن الإسراف السابق.", "التدرّب على الوضوء بماء قليل وفق السنة."],
+        "hi": ["पानी की बर्बादी पर इस्तिग़फ़ार करें और कम पानी में पूरा वुज़ू करने का अभ्यास करें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "ذاتی پانی ہو تو توبہ و اصلاح کافی ہے؛ اگر مسجد یا کسی ادارے کا پانی ضائع کیا ہو تو حسبِ استطاعت مسجد کے اخراجات میں تعاون بہتر ہے۔",
+        "en": "Repentance and conserving water suffice; if you wasted water at a mosque, contributing to its upkeep is a praiseworthy gesture.",
+        "ar": "تكفي التوبة والحرص، ويُستحب المساهمة في نفقة المسجد إن كان الإسراف فيه.",
+        "hi": "तौबा और सुधार पर्याप्त है; मस्जिद का पानी बर्बाद हुआ हो तो उसके रखरखाव में सहयोग करना अच्छा है।"
+      },
+      "scholarlyNotes": {
+        "ur": "اس باب میں حضرت سعدؓ والی مشہور حدیث (ابن ماجہ) کی سند پر محدثین کا کلام ہے، اس لیے یہاں براہِ راست قرآن (7:31) کے قطعی اصول پر اعتماد کیا گیا ہے۔",
+        "en": "Because the well-known narration of Sa'd about a flowing river (in Ibn Majah) has a debated chain among Hadith critics, this entry relies strictly on the decisive Quranic principle (7:31).",
+        "ar": "لوجود كلام في سند حديث سعد في النهر الجاري، اعتُمد هنا على النص القرآني القطعي في النهي عن الإسراف (7:31).",
+        "hi": "नहर के किनारे वुज़ू वाली रिवायत की सनद पर मुहद्दिसीन की बहस के कारण यहाँ सीधे क़ुरआन (7:31) के प्रमाण पर भरोसा किया गया है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 7:31", "url": "https://quran.com/7/31" }
+      ],
+      "relatedSinIds": ["wastefulness_israf_tabdhir", "neglecting_purity_urine", "ignoring_cleanliness_etiquette"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": false, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "ignoring_cleanliness_etiquette",
+      "arabicName": "التهاون في النظافة وآداب المسجد",
+      "urduName": "صفائی اور مسجد کے آداب میں غفلت (بدبو کے ساتھ مسجد آنا)",
+      "englishName": "Neglecting Cleanliness & Coming to the Mosque with Offensive Odor",
+      "hindiName": "स्वच्छता और मस्जिद के शिष्टाचार में लापरवाही",
+      "categoryId": "minor_sins",
+      "subcategoryId": "daily_etiquette",
+      "subcategoryLabel": { "ur": "روزمرہ اسلامی آداب", "en": "Daily Islamic Etiquette", "ar": "الآداب اليومية", "hi": "दैनिक इस्लामी शिष्टाचार" },
+      "definition": {
+        "ur": "جسمانی صفائی سے غفلت برتنا اور کچا لہسن، پیاز یا ناگوار بدبو کے ساتھ مسجد یا لوگوں کے مجمع میں آ کر انہیں تکلیف دینا۔",
+        "en": "Neglecting personal hygiene and entering the mosque or gatherings with strong offensive odors (such as raw garlic or onion) that disturb worshippers.",
+        "ar": "إهمال النظافة وحضور المسجد أو مجامع الناس بروائح كريهة تؤذي المصلين والملائكة.",
+        "hi": "शारीरिक सफ़ाई की अनदेखी करना और कच्चा लहसुन, प्याज़ या दुर्गंध के साथ मस्जिद में जाकर लोगों को परेशान करना।"
+      },
+      "explanation": {
+        "ur": "قرآن (2:222) میں پاکیزگی اختیار کرنے والوں سے اللہ کی محبت کا بیان ہے اور صحیح مسلم (223) میں طہارت کو آدھا ایمان قرار دیا گیا ہے۔ صحیح بخاری (855) میں کچا لہسن یا پیاز کھا کر مسجد کے قریب آنے سے منع فرمایا گیا تاکہ نمازیوں اور فرشتوں کو اذیت نہ ہو۔",
+        "en": "The Quran (2:222) states that Allah loves those who purify themselves, and Sahih Muslim (223) calls purity half of faith. Sahih al-Bukhari (855) explicitly instructs anyone who eats raw garlic or onion to stay away from the mosque so worshippers are not harmed by the odor.",
+        "ar": "يحب الله المتطهرين (2:222)، والطهور شطر الإيمان (مسلم 223)، ونهى النبي ﷺ في البخاري (855) من أكل ثوماً أو بصلاً أن يقرب المسجد لئلا يؤذي الناس.",
+        "hi": "क़ुरआन (2:222) और सहीह मुस्लिम (223) में पाकीज़गी का उच्च स्थान है, और बुख़ारी (855) में कच्चा लहसुन-प्याज़ खाकर मस्जिद आने से रोका गया है।"
+      },
+      "examples": {
+        "ur": ["کچا پیاز، لہسن یا تمباکو کی بدبو کے ساتھ صف میں کھڑے ہونا۔", "پسینے اور میلے کپڑوں کی ناگوار بو دور کیے بغیر اجتماع میں جانا۔", "منہ اور دانتوں کی صفائی (مسواک/برش) میں مسلسل غفلت کرنا۔"],
+        "en": ["Standing in prayer rows with strong raw onion, garlic, or smoke odor.", "Attending congregation in soiled, foul-smelling clothes when clean clothes are available.", "Habitually neglecting oral hygiene before meeting people or praying."],
+        "ar": ["الوقوف في الصف برائحة الثوم أو البصل أو الدخان.", "حضور الجماعة بثياب متسخة ذات رائحة مع القدرة على تنظيفها.", "إهمال نظافة الفم والسواك."],
+        "hi": ["कच्चे प्याज़, लहसुन या धुएँ की दुर्गंध के साथ नमाज़ की सफ़ में खड़ा होना।", "गंदे व बदबूदार कपड़ों में मस्जिद जाना।", "दाँतों और मुँह की सफ़ाई में लापरवाही करना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ اس سے نمازیوں کا خشوع متاثر ہوتا ہے، لوگوں کو اذیت پہنچتی ہے اور مسجد کے تقدس و صفائی کے خلاف ہے۔",
+        "en": "Because it disrupts the focus of fellow worshippers, causes avoidable discomfort, and undermines the sanctity of the mosque.",
+        "ar": "لما فيه من أذى للمصلين والملائكة وإخلال بآداب بيوت الله.",
+        "hi": "क्योंकि इससे नमाज़ियों का ध्यान भंग होता है और मस्जिद की पवित्रता प्रभावित होती है।"
+      },
+      "classification": "disputed",
+      "classificationEvidence": {
+        "ur": "بخاری (855) اور مسلم (223) کی روشنی میں جمہور علماء اسے مکروہِ شدید کہتے ہیں جبکہ بعض علماء نمازیوں کی اذیت کی بنا پر اسے صغیرہ گناہ قرار دیتے ہیں۔",
+        "en": "Grounded in Bukhari (855) and Muslim (223). Most jurists consider entering the mosque with offensive odor strongly disliked (Makruh), while some classify it as a minor sin due to harming worshippers.",
+        "ar": "بناءً على البخاري (855)؛ يراه الجمهور مكروهاً شديد الكراهة ويرى بعض العلماء تحريمه لأذى المصلين.",
+        "hi": "बुख़ारी (855) के आधार पर अधिकांश विद्वान इसे कड़ा मकरूह और कुछ इसे छोटा गुनाह मानते हैं।"
+      },
+      "quranReferences": [
+        { "surahNumber": 2, "startAyah": 222, "endAyah": 222, "contextNote": { "ur": "بے شک اللہ توبہ کرنے والوں اور پاکیزگی اختیار کرنے والوں سے محبت کرتا ہے۔", "en": "Indeed, Allah loves those who constantly repent and those who purify themselves.", "ar": "إن الله يحب التوابين ويحب المتطهرين.", "hi": "निश्चय ही अल्लाह तौबा करने वालों और पवित्र रहने वालों से प्रेम करता है।" } }
+      ],
+      "hadithIds": ["muslim_223", "bukhari_855"],
+      "worldlyConsequences": {
+        "ur": "لوگوں کی ناگواری، صف میں ساتھ کھڑے ہونے والوں کو تکلیف اور ذاتی وقار میں کمی۔",
+        "en": "Discomfort to fellow worshippers and social avoidance.",
+        "ar": "نفور الناس وتأذي المصلين في الصفوف.",
+        "hi": "लोगों को असुविधा और नमाज़ियों को परेशानी।"
+      },
+      "afterlifeWarnings": {
+        "ur": "نمازیوں اور فرشتوں کو اذیت دینا ناپسندیدہ عمل ہے جس سے ثواب میں کمی اور ملامت کا اندیشہ ہے۔",
+        "en": "Causing avoidable distress to worshippers and angels diminishes spiritual reward and incurs blame.",
+        "ar": "إيذاء المصلين والملائكة أمر مذموم يخشى منه نقص الأجر والإثم.",
+        "hi": "नमाज़ियों को कष्ट देना निंदनीय है और इससे सवाब घटता है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "مساجد اور گھروں کا ماحول ناخوشگوار ہوتا ہے اور اسلامی تہذیب کا حسن متاثر ہوتا ہے۔",
+        "en": "Detracts from the serene atmosphere of mosques and homes.",
+        "ar": "يؤثر على طهارة المساجد وجمال الآداب الإسلامية.",
+        "hi": "मस्जिदों और घरों का शांत वातावरण प्रभावित होता है।"
+      },
+      "preventionSteps": {
+        "ur": ["مسجد جانے سے پہلے مسواک یا برش اور صاف کپڑوں کا اہتمام کریں۔", "کچا پیاز یا لہسن کھایا ہو تو منہ کی بو مکمل زائل کیے بغیر مسجد نہ جائیں۔", "جمعہ کے دن غسل اور خوشبو کی سنت زندہ کریں۔"],
+        "en": ["Brush teeth or use Miswak and wear clean clothes before heading to the mosque.", "Remove strong food odors thoroughly before entering congregation.", "Maintain Friday bathing and pleasant fragrance as Sunnah."],
+        "ar": ["السواك ولبس الثياب النظيفة قبل المسجد.", "إزالة الروائح الكريهة تماماً قبل الجماعة.", "المحافظة على غسل الجمعة والطيب."],
+        "hi": ["मस्जिद जाने से पहले दाँत साफ़ करें और स्वच्छ कपड़े पहनें।", "कच्चा प्याज़-लहसुन खाने के बाद गंध दूर करके ही जाएँ।", "जुमे के दिन ग़ुस्ल और ख़ुशबू की सुन्नत अपनाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["گزشتہ غفلت پر استغفار کریں اور صفائی کو عبادت کا حصہ بنائیں۔", "آئندہ مسجد اور مجالس میں پاکیزگی کا مکمل لحاظ رکھیں۔"],
+        "en": ["Seek forgiveness for past carelessness and treat cleanliness as part of faith.", "Commit to respectful hygiene before every gathering."],
+        "ar": ["الاستغفار والالتزام بالطهارة والنظافة.", "تعظيم المساجد ومراعاة شعور المصلين."],
+        "hi": ["पिछली लापरवाही पर इस्तिग़फ़ार करें और स्वच्छता को ईमान का हिस्सा बनाएँ।"]
+      },
+      "restitutionGuidance": {
+        "ur": "آئندہ اصلاح اور صفائی کا التزام کافی ہے؛ اگر کسی خاص شخص کو تکلیف دی ہو تو معذرت کر لیں۔",
+        "en": "Reforming the habit suffices; apologize if you noticeably troubled someone.",
+        "ar": "يكفي الإصلاح، والاعتذار إن وقع أذى ظاهر لأحد.",
+        "hi": "आदत सुधारना पर्याप्त है; यदि किसी को प्रत्यक्ष कष्ट हुआ हो तो क्षमा माँग लें।"
+      },
+      "scholarlyNotes": {
+        "ur": "پکایا ہوا پیاز یا لہسن جس کی ناگوار بو ختم ہو چکی ہو، اس پر یہ ممانعت لاگو نہیں ہوتی؛ اصل علت بدبو اور اذیت ہے۔",
+        "en": "Cooked onion or garlic whose sharp odor is gone is not included; the ruling applies to any strong offensive odor (including cigarette smoke) that troubles others.",
+        "ar": "المطبوخ الذي ذهبت رائحته لا يدخل في النهي، ويلحق بالنهي كل رائحة مؤذية كرائحة الدخان.",
+        "hi": "पका हुआ प्याज़-लहसुन जिसकी गंध समाप्त हो चुकी हो, उस पर यह रोक नहीं; मूल कारण दुर्गंध और कष्ट है।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 2:222", "url": "https://quran.com/2/222" },
+        { "title": "Sahih Muslim 223", "url": "https://sunnah.com/muslim:223" },
+        { "title": "Sahih al-Bukhari 855", "url": "https://sunnah.com/bukhari:855" }
+      ],
+      "relatedSinIds": ["neglecting_purity_urine", "harming_people_pathways", "extravagance_water_ablution"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": true }
+    },
+    {
+      "id": "breaking_minor_etiquette_guests",
+      "arabicName": "إقامة المرء من مجلسه ليجلس فيه",
+      "urduName": "مجلس میں کسی کو اس کی جگہ سے اٹھا کر خود بیٹھنا",
+      "englishName": "Making Someone Vacate Their Seat to Sit in It",
+      "hindiName": "महफ़िल में किसी को उसकी जगह से उठाकर ख़ुद बैठना",
+      "categoryId": "minor_sins",
+      "subcategoryId": "social_etiquette_minor",
+      "subcategoryLabel": { "ur": "مجلس اور معاشرتی آداب کی خلاف ورزی", "en": "Breaches of Social & Gathering Etiquette", "ar": "مخالفات آداب المجالس", "hi": "सामाजिक शिष्टाचार का उल्लंघन" },
+      "definition": {
+        "ur": "مسجد یا کسی مجلس میں پہلے سے بیٹھے ہوئے شخص کو اس کی نشست سے اٹھا کر خود اس جگہ بیٹھ جانا۔",
+        "en": "Forcing or asking someone already seated in a mosque or gathering to get up so you can take their place.",
+        "ar": "إقامة الجالس في مجلس أو مسجد من مكانه ليجلس هو فيه بغير رضاه.",
+        "hi": "मस्जिद या किसी सभा में पहले से बैठे व्यक्ति को उसकी जगह से उठाकर ख़ुद बैठ जाना।"
+      },
+      "explanation": {
+        "ur": "قرآنِ مجید (المجادلہ 58:11) میں مجالس میں کشادگی پیدا کرنے کا حکم ہے اور صحیح بخاری (6270) میں رسول اللہ ﷺ نے واضح فرمایا کہ تم میں سے کوئی کسی کو اس کی جگہ سے اٹھا کر خود نہ بیٹھے، بلکہ جگہ کشادہ کرو اور دوسروں کو گنجائش دو۔",
+        "en": "The Quran (58:11) commands believers to make room in assemblies, and Sahih al-Bukhari (6270) explicitly forbids making another person rise from their seat in order to sit there, instructing instead to widen the circle and make room.",
+        "ar": "أمر الله بالتفسح في المجالس (58:11)، ونهى النبي ﷺ في البخاري (6270) أن يُقيم الرجل أخاه من مجلسه ثم يجلس فيه، بل يُتفسّح للناس.",
+        "hi": "क़ुरआन (58:11) और सहीह बुख़ारी (6270) में किसी को उसकी जगह से उठाकर बैठने से स्पष्ट मना किया गया है और जगह کشادہ करने का आदेश है।"
+      },
+      "examples": {
+        "ur": ["مسجد میں کسی بچے یا عام شخص کو اٹھا کر اگلی صف میں خود بیٹھ جانا۔", "تقریب یا کلاس میں کسی کی پہلے سے لی گئی نشست زبردستی لینا۔", "آنے والوں کے لیے جگہ کشادہ کرنے کے بجائے تنگی پیدا کرنا۔"],
+        "en": ["Making a child or ordinary person move from the front row in a mosque to take their spot.", "Taking someone's already-occupied seat at a gathering or event without consent.", "Refusing to shift slightly to make space for newcomers."],
+        "ar": ["إقامة صبي أو شخص من الصف الأول في المسجد.", "أخذ مقعد غيره في مجلس بغير إذنه.", "الامتناع عن التفسح للقادمين."],
+        "hi": ["मस्जिद की अगली सफ़ से किसी बच्चे या व्यक्ति को उठाकर ख़ुद बैठना।", "किसी सभा में पहले से बैठे व्यक्ति की जगह लेना।", "नए आने वालों के लिए जगह न बनाना।"]
+      },
+      "whyProhibited": {
+        "ur": "کیونکہ پہلے پہنچنے والا اس جگہ کا زیادہ حقدار ہے؛ اسے اٹھانا اس کی توہین، تکبر اور حق تلفی ہے۔",
+        "en": "Because the one who arrived first has prior right to that spot; displacing them is disrespectful, arrogant, and unfair.",
+        "ar": "لأن السابق أحق بالمكان، وفي إقامته كبر وإهانة واعتداء على حقه.",
+        "hi": "क्योंकि पहले पहुँचने वाले का उस स्थान पर अधिकार है; उसे उठाना अपमान और घमंड है।"
+      },
+      "classification": "minor",
+      "classificationEvidence": {
+        "ur": "قرآن (58:11) اور صحیح بخاری (6270) کے صریح حکم کی روشنی میں یہ ناجائز اور صغیرہ گناہ ہے۔",
+        "en": "Clearly prohibited by Sahih al-Bukhari (6270) in harmony with Quran (58:11), classified as a minor sin.",
+        "ar": "ثابت النهي عنه في البخاري (6270) وهو معصية صغرى.",
+        "hi": "सहीह बुख़ारी (6270) और क़ुरआन (58:11) से प्रमाणित छोटा गुनाह।"
+      },
+      "quranReferences": [
+        { "surahNumber": 58, "startAyah": 11, "endAyah": 11, "contextNote": { "ur": "مجالس میں جگہ کشادہ کرو، اللہ تمہارے لیے کشادگی فرمائے گا۔", "en": "When you are told to make space in assemblies, make space; Allah will make space for you.", "ar": "إذا قيل لكم تفسحوا في المجالس فافسحوا يفسح الله لكم.", "hi": "जब तुमसे सभाओं में जगह बनाने को कहा जाए तो जगह बनाओ, अल्लाह तुम्हारे लिए कुशादगी करेगा।" } }
+      ],
+      "hadithIds": ["bukhari_6270"],
+      "worldlyConsequences": {
+        "ur": "مجلس میں تلخی، دوسرے کے دل میں شرمندگی اور رنجش۔",
+        "en": "Causes embarrassment, resentment, and friction in gatherings.",
+        "ar": "يورث الضغينة وإحراج الجالس وإفساد جو المجلس.",
+        "hi": "सभा में कड़वाहट और दूसरे व्यक्ति को शर्मिंदगी व दुख।"
+      },
+      "afterlifeWarnings": {
+        "ur": "دوسروں کے حق پر قبضہ اور تکبر آمیز رویہ آخرت میں قابلِ مؤاخذہ ہے۔",
+        "en": "Infringing upon another's right and acting with entitlement carries accountability before Allah.",
+        "ar": "الاعتداء على حق المسلم والكبر مما يُحاسب عليه العبد.",
+        "hi": "दूसरों के हक़ पर क़ब्ज़ा और अहंकार आख़िरत में जवाबदेही का कारण है।"
+      },
+      "impactOnIndividualFamilySociety": {
+        "ur": "معاشرے میں مساوات اور تواضع کا حسن کمزور ہوتا ہے اور طبقاتی غرور فروغ پاتا ہے۔",
+        "en": "Undermines Islamic egalitarianism and humility, promoting status-based arrogance.",
+        "ar": "يُضعف روح المساواة والتواضع في المجتمع.",
+        "hi": "समाज में समानता और विनम्रता घटती है तथा वर्ग-अहंकार बढ़ता है।"
+      },
+      "preventionSteps": {
+        "ur": ["جہاں خالی جگہ ملے وہیں عاجزی کے ساتھ بیٹھ جائیں۔", "اگر کوئی احتراماً خود اٹھے تو اسے بیٹھے رہنے کی ترغیب دیں۔", "آنے والوں کے لیے خود جگہ کشادہ کریں۔"],
+        "en": ["Sit humbly wherever space is available.", "If someone stands up solely out of deference, kindly encourage them to keep their seat.", "Proactively make room for newcomers."],
+        "ar": ["الجلوس حيث ينتهي المجلس بتواضع.", "عدم إقامة أحد وإكرام السابقين.", "التفسح للقادمين."],
+        "hi": ["जहाँ खाली जगह मिले वहीं विनम्रता से बैठ जाएँ।", "यदि कोई सम्मान में उठे तो उसे बैठे रहने को कहें।", "नए लोगों के लिए जगह बनाएँ।"]
+      },
+      "repentanceSteps": {
+        "ur": ["اپنے رویے پر استغفار کریں اور متاثرہ شخص سے معذرت کریں۔", "آئندہ مساجد اور مجالس میں تواضع اختیار کریں۔"],
+        "en": ["Seek Allah's forgiveness and apologize to anyone you displaced.", "Practice humility in mosques and public gatherings."],
+        "ar": ["الاستغفار والاعتذار لمن أُقيم من مكانه.", "التواضع في المجالس والمساجد."],
+        "hi": ["अल्लाह से माफ़ी माँगें और जिस व्यक्ति को उठाया हो उससे क्षमा माँगें।"]
+      },
+      "restitutionGuidance": {
+        "ur": "جس شخص کو اس کی جگہ سے اٹھایا ہو اس کی نشست واپس کرنا یا اس سے معذرت کرنا لازم ہے۔",
+        "en": "Offer the seat back or apologize sincerely to the person displaced.",
+        "ar": "رد المكان له أو الاعتذار منه وطلب مسامحته.",
+        "hi": "उस व्यक्ति को उसकी जगह लौटाएँ या सच्चे दिल से माफ़ी माँगें।"
+      },
+      "scholarlyNotes": {
+        "ur": "البتہ اگر کوئی جگہ باقاعدہ مخصوص ہو (جیسے مقرر یا خطیب کی نشست، یا ریزرو ٹکٹ) یا میزبان کسی مہمان کو اپنی جگہ پر بٹھائے تو وہ اس ممانعت سے مستثنیٰ ہے۔",
+        "en": "Exceptions include formally assigned seats (such as a speaker's podium or reserved tickets) or a host voluntarily offering their own seat to a guest.",
+        "ar": "يُستثنى من ذلك المقاعد المخصصة رسمياً كمنبر الخطيب أو تذكرة محجوزة أو إيثار المضيف لضيفه عن طيب نفس.",
+        "hi": "आरक्षित सीट, वक्ता के स्थान या मेज़बान द्वारा स्वेच्छा से अपनी जगह देने पर यह मनाही लागू नहीं होती।"
+      },
+      "sourceLinks": [
+        { "title": "Quran 58:11", "url": "https://quran.com/58/11" },
+        { "title": "Sahih al-Bukhari 6270", "url": "https://sunnah.com/bukhari:6270" }
+      ],
+      "relatedSinIds": ["arrogance_kibr", "secret_whispering_najwa", "failing_honor_guests_elders"],
+      "verificationStatus": { "verifiedAgainstQuran": true, "verifiedAgainstHadith": true, "scholarlyClassificationChecked": true, "translationChecked": true, "readyForPublication": true, "classificationDisputed": false }
+    }
+  ]
+}

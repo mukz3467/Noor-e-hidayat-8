@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "tawbah_conditions",
+      "order": 1,
+      "title": {
+        "ur": "توبہ نصوح کی شرعی شرائط",
+        "en": "Conditions of Sincere Repentance (Tawbah Nasuh)",
+        "ar": "شروط التوبة النصوح",
+        "hi": "सच्ची तौबा (तौबा नूसूह) की शर्तें"
+      },
+      "summary": {
+        "ur": "سچی توبہ کے لیے گناہ کو فوراً چھوڑنا، دل سے ندامت، آئندہ نہ کرنے کا پختہ عزم اور بندوں کے حقوق لوٹانا ضروری ہے۔",
+        "en": "Valid repentance requires immediately ceasing the sin, heartfelt remorse, firm resolve never to return, and restoring human rights if involved.",
+        "ar": "تصح التوبة بالإقلاع الفوري عن الذنب، والندم الصادق، والعزم الجازم على عدم العودة، ورد المظالم لأهلها.",
+        "hi": "सच्ची तौबा के लिए गुनाह तुरंत छोड़ना, दिल से पछतावा, दोबारा न करने का पक्का इरादा और लोगों के हक़ लौटाना ज़रूरी है।"
+      },
+      "detailedGuidance": {
+        "ur": "علمائے اسلام (مثلاً امام نوویؒ، ریاض الصالحین) کے اتفاق کے مطابق اگر گناہ صرف اللہ کے حق سے متعلق ہو تو سچی توبہ کی تین شرائط ہیں: (1) گناہ کو فوری طور پر ترک کرنا، (2) گزشتہ گناہ پر دل سے شرمندہ ہونا، اور (3) آئندہ اس گناہ کی طرف نہ لوٹنے کا پختہ ارادہ کرنا۔ اگر گناہ کسی انسان کے مال، عزت یا جان سے متعلق ہو تو چوتھی لازمی شرط یہ ہے کہ اس کا حق واپس کیا جائے یا اس سے معافی لی جائے۔ اس کے ساتھ خالص نیت اور اللہ سے مغفرت کی دعا کرنا ضروری ہے۔",
+        "en": "By consensus of recognized scholars (e.g., Imam al-Nawawi in Riyad al-Salihin), if a sin involves only Allah's right, sincere repentance has three conditions: (1) immediate cessation of the sin, (2) genuine remorse over committing it, and (3) firm determination never to return to it. If it infringes upon another human's property, honor, or body, a fourth condition applies: restoring their right or seeking their pardon. All must be offered sincerely for Allah before death arrives.",
+        "ar": "اتفق أهل العلم على أن للتوبة شروطاً ثلاثة فيما بين العبد وربه: الإقلاع عن المعصية فوراً، والندم على فعلها، والعزم على أن لا يعود إليها أبداً؛ فإن تعلقت بحق آدمي زيد شرط رابع وهو التحلل من صاحب الحق أو رد المظلمة إليه.",
+        "hi": "विद्वानों की सर्वसम्मति के अनुसार, यदि गुनाह केवल अल्लाह के हक़ से जुड़ा हो तो तीन शर्तें हैं: तुरंत गुनाह छोड़ना, सच्चा पछतावा, और दोबारा न करने का पक्का संकल्प। यदि किसी इंसान का हक़ मारा गया हो तो चौथी शर्त उसका हक़ लौटाना या माफ़ी माँगना है।"
+      },
+      "actionSteps": {
+        "ur": [
+          "فوری طور پر گناہ اور اس کے اسباب ترک کر دیں۔",
+          "تازہ وضو کر کے دو رکعت صلوٰۃ التوبہ ادا کریں اور اللہ کے حضور ندامت کا اظہار کریں۔",
+          "دل میں پختہ عزم کریں کہ آئندہ یہ گناہ نہیں کریں گے۔",
+          "اگر کسی انسان کا حق متعلق ہو تو ادائیگی یا معافی کا عملی منصوبہ بنائیں۔"
+        ],
+        "en": [
+          "Stop the sinful act and cut off its immediate triggers at once.",
+          "Perform fresh ablution, pray two units (Salat al-Tawbah), and express sincere remorse to Allah.",
+          "Make a firm, honest resolve never to return to that sin.",
+          "If any person's right was violated, take immediate steps to restore it or seek pardon."
+        ],
+        "ar": [
+          "الإقلاع الفوري عن الذنب وقطع أسبابه.",
+          "الوضوء وصلاة ركعتين والتوجه إلى الله بالندم والاستغفار.",
+          "العزم الصادق على عدم العودة إلى المعصية.",
+          "رد الحقوق إلى أصحابها إن تعلق الذنب بحقوق العباد."
+        ],
+        "hi": [
+          "गुनाह और उसके कारणों को तुरंत छोड़ दें।",
+          "वुज़ू करके दो रकात सलातुल-तौबा पढ़ें और दिल से माफ़ी माँगें।",
+          "दोबारा न करने का पक्का इरादा करें।",
+          "यदि किसी व्यक्ति का हक़ जुड़ा हो तो उसे लौटाने या माफ़ी माँगने की पहल करें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 66,
+          "startAyah": 8,
+          "endAyah": 8,
+          "contextNote": {
+            "ur": "قرآنِ مجید اہلِ ایمان کو سچی اور خالص توبہ (توبہ نصوح) کا واضح حکم دیتا ہے۔",
+            "en": "The Quran explicitly commands believers to turn to Allah with sincere repentance (Tawbah Nasuh).",
+            "ar": "أمر صريح للمؤمنين بالتوبة النصوح الخالصة.",
+            "hi": "क़ुरआन ईमान वालों को सच्ची तौबा (तौबा नूसूह) का स्पष्ट आदेश देता है।"
+          }
+        },
+        {
+          "surahNumber": 24,
+          "startAyah": 31,
+          "endAyah": 31,
+          "contextNote": {
+            "ur": "توبہ تمام مومنین کی کامیابی اور فلاح کا راستہ ہے۔",
+            "en": "Collective and personal repentance is the pathway to true success (Falah).",
+            "ar": "التوبة طريق الفلاح لجميع المؤمنين.",
+            "hi": "तौबा सभी ईमान वालों की कामयाबी का रास्ता है।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_2747a", "bukhari_6307"],
+      "sourceLinks": [
+        { "title": "Quran 66:8 (quran.com)", "url": "https://quran.com/66/8" },
+        { "title": "Sahih Muslim 2747a (sunnah.com)", "url": "https://sunnah.com/muslim:2747a" }
+      ]
+    },
+    {
+      "id": "allahs_vast_mercy",
+      "order": 2,
+      "title": {
+        "ur": "اللہ کی وسیع رحمت اور مایوسی کی ممانعت",
+        "en": "Vastness of Allah's Mercy & Prohibition of Despair",
+        "ar": "سعة رحمة الله وتحريم القنوط",
+        "hi": "अल्लाह की अपार रहमत और निराशा की मनाही"
+      },
+      "summary": {
+        "ur": "کوئی گناہ کتنا ہی بڑا کیوں نہ ہو، سچی توبہ سے اللہ تعالیٰ تمام گناہ معاف فرما دیتا ہے؛ مایوسی شیطان کا ہتھیار ہے۔",
+        "en": "No sin is too large for Allah to forgive when followed by sincere repentance; despair is a trap of Satan.",
+        "ar": "مهما عظم الذنب فإن الله يغفر الذنوب جميعاً لمن تاب توبة صادقة، والقنوط من رحمة الله من الكبائر.",
+        "hi": "गुनाह कितना भी बड़ा क्यों न हो, सच्ची तौबा से अल्लाह सब माफ़ करता है; निराश होना मना है।"
+      },
+      "detailedGuidance": {
+        "ur": "سورۃ الزمر آیت 53 قرآن کی سب سے زیادہ امید افزا آیت ہے جس میں اللہ تعالیٰ اپنے ان بندوں کو جو اپنے اوپر زیادتی کر بیٹھے ہوں محبت سے پکار کر فرماتا ہے کہ اللہ کی رحمت سے مایوس نہ ہو، بے شک اللہ سچی توبہ کرنے والے کے تمام گناہ معاف فرما دیتا ہے۔ اسی طرح حدیثِ قدسی میں ہے کہ اللہ بندے کی توبہ پر بے حد خوش ہوتا ہے۔ مایوسی انسان کو توبہ سے روکتی ہے اور مزید گناہوں میں دھکیلتی ہے، اس لیے گناہگار کو فوراً امید و ندامت کے ساتھ اللہ کی طرف پلٹنا چاہیے۔",
+        "en": "Surah Az-Zumar (39:53) is among the most hope-giving verses in the entire Quran: Allah lovingly addresses those who have transgressed against themselves, commanding them never to despair of His mercy because He forgives all sins upon sincere repentance. Despair only serves to paralyze the believer and drive them further into sin. Always combine awareness of sin's gravity with absolute certainty in Allah's mercy.",
+        "ar": "آية سورة الزمر (39:53) أرجى آية في كتاب الله، تنادي المسرفين على أنفسهم بألطف نداء ألا يقنطوا من رحمة الله، فإنه يغفر الذنوب جميعاً للتائبين.",
+        "hi": "सूरह अज़-ज़ुमर (39:53) क़ुरआन की सबसे अधिक आशा देने वाली आयत है, जिसमें अल्लाह अपने बंदों से कहता है कि मेरी रहमत से निराश न हो; सच्ची तौबा पर अल्लाह सभी गुनाह माफ़ फ़रमाता है।"
+      },
+      "actionSteps": {
+        "ur": [
+          "سورۃ الزمر آیت 53 ترجمے کے ساتھ پڑھیں اور مایوسی کے وسوسے جھٹک دیں۔",
+          "اللہ سے حسنِ ظن رکھیں کہ وہ آپ کی سچی توبہ ضرور قبول فرمائے گا۔",
+          "تنہائی میں اپنے گناہوں کا اعتراف صرف اللہ کے سامنے کریں اور بخشش مانگیں۔"
+        ],
+        "en": [
+          "Recite Surah Az-Zumar (39:53) with reflection whenever despair whispers to you.",
+          "Maintain good expectations (Husn al-Zann) of Allah's forgiveness as taught in Hadith Qudsi.",
+          "Confess your shortcomings directly to Allah in private and ask earnestly for His pardon."
+        ],
+        "ar": [
+          "تأمل آية سورة الزمر 53 ودفع وساوس اليأس.",
+          "إحسان الظن بالله أنه غفور رحيم يقبل التوبة.",
+          "مناجاة الله في الخلوة وسؤاله المغفرة والرحمة."
+        ],
+        "hi": [
+          "सूरह अज़-ज़ुमर 39:53 अर्थ सहित पढ़ें और निराशा के विचारों को दूर करें।",
+          "अल्लाह की रहमत पर अच्छा गुमान रखें।",
+          "एकांत में केवल अल्लाह के सामने तौबा और इस्तिग़फ़ार करें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 39,
+          "startAyah": 53,
+          "endAyah": 53,
+          "contextNote": {
+            "ur": "اللہ کی رحمت سے مایوس نہ ہونے اور تمام گناہوں کی مغفرت کی بشارت۔",
+            "en": "Direct divine promise not to despair of Allah's mercy, for He forgives all sins of the repentant.",
+            "ar": "بشارة قرآنية عظيمة بسعة المغفرة لمن تاب.",
+            "hi": "अल्लाह की रहमत से निराश न होने और सभी गुनाहों की माफ़ी का वादा।"
+          }
+        },
+        {
+          "surahNumber": 12,
+          "startAyah": 87,
+          "endAyah": 87,
+          "contextNote": {
+            "ur": "اللہ کی رحمت سے صرف کافر قوم ہی مایوس ہوتی ہے۔",
+            "en": "Only those who reject faith despair of Allah's relieving mercy.",
+            "ar": "لا ييأس من روح الله إلا القوم الكافرون.",
+            "hi": "अल्लाह की रहमत से निराश होना ईमान के विरुद्ध है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_7405", "muslim_2759"],
+      "sourceLinks": [
+        { "title": "Quran 39:53 (quran.com)", "url": "https://quran.com/39/53" },
+        { "title": "Sahih Muslim 2759 (sunnah.com)", "url": "https://sunnah.com/muslim:2759" }
+      ]
+    },
+    {
+      "id": "replacing_sins_good_deeds",
+      "order": 3,
+      "title": {
+        "ur": "نیکیوں کے ذریعے برائیوں کو مٹانا اور اصلاحِ عمل",
+        "en": "Erasing Sins Through Good Deeds & Righteous Transformation",
+        "ar": "محو السيئات بالحسنات وتبديلها",
+        "hi": "नेकियों से बुराइयों को मिटाना"
+      },
+      "summary": {
+        "ur": "سچی توبہ، ایمان اور نیک اعمال کے بعد اللہ تعالیٰ برائیوں کو مٹا کر نیکیوں میں تبدیل فرما دیتا ہے۔",
+        "en": "Sincere repentance joined with faith and righteous action erases bad deeds and transforms them into good.",
+        "ar": "التوبة الصادقة المقرونة بالعمل الصالح تمحو السيئات ويبدلها الله حسنات.",
+        "hi": "सच्ची तौबा और नेक अमल बुराइयों को मिटा देते हैं और उन्हें नेकियों में बदल देते हैं।"
+      },
+      "detailedGuidance": {
+        "ur": "قرآنِ مجید (سورۃ الفرقان 25:68-70 اور سورۃ ہود 11:114) واضح کرتا ہے کہ توبہ صرف زبان سے معافی مانگنے کا نام نہیں بلکہ زندگی کی سمت بدلنے کا نام ہے۔ جب بندہ سچی توبہ کر کے نماز کی پابندی، صدقہ، والدین کی خدمت اور نیک اعمال اختیار کرتا ہے تو نیکیاں برائیوں کے اثرات مٹا دیتی ہیں۔ نبی اکرم ﷺ نے فرمایا کہ پانچ نمازیں، جمعہ اور رمضان درمیان کے صغیرہ گناہوں کا کفارہ بنتے ہیں بشرطیکہ کبیرہ گناہوں سے بچا جائے۔",
+        "en": "The Quran (25:68–70 and 11:114) clarifies that genuine repentance is accompanied by active righteousness. Good deeds wipe out the spiritual residue of evil deeds, and Allah promises that for those who repent, believe, and work righteousness, He replaces their past evil deeds with good deeds. Regular five daily prayers, charity, and service to others reinforce lasting transformation.",
+        "ar": "التوبة الحقيقية يصحبها عمل صالح وإقبال على الطاعات، قال الله تعالى إن الحسنات يذهبن السيئات، ووعد التائبين الصالحين بتبديل سيئاتهم حسنات.",
+        "hi": "क़ुरआन (25:68-70, 11:114) बताता है कि सच्ची तौबा के साथ नेक अमल करने से बुराइयाँ मिट जाती हैं और अल्लाह उन्हें नेकियों में बदल देता है।"
+      },
+      "actionSteps": {
+        "ur": [
+          "جب بھی کوئی لغزش ہو فوراً اس کے بعد کوئی نیکی (مثلاً دو رکعت نماز، صدقہ یا استغفار) کریں۔",
+          "پانچوں فرض نمازوں کی پابندی کو اپنی زندگی کا مرکز بنائیں۔",
+          "جس عضو سے گناہ ہوا ہو اسی کو نیکی میں لگائیں (مثلاً زبان کو ذکر و تلاوت میں)۔"
+        ],
+        "en": [
+          "Follow every slip immediately with a concrete good deed such as charity, prayer, or Dhikr.",
+          "Anchor your daily schedule around the five obligatory prayers on time.",
+          "Redirect the very limb involved in past sin toward obedience (e.g., tongue to Quran and kind words)."
+        ],
+        "ar": [
+          "إتباع كل زلة بحسنة فورية من صدقة أو صلاة أو ذكر.",
+          "المحافظة على الصلوات الخمس في أوقاتها.",
+          "توجيه الجوارح التي وقعت في المعصية إلى الطاعة."
+        ],
+        "hi": [
+          "किसी भी भूल के तुरंत बाद कोई नेकी (सदक़ा, नमाज़ या ज़िक्र) करें।",
+          "पाँचों वक़्त की नमाज़ की पाबंदी को दिनचर्या का केंद्र बनाएँ।",
+          "जिस अंग से गुनाह हुआ, उसे नेकी के काम में लगाएँ।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 25,
+          "startAyah": 68,
+          "endAyah": 70,
+          "contextNote": {
+            "ur": "توبہ، ایمان اور نیک عمل کے بعد اللہ تعالیٰ برائیوں کو نیکیوں سے بدل دیتا ہے۔",
+            "en": "Allah promises to replace the evil deeds of those who repent, believe, and act righteously with good deeds.",
+            "ar": "وعد الله بتبديل السيئات حسنات لمن تاب وآمن وعمل عملاً صالحاً.",
+            "hi": "तौबा, ईमान और नेक अमल के बाद अल्लाह बुराइयों को नेकियों से बदल देता है।"
+          }
+        },
+        {
+          "surahNumber": 11,
+          "startAyah": 114,
+          "endAyah": 114,
+          "contextNote": {
+            "ur": "بے شک نیکیاں برائیوں کو دور کر دیتی ہیں۔",
+            "en": "Indeed, good deeds drive away evil deeds.",
+            "ar": "إن الحسنات يذهبن السيئات.",
+            "hi": "बेशक नेकियाँ बुराइयों को मिटा देती हैं।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_233", "tirmidhi_1987"],
+      "sourceLinks": [
+        { "title": "Quran 25:68-70 (quran.com)", "url": "https://quran.com/25/68-70" },
+        { "title": "Sahih Muslim 233 (sunnah.com)", "url": "https://sunnah.com/muslim:233" }
+      ]
+    },
+    {
+      "id": "time_limit_repentance",
+      "order": 4,
+      "title": {
+        "ur": "توبہ کا وقت اور تاخیر کا خطرہ",
+        "en": "Time Limit of Repentance & Danger of Procrastination",
+        "ar": "وقت قبول التوبة وخطر التسويف",
+        "hi": "तौबा का समय और टालमटोल का ख़तरा"
+      },
+      "summary": {
+        "ur": "توبہ موت کے وقت (نزع) سے پہلے اور سورج مغرب سے طلوع ہونے سے پہلے قبول ہوتی ہے؛ توبہ میں تاخیر خود خطرناک ہے۔",
+        "en": "Repentance is accepted before the moment of death (ghargharah) and before the sun rises from the west; delaying Tawbah is dangerous.",
+        "ar": "تقبل التوبة ما لم يغرغر العبد عند الموت أو تطلع الشمس من مغربها، والتسويف خطر عظيم.",
+        "hi": "तौबा मृत्यु की घड़ी से पहले क़बूल होती है; तौबा को टालना बड़ा ख़तरा है।"
+      },
+      "detailedGuidance": {
+        "ur": "سورۃ النساء آیات 17-18 میں واضح فرمایا گیا ہے کہ اللہ ان لوگوں کی توبہ قبول فرماتا ہے جو نادانی سے برائی کر بیٹھیں پھر جلد توبہ کر لیں، اور ان کی توبہ قبول نہیں جو عمر بھر گناہ کرتے رہیں یہاں تک کہ موت سامنے آ کھڑی ہو اور تب کہیں کہ اب میں توبہ کرتا ہوں۔ چونکہ موت کا وقت کسی کو معلوم نہیں، اس لیے گناہ کے بعد فوراً توبہ کرنا واجب ہے۔",
+        "en": "Surah An-Nisa (4:17–18) clearly distinguishes timely repentance from deathbed panic: Allah accepts the repentance of those who commit wrong out of folly and repent soon thereafter, whereas repentance is not accepted once death visibly arrives and the soul reaches the throat. Because no one knows when death will arrive, postponing repentance is a grave risk.",
+        "ar": "بين القرآن الكريم أن التوبة المقبولة تكون قبل حضور الموت والغرغرة، أما من أخر التوبة حتى عاين الموت فلا تنفعه.",
+        "hi": "सूरह अन-निसा (4:17-18) स्पष्ट करती है कि समय रहते की गई तौबा क़बूल होती है, लेकिन मृत्यु सामने आने पर की गई तौबा काम नहीं आती।"
+      },
+      "actionSteps": {
+        "ur": [
+          "توبہ کو کل، رمضان یا بڑھاپے پر ہرگز نہ ٹالیں۔",
+          "روزانہ سونے سے پہلے دن بھر کے اعمال کا محاسبہ اور استغفار کریں۔",
+          "موت اور آخرت کی یاد کو دل میں تازہ رکھیں۔"
+        ],
+        "en": [
+          "Never postpone repentance until tomorrow, Ramadan, or old age.",
+          "Make a nightly habit of brief self-accountability (Muhasabah) and Istighfar before sleeping.",
+          "Keep remembrance of mortality active so urgency replaces procrastination."
+        ],
+        "ar": [
+          "عدم تأجيل التوبة للغد أو لمواسم قادمة.",
+          "محاسبة النفس والاستغفار كل ليلة قبل النوم.",
+          "تذكر قرب الأجل والمبادرة إلى العمل الصالح."
+        ],
+        "hi": [
+          "तौबा को कल या बुढ़ापे पर कभी न टालें।",
+          "रोज़ सोने से पहले दिन भर के अमल का हिसाब और इस्तिग़फ़ार करें।",
+          "मौत और आख़िरत की याद को ताज़ा रखें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 4,
+          "startAyah": 17,
+          "endAyah": 18,
+          "contextNote": {
+            "ur": "جلد توبہ کی قبولیت اور موت کے وقت توبہ نہ قبول ہونے کی واضح قرآنی دلیل۔",
+            "en": "Clear Quranic distinction between timely repentance and deathbed regret.",
+            "ar": "بيان التوبة المقبولة والتوبة غير المقبولة عند حضور الموت.",
+            "hi": "समय पर तौबा की क़बूलियत और मौत के समय तौबा न क़बूल होने की स्पष्ट दलील।"
+          }
+        }
+      ],
+      "hadithIds": ["tirmidhi_3537", "muslim_2759"],
+      "sourceLinks": [
+        { "title": "Quran 4:17-18 (quran.com)", "url": "https://quran.com/4/17-18" },
+        { "title": "Jami at-Tirmidhi 3537 (sunnah.com)", "url": "https://sunnah.com/tirmidhi:3537" }
+      ]
+    },
+    {
+      "id": "restoring_human_rights",
+      "order": 5,
+      "title": {
+        "ur": "حقوق العباد کی ادائیگی اور مظالم کا ازالہ",
+        "en": "Restoring People's Rights (Huqooq-ul-Ibad) & Redressing Wrongs",
+        "ar": "رد حقوق العباد والمظالم إلى أهلها",
+        "hi": "लोगों के हक़ (हुक़ूक़-उल-इबाद) वापस करना"
+      },
+      "summary": {
+        "ur": "کسی کا مال، زمین، اجرت یا حق مارا ہو تو صرف زبانی توبہ کافی نہیں؛ حقدار کو حق لوٹانا یا معافی لینا لازم ہے۔",
+        "en": "Verbal repentance alone does not erase unpaid human rights; stolen property, debts, or wrongs must be returned or pardoned.",
+        "ar": "حقوق العباد مبنية على المشاحة؛ فلا بد من رد الأموال والحقوق لأصحابها أو استحلالهم قبل يوم القيامة.",
+        "hi": "यदि किसी का धन या हक़ मारा हो तो केवल ज़बानी तौबा काफ़ी नहीं; हक़ लौटाना या माफ़ी लेना अनिवार्य है।"
+      },
+      "detailedGuidance": {
+        "ur": "صحیح بخاری (2449) اور صحیح مسلم (2581) کی رو سے قیامت کے دن حقوق العباد کا حساب نیکیوں اور گناہوں کی صورت میں ہوگا۔ اگر کسی کا مال غصب کیا، چوری کی، قرض دبایا یا اجرت روکی ہو تو واجب ہے کہ وہ حق اصل مالک کو واپس کیا جائے۔ اگر مالک فوت ہو گیا ہو تو اس کے شرعی وارثوں کو ادا کیا جائے۔ اگر تمام کوشش کے باوجود مالک اور ورثاء کا پتہ نہ چل سکے تو علماء کے مطابق اتنی رقم مالک کی نیت سے فقراء پر صدقہ کر دی جائے، اور اگر وہ بعد میں مل جائے تو اسے اختیار ہوگا۔",
+        "en": "According to Sahih al-Bukhari (2449) and Sahih Muslim (2581), unresolved human wrongs are settled on the Day of Judgment with good deeds. Any stolen property, unpaid wages, or usurped wealth must be returned to the rightful owner—even discreetly or through an intermediary if needed. If the owner has passed away, return it to their lawful heirs. If neither the owner nor heirs can be located after exhaustive effort, scholars advise donating the equivalent value to charity on the owner's behalf while intending full repayment if they ever appear.",
+        "ar": "يجب رد الحقوق المالية لأصحابها ولو بطريقة غير مباشرة، فإن مات صاحب الحق رُد إلى ورثته، وإن تعذر الوصول إليهم بعد بذل الوسع تُصدق به عنه بنية الضمان إن ظهر.",
+        "hi": "सहीह बुख़ारी (2449) और मुस्लिम (2581) के अनुसार, यदि किसी का माल, मज़दूरी या क़र्ज़ दबाया हो तो उसे मालिक या उसके वारिसों को लौटाना ज़रूरी है। पूरी कोशिश के बाद भी पता न चले तो मालिक की नियत से सदक़ा कर दें।"
+      },
+      "actionSteps": {
+        "ur": [
+          "اپنے ذمے واجب الادا مالی حقوق اور قرضوں کی تحریری فہرست بنائیں۔",
+          "مالک کو اصل رقم یا چیز براہِ راست یا کسی معتمد واسطے سے واپس پہنچائیں۔",
+          "مالک کی وفات کی صورت میں اس کے شرعی ورثاء تک حق پہنچائیں۔",
+          "اگر کسی کو جسمانی یا جذباتی تکلیف دی ہو تو عاجزی سے معافی مانگیں۔"
+        ],
+        "en": [
+          "Write down a private inventory of every unpaid debt, wage, or misappropriated item.",
+          "Return the property or value directly—or anonymously via a trusted channel if direct disclosure would cause needless harm.",
+          "If the owner has died, deliver restitution to their rightful heirs.",
+          "For non-financial harm, seek heartfelt forgiveness humbly."
+        ],
+        "ar": [
+          "حصر الحقوق المالية المترتبة في الذمة.",
+          "إيصال الحق لصاحبه مباشرة أو عبر وسيط ثقة.",
+          "تسليم الحق للورثة في حال وفاة صاحبه.",
+          "طلب السماح بتواضع في المظالم المعنوية."
+        ],
+        "hi": [
+          "अपने ऊपर बकाया सभी क़र्ज़, मज़दूरी या हड़पे गए माल की सूची बनाएँ।",
+          "मालिक को सीधे या किसी भरोसेमंद माध्यम से लौटाएँ।",
+          "मालिक के न होने पर उसके वारिसों को अदा करें।",
+          "किसी को चोट पहुँचाई हो तो विनम्रता से माफ़ी माँगें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 4,
+          "startAyah": 58,
+          "endAyah": 58,
+          "contextNote": {
+            "ur": "امانتیں اور حقوق ان کے حقداروں کو لوٹانے کا واضح قرآنی حکم۔",
+            "en": "Explicit Quranic command to render trusts and rights back to their rightful owners.",
+            "ar": "الأمر القرآني الصريح بأداء الأمانات إلى أهلها.",
+            "hi": "अमानतें और हक़ उनके मालिकों को लौटाने का स्पष्ट क़ुरआनी आदेश।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_2449", "muslim_2581"],
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 2449 (sunnah.com)", "url": "https://sunnah.com/bukhari:2449" },
+        { "title": "Sahih Muslim 2581 (sunnah.com)", "url": "https://sunnah.com/muslim:2581" }
+      ]
+    },
+    {
+      "id": "repenting_verbal_harm",
+      "order": 6,
+      "title": {
+        "ur": "غیبت، بہتان اور زبانی ایذا سے توبہ کا طریقہ",
+        "en": "Repenting from Backbiting, Slander & Verbal Harm",
+        "ar": "التوبة من الغيبة والبهتان وأذى اللسان",
+        "hi": "ग़ीबत, बोहतान और ज़बानी तकलीफ़ से तौबा"
+      },
+      "summary": {
+        "ur": "غیبت و بہتان کی تلافی کے لیے سچی توبہ، مظلوم کے لیے دعا، جن مجالس میں برائی کی وہاں اچھائی کا بیان اور بہتان کی صورت میں تردید لازم ہے۔",
+        "en": "Redressing verbal sins involves sincere repentance, praying for the wronged person, praising them where you harmed them, and retracting false slander.",
+        "ar": "تكون التوبة من الغيبة بالاستغفار والدعاء للمغتاب والثناء عليه حيث ذُكر بسوء، أما البهتان فيلزم تكذيبه وتبرئة المظلوم.",
+        "hi": "ग़ीबत की तौबा में माफ़ी, पीड़ित के लिए दुआ और जहाँ बुराई की वहाँ अच्छाई बयान करना शामिल है; झूठे बोहतान का खंडन अनिवार्य है।"
+      },
+      "detailedGuidance": {
+        "ur": "علمائے کرام (جیسے امام ابن قیمؒ و دیگر محققین) نے غیبت اور بہتان میں اہم فرق بیان کیا ہے: اگر کسی پر جھوٹا بہتان لگایا ہو تو جہاں جھوٹ پھیلایا وہاں کھل کر اس کی براءت اور سچائی بیان کرنا لازم ہے تاکہ اس کی عزت بحال ہو۔ جہاں تک غیبت کا تعلق ہے، اگر اس شخص کو علم ہو چکا ہو تو اس سے معافی مانگنا ضروری ہے؛ اور اگر اسے خبر نہ ہوئی ہو اور بتانے سے مزید فتنہ، رنجش یا دل آزاری کا اندیشہ ہو تو محقق علماء کے مطابق اسے بتانے کے بجائے اس کے لیے کثرت سے دعا و استغفار کیا جائے اور جن مجالس میں اس کی برائی کی گئی وہاں اس کی خوبیاں بیان کی جائیں۔",
+        "en": "Classical scholars (such as Ibn al-Qayyim) highlight an important distinction: if you spread a false accusation (slander/buhtan), you must retract it and clear the innocent person's reputation in the circles where the lie was told. For backbiting (gheebah), if the person already knows, seek their direct pardon; if they are unaware and informing them would provoke deeper hurt or enmity, many verified scholars advise instead praying frequently for their forgiveness and praising their good qualities in the same gatherings where you spoke ill of them.",
+        "ar": "إن كان قد بلغه الأذى استُحلّ منه، وإن لم يبلغه وخشي من إخباره مفسدة أشد فجمهور المحققين كابن القيم يرون الاكتفاء بالاستغفار له والدعاء وذكر محاسنه في المجالس التي اغتيب فيها، مع وجوب تكذيب البهتان وتبرئة المظلوم.",
+        "hi": "यदि किसी पर झूठा आरोप (बोहतान) लगाया हो तो जहाँ झूठ कहा वहाँ स्पष्ट खंडन कर उसकी इज़्ज़त बहाल करनी होगी। यदि ग़ीबत की हो और सामने वाले को पता न हो तथा बताने से झगड़ा बढ़ने का डर हो, तो उसके लिए दुआ-इस्तिग़फ़ार करें और उन्हीं मजलिसों में उसकी अच्छाई बयान करें।"
+      },
+      "actionSteps": {
+        "ur": [
+          "اگر کسی پر جھوٹا الزام لگایا ہو تو متعلقہ لوگوں کے سامنے فوراً اس کی تردید کریں۔",
+          "جس کی غیبت کی ہو اس کے لیے اللہ سے مغفرت اور خیر کی دعا کریں۔",
+          "جن محفلوں میں کسی کی برائی کی ہو وہاں اس کے اچھے اوصاف بیان کریں۔",
+          "آئندہ غیبت کی محفلوں سے خود کو الگ کریں یا گفتگو کا رخ بدل دیں۔"
+        ],
+        "en": [
+          "Retract any false accusation openly before the people who heard it.",
+          "Make sincere supplication (Du'a) for the forgiveness and well-being of anyone you backbited.",
+          "Speak favorably of their genuine virtues in the same circles where you criticized them.",
+          "Leave or gently redirect future conversations that turn into gossip."
+        ],
+        "ar": [
+          "تبرئة المظلوم وتكذيب البهتان حيث أُشيع.",
+          "الإكثار من الدعاء والاستغفار لمن اغتبته.",
+          "ذكر محاسنه في المجالس التي انتقصته فيها.",
+          "ترك مجالس الغيبة وتغيير مسار الحديث."
+        ],
+        "hi": [
+          "किसी पर झूठा आरोप लगाया हो तो संबंधित लोगों के सामने तुरंत खंडन करें।",
+          "जिसकी ग़ीबत की हो उसके लिए दुआ और मग़फ़िरत माँगें।",
+          "जहाँ बुराई की वहाँ उसकी खूबियाँ बयान करें।",
+          "आगे से ग़ीबत वाली बैठकों से दूरी बनाएँ।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 49,
+          "startAyah": 12,
+          "endAyah": 12,
+          "contextNote": {
+            "ur": "غیبت کی سخت ممانعت کے فوراً بعد اللہ تعالیٰ کے تواب و رحیم ہونے کی بشارت۔",
+            "en": "Immediately after forbidding backbiting, the verse reminds believers that Allah is Most Accepting of Repentance and Most Merciful.",
+            "ar": "ختمت آية النهي عن الغيبة بالتذكير بأن الله تواب رحيم.",
+            "hi": "ग़ीबत की मनाही के तुरंत बाद अल्लाह के तौबा क़बूल करने वाले और रहीम होने की याद दिलाई गई है।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_2589", "bukhari_2449"],
+      "sourceLinks": [
+        { "title": "Quran 49:12 (quran.com)", "url": "https://quran.com/49/12" },
+        { "title": "Sahih Muslim 2589 (sunnah.com)", "url": "https://sunnah.com/muslim:2589" }
+      ]
+    },
+    {
+      "id": "repenting_unlawful_wealth",
+      "order": 7,
+      "title": {
+        "ur": "حرام مال، سود اور کاروباری دھوکہ دہی سے توبہ",
+        "en": "Repenting from Unlawful Wealth, Riba & Commercial Fraud",
+        "ar": "التوبة من المال الحرام والربا والغش التجاري",
+        "hi": "हराम कमाई, सूद और कारोबारी धोखाधड़ी से तौबा"
+      },
+      "summary": {
+        "ur": "سود سے توبہ کی صورت میں صرف اصل سرمایہ رکھنے کی اجازت ہے؛ حرام کمائی سے چھٹکارا پا کر حلال روزگار اختیار کرنا لازم ہے۔",
+        "en": "Repenting from Riba permits retaining only the principal capital; unlawful gains must be purified and replaced with Halal livelihood.",
+        "ar": "من تاب من الربا فله رأس ماله فقط، ويتخلص من الكسب المحرم بالرد لأصحابه أو الصدقة به بنية التخلص، مع التحول للرزق الحلال.",
+        "hi": "सूद से तौबा करने पर केवल मूलधन रखने की अनुमति है; हराम कमाई से छुटकारा पाकर हलाल रोज़गार अपनाना ज़रूरी है।"
+      },
+      "detailedGuidance": {
+        "ur": "قرآنِ مجید (سورۃ البقرۃ 2:278-279) میں سودی معاملات سے توبہ کا واضح اصول بیان ہوا ہے: بقیہ سود چھوڑ دو، اور اگر تم توبہ کرو تو تمہارا اصل سرمایہ تمہارے لیے ہے۔ اگر کسی کا مال دھوکہ، رشوت یا ناپ تول میں کمی سے لیا ہو تو مالک کو واپس لوٹانا واجب ہے۔ اگر حرام رقم کسی ایسے ذریعے سے حاصل ہوئی ہو جس کا متعین مالک نہ ہو یا واپسی ممکن نہ ہو، تو جمہور فقہاء کے مطابق ثواب کی نیت کے بغیر بلکہ حرام سے پاک ہونے کی نیت سے اسے فقراء یا رفاہِ عامہ میں نکال دیا جائے اور حلال روزگار پر صبر و توکل کیا جائے۔ پیچیدہ مالی معاملات میں مستند مفتی سے مشورہ لینا چاہیے۔",
+        "en": "Surah Al-Baqarah (2:278–279) establishes the exact rule for repenting from Riba: relinquish remaining interest and retain only your lawful principal. Wealth acquired by fraud, cheating, or bribery from identifiable individuals must be returned to them. For unlawful interest or impure earnings with no traceable rightful owner, recognized jurists instruct disposing of the unlawful surplus to the poor or public welfare—not expecting charity reward, but purely to purge the wealth—while transitioning fully to Halal income. Consult a qualified scholar for complex business restructuring.",
+        "ar": "قاعدة التوبة من الربا قرآنية صريحة: فلكم رؤوس أموالكم لا تظلمون ولا تظلمون. وما أُخذ بغير حق من معين يُرد إليه، وما كُسب من وجه محرم بغير مالك معين يُتخلص منه في مصالح الفقراء دون نية ثواب الصدقة.",
+        "hi": "सूरह अल-बक़रह (2:278-279) का स्पष्ट नियम है कि सूद से तौबा करने पर केवल मूलधन रखने का अधिकार है। धोखे से लिया गया धन मालिक को लौटाएँ, और जिसका मालिक ज्ञात न हो उस हराम राशि को पाक होने की नियत से ज़रूरतमंदों में निकाल दें।"
+      },
+      "actionSteps": {
+        "ur": [
+          "تمام سودی اور ناجائز کاروباری معاہدوں کو جلد از جلد بند یا شرعی طریقے پر منتقل کریں۔",
+          "جن گاہکوں یا شراکت داروں کا حق مارا گیا ہو انہیں رقم واپس کریں۔",
+          "غیر متعین حرام نفع کو مال کی پاکیزگی کی نیت سے محتاجوں میں نکال دیں۔",
+          "حلال روزی کے لیے دعا کریں اور پیچیدہ مالی تصفیے کے لیے مستند عالمِ دین سے رہنمائی لیں۔"
+        ],
+        "en": [
+          "Exit interest-bearing and fraudulent contracts as rapidly as practically possible.",
+          "Refund identifiable customers, employees, or partners who were cheated.",
+          "Purge untraceable unlawful surplus by giving it to the needy strictly to cleanse your wealth.",
+          "Consult a qualified Islamic jurist for restructuring complex financial assets into Halal alternatives."
+        ],
+        "ar": [
+          "إنهاء العقود الربوية والغش التجاري فوراً.",
+          "رد الحقوق إلى العملاء والشركاء المعروفين.",
+          "التخلص من الفوائد المحرمة في وجوه الخير بنية التطهر لا الصدقة.",
+          "استشارة أهل العلم الثقات في المسائل المالية المعقدة."
+        ],
+        "hi": [
+          "सभी सूदी और धोखाधड़ी वाले सौदे तुरंत बंद करें।",
+          "जिन ग्राहकों या साझेदारों का नुक़सान किया, उन्हें राशि लौटाएँ।",
+          "अज्ञात हराम मुनाफ़े को पाक होने की नियत से ज़रूरतमंदों को दे दें।",
+          "जटिल मामलों में योग्य आलिम से मार्गदर्शन लें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 278,
+          "endAyah": 279,
+          "contextNote": {
+            "ur": "سود چھوڑنے اور توبہ کے بعد صرف اصل سرمایہ رکھنے کا قرآنی اصول۔",
+            "en": "Quranic rule to relinquish Riba and retain only principal capital upon repentance.",
+            "ar": "أصل التوبة من الربا والاكتفاء برأس المال.",
+            "hi": "सूद छोड़ने और तौबा के बाद केवल मूलधन रखने का क़ुरआनी नियम।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_1015", "muslim_1598"],
+      "sourceLinks": [
+        { "title": "Quran 2:278-279 (quran.com)", "url": "https://quran.com/2/278-279" },
+        { "title": "Sahih Muslim 1015 (sunnah.com)", "url": "https://sunnah.com/muslim:1015" }
+      ]
+    },
+    {
+      "id": "kaffarah_expiation_rules",
+      "order": 8,
+      "title": {
+        "ur": "مخصوص گناہوں کے کفارات (قسم، روزہ، ظہار وغیرہ)",
+        "en": "Prescribed Expiations (Kaffarah) for Specific Violations",
+        "ar": "أحكام الكفارات الشرعية للذنوب المخصوصة",
+        "hi": "विशेष गुनाहों के कफ़्फ़ारे (क़सम, रोज़ा आदि)"
+      },
+      "summary": {
+        "ur": "بعض شرعی خلاف ورزیوں مثلاً قسم توڑنے یا بلا عذر رمضان کا روزہ توڑنے پر توبہ کے ساتھ شرعی کفارہ بھی لازم آتا ہے۔",
+        "en": "Certain violations—such as breaking a valid oath or deliberately invalidating a Ramadan fast—require specific legal expiation (Kaffarah) alongside repentance.",
+        "ar": "بعض المخالفات كحنث اليمين أو إفساد صوم رمضان عمداً توجب مع التوبة كفارة شرعية محددة في الكتاب والسنة.",
+        "hi": "कुछ उल्लंघनों जैसे क़सम तोड़ने या जानबूझकर रमज़ान का रोज़ा तोड़ने पर तौबा के साथ शरई कफ़्फ़ारा भी ज़रूरी होता है।"
+      },
+      "detailedGuidance": {
+        "ur": "قرآنِ مجید (سورۃ المائدہ 5:89) میں جائز قسم توڑنے کا کفارہ بیان ہوا ہے: دس مسکینوں کو اوسط درجے کا کھانا کھلانا یا کپڑے پہنانا یا ایک غلام آزاد کرنا، اور اگر استطاعت نہ ہو تو تین دن کے روزے رکھنا۔ اسی طرح صحیح بخاری (1936) کے مطابق رمضان کا روزہ جان بوجھ کر توڑنے (خصوصاً ہمبستری سے) پر توبہ و قضا کے ساتھ بڑا کفارہ (مسلسل ساٹھ روزے یا ساٹھ مسکینوں کو کھانا کھلانا) لازم آتا ہے (کھانے پینے سے جان بوجھ کر توڑنے میں فقہاء کے درمیان کفارہ کے وجوب پر اختلاف ہے)۔ کسی متعین معاملے میں کفارہ کی ادائیگی کے لیے مقامی مستند عالم سے تفصیل معلوم کرنی چاہیے۔",
+        "en": "Surah Al-Ma'idah (5:89) specifies the Kaffarah for breaking a binding oath: feeding ten needy people an average meal, clothing them, or freeing a captive; and if financially unable, fasting three days. Sahih al-Bukhari (1936) establishes the major Kaffarah for deliberately violating a Ramadan fast through intercourse: sixty consecutive days of fasting or (if unable) feeding sixty needy persons, alongside sincere repentance and making up the missed day (jurists differ on whether deliberate eating/drinking incurs the same Kaffarah in addition to Qada and Tawbah). Consult a qualified scholar for individual Kaffarah calculation.",
+        "ar": "كفارة اليمين بنص سورة المائدة (5:89): إطعام عشرة مساكين أو كسوتهم أو تحرير رقبة، فمن لم يجد فصيام ثلاثة أيام. وكفارة إفساد صوم رمضان بالجماع في النهار: صيام شهرين متتابعين فمن لم يستطع فإطعام ستين مسكيناً مع القضاء والتوبة.",
+        "hi": "सूरह अल-माइदा (5:89) के अनुसार क़सम तोड़ने का कफ़्फ़ारा दस ग़रीबों को भोजन कराना या कपड़े देना है, और असमर्थ होने पर तीन रोज़े रखना है। सहीह बुख़ारी (1936) के अनुसार रमज़ान का रोज़ा जानबूझकर तोड़ने पर बड़ा कफ़्फ़ारा लागू होता है।"
+      },
+      "actionSteps": {
+        "ur": [
+          "اگر کوئی قسم ٹوٹ جائے تو سورۃ المائدہ 5:89 کے مطابق دس مسکینوں کو کھانا یا کفارہ ادا کریں۔",
+          "رمضان کا روزہ بلا عذر توڑنے کی صورت میں سچی توبہ، قضا اور مستند عالم سے کفارہ کی ترتیب معلوم کریں۔",
+          "کفارہ میں تاخیر نہ کریں اور دل میں اللہ کی تعظیم پیدا کریں۔"
+        ],
+        "en": [
+          "Fulfill oath expiation promptly per Quran 5:89 (feeding ten needy persons or fasting three days if unable).",
+          "For deliberate Ramadan fast violations, seek sincere repentance and consult a qualified scholar regarding Qada and Kaffarah.",
+          "Avoid casual oath-taking in daily speech to protect yourself from repeated Kaffarah."
+        ],
+        "ar": [
+          "أداء كفارة اليمين فوراً وفق نص سورة المائدة 5:89.",
+          "استفتاء أهل العلم في تفصيل القضاء والكفارة لإفساد الصوم.",
+          "حفظ اللسان عن كثرة الحلف في الكلام اليومي."
+        ],
+        "hi": [
+          "क़सम टूटने पर सूरह अल-माइदा 5:89 के अनुसार तुरंत कफ़्फ़ारा अदा करें।",
+          "रमज़ान का रोज़ा जानबूझकर तोड़ने पर तौबा करें और योग्य आलिम से क़ज़ा व कफ़्फ़ारे की पुष्टि करें।",
+          "बात-बात पर क़सम खाने की आदत छोड़ दें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 5,
+          "startAyah": 89,
+          "endAyah": 89,
+          "contextNote": {
+            "ur": "قسم توڑنے کا واضح قرآنی کفارہ۔",
+            "en": "Explicit Quranic formula for oath expiation (Kaffarah).",
+            "ar": "النص القرآني الصريح في كفارة اليمين.",
+            "hi": "क़सम तोड़ने के कफ़्फ़ारे का स्पष्ट क़ुरआनी विधान।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_1936"],
+      "sourceLinks": [
+        { "title": "Quran 5:89 (quran.com)", "url": "https://quran.com/5/89" },
+        { "title": "Sahih al-Bukhari 1936 (sunnah.com)", "url": "https://sunnah.com/bukhari:1936" }
+      ]
+    },
+    {
+      "id": "overcoming_repeated_relapse",
+      "order": 9,
+      "title": {
+        "ur": "گناہ کے بار بار اعادے (پھسلنے) پر کیا کریں؟",
+        "en": "Dealing with Repeated Relapse Without Giving Up",
+        "ar": "التعامل مع تكرار الذنب دون يأس",
+        "hi": "बार-बार गुनाह दोहराने (फिसलने) से कैसे उबरें"
+      },
+      "summary": {
+        "ur": "اگر سچی توبہ کے بعد بشری کمزوری سے دوبارہ لغزش ہو جائے تو مایوس ہو کر توبہ نہ چھوڑیں؛ فوراً دوبارہ سچی توبہ کریں اور اسباب بدلیں۔",
+        "en": "If human weakness causes a relapse after genuine repentance, never abandon Tawbah—repent sincerely again immediately and change the triggers.",
+        "ar": "إن تكرر الذنب بعد توبة صادقة فلا تيأس من التوبة؛ جدد التوبة فوراً وعالج أسباب الضعف والبيئة.",
+        "hi": "यदि सच्ची तौबा के बाद कमज़ोरी से फिर भूल हो जाए, तो निराश न हों—तुरंत फिर सच्ची तौबा करें और माहौल बदलें।"
+      },
+      "detailedGuidance": {
+        "ur": "شیطان کا سب سے بڑا دھوکہ یہ ہے کہ جب انسان توبہ کے بعد دوبارہ گناہ کر بیٹھے تو وہ دل میں وسوسہ ڈالتا ہے کہ اب تمہاری توبہ قبول نہیں ہوگی۔ صحیح بخاری (7507) اور صحیح مسلم (2758) کی حدیث قدسی واضح بشارت دیتی ہے کہ جب بندہ سچے عزم سے توبہ کرے اور پھر کمزوری سے پھسل کر دوبارہ سچی توبہ کرے تو اللہ اس کی مغفرت فرماتا رہتا ہے۔ تاہم سچی توبہ کا تقاضا یہ ہے کہ محض زبانی معافی پر اکتفا نہ کریں بلکہ ان عملی اسباب (مثلاً تنہائی، موبائل کا بے قابو استعمال یا بری صحبت) کو ختم کریں جو بار بار گناہ کا سبب بنتے ہیں۔",
+        "en": "One of Satan's greatest traps is whispering to a repentant person after a relapse that they are a hypocrite and Allah will no longer accept them. Yet Sahih al-Bukhari (7507) and Sahih Muslim (2758) explicitly reassure believers that as long as each repentance is sincere—accompanied by genuine remorse and intent to quit—Allah continues to forgive. True sincerity, however, also demands diagnosing why the relapse happened and actively removing its triggers (isolation, unguarded screens, or unhealthy company).",
+        "ar": "من أعظم مكائد الشيطان تيئيس العبد إذا عاد للذنب؛ وقد بشر الحديث القدسي الصحيح بأن الله يغفر للعبد كلما تاب بصدق، مع ضرورة معالجة أسباب الانتكاس عملياً.",
+        "hi": "सहीह बुख़ारी (7507) और मुस्लिम (2758) में स्पष्ट शुभ समाचार है कि जब तक बंदा हर बार सच्चे दिल से तौबा करता रहे, अल्लाह उसे माफ़ फ़रमाता रहता है। साथ ही उन कारणों को बदलें जिनसे बार-बार भूल होती है।"
+      },
+      "actionSteps": {
+        "ur": [
+          "لغزش کے فوراً بعد بلا تاخیر وضو کریں، دو رکعت پڑھیں اور نئی سچی توبہ کریں۔",
+          "یہ شناخت کریں کہ کس وقت، کس جگہ یا کس ایپ/صحبت میں پھسلن ہوتی ہے۔",
+          "توبہ کے بعد ہر بار کسی صدقے یا اضافی نیکی کی پابندی مقرر کریں تاکہ نفس کو تربیت ملے۔"
+        ],
+        "en": [
+          "Immediately after any slip, make Wudu, pray two rak'ahs, and renew sincere repentance without delay.",
+          "Identify the exact time, place, emotional trigger, or device habit that preceded the relapse.",
+          "Pair your renewed Tawbah with an immediate extra good deed (such as charity or extra Quran recitation)."
+        ],
+        "ar": [
+          "المبادرة فوراً للوضوء والصلاة وتجديد التوبة بعد أي زلة.",
+          "تشخيص الأوقات والأماكن والعادات التي تسبق الانتكاس وإغلاقها.",
+          "إلزام النفس بعمل صالح إضافي بعد كل تجديد للتوبة."
+        ],
+        "hi": [
+          "भूल होते ही तुरंत वुज़ू कर दो रकात पढ़ें और नई सच्ची तौबा करें।",
+          "पहचानें कि किस समय, स्थान या आदत के कारण फिसलन होती है और उसे बदलें।",
+          "हर नई तौबा के साथ कोई अतिरिक्त नेकी या सदक़ा जोड़ें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 3,
+          "startAyah": 135,
+          "endAyah": 136,
+          "contextNote": {
+            "ur": "متقین کی صفت یہ ہے کہ جب ان سے گناہ سرزد ہو جائے تو فوراً اللہ کو یاد کر کے استغفار کرتے ہیں اور گناہ پر اصرار نہیں کرتے۔",
+            "en": "The God-conscious are described as those who, when they commit a wrong, immediately remember Allah, seek forgiveness, and do not persist knowingly.",
+            "ar": "صفة المتقين المسارعة للاستغفار وعدم الإصرار على الذنب.",
+            "hi": "परहेज़गारों की पहचान है कि गुनाह होने पर तुरंत अल्लाह से माफ़ी माँगते हैं और उस पर अड़े नहीं रहते।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_7507", "muslim_2758"],
+      "sourceLinks": [
+        { "title": "Quran 3:135-136 (quran.com)", "url": "https://quran.com/3/135-136" },
+        { "title": "Sahih al-Bukhari 7507 (sunnah.com)", "url": "https://sunnah.com/bukhari:7507" }
+      ]
+    },
+    {
+      "id": "spiritual_shield_worship",
+      "order": 10,
+      "title": {
+        "ur": "روحانی حفاظت: نماز، استغفار اور ذکرِ الٰہی",
+        "en": "Spiritual Protection: Salah, Istighfar & Remembrance of Allah",
+        "ar": "الحصن الروحي: الصلاة والاستغفار وذكر الله",
+        "hi": "रूहानी हिफ़ाज़त: नमाज़, इस्तिग़फ़ार और ज़िक्र"
+      },
+      "summary": {
+        "ur": "خشوع والی نماز بے حیائی اور برے کاموں سے روکتی ہے، اور کثرتِ استغفار دل کو پاک و مطمئن رکھتا ہے۔",
+        "en": "Mindful prayer restrains from indecency and wrongdoing, while abundant Istighfar purifies and steadies the heart.",
+        "ar": "الصلاة الخاشعة تنهى عن الفحشاء والمنكر، وكثرة الاستغفار والذكر تصون القلب وتقوي الإيمان.",
+        "hi": "ख़ुशू वाली नमाज़ बेहयाई और बुराई से रोकती है, और अधिक इस्तिग़फ़ार दिल को पाक रखता है।"
+      },
+      "detailedGuidance": {
+        "ur": "اللہ تعالیٰ فرماتا ہے کہ بے شک نماز بے حیائی اور برے کاموں سے روکتی ہے (العنکبوت 29:45)۔ نبی اکرم ﷺ معصوم ہونے کے باوجود روزانہ ستر سے سو مرتبہ استغفار فرماتے تھے (صحیح بخاری 6307)۔ صبح و شام کے مسنون اذکار، قرآن کی روزانہ تلاوت اور فرض نمازوں کی پابندی انسان کے گرد ایک مضبوط روحانی قلعہ تعمیر کرتی ہے جو گناہوں کی کشش کو کمزور کر دیتی ہے۔",
+        "en": "Allah states that establishing prayer genuinely restrains one from indecency and wrongdoing (29:45). Even the Messenger of Allah ﷺ sought Allah's forgiveness more than seventy times daily (Sahih al-Bukhari 6307). Consistent five daily prayers, daily Quran recitation, morning and evening Adhkar, and frequent Istighfar form a strong spiritual shield that weakens temptation before it takes root.",
+        "ar": "أخبر الله أن الصلاة تنهى عن الفحشاء والمنكر، وكان النبي ﷺ يستغفر الله في اليوم أكثر من سبعين مرة، فالمداومة على الصلاة والقرآن والأذكار حصن متين من المعاصي.",
+        "hi": "अल्लाह फ़रमाता है कि नमाज़ बेहयाई और बुराई से रोकती है (29:45)। नबी ﷺ रोज़ाना सत्तर बार से अधिक इस्तिग़फ़ार करते थे। नियमित नमाज़, क़ुरआन और सुबह-शाम के अज़कार गुनाहों से मजबूत ढाल बनते हैं।"
+      },
+      "actionSteps": {
+        "ur": [
+          "روزانہ کم از کم 100 مرتبہ 'أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ' کا معمول بنائیں۔",
+          "پانچوں نمازیں اول وقت اور سکون و خشوع کے ساتھ ادا کریں۔",
+          "صبح و شام کے مسنون اذکار اور روزانہ کم از کم ایک رکوع قرآن تلاوت کریں۔"
+        ],
+        "en": [
+          "Establish a daily routine of saying 'Astaghfirullaha wa atubu ilayh' at least 100 times.",
+          "Pray all five daily prayers promptly with calm focus (Khushu').",
+          "Maintain morning/evening prophetic Adhkar and daily Quran recitation with meaning."
+        ],
+        "ar": [
+          "المداومة يومياً على الاستغفار مائة مرة على الأقل.",
+          "أداء الصلوات الخمس في أول وقتها بخشوع وطمأنينة.",
+          "المحافظة على أذكار الصباح والمساء وورد يومي من القرآن."
+        ],
+        "hi": [
+          "रोज़ाना कम से कम 100 बार इस्तिग़फ़ार करने की आदत बनाएँ।",
+          "पाँचों नमाज़ें समय पर और एकाग्रता से अदा करें।",
+          "सुबह-शाम के अज़कार और रोज़ाना क़ुरआन की तिलावत करें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 29,
+          "startAyah": 45,
+          "endAyah": 45,
+          "contextNote": {
+            "ur": "نماز بے حیائی اور برے کاموں سے روکنے کا سب سے بڑا ذریعہ ہے۔",
+            "en": "Established prayer actively restrains the believer from indecency and evil.",
+            "ar": "إن الصلاة تنهى عن الفحشاء والمنكر.",
+            "hi": "नमाज़ बेहयाई और बुराई से रोकने का सबसे बड़ा माध्यम है।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_6307", "muslim_233"],
+      "sourceLinks": [
+        { "title": "Quran 29:45 (quran.com)", "url": "https://quran.com/29/45" },
+        { "title": "Sahih al-Bukhari 6307 (sunnah.com)", "url": "https://sunnah.com/bukhari:6307" }
+      ]
+    },
+    {
+      "id": "changing_environment_habits",
+      "order": 11,
+      "title": {
+        "ur": "ماحول، صحبت اور ڈیجیٹل عادات کی اصلاح",
+        "en": "Transforming Environment, Companionship & Digital Habits",
+        "ar": "تغيير البيئة والصحبة والعادات الرقمية",
+        "hi": "माहौल, संगति और डिजिटल आदतों में सुधार"
+      },
+      "summary": {
+        "ur": "پائیدار توبہ کے لیے بری صحبت اور گناہ پر آمادہ کرنے والے ماحول و اسکرین کی عادات بدلنا نہایت مؤثر ہے۔",
+        "en": "Lasting reformation depends heavily on replacing harmful companionship, tempting environments, and unguarded digital habits.",
+        "ar": "نجاح التوبة واستمرارها يرتبط بترك صحبة السوء وإغلاق منافذ الفتنة الرقمية ومصاحبة الصالحين.",
+        "hi": "स्थायी सुधार के लिए बुरी संगति और गुनाह की ओर ले जाने वाली डिजिटल आदतों को बदलना आवश्यक है।"
+      },
+      "detailedGuidance": {
+        "ur": "انسان اپنے دوستوں اور ماحول سے گہرا اثر لیتا ہے۔ قرآن (التوبہ 9:119) اہلِ ایمان کو سچے اور نیک لوگوں کی صحبت اختیار کرنے کی تلقین کرتا ہے۔ آج کے دور میں بہت سے گناہ تنہائی میں موبائل اور سوشل میڈیا کے بے قابو استعمال سے شروع ہوتے ہیں۔ چنانچہ پائیدار اصلاح کے لیے گناہ کی طرف لے جانے والے اکاؤنٹس، ایپس اور محفلوں کو ترک کرنا اور نیک دوستوں، مسجد اور مفید مشاغل سے جڑنا ضروری ہے۔",
+        "en": "Human character is deeply shaped by environment and peers. The Quran (9:119) instructs believers to be with the truthful and righteous. In modern life, many sins begin through late-night isolation and unguarded digital feeds. Sustainable repentance means unfollowing harmful accounts, using content filters, keeping devices out of private late-night isolation, and investing in righteous friends and constructive routines.",
+        "ar": "يتأثر الإنسان ببيئته وأصحابه، وقد أمر الله بصحبة الصادقين؛ لذا فإن ترك أماكن الفتنة وتنظيف الهاتف من الحسابات السيئة وملازمة المسجد وصحبة الأخيار من أهم أسباب الثبات.",
+        "hi": "इंसान अपने माहौल और दोस्तों से बहुत प्रभावित होता है। क़ुरआन (9:119) सच्चे और नेक लोगों की संगति अपनाने का हुक्म देता है। स्थायी सुधार के लिए हानिकारक अकाउंट्स व ऐप्स हटाएँ और नेक संगति अपनाएँ।"
+      },
+      "actionSteps": {
+        "ur": [
+          "سوشل میڈیا سے تمام فحش، غیبت یا گناہ پر ابھارنے والے صفحات فوراً ان فالو کریں۔",
+          "رات کو تنہائی میں فون استعمال کرنے کی عادت ترک کریں۔",
+          "نیک، ایماندار اور خیر خواہ دوستوں اور مسجد کی صحبت اختیار کریں۔"
+        ],
+        "en": [
+          "Unfollow and block all accounts, channels, or groups that trigger sin, gossip, or immodesty.",
+          "Keep phones outside the bedroom or set strict bedtime limits to avoid isolated scrolling.",
+          "Build weekly rhythms around the mosque, beneficial learning, and trustworthy friends."
+        ],
+        "ar": [
+          "إلغاء متابعة كل حساب أو مجموعة تثير الشهوة أو الغيبة.",
+          "تجنب استخدام الهاتف في الخلوة المتأخرة ليلاً.",
+          "الارتباط بالمسجد وصحبة الصالحين ومجالس العلم."
+        ],
+        "hi": [
+          "सोशल मीडिया से अश्लीलता या ग़ीबत फैलाने वाले सभी अकाउंट तुरंत अनफॉलो करें।",
+          "रात में अकेले फ़ोन चलाने की आदत छोड़ें।",
+          "नेक दोस्तों, मस्जिद और उपयोगी दिनचर्या से जुड़ें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 9,
+          "startAyah": 119,
+          "endAyah": 119,
+          "contextNote": {
+            "ur": "تقویٰ کے ساتھ سچے اور نیک لوگوں کی صحبت اختیار کرنے کا حکم۔",
+            "en": "Command to combine God-consciousness with keeping the company of the truthful.",
+            "ar": "الأمر بملازمة الصادقين مع التقوى.",
+            "hi": "तक़वा के साथ सच्चे और नेक लोगों की संगति का आदेश।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_6412"],
+      "sourceLinks": [
+        { "title": "Quran 9:119 (quran.com)", "url": "https://quran.com/9/119" }
+      ]
+    },
+    {
+      "id": "concealing_past_sins",
+      "order": 12,
+      "title": {
+        "ur": "توبہ کے بعد گزشتہ گناہوں پر پردہ پوشی",
+        "en": "Concealing Past Sins After Repentance (No Public Exposure)",
+        "ar": "ستر الذنوب الماضية بعد التوبة وعدم المجاهرة",
+        "hi": "तौबा के बाद पुराने गुनाहों पर पर्दा रखना"
+      },
+      "summary": {
+        "ur": "جب اللہ نے کسی بندے کے گناہ پر پردہ ڈال دیا ہو تو اسے لوگوں کے سامنے بیان نہ کرے؛ صرف اللہ سے معافی مانگے۔",
+        "en": "When Allah has concealed a person's sin, they must not expose or boast about it to others—repent privately between oneself and Allah.",
+        "ar": "إذا ستر الله العبد في معصية فعليه أن يستتر بستر الله ولا يكشفها للناس، ويتوب فيما بينه وبين ربه.",
+        "hi": "जब अल्लाह ने किसी गुनाह पर पर्दा डाल रखा हो, तो उसे लोगों के सामने बयान न करें; केवल अल्लाह से माफ़ी माँगें।"
+      },
+      "detailedGuidance": {
+        "ur": "صحیح بخاری (6069) اور صحیح مسلم (2990) میں گناہوں کو کھلم کھلا بیان کرنے (مجاہرہ) پر شدید وعید ہے۔ اسلام میں کسی پادری یا شخص کے سامنے اعترافِ گناہ کا تصور نہیں بلکہ بندہ براہِ راست اللہ کے سامنے توبہ کرتا ہے۔ البتہ اگر کسی مخصوص شخص کا مالی یا قانونی حق ادا کرنا ہو تو وہ حق لوٹایا جائے گا، اور اگر طبی یا شرعی مشورہ ناگزیر ہو تو صرف ضرورت کی حد تک کسی بااعتماد عالم یا معالج سے رازداری میں رہنمائی لی جا سکتی ہے۔",
+        "en": "Sahih al-Bukhari (6069) and Sahih Muslim (2990) warn gravely against publicly exposing one's own sins (Mujaharah). Islam has no requirement to confess private sins to other people—repentance is directly between the servant and Allah. Where another person's financial right must be returned, restore it discreetly; and if religious or medical guidance is needed, seek it confidentially from a trustworthy scholar or professional without gratuitous detail.",
+        "ar": "نهت السنة الصحيحة عن المجاهرة بالمعاصي، فالتوبة تكون بين العبد وربه سراً، ولا يُخبر بها أحداً إلا عند الحاجة لرد حق أو استفتاء عالم ثقة بقدر الضرورة.",
+        "hi": "सहीह बुख़ारी (6069) में गुनाहों को खुलेआम बयान करने से सख़्त मना किया गया है। इस्लाम में तौबा सीधे अल्लाह के सामने होती है; ज़रूरत पड़ने पर गोपनीय रूप से योग्य आलिम या चिकित्सक से सलाह ली जा सकती है।"
+      },
+      "actionSteps": {
+        "ur": [
+          "اپنے گزشتہ گناہوں کو دوستوں، سوشل میڈیا یا منگیتر/شریکِ حیات کے سامنے قصے بنا کر بیان نہ کریں۔",
+          "اللہ کی ستاری (پردہ پوشی) پر شکر ادا کریں اور خاموشی سے اصلاح کریں۔",
+          "دوسروں کے نجی عیوب پر بھی پردہ ڈالیں۔"
+        ],
+        "en": [
+          "Never narrate or boast about past sins to friends, online audiences, or casual acquaintances.",
+          "Thank Allah for concealing your faults and reform quietly and sincerely.",
+          "Conceal the private faults of others unless preventing active harm or fulfilling legal testimony."
+        ],
+        "ar": [
+          "عدم التحدث عن الذنوب الماضية أمام الناس أو في وسائل التواصل.",
+          "شكر الله على ستره والمبادرة بالإصلاح في الخفاء.",
+          "الستر على عيوب الآخرين ما لم يكن هناك ضرر يتطلب التنبيه."
+        ],
+        "hi": [
+          "अपने पुराने गुनाहों को दोस्तों या सोशल मीडिया पर बयान न करें।",
+          "अल्लाह की पर्दापोशी पर शुक्र अदा करें और चुपचाप सुधार करें।",
+          "दूसरों की निजी कमियों पर भी पर्दा डालें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 4,
+          "startAyah": 110,
+          "endAyah": 110,
+          "contextNote": {
+            "ur": "جو برائی کر کے اللہ سے مغفرت مانگے وہ اللہ کو بخشنے والا مہربان پائے گا۔",
+            "en": "Whoever does wrong and then seeks Allah's forgiveness will find Allah Forgiving and Merciful.",
+            "ar": "من يعمل سوءاً ثم يستغفر الله يجد الله غفوراً رحيماً.",
+            "hi": "जो बुराई करके अल्लाह से माफ़ी माँगे, वह अल्लाह को क्षमाशील व दयावान पाएगा।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_6069", "muslim_2990"],
+      "sourceLinks": [
+        { "title": "Sahih al-Bukhari 6069 (sunnah.com)", "url": "https://sunnah.com/bukhari:6069" }
+      ]
+    },
+    {
+      "id": "balance_fear_and_hope",
+      "order": 13,
+      "title": {
+        "ur": "خوفِ الٰہی اور امیدِ رحمت کے درمیان توازن",
+        "en": "Balancing Reverent Fear (Khawf) and Hope (Raja)",
+        "ar": "التوازن بين الخوف والرجاء",
+        "hi": "अल्लाह के डर (ख़ौफ़) और उम्मीद (रजा) में संतुलन"
+      },
+      "summary": {
+        "ur": "مومن اللہ کے عذاب سے بے خوف نہیں ہوتا اور اس کی رحمت سے مایوس نہیں ہوتا؛ دونوں کا توازن استقامت عطا کرتا ہے۔",
+        "en": "A believer neither feels arrogantly secure from Allah's punishment nor despairs of His mercy; balanced fear and hope sustain steadfastness.",
+        "ar": "المؤمن يسير إلى الله بجناحي الخوف والرجاء، فلا يأمن مكر الله ولا يقنط من رحمته.",
+        "hi": "मोमिन न तो अल्लाह के अज़ाब से बेख़ौफ़ होता है और न उसकी रहमत से निराश—दोनों का संतुलन स्थिरता देता है।"
+      },
+      "detailedGuidance": {
+        "ur": "علمائے سلف فرماتے ہیں کہ خوف اور امید پرندے کے دو پروں کی مانند ہیں اور محبت اس کا سر ہے۔ اگر صرف خوف غالب آ جائے تو انسان مایوس ہو جاتا ہے، اور اگر صرف بے لگام امید ہو تو انسان گناہوں پر دلیر ہو جاتا ہے۔ صحت اور طاقت کی حالت میں خوفِ الٰہی گناہ سے بچاتا ہے، اور ندامت و بیماری کی حالت میں اللہ کی رحمت کی امید دل کو تھامتی ہے۔",
+        "en": "Classical scholars compare fear (Khawf) and hope (Raja) to the two wings of a bird flying toward Allah, with love as its head. Fear without hope leads to despair; hope without fear breeds complacency in sin. During moments of temptation, reverent awe of Allah restrains the soul; during moments of remorse or illness, hope in Allah's vast mercy lifts the heart.",
+        "ar": "الخوف والرجاء كجناحي الطائر؛ إذا غلب الخوف بلا رجاء أوقع في القنوط، وإذا غلب الرجاء بلا خوف أوقع في الأمن من مكر الله، والاعتدال بينهما يثمر الاستقامة.",
+        "hi": "विद्वानों के अनुसार डर और उम्मीद पक्षी के दो पंखों की तरह हैं। बिना उम्मीद का डर निराशा देता है और बिना डर की उम्मीद गुनाह पर बेबाक बनाती है—दोनों का संतुलन ही सही मार्ग है।"
+      },
+      "actionSteps": {
+        "ur": [
+          "جب گناہ کی خواہش ابھرے تو اللہ کی نگرانی اور آخرت کی جوابدہی یاد کریں۔",
+          "جب گناہ کے بعد شرمندگی ہو تو اللہ کی رحمت اور توبہ کی قبولیت کی آیات پڑھیں۔",
+          "اپنی عبادت پر کبھی غرور نہ کریں بلکہ اللہ کے فضل سے قبولیت کی دعا کریں۔"
+        ],
+        "en": [
+          "When tempted to sin, invoke awe of Allah's watchfulness and accountability.",
+          "When overwhelmed by guilt after sin, turn to verses of Allah's mercy and immediate Tawbah.",
+          "Never feel complacent about your good deeds; continually ask Allah for steadfastness."
+        ],
+        "ar": [
+          "استحضار الخوف ومراقبة الله عند همّ النفس بالمعصية.",
+          "استحضار سعة الرحمة عند الندم والانكسار.",
+          "سؤال الله الثبات وحسن الخاتمة دائماً."
+        ],
+        "hi": [
+          "गुनाह का विचार आए तो अल्लाह की निगरानी और आख़िरत के हिसाब को याद करें।",
+          "पछतावे के समय अल्लाह की रहमत की आयतें पढ़ें।",
+          "अपनी नेकियों पर घमंड न करें और हमेशा स्थिरता की दुआ करें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 15,
+          "startAyah": 49,
+          "endAyah": 50,
+          "contextNote": {
+            "ur": "اللہ کی مغفرت و رحمت اور اس کے دردناک عذاب دونوں کا متوازن ذکر۔",
+            "en": "Side-by-side Quranic balance announcing both Allah's forgiving mercy and the severity of His punishment.",
+            "ar": "جمع قرآني متوازن بين سعة المغفرة وشدة العذاب.",
+            "hi": "अल्लाह की अपार क्षमा और उसके कठोर दंड दोनों का संतुलित उल्लेख।"
+          }
+        }
+      ],
+      "hadithIds": ["bukhari_7405"],
+      "sourceLinks": [
+        { "title": "Quran 15:49-50 (quran.com)", "url": "https://quran.com/15/49-50" }
+      ]
+    },
+    {
+      "id": "making_up_obligations_guidance",
+      "order": 14,
+      "title": {
+        "ur": "فوت شدہ فرائض (قضا) کی ادائیگی اور مستند علمی رہنمائی",
+        "en": "Making Up Missed Obligations (Qada) & Seeking Qualified Guidance",
+        "ar": "قضاء الفرائض الفائتة وطلب الإرشاد العلمي الموثوق",
+        "hi": "छूटे हुए फ़र्ज़ (क़ज़ा) की अदायगी और योग्य मार्गदर्शन"
+      },
+      "summary": {
+        "ur": "توبہ کے بعد فوت شدہ روزوں، زکوٰۃ اور نمازوں کی تلافی کے لیے مستند فقہی رہنمائی اور باقاعدہ منصوبہ بندی اختیار کریں۔",
+        "en": "After repenting from neglected pillars (Salah, Ramadan fasts, Zakat), plan systematically to fulfill due obligations and consult qualified scholars where schools differ.",
+        "ar": "بعد التوبة من التقصير في الفرائض كالصلاة والصوم والزكاة يُبادر التائب بأداء ما في ذمته مع استشارة أهل العلم المعتبرين.",
+        "hi": "छूटी हुई नमाज़, रोज़े या ज़कात से तौबा के बाद उनकी भरपाई की नियमित योजना बनाएँ और योग्य आलिम से मार्गदर्शन लें।"
+      },
+      "detailedGuidance": {
+        "ur": "اگر کسی نے ماضی میں فرض زکوٰۃ ادا نہیں کی یا رمضان کے روزے چھوڑے ہیں تو سچی توبہ کے ساتھ گزشتہ برسوں کی واجب زکوٰۃ کا حساب لگا کر ادا کرنا اور چھوٹے ہوئے روزوں کی قضا رکھنا لازم ہے۔ جان بوجھ کر چھوڑی گئی نمازوں کی قضا کے معاملے میں جمہور فقہاء (حنفی، مالکی، شافعی، حنبلی) قضا کے وجوب کے قائل ہیں جبکہ بعض اہلِ علم سچی توبہ اور کثرتِ نوافل کو کافی سمجھتے ہیں۔ احتیاط اور ذہنی اطمینان کے لیے ہر فرض نماز کے ساتھ ایک یا زائد قضا نماز پڑھنا اور ذاتی معاملات میں مستند مفتی سے مشورہ کرنا بہترین عمل ہے۔",
+        "en": "When repenting from past neglect of Zakat, one must calculate and pay unpaid obligatory Zakat from past years. Missed Ramadan fasts are made up as Qada alongside sincere repentance. Regarding deliberately abandoned prayers, the majority of the four Sunni schools require making them up systematically alongside Tawbah, while a group of scholars hold that sincere repentance and abundant voluntary prayers suffice. Consulting a trusted local scholar helps create a realistic, peaceful plan without burnout.",
+        "ar": "تجب المبادرة بإخراج الزكوات المتأخرة وقضاء ما أُفطر من رمضان، وفي قضاء الصلوات المتروكة عمداً خلاف مشهور بين جمهور المذاهب الأربعة وغيرهم، ويُستحسن سؤال عالم ثقة لوضع خطة عملية متزنة.",
+        "hi": "पिछले वर्षों की बकाया ज़कात का हिसाब कर अदा करना और छूटे हुए रमज़ान के रोज़ों की क़ज़ा रखना ज़रूरी है। छूटी नमाज़ों के विषय में चारों प्रमुख फ़िक़ही मसलकों के अनुसार नियमित क़ज़ा और तौबा करें, तथा निजी मामलों में योग्य आलिम से सलाह लें।"
+      },
+      "actionSteps": {
+        "ur": [
+          "گزشتہ برسوں کی واجب زکوٰۃ کا محتاط تخمینہ لگا کر قسط وار یا یکمشت ادا کریں۔",
+          "فوت شدہ رمضان کے روزے سردیوں یا آسان ایام میں ترتیب سے رکھیں۔",
+          "اگر نمازیں قضا ہوئی ہوں تو روزانہ مقررہ ترتیب (مثلاً ہر نماز کے ساتھ ایک قضا) بنائیں اور مستند عالم سے مشورہ کریں۔"
+        ],
+        "en": [
+          "Estimate unpaid past Zakat carefully and settle it in full or in steady installments.",
+          "Make up missed Ramadan fasts steadily during shorter or easier days.",
+          "For complex personal obligations or oaths, consult a qualified trustworthy Islamic scholar."
+        ],
+        "ar": [
+          "تقدير الزكوات السابقة بدقة وإخراجها فوراً أو بالتدريج المنظم.",
+          "قضاء أيام رمضان الفائتة بخطة منتظمة.",
+          "مراجعة عالم ثقة في القضايا التفصيلية الخاصة."
+        ],
+        "hi": [
+          "पिछले वर्षों की बकाया ज़कात का हिसाब लगाकर अदा करें।",
+          "छूटे हुए रोज़े क्रम से पूरे करें।",
+          "विस्तृत मामलों में किसी भरोसेमंद आलिम से परामर्श करें।"
+        ]
+      },
+      "quranReferences": [
+        {
+          "surahNumber": 2,
+          "startAyah": 222,
+          "endAyah": 222,
+          "contextNote": {
+            "ur": "بے شک اللہ توبہ کرنے والوں اور پاکیزگی اختیار کرنے والوں سے محبت فرماتا ہے۔",
+            "en": "Indeed, Allah loves those who constantly repent and those who purify themselves.",
+            "ar": "إن الله يحب التوابين ويحب المتطهرين.",
+            "hi": "बेशक अल्लाह तौबा करने वालों और पाकीज़गी अपनाने वालों से मोहब्बत करता है।"
+          }
+        }
+      ],
+      "hadithIds": ["muslim_2747a"],
+      "sourceLinks": [
+        { "title": "Quran 2:222 (quran.com)", "url": "https://quran.com/2/222" }
+      ]
+    }
+  ]
+}

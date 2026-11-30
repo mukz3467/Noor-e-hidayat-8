@@ -1,0 +1,596 @@
+{
+  "articleId": "seerah_31_char_orphans_poor_servants",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter examines the Prophet's ﷺ revolutionary ethics of social protection and human dignity toward orphans, widows, the impoverished, domestic servants, laborers, and enslaved people. Primary proofs are drawn from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah, supplemented by Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, Sirat Ibn Hisham, and Ar-Raheeq Al-Makhtum.",
+    "ur": "یہ باب یتیموں، بیواؤں، غریبوں، خادموں، مزدوروں اور غلاموں کے ساتھ نبی کریم ﷺ کے انقلابی اور انسان دوست اخلاق کا تحقیقی مطالعہ پیش کرتا ہے۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تاریخی سیاق کے لیے زاد المعاد، البدایہ والنہایہ، سیرت ابن ہشام اور الرحیق المختوم سے مدد لی گئی ہے۔",
+    "ar": "يدرس هذا الفصل منهج النبي ﷺ في رعاية الأيتام والأرامل والفقراء والخدم والعمال والرقّ، استناداً إلى القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية وزاد المعاد والبداية والنهاية وسيرة ابن هشام والرحيق المختوم.",
+    "hi": "यह अध्याय अनाथों, विधवाओं, निर्धनों, घरेलू सेवकों, श्रमिकों और दासों के प्रति पैग़म्बर मुहम्मद ﷺ की मानवीय गरिमा और सामाजिक संरक्षण की शिक्षाओं का अध्ययन प्रस्तुत करता है। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Exploitation of the Vulnerable in Seventh-Century Society",
+        "ur": "1. تاریخی پس منظر: ساتویں صدی کے معاشرے میں یتیموں، ناداروں اور غلاموں کا استحصال",
+        "ar": "1. الخلفية التاريخية: استغلال اليتامى والفقراء والعبيد قبل الإسلام",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: सातवीं सदी के समाज में अनाथों, निर्धनों और दासों का शोषण"
+      },
+      "paragraphs": {
+        "en": [
+          "Across pre-Islamic Arabia and the surrounding Late Antique empires, vulnerable populations stood largely outside legal protection. Orphaned children routinely saw their inheritance swallowed by greedy guardians; widows without powerful male kin were left destitute or treated as inherited property; debt-ridden poor families were crushed under compounding usury; and enslaved workers or domestic servants were routinely beaten, overworked, starved, and treated as subhuman chattel without rights.",
+          "Having grown up as an orphan himself—sheltered by his grandfather Abd al-Muttalib and uncle Abu Talib—Muhammad ﷺ carried lifelong solidarity with the marginalized. From the earliest Makkan revelations onward, Islam made defending the orphan, feeding the destitute, elevating workers' dignity, and progressively dismantling slavery through dignified brotherhood and emancipation central tests of genuine religion."
+        ],
+        "ur": [
+          "قبل از اسلام عرب اور گردونواح کی سلطنتوں میں معاشرے کے کمزور طبقات عموماً قانونی تحفظ سے محروم تھے۔ یتیم بچوں کی میراث اکثر لالچی سرپرست ہڑپ کر جاتے، بے سہارا بیوائیں کسمپرسی یا ظالمانہ رواجوں کا شکار ہوتیں، مقروض غریب سود کے شکنجے میں پس جاتے، اور غلاموں و خادموں کو مارپیٹ، بھوک اور غیر انسانی سلوک کا سامنا کرنا پڑتا۔",
+          "چونکہ خود محمد ﷺ نے یتیمی کی آغوش میں پرورش پائی تھی، اس لیے آپ کے دل میں محروم طبقات کے لیے گہری ہمدردی تھی۔ ابتدائی مکی وحی ہی سے اسلام نے یتیم کے تحفظ، مسکین کو کھلانے، مزدور کے احترام اور غلاموں کے ساتھ اخوت و آزادی کو حقیقی دینداری کا بنیادی امتحان قرار دیا۔"
+        ],
+        "ar": [
+          "عانى الضعفاء قبل الإسلام من غياب الحماية القانونية والأخلاقية؛ فأُكلت أموال اليتامى، وهُضمت حقوق الأرامل، وأُرهق الفقراء بالربا، وعومل الخدم والعبيد بالقسوة والازدراء.",
+          "وقد نشأ محمد ﷺ يتيماً فشعر بمعاناة المحرومين منذ صغره، وجاءت رسالته منذ بواكير الوحي المكي لتجعل إكرام اليتيم وإطعام المسكين وصيانة كرامة العمال والخدم ومناهضة الاستعباد ركيزةً أساسيةً في صدق الإيمان."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब और प्राचीन साम्राज्यों में कमज़ोर वर्ग प्रायः कानूनी संरक्षण से वंचित थे। अनाथों की संपत्ति हड़प ली जाती थी, विधवाएँ असहाय छोड़ दी जाती थीं, निर्धन सूदखोरी में पिसते थे और सेवकों व दासों के साथ अमानवीय व्यवहार होता था।",
+          "स्वयं अनाथ के रूप में पले-बढ़े मुहम्मद ﷺ के हृदय में वंचितों के प्रति गहरी संवेदना थी। आरंभिक मक्की आयतों से ही इस्लाम ने अनाथ की रक्षा, निर्धन को भोजन, श्रमिक के सम्मान और दासों के प्रति भ्रातृभाव व मुक्ति को सच्ची आस्था की मुख्य कसौटी बना दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fajr 89:17–18 and Surah al-Balad 90:12–16 (Condemning neglect of orphans and urging emancipation and feeding the poor)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/90/12-16"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Early Roots: The Orphan of Makkah and Embracing Freedmen and the Poor",
+        "ur": "2. ابتدائی بنیادیں: مکہ کا یتیم اور کمزوروں و آزاد کردہ غلاموں سے اپنائیت",
+        "ar": "2. الجذور المبكرة: نشأته يتيماً واحتضاؤه للمستضعفين والموالي",
+        "hi": "2. आरंभिक जड़ें: मक्का का अनाथ और निर्धनों व सेवकों के प्रति आत्मीयता"
+      },
+      "paragraphs": {
+        "en": [
+          "Even before prophethood, Muhammad ﷺ freed Zayd ibn Harithah (RA)—an enslaved boy gifted to him by Khadijah (RA)—and loved him so profoundly that when Zayd's biological father and uncle finally located him in Makkah to bring him home, Zayd voluntarily chose to remain with Muhammad ﷺ over returning to his own tribe! Similarly, in Makkah, the Prophet ﷺ stood loyally beside persecuted enslaved believers such as Bilal ibn Rabah (RA), Ammar ibn Yasir (RA), Sumayyah (RA), and Khabbab (RA), encouraging Abu Bakr (RA) to buy and emancipate tortured enslaved Muslims.",
+          "Upon arriving in Madinah, he established the Suffah shelter directly inside al-Masjid an-Nabawi for penniless migrants and orphans, ensuring the poorest residents lived right at the spiritual heart of the community rather than pushed to invisible slums."
+        ],
+        "ur": [
+          "بعثت سے قبل ہی نبی کریم ﷺ نے حضرت خدیجہ رضی اللہ عنہا کے ہبہ کیے ہوئے غلام زید بن حارثہ رضی اللہ عنہ کو آزاد فرمایا اور ان سے اتنی شفقت رکھی کہ جب زید کے حقیقی والد اور چچا انہیں مکہ سے واپس لینے آئے تو زید نے اپنے قبیلے کے بجائے محمد ﷺ کے ساتھ رہنے کو ترجیح دی! اسی طرح مکہ میں آپ نے حضرت بلال، حضرت عمار، حضرت سمیہ اور حضرت خباب رضی اللہ عنہم جیسے مظلوم غلاموں کا ساتھ دیا اور حضرت ابوبکر صدیق نے انہیں خرید کر آزاد کرایا۔",
+          "مدینہ پہنچ کر آپ نے مسجدِ نبوی ہی کے اندر بے گھر ناداروں اور طالب علموں کے لیے 'صفہ' قائم کیا تاکہ کمزور ترین افراد معاشرے کے حاشیے پر نہیں بلکہ روحانی مرکز میں عزت کے ساتھ رہیں۔"
+        ],
+        "ar": [
+          "حتى قبل البعثة أعتق محمد ﷺ زيد بن حارثة رضي الله عنه وأكرمه حتى آثر زيد البقاء معه على الرجوع مع أبيه وعمه إلى قبيلته! وفي مكة وقف ﷺ مع المستضعفين كبلال وعمار وسمية وخباب رضي الله عنهم، وشجع على عتق الرقاب.",
+          "وعند قدومه المدينة أنشأ الصفة في قلب المسجد النبوي لفقراء المهاجرين، فصار الفقراء في صدارة المجتمع لا على هامشه."
+        ],
+        "hi": [
+          "नबुव्वत से पहले ही मुहम्मद ﷺ ने ज़ैद बिन हारिसा (रज़ि.) को मुक्त कर इतना स्नेह दिया कि जब ज़ैद के पिता उन्हें लेने आए तो ज़ैद ने अपने क़बीले के बजाय मुहम्मद ﷺ के साथ रहना चुना। मक्का में वे बिलाल, अम्मार और ख़ब्बाब (रज़ि.) जैसे उत्पीड़ित दासों के साथ खड़े रहे।",
+          "मदीना पहुँचकर उन्होंने मस्जिद-ए-नबवी के भीतर ही निर्धनों और गृहविहीन लोगों के लिए 'सुफ़्फ़ा' की व्यवस्था की ताकि सबसे निर्धन लोग समाज के हाशिये पर नहीं बल्कि केंद्र में सम्मान से रहें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham (As-Sirah an-Nabawiyyah)",
+          "author": "Abd al-Malik ibn Hisham",
+          "referenceDetail": "Story of Zayd ibn Harithah's voluntary choice to stay with the Prophet ﷺ and early emancipation of oppressed believers",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Living Examples: Anas's Ten Years of Service, Abu Mas'ud's Rebuke, and Eating with the Poor",
+        "ur": "3. زندہ عملی مثالیں: حضرت انس کی دس سالہ خدمت، ابو مسعود کو تنبیہ اور مساکین کے ساتھ کھانا",
+        "ar": "3. شواهد حية: عشر سنين من خدمة أنس، وموقف أبي مسعود، ومجالسة المساكين",
+        "hi": "3. जीवंत उदाहरण: अनस की दस वर्षों की सेवा, अबू मसऊद को चेतावनी और निर्धनों के साथ भोजन"
+      },
+      "paragraphs": {
+        "en": [
+          "Perhaps the most astonishing personal testimony to how the Prophet ﷺ treated servants comes from Anas ibn Malik (RA), who entered his household as a ten-year-old boy and served him continuously for a full decade until the Prophet's ﷺ passing. In Sahih al-Bukhari (6038) and Sahih Muslim (2309), Anas swears plainly: 'I served the Messenger of Allah ﷺ for ten years. By Allah, he never once said even \"Uff!\" (an expression of irritation) to me; he never said about something I did, \"Why did you do that?\" nor about something I failed to do, \"Why did you not do that?\"' When the Prophet ﷺ sent young Anas on an errand and found him distracted playing with neighborhood children in the street (Sahih Muslim 2310), he did not shout or strike him; he playfully held the back of Anas's neck, smiled warmly, and gently asked: 'O little Unays, did you go where I sent you?'",
+          "Equally uncompromising was his defense of abused servants. In Sahih Muslim (1657), Abu Mas'ud al-Ansari (RA) recalls whipping his enslaved boy in a moment of anger when he heard a firm voice behind him: 'Know, O Abu Mas'ud, that Allah has more power over you than you have over this boy!' Turning around to see the Messenger of Allah ﷺ, Abu Mas'ud dropped the whip in trembling remorse and cried: 'He is free for the sake of Allah!' The Prophet ﷺ replied: 'Had you not freed him, the Fire would have scorched you.'",
+          "Toward orphans and the impoverished, his love was equally concrete. When he noticed an orphan crying or neglected, he comforted him tenderly; when orphans of his own martyred cousin Ja'far ibn Abi Talib (RA) were left fatherless after Mu'tah (8 AH), he ordered his family to prepare food for Ja'far's grieving children, stroked their heads, and personally assumed their guardianship. He regularly shared humble meals with Ahl as-Suffah, refused to turn away even a poor Black woman who swept the mosque—and when she died and companions buried her quietly at night without waking him (Sahih al-Bukhari 458), he reproached them lovingly and went straight to her grave to offer funeral prayer for her."
+        ],
+        "ur": [
+          "خادموں کے ساتھ نبی کریم ﷺ کے برتاؤ کی سب سے حیرت انگیز گواہی حضرت انس بن مالک رضی اللہ عنہ کی ہے جو دس برس کی عمر میں آپ کی خدمت میں آئے اور وصال تک پورے دس سال ساتھ رہے۔ صحیح البخاری (6038) اور صحیح مسلم (2309) میں وہ قسم کھا کر فرماتے ہیں: 'میں نے دس سال رسول اللہ ﷺ کی خدمت کی؛ اللہ کی قسم آپ نے کبھی مجھے اف تک نہیں کہا، نہ کسی کیے ہوئے کام پر یہ فرمایا کہ یہ کیوں کیا، اور نہ چھوڑے ہوئے کام پر کہ یہ کیوں نہ کیا۔' ایک بار آپ نے ننھے انس کو کسی کام سے بھیجا اور وہ گلی میں بچوں کے ساتھ کھیلنے میں مشغول ہو گئے (صحیح مسلم 2310) تو آپ نے ڈانٹنے کے بجائے مسکراتے ہوئے پیار سے فرمایا: 'اے ننھے انیس! کیا تم وہاں گئے تھے جہاں میں نے بھیجا تھا؟'",
+          "ماتحتوں پر ظلم کے خلاف آپ کا موقف نہایت دوٹوک تھا۔ صحیح مسلم (1657) میں حضرت ابومسعود انصاری رضی اللہ عنہ غصے میں اپنے غلام کو مار رہے تھے کہ پیچھے سے آواز آئی: 'ابومسعود! جان لو کہ اللہ تم پر اس سے کہیں زیادہ قدرت رکھتا ہے جتنی تم اس غلام پر رکھتے ہو!' مڑ کر دیکھا تو رسول اللہ ﷺ کھڑے تھے؛ ابومسعود کے ہاتھ سے کوڑا گر گیا اور عرض کیا: 'یہ اللہ کی رضا کے لیے آزاد ہے!' آپ نے فرمایا: 'اگر تم اسے آزاد نہ کرتے تو آگ تمہیں چھو لیتی۔'",
+          "یتیموں اور مسکینوں کے ساتھ آپ کا برتاؤ اتنا ہی شفیق تھا: غزوۂ موتہ میں حضرت جعفر طیار کی شہادت کے بعد آپ نے ان کے یتیم بچوں کے لیے کھانا بھجوایا اور خود ان کی سرپرستی فرمائی۔ اور مسجدِ نبوی میں جھاڑو دینے والی ایک غریب حبشی خاتون جب رات کو وفات پا گئیں اور صحابہ نے انہیں خاموشی سے دفن کر دیا (صحیح البخاری 458) تو آپ نے ناراضگی کا اظہار فرمایا کہ مجھے خبر کیوں نہ دی، اور خود ان کی قبر پر تشریف لے جا کر نمازِ جنازہ ادا فرمائی۔"
+        ],
+        "ar": [
+          "تبقى شهادة أنس بن مالك رضي الله عنه من أعجب الشهادات الإنسانية في التاريخ؛ ففي صحيح البخاري (6038) وصحيح مسلم (2309) يقول: خدمت رسول الله ﷺ عشر سنين، والله ما قال لي أفٍّ قط، ولا قال لشيء فعلته لمَ فعلت كذا، ولا لشيء تركته ألا فعلت كذا. ولما أرسله في حاجة فالتهى باللعب مع الصبيان في السوق (صحيح مسلم 2310) التقطه برفق وهو يضحك قائلاً: يا أنيس أذهبت حيث أمرتك؟",
+          "وفي حماية المملوكين من الأذى، روى أبو مسعود الأنصاري في صحيح مسلم (1657) أنه كان يضرب غلاماً له فسمع النبي ﷺ خلفه يقول: اعلم أبا مسعود لله أقدر عليك منك عليه! فأعتقه فوراً، فقال ﷺ: أما لو لم تفعل للفحتك النار.",
+          "وكان يرعى الأيتام كأبناء جعفر بن أبي طالب بعد مؤتة، وتفقّد امرأة سوداء فقيرة كانت تقمّ المسجد فلما ماتت ودُفنت ليلاً دون إخباره (صحيح البخاري 458) عاتبهم وذهب إلى قبرها فصلى عليها تكريماً لكرامتها."
+        ],
+        "hi": [
+          "सेवकों के प्रति पैग़म्बर ﷺ के व्यवहार की सबसे अद्भुत गवाही अनस बिन मालिक (रज़ि.) की है, जिन्होंने दस वर्ष की आयु से पूरे दस साल उनकी सेवा की। सहीह अल-बुख़ारी (6038) और सहीह मुस्लिम (2309) में वे कहते हैं: 'मैंने दस वर्ष अल्लाह के रसूल ﷺ की सेवा की; उन्होंने कभी मुझे उफ़ तक नहीं कहा, न किसी किए काम पर डांटा कि ऐसा क्यों किया, न छूटे काम पर कि क्यों नहीं किया।' जब एक बार छोटा अनस काम पर जाते हुए गली में बच्चों के साथ खेलने लगा (सहीह मुस्लिम 2310), तो उन्होंने डांटने के बजाय मुस्कुराते हुए स्नेह से पूछा: 'नन्हे उनैस, क्या तुम वहाँ गए जहाँ मैंने भेजा था?'",
+          "सहीह मुस्लिम (1657) में जब अबू मसऊद अंसारी (रज़ि.) क्रोध में अपने सेवक को पीट रहे थे, तो पैग़म्बर ﷺ ने पीछे से सख़्त चेतावनी दी: 'अबू मसऊद, जान लो कि अल्लाह को तुम पर उससे कहीं अधिक अधिकार है जितना तुम्हें इस लड़के पर है!' इस पर अबू मसऊद ने तुरंत उसे मुक्त कर दिया।",
+          "इसी तरह जब मस्जिद की सफ़ाई करने वाली एक निर्धन महिला का रात में निधन हो गया और साथियों ने उन्हें चुपचाप दफ़ना दिया (सहीह अल-बुख़ारी 458), तो पैग़म्बर ﷺ ने नाराज़गी जताई कि उन्हें क्यों नहीं बताया गया, और स्वयं उनकी क़ब्र पर जाकर उनके लिए प्रार्थना की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6038 (Anas's ten years of service without a single 'Uff') and Hadith 458 (Praying at the grave of the poor woman who swept the mosque)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6038"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2309–2310 (Gentle treatment of young Anas) and Hadith 1657 (Rebuking Abu Mas'ud for striking his servant)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1657"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. People Involved: Servants, Freedmen, Orphans, and Poor Companions Honored by the Prophet ﷺ",
+        "ur": "4. متعلقہ شخصیات: خادم، آزاد کردہ غلام، یتیم اور غریب صحابہ جنہیں آپ ﷺ نے عزت بخشی",
+        "ar": "4. الشخصيات المرتبطة: الموالي والخدم والأيتام والفقراء المكرمون في سيرته ﷺ",
+        "hi": "4. प्रमुख व्यक्तित्व: सेवक, मुक्त दास, अनाथ और निर्धन साथी जिन्हें पैग़म्बर ﷺ ने सम्मान दिया"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet ﷺ did not merely speak kindly to marginalized people—he elevated them into top leadership roles across Madinan society. Bilal ibn Rabah (RA), once a tortured Abyssinian enslaved man, became Islam's first official Muezzin and climbed atop the Ka'bah at the Conquest of Makkah; Zayd ibn Harithah (RA) and later his teenage son Usamah ibn Zayd (RA) were appointed commanders over armies containing senior aristocratic Quraysh companions; Salim Mawla Abi Hudhayfah (RA) was praised as one of the four foremost Quran teachers; and Barakah (Umm Ayman, RA)—his formerly enslaved childhood nurse—was affectionately addressed by him as 'my mother after my mother' (Sahih Muslim 2454).",
+          "Abu Dharr al-Ghifari (RA), after once insulting Bilal by his mother's lineage in a heated moment (Sahih al-Bukhari 30), was gently yet sternly corrected by the Prophet ﷺ and subsequently became the most famous champion of feeding and clothing his own servants identically to himself."
+        ],
+        "ur": [
+          "نبی کریم ﷺ نے محروم طبقات سے محض نرم بات ہی نہیں کی بلکہ انہیں مدینہ کے اعلیٰ ترین مناصب پر فائز فرمایا: سابقہ مظلوم غلام حضرت بلال بن رباح اسلام کے پہلے مؤذن بنے اور فتحِ مکہ کے دن کعبہ کی چھت پر اذان دی؛ حضرت زید بن حارثہ اور ان کے نوجوان بیٹے حضرت اسامہ بن زید کو اکابر صحابہ کے لشکروں کا سپہ سالار بنایا گیا؛ سالم مولیٰ ابی حذیفہ کو قرآن کے چار ممتاز معلمین میں شمار کیا گیا؛ اور بچپن کی خادمہ حضرت ام ایمن کو آپ 'میری ماں کے بعد میری ماں' کہہ کر عزت دیتے تھے۔",
+          "حضرت ابوذر غفاری رضی اللہ عنہ نے جب ایک بار غصے میں حضرت بلال کو ماں کا طعنہ دیا (صحیح البخاری 30) تو آپ نے سخت اصلاح فرمائی، جس کے بعد حضرت ابوذر تمام عمر اپنے خادموں کو بالکل اپنے جیسا کھلانے اور پہنانے کی زندہ مثال بن گئے۔"
+        ],
+        "ar": [
+          "لم يكتف النبي ﷺ بالرفق بالمستضعفين، بل رفعهم إلى أرفع المناصب: فكان بلال بن رباح مؤذن الإسلام الأول، وأمّر زيد بن حارثة ثم ابنه أسامة على جيوش تضم كبار الصحابة، وأوصى بأخذ القرآن عن سالم مولى أبي حذيفة، وبرّ حاضنته أم أيمن قائلاً إنها أمي بعد أمي (صحيح مسلم 2454).",
+          "ولما عيّر أبو ذر بلالاً بأمه (صحيح البخاري 30) عاتبه النبي ﷺ بحزم، فصار أبو ذر بعدها مثالاً نادراً في إطعام خدمه وإلباسهم مما يأكل ويلبس."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ ने वंचित वर्गों को केवल सहानुभूति ही नहीं दी, बल्कि उन्हें समाज के शीर्ष पदों पर प्रतिष्ठित किया: पूर्व में प्रताड़ित हब्शी दास बिलाल (रज़ि.) इस्लाम के पहले मुअज़्ज़िन बने; ज़ैद बिन हारिसा और उनके युवा पुत्र उसामा को वरिष्ठ साथियों की सेना का सेनापति बनाया गया; और बचपन की सेविका उम्म ऐमन को वे 'मेरी माँ के बाद मेरी माँ' कहकर सम्मान देते थे।",
+          "अबू ज़र (रज़ि.) को जब एक बार बिलाल के प्रति अनुचित टिप्पणी पर सख़्त सुधार मिला (सहीह अल-बुख़ारी 30), तो वे जीवनभर अपने सेवकों को बिल्कुल अपने जैसा भोजन और वस्त्र देने के जीवंत आदर्श बन गए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 30 (Brotherhood of servants — feeding, clothing, and not overburdening them)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:30"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2454 (Honoring Umm Ayman RA and visiting her lovingly)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2454"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Social Context: The Suffah, Orphans' Homes, and the Madinan Labor Market",
+        "ur": "5. مقامات اور سماجی تناظر: صفہ، یتیموں کے گھر اور مدینہ کی محنت کش دنیا",
+        "ar": "5. الأماكن والسياق الاجتماعي: الصفة وبيوت الأيتام وسوق العمل بالمدينة",
+        "hi": "5. स्थान और सामाजिक संदर्भ: सुफ़्फ़ा, अनाथों के घर और मदीना का श्रम-बाज़ार"
+      },
+      "paragraphs": {
+        "en": [
+          "Social protection under the Prophet ﷺ operated seamlessly across every space of Madinah. Inside al-Masjid an-Nabawi, the Suffah housed and fed homeless students and migrants. Across household kitchens, the Prophet ﷺ instructed hosts in Sahih al-Bukhari (2557) to invite the servant who cooked the meal to sit and eat with the family—or at least hand them generous portions first. In Madinah's farms and workshops, laborers were guaranteed fair, timely pay, reinforced by the stern Hadith Qudsi in Sahih al-Bukhari (2227) declaring that Allah Himself will stand as the adversary on Judgment Day against any employer who takes a worker's full labor and withholds his wage."
+        ],
+        "ur": [
+          "مدینہ کے ہر گوشے میں سماجی تحفظ کا یہ نظام متحرک تھا: مسجدِ نبوی کا صفہ بے گھر ناداروں کی پناہ گاہ تھا؛ گھروں میں صحیح البخاری (2557) کے تحت حکم دیا گیا کہ کھانا پکانے والے خادم کو ساتھ بٹھا کر کھلایا جائے یا پہلے اسے عمدہ حصہ دیا جائے؛ اور مدینہ کے کھیتوں و کارخانوں میں مزدوروں کی اجرت کے تحفظ کے لیے صحیح البخاری (2227) کی حدیثِ قدسی میں اعلان کیا گیا کہ مزدور سے پورا کام لے کر اجرت نہ دینے والے کا قیامت کے دن خود اللہ تعالیٰ مدعی ہوگا۔"
+        ],
+        "ar": [
+          "انتشرت مظلة الرعاية في كل أرجاء المدينة: الصفة لإيواء الفقراء في المسجد، والبيوت حيث أمر ﷺ بإجلاس الخادم الذي أعد الطعام ليأكل معهم أو إعطائه منه (البخاري 2557)، وميادين العمل حيث أعلن الحديث القدسي في صحيح البخاري (2227) أن الله خصم يوم القيامة لرجل استأجر أجيراً فاستوفى منه ولم يعطه أجره."
+        ],
+        "hi": [
+          "मदीना के हर क्षेत्र में सामाजिक संरक्षण सक्रिय था: मस्जिद का सुफ़्फ़ा गृहविहीन लोगों का आश्रय था; घरों में सहीह अल-बुख़ारी (2557) के अंतर्गत भोजन पकाने वाले सेवक को साथ बैठाकर खिलाने का निर्देश दिया गया; और श्रम-बाज़ार में सहीह अल-बुख़ारी (2227) की हदीस-ए-क़ुदसी में घोषणा की गई कि जो नियोक्ता श्रमिक से पूरा काम लेकर उसकी मजदूरी न दे, प्रलय के दिन स्वयं अल्लाह उसके विरुद्ध वादी होगा।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2227 (Allah is the adversary of anyone who withholds a worker's wage) and Hadith 2557 (Sharing food with the servant who cooked it)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2227"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Protecting the Orphan, Feeding the Poor, and Freeing Captives",
+        "ur": "6. قرآنی دلائل: یتیم کی دل جوئی، مسکین کی کفالت اور گردنیں آزاد کرانا",
+        "ar": "6. الأدلة القرآنية: صون اليتيم وإطعام المسكين وفك الرقاب",
+        "hi": "6. क़ुरआनी प्रमाण: अनाथ की रक्षा, निर्धन को भोजन और बंधनों से मुक्ति"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran makes care for orphans and the poor a litmus test of whether one truly believes in Judgment Day. Surah al-Ma'un (107:1–3) asks pointedly: 'Have you seen the one who denies the Day of Recompense? For that is the one who drives away the orphan and does not encourage the feeding of the poor.' Surah ad-Duha (93:6–10) tenderly links the Prophet's ﷺ own childhood to his lifelong ethical command: 'Did He not find you an orphan and give you refuge? ... So as for the orphan, do not oppress him (fa-la taqhar); and as for the petitioner, do not repel him (fa-la tanhar).'",
+          "Legally, Surah an-Nisa (4:2 and 4:10) criminalizes devouring orphans' property in terrifying terms ('They only consume fire into their bellies'), while Surah at-Tawbah (9:60) dedicates mandatory Zakah revenues specifically to the poor, the destitute, debtors, travelers, and freeing those in bondage—establishing the world's first divinely mandated social welfare system."
+        ],
+        "ur": [
+          "قرآنِ مجید یتیموں اور مسکینوں کی نگہداشت کو یومِ آخرت پر ایمان کا پیمانہ قرار دیتا ہے۔ سورۃ الماعون (107:1-3) فرماتی ہے: 'کیا تم نے اس شخص کو دیکھا جو جزا کے دن کو جھٹلاتا ہے؟ یہی وہ ہے جو یتیم کو دھکے دیتا ہے اور مسکین کو کھانا کھلانے کی ترغیب نہیں دیتا۔' سورۃ الضحیٰ (93:6-10) آپ کی اپنی یتیمی کو یاد دلا کر حکم دیتی ہے: 'پس یتیم پر سختی نہ کرو اور سائل کو نہ جھڑکو۔'",
+          "قانونی طور پر سورۃ النساء (4:2 اور 4:10) یتیموں کا مال ناحق کھانے کو پیٹ میں آگ بھرنے کے مترادف قرار دیتی ہے، جبکہ سورۃ التوبہ (9:60) فرض زکوٰۃ کے مصارف میں فقرا، مساکین، قرض داروں اور گردنیں آزاد کرانے کو مقرر کر کے پہلا مستحکم سماجی فلاحی نظام قائم کرتی ہے۔"
+        ],
+        "ar": [
+          "يجعل القرآن الكريم رعاية اليتيم والمسكين معياراً للتصديق بيوم الدين؛ فتقول سورة الماعون (107:1-3): أرأيت الذي يكذب بالدين فذلك الذي يدع اليتيم ولا يحض على طعام المسكين، وتوصي سورة الضحى (93:9-10): فأما اليتيم فلا تقهر وأما السائل فلا تنهر.",
+          "كما تغلظ سورة النساء (4:10) وعيد أكل أموال اليتامى ظلماً، وتخصص سورة التوبة (9:60) مصارف الزكاة للفقراء والمساكين والغارمين وفي الرقاب."
+        ],
+        "hi": [
+          "क़ुरआन मजीद अनाथों और निर्धनों की देखभाल को आस्था की कसौटी बनाता है। सूरह अल-माऊन (107:1-3) कहती है कि धर्म को झुटलाने वाला वही है जो अनाथ को दुत्कारता है और निर्धन को भोजन कराने के लिए प्रेरित नहीं करता। सूरह अद-दुहा (93:9-10) आदेश देती है: 'अनाथ पर अत्याचार न करो और याचक को न झिड़को।'",
+          "सूरह अन-निसा (4:10) अनाथों की संपत्ति हड़पने की कठोर निंदा करती है और सूरह अत-तौबा (9:60) अनिवार्य ज़कात को निर्धनों, कर्जदारों और बंधनों से मुक्ति के लिए निर्धारित करती है।"
+        ]
+      },
+      "arabicQuote": "فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ ﴿٩﴾ وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ",
+      "quoteTranslation": {
+        "en": "So as for the orphan, do not oppress him; and as for the petitioner, do not repel him. (Surah ad-Duha 93:9–10)",
+        "ur": "پس یتیم پر سختی نہ کرو اور سائل کو نہ جھڑکو۔ (سورۃ الضحیٰ 93:9-10)",
+        "ar": "سورة الضحى (93:9-10): وصية قرآنية خالدة بصون كرامة اليتيم والفقير السائل.",
+        "hi": "अतः अनाथ पर कठोरता न करो और याचक को न झिड़को। (सूरह अद-दुहा 93:9-10)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah ad-Duha 93:9–10, Surah al-Ma'un 107:1–3, Surah an-Nisa 4:10, and Surah at-Tawbah 9:60",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/93/9-10"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Closeness in Paradise for Orphan Care and Dignity of Workers",
+        "ur": "7. مستند احادیث: کفیلِ یتیم کی جنت میں رفاقت، بیوہ و مسکین کی مدد اور مزدور کی عزت",
+        "ar": "7. الأدلة من الحديث الصحيح: كافل اليتيم في الجنة والساعي على الأرملة والمسكين وكرامة الخدم",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: अनाथ-संरक्षक की जन्नत में निकटता, विधवा-निर्धन की सहायता और श्रमिक का सम्मान"
+      },
+      "paragraphs": {
+        "en": [
+          "In Sahih al-Bukhari (5304 and 6005) and Sahih Muslim (2983), Sahl ibn Sa'd (RA) narrates one of the most cherished prophetic promises: 'I and the one who sponsors and cares for an orphan—whether related or unrelated—will be in Paradise like these two,' holding up his forefinger and middle finger slightly apart. Immediately alongside it stands Sahih al-Bukhari (5353 and 6006) and Sahih Muslim (2982): 'The one who strives on behalf of a widow and a poor person is like one who strives in the path of Allah—or like one who prays continuously at night and fasts continuously by day.'",
+          "For domestic helpers and enslaved laborers, Sahih al-Bukhari (30 and 2545) and Sahih Muslim (1661) establish an unprecedented charter of dignity: 'They are your brothers whom Allah has placed under your hands; whoever has his brother under his authority must feed him from what he eats and clothe him from what he wears, and must not burden them with work that overwhelms them—and if you assign them a heavy task, help them yourselves.' Moreover, in Sahih Muslim (2249), he even forbade degrading linguistic labels ('my slave / my slave-girl'), instructing people to address helpers affectionately as 'my young man' (fataya) and 'my young woman' (fatati)."
+        ],
+        "ur": [
+          "صحیح البخاری (5304 اور 6005) اور صحیح مسلم (2983) میں حضرت سہل بن سعد رضی اللہ عنہ سے نہایت محبوب بشارت مروی ہے: 'میں اور یتیم کی کفالت کرنے والا جنت میں ان دو انگلیوں کی طرح قریب ہوں گے'—اور آپ نے شہادت اور درمیانی انگلی کو ملا کر اشارہ فرمایا۔ اسی کے ساتھ صحیح البخاری (5353 اور 6006) اور صحیح مسلم (2982) میں بیوہ اور مسکین کے لیے دوڑ دھوپ کرنے والے کو مجاہد فی سبیل اللہ اور شب بیدار صائم الدہر کے برابر قرار دیا گیا۔",
+          "خادموں اور غلاموں کے لیے صحیح البخاری (30 اور 2545) اور صحیح مسلم (1661) میں تاریخی منشور دیا گیا: 'وہ تمہارے بھائی ہیں جنہیں اللہ نے تمہارے ماتحت کیا ہے؛ انہیں وہی کھلاؤ جو خود کھاتے ہو، ویسا ہی پہناؤ جیسا خود پہنتے ہو، ان کی طاقت سے بڑھ کر بوجھ نہ ڈالو اور اگر مشکل کام دو تو خود ان کی مدد کرو۔' نیز صحیح مسلم (2249) میں انہیں توہین آمیز القاب کے بجائے پیار سے 'میرے نوجوان' (فتای) اور 'میری بیٹی/لڑکی' (فتاتی) کہہ کر پکارنے کا حکم دیا۔"
+        ],
+        "ar": [
+          "في صحيح البخاري (5304 و6005) وصحيح مسلم (2983) قال النبي ﷺ: أنا وكافل اليتيم في الجنة هكذا وأشار بالسبابة والوسطى. وفي صحيح البخاري (5353 و6006) وصحيح مسلم (2982): الساعي على الأرملة والمسكين كالمجاهد في سبيل الله أو القائم الليل الصائم النهار.",
+          "وللخدم والمملوكين وضع ﷺ ميثاقاً إنسانياً فريداً في صحيح البخاري (30 و2545) وصحيح مسلم (1661): إخوانكم خولكم جعلهم الله تحت أيديكم، فأطعموهم مما تأكلون وألبسوهم مما تلبسون ولا تكلفوهم ما يغلبهم فإن كلفتموهم فأعينوهم. ونهى في صحيح مسلم (2249) عن النداء المهين وأمر بمناداتهم بـ(فتاي وفتاتي)."
+        ],
+        "hi": [
+          "सहीह अल-बुख़ारी (5304 और 6005) तथा सहीह मुस्लिम (2983) में पैग़म्बर ﷺ ने अपनी तर्जनी और मध्यमा उँगलियों को मिलाकर कहा: 'मैं और अनाथ की देखभाल करने वाला जन्नत में इन दो उँगलियों की तरह निकट होंगे।' सहीह अल-बुख़ारी (5353 और 6006) तथा सहीह मुस्लिम (2982) में विधवा और निर्धन की सहायता के लिए प्रयासरत व्यक्ति को निरंतर उपासना करने वाले के समान बताया।",
+          "सेवकों और दासों के लिए सहीह अल-बुख़ारी (30 और 2545) तथा सहीह मुस्लिम (1661) में ऐतिहासिक अधिकार-पत्र दिया: 'वे तुम्हारे भाई हैं; उन्हें वही खिलाओ जो तुम खाते हो, वैसा ही पहनाओ जैसा तुम पहनते हो, उन पर उनकी क्षमता से अधिक बोझ न डालो और यदि कठिन कार्य दो तो स्वयं उनकी सहायता करो।'"
+        ]
+      },
+      "arabicQuote": "أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَا، وَأَشَارَ بِالسَّبَّابَةِ وَالْوُسْطَى",
+      "quoteTranslation": {
+        "en": "I and the one who cares for an orphan will be in Paradise like this—and he held up his forefinger and middle finger together. (Sahih al-Bukhari 5304 & 6005; Sahih Muslim 2983)",
+        "ur": "میں اور یتیم کی کفالت کرنے والا جنت میں اس طرح (قریب) ہوں گے—اور آپ نے شہادت اور درمیانی انگلی سے اشارہ فرمایا۔ (صحیح البخاری 5304 و 6005؛ صحیح مسلم 2983)",
+        "ar": "متفق عليه: صحيح البخاري (5304 و6005) وصحيح مسلم (2983) في شرف كفالة اليتيم.",
+        "hi": "मैं और अनाथ का संरक्षण करने वाला जन्नत में इस प्रकार निकट होंगे—और उन्होंने अपनी तर्जनी तथा मध्यमा उँगली मिलाकर दिखाई। (सहीह अल-बुख़ारी 5304 व 6005; सहीह मुस्लिम 2983)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5304 & 6005 (Sponsor of an orphan) and Hadith 5353 & 6006 (Supporter of widows and the poor)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6005"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1661 (Dignity and brotherhood of servants) and Hadith 2249 (Respectful forms of address for helpers)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1661"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Dignified Guardianship (Kafalah) and Progressive Emancipation",
+        "ur": "8. علمی تشریحات: کفالتِ یتیم کا نظام اور غلامی کے تدریجی خاتمے کی حکمت",
+        "ar": "8. الشروح العلمية: نظام كفالة اليتيم وتجفيف منابع الرق وتوسيع أبواب العتق",
+        "hi": "8. विद्वानों की व्याख्या: अनाथ-संरक्षण (कफ़ाला) और दास-प्रथा उन्मूलन की क्रमिक नीति"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars explain two subtle structural features of the Prophet's ﷺ social reforms. First, Islamic orphan care (Kafalah) provides full emotional love, home integration, financial maintenance, education, and inheritance protection while preserving the orphan's authentic biological identity and family lineage (Surah al-Ahzab 33:5)—so a child receives unconditional warmth without ever losing their heritage or property rights.",
+          "Second, historians explain how Islam confronted the universal seventh-century global institution of slavery without causing economic collapse or abandoning freed people to destitution: it blocked new unjust avenues of enslavement (Sahih al-Bukhari 2227 declares selling a free human being a crime whose adversary is Allah), made emancipation a required expiation for numerous offenses and a primary Zakah expenditure, opened self-purchase contracts (mukatabah, Surah an-Nur 24:33), and transformed remaining relations through the radical brotherhood rule of Sahih al-Bukhari (30)."
+        ],
+        "ur": [
+          "علما نبی کریم ﷺ کی سماجی اصلاحات کی دو گہری حکمتیں بیان کرتے ہیں۔ اول، اسلامی نظامِ کفالتِ یتیم بچے کو مکمل گھریلو محبت، تعلیم، تحفظ اور مالی نگہداشت فراہم کرتا ہے جبکہ اس کا حقیقی نسب اور جائیداد کا حق محفوظ رکھتا ہے (سورۃ الاحزاب 33:5)۔",
+          "دوم، مؤرخین واضح کرتے ہیں کہ اسلام نے ساتویں صدی کے عالمگیر نظامِ غلامی کے خاتمے کے لیے حکیمانہ تدریج اپنائی: آزاد انسان کو بیچنے کو سخت ترین جرم قرار دیا (صحیح البخاری 2227)، کفاروں اور زکوٰۃ کے ذریعے آزادی کے بے شمار دروازے کھولے، مکاتبت (سورۃ النور 24:33) کا حق دیا، اور اخوت و مساوات کے اصول (صحیح البخاری 30) سے غلامی کی روح ہی ختم کر دی۔"
+        ],
+        "ar": [
+          "يوضح العلماء ميزتين تشريعيتين بارزتين: الأولى أن نظام كفالة اليتيم يمنحه الرعاية التامة والدفء الأسري والتعليم مع حفظ نسبه وماله (الأحزاب 33:5)؛ والثانية أن الإسلام عالج ظاهرة الرق العالمية آنذاك بتجفيف منابعها وتحريم بيع الحر (البخاري 2227) وفتح أبواب العتق في الكفارات والزكاة والمكاتبة (النور 24:33) ورفع مكانة الخدم بالإخاء والمساواة."
+        ],
+        "hi": [
+          "विद्वान पैग़म्बर ﷺ के सामाजिक सुधारों की दो महत्वपूर्ण विशेषताएँ बताते हैं: प्रथम, इस्लामी कफ़ाला प्रणाली अनाथ को पूरा पारिवारिक स्नेह, शिक्षा और आर्थिक संरक्षण देते हुए उसकी वास्तविक वंश-पहचान और संपत्ति के अधिकार को सुरक्षित रखती है। द्वितीय, सातवीं सदी की वैश्विक दास-प्रथा को समाप्त करने के लिए इस्लाम ने किसी स्वतंत्र व्यक्ति को बेचने को जघन्य अपराध घोषित किया (सहीह अल-बुख़ारी 2227), प्रायश्चित और ज़कात से मुक्ति के अनेक द्वार खोले और सेवकों के साथ पूर्ण बंधुत्व का आदेश दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah an-Nur 24:33 (Encouraging emancipation contracts and financial aid for those seeking freedom)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/24/33"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Authenticated Reports",
+        "ur": "9. متعلقہ تاریخی مآخذ اور مستند روایات",
+        "ar": "9. المصادر التاريخية والروايات المعتمدة",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और प्रामाणिक प्रमाण"
+      },
+      "paragraphs": {
+        "en": [
+          "All primary evidence in this chapter comes directly from Tier-1 sources: Surah ad-Duha (93:6–10), Surah al-Ma'un (107:1–3), Surah al-Balad (90:12–16), Surah at-Tawbah (9:60), Sahih al-Bukhari (Hadiths 30, 458, 2227, 2545, 2557, 5304, 5353, 6005, 6006, 6038), and Sahih Muslim (Hadiths 1657, 1661, 2249, 2309–2310, 2454, 2982, 2983), supplemented by Ash-Shama'il al-Muhammadiyyah, Sirat Ibn Hisham, Zad al-Ma'ad, Al-Bidaya wa al-Nihaya, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "اس باب کے تمام بنیادی دلائل قرآنِ مجید، صحیح البخاری (30، 458، 2227، 2545، 2557، 5304، 5353، 6005، 6006، 6038) اور صحیح مسلم (1657، 1661، 2249، 2309-2310، 2454، 2982، 2983) سے لیے گئے ہیں، جبکہ تاریخی سیاق الشمائل المحمدیہ، سیرت ابن ہشام، زاد المعاد، البدایہ والنہایہ اور الرحیق المختوم میں محفوظ ہے۔"
+        ],
+        "ar": [
+          "تستند الأدلة الرئيسة إلى القرآن الكريم وصحيح البخاري (30، 458، 2227، 2545، 2557، 5304، 5353، 6005، 6006، 6038) وصحيح مسلم (1657، 1661، 2249، 2309-2310، 2454، 2982، 2983)، مع الشمائل المحمدية وسيرة ابن هشام وزاد المعاد والبداية والنهاية والرحيق المختوم."
+        ],
+        "hi": [
+          "इस अध्याय के सभी प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी (30, 458, 2227, 2545, 2557, 5304, 5353, 6005, 6006, 6038) और सहीह मुस्लिम (1657, 1661, 2249, 2309-2310, 2454, 2982, 2983) से लिए गए हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's gentleness with servants, the poor, and children",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Clarifications: Authentic Orphan Care Versus Weakly Attributed Tales",
+        "ur": "10. تاریخی وضاحتیں: مستند روایات بمقابلہ غیر ثابت شدہ قصے",
+        "ar": "10. التوضيحات التاريخية: التمييز بين الثابت الصحيح والقصص الضعيفة",
+        "hi": "10. ऐतिहासिक स्पष्टीकरण: प्रामाणिक वर्णन बनाम अप्रमाणित कथाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars carefully distinguish verified Tier-1 Hadith reports of orphan care—such as Sahih al-Bukhari (5304, 6005), the guardianship of Ja'far ibn Abi Talib's orphaned children, and the Prophet's ﷺ own orphaned youth—from popular sentimental stories (such as the widely retold Eid-morning tale of an orphan boy whom the Prophet ﷺ allegedly adopted on the spot saying 'Would you like Muhammad as your father and Aishah as your mother?'), which Hadith critics note lacks an authentic chain in the Sahih and Sunan books. Relying strictly on verified Hadith gives students an even stronger, unshakeable ethical foundation."
+        ],
+        "ur": [
+          "محققین یتیم نوازی کے مستند واقعات—مثلاً صحیح البخاری کی احادیث اور حضرت جعفر طیار کے یتیم بچوں کی سرپرستی—اور بعض مشہور غیر مستند قصوں (مثلاً عید کے دن روتے ہوئے یتیم بچے کو گھر لے جانے کا معروف قصہ جس کی کوئی صحیح سند کتبِ حدیث میں ثابت نہیں) کے درمیان واضح امتیاز رکھتے ہیں۔ مستند روایات پر انحصار سیرت کی علمی ساکھ کو مضبوط رکھتا ہے۔"
+        ],
+        "ar": [
+          "يميز المحدثون بين النصوص الصحيحة في رعاية اليتامى—ككفالة أبناء جعفر رضي الله عنه وأحاديث الصحيحين—وبين بعض القصص المنتشرة بلا إسناد ثابت كقصة اليتيم يوم العيد، فالاعتماد على الصحيح وحده كافٍ ومُغنٍ."
+        ],
+        "hi": [
+          "हदीस-विशेषज्ञ अनाथ-सेवा के प्रामाणिक विवरणों (जैसे सहीह अल-बुख़ारी की हदीसें और जाफ़र के बच्चों का संरक्षण) तथा ईद के दिन किसी अनाथ बालक को गोद लेने जैसी लोकप्रिय किंतु अप्रमाणित कथाओं के बीच स्पष्ट भेद करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Care for the orphaned children of Ja'far ibn Abi Talib after Mu'tah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Lasting Social Justice Legacy",
+        "ur": "11. تاریخی اثرات اور سماجی انصاف کی تابندہ میراث",
+        "ar": "11. الآثار التاريخية وإرث العدالة الاجتماعية في الحضارة الإسلامية",
+        "hi": "11. ऐतिहासिक परिणाम और सामाजिक न्याय की स्थायी विरासत"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ elevation of orphans, the poor, and servants produced remarkable social mobility across early Islamic civilization: formerly enslaved individuals and their children (the Mawali) rose to become the greatest Quran exegetes, jurists, and Hadith Imams of Makkah, Madinah, Basrah, Kufah, and Yemen—including Ata ibn Abi Rabah, Ikrimah, Nafi', al-Hasan al-Basri, and Muhammad ibn Sirin. Meanwhile, Zakah and Waqf endowments created institutional care for widows, orphans, and the indigent for over a millennium."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی جانب سے یتیموں، غریبوں اور خادموں کی تکریم نے اسلامی تہذیب میں بے مثال سماجی مساوات پیدا کی: آزاد کردہ غلام اور ان کی اولاد (موالی)—مثلاً عطا بن ابی رباح، نافع، حسن بصری اور ابن سیرین—مکہ، مدینہ، بصرہ اور کوفہ کے عظیم ترین مفسرین، فقہا اور محدثین بنے، جبکہ زکوٰۃ اور اوقاف نے صدیوں تک بیواؤں، یتیموں اور مسکینوں کی منظم کفالت کی۔"
+        ],
+        "ar": [
+          "أثمر إكرام النبي ﷺ للمستضعفين حراكاً اجتماعياً فريداً في الحضارة الإسلامية؛ فصار كثير من الموالي وأبنائهم أئمة العلم والفتوى والحديث كعطاء بن أبي رباح ونافع والحسن البصري وابن سيرين، ونهضت الأوقاف والزكاة بكفالة الأيتام والأرامل عبر القرون."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ द्वारा वंचितों और सेवकों को दिए गए सम्मान ने इस्लामी सभ्यता में अद्वितीय सामाजिक समता उत्पन्न की—मुक्त दास और उनकी संतानें मक्का, मदीना, बसरा और कूफ़ा के महानतम विद्वान और न्यायविद बने, तथा ज़कात व वक़्फ़ ने सदियों तक अनाथों और निर्धनों की संस्थागत देखभाल की।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Social welfare, orphan protection, and labor ethics in the Prophetic state",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from Prophetic Care for the Vulnerable",
+        "ur": "12. یتیموں، غریبوں اور خادموں کے حوالے سے نبوی اسوہ کے اسباق",
+        "ar": "12. الدروس المستفادة من رعايته ﷺ للأيتام والفقراء والخدم",
+        "hi": "12. अनाथों, निर्धनों और सेवकों के प्रति पैग़म्बरी व्यवहार से शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, how a person treats those who have no power over them—orphans, domestic staff, cleaners, and junior workers—reveals their real faith far more accurately than how they flatter the powerful. Second, paying fair wages promptly and avoiding harsh, belittling speech are binding religious obligations, not optional favors.",
+          "Third, emotional warmth matters as much as financial aid: stroking an orphan's head, remembering a poor mosque cleaner's passing, and smiling at a young helper heal invisible wounds of exclusion."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ طاقتوروں کی خوشامد کے بجائے کمزوروں، خادموں اور یتیموں کے ساتھ ہمارا برتاؤ ہمارے اصل ایمان کا پیمانہ ہے۔ دوسرا سبق یہ ہے کہ مزدور کو پوری اور بروقت اجرت دینا اور تضحیک سے بچنا اختیاری احسان نہیں بلکہ واجب دینی فریضہ ہے۔",
+          "تیسرا سبق یہ ہے کہ مالی امداد کے ساتھ جذباتی اپنائیت—یتیم کے سر پر شفقت کا ہاتھ رکھنا اور غریب خادم کو عزت دینا—محرومی کے پوشیدہ زخموں پر مرہم رکھتا ہے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن معاملة من لا يملك عليك سلطاناً—كاليتيم والخادم والعامل—هي أصدق مقياس للإيمان. والدرس الثاني أن أداء الأجر العادل في وقته وكف الأذى واجب شرعي لا تفضل اختياري. والدرس الثالث أن المواساة العاطفية والاحترام لا تقل أهمية عن العون المادي."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि निर्बलों, अनाथों और सेवकों के साथ हमारा व्यवहार हमारी वास्तविक आस्था को दर्शाता है। दूसरी शिक्षा यह है कि समय पर उचित पारिश्रमिक देना और सम्मानजनक वाणी बोलना अनिवार्य नैतिक कर्तव्य है। तीसरी शिक्षा यह है कि आर्थिक सहायता के साथ आत्मीयता और सम्मान वंचितों के घाव भरते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 6038 (Ten years of dignity and gentleness toward a young servant)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:6038"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Life: Domestic Workers, Fair Labor, and Orphan Sponsorship",
+        "ur": "13. عصرِ حاضر کی مسلم زندگی میں عملی تطبیق: گھریلو ملازمین، مزدوروں کے حقوق اور کفالتِ یتیم",
+        "ar": "13. التطبيق المعاصر في حياة المسلم: حقوق العمالة المنزلية والعمال وكفالة الأيتام",
+        "hi": "13. आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग: घरेलू सहायक, श्रमिक अधिकार और अनाथ संरक्षण"
+      },
+      "paragraphs": {
+        "en": [
+          "One of the most urgent areas requiring Prophetic renewal across modern Muslim households and businesses is the treatment of domestic workers, migrant laborers, drivers, cleaners, and junior staff. Living Sahih al-Bukhari (30, 2227, 6038) today means: never shouting at, insulting, or striking domestic helpers; never confiscating passports or delaying salaries; ensuring reasonable rest hours, medical care, paid leave, and dignified meals from the same quality food the family eats; and strictly rejecting child labor in homes and workshops.",
+          "Likewise, modern Muslims can honor orphans and widows through transparent monthly sponsorship covering quality education, healthcare, and mentorship—and by visiting orphanages or supporting widowed relatives not just during Eid, but steadily throughout the year."
+        ],
+        "ur": [
+          "آج کے مسلم گھروں اور کاروباروں میں جس پہلو کو سب سے فوری نبوی اصلاح کی ضرورت ہے وہ گھریلو ملازمین، ڈرائیوروں، صفائی کرنے والوں اور مزدوروں سے برتاؤ ہے۔ صحیح البخاری (30، 2227، 6038) پر عمل کا تقاضا ہے کہ ملازمین کو جھڑکنے، گالی یا تشدد سے مکمل پرہیز کیا جائے، تنخواہ بروقت ادا کی جائے، آرام، علاج اور چھٹی کا خیال رکھا جائے، گھر کا معیاری کھانا کھلایا جائے اور گھروں و دکانوں میں چائلڈ لیبر کا مکمل خاتمہ کیا جائے۔",
+          "اسی طرح مستند اداروں یا قریبی رشتوں کے ذریعے یتیم بچوں کی تعلیم، صحت اور سرپرستی کی مستقل ذمہ داری اٹھانا آج کے دور میں سنتِ نبوی کی زندہ پیروی ہے۔"
+        ],
+        "ar": [
+          "يمثل إكرام العمالة المنزلية والعمال والموظفين من ألحّ مجالات إحياء السنة اليوم: الامتناع التام عن الإهانة أو العنف، وأداء الرواتب في موعدها دون مماطلة، وتوفير السكن اللائق وساعات الراحة والرعاية الصحية والطعام الكريم من طعام الأسرة، ومنع استغلال الأطفال.",
+          "كما يمكن كفالة الأيتام والأرامل بانتظام عبر رعاية تعليمهم وصحتهم واحتضانهم المعنوي طوال العام لا في المواسم فحسب."
+        ],
+        "hi": [
+          "आधुनिक मुस्लिम घरों और व्यवसायों में घरेलू सहायकों, चालकों, प्रवासी श्रमिकों और सफ़ाईकर्मियों के साथ व्यवहार में पैग़म्बरी आदर्श को जीना अत्यंत आवश्यक है: कभी चिल्लाना या अपमान न करना, समय पर पूरा वेतन देना, उचित विश्राम, चिकित्सा व परिवार जैसा भोजन सुनिश्चित करना और बाल-श्रम का पूर्ण विरोध करना।",
+          "इसी प्रकार अनाथों की शिक्षा, स्वास्थ्य और संरक्षण की नियमित जिम्मेदारी उठाना तथा विधवाओं का सम्मानजनक सहयोग करना आज की जीवंत सुन्नत है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2227 & Hadith 30 (Fair timely wages and humane treatment of workers)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:30"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith references cited in this chapter are verifiable online at Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah. Historical accounts are documented in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. For further study of Prophetic social ethics, readers may also consult Kitab al-Itq (Book of Manumission) and Kitab al-Adab in Fath al-Bari in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر براہِ راست دستیاب ہیں۔ تاریخی تفصیلات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں دیکھی جا سکتی ہیں۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة في هذا الفصل موثقة عبر Quran.com وSunnah.com، وتوثق كتب السيرة المعتمدة تفاصيلها التاريخية، كما يُرجع إلى كتاب العتق والأدب في فتح الباري."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सीधे सत्यापित की जा सकती हैं। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Fath al-Bari bi-Sharh Sahih al-Bukhari",
+          "author": "Hafiz Ibn Hajar al-Asqalani",
+          "referenceDetail": "Commentary on Kitab al-Itq and Kitab al-Adab (orphans, workers, and servants — print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah ad-Duha 93:9–10, Surah al-Ma'un 107:1–3, Surah al-Balad 90:12–16, Surah at-Tawbah 9:60",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/93/9-10"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 30, 458, 2227, 2545, 2557, 5304, 5353, 6005, 6006, and 6038",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:6005"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 1657, 1661, 2249, 2309–2310, 2454, 2982, and 2983",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1661"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Reports on the Prophet's humility and gentleness with servants and the poor",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Social protection, orphan care, and ethics of service in Madinah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Accounts of Ja'far's orphans, Ahl as-Suffah, and dignified care for the vulnerable",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Overview of the Prophet's compassion for orphans, widows, and workers",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

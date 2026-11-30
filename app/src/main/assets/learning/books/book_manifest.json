@@ -1,0 +1,1337 @@
+{
+  "version": 1,
+  "academy": "Noor-e-Hidayat-7 Quran Learning Academy",
+  "totalStages": 11,
+  "totalLessons": 47,
+  "targetPagesPerLesson": 20,
+  "languages": [
+    "ur",
+    "en",
+    "ar",
+    "hi"
+  ],
+  "totalTargetPageInstances": 3760,
+  "completedVerifiedLessons": 1,
+  "stagedRemainingLessons": 46,
+  "primaryReferenceSources": [
+    {
+      "bookId": "ulum_al_quran_von_denffer",
+      "title": "'Ulum al-Qur'an: An Introduction to the Sciences of the Qur'an",
+      "author": "Ahmad von Denffer",
+      "publisherOrInstitution": "The Islamic Foundation (UK)",
+      "url": "https://www.australianislamiclibrary.org/uloom-ul-quran--usool-at-tafsir-tafsir-and-quranic-sciences.html",
+      "accessNote": "Bibliographic record and verified 8-chapter table of contents confirmed; exact print page numbers omitted where edition pagination was not directly opened."
+    },
+    {
+      "bookId": "tafsir_ibn_kathir",
+      "title": "Tafsir al-Qur'an al-Azim (Tafsir Ibn Kathir)",
+      "author": "Al-Hafiz Imad ad-Din Isma'il ibn Umar ibn Kathir",
+      "publisherOrInstitution": "Classical Sunni Exegesis / Quran.com & Tafsir.app",
+      "url": "https://quran.com/tafsirs",
+      "accessNote": "Consulted via verified classical exegesis methodology (Quran-by-Quran, authentic Hadith, Sahabah narrations)."
+    },
+    {
+      "bookId": "tuhfat_al_atfal",
+      "title": "Tuhfat al-Atfal wa al-Ghilman fi Tajwid al-Qur'an",
+      "author": "Imam Sulayman al-Jamzuri",
+      "publisherOrInstitution": "Classical Tajweed Primer (61 verses)",
+      "url": "https://ghunna.com/sources",
+      "accessNote": "Standard Hafs 'an Asim introductory Tajweed poem covering Noon Sakinah, Meem Sakinah, Ghunnah, Laam, and Madd."
+    },
+    {
+      "bookId": "muqaddimah_jazariyyah",
+      "title": "Al-Muqaddimah al-Jazariyyah",
+      "author": "Imam Muhammad ibn Muhammad ibn al-Jazari",
+      "publisherOrInstitution": "Classical Tajweed Manual (~107-109 verses)",
+      "url": "https://ghunna.com/sources",
+      "accessNote": "Classical authoritative text on 17 Makharij al-Huruf, Sifaat al-Huruf, Tafkhim/Tarqeeq, Waqf/Ibtida, and Uthmani script."
+    },
+    {
+      "bookId": "wilaya_hifz_framework",
+      "title": "Wilaya Trust Hifz Programme Guidelines & Traditional Sabaq/Sabqi/Dhor Discipline",
+      "author": "Wilaya Trust / Classical Madrasah Hifz Methodology",
+      "publisherOrInstitution": "Wilaya Trust (November 2021)",
+      "url": "https://www.wilayatrust.org/wp-content/uploads/2023/03/Wilaya-Trust-Hifz-Programme-Guidelines-Policies-and-Expectations-November-2021.pdf",
+      "accessNote": "Direct PDF internal pages were not openable offline; established traditional Sabaq/Sabqi/Dhor, quality-over-speed, and teacher-verified recitation principles are applied without fabricating internal policy page numbers."
+    }
+  ],
+  "specialExpansionRoadmap": [
+    {
+      "moduleId": "noorani_qaida_15",
+      "title": "Noorani Qaida (15 Progressive Lessons)",
+      "currentScope": "15 interactive lessons preserved in Stage 7 with Arabic letter cards, Harakaat, Tanween, Sukoon, Tashdeed, Madd, and TTS pronunciation.",
+      "targetScope": "Full 20-page companion books for s7_l1..s7_l3 plus drill sets covering isolated/joined forms, Mushaf symbols, and common beginner error prevention.",
+      "architectureNotes": "Structured offline lesson packs under assets/learning/books/ linked to existing Stage 7 Qaida workspace.",
+      "honestyGuardrail": "Audio uses Android Arabic TTS and 13 bundled Mishary Surah files; learners are explicitly advised to verify letter articulation with a qualified teacher."
+    },
+    {
+      "moduleId": "tajweed_hafs_an_asim",
+      "title": "Tajweed System (Riwayah: Hafs 'an Asim)",
+      "currentScope": "5 core advanced Tajweed rules + 28 Makharij letters + Arabic Writing Pad preserved in Stage 7.",
+      "targetScope": "Complete Tuhfat al-Atfal and Al-Muqaddimah al-Jazariyyah progression across 17 Makharij, Sifaat (with & without opposites), Noon/Meem Sakinah, Madd, Tafkhim/Tarqeeq, Raa, and Waqf/Ibtida.",
+      "architectureNotes": "Grounded in Hafs 'an Asim; verbatim Quranic examples resolved from assets/quran/surah_*.json.",
+      "honestyGuardrail": "Explicitly declares Hafs 'an Asim riwayah and NEVER claims automated AI/speech pronunciation grading unless genuinely validated."
+    },
+    {
+      "moduleId": "word_by_word_114_surahs",
+      "title": "Scalable Word-by-Word Quran Architecture (114 Surahs / 6,236 Verses)",
+      "currentScope": "28 verified Word-by-Word Ayahs across 6 Surahs (1, 103, 108, 112, 113, 114) + 25 high-frequency vocabulary flashcards + all 114 full Surah Arabic/EN/UR/HI JSON files bundled in assets/quran/.",
+      "targetScope": "Lazy-loaded per-Surah word-by-word JSON packs (assets/learning/wbw/surah_NNN.json) storing word index, verbatim Arabic token, transliteration, root/morphology tag, and 4-language glosses, starting with Juz Amma (78-114) then expanding Surah-by-Surah.",
+      "architectureNotes": "Strict separation of verbatim Arabic Quranic text (assets/quran/surah_*.json, never machine-translated) from word-level glosses and Tafsir overlays.",
+      "honestyGuardrail": "No fabricated Arabic roots or morphological tags; unverified Surahs remain transparently queued until sourced from verified Quranic Arabic Corpus datasets."
+    },
+    {
+      "moduleId": "tafsir_and_asbab",
+      "title": "Surah-by-Surah Tafsir & Responsible Asbab al-Nuzul",
+      "currentScope": "4 Surah introductions in Stage 8 + assets/tafseer/source_manifest.json.",
+      "targetScope": "Structured per-Surah thematic summaries, verified Makki/Madani context, authenticated Asbab al-Nuzul (Tafsir Ibn Kathir & von Denffer Ulum al-Qur'an Ch. 5-6), and reflection guides.",
+      "architectureNotes": "Separate Tafsir commentary files referencing verbatim Ayah ranges via QuranData.",
+      "honestyGuardrail": "Never fabricates Asbab al-Nuzul or weak narrations; distinguishes authentic narrations from general thematic guidance."
+    },
+    {
+      "moduleId": "hifz_sabaq_sabqi_dhor",
+      "title": "Hifz & Memorization Programme (Sabaq / Sabqi / Dhor)",
+      "currentScope": "16 Hifz target Surahs, daily revision reminder toggle, revision counter, and Mishary Surah playback in Stage 9.",
+      "targetScope": "20-page Hifz methodology book (s9_l1), Sabaq/Sabqi/Dhor planning tables, retention review intervals, and mistake-awareness checklists.",
+      "architectureNotes": "Offline progress stored separately in SharedPreferences without disrupting existing hifzTargets or memorizedSurahNumbers.",
+      "honestyGuardrail": "Clearly distinguishes self-reported app progress from teacher-verified memorization (Ijazah / Ustadh verification)."
+    }
+  ],
+  "lessons": [
+    {
+      "stageId": "stage_1",
+      "stageNumber": 1,
+      "lessonId": "s1_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. What Is Islam? Meaning of Submission & Purpose of Life",
+        "ur": "1. اسلام کیا ہے؟ اطاعت، سلامتی اور زندگی کا مقصد",
+        "ar": "١. ما هو الإسلام؟ معنى التسليم وغاية الحياة",
+        "hi": "1. इस्लाम क्या है? समर्पण, शांति और जीवन का उद्देश्य"
+      },
+      "urduPageCount": 20,
+      "englishPageCount": 20,
+      "arabicPageCount": 20,
+      "hindiPageCount": 20,
+      "referencesVerified": true,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "VERIFIED_ACADEMIC_EDITION",
+      "completionStatus": "COMPLETE_VERIFIED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": "learning/books/s1_l1.json"
+    },
+    {
+      "stageId": "stage_1",
+      "stageNumber": 1,
+      "lessonId": "s1_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Who Is Allah? Oneness (Tawheed) & Divine Mercy",
+        "ur": "2. اللہ کون ہے؟ توحید اور رحمتِ الٰہی",
+        "ar": "٢. من هو الله؟ التوحيد والرحمة الإلهية",
+        "hi": "2. अल्लाह कौन है? एकेश्वरवाद (तौहीद) और दया"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_1",
+      "stageNumber": 1,
+      "lessonId": "s1_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Who Was Prophet Muhammad ﷺ?",
+        "ur": "3. حضرت محمد ﷺ کا تعارف اور پیغامِ رحمت",
+        "ar": "٣. من هو النبي محمد ﷺ؟",
+        "hi": "3. पैगंबर मुहम्मद ﷺ कौन थे?"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_1",
+      "stageNumber": 1,
+      "lessonId": "s1_l4",
+      "lessonNumber": 4,
+      "title": {
+        "en": "4. What Is the Holy Quran?",
+        "ur": "4. قرآن مجید کیا ہے؟ وحی، حفاظت اور ہدایت",
+        "ar": "٤. ما هو القرآن الكريم؟",
+        "hi": "4. पवित्र क़ुरआन क्या है?"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_1",
+      "stageNumber": 1,
+      "lessonId": "s1_l5",
+      "lessonNumber": 5,
+      "title": {
+        "en": "5. Entering Islam (The Shahadah)",
+        "ur": "5. دائرہ اسلام میں داخلہ: کلمہ شہادت",
+        "ar": "٥. الدخول في الإسلام: الشهادتان",
+        "hi": "5. इस्लाम में प्रवेश: शहादा (कलमा)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_1",
+      "stageNumber": 1,
+      "lessonId": "s1_l6",
+      "lessonNumber": 6,
+      "title": {
+        "en": "6. First Priorities for a New Muslim",
+        "ur": "6. نئے مسلمان کی ابتدائی عملی ترجیحات",
+        "ar": "٦. أولويات المسلم الجديد",
+        "hi": "6. नए मुसलमान के लिए पहली प्राथमिकताएं"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_2",
+      "stageNumber": 2,
+      "lessonId": "s2_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. Meaning of Taharah & Cleanliness for Prayer",
+        "ur": "1. طہارت کا مفہوم اور نماز کی شرائطِ پاکیزگی",
+        "ar": "١. مفهوم الطهارة وشروط نظافة الصلاة",
+        "hi": "1. तहारत (पवित्रता) का अर्थ और नमाज़ की शुद्धता"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_2",
+      "stageNumber": 2,
+      "lessonId": "s2_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Istinja & Restroom Etiquette",
+        "ur": "2. استنجا اور قضائے حاجت کے آداب",
+        "ar": "٢. الاستنجاء وآداب قضاء الحاجة",
+        "hi": "2. इस्तिंजा और शौचालय के शिष्टाचार"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_2",
+      "stageNumber": 2,
+      "lessonId": "s2_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Complete Step-by-Step Wudu (Ablution)",
+        "ur": "3. وضو کا مکمل عملی طریقہ (قرآن و سنت کے مطابق)",
+        "ar": "٣. صفة الوضوء الكاملة خطوة بخطوة",
+        "hi": "3. वुज़ू करने का पूरा चरण-दर-चरण तरीक़ा"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_2",
+      "stageNumber": 2,
+      "lessonId": "s2_l4",
+      "lessonNumber": 4,
+      "title": {
+        "en": "4. Ghusl (Major Ritual Bath)",
+        "ur": "4. غسلِ جنابت و طہارت کے فرائض اور مسنون طریقہ",
+        "ar": "٤. الغسل: موجباته وفرائضه وصفته المسنونة",
+        "hi": "4. ग़ुस्ल (बड़ा स्नान): कारण और सही तरीक़ा"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_2",
+      "stageNumber": 2,
+      "lessonId": "s2_l5",
+      "lessonNumber": 5,
+      "title": {
+        "en": "5. Tayammum (Dry Ablution) & Wiping Over Socks",
+        "ur": "5. تیمم کا طریقہ اور موزوں (خفین) پر مسح",
+        "ar": "٥. التيمم والمسح على الخفين والجوربين",
+        "hi": "5. तयम्मुम और चमड़े/मोटे मोज़ों पर मसह"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. The Five Daily Prayers & Rak'ah Structure",
+        "ur": "1. پانچ وقت کی نمازیں اور رکعات کا جدول",
+        "ar": "١. الصلوات الخمس وعدد ركعاتها وأوقاتها",
+        "hi": "1. पाँच समय की नमाज़ें और रकअतों की संख्या"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Standing, Qiblah, Intention, Takbeer & Thana",
+        "ur": "2. قبلہ رخ، نیت، تکبیرِ تحریمہ اور ثنا",
+        "ar": "٢. استقبال القبلة والنية وتكبيرة الإحرام ودعاء الاستفتاح",
+        "hi": "2. क़िबला, नीयत, तकबीर-ए-तहरीमा और सना"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Reciting Surah Al-Fatihah & Short Surah",
+        "ur": "3. سورۃ الفاتحہ اور قراءتِ قرآن (مکمل ترجمے سمیت)",
+        "ar": "٣. قراءة سورة الفاتحة وما تيسر من القرآن",
+        "hi": "3. सूरह अल-फ़ातिहा और छोटी सूरह का पाठ"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l4",
+      "lessonNumber": 4,
+      "title": {
+        "en": "4. Ruku (Bowing) & Standing Upright (Qawmah)",
+        "ur": "4. رکوع اور قومہ (رکوع سے سیدھا کھڑا ہونا)",
+        "ar": "٤. الركوع والاعتدال منه",
+        "hi": "4. रुकू (झुकना) और क़ौमा (सीधे खड़े होना)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l5",
+      "lessonNumber": 5,
+      "title": {
+        "en": "5. Sujood (Prostration) & Jalsah (Sitting)",
+        "ur": "5. سجدہ اور دونوں سجدوں کے درمیان بیٹھنا (جلسہ)",
+        "ar": "٥. السجود والجلوس بين السجدتين",
+        "hi": "5. सजदा और दो सजदों के बीच बैठना (जलसा)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l6",
+      "lessonNumber": 6,
+      "title": {
+        "en": "6. Tashahhud, Durood Ibrahim, Final Dua & Salam",
+        "ur": "6. قعدہ: التحیات، درودِ ابراہیم، دعا اور سلام",
+        "ar": "٦. التشهد والصلاة الإبراهيمية والدعاء والتسليم",
+        "hi": "6. तशह्हुद (अत्तहिय्यात), दुरूद इब्राहीम, दुआ और सलाम"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l7",
+      "lessonNumber": 7,
+      "title": {
+        "en": "7. Congregational Prayer (Jama'ah), Jumu'ah & Travel",
+        "ur": "7. باجماعت نماز، جمعہ اور سفر میں قصر کے احکام",
+        "ar": "٧. صلاة الجماعة والجمعة وقصر المسافر",
+        "hi": "7. जमाअत से नमाज़, जुमुआ और सफ़र (क़स्र)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_3",
+      "stageNumber": 3,
+      "lessonId": "s3_l8",
+      "lessonNumber": 8,
+      "title": {
+        "en": "8. Avoiding Common Mistakes & Building Khushu'",
+        "ur": "8. نماز کی عام غلطیاں اور خشوع و خضوع کا حصول",
+        "ar": "٨. تجنب الأخطاء الشائعة وتحصيل الخشوع",
+        "hi": "8. नमाज़ की आम गलतियों से बचाव और ख़ुशू (एकाग्रता)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_RECITATIONS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_4",
+      "stageNumber": 4,
+      "lessonId": "s4_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. Truthfulness, Trust (Amanah) & Controlling Anger",
+        "ur": "1. سچائی، امانت داری اور غصے پر قابو",
+        "ar": "١. الصدق والأمانة وضبط الغضب",
+        "hi": "1. सच्चाई, ईमानदारी (अमानत) और क्रोध पर नियंत्रण"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_4",
+      "stageNumber": 4,
+      "lessonId": "s4_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Parents, Family & Relatives of Other Faiths",
+        "ur": "2. والدین، خاندان اور غیر مسلم رشتہ داروں سے حسنِ سلوک",
+        "ar": "٢. بر الوالدين وصلة الأهل والأقارب من غير المسلمين",
+        "hi": "2. माता-पिता, परिवार और अन्य धर्मों के रिश्तेदारों से सद्व्यवहार"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_4",
+      "stageNumber": 4,
+      "lessonId": "s4_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Halal & Haram Food, Drink & Modest Dress",
+        "ur": "3. حلال و حرام غذا، مشروبات اور حیا دار لباس",
+        "ar": "٣. الضوابط الشرعية في الطعام والشراب واللباس",
+        "hi": "3. हलाल व हराम खान-पान और शालीन पहनावा"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_4",
+      "stageNumber": 4,
+      "lessonId": "s4_l4",
+      "lessonNumber": 4,
+      "title": {
+        "en": "4. Guarding the Tongue, Privacy & Humility",
+        "ur": "4. زبان کی حفاظت، تجسس سے بچاؤ اور عاجزی",
+        "ar": "٤. حفظ اللسان واجتناب الغيبة وحرمة الخصوصية",
+        "hi": "4. वाणी पर संयम, निजता का सम्मान और विनम्रता"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_4",
+      "stageNumber": 4,
+      "lessonId": "s4_l5",
+      "lessonNumber": 5,
+      "title": {
+        "en": "5. Honest Livelihood, Generosity & Serving Others",
+        "ur": "5. حلال روزی، سخاوت اور مخلوقِ خدا کی خدمت",
+        "ar": "٥. الكسب الحلال والجود وخدمة المجتمع",
+        "hi": "5. ईमानदार आजीविका, उदारता और मानव सेवा"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_5",
+      "stageNumber": 5,
+      "lessonId": "s5_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. Pillar 1 — Shahadah (Testimony of Faith)",
+        "ur": "1. پہلا رکن: کلمہ شہادت (توحید و رسالت کا اقرار)",
+        "ar": "١. الركن الأول: شهادة أن لا إله إلا الله وأن محمداً رسول الله",
+        "hi": "1. पहला स्तंभ: शहादा (ईमान की गवाही)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_5",
+      "stageNumber": 5,
+      "lessonId": "s5_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Pillar 2 — Salah (Establishing Daily Prayer)",
+        "ur": "2. دوسرا رکن: اقامتِ نماز",
+        "ar": "٢. الركن الثاني: إقام الصلاة",
+        "hi": "2. दूसरा स्तंभ: नमाज़ क़ायम करना (सलाह)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_5",
+      "stageNumber": 5,
+      "lessonId": "s5_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Pillar 3 — Zakat (Intro Principle vs Detailed Fiqh)",
+        "ur": "3. تیسرا رکن: زکوٰۃ (بنیادی اصول بمقابلہ تفصیلی فقہ)",
+        "ar": "٣. الركن الثالث: الزكاة (الأصل المبسط والتفصيل الفقهي)",
+        "hi": "3. तीसरा स्तंभ: ज़कात (बुनियादी नियम बनाम विस्तृत फ़िक़ह)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_5",
+      "stageNumber": 5,
+      "lessonId": "s5_l4",
+      "lessonNumber": 4,
+      "title": {
+        "en": "4. Pillar 4 — Sawm (Fasting in Ramadan)",
+        "ur": "4. چوتھا رکن: رمضان المبارک کے روزے",
+        "ar": "٤. الركن الرابع: صوم رمضان",
+        "hi": "4. चौथा स्तंभ: रमज़ान के रोज़े (उपवास)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_5",
+      "stageNumber": 5,
+      "lessonId": "s5_l5",
+      "lessonNumber": 5,
+      "title": {
+        "en": "5. Pillar 5 — Hajj (Intro Principle vs Detailed Fiqh)",
+        "ur": "5. پانچواں رکن: حج (بنیادی فرضیت بمقابلہ تفصیلی مناسک)",
+        "ar": "٥. الركن الخامس: الحج (الفرض الأساسي والمناسك التفصيلية)",
+        "hi": "5. पाँचवाँ स्तंभ: हज (बुनियादी फ़र्ज़ बनाम विस्तृत नियम)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_6",
+      "stageNumber": 6,
+      "lessonId": "s6_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. Belief in Allah (Creator, Sovereign & Only Worthy of Worship)",
+        "ur": "1. اللہ پر ایمان (ربوبیت، الوہیت اور اسماء و صفات)",
+        "ar": "١. الإيمان بالله تعالى ربوبيته وألوهيته وأسمائه الحسنى",
+        "hi": "1. अल्लाह पर ईमान (सृष्टिकर्ता, स्वामी और एकमात्र पूज्य)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_6",
+      "stageNumber": 6,
+      "lessonId": "s6_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Belief in the Angels (Al-Mala'ikah)",
+        "ur": "2. فرشتوں پر ایمان",
+        "ar": "٢. الإيمان بالملائكة",
+        "hi": "2. फ़रिश्तों पर ईमान"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_6",
+      "stageNumber": 6,
+      "lessonId": "s6_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Belief in the Revealed Books (Kutub Allah)",
+        "ur": "3. آسمانی کتابوں پر ایمان",
+        "ar": "٣. الإيمان بالكتب السماوية المنزلة",
+        "hi": "3. आसमानी किताबों (ग्रंथों) पर ईमान"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_6",
+      "stageNumber": 6,
+      "lessonId": "s6_l4",
+      "lessonNumber": 4,
+      "title": {
+        "en": "4. Belief in All Prophets & Messengers (Rusul)",
+        "ur": "4. تمام انبیاء و رسل علیہم السلام پر ایمان",
+        "ar": "٤. الإيمان بجميع الأنبياء والمرسلين",
+        "hi": "4. सभी पैगंबरों और रसूलों पर ईमान"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_6",
+      "stageNumber": 6,
+      "lessonId": "s6_l5",
+      "lessonNumber": 5,
+      "title": {
+        "en": "5. Belief in the Last Day, Accountability & Hereafter",
+        "ur": "5. یومِ آخرت، حساب کتاب اور جنت و جہنم پر ایمان",
+        "ar": "٥. الإيمان باليوم الآخر والحساب والبعث",
+        "hi": "5. अंतिम दिन (क़यामत), हिसाब और आख़िरत पर ईमान"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_6",
+      "stageNumber": 6,
+      "lessonId": "s6_l6",
+      "lessonNumber": 6,
+      "title": {
+        "en": "6. Belief in Divine Decree (Al-Qadr) & Human Responsibility",
+        "ur": "6. تقدیر (قضا و قدر) اور انسانی کوشش و ذمہ داری",
+        "ar": "٦. الإيمان بالقدر خيره وشره والعمل بالأسباب",
+        "hi": "6. तक़दीर (क़द्र) और इंसान के प्रयास व ज़िम्मेदारी पर ईमान"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_7",
+      "stageNumber": 7,
+      "lessonId": "s7_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. Mastering the Complete 15-Lesson Qaida Foundation",
+        "ur": "1. مکمل 15 اسباقِ نورانی قاعدہ کا تعارف و طریقۂ کار",
+        "ar": "١. منهج الدروس الخمسة عشر للقاعدة النورانية",
+        "hi": "1. पूरे 15-पाठ नूरानी क़ाइदा की संरचना"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_AND_BUNDLED_MISHARY_13_SURAHS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tuhfat al-Atfal (Imam Sulayman al-Jamzuri)",
+        "Al-Muqaddimah al-Jazariyyah (Imam Ibn al-Jazari)",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net (Hafs 'an Asim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_7",
+      "stageNumber": 7,
+      "lessonId": "s7_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Articulation Points (Makharij) & Tajweed Accuracy",
+        "ur": "2. مخارج الحروف اور تجوید کے بنیادی قواعد",
+        "ar": "٢. مخارج الحروف وأحكام التجويد الأساسية",
+        "hi": "2. मख़ारिज (उच्चारण स्थान) और तजवीद के नियम"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_AND_BUNDLED_MISHARY_13_SURAHS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tuhfat al-Atfal (Imam Sulayman al-Jamzuri)",
+        "Al-Muqaddimah al-Jazariyyah (Imam Ibn al-Jazari)",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net (Hafs 'an Asim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_7",
+      "stageNumber": 7,
+      "lessonId": "s7_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Transition Roadmap: From Qaida to Fluent Mushaf Reading",
+        "ur": "3. قاعدہ سے مکمل قرآن پاک پڑھنے (ناظرہ) کا روڈ میپ",
+        "ar": "٣. خطة الانتقال من القاعدة إلى قراءة المصحف بطلاقة",
+        "hi": "3. क़ाइदा से संपूर्ण मुसहफ़ (क़ुरआन) पढ़ने की योजना"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "TTS_ARABIC_AND_BUNDLED_MISHARY_13_SURAHS",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tuhfat al-Atfal (Imam Sulayman al-Jamzuri)",
+        "Al-Muqaddimah al-Jazariyyah (Imam Ibn al-Jazari)",
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Quran.com / Tanzil.net (Hafs 'an Asim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_8",
+      "stageNumber": 8,
+      "lessonId": "s8_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. Why Word-by-Word Understanding Transforms Salah",
+        "ur": "1. لفظی ترجمہ سمجھنے سے نماز میں خشوع کیسے آتا ہے",
+        "ar": "١. أثر فهم معاني الكلمات في الخشوع بالصلاة",
+        "hi": "1. शब्द-दर-शब्द अर्थ समझने से नमाज़ में गहराई"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Tafsir Ibn Kathir",
+        "Quranic Arabic Corpus (corpus.quran.com)",
+        "Quran.com / Tafsir.app / Tanzil.net"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_8",
+      "stageNumber": 8,
+      "lessonId": "s8_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Understanding Themes, Context & Asbab al-Nuzul Responsibly",
+        "ur": "2. شانِ نزول اور قرآنی سیاق و سباق سمجھنے کے اصول",
+        "ar": "٢. ضوابط فهم أسباب النزول وسياق السورة",
+        "hi": "2. तफ़सीर और अवतरण के प्रसंग (असबाब-उन-नुज़ूल) की सही समझ"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Tafsir Ibn Kathir",
+        "Quranic Arabic Corpus (corpus.quran.com)",
+        "Quran.com / Tafsir.app / Tanzil.net"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_9",
+      "stageNumber": 9,
+      "lessonId": "s9_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. The Sustainable Sabaq / Sabqi / Dhor Method",
+        "ur": "1. مضبوط حفظ کا راز: سبق، سبقی اور منزل (دہر)",
+        "ar": "١. منهج الحفظ المتين: الجديد والقريب والبعيد",
+        "hi": "1. पक्का हिफ़्ज़ रखने की विधि: सबक़, सबक़ी और दोहर"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_MISHARY_13_SURAHS_AND_STREAM_FALLBACK",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Wilaya Trust Hifz Programme Framework (Traditional Sabaq/Sabqi/Dhor)",
+        "Ulum al-Qur'an (Ahmad von Denffer - Ch. 8)",
+        "Al-Muqaddimah al-Jazariyyah (Imam Ibn al-Jazari)",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_10",
+      "stageNumber": 10,
+      "lessonId": "s10_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. Makkan Period — Steadfastness, Mercy & First Believers",
+        "ur": "1. مکی دور: صبر، دعوتِ توحید اور سابقون الاولون",
+        "ar": "١. العهد المكي: الصبر والدعوة والسابقون الأولون",
+        "hi": "1. मक्की काल: धैर्य, सत्य का संदेश और पहले विश्वासी"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_10",
+      "stageNumber": 10,
+      "lessonId": "s10_l2",
+      "lessonNumber": 2,
+      "title": {
+        "en": "2. Madinan Era — Brotherhood, Charter & Forgiveness at Makkah",
+        "ur": "2. مدنی دور: مواخات، میثاقِ مدینہ اور فتحِ مکہ کا عفوِ عام",
+        "ar": "٢. العهد المدني: المؤاخاة، وثيقة المدينة، والعفو عند فتح مكة",
+        "hi": "2. मदनी काल: भाईचारा, मदीना का चार्टर और मक्का विजय पर क्षमा"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_10",
+      "stageNumber": 10,
+      "lessonId": "s10_l3",
+      "lessonNumber": 3,
+      "title": {
+        "en": "3. Mothers of the Believers & Notable Companions",
+        "ur": "3. امہات المومنین اور صحابہ و صحابیات کے روشن کردار",
+        "ar": "٣. أمهات المؤمنين ومآثر الصحابة والصحابيات",
+        "hi": "3. उम्मुल मोमिनीन और सहाबा-सहाबियात का आदर्श जीवन"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_10",
+      "stageNumber": 10,
+      "lessonId": "s10_l4",
+      "lessonNumber": 4,
+      "title": {
+        "en": "4. The Four Rightly Guided Caliphs (Al-Khulafa Ar-Rashidun)",
+        "ur": "4. خلفائے راشدین (ابوبکر، عمر، عثمان اور علی رضی اللہ عنہم)",
+        "ar": "٤. الخلفاء الراشدون الأربعة رضي الله عنهم",
+        "hi": "4. चार नेक ख़लीफ़ा (अबू बक्र, उमर, उस्मान, अली रज़ि.)"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_10",
+      "stageNumber": 10,
+      "lessonId": "s10_l5",
+      "lessonNumber": 5,
+      "title": {
+        "en": "5. Reading History Responsibly: Consensus vs Disputed Reports",
+        "ur": "5. تاریخ کے مطالعے کا اصول: متفقہ حقائق بمقابلہ اختلافی روایات",
+        "ar": "٥. منهج قراءة التاريخ: الثابت المتفق عليه مقابل المرويات المختلف فيها",
+        "hi": "5. इतिहास पढ़ने का सही तरीक़ा: सर्वमान्य तथ्य बनाम विवादित विवरण"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Tafsir Ibn Kathir",
+        "Quran.com / Tanzil.net",
+        "Sunnah.com (Sahih al-Bukhari & Sahih Muslim)"
+      ],
+      "bookAssetPath": null
+    },
+    {
+      "stageId": "stage_11",
+      "stageNumber": 11,
+      "lessonId": "s11_l1",
+      "lessonNumber": 1,
+      "title": {
+        "en": "1. How Knowledge Check & Mastery Tracking Work",
+        "ur": "1. علمی جائزہ، اعادہ اور تکمیل کا معیار",
+        "ar": "١. ضوابط التقييم والمراجعة الذاتية",
+        "hi": "1. मूल्यांकन और प्रगति जांच के नियम"
+      },
+      "urduPageCount": 0,
+      "englishPageCount": 0,
+      "arabicPageCount": 0,
+      "hindiPageCount": 0,
+      "referencesVerified": false,
+      "audioAvailability": "BUNDLED_QURAN_TEXT_AND_TTS_OPTIONAL",
+      "reviewStatus": "STAGED_FOR_20_PAGE_EXPANSION",
+      "completionStatus": "IN_PROGRESS_STAGED",
+      "mappedReferenceBooks": [
+        "Ulum al-Qur'an (Ahmad von Denffer)",
+        "Tafsir Ibn Kathir",
+        "Tuhfat al-Atfal & Al-Muqaddimah al-Jazariyyah",
+        "Wilaya Trust Hifz Framework"
+      ],
+      "bookAssetPath": null
+    }
+  ]
+}

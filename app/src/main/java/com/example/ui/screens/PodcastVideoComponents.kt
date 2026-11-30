@@ -392,12 +392,16 @@ internal fun VerifiedPodcastVideoCard(
             Spacer(modifier = Modifier.width(12.dp))
 
             Column(modifier = Modifier.weight(1f)) {
+                val activeLang = com.example.ui.theme.LocalAppSettings.current.language
                 Text(
                     text = video.title,
-                    style = MaterialTheme.typography.titleSmall.copy(
-                        fontWeight = FontWeight.Bold,
-                        fontSize = 13.5.sp,
-                        lineHeight = 18.sp
+                    style = com.example.ui.theme.adaptiveUrduTextStyle(
+                        text = video.title,
+                        base = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                        activeLanguage = activeLang,
+                        fontSizeSp = 13.5f,
+                        nonUrduLineHeightSp = 18f,
+                        urduLineHeightMultiplier = 1.98f
                     ),
                     color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 2,

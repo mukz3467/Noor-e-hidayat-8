@@ -233,22 +233,25 @@ fun SurahListItem(
         elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
         modifier = Modifier
             .fillMaxWidth()
-            .height(106.dp)
             .testTag("surah_item_${surah.number}")
     ) {
-        Box(modifier = Modifier.fillMaxSize()) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = 106.dp)
+        ) {
             // Full-bleed 3D Surah revelation theme artwork
             Image(
                 painter = painterResource(id = visualTheme.drawableRes),
                 contentDescription = displayName,
                 contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxSize()
+                modifier = Modifier.matchParentSize()
             )
 
             // Smooth horizontal emerald-obsidian gradient scrim for crystal-clear readability
             Box(
                 modifier = Modifier
-                    .fillMaxSize()
+                    .matchParentSize()
                     .background(
                         Brush.horizontalGradient(
                             0.0f to Color(0xFF031710).copy(alpha = 0.90f),
@@ -261,7 +264,7 @@ fun SurahListItem(
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier
-                    .fillMaxSize()
+                    .fillMaxWidth()
                     .padding(horizontal = 14.dp, vertical = 12.dp)
             ) {
                 // Illuminated Golden Number Medallion
@@ -275,7 +278,12 @@ fun SurahListItem(
                 ) {
                     Text(
                         text = surah.number.toString(),
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontFamily = FontFamily.SansSerif,
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 15.sp,
+                            lineHeight = 20.sp
+                        ),
                         color = Color(0xFFFDE68A)
                     )
                 }
@@ -283,7 +291,10 @@ fun SurahListItem(
                 Spacer(modifier = Modifier.width(14.dp))
 
                 // Surah Details & 3D Revelation Context Tag
-                Column(modifier = Modifier.weight(1f)) {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(4.dp),
+                    modifier = Modifier.weight(1f)
+                ) {
                     Text(
                         text = displayName,
                         style = MaterialTheme.typography.titleMedium.copy(
@@ -298,7 +309,6 @@ fun SurahListItem(
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
-                    Spacer(modifier = Modifier.height(2.dp))
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
                             text = if (surah.revelationType == RevelationType.MAKKI) AppLocalization.get("makki", language) else AppLocalization.get("madani", language),
@@ -313,24 +323,26 @@ fun SurahListItem(
                             overflow = TextOverflow.Ellipsis
                         )
                     }
-                    Spacer(modifier = Modifier.height(4.dp))
                     Surface(
                         shape = RoundedCornerShape(999.dp),
-                        color = Color(0xFF05241A).copy(alpha = 0.72f),
+                        color = Color(0xFF05241A).copy(alpha = 0.76f),
                         border = BorderStroke(0.6.dp, goldAccent.copy(alpha = 0.45f))
                     ) {
                         Text(
                             text = visualTheme.localizedLabel(language),
-                            style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontSize = 10.sp,
+                                lineHeight = if (language == AppLanguage.URDU) 16.sp else 14.sp
+                            ),
                             color = Color(0xFFFEF3C7),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
                         )
                     }
                 }
 
-                Spacer(modifier = Modifier.width(8.dp))
+                Spacer(modifier = Modifier.width(10.dp))
 
                 // Arabic Calligraphy Name (Uthmani Naskh Script)
                 Text(
@@ -375,19 +387,22 @@ fun ParaListItem(
         elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
         modifier = Modifier
             .fillMaxWidth()
-            .height(94.dp)
             .testTag("para_item_${para.number}")
     ) {
-        Box(modifier = Modifier.fillMaxSize()) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = 94.dp)
+        ) {
             Image(
                 painter = painterResource(id = visualTheme.drawableRes),
                 contentDescription = paraTitle,
                 contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxSize()
+                modifier = Modifier.matchParentSize()
             )
             Box(
                 modifier = Modifier
-                    .fillMaxSize()
+                    .matchParentSize()
                     .background(
                         Brush.horizontalGradient(
                             0.0f to Color(0xFF031710).copy(alpha = 0.90f),
@@ -399,7 +414,7 @@ fun ParaListItem(
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier
-                    .fillMaxSize()
+                    .fillMaxWidth()
                     .padding(horizontal = 14.dp, vertical = 12.dp)
             ) {
                 Box(
@@ -412,12 +427,20 @@ fun ParaListItem(
                 ) {
                     Text(
                         text = para.number.toString(),
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontFamily = FontFamily.SansSerif,
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 15.sp,
+                            lineHeight = 20.sp
+                        ),
                         color = Color(0xFFFDE68A)
                     )
                 }
                 Spacer(modifier = Modifier.width(14.dp))
-                Column(modifier = Modifier.weight(1f)) {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(4.dp),
+                    modifier = Modifier.weight(1f)
+                ) {
                     Text(
                         text = paraTitle,
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
@@ -425,7 +448,6 @@ fun ParaListItem(
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
-                    Spacer(modifier = Modifier.height(3.dp))
                     val startsAtText = when (language) {
                         AppLanguage.URDU -> "آغاز: سورت ${para.startSurahNumber}، آیت ${para.startAyahNumber}"
                         AppLanguage.ARABIC -> "يبدأ من سورة ${para.startSurahNumber}، آية ${para.startAyahNumber}"
@@ -440,7 +462,7 @@ fun ParaListItem(
                         overflow = TextOverflow.Ellipsis
                     )
                 }
-                Spacer(modifier = Modifier.width(8.dp))
+                Spacer(modifier = Modifier.width(10.dp))
                 Text(
                     text = para.nameArabic,
                     style = MaterialTheme.typography.titleLarge.copy(
@@ -597,7 +619,9 @@ fun QuranReaderScreen(
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.SpaceBetween,
-                        modifier = Modifier.fillMaxWidth()
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 2.dp)
                     ) {
                         val reciterDisplay = if (language == AppLanguage.ARABIC || language == AppLanguage.URDU) {
                             selectedReciter.nameArabic.ifBlank { selectedReciter.nameEnglish }
@@ -605,23 +629,34 @@ fun QuranReaderScreen(
                             selectedReciter.nameEnglish
                         }
                         Column(
+                            verticalArrangement = Arrangement.spacedBy(4.dp),
                             modifier = Modifier
                                 .weight(1f)
+                                .padding(end = 10.dp)
                                 .clickable { showReciterMenu = true }
                         ) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
                                 Text(
                                     text = if (language == AppLanguage.ARABIC) "${surah.number}. ${surah.nameArabic}" else "${surah.number}. $localizedSurahName (${surah.nameArabic})",
                                     style = MaterialTheme.typography.titleSmall.copy(
                                         fontFamily = QuranNaskhFontFamily,
-                                        fontWeight = FontWeight.Bold
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 14.sp,
+                                        lineHeight = 22.sp
                                     ),
-                                    color = MaterialTheme.colorScheme.onSurface
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.weight(1f, fill = false)
                                 )
                                 Icon(
                                     imageVector = Icons.Default.ArrowDropDown,
                                     contentDescription = AppLocalization.get("reciter", language),
-                                    tint = MaterialTheme.colorScheme.primary
+                                    tint = MaterialTheme.colorScheme.primary,
+                                    modifier = Modifier.size(20.dp)
                                 )
                             }
                             Text(
@@ -632,7 +667,11 @@ fun QuranReaderScreen(
                                 } else {
                                     "$reciterDisplay • ${AppLocalization.get("quran_tap_to_play", language)}"
                                 },
-                                style = MaterialTheme.typography.bodySmall,
+                                style = MaterialTheme.typography.bodySmall.copy(
+                                    lineHeight = if (language == AppLanguage.URDU) 19.sp else 18.sp
+                                ),
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
                                 color = if (QuranAudioManager.isAudioPlaying.value && QuranAudioManager.currentPlayingSurahNumber.value == surah.number) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
                             )
 
@@ -797,12 +836,15 @@ fun QuranReaderScreen(
                             ) {
                                 Text(
                                     text = surahTheme.localizedLabel(language),
-                                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        fontWeight = FontWeight.Bold,
+                                        lineHeight = if (language == AppLanguage.URDU) 22.sp else 16.sp
+                                    ),
                                     color = Color(0xFFFDE68A),
-                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp)
+                                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp)
                                 )
                             }
-                            Spacer(modifier = Modifier.height(10.dp))
+                            Spacer(modifier = Modifier.height(12.dp))
                             Text(
                                 text = surah.nameArabic,
                                 style = MaterialTheme.typography.headlineLarge.copy(
@@ -1104,17 +1146,17 @@ fun QuranReaderScreen(
                                 Box(
                                     modifier = Modifier
                                         .fillMaxWidth()
-                                        .height(54.dp)
+                                        .heightIn(min = 54.dp)
                                 ) {
                                     Image(
                                         painter = painterResource(id = R.drawable.img_quran_btn_translation_3d),
                                         contentDescription = AppLocalization.get("translation_btn", language),
                                         contentScale = ContentScale.Crop,
-                                        modifier = Modifier.fillMaxSize()
+                                        modifier = Modifier.matchParentSize()
                                     )
                                     Box(
                                         modifier = Modifier
-                                            .fillMaxSize()
+                                            .matchParentSize()
                                             .background(
                                                 Brush.horizontalGradient(
                                                     0.0f to Color(0xFF031710).copy(alpha = 0.88f),
@@ -1127,8 +1169,9 @@ fun QuranReaderScreen(
                                         verticalAlignment = Alignment.CenterVertically,
                                         horizontalArrangement = Arrangement.spacedBy(10.dp),
                                         modifier = Modifier
+                                            .fillMaxWidth()
                                             .align(Alignment.CenterStart)
-                                            .padding(horizontal = 14.dp)
+                                            .padding(horizontal = 14.dp, vertical = 10.dp)
                                     ) {
                                         Box(
                                             contentAlignment = Alignment.Center,
@@ -1150,16 +1193,30 @@ fun QuranReaderScreen(
                                             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
                                             color = Color.White,
                                             maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
+                                            overflow = TextOverflow.Ellipsis,
+                                            modifier = Modifier.weight(1f)
                                         )
                                     }
                                 }
                                 Column(modifier = Modifier.padding(16.dp)) {
                                     if (trans != null) {
+                                        val transBodyText = trans.isUnavailableNotice ?: trans.translatedText
+                                        val isUrduTrans = language == AppLanguage.URDU ||
+                                            com.example.ui.theme.containsUrduScript(transBodyText)
                                         Text(
-                                            text = trans.isUnavailableNotice ?: trans.translatedText,
-                                            style = MaterialTheme.typography.bodyLarge.copy(fontSize = 17.sp, lineHeight = 26.sp),
-                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            text = transBodyText,
+                                            style = if (isUrduTrans) {
+                                                com.example.ui.theme.urduTextStyle(
+                                                    base = MaterialTheme.typography.bodyLarge,
+                                                    fontSizeSp = 15f,
+                                                    lineHeightMultiplier = 1.95f,
+                                                    forceRtl = true
+                                                )
+                                            } else {
+                                                MaterialTheme.typography.bodyLarge.copy(fontSize = 17.sp, lineHeight = 26.sp)
+                                            },
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                            modifier = Modifier.fillMaxWidth()
                                         )
                                         Spacer(modifier = Modifier.height(6.dp))
                                         Text(
@@ -1176,16 +1233,22 @@ fun QuranReaderScreen(
                                         }
                                         Text(
                                             text = fallbackDisplay,
-                                            style = if (language == AppLanguage.ARABIC) {
-                                                MaterialTheme.typography.bodyLarge.copy(
+                                            style = when (language) {
+                                                AppLanguage.ARABIC -> MaterialTheme.typography.bodyLarge.copy(
                                                     fontFamily = QuranNaskhFontFamily,
                                                     lineHeight = 36.sp,
                                                     textDirection = TextDirection.Rtl
                                                 )
-                                            } else {
-                                                MaterialTheme.typography.bodyLarge
+                                                AppLanguage.URDU -> com.example.ui.theme.urduTextStyle(
+                                                    base = MaterialTheme.typography.bodyLarge,
+                                                    fontSizeSp = 15f,
+                                                    lineHeightMultiplier = 1.95f,
+                                                    forceRtl = true
+                                                )
+                                                else -> MaterialTheme.typography.bodyLarge
                                             },
-                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                            modifier = Modifier.fillMaxWidth()
                                         )
                                     }
                                 }
@@ -1256,7 +1319,16 @@ fun QuranReaderScreen(
                                     Spacer(modifier = Modifier.height(8.dp))
                                     Text(
                                         text = ctx.authenticReferences,
-                                        style = MaterialTheme.typography.bodySmall.copy(lineHeight = 20.sp),
+                                        style = if (language == AppLanguage.URDU || com.example.ui.theme.containsUrduScript(ctx.authenticReferences)) {
+                                            com.example.ui.theme.urduTextStyle(
+                                                base = MaterialTheme.typography.bodySmall,
+                                                fontSizeSp = 12.5f,
+                                                lineHeightMultiplier = 2.05f,
+                                                forceRtl = false
+                                            )
+                                        } else {
+                                            MaterialTheme.typography.bodySmall.copy(lineHeight = 20.sp)
+                                        },
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
                                     if (ctx.referenceLinks.isNotEmpty()) {
@@ -1609,7 +1681,7 @@ fun QuranReaderScreen(
                                                 ?: detail.passageLanguageNotice
                                                 ?: VerifiedTafseerCatalog.onlineFetchErrorMessage(language, activeScholarInfo?.bookTitle.orEmpty()),
                                             style = MaterialTheme.typography.bodyMedium.copy(
-                                                lineHeight = 24.sp,
+                                                lineHeight = if (language == AppLanguage.URDU) 32.sp else 24.sp,
                                                 textDirection = contentTextDirection
                                             ),
                                             color = MaterialTheme.colorScheme.onErrorContainer
@@ -1655,17 +1727,17 @@ fun QuranReaderScreen(
                                             Box(
                                                 modifier = Modifier
                                                     .fillMaxWidth()
-                                                    .height(58.dp)
+                                                    .heightIn(min = 60.dp)
                                             ) {
                                                 Image(
                                                     painter = painterResource(id = R.drawable.img_quran_btn_tafseer_3d),
                                                     contentDescription = detail.source.bookTitle.ifBlank { activeScholarInfo?.bookTitle.orEmpty() },
                                                     contentScale = ContentScale.Crop,
-                                                    modifier = Modifier.fillMaxSize()
+                                                    modifier = Modifier.matchParentSize()
                                                 )
                                                 Box(
                                                     modifier = Modifier
-                                                        .fillMaxSize()
+                                                        .matchParentSize()
                                                         .background(
                                                             Brush.horizontalGradient(
                                                                 0.0f to Color(0xFF031710).copy(alpha = 0.90f),
@@ -1678,8 +1750,9 @@ fun QuranReaderScreen(
                                                     verticalAlignment = Alignment.CenterVertically,
                                                     horizontalArrangement = Arrangement.spacedBy(10.dp),
                                                     modifier = Modifier
+                                                        .fillMaxWidth()
                                                         .align(Alignment.CenterStart)
-                                                        .padding(horizontal = 14.dp)
+                                                        .padding(horizontal = 14.dp, vertical = 10.dp)
                                                 ) {
                                                     Box(
                                                         contentAlignment = Alignment.Center,
@@ -1696,7 +1769,10 @@ fun QuranReaderScreen(
                                                             modifier = Modifier.size(18.dp)
                                                         )
                                                     }
-                                                    Column {
+                                                    Column(
+                                                        verticalArrangement = Arrangement.spacedBy(2.dp),
+                                                        modifier = Modifier.weight(1f)
+                                                    ) {
                                                         Text(
                                                             text = detail.source.bookTitle.ifBlank { activeScholarInfo?.bookTitle.orEmpty() },
                                                             style = MaterialTheme.typography.titleMedium.copy(
@@ -1737,15 +1813,27 @@ fun QuranReaderScreen(
                                                     ),
                                                     color = MaterialTheme.colorScheme.secondary
                                                 )
-                                                Spacer(modifier = Modifier.height(10.dp))
+                                                Spacer(modifier = Modifier.height(8.dp))
+                                                val isUrduPassage = language == AppLanguage.URDU ||
+                                                    com.example.ui.theme.containsUrduScript(detail.passageText)
                                                 Text(
                                                     text = detail.passageText,
-                                                    style = MaterialTheme.typography.bodyMedium.copy(
-                                                        fontSize = 16.sp,
-                                                        lineHeight = 27.sp,
-                                                        textDirection = contentTextDirection
-                                                    ),
-                                                    color = MaterialTheme.colorScheme.onSurface
+                                                    style = if (isUrduPassage) {
+                                                        com.example.ui.theme.urduTextStyle(
+                                                            base = MaterialTheme.typography.bodyMedium,
+                                                            fontSizeSp = 14.5f,
+                                                            lineHeightMultiplier = 1.95f,
+                                                            forceRtl = true
+                                                        )
+                                                    } else {
+                                                        MaterialTheme.typography.bodyMedium.copy(
+                                                            fontSize = 16.sp,
+                                                            lineHeight = 27.sp,
+                                                            textDirection = contentTextDirection
+                                                        )
+                                                    },
+                                                    color = MaterialTheme.colorScheme.onSurface,
+                                                    modifier = Modifier.fillMaxWidth()
                                                 )
                                                 val attribution = detail.editionAttribution.takeIf { it.isNotBlank() }
                                                 if (attribution != null) {
@@ -1791,7 +1879,7 @@ fun QuranReaderScreen(
                                                 Text(
                                                     text = langScopeNote,
                                                     style = MaterialTheme.typography.bodySmall.copy(
-                                                        lineHeight = 20.sp,
+                                                        lineHeight = if (language == AppLanguage.URDU) 28.sp else 20.sp,
                                                         textDirection = contentTextDirection
                                                     ),
                                                     color = MaterialTheme.colorScheme.onSecondaryContainer
@@ -1953,19 +2041,19 @@ fun AyahCard(
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(112.dp)
+                    .heightIn(min = 114.dp)
             ) {
                 Image(
                     painter = painterResource(id = visualTheme.drawableRes),
                     contentDescription = "$themeLabel (${ayah.surahNumber}:${ayah.ayahNumber})",
                     contentScale = ContentScale.Crop,
-                    modifier = Modifier.fillMaxSize()
+                    modifier = Modifier.matchParentSize()
                 )
 
                 // Top & bottom emerald-obsidian gradient vignette for crisp overlay controls & theme caption
                 Box(
                     modifier = Modifier
-                        .fillMaxSize()
+                        .matchParentSize()
                         .background(
                             Brush.verticalGradient(
                                 0.0f to Color(0xFF031710).copy(alpha = 0.72f),
@@ -1976,152 +2064,164 @@ fun AyahCard(
                         )
                 )
 
-                // Ayah Action Toolbar overlaid cleanly at top of the 3D scene
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween,
+                // Vertical Column guarantees zero overlap between the Ayah index pill (1:2) and the Theme pill below it
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
                     modifier = Modifier
-                        .align(Alignment.TopCenter)
                         .fillMaxWidth()
-                        .padding(horizontal = 10.dp, vertical = 6.dp)
+                        .padding(horizontal = 10.dp, vertical = 8.dp)
                 ) {
-                    // Illuminated Ayah Index Pill
-                    Surface(
-                        shape = RoundedCornerShape(10.dp),
-                        color = Color(0xFF052218).copy(alpha = 0.82f),
-                        border = BorderStroke(1.dp, goldAccent.copy(alpha = 0.65f))
+                    // Ayah Action Toolbar cleanly positioned at top of the 3D scene
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        modifier = Modifier.fillMaxWidth()
                     ) {
-                        Text(
-                            text = "${ayah.surahNumber}:${ayah.ayahNumber}",
-                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                            color = Color(0xFFFDE68A),
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
-                        )
-                    }
+                        // Illuminated Ayah Index Pill (compact SansSerif so digits never inflate vertically in Urdu Nastaliq)
+                        Surface(
+                            shape = RoundedCornerShape(10.dp),
+                            color = Color(0xFF052218).copy(alpha = 0.84f),
+                            border = BorderStroke(1.dp, goldAccent.copy(alpha = 0.68f))
+                        ) {
+                            Text(
+                                text = "${ayah.surahNumber}:${ayah.ayahNumber}",
+                                style = MaterialTheme.typography.labelMedium.copy(
+                                    fontFamily = FontFamily.SansSerif,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 12.sp,
+                                    lineHeight = 16.sp
+                                ),
+                                color = Color(0xFFFDE68A),
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                            )
+                        }
 
-                    // Frosted Action Pill (Play, Bookmark, Copy, Share — preserving 48dp touch targets)
-                    Surface(
-                        shape = RoundedCornerShape(999.dp),
-                        color = Color(0xFF052218).copy(alpha = 0.72f),
-                        border = BorderStroke(0.8.dp, goldAccent.copy(alpha = 0.40f))
-                    ) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            // Play Ayah
-                            IconButton(
-                                onClick = onPlayAyah,
-                                modifier = Modifier.size(48.dp)
-                            ) {
-                                Icon(
-                                    imageVector = if (isPlaying) Icons.Default.PauseCircle else Icons.Default.PlayCircle,
-                                    contentDescription = "Play Ayah",
-                                    tint = Color(0xFFFDE68A)
-                                )
-                            }
+                        Spacer(modifier = Modifier.width(8.dp))
 
-                            // Bookmark Ayah
-                            IconButton(
-                                onClick = onToggleBookmark,
-                                modifier = Modifier
-                                    .size(48.dp)
-                                    .testTag("ayah_${ayah.ayahNumber}_bookmark_btn")
-                            ) {
-                                Icon(
-                                    imageVector = if (isBookmarked) Icons.Default.Bookmark else Icons.Default.BookmarkBorder,
-                                    contentDescription = AppLocalization.get("bookmarks", language),
-                                    tint = if (isBookmarked) Color(0xFFFDE68A) else Color.White.copy(alpha = 0.92f)
-                                )
-                            }
-
-                            // Copy Ayah
-                            IconButton(
-                                onClick = {
-                                    val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                                    val clip = ClipData.newPlainText("Quran Ayah", "${ayah.textArabic}\n(Surah ${ayah.surahNumber}:${ayah.ayahNumber})")
-                                    clipboard.setPrimaryClip(clip)
-                                    Toast.makeText(context, AppLocalization.get("copied", language), Toast.LENGTH_SHORT).show()
-                                },
-                                modifier = Modifier.size(48.dp)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Default.ContentCopy,
-                                    contentDescription = AppLocalization.get("copy", language),
-                                    tint = Color.White.copy(alpha = 0.92f)
-                                )
-                            }
-
-                            // Share Full 3D Ayah Visual Card (image/png)
-                            IconButton(
-                                onClick = {
-                                    val activeTrans = ayah.translations.firstOrNull { it.language == language }
-                                    val cardSections = buildList {
-                                        if (language != AppLanguage.ARABIC && activeTrans != null && activeTrans.translationText.isNotBlank()) {
-                                            add(
-                                                com.example.ui.components.ShareCardSection(
-                                                    label = AppLocalization.get("translation_btn", language),
-                                                    body = activeTrans.translationText,
-                                                    isRtl = language == AppLanguage.URDU
-                                                )
-                                            )
-                                        }
-                                    }
-                                    com.example.ui.components.VisualCardShareEngine.shareVisualCard(
-                                        context = context,
-                                        spec = com.example.ui.components.ShareCardSpec(
-                                            artworkRes = visualTheme.drawableRes,
-                                            badgeText = "${AppLocalization.get("surah", language)} ${ayah.surahNumber}:${ayah.ayahNumber}",
-                                            title = themeLabel,
-                                            arabicText = "${ayah.textArabic} ${com.example.ui.theme.toArabicIndicDigits(ayah.ayahNumber)}",
-                                            sections = cardSections,
-                                            referenceText = "${AppLocalization.get("surah", language)} ${ayah.surahNumber} • ${AppLocalization.get("ayah", language)} ${ayah.ayahNumber}",
-                                            footerAppName = AppLocalization.get("app_name", language),
-                                            language = language
-                                        ),
-                                        chooserTitle = AppLocalization.get("share", language)
+                        // Frosted Action Pill (Play, Bookmark, Copy, Share — preserving 48dp touch targets)
+                        Surface(
+                            shape = RoundedCornerShape(999.dp),
+                            color = Color(0xFF052218).copy(alpha = 0.72f),
+                            border = BorderStroke(0.8.dp, goldAccent.copy(alpha = 0.40f))
+                        ) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                // Play Ayah
+                                IconButton(
+                                    onClick = onPlayAyah,
+                                    modifier = Modifier.size(48.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = if (isPlaying) Icons.Default.PauseCircle else Icons.Default.PlayCircle,
+                                        contentDescription = "Play Ayah",
+                                        tint = Color(0xFFFDE68A)
                                     )
-                                },
-                                modifier = Modifier.size(48.dp)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Default.Share,
-                                    contentDescription = AppLocalization.get("share", language),
-                                    tint = Color.White.copy(alpha = 0.92f)
-                                )
+                                }
+
+                                // Bookmark Ayah
+                                IconButton(
+                                    onClick = onToggleBookmark,
+                                    modifier = Modifier
+                                        .size(48.dp)
+                                        .testTag("ayah_${ayah.ayahNumber}_bookmark_btn")
+                                ) {
+                                    Icon(
+                                        imageVector = if (isBookmarked) Icons.Default.Bookmark else Icons.Default.BookmarkBorder,
+                                        contentDescription = AppLocalization.get("bookmarks", language),
+                                        tint = if (isBookmarked) Color(0xFFFDE68A) else Color.White.copy(alpha = 0.92f)
+                                    )
+                                }
+
+                                // Copy Ayah
+                                IconButton(
+                                    onClick = {
+                                        val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                                        val clip = ClipData.newPlainText("Quran Ayah", "${ayah.textArabic}\n(Surah ${ayah.surahNumber}:${ayah.ayahNumber})")
+                                        clipboard.setPrimaryClip(clip)
+                                        Toast.makeText(context, AppLocalization.get("copied", language), Toast.LENGTH_SHORT).show()
+                                    },
+                                    modifier = Modifier.size(48.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Default.ContentCopy,
+                                        contentDescription = AppLocalization.get("copy", language),
+                                        tint = Color.White.copy(alpha = 0.92f)
+                                    )
+                                }
+
+                                // Share Full 3D Ayah Visual Card (image/png)
+                                IconButton(
+                                    onClick = {
+                                        val activeTrans = ayah.translations.firstOrNull { it.language == language }
+                                        val cardSections = buildList {
+                                            if (language != AppLanguage.ARABIC && activeTrans != null && activeTrans.translationText.isNotBlank()) {
+                                                add(
+                                                    com.example.ui.components.ShareCardSection(
+                                                        label = AppLocalization.get("translation_btn", language),
+                                                        body = activeTrans.translationText,
+                                                        isRtl = language == AppLanguage.URDU
+                                                    )
+                                                )
+                                            }
+                                        }
+                                        com.example.ui.components.VisualCardShareEngine.shareVisualCard(
+                                            context = context,
+                                            spec = com.example.ui.components.ShareCardSpec(
+                                                artworkRes = visualTheme.drawableRes,
+                                                badgeText = "${AppLocalization.get("surah", language)} ${ayah.surahNumber}:${ayah.ayahNumber}",
+                                                title = themeLabel,
+                                                arabicText = "${ayah.textArabic} ${com.example.ui.theme.toArabicIndicDigits(ayah.ayahNumber)}",
+                                                sections = cardSections,
+                                                referenceText = "${AppLocalization.get("surah", language)} ${ayah.surahNumber} • ${AppLocalization.get("ayah", language)} ${ayah.ayahNumber}",
+                                                footerAppName = AppLocalization.get("app_name", language),
+                                                language = language
+                                            ),
+                                            chooserTitle = AppLocalization.get("share", language)
+                                        )
+                                    },
+                                    modifier = Modifier.size(48.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Default.Share,
+                                        contentDescription = AppLocalization.get("share", language),
+                                        tint = Color.White.copy(alpha = 0.92f)
+                                    )
+                                }
                             }
                         }
                     }
-                }
 
-                // Bottom-start Revelation Context Pill over the 3D artwork
-                Surface(
-                    shape = RoundedCornerShape(999.dp),
-                    color = Color(0xFF041D15).copy(alpha = 0.80f),
-                    border = BorderStroke(0.8.dp, goldAccent.copy(alpha = 0.55f)),
-                    modifier = Modifier
-                        .align(Alignment.BottomStart)
-                        .padding(horizontal = 12.dp, vertical = 10.dp)
-                        .testTag("ayah_${ayah.ayahNumber}_theme_badge")
-                ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(5.dp),
-                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                    // Bottom-start Revelation Context Pill over the 3D artwork (cleanly spaced below toolbar)
+                    Surface(
+                        shape = RoundedCornerShape(999.dp),
+                        color = Color(0xFF041D15).copy(alpha = 0.84f),
+                        border = BorderStroke(0.8.dp, goldAccent.copy(alpha = 0.58f)),
+                        modifier = Modifier
+                            .align(Alignment.Start)
+                            .testTag("ayah_${ayah.ayahNumber}_theme_badge")
                     ) {
-                        Icon(
-                            imageVector = Icons.Default.AutoAwesome,
-                            contentDescription = null,
-                            tint = Color(0xFFFDE68A),
-                            modifier = Modifier.size(13.dp)
-                        )
-                        Text(
-                            text = themeLabel,
-                            style = MaterialTheme.typography.labelSmall.copy(
-                                fontWeight = FontWeight.SemiBold,
-                                fontSize = 11.sp
-                            ),
-                            color = Color(0xFFFEF3C7),
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(5.dp),
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.AutoAwesome,
+                                contentDescription = null,
+                                tint = Color(0xFFFDE68A),
+                                modifier = Modifier.size(13.dp)
+                            )
+                            Text(
+                                text = themeLabel,
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 11.sp,
+                                    lineHeight = if (language == AppLanguage.URDU) 18.sp else 15.sp
+                                ),
+                                color = Color(0xFFFEF3C7),
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
                     }
                 }
             }
@@ -2154,14 +2254,27 @@ fun AyahCard(
                     val currentTrans = ayah.translations.firstOrNull { it.language == language }
                     val previewText = currentTrans?.translationText?.takeIf { it.isNotBlank() }
                         ?: LocalizedContentResolver.unavailableTranslationNotice(language)
+                    val isUrduPreview = language == AppLanguage.URDU ||
+                        com.example.ui.theme.containsUrduScript(previewText)
                     Text(
                         text = previewText,
-                        style = MaterialTheme.typography.bodyMedium.copy(
-                            fontSize = 14.5.sp,
-                            lineHeight = 21.sp
-                        ),
+                        style = if (isUrduPreview) {
+                            com.example.ui.theme.urduTextStyle(
+                                base = MaterialTheme.typography.bodyMedium,
+                                fontSizeSp = 13.5f,
+                                lineHeightMultiplier = 1.95f,
+                                forceRtl = true
+                            )
+                        } else {
+                            MaterialTheme.typography.bodyMedium.copy(
+                                fontSize = 14.5.sp,
+                                lineHeight = 21.sp
+                            )
+                        },
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(top = 4.dp, bottom = 8.dp)
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = 6.dp, bottom = 10.dp)
                     )
                 } else {
                     Spacer(modifier = Modifier.height(4.dp))
@@ -2226,19 +2339,24 @@ private fun Ayah3DActionButton(
         border = BorderStroke(1.dp, borderColor),
         elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
         modifier = modifier
-            .height(50.dp)
+            .heightIn(min = 50.dp)
             .testTag(testTag)
     ) {
-        Box(modifier = Modifier.fillMaxSize()) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = 50.dp),
+            contentAlignment = Alignment.Center
+        ) {
             Image(
                 painter = painterResource(id = imageRes),
                 contentDescription = label,
                 contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxSize()
+                modifier = Modifier.matchParentSize()
             )
             Box(
                 modifier = Modifier
-                    .fillMaxSize()
+                    .matchParentSize()
                     .background(
                         Brush.horizontalGradient(
                             0.0f to Color(0xFF031710).copy(alpha = 0.86f),
@@ -2251,8 +2369,8 @@ private fun Ayah3DActionButton(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.Center,
                 modifier = Modifier
-                    .fillMaxSize()
-                    .padding(horizontal = 10.dp)
+                    .fillMaxWidth()
+                    .padding(horizontal = 10.dp, vertical = 8.dp)
             ) {
                 Box(
                     contentAlignment = Alignment.Center,
@@ -2333,13 +2451,25 @@ private fun ContextInfoCard(
                 )
             }
             Spacer(modifier = Modifier.height(10.dp))
+            val activeLang = com.example.ui.theme.LocalAppSettings.current.language
+            val isUrduBody = activeLang == AppLanguage.URDU || com.example.ui.theme.containsUrduScript(body)
             Text(
                 text = body,
-                style = MaterialTheme.typography.bodyMedium.copy(
-                    fontSize = 15.sp,
-                    lineHeight = 24.sp
-                ),
-                color = MaterialTheme.colorScheme.onSurface
+                style = if (isUrduBody) {
+                    com.example.ui.theme.urduTextStyle(
+                        base = MaterialTheme.typography.bodyMedium,
+                        fontSizeSp = 14.5f,
+                        lineHeightMultiplier = 2.12f,
+                        forceRtl = true
+                    )
+                } else {
+                    MaterialTheme.typography.bodyMedium.copy(
+                        fontSize = 15.sp,
+                        lineHeight = 24.sp
+                    )
+                },
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.fillMaxWidth()
             )
         }
     }

@@ -1,0 +1,621 @@
+{
+  "articleId": "seerah_28_char_husband",
+  "estimatedPages": 15,
+  "readingTimeMinutes": 25,
+  "methodologyNote": {
+    "en": "This chapter presents a researched portrait of the Prophet Muhammad ﷺ as a tender, loyal, consultative, and non-violent husband across both his twenty-five-year monogamous marriage to Khadijah (RA) and his later Madinan household. Primary proofs are taken from the Noble Quran, Sahih al-Bukhari, Sahih Muslim, and Ash-Shama'il al-Muhammadiyyah, supplemented by verified classical Sunan narrations (explicitly attributed) and Seerah works (Sirat Ibn Hisham, Al-Bidaya wa al-Nihaya, Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum).",
+    "ur": "یہ باب نبی کریم ﷺ کی بطور ایک شفیق، وفادار، مشاورت پسند اور باوقار شوہر زندگی کا تحقیقی مطالعہ پیش کرتا ہے—جس میں حضرت خدیجہ رضی اللہ عنہا کے ساتھ پچیس سالہ رفاقت اور مدینہ کی عائلی زندگی دونوں شامل ہیں۔ بنیادی دلائل قرآنِ مجید، صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ سے اخذ کیے گئے ہیں، جبکہ تاریخ و سیاق کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يعرض هذا الفصل سيرة النبي ﷺ زوجاً محباً وفياً مستشيراً رفيقاً بأهله، في زواجه الأول من السيدة خديجة رضي الله عنها خمساً وعشرين سنة وفي حياته الزوجية بالمدينة، بالاعتماد على القرآن الكريم وصحيح البخاري وصحيح مسلم والشمائل المحمدية، مع الاستئناس بسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "यह अध्याय पैग़म्बर मुहम्मद ﷺ के स्नेही, वफ़ादार, परामर्शशील और सौम्य पति के रूप में जीवन का विस्तृत अध्ययन प्रस्तुत करता है—जिसमें हज़रत ख़दीजा (रज़ि.) के साथ पच्चीस वर्षों का दांपत्य और मदीना का पारिवारिक जीवन दोनों शामिल हैं। प्राथमिक प्रमाण क़ुरआन मजीद, सहीह अल-बुख़ारी, सहीह मुस्लिम और अश-शमाइल अल-मुहम्मदिय्याह पर आधारित हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "1. Historical Background: Marital Norms in Seventh-Century Arabia",
+        "ur": "1. تاریخی پس منظر: ساتویں صدی کے عرب میں ازدواجی رویے اور خواتین کی حیثیت",
+        "ar": "1. الخلفية التاريخية: أوضاع الزواج ومعاملة النساء في الجزيرة العربية قبل الإسلام",
+        "hi": "1. ऐतिहासिक पृष्ठभूमि: सातवीं सदी के अरब में दांपत्य परंपराएँ और स्त्रियों की स्थिति"
+      },
+      "paragraphs": {
+        "en": [
+          "Across pre-Islamic Arabia—and much of the seventh-century Mediterranean and Near Eastern world—women frequently had minimal legal autonomy in marriage, inheritance, or property ownership. Umar ibn al-Khattab (RA) candidly recalled in Sahih al-Bukhari (4913 and 5191) that before Islam, the men of Quraysh dominated their wives completely and gave women virtually no voice in household affairs or public counsel, until they migrated to Madinah and witnessed the Quranic elevation of women's dignity and the Prophet's ﷺ own gentle domestic example.",
+          "Within this patriarchal landscape, Muhammad ﷺ pioneered a revolutionary model of marital companionship. He never demeaned domestic labor, never struck a wife even once in his entire life (Sahih Muslim 2328), expressed open affection without embarrassment, consulted his wives in pivotal political crises, and declared that the true measure of a man's goodness is how kindly he treats his family behind closed doors."
+        ],
+        "ur": [
+          "قبل از اسلام عرب اور ساتویں صدی کی وسیع تر دنیا میں خواتین کو نکاح، وراثت اور ملکیت میں نہایت محدود حقوق حاصل تھے۔ حضرت عمر بن خطاب رضی اللہ عنہ صحیح البخاری (4913 اور 5191) میں صاف گوئی سے بیان کرتے ہیں کہ اسلام سے پہلے قریش کے مرد عورتوں پر مکمل غلبہ رکھتے تھے اور گھریلو یا اہم معاملات میں ان کی رائے کو کوئی وزن نہ دیتے تھے، یہاں تک کہ مدینہ ہجرت کے بعد قرآنی احکام اور نبی کریم ﷺ کے نرم عائلی اسوہ نے عورتوں کے وقار کو بلند کیا۔",
+          "اسی ماحول میں محمد ﷺ نے ازدواجی رفاقت کا ایک انقلابی نمونہ قائم فرمایا۔ آپ نے کبھی گھریلو کام کو حقیر نہ سمجھا، پوری زندگی کسی بیوی پر ایک بار بھی ہاتھ نہ اٹھایا (صحیح مسلم 2328)، بے تکلفی سے محبت کا اظہار فرمایا، نازک سیاسی بحرانوں میں ازواج سے مشورہ کیا اور اعلان فرمایا کہ بہترین مرد وہ ہے جو اپنے گھر والوں کے ساتھ بہترین ہو۔"
+        ],
+        "ar": [
+          "في جزيرة العرب قبل الإسلام، وفي كثير من مجتمعات العالم القديم، كانت حقوق المرأة في الزواج والميراث والملكية محدودة للغاية. وقد روى عمر بن الخطاب رضي الله عنه في صحيح البخاري (4913 و5191) أن قريشاً كانت تغلب نساءها ولا تعيرهن رأياً في الأمور قبل الإسلام حتى جاءت تشريعات القرآن وهدي النبي ﷺ.",
+          "وفي هذا السياق أرسى محمد ﷺ نموذجاً ثورياً للمودة والاحترام الزوجي؛ فلم يضرب امرأة قط طوال حياته (صحيح مسلم 2328)، وشارك في خدمة بيته، وعبّر عن محبته بوضوح، واستشار أزواجه في أخطر الأزمات، وجعل خير الرجال خيرهم لأهله."
+        ],
+        "hi": [
+          "इस्लाम-पूर्व अरब और सातवीं शताब्दी के अधिकांश विश्व में विवाह, उत्तराधिकार और संपत्ति में स्त्रियों के अधिकार अत्यंत सीमित थे। उमर बिन ख़त्ताब (रज़ि.) सहीह अल-बुख़ारी (4913 व 5191) में स्पष्ट बताते हैं कि इस्लाम से पहले क़ुरैश के पुरुष पत्नियों की राय को कोई महत्व नहीं देते थे, जब तक क़ुरआनी शिक्षा और पैग़म्बर ﷺ के कोमल आचरण ने स्त्रियों की गरिमा स्थापित नहीं की।",
+          "इस परिवेश में मुहम्मद ﷺ ने दांपत्य साहचर्य का क्रांतिकारी आदर्श प्रस्तुत किया: जीवनभर कभी किसी पत्नी पर हाथ नहीं उठाया (सहीह मुस्लिम 2328), घरेलू कार्यों में हाथ बटाया, खुले हृदय से स्नेह व्यक्त किया, कठिन राजनीतिक निर्णयों में पत्नियों से परामर्श लिया और घोषणा की कि श्रेष्ठतम पुरुष वही है जो अपने परिवार के प्रति श्रेष्ठ हो।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5191 (Umar's account of how Islam and the Prophet transformed marital norms)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5191"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "2. Twenty-Five Years of Devoted Partnership with Khadijah bint Khuwaylid (RA)",
+        "ur": "2. حضرت خدیجہ بنت خویلد رضی اللہ عنہا کے ساتھ پچیس سالہ مثالی رفاقت",
+        "ar": "2. خمس وعشرون سنة من الوفاء والشراكة مع السيدة خديجة رضي الله عنها",
+        "hi": "2. हज़रत ख़दीजा (रज़ि.) के साथ पच्चीस वर्षों का समर्पित दांपत्य"
+      },
+      "paragraphs": {
+        "en": [
+          "The foundational chapter of the Prophet's ﷺ marital life was his twenty-five-year monogamous marriage to Khadijah bint Khuwaylid (RA)—a mature, widowed businesswoman fifteen years his senior according to the predominant Seerah view. From age twenty-five until age fifty, while Khadijah lived, he never took another wife. She was his emotional refuge on the trembling morning of the first revelation in Cave Hira (Sahih al-Bukhari 3), his first believer, and his steadfast partner through the Makkan boycott.",
+          "Even more moving was his lifelong loyalty after her passing. In Sahih al-Bukhari (3818) and Sahih Muslim (2435), Aishah (RA) testified that whenever the Prophet ﷺ slaughtered a sheep in Madinah—years after Khadijah's death—he personally sent cuts of meat to Khadijah's old friends; whenever Khadijah's sister Halah knocked at the door with a voice resembling hers, his heart leaped in tender remembrance; and when asked why he remembered an elderly Makkan woman so warmly, he replied with quiet devotion: 'She believed in me when people disbelieved, affirmed my truthfulness when people called me a liar, supported me with her wealth when people deprived me, and Allah blessed me with children through her.'"
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی ازدواجی زندگی کا بنیادی باب حضرت خدیجہ بنت خویلد رضی اللہ عنہا کے ساتھ پچیس سالہ رفاقت ہے، جو مشہور سیرت نگاروں کے مطابق عمر میں آپ سے پندرہ برس بڑی ایک باوقار بیوہ تاجرہ تھیں۔ پچیس سال سے پچاس سال کی عمر تک—جب تک وہ حیات رہیں—آپ نے دوسرا نکاح نہ فرمایا۔ غارِ حرا میں پہلی وحی کی لرزہ خیز صبح وہی آپ کا سہارا بنیں (صحیح البخاری 3) اور شعبِ ابی طالب تک ہر قدم پر ساتھ کھڑی رہیں۔",
+          "ان کی وفات کے برسوں بعد بھی آپ کی وفاداری بے مثال رہی۔ صحیح البخاری (3818) اور صحیح مسلم (2435) میں حضرت عائشہ رضی اللہ عنہا بیان کرتی ہیں کہ مدینہ میں جب بھی بکری ذبح ہوتی آپ فرماتے: 'یہ خدیجہ کی سہیلیوں کے ہاں بھجوا دو۔' جب حضرت خدیجہ کی بہن ہالہ دروازے پر آتیں اور ان کی آواز خدیجہ سے مشابہ ہوتی تو آپ کا دل جذبات سے بھر آتا اور آپ فرماتے: 'جب لوگوں نے میرا انکار کیا تو وہ مجھ پر ایمان لائیں، جب لوگوں نے جھٹلایا تو انہوں نے تصدیق کی، اپنے مال سے میری مدد کی اور اللہ نے مجھے انہی سے اولاد عطا فرمائی۔'"
+        ],
+        "ar": [
+          "شكّل زواجه الأول من السيدة خديجة بنت خويلد رضي الله عنها خمساً وعشرين سنة حجر الأساس لحياته الأسرية؛ فلم يتزوج عليها غيرها طوال حياتها، وكانت سنده العاطفي الأول يوم غار حراء (البخاري 3) وأول من آمن به.",
+          "وظل وفيّاً لها بعد وفاتها بسنوات طويلة؛ ففي صحيح البخاري (3818) وصحيح مسلم (2435) عن عائشة رضي الله عنها أنه كان يذبح الشاة ثم يرسل منها إلى صدائق خديجة، ويستبشر بصوت أختها هالة لشبهه بصوتها، ويذكر بوفاء أنها آمنت به إذ كفر الناس وصدقته إذ كذبه الناس وواسته بمالها."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के दांपत्य जीवन का आधारभूत अध्याय हज़रत ख़दीजा (रज़ि.) के साथ पच्चीस वर्षों का एकपत्नी विवाह था। जब तक वे जीवित रहीं (25 से 50 वर्ष की आयु तक), उन्होंने कोई अन्य विवाह नहीं किया। ग़ार-ए-हिरा में पहली वह्य की सुबह वही उनका सबसे बड़ा सहारा बनीं (सहीह अल-बुख़ारी 3)।",
+          "उनके निधन के वर्षों बाद भी उनकी वफ़ादारी अद्वितीय रही। सहीह अल-बुख़ारी (3818) और सहीह मुस्लिम (2435) में आयशा (रज़ि.) बताती हैं कि मदीना में जब भी बकरी ज़बह होती, पैग़म्बर ﷺ उसका हिस्सा ख़दीजा की पुरानी सहेलियों को भिजवाते, और उनकी बहन हाला की आवाज़ सुनकर भावुक हो उठते थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3818 (Lifelong loyalty to Khadijah RA and honoring her friends after her death)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3818"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2435 (Sending gifts to Khadijah's friends and treasuring her memory)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2435"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "3. Tender Everyday Scenes of Marital Affection, Respect, and Consultation",
+        "ur": "3. ازدواجی محبت، احترام اور مشاورت کے دل نشیں روزمرہ مناظر",
+        "ar": "3. مشاهد يومية راقية من المودة والرفق والاستشارة الزوجية",
+        "hi": "3. दांपत्य स्नेह, सम्मान और परामर्श के हृदयस्पर्शी दैनिक दृश्य"
+      },
+      "paragraphs": {
+        "en": [
+          "Authenticated Hadith collections preserve astonishingly warm, human snapshots of the Prophet's ﷺ romantic tenderness and playfulness. In Sahih Muslim (300), Aishah (RA) shares that even during her monthly cycle he deliberately took the cup from which she had drunk and placed his lips on the exact spot where her lips had rested, and took a piece of meat from which she had bitten to bite from the very same place. In Sahih al-Bukhari (5236), during an Eid celebration when Abyssinian performers displayed spear dances in the mosque courtyard, he stood patiently shielding Aishah (RA) while she rested her chin on his shoulder and her cheek near his, refusing to move until she herself said she had watched enough. Sunan Abi Dawud also preserves his joyful footraces with her during desert journeys—she won the first race when light, and years later he won the second, smiling: 'This one is for that one!'",
+          "His gentleness was equally vivid toward all his wives. In Sahih al-Bukhari (2235 and 4211), when traveling with Safiyyah bint Huyayy (RA), the Prophet ﷺ knelt beside her camel and offered his own knee as a step for her to mount, wiped away her tears gently with his own hands when she felt hurt by unkind remarks, and reminded her of her noble prophetic lineage. He gave his wives affectionate nicknames—such as 'Aish'—shared household chores willingly (Sahih al-Bukhari 676), and never criticized food prepared at home (Sahih al-Bukhari 5409): if he liked it he ate it, and if not he quietly left it without a harsh word.",
+          "Crucially, he treated his wives as intelligent partners whose counsel mattered in national crises. At the Treaty of Hudaybiyyah (6 AH, Sahih al-Bukhari 2731), when heartbroken companions momentarily froze and delayed exiting Ihram after the treaty terms seemed painful, the Prophet ﷺ entered the tent of Umm Salamah (RA) and shared his concern. She offered brilliant psychological counsel: 'Go out, speak to no one, slaughter your sacrifice, and shave your head.' Acting immediately on her advice broke the deadlock in minutes as the entire army rushed to follow his example."
+        ],
+        "ur": [
+          "مستند کتبِ حدیث میں نبی کریم ﷺ کی ازدواجی محبت اور خوش طبعی کے نہایت لطیف مناظر محفوظ ہیں۔ صحیح مسلم (300) میں حضرت عائشہ رضی اللہ عنہا بیان کرتی ہیں کہ وہ پیالے میں جس جگہ سے پانی پیتیں آپ ﷺ جان بوجھ کر وہیں لبِ مبارک رکھ کر نوش فرماتے، اور ہڈی پر جہاں سے وہ تناول فرماتیں آپ وہیں سے تناول فرماتے۔ صحیح البخاری (5236) میں عید کے دن جب حبشی مسجد کے صحن میں نیزہ بازی کا کھیل دکھا رہے تھے تو آپ نے حضرت عائشہ کو اپنے پیچھے کھڑا کیا، ان کی ٹھوڑی آپ کے کندھے پر تھی اور آپ اس وقت تک کھڑے رہے جب تک وہ خود مطمئن ہو کر پیچھے نہ ہٹ گئیں۔ سنن ابی داؤد میں سفر کے دوران ان کے ساتھ دوڑ لگانے کا خوشگوار واقعہ بھی محفوظ ہے۔",
+          "آپ کی نرمی تمام ازواج کے ساتھ یکساں تھی۔ صحیح البخاری (2235 اور 4211) میں سفر کے دوران آپ نے حضرت صفیہ بنت حیی رضی اللہ عنہا کو اونٹ پر سوار کرنے کے لیے اپنا گھٹنا بطور سہارا پیش کیا اور ان کے آنسو اپنے ہاتھوں سے پونچھے۔ آپ گھر کے کاموں میں ہاتھ بٹاتے (صحیح البخاری 676) اور کبھی کھانے میں عیب نہ نکالتے (صحیح البخاری 5409): پسند آتا تو کھا لیتے، ورنہ خاموشی سے چھوڑ دیتے۔",
+          "سب سے بڑھ کر آپ اپنی ازواج کو ذہین اور باوقار شریکِ مشورہ سمجھتے تھے۔ صلح حدیبیہ (6 ہجری، صحیح البخاری 2731) کے نازک بحران میں جب غمزدہ صحابہ احرام کھولنے میں توقف کر رہے تھے تو آپ نے حضرت ام سلمہ رضی اللہ عنہا سے مشورہ کیا۔ انہوں نے نہایت حکیمانہ مشورہ دیا کہ آپ کسی سے کچھ کہے بغیر خود قربانی ذبح کریں اور حلق کروائیں؛ ان کے مشورے پر عمل کرتے ہی پورا لشکر فوراً آپ کی پیروی میں اٹھ کھڑا ہوا۔"
+        ],
+        "ar": [
+          "تحفظ كتب الحديث الصحاح مشاهد دافئة لرفق النبي ﷺ ومودته الزوجية. ففي صحيح مسلم (300) روت عائشة رضي الله عنها أنه كان يضع فاه على موضع فيها من الإناء ويشرب، ويتعرق العرق من الموضع الذي أكلت منه. وفي صحيح البخاري (5236) وقف يسترها يوم العيد وخدّها على منكبه لتشاهد لعب الحبشة بالحراب حتى سئمت هي فانصرفت، كما ثبتت مسابقته إياها في السفر.",
+          "وكان رفيقاً بكل أزواجه؛ ففي صحيح البخاري (2235 و4211) جلس عند بعير صفية بنت حيي رضي الله عنها ووضع ركبته لتضع قدمها عليها فتركب، وكان يخدم في بيته (البخاري 676)، وما عاب طعاماً قط: إن اشتهاه أكله وإلا تركه (البخاري 5409).",
+          "كما احترم عقول أزواجه واستشارهن في أعظم الأزمات؛ ففي صلح الحديبية (صحيح البخاري 2731) حين تباطأ الصحابة حزناً عن التحلل، استشار أم سلمة رضي الله عنها فأشارت عليه أن يخرج فينحر هديه ويحلق رأسه دون أن يكلم أحداً، فعمل بمشورتها فانفرجت الأزمة فوراً."
+        ],
+        "hi": [
+          "प्रामाणिक हदीसों में पैग़म्बर ﷺ के दांपत्य स्नेह के अत्यंत कोमल दृश्य संकलित हैं। सहीह मुस्लिम (300) में आयशा (रज़ि.) बताती हैं कि वे प्याले में जहाँ से पानी पीतीं, पैग़म्बर ﷺ जानबूझकर उसी स्थान पर होंठ रखकर पीते। सहीह अल-बुख़ारी (5236) में ईद के दिन जब हब्शी कलाकार भाले का खेल दिखा रहे थे, तो पैग़म्बर ﷺ धैर्यपूर्वक खड़े रहे और आयशा (रज़ि.) ने उनके कंधे पर ठोड़ी टिकाकर तब तक खेल देखा जब तक वे स्वयं संतुष्ट नहीं हो गईं।",
+          "उनकी कोमलता सभी पत्नियों के प्रति समान थी। सहीह अल-बुख़ारी (2235 व 4211) में यात्रा के समय उन्होंने सफ़िय्याह (रज़ि.) को ऊँट पर चढ़ाने के लिए स्वयं अपना घुटना आगे कर दिया। वे घरेलू कार्य में हाथ बटाते (सहीह अल-बुख़ारी 676) और कभी भोजन में दोष नहीं निकालते थे (सहीह अल-बुख़ारी 5409)।",
+          "उन्होंने पत्नियों को बुद्धिमान परामर्शदाता के रूप में सम्मान दिया। हुदैबिय्याह (सहीह अल-बुख़ारी 2731) के गंभीर संकट में उन्होंने उम्म सलमा (रज़ि.) से परामर्श लिया और उनके व्यावहारिक सुझाव पर तुरंत अमल किया, जिससे पूरा गतिरोध क्षणभर में हल हो गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 300 (Drinking from the exact spot where Aishah RA drank)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:300"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5236 (Watching Eid celebration with Aishah), Hadith 2731 (Acting on Umm Salamah's wise counsel), and Hadith 5409 (Never criticizing food)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5236"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2235 & 4211 (Offering his knee to help Safiyyah RA mount her camel)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2235"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "4. The Mothers of the Believers (Ummahat al-Mu'minin)",
+        "ur": "4. امہات المؤمنین رضی اللہ عنہن اور ان کی علمی و سماجی شخصیت",
+        "ar": "4. أمهات المؤمنين رضي الله عنهن ودورهن العلمي والاجتماعي",
+        "hi": "4. उम्मुहात अल-मुमिनीन (विश्वासियों की माताएँ) और उनकी भूमिका"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ wives—honored in the Quran as the Mothers of the Believers (Surah al-Ahzab 33:6)—were diverse women of distinct age, background, and strength: Khadijah bint Khuwaylid (his first partner for twenty-five years), Sawdah bint Zam'ah (an older widowed migrant who cared for his young daughters), Aishah bint Abi Bakr (one of the greatest jurists and Hadith scholars in Islamic history), Hafsah bint Umar (custodian of the master Quran manuscript), Zaynab bint Khuzaymah ('Mother of the Poor'), Umm Salamah Hind bint Abi Umayyah (renowned for wisdom and Hadith transmission), Zaynab bint Jahsh (devoted philanthropist), Juwayriyah bint al-Harith, Umm Habibah Ramlah bint Abi Sufyan, Safiyyah bint Huyayy, and Maymunah bint al-Harith (RA).",
+          "Because the Prophet ﷺ honored their voices, encouraged their scholarship, and maintained transparent equity among them—even drawing lots before journeys so none felt slighted (Sahih al-Bukhari 2593)—they flourished into authoritative teachers who transmitted thousands of Hadiths on worship, ethics, family law, and Seerah."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کی ازواجِ مطہرات—جنہیں قرآنِ مجید نے امہات المؤمنین (سورۃ الاحزاب 33:6) کا شرف بخشا—مختلف عمر، پس منظر اور صلاحیتوں کی حامل باوقار خواتین تھیں: حضرت خدیجہ (پچیس سالہ رفیقہ)، حضرت سودہ، حضرت عائشہ (اسلامی تاریخ کی عظیم فقیہہ و محدثہ)، حضرت حفصہ (مصحفِ قرآن کی امین)، حضرت زینب بنت خزیمہ (ام المساکین)، حضرت ام سلمہ (صاحبِ بصیرت و راویہ)، حضرت زینب بنت جحش، حضرت جویریہ، حضرت ام حبیبہ، حضرت صفیہ اور حضرت میمونہ رضی اللہ عنہن۔",
+          "چونکہ نبی کریم ﷺ نے ان کی رائے کا احترام کیا، ان کے علم کو فروغ دیا اور ان کے درمیان مکمل عدل قائم رکھا—یہاں تک کہ سفر میں قرعہ اندازی فرماتے (صحیح البخاری 2593)—اس لیے وہ امت کی عظیم معلمات بن کر ابھریں جنہوں نے عبادات، اخلاق اور عائلی احکام کی ہزاروں احادیث امت تک پہنچائیں۔"
+        ],
+        "ar": [
+          "كانت أزواج النبي ﷺ—أمهات المؤمنين بنص سورة الأحزاب (33:6)—نساءً متميزات بتنوع خلفياتهن ومواهبهن: خديجة وسودة وعائشة الفقيهة المحدثة وحفصة حافظة المصحف وزينب بنت خزيمة أم المساكين وأم سلمة ذات الرأي السديد وزينب بنت جحش وجويرية وأم حبيبة وصفية وميمونة رضي الله عنهن.",
+          "وبفضل احترامه ﷺ لآرائهن وعدله بينهن—حتى كان يقرع بينهن إذا أراد سفراً (صحيح البخاري 2593)—أسهمن بدور علمي عظيم في حفظ السنة ونقل تفاصيل الحياة النبوية."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ की पत्नियाँ—जिन्हें क़ुरआन में 'उम्मुहात अल-मुमिनीन' (विश्वासियों की माताएँ, सूरह अल-अहज़ाब 33:6) का सम्मान मिला—विविध पृष्ठभूमि और प्रतिभाओं वाली विदुषी महिलाएँ थीं: ख़दीजा, सौदा, आयशा (इस्लामी इतिहास की प्रमुख न्यायविद और हदीस-विदुषी), हफ़्सा (क़ुरआन की मूल प्रति की संरक्षिका), ज़ैनब बिंत ख़ुज़ैमा, उम्म सलमा, ज़ैनब बिंत जहश, जुवैरिया, उम्म हबीबा, सफ़िय्याह और मैमूना (रज़ि.)।",
+          "चूँकि पैग़म्बर ﷺ ने उनके विचारों का सम्मान किया और उनके बीच पूर्ण न्याय रखा—यहाँ तक कि यात्रा के लिए चिट्ठी (क़ुरआ) निकालते थे (सहीह अल-बुख़ारी 2593)—इसलिए वे समाज की महान शिक्षिकाएँ बनीं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 2593 (Drawing lots fairly among his wives before journeys)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2593"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "5. Places and Context: The Modest Chambers of Al-Masjid an-Nabawi",
+        "ur": "5. مقامات اور گھریلو ماحول: مسجدِ نبوی سے متصل سادہ حجرے",
+        "ar": "5. الأماكن والسياق المنزلي: الحجرات الطينية المتواضعة بجوار المسجد",
+        "hi": "5. स्थान और घरेलू संदर्भ: मस्जिद-ए-नबवी से सटे साधारण कक्ष"
+      },
+      "paragraphs": {
+        "en": [
+          "The domestic happiness of the Prophet's ﷺ household flourished not inside luxurious villas, but inside small mud-brick rooms bordering the eastern wall of al-Masjid an-Nabawi. Each room had modest space, a simple mat, and basic utensils—yet inside those tiny chambers existed warmth, laughter, quiet conversation after Isha prayer, mutual service, and profound emotional safety.",
+          "Whenever the Prophet ﷺ returned from a journey, after praying two rak'ahs in the mosque he visited his wives warmly, and when marital friction or ordinary household jealousy arose—as naturally happens in real human homes—he handled disagreements with calm humor, silence during heated moments, or brief dignified reflection rather than shouting, insults, or violence."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے گھرانے کی مسرت کسی پُرتعیش محل میں نہیں بلکہ مسجدِ نبوی کی مشرقی دیوار سے متصل چھوٹے کچے حجروں میں پروان چڑھی۔ ان سادہ کمروں میں معمولی چٹائی اور بنیادی برتن تھے، مگر ان کے اندر بے پناہ اپنائیت، مسکراہٹ، عشاء کے بعد خوشگوار گفتگو، باہمی تعاون اور جذباتی تحفظ موجود تھا۔",
+          "جب بھی گھر میں انسانی فطرت کے مطابق کوئی معمولی رنجش یا رشک پیدا ہوتا تو آپ چیخنے چلانے، طعنے دینے یا تشدد کے بجائے نرم مزاح، تحمل اور باوقار خاموشی سے معاملہ سلجھا لیتے تھے۔"
+        ],
+        "ar": [
+          "لم تقم سعادة البيت النبوي على اتساع القصور، بل في حجرات صغيرة من الطين وجريد النخل بمحاذاة المسجد النبوي، سادتها المودة والمحادثة اللطيفة والاحترام المتبادل والطمأنينة النفسية.",
+          "وعند حدوث أي غيرة فطرية أو خلاف بشري عابر في البيت، كان النبي ﷺ يعالجه بالرفق والابتسامة والحكمة والهدوء، بعيداً عن الغلظة أو الإهانة أو العنف."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के परिवार का सुख भव्य महलों में नहीं, बल्कि मस्जिद-ए-नबवी की दीवार से सटे छोटे कच्चे कमरों में खिलता था। साधारण चटाई और सीमित बर्तनों के बीच वहाँ आत्मीयता, हँसी, शांत संवाद और गहरी भावनात्मक सुरक्षा थी।",
+          "जब कभी स्वाभाविक मानवीय मतभेद या ईर्ष्या उत्पन्न होती, तो वे चिल्लाने, अपशब्द कहने या हिंसा के बजाय शांत हास्य, धैर्य और गरिमामय समझदारी से स्थिति संभाल लेते थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Chapters on the Prophet's conduct with his wives inside his household",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "6. Quranic Evidence: Tranquility, Love, Mercy, and Honorable Companionship",
+        "ur": "6. قرآنی دلائل: سکون، مودت، رحمت اور حسنِ معاشرت",
+        "ar": "6. الأدلة القرآنية: السكن والمودة والرحمة والمعاشرة بالمعروف",
+        "hi": "6. क़ुरआनी प्रमाण: शांति, प्रेम, करुणा और सम्मानजनक साहचर्य"
+      },
+      "paragraphs": {
+        "en": [
+          "The Noble Quran grounds marriage in spiritual partnership rather than domination. Surah ar-Rum (30:21) presents marriage as one of Allah's greatest signs: 'And among His signs is that He created for you from yourselves mates that you may find tranquility (li-taskunu) in them; and He placed between you affection (mawaddah) and mercy (rahmah).' Surah al-Baqarah (2:187) describes spouses with an intimate, egalitarian metaphor: 'They are a garment (libas) for you, and you are a garment for them'—signifying mutual protection, warmth, closeness, and covering each other's faults.",
+          "Surah an-Nisa (4:19) issues a direct ethical command to husbands: 'And live with them in kindness and honor (wa ashiruhunna bil-ma'ruf); for if you dislike something in them, perhaps you dislike a thing and Allah makes therein much good.' And Surah al-Baqarah (2:228) explicitly affirms reciprocal rights: 'And women have rights similar to those over them in kindness.'"
+        ],
+        "ur": [
+          "قرآنِ مجید نکاح کو تسلط کے بجائے روحانی رفاقت کی بنیاد پر استوار کرتا ہے۔ سورۃ الروم (30:21) اسے اللہ کی عظیم نشانیوں میں شمار کرتی ہے: 'اور اس کی نشانیوں میں سے ہے کہ اس نے تمہارے لیے تمہاری ہی جنس سے جوڑے پیدا کیے تاکہ تم ان سے سکون حاصل کرو، اور تمہارے درمیان محبت (مودت) اور رحمت رکھ دی۔' سورۃ البقرۃ (2:187) میاں بیوی کو ایک دوسرے کا 'لباس' قرار دیتی ہے—جو باہمی تحفظ، قربت اور عیب پوشی کی بلیغ علامت ہے۔",
+          "سورۃ النساء (4:19) شوہروں کو دوٹوک حکم دیتی ہے: 'اور ان کے ساتھ بھلے طریقے سے زندگی گزارو (وعاشروہن بالمعروف)؛ اگر وہ کسی بات میں ناپسند بھی ہوں تو ہو سکتا ہے تم ایک چیز کو ناپسند کرو اور اللہ اس میں بہت بڑی بھلائی رکھ دے۔' اور سورۃ البقرۃ (2:228) عورتوں کے مساوی معروف حقوق کی صراحت کرتی ہے۔"
+        ],
+        "ar": [
+          "يؤسس القرآن الكريم العلاقة الزوجية على الشراكة الروحية لا التسلط؛ فتجعل سورة الروم (30:21) الزواج آية إلهية غايتها السكن والمودة والرحمة، وتصف سورة البقرة (2:187) الزوجين بوصف بليغ متكافئ: هن لباس لكم وأنتم لباس لهن—في الستر والدفء والقرب والحماية.",
+          "وتأمر سورة النساء (4:19) صراحةً: وعاشروهن بالمعروف فإن كرهتموهن فعسى أن تكرهوا شيئاً ويجعل الله فيه خيراً كثيراً، وتؤكد سورة البقرة (2:228) أن لهن مثل الذي عليهن بالمعروف."
+        ],
+        "hi": [
+          "क़ुरआन मजीद विवाह को वर्चस्व नहीं, बल्कि आध्यात्मिक सहभागिता मानता है। सूरह अर-रूम (30:21) इसे ईश्वर की महान निशानियों में गिनती है कि उसने जीवनसाथी बनाए ताकि तुम उनसे शांति (सकीना) पाओ, और तुम्हारे बीच प्रेम (मवद्दत) व करुणा (रहमत) रखी। सूरह अल-बक़रा (2:187) पति-पत्नी को एक-दूसरे का 'वस्त्र' (लिबास) कहती है—जो परस्पर सुरक्षा, निकटता और एक-दूसरे की कमियों को ढकने का प्रतीक है।",
+          "सूरह अन-निसा (4:19) स्पष्ट आदेश देती है: 'उनके साथ भलाई और सम्मानपूर्वक जीवन बिताओ (वा आशिरुहुन्ना बिल-मारूफ़)।'"
+        ]
+      },
+      "arabicQuote": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
+      "quoteTranslation": {
+        "en": "And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. (Surah ar-Rum 30:21)",
+        "ur": "اور اس کی نشانیوں میں سے ہے کہ اس نے تمہارے لیے تمہاری ہی جنس سے جوڑے بنائے تاکہ تم ان سے سکون پاؤ، اور تمہارے درمیان محبت اور رحمت رکھ دی۔ (سورۃ الروم 30:21)",
+        "ar": "سورة الروم (30:21): تأسيس قرآني لغاية الزواج الكبرى القائمة على السكينة والمودة والرحمة.",
+        "hi": "और उसकी निशानियों में से है कि उसने तुम्हारे लिए तुम्हीं में से जीवनसाथी बनाए ताकि तुम उनसे शांति पाओ, और तुम्हारे बीच प्रेम तथा करुणा रख दी। (सूरह अर-रूम 30:21)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah ar-Rum 30:21, Surah an-Nisa 4:19, and Surah al-Baqarah 2:187 & 2:228",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/30/21"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "7. Authentic Hadith Evidence: Kindness to Women, Measuring True Character at Home, and Balanced Perspective",
+        "ur": "7. مستند احادیث: خواتین سے حسنِ سلوک کی وصیت اور گھر کے اندر اخلاق کی کسوٹی",
+        "ar": "7. الأدلة من الحديث الصحيح: الوصية بالنساء ومعيار الخيرية في معاملة الأهل",
+        "hi": "7. प्रामाणिक हदीस प्रमाण: स्त्रियों से सद्भाव का उपदेश और घर में चरित्र की कसौटी"
+      },
+      "paragraphs": {
+        "en": [
+          "During the Farewell Pilgrimage and across his Madinan teachings, the Prophet ﷺ repeatedly charged men to guard women's rights with fear of Allah. In Sahih al-Bukhari (5186) and Sahih Muslim (1468), Abu Hurayrah (RA) narrates his binding counsel: 'Act kindly toward women (Istawsū bin-nisā'i khayran).' In Sahih Muslim (1469), he offered remarkable emotional wisdom for long-term marriages: 'A believing man must not hate a believing woman; if he dislikes one trait in her, he will be pleased with another.'",
+          "In Jami' at-Tirmidhi (3895, authenticated Hasan Sahih by Hadith scholars), Aishah (RA) transmits his famous ethical yardstick: 'The best of you are those who are best to their families (khayrukum khayrukum li-ahlihi), and I am the best of you to my family.' Even spending on one's wife and placing a playful morsel of food into her mouth was declared by the Prophet ﷺ in Sahih al-Bukhari (56 and 1295) to be a rewarded act of charity."
+        ],
+        "ur": [
+          "خطبۂ حجۃ الوداع اور مدینہ کی تعلیمات میں نبی کریم ﷺ نے مردوں کو بار بار خواتین کے حقوق کا خیال رکھنے کی وصیت فرمائی۔ صحیح البخاری (5186) اور صحیح مسلم (1468) میں فرمایا: 'عورتوں کے ساتھ خیر خواہی اور بھلائی کا برتاؤ کرو۔' صحیح مسلم (1469) میں کامیاب ازدواجی زندگی کا گہرا نفسیاتی اصول سکھایا: 'کوئی مومن مرد کسی مومنہ عورت سے بغض نہ رکھے؛ اگر اس کی ایک عادت ناپسند ہوگی تو دوسری عادت ضرور پسندیدہ ہوگی۔'",
+          "جامع ترمذی (3895، حسن صحیح) میں حضرت عائشہ رضی اللہ عنہا سے مروی معروف کسوٹی ہے: 'تم میں سب سے بہتر وہ ہے جو اپنے گھر والوں کے لیے سب سے بہتر ہو، اور میں تم میں اپنے گھر والوں کے لیے سب سے بہتر ہوں۔' یہاں تک کہ صحیح البخاری (56 اور 1295) میں بیوی کے منہ میں محبت سے کھانے کا لقمہ رکھنے کو بھی باعثِ اجر صدقہ قرار دیا گیا۔"
+        ],
+        "ar": [
+          "أوصى النبي ﷺ بالنساء خيراً في حجة الوداع وفي مواضع متعددة؛ ففي صحيح البخاري (5186) وصحيح مسلم (1468): استوصوا بالنساء خيراً. وفي صحيح مسلم (1469) أرسى قاعدة نفسية متزنة للزواج: لا يفرك مؤمن مؤمنة، إن كره منها خلقاً رضي منها آخر.",
+          "وفي جامع الترمذي (3895، حديث حسن صحيح) عن عائشة رضي الله عنها: خيركم خيركم لأهله وأنا خيركم لأهلي. بل جعل ﷺ النفقة على الزوجة وحتى اللقمة يرفعها الزوج إلى في امرأته صدقةً مأجوراً عليها (صحيح البخاري 56 و1295)."
+        ],
+        "hi": [
+          "अंतिम हज और मदीना की शिक्षाओं में पैग़म्बर ﷺ ने बार-बार स्त्रियों के प्रति करुणा और सम्मान का निर्देश दिया। सहीह अल-बुख़ारी (5186) और सहीह मुस्लिम (1468) में उन्होंने कहा: 'स्त्रियों के साथ भलाई और कोमलता का व्यवहार करो।' सहीह मुस्लिम (1469) में उन्होंने दांपत्य की गहरी समझ दी: 'यदि किसी को अपनी पत्नी का एक गुण पसंद न आए, तो उसका कोई दूसरा गुण अवश्य पसंद आएगा।'",
+          "जामिअ अत-तिर्मिज़ी (3895, प्रामाणिक) में उनका प्रसिद्ध मानदंड है: 'तुममें सबसे श्रेष्ठ वे हैं जो अपने परिवार के प्रति सबसे श्रेष्ठ हैं, और मैं अपने परिवार के प्रति तुम सबमें सबसे श्रेष्ठ हूँ।' और सहीह अल-बुख़ारी (56 व 1295) में उन्होंने प्रेमपूर्वक पत्नी को भोजन का एक निवाला खिलाने को भी पुण्य का कार्य बताया।"
+        ]
+      },
+      "arabicQuote": "اسْتَوْصُوا بِالنِّسَاءِ خَيْرًا",
+      "quoteTranslation": {
+        "en": "Treat women with kindness and goodness. (Sahih al-Bukhari 5186; Sahih Muslim 1468)",
+        "ur": "عورتوں کے ساتھ بھلائی اور حسنِ سلوک کی میری وصیت قبول کرو۔ (صحیح البخاری 5186؛ صحیح مسلم 1468)",
+        "ar": "متفق عليه: صحيح البخاري (5186) وصحيح مسلم (1468) عن أبي هريرة رضي الله عنه.",
+        "hi": "स्त्रियों के साथ सदैव भलाई और कोमलता का व्यवहार करो। (सहीह अल-बुख़ारी 5186; सहीह मुस्लिम 1468)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5186 (Treat women kindly) and Hadith 56 (Affectionately feeding one's wife is rewarded charity)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5186"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1468 (Kindness toward women) and Hadith 1469 (Appreciating a spouse's strengths over minor flaws)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1469"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "8. Scholarly Explanations: Why Character at Home Is the Truest Mirror of Faith",
+        "ur": "8. علمی تشریحات: گھر کے اندر کا اخلاق ایمان کا سب سے سچا آئینہ کیوں ہے؟",
+        "ar": "8. الشروح العلمية: لماذا يُعد حسن العشرة في البيت أصدق ميزان للخلق؟",
+        "hi": "8. विद्वानों की व्याख्या: घर का आचरण चरित्र की सबसे सच्ची कसौटी क्यों है?"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical scholars explain why the Prophet ﷺ made domestic conduct the ultimate test of a believer's character. In public gatherings, mosques, or workplaces, almost anyone can wear a polite mask for an hour; inside one's own home—amid daily fatigue, financial stress, and unguarded privacy—the true inward character emerges without disguise. A person who is charming to strangers yet harsh, controlling, or cold toward their spouse fails the prophetic test.",
+          "Scholars also explain the historical context of the Prophet's ﷺ Madinan marriages after age fifty: nearly all were to older widows or divorced women in need of protection, or served to bind major Arabian tribes in peace, rescue war captives (such as the freeing of Banu al-Mustaliq after his marriage to Juwayriyah RA), and preserve intimate domestic legal and spiritual teachings through scholarly wives like Aishah (RA) and Umm Salamah (RA)."
+        ],
+        "ur": [
+          "علما واضح کرتے ہیں کہ نبی کریم ﷺ نے گھریلو سلوک کو اخلاق کی اصل کسوٹی کیوں قرار دیا: محفلوں، مسجد اور دفتر میں ہر شخص چند گھنٹے کے لیے خوش اخلاقی کا لبادہ اوڑھ سکتا ہے، مگر گھر کی چار دیواری میں—تھکن، ذمہ داریوں اور بے تکلفی کے دوران—انسان کی اصل شخصیت بے نقاب ہوتی ہے۔ جو شخص باہر خوش مزاج ہو مگر بیوی کے ساتھ سخت گیر یا بے حس ہو وہ نبوی معیار پر پورا نہیں اترتا۔",
+          "سیرت نگار مدینہ میں پچاس سال کی عمر کے بعد کے نبوی نکاحوں کی تاریخی و اجتماعی حکمتیں بھی بیان کرتے ہیں: بیشتر نکاح عمر رسیدہ بیواؤں کی کفالت، قبائلی مصالحت، قیدیوں کی رہائی (جیسے حضرت جویریہ رضی اللہ عنہا کے نکاح پر بنو مصطلق کے قیدیوں کی آزادی) اور خانگی دینی احکام کی تعلیم و اشاعت کے عظیم مقاصد کے تحت انجام پائے۔"
+        ],
+        "ar": [
+          "يوضح العلماء سر جعل معاملة الأهل ميزاناً للخيرية؛ لأن الإنسان قد يتجمل أمام الغرباء لساعات، أما في البيت حيث التعب اليومي وغياب الرقابة الاجتماعية فتظهر الحقيقة الأخلاقية الصادقة.",
+          "كما يشرح مؤرخو السيرة السياق الاجتماعي والتشريعي لتعدد زوجاته ﷺ بعد سن الخمسين في المدينة، إذ ارتبط معظمها بكفالة الأرامل والمهاجرات، وتأليف القبائل وتحرير الأسرى كما في زواجه من جويرية رضي الله عنها، وتخريج فقيهات كعائشة وأم سلمة لحفظ السنة الأسرية."
+        ],
+        "hi": [
+          "विद्वान स्पष्ट करते हैं कि पैग़म्बर ﷺ ने पारिवारिक व्यवहार को चरित्र की सर्वोच्च कसौटी क्यों बनाया: बाहरी समाज में कोई भी कुछ घंटों के लिए विनम्र दिख सकता है, किंतु घर के भीतर दैनिक थकान और एकांत में मनुष्य का वास्तविक स्वभाव प्रकट होता है।",
+          "इतिहासकार पचास वर्ष की आयु के बाद मदीना में उनके विवाहों की ऐतिहासिक और सामाजिक पृष्ठभूमि भी स्पष्ट करते हैं—जिनमें अधिकांश विधवाओं के संरक्षण, क़बीलाई शांति, युद्धबंदियों की रिहाई (जैसे जुवैरिया रज़ि. के विवाह से बनू मुस्तलिक़ के बंदियों की मुक्ति) और पारिवारिक व धार्मिक शिक्षाओं के संरक्षण का उद्देश्य निहित था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+          "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+          "referenceDetail": "Historical and legislative wisdom of the Prophet's household and marital ethics",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "9. Relevant Historical Sources and Eyewitness Records",
+        "ur": "9. متعلقہ تاریخی مآخذ اور ازواجِ مطہرات کی چشم دید روایات",
+        "ar": "9. المصادر التاريخية والروايات المباشرة من أمهات المؤمنين",
+        "hi": "9. संबंधित ऐतिहासिक स्रोत और प्रत्यक्ष विवरण"
+      },
+      "paragraphs": {
+        "en": [
+          "Because the Mothers of the Believers themselves narrated these reports, this chapter rests on extraordinary first-person Tier-1 documentation: Sahih al-Bukhari (Hadiths 3, 56, 676, 1295, 2235, 2593, 2731, 3818, 4211, 4913, 5186, 5191, 5236, 5409) and Sahih Muslim (Hadiths 300, 1468, 1469, 2328, 2435).",
+          "Supporting Tier-2 sources include Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah and Jami' at-Tirmidhi (3895), Sunan Abi Dawud (footrace with Aishah RA), Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "چونکہ ان واقعات کی راوی خود امہات المؤمنین ہیں، اس لیے یہ باب نہایت مضبوط درجہ اوّل مآخذ پر مبنی ہے: صحیح البخاری (3، 56، 676، 1295، 2235، 2593، 2731، 3818، 4211، 4913، 5186، 5191، 5236، 5409) اور صحیح مسلم (300، 1468، 1469، 2328، 2435)۔",
+          "تکمیلی مآخذ میں الشمائل المحمدیہ، جامع ترمذی، سنن ابی داؤد، سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم شامل ہیں۔"
+        ],
+        "ar": [
+          "يستند هذا الفصل إلى شهادات مباشرة من أمهات المؤمنين في صحيح البخاري (3، 56، 676، 1295، 2235، 2593، 2731، 3818، 4211، 4913، 5186، 5191، 5236، 5409) وصحيح مسلم (300، 1468، 1469، 2328، 2435)، مع الشمائل المحمدية وسيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "चूँकि ये विवरण स्वयं पैग़म्बर ﷺ की पत्नियों द्वारा वर्णित हैं, यह अध्याय सहीह अल-बुख़ारी (3, 56, 676, 1295, 2235, 2593, 2731, 3818, 4211, 4913, 5186, 5191, 5236, 5409) और सहीह मुस्लिम (300, 1468, 1469, 2328, 2435) के अत्यंत सुदृढ़ प्रथम-श्रेणी प्रमाणों पर आधारित है, तथा अश-शमाइल अल-मुहम्मदिय्याह, ज़ाद अल-मआद और अल-बिदाया वल-निहाया से पुष्ट है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+          "author": "Imam Abu Isa at-Tirmidhi",
+          "referenceDetail": "Chapters on the Prophet's home life, gentle speech, and playful warmth",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/shamail"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "10. Historical Clarifications: Handling Household Disagreements with Wisdom",
+        "ur": "10. تاریخی وضاحتیں: گھریلو اختلافات کا حکیمانہ نبوی حل",
+        "ar": "10. التوضيحات التاريخية: معالجة الخلافات الزوجية بالحكمة والرفق",
+        "hi": "10. ऐतिहासिक स्पष्टीकरण: पारिवारिक मतभेदों का विवेकपूर्ण समाधान"
+      },
+      "paragraphs": {
+        "en": [
+          "The Seerah never portrays an artificial fairy-tale marriage free of ordinary human tensions. On one occasion in Madinah (recorded in Sahih al-Bukhari 4913 and Sahih Muslim 1479), when domestic financial expectations created a temporary rift, the Prophet ﷺ neither shouted nor struck anyone; instead, he withdrew peacefully to an upper storeroom (mashrubah) for twenty-nine days to cool emotions and reflect, before Surah al-Ahzab (33:28–29) offered his wives a dignified, free choice between worldly comfort and continuing with his simple prophetic household—and every single one of them freely chose to remain with him.",
+          "Scholars also emphasize that his complete lifelong refusal to strike any wife (Sahih Muslim 2328) serves as the definitive practical interpretation of marital leadership (qiwamah) as protective, non-violent stewardship—categorically condemning domestic abuse."
+        ],
+        "ur": [
+          "سیرتِ طیبہ ازدواجی زندگی کو کوئی خیالی افسانہ نہیں بلکہ حقیقی انسانی تجربہ دکھاتی ہے۔ مدینہ میں ایک موقع پر (صحیح البخاری 4913؛ صحیح مسلم 1479) گھریلو نفقے کی خواہشات پر عارضی کشیدگی پیدا ہوئی تو آپ نے نہ چیخ و پکار کی اور نہ سختی، بلکہ انتیس دن کے لیے بالاخانے (مشربہ) میں پُرسکون علیحدگی اختیار فرمائی، پھر سورۃ الاحزاب (33:28-29) کے مطابق ازواج کو مکمل آزاد اختیار دیا گیا اور سب نے خوشی سے آپ کی سادہ رفاقت کو چن لیا۔",
+          "علما اس بات پر زور دیتے ہیں کہ پوری حیاتِ مبارکہ میں کسی بیوی پر کبھی ہاتھ نہ اٹھانا (صحیح مسلم 2328) اس امر کی قطعی عملی تشریح ہے کہ قوامیت کا مطلب تحفظ اور ذمہ داری ہے، تشدد یا گھریلو ظلم کی اسلام میں کوئی گنجائش نہیں۔"
+        ],
+        "ar": [
+          "لا تقدم السيرة صورة خيالية تخلو من التوترات البشرية المعتادة؛ فعندما وقع خلاف مؤقت حول النفقة في المدينة (صحيح البخاري 4913؛ صحيح مسلم 1479) لم يغضب بعنف ولم يُهن أحداً، بل اعتزل بهدوء تسعاً وعشرين ليلة ثم خيّرهن بنص سورة الأحزاب (33:28-29) فاخترن الله ورسوله جميعاً.",
+          "ويؤكد العلماء أن امتناعه المطلق عن ضرب النساء طوال حياته (صحيح مسلم 2328) يرسخ أن القوامة رعاية ومسؤولية وحماية، لا تسلط ولا إيذاء."
+        ],
+        "hi": [
+          "सीरत दांपत्य जीवन को किसी काल्पनिक कथा की तरह नहीं, बल्कि वास्तविक मानवीय अनुभव के रूप में दर्शाती है। मदीना में जब घरेलू खर्च को लेकर अस्थायी तनाव उत्पन्न हुआ (सहीह अल-बुख़ारी 4913; सहीह मुस्लिम 1479), तो पैग़म्बर ﷺ ने न चिल्लाया न क्रोध किया, बल्कि उन्तीस दिन शांत एकांत में बिताए और फिर सूरह अल-अहज़ाब (33:28-29) के अनुसार अपनी पत्नियों को पूर्ण स्वतंत्र विकल्प दिया—और सभी ने स्वेच्छा से उनके साथ रहना चुना।",
+          "जीवनभर किसी पत्नी पर कभी हाथ न उठाना (सहीह मुस्लिम 2328) इस बात का निर्णायक प्रमाण है कि पारिवारिक उत्तरदायित्व का अर्थ संरक्षण और स्नेह है, घरेलू हिंसा का इस्लाम में कोई स्थान नहीं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Ahzab 33:28–29 (Dignified free choice offered to the Prophet's wives)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/33/28-29"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "11. Consequences and Historical Impact on Family Ethics",
+        "ur": "11. تاریخی اثرات اور خاندانی نظام پر انقلابی نتائج",
+        "ar": "11. الآثار التاريخية والتحول الجذري في أخلاقيات الأسرة",
+        "hi": "11. ऐतिहासिक परिणाम और पारिवारिक नैतिकता पर प्रभाव"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet's ﷺ marital model elevated women's status across Islamic law and social life—affirming independent property rights, mandatory marital gifts (mahr) paid directly to the bride, consent in marriage, dignified divorce options, maintenance rights, and emotional companionship. His own wives became revered legal authorities consulted by senior companions and caliphs for half a century after his passing.",
+          "By publicly expressing love for Khadijah (RA) and Aishah (RA) (when Amr ibn al-As asked in Sahih al-Bukhari 3662 who was the dearest person to him on earth, he unhesitatingly named 'Aishah'), he broke the cultural taboo that taught men to hide affection or act cold toward their wives."
+        ],
+        "ur": [
+          "نبی کریم ﷺ کے ازدواجی اسوہ نے اسلامی قانون اور معاشرے میں عورت کے مقام کو بلند کیا—مہر، نکاح میں رضامندی، مالی خودمختاری، نفقہ اور عزت و محبت کے حقوق کو مستحکم کیا۔ آپ کی ازواجِ مطہرات نصف صدی تک بڑے صحابہ اور خلفا کے لیے علمی و فقہی مرجع بنی رہیں۔",
+          "حضرت خدیجہ اور حضرت عائشہ رضی اللہ عنہما سے محبت کا برملا اظہار کر کے (صحیح البخاری 3662 میں جب پوچھا گیا کہ لوگوں میں سب سے زیادہ محبوب کون ہے تو آپ نے بے جھجک 'عائشہ' فرمایا) آپ نے اس جاہلی جھجک کو ختم کر دیا جو بیوی سے محبت کے اظہار کو کمزوری سمجھتی تھی۔"
+        ],
+        "ar": [
+          "رفع الهدي النبوي مكانة المرأة قانونياً واجتماعياً، فأقرّ ذمتها المالية المستقلة ومهرها ورضاها في الزواج وحقها في المعاشرة الكريمة، وبرزت أزواجه مرجعيات علمية استفتاهن كبار الصحابة عقوداً طويلة.",
+          "وبإعلانه الصريح عن محبته لعائشة في صحيح البخاري (3662) ووفائه لخديجة، كسر الحاجز الثقافي الذي كان يرى إظهار المودة للزوجة عيباً."
+        ],
+        "hi": [
+          "पैग़म्बर ﷺ के आदर्श ने इस्लामी समाज में स्त्रियों के अधिकारों—स्वतंत्र संपत्ति अधिकार, मेहर, विवाह में सहमति और सम्मानजनक व्यवहार—को सुदृढ़ किया। उनकी पत्नियाँ दशकों तक प्रमुख विद्वानों और शासकों के लिए मार्गदर्शन का केंद्र रहीं।",
+          "सहीह अल-बुख़ारी (3662) में जब उनसे पूछा गया कि उन्हें सबसे अधिक प्रिय कौन है, तो उन्होंने बिना किसी संकोच के अपनी पत्नी 'आयशा' का नाम लिया—जिससे पत्नी के प्रति स्नेह व्यक्त करने की पुरानी सामाजिक झिझक टूट गई।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 3662 (Openly naming Aishah RA as the person dearest to him)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3662"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "12. Enduring Lessons from the Prophet ﷺ as a Husband",
+        "ur": "12. بطور شوہر سیرتِ نبوی ﷺ سے حاصل ہونے والے اسباق",
+        "ar": "12. الدروس المستفادة من سيرته ﷺ زوجاً",
+        "hi": "12. पति के रूप में पैग़म्बर ﷺ के जीवन से मिलने वाली शिक्षाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "First, domestic service and emotional gentleness are marks of true prophetic masculinity, never weakness. Second, small daily gestures—shared meals, kind words, helping around the house, affectionate nicknames, listening patiently, and praising rather than criticizing—sustain marital warmth far more than rare grand gestures.",
+          "Third, consulting one's spouse with genuine respect honors her intelligence and strengthens every family decision. Fourth, never letting temporary flaws erase lifelong appreciation (Sahih Muslim 1469) and maintaining absolute zero tolerance for verbal or physical abuse keeps a home a sanctuary of peace (Sakinah)."
+        ],
+        "ur": [
+          "پہلا سبق یہ ہے کہ گھر کے کام میں ہاتھ بٹانا اور نرمی اختیار کرنا کمزوری نہیں بلکہ حقیقی نبوی مردانگی کی علامت ہے۔ دوسرا سبق یہ ہے کہ روزمرہ کی چھوٹی محبت بھری ادائیں—اکٹھے کھانا، شکریہ ادا کرنا، توجہ سے سننا اور تنقید کے بجائے قدر دانی—رشتے کو مضبوط رکھتی ہیں۔",
+          "تیسرا سبق یہ ہے کہ اہم فیصلوں میں شریکِ حیات سے سنجیدہ مشاورت گھر کو مستحکم بناتی ہے۔ چوتھا سبق یہ ہے کہ چھوٹی خامیوں کی بنا پر خوبیوں کو فراموش نہ کیا جائے اور گھر کو ہر طرح کے زبانی و جسمانی تشدد سے مکمل پاک رکھا جائے۔"
+        ],
+        "ar": [
+          "الدرس الأول أن خدمة الأهل والرفق بهن من كمال الرجولة النبوية لا نقصها. والدرس الثاني أن التفاصيل اليومية اللطيفة والكلمة الطيبة وعدم عيب الطعام تصنع دفء البيت واستقراره.",
+          "والدرس الثالث استشارة الزوجة واحترام رأيها في القرارات الكبرى. والدرس الرابع التغافل عن الهفوات وتقدير المحاسن ونبذ كل أشكال العنف والإيذاء."
+        ],
+        "hi": [
+          "पहली शिक्षा यह है कि घर के काम में सहयोग और कोमलता कमज़ोरी नहीं, बल्कि सच्ची पैग़म्बरी सज्जनता है। दूसरी शिक्षा यह है कि छोटे दैनिक स्नेह-संकेत—साथ भोजन करना, आभार व्यक्त करना, ध्यान से सुनना और भोजन की आलोचना न करना—विवाह में गर्माहट बनाए रखते हैं।",
+          "तीसरी शिक्षा यह है कि परिवार के निर्णयों में जीवनसाथी से सम्मानपूर्वक परामर्श लेना घर को सुदृढ़ करता है। चौथी शिक्षा यह है कि छोटी कमियों के कारण गुणों को न भूलें और मौखिक या शारीरिक हिंसा के लिए घर में कोई स्थान न रखें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 5409 (Appreciation and never criticizing household meals)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:5409"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "13. Application in Modern Muslim Marriages: Partnership, Communication, and Emotional Safety",
+        "ur": "13. عصرِ حاضر کی ازدواجی زندگی میں عملی تطبیق: رفاقت، گفتگو اور جذباتی تحفظ",
+        "ar": "13. التطبيق المعاصر في الحياة الزوجية: الشراكة والتواصل والأمان العاطفي",
+        "hi": "13. आधुनिक मुस्लिम दांपत्य में व्यावहारिक उपयोग: सहभागिता, संवाद और भावनात्मक सुरक्षा"
+      },
+      "paragraphs": {
+        "en": [
+          "Modern Muslim couples face unique pressures—long work commutes, screen distraction at home, extended-family expectations, and financial stress. Reviving the Prophet's ﷺ marital Sunnah translates into concrete daily practices: putting phones aside for unhurried conversation after evening prayer; sharing household chores and childcare equitably; thanking one's spouse daily for meals and unseen effort; expressing verbal appreciation openly; making financial and parenting decisions through mutual Shura (consultation); and carving out relaxed recreational time together just as the Prophet ﷺ raced Aishah (RA) and watched Eid festivities beside her.",
+          "Whenever disagreements arise, following his model means taking a calm pause rather than shouting, refusing mocking sarcasm or silent cruelty, honoring one's spouse's parents and friends just as he honored Khadijah's friends, and remembering that a peaceful, affectionate home is the greatest gift parents can give their children."
+        ],
+        "ur": [
+          "جدید دور کے شادی شدہ جوڑے طویل اوقاتِ کار، موبائل اسکرینوں، مالی دباؤ اور سماجی توقعات جیسے چیلنجز کا سامنا کرتے ہیں۔ نبوی سنت کے احیا کے لیے عملی اقدامات یہ ہیں: شام کو فون ایک طرف رکھ کر سکون سے گفتگو کرنا، گھریلو کاموں اور بچوں کی تربیت میں مل کر حصہ لینا، کھانے اور روزمرہ محنت پر شکریہ ادا کرنا، مالی و خاندانی فیصلوں میں باہمی مشاورت (شوریٰ) کرنا، اور ایک دوسرے کے ساتھ خوشگوار وقت گزارنا۔",
+          "اختلاف کے وقت چیخنے یا طعنہ زنی کے بجائے پُرسکون وقفہ لینا، شریکِ حیات کے والدین اور عزیزوں کا احترام کرنا اور گھر کو سکون و محبت کا گہوارہ بنانا نبوی تعلیمات کی اصل روح ہے۔"
+        ],
+        "ar": [
+          "يواجه الأزواج اليوم تحديات ضغط العمل والانشغال بالهواتف والضغوط المالية؛ وإحياء السنة الزوجية يعني تخصيص وقت يومي هادئ للحوار بعيداً عن الشاشات، والمشاركة العملية في شؤون البيت وتربية الأبناء، وتقديم الشكر والتقدير الصريح، واعتماد الشورى في القرارات الأسرية، وإدخال البهجة والترفيه المباح إلى العلاقة.",
+          "وعند الخلاف يعني التوقف الهادئ دون تجريح، وإكرام أهل الزوجة وصديقاتها وفاءً ومودةً، ليكون البيت سكناً حقيقياً للزوجين والأبناء."
+        ],
+        "hi": [
+          "आधुनिक दंपत्तियों के सामने लंबे कार्य-घंटे, स्क्रीन-व्यस्तता और आर्थिक तनाव जैसी चुनौतियाँ हैं। पैग़म्बरी सुन्नत को जीने का अर्थ है: शाम को फ़ोन अलग रखकर शांत संवाद करना, घरेलू कार्यों और बच्चों की देखभाल में समान भागीदारी निभाना, भोजन व प्रयासों के लिए धन्यवाद कहना, महत्वपूर्ण निर्णयों में आपसी परामर्श लेना और साथ मिलकर सुखद समय बिताना।",
+          "मतभेद होने पर चिल्लाने या कटाक्ष करने के बजाय शांत विराम लेना और जीवनसाथी के परिजनों व मित्रों का सम्मान करना घर को सच्ची शांति का आश्रय बनाता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 676 (Sharing household service daily)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:676"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "14. References and Verified Further Reading",
+        "ur": "14. مراجع و مصادر اور مستند مزید مطالعہ",
+        "ar": "14. المراجع والمصادر الموثقة للاستزادة",
+        "hi": "14. संदर्भ और प्रामाणिक अतिरिक्त अध्ययन"
+      },
+      "paragraphs": {
+        "en": [
+          "All Quranic verses and Sahih Hadith references cited in this chapter are verifiable online at Quran.com and Sunnah.com across Sahih al-Bukhari, Sahih Muslim, and Imam at-Tirmidhi's Ash-Shama'il al-Muhammadiyyah. Additional biographical details on the Mothers of the Believers are documented in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Ar-Raheeq Al-Makhtum. For classical Hadith commentary on Kitab an-Nikah (The Book of Marriage), readers may consult Fath al-Bari and Sharh Sahih Muslim in verified print editions."
+        ],
+        "ur": [
+          "اس باب کی تمام قرآنی آیات اور صحیح احادیث Quran.com اور Sunnah.com پر صحیح البخاری، صحیح مسلم اور الشمائل المحمدیہ میں براہِ راست دیکھی جا سکتی ہیں۔ امہات المؤمنین کے تفصیلی سوانح سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں محفوظ ہیں۔ کتاب النکاح کی مزید تشریح کے لیے فتح الباری اور شرح صحیح مسلم کے مطبوعہ نسخے مفید ہیں۔"
+        ],
+        "ar": [
+          "جميع الآيات والأحاديث الصحيحة المستشهد بها موثقة عبر Quran.com وSunnah.com في صحيح البخاري وصحيح مسلم والشمائل المحمدية، وتوثق كتب السيرة المعتمدة تراجم أمهات المؤمنين، وللمزيد يُرجع إلى كتاب النكاح في فتح الباري وشرح صحيح مسلم."
+        ],
+        "hi": [
+          "इस अध्याय में उद्धृत सभी क़ुरआनी आयतें और सहीह हदीसें Quran.com तथा Sunnah.com पर सीधे सत्यापित की जा सकती हैं। ऐतिहासिक विवरण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़्तूम में उपलब्ध हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Fath al-Bari bi-Sharh Sahih al-Bukhari",
+          "author": "Hafiz Ibn Hajar al-Asqalani",
+          "referenceDetail": "Commentary on Kitab an-Nikah (The Book of Marriage and Good Treatment of Spouses — print edition reference)",
+          "linkType": "bibliographic_print_only"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran",
+      "author": "Divine Revelation",
+      "referenceDetail": "Surah ar-Rum 30:21, Surah an-Nisa 4:19, Surah al-Baqarah 2:187 & 2:228, Surah al-Ahzab 33:28–29",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/30/21"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari",
+      "author": "Imam Muhammad ibn Ismail al-Bukhari",
+      "referenceDetail": "Hadiths 56, 676, 2235, 2593, 2731, 3662, 3818, 4913, 5186, 5191, 5236, and 5409",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:5186"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim ibn al-Hajjaj",
+      "referenceDetail": "Hadiths 300, 1468, 1469, 1479, 2328, and 2435 on marital affection, kindness, and non-violence",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:2435"
+    },
+    {
+      "bookTitle": "Ash-Shama'il al-Muhammadiyyah",
+      "author": "Imam Abu Isa at-Tirmidhi",
+      "referenceDetail": "Domestic warmth, speech, and character of the Prophet ﷺ at home",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/shamail"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad fi Hady Khayr al-Ibad",
+      "author": "Imam Ibn al-Qayyim al-Jawziyyah",
+      "referenceDetail": "Prophetic guidance in marriage, consultation, and household harmony",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Al-Bidaya wa al-Nihaya",
+      "author": "Imam Ibn Kathir",
+      "referenceDetail": "Biographies of the Mothers of the Believers and domestic Seerah records",
+      "linkType": "catalogue_info",
+      "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Chapter on the Prophet's household and family character",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

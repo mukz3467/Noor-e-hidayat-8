@@ -1,0 +1,636 @@
+{
+  "articleId": "seerah_20_farewell_pilgrimage",
+  "estimatedPages": 18,
+  "readingTimeMinutes": 30,
+  "methodologyNote": {
+    "en": "This chapter on the Farewell Pilgrimage (Dhul-Hijjah 10 AH), the Final Sermon at Arafah, and the Final Days and Passing of Prophet Muhammad ﷺ (Rabi' al-Awwal 11 AH / June 632 CE) is anchored in Surah al-Ma'idah (5:3), Surah Ali 'Imran (3:144), and Tier-1 eyewitness narrations in Sahih Muslim (Jabir's complete Hajj narrative, Hadith 1218a) and Sahih al-Bukhari (Kitab al-Maghazi, Chapters on Hajjat al-Wada' and the Prophet's ﷺ Final Illness and Passing, Hadiths 4401–4460). Classical synthesis draws on Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+    "ur": "حجۃ الوداع (ذوالحجہ ۱۰ ہجری)، خطبۂ عرفہ اور نبی اکرم ﷺ کے آخری ایام و وصال (ربیع الاول ۱۱ ہجری / جون ۶۳۲ء) پر یہ تحقیقی باب سورۃ المائدہ (۵: ۳)، سورۃ آلِ عمران (۳: ۱۴۴)، صحیح مسلم (حضرت جابرؓ کی مکمل حدیثِ حج ۱۲۱۸a) اور صحیح بخاری (کتاب المغازی، ابواب حجۃ الوداع و مرضِ وفات ۴۴۰۱–۴۴۶۰) کی مستند روایات پر مبنی ہے۔ تاریخی تسلسل کے لیے سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم سے استفادہ کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول حجة الوداع وخطبة عرفة والأيام الأخيرة ووفاة النبي ﷺ (١٠-١١ هـ / ٦٣٢م) إلى سورة المائدة (٥: ٣)، وآل عمران (٣: ١٤٤)، وحديث جابر بن عبد الله الطويل في صحيح مسلم (١٢١٨)، وأبواب حجة الوداع ومرض النبي ﷺ ووفاته في صحيح البخاري (٤٤٠١-٤٤٦٠)، مع التوثيق التاريخي من سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم.",
+    "hi": "विदाई हज (हज्जतुल-विदा, 10 हिजरी), अंतिम उपदेश और पैग़ंबर मुहम्मद ﷺ के अंतिम दिन व निधन (रबी अल-अव्वल 11 हिजरी / जून 632 ई.) पर यह शोध-आधारित अध्याय सूरह अल-माइदा (5:3), सूरह आल-इमरान (3:144), सहीह मुस्लिम (जाबिर का संपूर्ण विवरण 1218a) और सहीह अल-बुखारी (4401–4460) की प्रामाणिक हदीसों पर आधारित है। ऐतिहासिक विश्लेषण सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से लिया गया है।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Completion of the Twenty-Three-Year Mission",
+        "ur": "تاریخی پس منظر: تیئیس سالہ نبوی مشن کی تکمیل",
+        "ar": "الخلفية التاريخية: تمام الرسالة بعد ثلاثة وعشرين عاماً",
+        "hi": "ऐतिहासिक पृष्ठभूमि: तेईस वर्षीय नबवी मिशन की पूर्णता"
+      },
+      "paragraphs": {
+        "en": [
+          "By the tenth year after the Hijrah (632 CE), twenty-three years after the first revelation in the Cave of Hira, the spiritual and social transformation of the Arabian Peninsula stood complete. The idols of Makkah were gone, tribal blood feuds had yielded to Islamic brotherhood, delegations from Yemen, Najran, Oman, Bahrain, Ta'if, and Najd had embraced Islam, and the Prophet Muhammad ﷺ had already sensed the subtle divine signals—such as Surah an-Nasr and Jibril (AS) reviewing the entire Quran with him twice during Ramadan 10 AH instead of once (Sahih al-Bukhari 3624)—that his earthly mission was drawing to a close.",
+          "In Dhul-Qa'dah 10 AH, the Prophet ﷺ announced his intention to perform the major pilgrimage (Hajj)—the only Hajj he would lead after the Hijrah. From every oasis, valley, and tribe across Arabia, over one hundred thousand believers poured toward Madinah and Makkah to learn the rites of pilgrimage directly from his living example ('Take your Hajj rituals from me, for I know not whether I shall perform Hajj again after this year,' Sahih Muslim 1297)."
+        ],
+        "ur": [
+          "ہجرت کے دسویں سال (۶۳۲ء) تک—غارِ حرا کی پہلی وحی کے تیئیس برس بعد—جزیرۃ العرب کا روحانی اور سماجی انقلاب مکمل ہو چکا تھا۔ مکہ بت پرستی سے پاک ہو چکا تھا، قبائلی عداوتیں اخوت میں ڈھل چکی تھیں، اور یمن، نجران، عمان، بحرین، طائف اور نجد سے وفود اسلام قبول کر چکے تھے۔ سورۃ النصر کے نزول اور ۱۰ ہجری کے رمضان میں حضرت جبریلؑ کے ساتھ دو مرتبہ دورِ قرآن (صحیح بخاری ۳۶۲۴) جیسے اشارات سے واضح تھا کہ نبوی مشن اپنی تکمیل کو پہنچ چکا ہے۔",
+          "ذوالقعدہ ۱۰ ہجری میں نبی اکرم ﷺ نے حج کا اعلان فرمایا—جو ہجرت کے بعد آپ ﷺ کا واحد حج تھا۔ پورے جزیرۃ العرب سے ایک لاکھ سے زائد مسلمان امڈ آئے تاکہ براہِ راست آپ ﷺ سے مناسکِ حج سیکھیں، جیسا کہ آپ ﷺ نے فرمایا: 'مجھ سے اپنے حج کے طریقے سیکھ لو، شاید اس سال کے بعد میں دوبارہ حج نہ کر سکوں' (صحیح مسلم ۱۲۹۷)۔"
+        ],
+        "ar": [
+          "في السنة العاشرة للهجرة (٦٣٢م)—بعد ثلاثة وعشرين عاماً من الوحي الأول بغار حراء—اكتمل التحول الروحي والاجتماعي للجزيرة العربية، وعارض جبريل النبي ﷺ بالقرآن في رمضان تلك السنة مرتين إشارةً لقرب تمام الأجل (صحيح البخاري ٣٦٢٤). فأعلن النبي ﷺ خروجه للحج، وتوافد أكثر من مائة ألف مسلم ليتعلموا منه المناسك: 'لتأخذوا عني مناسككم فإني لا أدري لعلي لا أحج بعد حجتي هذه' (صحيح مسلم ١٢٩٧)."
+        ],
+        "hi": [
+          "हिजरत के दसवें वर्ष (632 ई.) तक—हीरा की पहली वह्य के तेईस वर्ष बाद—अरब प्रायद्वीप का आध्यात्मिक और सामाजिक रूपांतरण पूर्ण हो चुका था। सूरह अन-नस्र और 10 हिजरी के रमज़ान में जिब्रील (अलै.) के साथ क़ुरआन की दो बार पुनरावृत्ति (सहीह अल-बुखारी 3624) ने मिशन के समापन का संकेत दे दिया था। ज़ुल-क़ादा 10 हिजरी में नबी ﷺ ने हज की घोषणा की और पूरे अरब से एक लाख से अधिक श्रद्धालु उनसे हज के नियम सीखने उमड़ पड़े (सहीह मुस्लिम 1297)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Pilgrimage (Hadith 1297: 'Take your rituals from me')",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1297"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "The Farewell Journey and Rites of Hajj (Dhul-Hijjah 10 AH)",
+        "ur": "حجۃ الوداع کا سفر اور مناسکِ حج کی عملی تعلیم (ذوالحجہ ۱۰ ہجری)",
+        "ar": "رحلة حجة الوداع وتعليم المناسك (ذو الحجة سنة ١٠ هـ)",
+        "hi": "विदाई हज की यात्रा और हज के कर्मकांड (ज़ुल-हिज्जा 10 हिजरी)"
+      },
+      "paragraphs": {
+        "en": [
+          "Departing Madinah on 25 Dhul-Qa'dah 10 AH accompanied by all nine of his wives, his daughter Fatimah (RA), and tens of thousands of Companions, the Prophet ﷺ entered Ihram at Dhul-Hulayfah, raising the pure monotheistic Talbiyah ('Labbayk Allahumma Labbayk, Labbayka la sharika laka Labbayk') that echoed across the hills. Entering Makkah on 4 Dhul-Hijjah, he performed Tawaf around the Ka'bah, prayed two Rak'ahs behind Maqam Ibrahim, drank Zamzam water, and performed Sa'i between Safa and Marwah.",
+          "On 8 Dhul-Hijjah (Yawm at-Tarwiyah), he proceeded to Mina, praying five prayers calmly before moving after sunrise on Friday, 9 Dhul-Hijjah, to the plain of Arafah—stopping first in the Valley of Uranah where over a hundred thousand souls stood silent beneath the desert sky to hear his crowning ethical charter to humanity."
+        ],
+        "ur": [
+          "۲۵ ذوالقعدہ ۱۰ ہجری کو نبی اکرم ﷺ اپنی تمام ازواجِ مطہرات، صاحبزادی حضرت فاطمہؓ اور دسیوں ہزار صحابہؓ کے ہمراہ مدینہ سے روانہ ہوئے اور ذوالحلیفہ سے توحید کے تلبیے کے ساتھ احرام باندھا۔ ۴ ذوالحجہ کو مکہ مکرمہ پہنچ کر بیت اللہ کا طواف، مقامِ ابراہیم پر دو رکعت نماز، آبِ زمزم اور صفا و مروہ کی سعی ادا فرمائی۔",
+          "۸ ذوالحجہ (یوم الترویہ) کو منیٰ میں قیام کے بعد جمعہ ۹ ذوالحجہ کو طلوعِ آفتاب کے بعد میدانِ عرفات کی جانب روانہ ہوئے اور وادیِ عرنہ میں ایک لاکھ سے زائد انسانوں کے خاموش سمندر کے سامنے انسانیت کا وہ عظیم الشان خطبۂ حجۃ الوداع ارشاد فرمایا۔"
+        ],
+        "ar": [
+          "انطلق النبي ﷺ من المدينة في ٢٥ ذي القعدة سنة ١٠ هـ ومعه أزواجه وفاطمة رضي الله عنهم وعشرات الآلاف، فأحرم من ذي الحليفة بالتلبية الخالصة، ودخل مكة في ٤ ذي الحجة وطاف وسعى. وفي يوم التروية (٨ ذي الحجة) بات بمنى، ثم توجه صبيحة الجمعة ٩ ذي الحجة إلى عرفة، وتوقف في بطن وادي عرنة ليُلقي على أكثر من مائة ألف مسلم خطبته الجامعة الخالدة."
+        ],
+        "hi": [
+          "25 ज़ुल-क़ादा 10 हिजरी को अपनी पत्नियों, पुत्री फ़ातिमा (रज़ि.) और हज़ारों साथियों के साथ मदीना से प्रस्थान कर नबी ﷺ ने ज़ुल-हुलैफ़ा से एहराम बाँधा। 4 ज़ुल-हिज्जा को मक्का पहुँचकर तवाफ़ और सई अदा की, 8 ज़ुल-हिज्जा को मिना में ठहरे और शुक्रवार 9 ज़ुल-हिज्जा को अरफ़ात के मैदान में उरना घाटी में एक लाख से अधिक लोगों के समक्ष मानवता का महान अंतिम उपदेश दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Pilgrimage (Hadith 1218a): Jabir ibn Abdillah's complete step-by-step eyewitness record of Hajjat al-Wada'",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1218a"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Chronological Account: The Farewell Sermon, Final Illness, and Passing of the Prophet ﷺ",
+        "ur": "واقعات کا زمانی تسلسل: خطبۂ حجۃ الوداع، مرضِ وفات اور وصالِ نبوی ﷺ",
+        "ar": "السرد الزمني: خطبة الوداع والمرض الأخير ووفاة النبي ﷺ",
+        "hi": "कालानुक्रमिक विवरण: अंतिम उपदेश, अंतिम अस्वस्थता और नबी ﷺ का निधन"
+      },
+      "paragraphs": {
+        "en": [
+          "Part I — The Farewell Sermon (9–10 Dhul-Hijjah 10 AH): Seated atop al-Qaswa in the Valley of Uranah while Rabi'ah ibn Umayyah relayed his voice across the vast plain, the Prophet ﷺ proclaimed an immortal charter of universal human rights (Sahih Muslim 1218a; Sahih al-Bukhari 4406): (1) Sacred Inviolability of Human Life, Property, and Honor—'Verily, your blood, your property, and your honor are sacred to you just as this day, this month, and this city are sacred!' (2) Abolition of Pre-Islamic Oppression, Blood Vengeance, and Usury (Riba)—starting transparently with his own family by canceling the interest owed to his uncle al-Abbas and the blood-claim of his kinsman Rabi'ah ibn al-Harith; (3) Respect, Protection, and Reciprocal Rights of Women—'Fear Allah concerning women! Verily you have taken them as a trust from Allah... they have rights over you just as you have rights over them'; (4) Universal Racial Equality—no Arab is superior to a non-Arab, nor white over black, except through righteousness and moral character; and (5) Guidance for All Time—'I have left among you that which, if you hold fast to it, you will never go astray: the Book of Allah!' Asking thrice 'Have I conveyed the message?' and hearing over 100,000 voices thunder 'We bear witness that you have conveyed, fulfilled, and advised!', he raised his forefinger skyward and declared: 'O Allah, bear witness! O Allah, bear witness!' That very afternoon at Arafah, Allah revealed Surah al-Ma'idah (5:3): 'This day I have perfected for you your religion...'",
+          "Part II — Return to Madinah and Final Preparations (Muharram–Safar 11 AH): Returning to Madinah, the Prophet ﷺ visited the martyrs of Uhud and prayed over them like one bidding farewell to the living and the dead (Sahih al-Bukhari 4042), visited the cemetery of al-Baqi' at midnight to pray for forgiveness for its inhabitants, and commissioned the young Usamah ibn Zayd (RA) to lead a frontier patrol toward Sham—affirming youth empowerment even in his final days.",
+          "Part III — The Final Illness (Late Safar – Early Rabi' al-Awwal 11 AH): Roughly thirteen to fourteen days before his passing, a severe fever and intense headache struck the Prophet ﷺ. After asking his wives' gracious permission, he moved into the humble room of Aishah (RA) adjoining Masjid an-Nabawi. Even when burning with fever so hot it could be felt over his cloak, he dragged himself out supported between al-Fadl ibn Abbas and Ali ibn Abi Talib (RA) to deliver his final public counsel from the pulpit: offering himself for any unpaid debt or redress ('Whoever I have wronged, let him take his right now'), praising Abu Bakr as-Siddiq's (RA) unmatched loyalty, warning strictly against turning prophets' graves into shrines of worship (Sahih al-Bukhari 435–436), and reiterating his final urgent admonition: 'The Prayer! The Prayer! And treat kindly those under your care!' When he could no longer walk to lead prayer, he explicitly instructed: 'Order Abu Bakr to lead the people in prayer' (Sahih al-Bukhari 664, 4445).",
+          "Part IV — The Final Monday Morning & Passing (12 Rabi' al-Awwal 11 AH / June 632 CE): At dawn on Monday, as the Companions stood in serene rows praying Fajr behind Abu Bakr (RA), the Prophet ﷺ lifted the curtain of Aishah's room and looked out upon his community—his radiant face shining 'like a page of the Mushaf' as he smiled joyfully at their unity (Sahih al-Bukhari 4448). Later that morning, leaning back gently in Aishah's (RA) lap, he whispered privately to his weeping daughter Fatimah (RA) that this illness would be his last, then made her smile by whispering that she would be the first of his household to reunite with him and the leader of the women of Paradise (Sahih al-Bukhari 3623–3624). Taking a fresh toothstick (Siwak) softened by Aishah (RA) from her brother Abdur-Rahman, he cleaned his teeth, dipped his hand into a small vessel of water to wipe his face saying 'La ilaha illallah—indeed death has its agonies!', raised his finger gently skyward, and breathed his last whispering: 'Rather, the Highest Companion (Bal ar-Rafiq al-A'la)!' (Sahih al-Bukhari 4449–4451).",
+          "Part V — Grief and Abu Bakr's Immortal Steadfastness: Madinah darkened with unbearable sorrow; Umar ibn al-Khattab (RA) was momentarily stunned in disbelief until Abu Bakr as-Siddiq (RA) rode in from as-Sunh, entered Aishah's room, uncovered the Prophet's ﷺ serene face, kissed his forehead weeping ('Pure you were in life and pure in death!'), and stepped out to anchor the stunned Ummah forever with Surah Ali 'Imran (3:144): 'O people! Whoever worshiped Muhammad, indeed Muhammad has died; and whoever worships Allah, indeed Allah is Ever-Living and never dies!' (Sahih al-Bukhari 4452–4454). He was lovingly washed by Ali, al-Abbas, al-Fadl, Qutham, and Usamah, prayed over in waves without a single Imam so every man, woman, and child could bid farewell personally, and buried right beneath the spot where he passed away inside Aishah's modest chamber—leaving behind no gold, no silver, no palace, and even his armor pawned to a Jewish neighbor for thirty sa' of barley to feed his family (Sahih al-Bukhari 2916, 4461)."
+        ],
+        "ur": [
+          "حصہ اول — خطبۂ حجۃ الوداع (۹–۱۰ ذوالحجہ ۱۰ ہجری): وادیِ عرنہ میں اونٹنی قصواء پر سوار ہو کر نبی اکرم ﷺ نے ایک لاکھ سے زائد انسانوں کے سامنے انسانی حقوق کا وہ آفاقی منشور پیش فرمایا جو صحیح مسلم (۱۲۱۸a) اور صحیح بخاری (۴۴۰۶) میں محفوظ ہے: (۱) انسانی جان، مال اور عزت کی ابدی حرمت؛ (۲) جاہلیت کے تمام خونی انتقام اور سود (ربا) کا خاتمہ—جس کی ابتدا خود اپنے خاندان (حضرت عباسؓ کے سود اور ربیعہ بن الحارث کے خون) کو معاف کر کے فرمائی؛ (۳) خواتین کے حقوق اور تحفظ کی خصوصی وصیت ('عورتوں کے معاملے میں اللہ سے ڈرو، تم نے انہیں اللہ کی امانت کے طور پر لیا ہے')؛ (۴) نسلی مساوات کا عالمی اعلان کہ کسی عربی کو عجمی پر اور گورے کو کالے پر کوئی برتری نہیں سوائے تقویٰ کے؛ اور (۵) کتابِ الٰہی کو مضبوطی سے تھامنے کی وصیت۔ تین بار گواہی لے کر انگشتِ شہادت آسمان کی طرف اٹھائی: 'اے اللہ گواہ رہنا!' اسی دوپہر عرفات میں سورۃ المائدہ (۵: ۳) نازل ہوئی: 'آج میں نے تمہارے لیے تمہارا دین مکمل کر دیا۔'",
+          "حصہ دوم — مدینہ واپسی اور الوداعی مناظر: مدینہ واپس آ کر آپ ﷺ نے شہدائے احد پر الوداعی دعا فرمائی (صحیح بخاری ۴۰۴۲)، رات کو جنت البقیع جا کر اہلِ قبور کے لیے مغفرت مانگی اور نوجوان حضرت اسامہ بن زیدؓ کو امیرِ لشکر مقرر فرمایا۔",
+          "حصہ سوم — مرضِ وفات (آخری تیرہ چودہ ایام): شدید بخار اور سردرد کے باعث تمام ازواجِ مطہرات کی خوش دلی سے اجازت لے کر آپ ﷺ حضرت عائشہؓ کے حجرے میں مقیم ہوئے۔ شدید نقاہت کے باوجود منبر پر آخری خطبہ ارشاد فرمایا، قرض اور حقوق کی ادائیگی کے لیے خود کو پیش کیا، حضرت ابوبکرؓ کی وفاداری کی تحسین فرمائی، انبیا کی قبروں کو سجدہ گاہ بنانے سے سختی سے منع فرمایا (صحیح بخاری ۴۳۵–۴۳۶)، نماز اور ماتحتوں کے حقوق کی آخری وصیت فرمائی، اور امامت کے لیے حضرت ابوبکرؓ کو حکم فرمایا (صحیح بخاری ۶۶۴، ۴۴۴۵)۔",
+          "حصہ چہارم — پیر کی صبح اور وصالِ اقدس (۱۲ ربیع الاول ۱۱ ہجری / جون ۶۳۲ء): پیر کی فجر میں آپ ﷺ نے حجرے کا پردہ اٹھا کر حضرت ابوبکرؓ کے پیچھے نماز پڑھتے صحابہؓ کو دیکھا تو آپ ﷺ کا چہرہ مبارک مصحف کے ورق کی طرح چمک رہا تھا اور آپ ﷺ خوشی سے مسکرا اٹھے (صحیح بخاری ۴۴۴۸)۔ چاشت کے وقت حضرت عائشہؓ کی گود میں سر مبارک رکھے، حضرت فاطمہؓ کو راز میں وصال اور سب سے پہلے ملاقات کی بشارت دی (صحیح بخاری ۳۶۲۳–۳۶۲۴)، مسواک فرمائی، پانی کے برتن میں ہاتھ بھگو کر چہرہ مبارک پر پھیرا اور فرمایا: 'لا الہ الا اللہ، بے شک موت کی سختیاں ہیں'، اور انگلی آسمان کی جانب اٹھا کر آخری کلمات ادا فرمائے: 'بل الرفیق الاعلیٰ' (بلکہ سب سے اعلیٰ رفیق کے پاس!) (صحیح بخاری ۴۴۴۹–۴۴۵۱)۔",
+          "حصہ پنجم — صدمہ اور حضرت ابوبکر صدیقؓ کا تاریخی خطاب: پورے مدینہ پر غم کے بادل چھا گئے۔ حضرت ابوبکر صدیقؓ نے حجرے میں آ کر چہرہ مبارک پر بوسہ دیا اور باہر نکل کر سورۃ آلِ عمران (۳: ۱۴۴) تلاوت فرما کر امت کو سنبھالا (صحیح بخاری ۴۴۵۲–۴۴۵۴): 'جو محمد ﷺ کی عبادت کرتا تھا وہ جان لے کہ محمد ﷺ وصال فرما گئے، اور جو اللہ کی عبادت کرتا ہے تو اللہ ہمیشہ زندہ ہے، اسے کبھی موت نہیں!' حضرت علیؓ، عباسؓ، فضلؓ، قثمؓ اور اسامہؓ نے غسل دیا، لوگوں نے گروہ در گروہ نمازِ جنازہ پڑھی اور حضرت عائشہؓ کے اسی سادہ حجرے میں تدفین ہوئی—آپ ﷺ نے کوئی سونا چاندی یا محل نہیں چھوڑا، حتیٰ کہ آپ ﷺ کی زرہ ایک یہودی پڑوسی کے پاس تیس صاع جو کے عوض رہن تھی (صحیح بخاری ۲۹۱۶، ۴۴۶۱)۔"
+        ],
+        "ar": [
+          "أولاً — خطبة الوداع (٩ ذي الحجة سنة ١٠ هـ): على ناقته القصواء في بطن عرنة أعلن النبي ﷺ ميثاق حقوق الإنسان الخالد (صحيح مسلم ١٢١٨ والبخاري ٤٤٠٦): حرمة الدماء والأموال والأعراض كحرمة ذلك اليوم والشهر والبلد؛ وإلغاء ربا الجاهلية ودمائها بدءاً بربا عمه العباس ودم ابن ربيعة؛ والوصية بالنساء خيراً ('استوصوا بالنساء خيراً')؛ والمساواة الإنسانية التامة بلا فضل لعربي على عجمي إلا بالتقوى؛ والاعتصام بكتاب الله. واستشهد الله ثلاثاً على البلاغ، ونزلت في عرفة آية إكمال الدين {الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ} (المائدة ٥: ٣).",
+          "ثانياً — الأيام الأخيرة ومرض الوفاة (أواخر صفر – ١٢ ربيع الأول سنة ١١ هـ): زار النبي ﷺ شهداء أحد والبقيع كالمودع، وأمر بإنفاذ بعث أسامة بن زيد. ولما اشتد به الوجع استأذن أزواجه أن يُمرّض في بيت عائشة رضي الله عنها، وأوصى من المنبر بالصلاة وما ملكت الأيمان وحذّر من اتخاذ القبور مساجد (البخاري ٤٣٥-٤٣٦)، وأمر أبا بكر بالصلاة بالناس (البخاري ٤٤٤٥).",
+          "ثالثاً — صبيحة الاثنين واللحاق بالرفيق الأعلى: كشف الستر فجر الاثنين فنظر إلى المصلين مبتسماً وكأن وجهه ورقة مصحف (البخاري ٤٤٤٨). وأسرّ إلى فاطمة رضي الله عنها فبكت ثم ضحكت (البخاري ٣٦٢٣-٣٦٢٤)، واستاك، وبلّ وجهه بالماء قائلاً: 'لا إله إلا الله، إن للموت سكرات'، ثم رفع أصبعه قائلاً: 'بل الرفيق الأعلى' (البخاري ٤٤٤٩-٤٤٥١).",
+          "رابعاً — ثبات أبي بكر والتشييع: دخل أبو بكر الصديق فقبّل جبينه الطاهر وخطب بالناس بالآية الكريمة (آل عمران ٣: ١٤٤): 'من كان يعبد محمداً فإن محمداً قد مات، ومن كان يعبد الله فإن الله حي لا يموت' (البخاري ٤٤٥٢-٤٤٥٤). ودُفن ﷺ في موضع وفاته بحجرة عائشة، وقد مات ودرعه مرهونة عند يهودي في ثلاثين صاعاً من شعير (البخاري ٢٩١٦، ٤٤٦١)."
+        ],
+        "hi": [
+          "भाग एक — विदाई उपदेश (9 ज़ुल-हिज्जा 10 हिजरी): अरफ़ात की उरना घाटी में एक लाख से अधिक लोगों के समक्ष नबी ﷺ ने मानव अधिकारों का अमर घोषणापत्र पढ़ा (सहीह मुस्लिम 1218a; सहीह अल-बुखारी 4406): (1) हर मनुष्य का जीवन, संपत्ति और सम्मान पवित्र है; (2) अज्ञानता काल के सभी रक्त-प्रतिशोध और सूद (ब्याज) समाप्त किए गए—शुरुआत स्वयं अपने परिवार के ब्याज को माफ़ करके की; (3) स्त्रियों के अधिकारों और सम्मान की विशेष हिदायत ('स्त्रियों के विषय में अल्लाह से डरो'); (4) पूर्ण मानवीय समानता—अरब को ग़ैर-अरब पर या गोरे को काले पर केवल सदाचार (तक़वा) के अतिरिक्त कोई श्रेष्ठता नहीं; और (5) अल्लाह की किताब को मज़बूती से थामे रहने का संदेश। उसी दोपहर अरफ़ात में सूरह अल-माइदा (5:3) अवतरित हुई: 'आज मैंने तुम्हारे लिए तुम्हारा धर्म पूर्ण कर दिया।'",
+          "भाग दो — अंतिम अस्वस्थता और अंतिम उपदेश (11 हिजरी): मदीना लौटकर उहुद के शहीदों व बक़ी कब्रिस्तान में दुआ करने के बाद लगभग चौदह दिन पूर्व तेज बुखार और सिरदर्द हुआ। सभी पत्नियों की अनुमति से वे हज़रत आइशा (रज़ि.) के सादे कमरे में रहे। अंतिम उपदेश में उन्होंने कब्रों को पूजास्थल बनाने से मना किया (सहीह अल-बुखारी 435–436), नमाज़ व अधीनस्थों के साथ दया का आदेश दिया और हज़रत अबू बक्र (रज़ि.) को नमाज़ पढ़ाने का निर्देश दिया (सहीह अल-बुखारी 4445)।",
+          "भाग तीन — सोमवार की सुबह और निधन (12 रबी अल-अव्वल 11 हिजरी / जून 632 ई.): सोमवार को फ़ज्र के समय उन्होंने पर्दा उठाकर जमात से नमाज़ पढ़ते मुसलमानों को देखा और प्रसन्नता से मुस्कुराए (सहीह अल-बुखारी 4448)। अपनी रोती हुई पुत्री फ़ातिमा (रज़ि.) के कान में अंतिम संदेश कहकर उन्हें मुस्कुरा दिया (सहीह अल-बुखारी 3623–3624), मिस्वाक किया, चेहरे पर पानी का हाथ फेरा और अंतिम शब्द कहे: 'बल्कि सर्वोच्च साथी (अर-रफ़ीक़ अल-आला) के साथ!' (सहीह अल-बुखारी 4449–4451)।",
+          "भाग चार — अबू बक्र का ऐतिहासिक संबोधन: पूरे मदीना में गहरा शोक छा गया। हज़रत अबू बक्र (रज़ि.) ने आकर नबी ﷺ का मस्तक चूमा और बाहर निकलकर सूरह आल-इमरान (3:144) पढ़ते हुए कहा: 'जो मुहम्मद की पूजा करता था वह जान ले कि मुहम्मद का निधन हो गया, और जो अल्लाह की उपासना करता है वह जान ले कि अल्लाह सदैव जीवित है और कभी नहीं मरता!' (सहीह अल-बुखारी 4452–4454)। नबी ﷺ ने कोई सोना-चाँदी या महल नहीं छोड़ा—यहाँ तक कि उनका कवच परिवार के भोजन हेतु तीस साअ जौ के बदले एक यहूदी पड़ोसी के पास गिरवी था (सहीह अल-बुखारी 2916, 4461)।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1218a: Complete Farewell Pilgrimage and Khutbat al-Wada' at Arafah",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1218a"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 4445–4461 (Final illness, smiling at Fajr, passing, Abu Bakr's speech, and modest estate)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4454"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Personalities in the Farewell Era",
+        "ur": "آخری ایام کی کلیدی شخصیات",
+        "ar": "أبرز الشخصيات في حجة الوداع والأيام الأخيرة",
+        "hi": "विदाई हज और अंतिम दिनों के प्रमुख व्यक्तित्व"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ closed his life with the exact same humility, poverty, compassion, and devotion to Allah with which he began—leaving behind not personal wealth, but a purified, literate, morally transformed civilization.",
+          "Aishah bint Abi Bakr (RA) tended him devotedly through every hour of his illness, softened his final Siwak, and preserved the most intimate eyewitness narrations of his passing. Fatimah az-Zahra (RA), his beloved surviving daughter, displayed profound grace and followed him to the next world just six months later (Sahih al-Bukhari 3624). Abu Bakr as-Siddiq (RA) stabilized the entire Ummah in its hour of greatest grief through serene Quranic clarity, while Umar ibn al-Khattab (RA) wept in overwhelming love until reminded of Surah Ali 'Imran (3:144). Ali ibn Abi Talib, al-Abbas, al-Fadl, Qutham, and Usamah ibn Zayd (RA) performed the tender final washing and burial, while Jabir ibn Abdillah (RA) preserved the monumental eyewitness record of the Farewell Pilgrimage."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے اپنی حیاتِ طیبہ کا اختتام اسی سادگی، عاجزی، رحمت اور بندگی پر فرمایا جس پر اس کا آغاز ہوا تھا—آپ ﷺ نے کوئی ذاتی دولت نہیں بلکہ ایک پاکیزہ، باشعور اور اخلاقی طور پر بیدار امت ترکے میں چھوڑی۔",
+          "حضرت عائشہ صدیقہؓ نے مرضِ وفات میں بے مثال خدمت کی اور آخری لمحات کی چشم دید روایات محفوظ فرمائیں۔ حضرت فاطمہ زہراؓ نے کمال صبر دکھایا اور چھ ماہ بعد آپ ﷺ سے جا ملیں (صحیح بخاری ۳۶۲۴)۔ حضرت ابوبکر صدیقؓ نے قرآنی بصیرت سے غمزدہ امت کو سنبھالا، حضرت عمرؓ فرطِ محبت سے بے قرار تھے، حضرت علیؓ، عباسؓ، فضلؓ، قثمؓ اور اسامہؓ نے غسل و تدفین کی سعادت پائی، اور حضرت جابر بن عبداللہؓ نے حجۃ الوداع کی مکمل چشم دید تاریخ محفوظ کی۔"
+        ],
+        "ar": [
+          "ختم النبي ﷺ حياته بذات التواضع والزهد والرحمة التي بدأها بها. وقامت عائشة رضي الله عنها بتمريضه ونقل أدق تفاصيل وفاته، وتحلت فاطمة الزهراء بالصبر الجميل ولحقت به بعد ستة أشهر (البخاري ٣٦٢٤). وثبّت أبو بكر الصديق الأمة كلها في أشد ساعات الحزن بآية التوحيد، وتولى علي والعباس والفضل وقثم وأسامة تغسيله ودفنه، وحفظ جابر بن عبد الله رواية حجة الوداع الكاملة."
+        ],
+        "hi": [
+          "पैग़ंबर मुहम्मद ﷺ ने अपना जीवन उसी विनम्रता, सादगी और दया पर समाप्त किया जिस पर आरंभ किया था। हज़रत आइशा (रज़ि.) ने अंतिम दिनों की सेवा और विवरण सुरक्षित रखे, हज़रत फ़ातिमा (रज़ि.) छह माह बाद उनसे जा मिलीं (सहीह अल-बुखारी 3624), हज़रत अबू बक्र (रज़ि.) ने क़ुरआन की आयत से शोकाकुल समुदाय को संभाला, और हज़रत अली, अब्बास व उसामा (रज़ि.) ने अंतिम संस्कार संपन्न किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 3623–3624 (Fatimah RA) & 4449–4454 (Aishah RA, Abu Bakr RA, Umar RA)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:3624"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Sacred Places: Arafah, Mina, Masjid an-Nabawi, and the Sacred Chamber",
+        "ur": "مقدس مقامات: عرفات، منیٰ، مسجدِ نبوی اور حجرۂ عائشہ",
+        "ar": "الأماكن المقدسة: عرفة ومنى والمسجد النبوي والحجرة الشريفة",
+        "hi": "पवित्र स्थान: अरफ़ात, मिना, मस्जिद-ए-नबवी और हुजरा-ए-आइशा"
+      },
+      "paragraphs": {
+        "en": [
+          "The Farewell Pilgrimage sanctified every station of Hajj forever: Dhul-Hulayfah (Miqat), al-Masjid al-Haram, Mina, the Valley of Uranah and Jabal ar-Rahmah on the plain of Arafah (where the Farewell Sermon echoed and Surah al-Ma'idah 5:3 descended), Muzdalifah, and the Jamarat of Mina (where the Prophet ﷺ delivered a second reinforcing sermon on 10 Dhul-Hijjah, the Day of Sacrifice).",
+          "Back in Madinah, the final chapter unfolded across three intimate spaces: Jannat al-Baqi' and Uhud (his farewell visits), the pulpit and prayer rows of Masjid an-Nabawi (his final smile), and the modest mud-brick room of Aishah (RA) immediately adjoining the mosque—where he passed away and was buried in accordance with the Prophetic rule 'No Prophet passes away except that he is buried right where his soul is taken.'"
+        ],
+        "ur": [
+          "حجۃ الوداع نے حج کے ہر مقام کو ہمیشہ کے لیے عملی سنت سے روشن کر دیا: ذوالحلیفہ، مسجد الحرام، منیٰ، وادیِ عرنہ اور میدانِ عرفات (جہاں خطبۂ حجۃ الوداع اور سورۃ المائدہ ۵: ۳ نازل ہوئی)، مزدلفہ اور جمراتِ منیٰ (جہاں ۱۰ ذوالحجہ کو دوسرا تاکیدی خطبہ ہوا)۔",
+          "مدینہ منورہ میں آخری ایام جنت البقیع، احد، مسجدِ نبوی کے منبر اور اس سے متصل حضرت عائشہؓ کے سادہ کچے حجرے میں گزرے، جہاں انبیا کی سنت کے مطابق عین وصال کے مقام پر آپ ﷺ کی تدفین عمل میں آئی۔"
+        ],
+        "ar": [
+          "خلّدت حجة الوداع مشاعر الحج: ذو الحليفة، المسجد الحرام، منى، وادي عرنة وصعيد عرفة، والمزدلفة. وفي المدينة دارت المشاهد الأخيرة بين البقيع وأحد ومنبر المسجد النبوي وحجرة عائشة المتواضعة الملاصقة للمسجد حيث دُفن ﷺ في الموضع الذي قُبض فيه."
+        ],
+        "hi": [
+          "विदाई हज ने ज़ुल-हुलैफ़ा, मस्जिद अल-हराम, मिना, अरफ़ात (उरना घाटी) और मुज़दलिफ़ा को सदैव के लिए जीवंत आदर्श बना दिया। मदीना में अंतिम अध्याय बक़ी, उहुद, मस्जिद-ए-नबवी और उससे सटे हज़रत आइशा (रज़ि.) के सादे कमरे में पूर्ण हुआ, जहाँ पैग़ंबरों की परंपरा के अनुसार निधन के ठीक स्थान पर उन्हें दफ़नाया गया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 1739 (Second Farewell Sermon at Mina on 10 Dhul-Hijjah) & 4454 (Burial in Aishah's chamber)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:1739"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Perfection of Faith (5:3) and Pure Monotheism (3:144)",
+        "ur": "قرآنی شواہد: تکمیلِ دین (۵: ۳) اور خالص توحید (۳: ۱۴۴)",
+        "ar": "الأدلة القرآنية: إكمال الدين (٥: ٣) وترسيخ التوحيد (٣: ١٤٤)",
+        "hi": "क़ुरआनी प्रमाण: धर्म की पूर्णता (5:3) और शुद्ध एकेश्वरवाद (3:144)"
+      },
+      "paragraphs": {
+        "en": [
+          "Two towering Quranic verses frame the climax and close of the Prophet's ﷺ life. First, Surah al-Ma'idah (5:3), revealed on Friday evening at Arafah—of which a learned Jewish scholar later told Umar ibn al-Khattab (RA), 'Had that verse been revealed to us, we would have taken that day as an annual festival!' to which Umar replied, 'I know the exact day and place it was revealed: Friday, on the Day of Arafah!' (Sahih al-Bukhari 45). Second, Surah Ali 'Imran (3:144)—first revealed after Uhud and immortalized by Abu Bakr (RA) on the day of the Prophet's ﷺ passing—reminding every generation that Islam is grounded in the Eternal Living God, never dependent on mortal immortality."
+        ],
+        "ur": [
+          "دو عظیم قرآنی آیات حیاتِ نبوی کے اختتام کا روحانی تاج ہیں۔ اول، سورۃ المائدہ (۵: ۳) جو جمعہ کے دن میدانِ عرفات میں نازل ہوئی؛ صحیح بخاری (۴۵) کے مطابق ایک یہودی عالم نے حضرت عمرؓ سے کہا کہ اگر یہ آیت ہم پر نازل ہوتی تو ہم اس دن کو عید بنا لیتے، تو حضرت عمرؓ نے فرمایا کہ یہ دو عیدوں (جمعہ اور عرفہ) کے اجتماع پر نازل ہوئی۔ دوم، سورۃ آلِ عمران (۳: ۱۴۴) جسے حضرت ابوبکرؓ نے یومِ وصال پر تلاوت کر کے امت کو یاد دلایا کہ اسلام کی بنیاد اس حی و قیوم رب پر ہے جسے کبھی موت نہیں۔"
+        ],
+        "ar": [
+          "تؤطّر آيتان عظيمتان ختام السيرة: آية إكمال الدين {الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ} (المائدة ٥: ٣) التي نزلت عشية عرفة يوم الجمعة (صحيح البخاري ٤٥)، وآية التوحيد الخالد {وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ} (آل عمران ٣: ١٤٤) التي ثبّت بها أبو بكر الصديق الأمة يوم الوفاة."
+        ],
+        "hi": [
+          "दो महान क़ुरआनी आयतें नबवी जीवन के समापन को आलोकित करती हैं: पहली, सूरह अल-माइदा (5:3), जो शुक्रवार को अरफ़ात में अवतरित हुई (सहीह अल-बुखारी 45); और दूसरी, सूरह आल-इमरान (3:144), जिसे हज़रत अबू बक्र (रज़ि.) ने निधन के दिन पढ़कर हर पीढ़ी को स्मरण कराया कि इस्लाम का आधार सदैव जीवित ईश्वर है।"
+        ]
+      },
+      "arabicQuote": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ۝ ... وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ",
+      "quoteTranslation": {
+        "en": "This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion... Muhammad is not but a messenger; [other] messengers have passed on before him. (Surah al-Ma'idah 5:3; Surah Ali 'Imran 3:144)",
+        "ur": "آج میں نے تمہارے لیے تمہارا دین مکمل کر دیا اور تم پر اپنی نعمت تمام کر دی اور تمہارے لیے اسلام کو بطور دین پسند کر لیا... اور محمد ﷺ تو محض ایک رسول ہیں، ان سے پہلے بھی بہت سے رسول گزر چکے ہیں۔ (سورۃ المائدہ ۵: ۳؛ سورۃ آلِ عمران ۳: ۱۴۴)",
+        "ar": "آية إكمال الدين يوم عرفة وآية الثبات على التوحيد يوم الوفاة. (المائدة ٥: ٣؛ آل عمران ٣: ١٤٤)",
+        "hi": "आज मैंने तुम्हारे लिए तुम्हारा धर्म पूर्ण कर दिया और तुम पर अपना अनुग्रह पूरा कर दिया तथा तुम्हारे लिए इस्लाम को धर्म के रूप में पसंद किया... और मुहम्मद तो केवल एक रसूल हैं, उनसे पहले भी अनेक रसूल गुज़र चुके हैं। (सूरह अल-माइदा 5:3; सूरह आल-इमरान 3:144)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Ma'idah & Surah Ali 'Imran",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Ma'idah (5:3) & Surah Ali 'Imran (3:144)",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/5/3"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Book of Faith (Hadith 45: Umar RA confirming Friday at Arafah for 5:3)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:45"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence on Human Rights and the Final Estate",
+        "ur": "انسانی حقوق اور ترکہ نبوی پر مستند احادیث",
+        "ar": "الأدلة الحديثية الصحيحة في حقوق الإنسان وتركة النبي ﷺ",
+        "hi": "मानव अधिकारों और अंतिम विरासत पर प्रामाणिक हदीसें"
+      },
+      "paragraphs": {
+        "en": [
+          "Across Sahih al-Bukhari (67, 1739, 4406) and Sahih Muslim (1218a, 1679), the core pillar of the Farewell Sermon stands verified at the highest level of mutawatir-like authenticity: 'Verily your blood, your property, and your honor are inviolable among you, like the inviolability of this day of yours, in this month of yours, in this city of yours! Let those who are present convey it to those who are absent, for perhaps one to whom it is conveyed will understand it even more deeply than one who heard it directly.'",
+          "Equally moving is Amr ibn al-Harith's (RA) eyewitness inventory of the Prophet's ﷺ earthly possessions at the moment of his passing (Sahih al-Bukhari 2739, 4461): 'At the time of his death, the Messenger of Allah ﷺ left neither a single gold dinar nor a silver dirham, neither a slave man nor a slave woman, nor anything else—except his white mule, his weapon, and a piece of land he had already designated as ongoing charity (Sadaqah) for travelers and the poor.'"
+        ],
+        "ur": [
+          "صحیح بخاری (۶۷، ۱۷۳۹، ۴۴۰۶) اور صحیح مسلم (۱۲۱۸a، ۱۶۷۹) میں خطبۂ حجۃ الوداع کا مرکزی منشور اعلیٰ ترین سند کے ساتھ محفوظ ہے: 'بے شک تمہارے خون، تمہارے مال اور تمہاری عزتیں ایک دوسرے پر اسی طرح حرام (محترم) ہیں جس طرح تمہارا یہ دن، یہ مہینہ اور یہ شہر محترم ہے! پس حاضر غائب تک یہ پیغام پہنچا دے۔'",
+          "اور صحیح بخاری (۲۷۳۹، ۴۴۶۱) میں حضرت عمرو بن الحارثؓ کی چشم دید شہادت نبی اکرم ﷺ کے بے مثال زہد کا ثبوت ہے: 'وفات کے وقت رسول اللہ ﷺ نے نہ کوئی دینار چھوڑا نہ درہم، نہ کوئی غلام نہ باندی، سوائے اپنے سفید خچر، ہتھیار اور ایک زمین کے جسے آپ ﷺ پہلے ہی راہگیروں اور غریبوں کے لیے صدقہ کر چکے تھے۔'"
+        ],
+        "ar": [
+          "تتفق روايات الصحيحين (البخاري ٦٧، ١٧٣٩، ٤٤٠٦ ومسلم ١٢١٨، ١٦٧٩) على جوهر خطبة الوداع: 'إن دماءكم وأموالكم وأعراضكم عليكم حرام كحرمة يومكم هذا في شهركم هذا في بلدكم هذا، فليبلغ الشاهد الغائب'. ويوثق عمرو بن الحارث في صحيح البخاري (٢٧٣٩، ٤٤٦١) أن النبي ﷺ لم يترك عند موته ديناراً ولا درهماً ولا عبداً ولا أمة إلا بغلته البيضاء وسلاحه وأرضاً جعلها صدقة."
+        ],
+        "hi": [
+          "सहीह अल-बुखारी (67, 1739, 4406) और सहीह मुस्लिम (1218a, 1679) में विदाई उपदेश का मूल संदेश प्रमाणित है: 'निश्चय ही तुम्हारा रक्त, तुम्हारी संपत्ति और तुम्हारा सम्मान एक-दूसरे पर उसी प्रकार पवित्र हैं जैसे यह दिन, यह महीना और यह नगर पवित्र है; उपस्थित लोग इसे अनुपस्थित लोगों तक पहुँचा दें!'",
+          "सहीह अल-बुखारी (2739, 4461) में अम्र इब्न अल-हारिस (रज़ि.) की गवाही है कि निधन के समय नबी ﷺ ने न एक दीनार छोड़ा न दिरहम, केवल अपना सफ़ेद खच्चर, अस्त्र और वह भूमि जिसे उन्होंने पहले ही जनहित में दान कर दिया था।"
+        ]
+      },
+      "arabicQuote": "فَإِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ وَأَعْرَاضَكُمْ عَلَيْكُمْ حَرَامٌ، كَحُرْمَةِ يَوْمِكُمْ هَذَا، فِي بَلَدِكُمْ هَذَا، فِي شَهْرِكُمْ هَذَا ... فَلْيُبَلِّغِ الشَّاهِدُ الغَائِبَ",
+      "quoteTranslation": {
+        "en": "Verily your blood, your property, and your honor are sacred and inviolable among you, like the sanctity of this day of yours, in this city of yours, in this month of yours... So let those who are present convey this to those who are absent! (Sahih al-Bukhari 67, 1739; Sahih Muslim 1218a)",
+        "ur": "بے شک تمہارے خون، تمہارے اموال اور تمہاری آبروئیں ایک دوسرے پر اسی طرح محترم ہیں جیسے تمہارا یہ دن، یہ شہر اور یہ مہینہ محترم ہے... پس حاضر لوگ غائب لوگوں تک یہ پیغام پہنچا دیں! (صحیح بخاری ۶۷، ۱۷۳۹؛ صحیح مسلم ۱۲۱۸a)",
+        "ar": "الميثاق النبوي لحقوق الإنسان في خطبة الوداع، متفق عليه.",
+        "hi": "निश्चय ही तुम्हारा रक्त, तुम्हारी संपत्ति और तुम्हारा सम्मान एक-दूसरे पर उसी प्रकार पवित्र हैं जैसे यह दिन, यह नगर और यह महीना पवित्र है... अतः उपस्थित लोग इसे अनुपस्थित लोगों तक पहुँचा दें! (सहीह अल-बुखारी 67, 1739; सहीह मुस्लिम 1218a)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 67, 1739, 2739, 4461 (Farewell Sermon human rights & modest estate at passing)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4461"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Universal Ethics, Accountability, and Spiritual Continuity",
+        "ur": "علما کی تشریحات: عالمگیر اخلاقیات، احتساب اور روحانی تسلسل",
+        "ar": "الشروح العلمية: الميثاق الأخلاقي العالمي واستمرارية الرسالة",
+        "hi": "विद्वानों की व्याख्या: सार्वभौमिक नैतिकता, जवाबदेही और आध्यात्मिक निरंतरता"
+      },
+      "paragraphs": {
+        "en": [
+          "Scholars emphasize three monumental principles from the Farewell Pilgrimage and Passing. First, the Prophet's ﷺ abolition of usury and blood feuds starting with his own uncle al-Abbas and kinsman Rabi'ah established the gold standard of ethical reform: genuine leaders always apply painful reforms to themselves and their own families before demanding them of the public.",
+          "Second, his final days demonstrate absolute institutional transparency and anti-cult monotheism: he left no dynastic wealth, invited anyone with a grievance to take lawful redress before he passed, and repeatedly warned against transforming his grave into a shrine of worship—so that every Muslim's ultimate allegiance belongs solely to Allah.",
+          "Third, Abu Bakr's (RA) recitation of Surah Ali 'Imran (3:144) anchored Islamic civilization on eternal divine principles rather than personality cult, enabling the Ummah to transcend grief and carry the Prophetic legacy across the globe."
+        ],
+        "ur": [
+          "علما حجۃ الوداع اور وصالِ نبوی سے تین عظیم اصول اخذ کرتے ہیں۔ اول، سود اور خونی انتقام کے خاتمے کا آغاز اپنے چچا حضرت عباسؓ اور خاندان سے کر کے آپ ﷺ نے اصلاحِ معاشرہ کا سنہری اصول قائم کیا کہ قائد پہلے اپنے گھر سے قانون نافذ کرتا ہے۔",
+          "دوم، آخری ایام میں کوئی ذاتی جائیداد نہ چھوڑنا، قرض و قصاص کے لیے خود کو پیش کرنا اور قبروں کی پرستش سے منع فرمانا خالص توحید اور شفاف احتساب کی معراج ہے۔ سوم، حضرت ابوبکرؓ کے خطاب نے امت کو شخصیات کے بجائے ابدی الٰہی اصولوں سے وابستہ رکھا۔"
+        ],
+        "ar": [
+          "يبرز العلماء ثلاثة مبادئ كبرى من ختام السيرة: أولاً، بدء الإصلاح بالنفس والأهل كما فعل ﷺ بإلغاء ربا عمه العباس أولاً؛ ثانياً، صيانة التوحيد الصافي بتحذيره من اتخاذ القبور مساجد وزهده الكامل عند الوفاة؛ ثالثاً، تأسيس استمرارية الأمة على منهج القرآن والسنة لا على تقديس الأشخاص."
+        ],
+        "hi": [
+          "विद्वान इन अंतिम घटनाओं से तीन महान सिद्धांत निकालते हैं: पहला, सुधार की शुरुआत स्वयं और अपने परिवार से करना (अपने चाचा के ब्याज को सबसे पहले समाप्त करना); दूसरा, पूर्ण पारदर्शिता और शुद्ध एकेश्वरवाद की रक्षा; और तीसरा, अबू बक्र (रज़ि.) के संदेश द्वारा समुदाय को व्यक्ति-पूजा के बजाय शाश्वत ईश्वरीय सिद्धांतों पर स्थिर करना।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Comprehensive chapter on Hajjat al-Wada' and the Prophet's ﷺ final days",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Tier-1 documentation includes Surah al-Ma'idah (5:3), Surah Ali 'Imran (3:144), Jabir ibn Abdillah's sweeping monograph-length narration of Hajjat al-Wada' in Sahih Muslim (1218a), and the extensive chapters in Sahih al-Bukhari (Kitab al-Maghazi 4401–4461; Kitab al-Hajj 1739; Kitab al-Manaqib 3623–3624), supplemented by the famous racial-equality text of the Farewell Sermon transmitted with a sound chain in Musnad Ahmad (23489). Classical syntheses are preserved in Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum."
+        ],
+        "ur": [
+          "درجہ اول کے مآخذ میں سورۃ المائدہ (۵: ۳)، سورۃ آلِ عمران (۳: ۱۴۴)، صحیح مسلم میں حضرت جابرؓ کی طویل حدیثِ حج (۱۲۱۸a)، صحیح بخاری (۴۴۰۱–۴۴۶۱، ۱۷۳۹، ۳۶۲۳–۳۶۲۴) اور مسند احمد (۲۳۴۸۹، نسلی مساوات کی صحیح سند) شامل ہیں۔ کلاسیکی شروحات سیرت ابن ہشام، البدایہ والنہایہ، زاد المعاد اور الرحیق المختوم میں محفوظ ہیں۔"
+        ],
+        "ar": [
+          "تُستمد أدلة الطبقة الأولى من سورة المائدة (٥: ٣) وآل عمران (٣: ١٤٤) وحديث جابر الطويل في صحيح مسلم (١٢١٨) وأبواب حجة الوداع والوفاة في صحيح البخاري (٤٤٠١-٤٤٦١)، ومسند أحمد (٢٣٤٨٩ بسند صحيح في المساواة الإنسانية)، وتُستكمل من سيرة ابن هشام والبداية والنهاية وزاد المعاد والرحيق المختوم."
+        ],
+        "hi": [
+          "प्राथमिक प्रमाण सूरह अल-माइदा (5:3), सूरह आल-इमरान (3:144), सहीह मुस्लिम (1218a), सहीह अल-बुखारी (4401–4461) और मुसनद अहमद (23489) में सुरक्षित हैं। सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम संपूर्ण विवरण प्रदान करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1218a (Complete Hajjat al-Wada' record)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1218a"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Volumes on Hajjat al-Wada' (10 AH) and the Passing of the Prophet ﷺ (11 AH)",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات",
+        "ar": "اختلافات المؤرخين والروايات التاريخية",
+        "hi": "ऐतिहासिक विवरणों के बीच विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "In strict academic transparency, classical historians record three well-known scholarly variations: (1) The exact calendar day of the Prophet's ﷺ passing: unanimous consensus affirms that he passed away on a Monday in Rabi' al-Awwal 11 AH (Sahih al-Bukhari 1387); the vast majority of biographers (Ibn Ishaq, Ibn Hisham, Ibn Kathir, Mubarakpuri) date it to 12 Rabi' al-Awwal, whereas minority reports cite 1st or 2nd Rabi' al-Awwal (as analyzed by al-Suhayli and Ibn Hajar using astronomical Monday alignment of 9 Dhul-Hijjah Friday); (2) His exact age at passing: the overwhelming Sahih consensus (Sahih al-Bukhari 3547, 4466) affirms 63 lunar years, while isolated rounded estimates mention 60 or 65; and (3) The multiple sermons of Hajjat al-Wada': scholars explain that the famous comprehensive 'Farewell Sermon' combines the Prophet's ﷺ major addresses delivered at Arafah (9 Dhul-Hijjah), Mina on the Day of Sacrifice (10 Dhul-Hijjah), and the middle of the Days of Tashriq (12 Dhul-Hijjah), alongside his later Ghadir Khumm reminder on the road back to Madinah (Sahih Muslim 2408a) regarding holding to the Book of Allah and honoring his Household (Ahl al-Bayt)."
+        ],
+        "ur": [
+          "علمی دیانت داری کے مطابق مؤرخین تین معروف نکات کی وضاحت کرتے ہیں: (۱) تاریخِ وصال: اس پر اجماع ہے کہ وصال پیر کے دن ربیع الاول ۱۱ ہجری میں ہوا (صحیح بخاری ۱۳۸۷)؛ جمہور مؤرخین (ابن اسحاق، ابن ہشام، ابن کثیر، مبارکپوری) ۱۲ ربیع الاول بیان کرتے ہیں جبکہ بعض اقوال میں یکم یا ۲ ربیع الاول آیا ہے؛ (۲) عمرِ مبارک: صحیح بخاری (۳۵۴۷، ۴۴۶۶) کا متفق علیہ قول تریسٹھ (۶۳) قمری سال ہے جبکہ چند تخمینی روایات میں ساٹھ یا پینسٹھ کا ذکر ہے؛ اور (۳) خطبۂ حجۃ الوداع کا جامع متن دراصل عرفات (۹ ذوالحجہ)، یوم النحر (۱۰ ذوالحجہ) اور ایامِ تشریق کے خطبات کا حسین مجموعہ ہے، جبکہ واپسی پر غدیرِ خم (صحیح مسلم ۲۴۰۸a) میں کتاب اللہ اور اہلِ بیت کے احترام کی وصیت فرمائی گئی۔"
+        ],
+        "ar": [
+          "يوثق المحققون ثلاث مسائل علمية بشفافية: (١) يوم الوفاة: أجمعت المصادر أنه يوم الاثنين من ربيع الأول سنة ١١ هـ (البخاري ١٣٨٧)، والجمهور على أنه ١٢ ربيع الأول وقيل الأول أو الثاني منه؛ (٢) عمره الشريف: الصحيح المشهور ثلاث وستون سنة (البخاري ٣٥٤٧، ٤٤٦٦)؛ (٣) أن النص الجامع لخطبة الوداع يضم خطبه ﷺ يوم عرفة ويوم النحر وأوسط أيام التشريق، مع وصيته لاحقاً في غدير خم (صحيح مسلم ٢٤٠٨) بكتاب الله وأهل بيته."
+        ],
+        "hi": [
+          "विद्वान तीन ऐतिहासिक बिंदुओं को पारदर्शिता से दर्ज करते हैं: (1) निधन की तिथि पर सर्वसम्मति है कि दिन सोमवार और माह रबी अल-अव्वल 11 हिजरी था (सहीह अल-बुखारी 1387); अधिकांश इतिहासकार 12 रबी अल-अव्वल मानते हैं जबकि कुछ 1 या 2 रबी अल-अव्वल का उल्लेख करते हैं; (2) आयु पर सहीह अल-बुखारी (3547, 4466) के अनुसार सर्वमान्य मत 63 चंद्र वर्ष है; और (3) प्रसिद्ध विदाई उपदेश अरफ़ात (9 ज़ुल-हिज्जा), मिना (10 ज़ुल-हिज्जा) और तशरीक़ के दिनों में दिए गए उपदेशों का संकलित सार है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 1387 (Monday passing), 3547 & 4466 (Age 63 lunar years)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4466"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 2408a (Reminder at Ghadir Khumm regarding the Book of Allah and Ahl al-Bayt)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2408a"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Consequences and Eternal Legacy for Humanity",
+        "ur": "نتائج اور پوری انسانیت کے لیے ابدی ورثہ",
+        "ar": "النتائج والإرث الخالد للبشرية جمعاء",
+        "hi": "परिणाम और संपूर्ण मानवता के लिए शाश्वत विरासत"
+      },
+      "paragraphs": {
+        "en": [
+          "The Farewell Pilgrimage and Passing of Prophet Muhammad ﷺ left humanity an unbroken spiritual and ethical inheritance: a completely preserved revelation (the Quran), a verified practical Sunnah, a universal charter of human dignity predating modern human-rights declarations by more than thirteen centuries, and a resilient community that honored his trust by remaining united under the Rightly Guided Caliphs and spreading scholarship, mercy, and monotheism across the continents."
+        ],
+        "ur": [
+          "حجۃ الوداع اور وصالِ نبوی ﷺ نے پوری انسانیت کو ایک لازوال روحانی اور اخلاقی ورثہ بخشا: مکمل محفوظ قرآن، مستند سنتِ نبوی، جدید انسانی حقوق کے منشوروں سے تیرہ صدیاں قبل انسانی تکریم کا آفاقی اعلان، اور ایک ایسی بیدار امت جو خلفائے راشدین کی قیادت میں متحد رہی اور دنیا بھر میں علم، عدل اور رحمت کی شمع روشن کی۔"
+        ],
+        "ar": [
+          "خلّفت حجة الوداع ووفاة النبي ﷺ للبشرية إرثاً خالداً لا ينقطع: قرآناً محفوظاً، وسنةً موثقة، وميثاقاً عالمياً لحقوق الإنسان يسبق المواثيق الحديثة بأكثر من ثلاثة عشر قرناً، وأمة متماسكة حملت رسالة التوحيد والرحمة والعلم إلى أرجاء المعمورة."
+        ],
+        "hi": [
+          "विदाई हज और नबी ﷺ के अंतिम संदेश ने मानवता को एक अमर विरासत दी—पूर्णतः सुरक्षित क़ुरआन, प्रामाणिक सुन्नत, आधुनिक मानव अधिकार घोषणाओं से तेरह सदियाँ पूर्व मानवीय गरिमा व समानता का घोषणापत्र, और एक एकजुट समुदाय जिसने ज्ञान, करुणा और एकेश्वरवाद का प्रकाश पूरे विश्व में फैलाया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Concluding chapters on Hajjat al-Wada' and the Passing of the Messenger ﷺ",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Farewell Pilgrimage and Final Days",
+        "ur": "حجۃ الوداع اور آخری ایام سے حاصل ہونے والے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من حجة الوداع والأيام الأخيرة",
+        "hi": "विदाई हज और अंतिम दिनों से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Human Dignity, Life, Property, and Honor Are Sacred: Harming another human being's life, wealth, or reputation violates the very core of the Prophet's ﷺ final testament.",
+          "2. Racism and Exploitation Have Zero Place in Islam: Rejecting tribal arrogance and usury—beginning with one's own family—is a binding duty.",
+          "3. Honor Women and Protect the Vulnerable: Caring tenderly for wives, daughters, and employees was among the Prophet's ﷺ very last words.",
+          "4. Guard Daily Prayer and Live Simply: Remembering that the greatest human being in history passed away with his armor pawned for barley keeps our hearts detached from greed and anchored in Allah."
+        ],
+        "ur": [
+          "۱۔ انسانی جان، مال اور عزت کی حرمت: کسی انسان کو ناحق نقصان پہنچانا خطبۂ حجۃ الوداع کی روح کے خلاف ہے۔",
+          "۲۔ نسلی تعصب اور سودی استحصال کا مکمل خاتمہ، جس کا آغاز اپنے گھر سے کیا جائے۔",
+          "۳۔ خواتین اور کمزوروں کا احترام و تحفظ نبی اکرم ﷺ کی آخری وصیتوں میں شامل تھا۔",
+          "۴۔ نماز کی پابندی اور سادگی: دنیا کے عظیم ترین انسان کی سادہ رخصت ہمیں لالچ سے آزاد کر کے آخرت سے جوڑتی ہے۔"
+        ],
+        "ar": [
+          "١. قدسية الدماء والأموال والأعراض لكل إنسان.",
+          "٢. نبذ العنصرية والربا والبدء بالإصلاح من الذات والأقربين.",
+          "٣. الإحسان إلى النساء والضعفاء والعمال من آخر الوصايا النبوية.",
+          "٤. المحافظة على الصلاة والزهد الصادق في متاع الدنيا."
+        ],
+        "hi": [
+          "1. प्रत्येक मनुष्य का जीवन, संपत्ति और सम्मान पवित्र है।",
+          "2. नस्लभेद और सूदखोरी का इस्लाम में कोई स्थान नहीं है; सुधार की शुरुआत स्वयं से करें।",
+          "3. स्त्रियों और अधीनस्थों के साथ करुणा व सम्मान नबी ﷺ के अंतिम उपदेशों में था।",
+          "4. नमाज़ की पाबंदी और सादगीपूर्ण जीवन ही सच्ची सफलता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1218a (Core ethical pillars of the Farewell Sermon)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1218a"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "Re-reading the Farewell Sermon every year should function as a personal moral audit for every Muslim household. Ask honestly: Do we safeguard others' reputations online and offline ('your honor is sacred')? Are our finances completely free of usury (Riba) and exploitation? Do we honor our mothers, wives, sisters, and daughters with genuine tenderness and full rights? Have we eradicated every whisper of ethnic, linguistic, or caste prejudice from our hearts and marriage choices? And are we guarding our five daily prayers with the love that brought that final radiant smile to the Prophet's ﷺ face on Monday morning?"
+        ],
+        "ur": [
+          "خطبۂ حجۃ الوداع ہر مسلمان گھرانے کا سالانہ اخلاقی احتساب ہونا چاہیے۔ دیانت داری سے خود سے پوچھیں: کیا ہم آن لائن اور آف لائن لوگوں کی عزت و آبرو کی حفاظت کرتے ہیں؟ کیا ہمارے مالی معاملات سود اور استحصال سے پاک ہیں؟ کیا ہم خواتین کو محبت اور مکمل حقوق دیتے ہیں؟ کیا ہم نے اپنے دلوں اور شادی بیاہ کے فیصلوں سے لسانی، نسلی اور ذات پات کا تعصب نکال دیا ہے؟ اور کیا ہم پنج وقتہ نماز کی اس محبت سے حفاظت کرتے ہیں جس نے آخری پیر کی صبح نبی اکرم ﷺ کے چہرے پر مسکراہٹ بکھیر دی تھی؟"
+        ],
+        "ar": [
+          "ينبغي أن تكون خطبة الوداع ميزاناً للمحاسبة الدائمة في كل بيت مسلم: صيانة أعراض الناس في الواقع ووسائل التواصل، وتطهير المعاملات من الربا، وإكرام النساء وإعطاؤهن حقوقهن، ومحاربة كل صور العنصرية والطبقية، والمحافظة على الصلاة التي أسعدت قلب النبي ﷺ في آخر فجر من حياته."
+        ],
+        "hi": [
+          "विदाई उपदेश हर मुस्लिम परिवार के लिए आत्म-मूल्यांकन का पैमाना होना चाहिए: क्या हम वास्तविक और डिजिटल जीवन में दूसरों के सम्मान की रक्षा करते हैं? क्या हमारा धन सूद और शोषण से मुक्त है? क्या हम स्त्रियों को पूरा सम्मान और अधिकार देते हैं? क्या हमने जाति, भाषा और नस्ल के हर भेदभाव को अपने हृदय से निकाल दिया है? और क्या हम पाँचों नमाज़ों की निष्ठापूर्वक रक्षा करते हैं?"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadith 4448 (The Prophet's ﷺ final joyful smile looking at the praying congregation)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4448"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Consult the verified Quranic texts, Sahih Muslim's complete Hajjat al-Wada' record, Sahih al-Bukhari's chapters on the Prophet's ﷺ passing, and the classical Seerah masterworks below."
+        ],
+        "ur": [
+          "حجۃ الوداع اور وصالِ نبوی ﷺ کے مکمل مطالعے کے لیے ذیل میں درج مستند قرآنی، حدیثی اور کلاسیکی سیرت کے حوالہ جات ملاحظہ فرمائیں۔"
+        ],
+        "ar": [
+          "للمزيد من التوسع حول حجة الوداع وخطبة عرفة والأيام الأخيرة ووفاة النبي ﷺ يُنصح بمراجعة المصادر الموثقة أدناه."
+        ],
+        "hi": [
+          "विदाई हज और नबी ﷺ के अंतिम दिनों के गहन अध्ययन के लिए नीचे दिए गए प्रामाणिक स्रोतों का अवलोकन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Ma'idah (5:3) & Surah Ali 'Imran (3:144)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Perfection of the religion at Arafah & steadfastness upon monotheism",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/5/3"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1218a (Jabir's complete account of Hajjat al-Wada') & Hadith 2408a",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1218a"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi (Hadiths 4401–4466: Hajjat al-Wada', Final Illness & Passing)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4454"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library viewer record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Catalog entry on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "Sahih Muslim — Hadith 1218a",
+      "author": "Imam Muslim",
+      "referenceDetail": "Complete eyewitness narrative of Hajjat al-Wada'",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim:1218a"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Hadiths 4401–4466",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Farewell Pilgrimage, Final Illness & Passing",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:4454"
+    },
+    {
+      "bookTitle": "The Noble Quran — Surah al-Ma'idah (5:3)",
+      "author": "Divine Revelation",
+      "referenceDetail": "Completion of the religion at Arafah",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/5/3"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Comprehensive chapter on Hajjat al-Wada'",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Verified narrative of the Farewell Era",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}

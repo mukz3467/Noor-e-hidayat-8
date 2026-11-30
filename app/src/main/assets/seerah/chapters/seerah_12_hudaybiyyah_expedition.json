@@ -1,0 +1,718 @@
+{
+  "articleId": "seerah_12_hudaybiyyah_expedition",
+  "estimatedPages": 16,
+  "readingTimeMinutes": 27,
+  "methodologyNote": {
+    "en": "This chapter on the Expedition of al-Hudaybiyyah and the Pledge of Ridwan (Dhul-Qa'dah 6 AH / March 628 CE) is grounded primarily in Surah al-Fath (48:1–29) and the comprehensive eyewitness narration of al-Miswar ibn Makhramah and Marwan ibn al-Hakam in Sahih al-Bukhari (Kitab ash-Shurut 2731–2732; Kitab al-Maghazi 4150–4189) as well as Sahih Muslim. Classical narratives and juristic commentary are cross-checked with Sirat Ibn Hisham, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum.",
+    "ur": "صلح حدیبیہ اور بیعتِ رضوان (ذوالقعدہ ۶ ہجری / مارچ ۶۲۸ء) کے اس تحقیقی باب کی بنیاد بنیادی طور پر سورۃ الفتح (۴۸: ۱–۲۹) اور صحیح بخاری (کتاب الشروط ۲۷۳۱–۲۷۳۲؛ کتاب المغازی ۴۱۵۰–۴۱۸۹) و صحیح مسلم کی طویل چشم دید روایات پر ہے۔ تاریخی تسلسل اور فقہی بصیرت کے لیے سیرت ابن ہشام، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم) اور الرحیق المختوم (صفی الرحمن مبارکپوری) سے تقابلی استفادہ کیا گیا ہے۔",
+    "ar": "يستند هذا الفصل العلمي حول عمرة الحديبية وبيعة الرضوان (ذو القعدة سنة ٦ هـ / مارس ٦٢٨م) أساساً إلى سورة الفتح (٤٨: ١-٢٩) والحديث الطويل الموثق للمسور بن مخرمة ومروان بن الحكم في صحيح البخاري (كتاب الشروط ٢٧٣١-٢٧٣٢؛ كتاب المغازي) وصحيح مسلم، مع التوثيق التاريخي والفقهي من سيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، والرحيق المختوم للمباركفوري.",
+    "hi": "हुदैबिया की यात्रा और बैअत-ए-रिज़वान (ज़ुल-क़ादा 6 हिजरी / मार्च 628 ई.) पर यह शोध-आधारित अध्याय मुख्य रूप से सूरह अल-फ़तह (48:1–29) तथा सहीह अल-बुखारी (किताब अश-शुरूत 2731–2732; किताब अल-मग़ाज़ी) और सहीह मुस्लिम की विस्तृत प्रामाणिक हदीसों पर आधारित है। ऐतिहासिक विश्लेषण के लिए सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद और अर-रहीक़ अल-मख़तूम से तुलनात्मक संदर्भ लिए गए हैं।"
+  },
+  "sections": [
+    {
+      "id": "historical_background",
+      "number": 1,
+      "heading": {
+        "en": "Historical Background: Six Years of Exile and a Prophetic Vision",
+        "ur": "تاریخی پس منظر: چھ سال کی جلاوطنی اور خوابِ نبوی",
+        "ar": "الخلفية التاريخية: ست سنوات من الهجرة ورؤيا نبوية صادقة",
+        "hi": "ऐतिहासिक पृष्ठभूमि: छह वर्षों का निर्वासन और नबवी स्वप्न"
+      },
+      "paragraphs": {
+        "en": [
+          "One year after the failure of the confederate armies at the Battle of the Trench (5 AH), the geopolitical balance of the Hijaz had fundamentally shifted. Quraysh could no longer threaten Madinah militarily, yet Makkah and the Sacred Mosque (al-Masjid al-Haram) remained barred to the Muslims. For six agonizing years, the Muhajirun had been cut off from their ancestral sanctuary, the Ka'bah toward which every Muslim prayed five times daily, while the Ansar longed to perform their first pilgrimage to the House of Allah.",
+          "In this charged yet hopeful atmosphere of Dhul-Qa'dah 6 AH—one of the four Sacred Months (al-Ashhur al-Hurum) during which warfare was traditionally prohibited across Arabia—the Prophet Muhammad ﷺ saw a true vision in his sleep: he and his Companions were entering the Sacred Mosque in safety, their heads shaved and hair trimmed, without fear (later affirmed directly in Surah al-Fath 48:27). Because the dreams of Prophets constitute a form of divine revelation (Wahy), the Prophet ﷺ announced his intention to march peacefully to Makkah to perform the lesser pilgrimage (Umrah).",
+          "Crucially, the Prophet's ﷺ vision did not specify that the entry would occur in that exact year. Yet setting out unarmed in the Sacred Month placed Quraysh in an unprecedented moral dilemma: as self-proclaimed custodians of the Ka'bah, blocking peaceful pilgrims dressed in Ihram and leading marked sacrificial camels violated the deepest sacred customs of Arabia itself."
+        ],
+        "ur": [
+          "غزوہ خندق (۵ ہجری) میں اتحادی لشکروں کی ناکامی کے ایک سال بعد حجاز کا سیاسی و عسکری توازن بنیادی طور پر بدل چکا تھا۔ قریش اب مدینہ پر حملہ کرنے کی صلاحیت کھو چکے تھے، لیکن مکہ اور مسجد الحرام کے دروازے مسلمانوں کے لیے بدستور بند تھے۔ چھ طویل برسوں سے مہاجرین اپنے وطن اور بیت اللہ کی زیارت سے محروم تھے جس کی طرف وہ روزانہ پانچ وقت رخ کر کے نماز پڑھتے تھے، اور انصار بھی پہلی بار عمرہ ادا کرنے کے مشتاق تھے۔",
+          "ذوالقعدہ ۶ ہجری میں—جو عرب کے چار حرمت والے مہینوں میں سے ایک تھا جن میں جنگ و جدال حرام سمجھا جاتا تھا—نبی اکرم ﷺ نے ایک سچا خواب دیکھا کہ آپ ﷺ اور صحابہ کرامؓ کامل امن و امان کے ساتھ، سر منڈوائے اور بال کترائے ہوئے بے خوف مسجد الحرام میں داخل ہو رہے ہیں (جس کی تصدیق بعد میں سورۃ الفتح ۴۸: ۲۷ میں ہوئی)۔ چونکہ انبیاؑ کے خواب وحی الٰہی کی ایک صورت ہوتے ہیں، اس لیے آپ ﷺ نے مکہ جا کر پرامن عمرہ ادا کرنے کا اعلان فرمایا۔",
+          "اہم نکتہ یہ تھا کہ اس خواب میں اسی سال داخلے کی قید نہیں تھی۔ تاہم حرمت والے مہینے میں احرام باندھے اور قربانی کے جانور ساتھ لیے پرامن روانگی نے قریش کو ایک سنگین اخلاقی امتحان میں ڈال دیا: بیت اللہ کے متولی ہونے کے دعوے کے باوجود پرامن زائرین کو روکنا پورے عرب کی قدیم ترین مقدس روایت کے خلاف تھا۔"
+        ],
+        "ar": [
+          "بعد عام واحد من إخفاق الأحزاب في غزوة الخندق (٥ هـ)، تغير ميزان القوى في الحجاز تغيراً جذرياً؛ فلم تعد قريش قادرة على تهديد المدينة، غير أن مكة والمسجد الحرام بقيا مغلقين أمام المسلمين. وطوال ست سنوات حُرم المهاجرون من زيارة الكعبة المشرفة التي يولون وجوههم شطرها خمس مرات كل يوم، بينما تاقت قلوب الأنصار لأول عمرة إلى بيت الله الحرام.",
+          "وفي شهر ذي القعدة من السنة السادسة للهجرة—وهو أحد الأشهر الحرم التي تحظر فيها العرب القتال—رأى النبي ﷺ رؤيا صادقة أنه وأصحابه يدخلون المسجد الحرام آمنين محلقين رؤوسهم ومقصرين لا يخافون (كما أثبتت ذلك سورة الفتح ٤٨: ٢٧). ولأن رؤيا الأنبياء وحي، أعلن النبي ﷺ عزمه على الخروج إلى مكة لأداء العمرة بسلام.",
+          "ولم تتضمن الرؤيا تحديد الدخول في تلك السنة بعينها، لكن الخروج في الشهر الحرام بثياب الإحرام وسوق الهدي وضع قريشاً أمام مأزق أخلاقي وديني عميق في نظر العرب؛ فكيف يصدّ سدنة البيت زواراً مسالمين جاؤوا لتعظيم الحرم؟"
+        ],
+        "hi": [
+          "खंदक़ के युद्ध (5 हिजरी) में गठबंधन की विफलता के एक वर्ष बाद हिजाज़ का राजनीतिक संतुलन बदल चुका था। क़ुरैश अब मदीना पर हमला करने की स्थिति में नहीं थे, फिर भी मक्का और मस्जिद अल-हराम के द्वार मुसलमानों के लिए बंद थे। छह वर्षों से मुहाजिर अपने पवित्र शहर और काबा की ज़ियारत से वंचित थे जिसकी ओर वे दिन में पाँच बार नमाज़ पढ़ते थे, और अंसार भी पहली बार उमराह करने के लिए उत्सुक थे।",
+          "ज़ुल-क़ादा 6 हिजरी में—जो अरब के चार पवित्र महीनों (अशहुर अल-हुरुम) में से एक था जिसमें युद्ध वर्जित था—पैग़ंबर मुहम्मद ﷺ ने एक सच्चा स्वप्न देखा कि वे और उनके साथी पूर्ण शांति और सुरक्षा के साथ, सिर मुँडवाए और बाल कटवाए हुए मस्जिद अल-हराम में प्रवेश कर रहे हैं (जिसकी पुष्टि सूरह अल-फ़तह 48:27 में हुई)। पैग़ंबरों के स्वप्न ईश्वरीय संदेश होते हैं, अतः नबी ﷺ ने शांतिपूर्ण उमराह के लिए मक्का जाने की घोषणा की।",
+          "महत्वपूर्ण बात यह थी कि स्वप्न में उसी वर्ष प्रवेश की कोई शर्त नहीं थी। फिर भी पवित्र महीने में एहराम पहनकर और क़ुर्बानी के ऊँट लेकर शांतिपूर्ण प्रस्थान ने क़ुरैश को गंभीर नैतिक दुविधा में डाल दिया, क्योंकि काबा के रक्षक होकर निहत्थे तीर्थयात्रियों को रोकना अरब की सबसे पवित्र परंपरा के विरुद्ध था।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fath (48:27): Confirmation of the Prophet's true vision of entering al-Masjid al-Haram in safety",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/27"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Chapter on Sulh al-Hudaybiyyah: Prophetic vision and strategic context of Dhul-Qa'dah 6 AH",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "events_before",
+      "number": 2,
+      "heading": {
+        "en": "Preparations and Peaceful March in Ihram",
+        "ur": "تیاری اور احرام کی حالت میں پرامن سفر",
+        "ar": "الاستعداد والمسير السلمي بثياب الإحرام",
+        "hi": "तैयारी और एहराम की अवस्था में शांतिपूर्ण यात्रा"
+      },
+      "paragraphs": {
+        "en": [
+          "The Prophet ﷺ invited both the people of Madinah and neighboring desert tribes to join this peaceful Umrah. While some nomadic Arabs hesitated—fearing that Quraysh would annihilate an unarmed pilgrim caravan, a hesitation later rebuked in Surah al-Fath (48:11–12)—roughly 1,400 to 1,500 devoted Companions eagerly answered the call. To demonstrate beyond any doubt that they came strictly for worship and not warfare, the Prophet ﷺ instructed them to carry no armor or battlefield weaponry, bearing only a traveler's sheathed sword as customary for desert self-defense.",
+          "Upon reaching Dhul-Hulayfah (Abyar Ali), the Prophet ﷺ and his Companions garbed themselves in white Ihram garments, garlanded and marked seventy sacrificial camels (hady), and raised their voices in the resonant Talbiyah ('Labbayk Allahumma Labbayk'). Accompanied by his wife Umm Salamah (RA), the Prophet ﷺ sent a scout from Banu Khuza'ah ahead to monitor Quraysh's reaction.",
+          "At Usfan, the scout returned with urgent news: Quraysh had mobilized in fury, swearing that Muhammad ﷺ would never enter Makkah by force, and had dispatched a two-hundred-man cavalry vanguard led by Khalid ibn al-Walid (who had not yet embraced Islam) to Kura' al-Ghamim to intercept the pilgrims. Rather than clashing with Khalid's cavalry during a sacred pilgrimage, the Prophet ﷺ asked for a guide who knew an alternate rugged mountain pass. A guide from Aslam led the Muslims through the harsh, rocky defile of Thaniyyat al-Murar—bruising feet and camels alike—bypassing Khalid completely and descending cleanly onto the plain of al-Hudaybiyyah on the western edge of the Makkan sanctuary."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے اہلِ مدینہ اور گرد و نواح کے دیہاتی قبائل کو اس پرامن عمرے میں شریک ہونے کی دعوت دی۔ بعض اعرابی قبائل نے اس اندیشے سے پیچھے رہنا پسند کیا کہ قریش نہتے زائرین کو تباہ کر دیں گے—جس کی گرفت بعد میں سورۃ الفتح (۴۸: ۱۱–۱۲) میں ہوئی—تاہم تقریباً چودہ سو سے پندرہ سو جاں نثار صحابہؓ فوراً ساتھ چلنے کو تیار ہو گئے۔ پرامن نیت کو پوری طرح واضح کرنے کے لیے آپ ﷺ نے جنگی ہتھیار اور زرہیں ساتھ نہ لینے کا حکم دیا، صرف مسافر کی معمول کی نیام میں بند تلوار رکھنے کی اجازت تھی۔",
+          "ذوالحلیفہ (ابیارِ علی) پہنچ کر نبی اکرم ﷺ اور صحابہ کرامؓ نے احرام باندھا، قربانی کے ستر اونٹوں کو قلادے پہنائے اور نشان لگائے، اور بلند آواز سے تلبیہ (لبیک اللہم لبیک) پکارا۔ اس سفر میں ام المومنین حضرت ام سلمہؓ بھی آپ ﷺ کے ہمراہ تھیں۔ آپ ﷺ نے قریش کے ارادے معلوم کرنے کے لیے قبیلہ خزاعہ کا ایک مخبر آگے روانہ کیا۔",
+          "عسفان کے مقام پر مخبر نے اطلاع دی کہ قریش غصے میں جنگی تیاری کر کے نکل پڑے ہیں اور خالد بن ولید (جو ابھی اسلام نہیں لائے تھے) کی قیادت میں دو سو گھڑسواروں کا دستہ کراع الغمیم میں راستہ روکنے کے لیے تعینات کر دیا ہے۔ عمرے کے پرامن سفر میں خونریزی سے بچنے کے لیے آپ ﷺ نے کسی دشوار گزار متبادل راستے کے واقف رہنما کو طلب فرمایا۔ قبیلہ اسلم کے ایک شخص نے پتھریلی گھاٹی ثنیۃ المرار سے گزار کر خالد کے لشکر کو بائی پاس کیا اور قافلے کو مکہ کی مغربی سرحد پر میدانِ حدیبیہ میں اتار دیا۔"
+        ],
+        "ar": [
+          "دعا النبي ﷺ أهل المدينة ومن حولهم من الأعراب للخروج معه لأداء العمرة. وتخلف بعض الأعراب ظناً منهم أن قريشاً ستستأصل المسافرين العُزّل—وقد عاتبهم القرآن على ذلك في سورة الفتح (٤٨: ١١-١٢)—بينما لبّى النداء قرابة ألف وأربعمائة إلى ألف وخمسمائة من الصحابة الصادقين. وإظهاراً للنية السلمية الخالصة لم يحملوا سلاح الحرب وإنما سلاح الراكب: السيوف في القُرُب.",
+          "وعند ذي الحليفة أحرم النبي ﷺ وأصحابه، وقلّد سبعين بدنة من الهدي وأشعرها، وارتفعت أصواتهم بالتلبية. وكانت أم المؤمنين أم سلمة رضي الله عنها ترافقه في هذه الرحلة، وأرسل النبي ﷺ عيناً من خزاعة ليستطلع أخبار قريش.",
+          "وعند عسفان عاد العين بخبر استنفار قريش وخروجها لصدهم، وبعثها طليعة من مائتي فارس بقيادة خالد بن الوليد (قبل إسلامه) إلى كراع الغميم. وتجنباً للاصطدام المسلح، طلب النبي ﷺ دليلاً يسلك بهم طريقاً غير طريقهم، فسلك بهم رجل من أسلم وعراً شاقاً عبر ثنية المرار حتى تجاوزوا خالد بن الوليد ونزلوا بسلام عند الحديبية على مشارف الحرم."
+        ],
+        "hi": [
+          "नबी ﷺ ने मदीना वासियों और आसपास के देहाती क़बीलों को इस शांतिपूर्ण उमराह में शामिल होने का न्योता दिया। कुछ देहाती क़बीले इस डर से पीछे रह गए कि क़ुरैश निहत्थे यात्रियों को मार डालेंगे—जिसकी निंदा सूरह अल-फ़तह (48:11–12) में हुई—किंतु लगभग 1,400 से 1,500 समर्पित सहाबा उत्साहपूर्वक साथ चल पड़े। शांतिपूर्ण उद्देश्य स्पष्ट करने के लिए उन्होंने युद्ध का कोई कवच या शस्त्र नहीं लिया, केवल म्यान में रखी यात्री की सामान्य तलवार रखी।",
+          "ज़ुल-हुलैफ़ा पहुँचकर नबी ﷺ और सहाबा ने एहराम बाँधा, क़ुर्बानी के सत्तर ऊँटों पर चिह्न लगाए और तलबिया पुकारा। इस यात्रा में उनकी पत्नी हज़रत उम्मे सलमा (रज़ि.) भी साथ थीं। नबी ﷺ ने क़ुरैश की गतिविधियों का पता लगाने के लिए ख़ुज़ाआ क़बीले का एक गुप्तचर आगे भेजा।",
+          "उसफ़ान में ख़बर मिली कि क़ुरैश क्रोध में सेना लेकर निकल पड़े हैं और ख़ालिद इब्न अल-वलीद (जो तब तक मुसलमान नहीं हुए थे) के नेतृत्व में 200 घुड़सवार रास्ता रोकने के लिए तैनात हैं। रक्तपात से बचने के लिए नबी ﷺ ने वैकल्पिक पहाड़ी मार्ग का जानकार मार्गदर्शक माँगा। असलम क़बीले के एक व्यक्ति ने पथरीले दर्रे से ले जाकर ख़ालिद की टुकड़ी को बचाते हुए क़ाफ़िले को मक्का की पश्चिमी सीमा हुदैबिया के मैदान में उतार दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab ash-Shurut (Hadith 2731): Detailed account of the march from Dhul-Hulayfah, Usfan, and Thaniyyat al-Murar",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        }
+      ]
+    },
+    {
+      "id": "chronological_account",
+      "number": 3,
+      "heading": {
+        "en": "Chronological Account: Al-Qaswa, Negotiations, Bay'at ar-Ridwan, and the Treaty",
+        "ur": "واقعات کا زمانی تسلسل: قصواء کا بیٹھ جانا، سفارت کاری، بیعتِ رضوان اور معاہدہ",
+        "ar": "السرد الزمني: بروك القصواء والمفاوضات وبيعة الرضوان والصلح",
+        "hi": "कालानुक्रमिक विवरण: क़सवा का बैठना, वार्ताएँ, बैअत-ए-रिज़वान और संधि"
+      },
+      "paragraphs": {
+        "en": [
+          "As the caravan descended the pass leading into al-Hudaybiyyah, the Prophet's ﷺ camel, al-Qaswa, suddenly knelt and refused to rise. Companions murmured that she had grown stubborn, but the Prophet ﷺ gently corrected them: 'Al-Qaswa has not grown stubborn, for that is not her nature; rather, she has been held back by the One Who held back the Elephant! By the One in Whose hand is my soul, if they ask me today for any plan by which the sacred ordinances of Allah are honored, I will surely grant it to them.' (Sahih al-Bukhari 2731). He then spurred her gently to a water-scarce well at the far edge of Hudaybiyyah, where he drew an arrow from his quiver and had it planted in the dry well—causing abundant water to gush forth for all 1,400 pilgrims and their mounts.",
+          "A remarkable sequence of shuttle diplomacy now unfolded. First came Budayl ibn Warqa' of Khuza'ah, whom the Prophet ﷺ assured that the Muslims had come solely for Umrah and desired peace. Next Quraysh dispatched Urwah ibn Mas'ud ath-Thaqafi, a seasoned chief of Ta'if, who tried to test the Companions' loyalty only to be fiercely rebuked by Abu Bakr (RA) and awestruck by the extraordinary devotion with which the Companions honored the Prophet ﷺ; returning to Makkah, Urwah famously reported: 'I have visited kings—Chosroes, Caesar, and the Negus—yet never have I seen a king revered by his people as Muhammad's companions revere him!' Next came Hulays ibn Alqamah, chief of the Ahabish, who saw the emaciated sacrificial camels waiting in Ihram and returned enraged at Quraysh for obstructing sincere pilgrims, followed by Mikraz ibn Hafs.",
+          "Seeking direct resolution with Quraysh's elders, the Prophet ﷺ sent Uthman ibn Affan (RA)—chosen for his esteemed Umayyad clan protection in Makkah—as his personal envoy. Quraysh detained Uthman for three tense days, and a rumor swept the Muslim camp that Uthman had been assassinated. Immediately, the Prophet ﷺ sat beneath an acacia tree (Samurah) and summoned the Companions to swear a solemn pledge of steadfastness and never to flee—known forever as Bay'at ar-Ridwan (the Pledge of Divine Pleasure). The Prophet ﷺ clasped his own left hand in his right on behalf of the absent Uthman (RA), saying, 'This is for Uthman.'",
+          "Soon Uthman (RA) returned unharmed, and news of the Muslims' iron resolve under the tree shook Quraysh into sending their senior plenipotentiary, Suhayl ibn Amr, to finalize a formal peace treaty. Seeing Suhayl approach, the Prophet ﷺ remarked optimistically from his name (meaning 'easy'): 'Your affair has now been made easy for you.' During the tense drafting—written down by Ali ibn Abi Talib (RA)—Suhayl objected to 'Bismillahir-Rahmanir-Rahim' (insisting on 'Bismika Allahumma') and objected to 'Muhammad, Messenger of Allah' (insisting on 'Muhammad ibn Abdillah'). While Ali (RA) could not bring himself to erase the sacred title, the Prophet ﷺ asked Ali to point to the words and erased them with his own blessed hand to preserve the greater peace.",
+          "The treaty's main clauses were: (1) a ten-year truce between both parties; (2) the Muslims would return to Madinah this year without entering Makkah, and return next year for a three-day peaceful Umrah; (3) any tribe in Arabia was free to enter an alliance with either Muhammad ﷺ or Quraysh (Khuza'ah immediately allied with the Prophet ﷺ, and Banu Bakr with Quraysh); and (4) any Makkan coming to Madinah without his guardian's permission had to be returned to Makkah, whereas a Muslim defecting to Quraysh would not be returned. In the most heartbreaking test of that clause, Suhayl's own son, Abu Jandal (RA), stumbled into camp in chains begging for rescue just as the ink was drying; honoring the signed accord, the Prophet ﷺ returned him with tender words of assurance that Allah would soon make a way out for the oppressed.",
+          "Deeply distressed by the seemingly lopsided terms, Umar ibn al-Khattab (RA) earnestly questioned the Prophet ﷺ and Abu Bakr (RA), both of whom calmly reminded him that the Prophet ﷺ was the Messenger of Allah and never disobeyed Him. When the Prophet ﷺ ordered the Companions to slaughter their sacrificial animals and shave their heads to exit Ihram, grief left them momentarily frozen in silence. Entering his tent, the Prophet ﷺ consulted his wise wife Umm Salamah (RA), who advised him: 'Go out, speak to no one, slaughter your own camel, and call your barber to shave your head.' The moment the Companions saw the Prophet ﷺ do so, they leaped up and followed with such haste they nearly cut one another in remorse. On the return journey toward Madinah, Allah revealed Surah al-Fath (48:1): 'Indeed, We have granted you a manifest victory (Fathan Mubina)'—filling the Companions' hearts with joy and validating the Prophet's ﷺ farsighted statesmanship."
+        ],
+        "ur": [
+          "جب قافلہ حدیبیہ کی گھاٹی سے اترا تو نبی اکرم ﷺ کی اونٹنی قصواء اچانک بیٹھ گئی اور اٹھنے سے انکار کر دیا۔ صحابہؓ نے کہا کہ قصواء اڑ گئی ہے، مگر آپ ﷺ نے نرمی سے فرمایا: 'قصواء نہیں اڑی اور نہ یہ اس کی عادت ہے، بلکہ اسے اس ذات نے روک دیا ہے جس نے ابرہہ کے ہاتھی کو روکا تھا! اس ذات کی قسم جس کے قبضے میں میری جان ہے، آج قریش مجھ سے کوئی بھی ایسی شرط مانگیں گے جس میں اللہ کی حرمتوں کی تعظیم ہو تو میں ضرور قبول کر لوں گا۔' (صحیح بخاری ۲۷۳۱)۔ پھر آپ ﷺ نے اسے ہانکا تو وہ حدیبیہ کے آخری سرے پر ایک کم پانی والے کنویں کے پاس جا بیٹھی، جہاں آپ ﷺ نے اپنے ترکش سے ایک تیر نکال کر گاڑنے کا حکم دیا تو کنویں سے اتنا پانی ابل پڑا کہ تمام چودہ سو صحابہؓ اور جانور سیراب ہو گئے۔",
+          "اس کے بعد سفارت کاری کا ایک شاندار سلسلہ شروع ہوا۔ پہلے قبیلہ خزاعہ کے سردار بدیل بن ورقاء آئے جنہیں آپ ﷺ نے یقین دلایا کہ ہم لڑنے نہیں بلکہ صرف عمرے اور صلح کے لیے آئے ہیں۔ پھر قریش نے طائف کے مدبر سردار عروہ بن مسعود ثقفی کو بھیجا۔ عروہ نے صحابہؓ کی نبی اکرم ﷺ سے بے پناہ عقیدت و محبت دیکھ کر مکہ واپس جا کر مشہور گواہی دی: 'میں قیصر، کسریٰ اور نجاشی کے درباروں میں گیا ہوں، مگر واللہ میں نے کسی بادشاہ کے درباریوں کو اس کی اتنی تعظیم کرتے نہیں دیکھا جتنی محمد ﷺ کے اصحاب ان کی تعظیم کرتے ہیں!' پھر احابیش کے سردار حلیس بن علقمہ آئے اور قربانی کے جانور دیکھ کر قریش پر سخت ناراض ہو کر لوٹے، اور ان کے بعد مکرز بن حفص آئے۔",
+          "براہِ راست بات چیت کے لیے نبی اکرم ﷺ نے حضرت عثمان بن عفانؓ کو ان کے مکی خاندانی اثر و رسوخ کے پیشِ نظر سفیر بنا کر بھیجا۔ قریش نے انہیں تین دن روکے رکھا اور مسلم کیمپ میں افواہ پھیل گئی کہ حضرت عثمانؓ شہید کر دیے گئے ہیں۔ فوراً نبی اکرم ﷺ ببول کے درخت (سمرہ) کے نیچے تشریف فرما ہوئے اور صحابہؓ سے ثابت قدمی اور میدان نہ چھوڑنے کی بیعت لی—جو تاریخ میں بیعتِ رضوان کے نام سے امر ہو گئی۔ آپ ﷺ نے اپنا بایاں ہاتھ دائیں ہاتھ پر رکھ کر فرمایا: 'یہ عثمانؓ کا ہاتھ ہے۔'",
+          "جلد ہی حضرت عثمانؓ بخیریت واپس آ گئے، اور بیعتِ رضوان کے فولادی عزم سے گھبرا کر قریش نے اپنے سینئر نمائندے سہیل بن عمرو کو صلح نامہ لکھنے کے لیے بھیجا۔ سہیل کو آتا دیکھ کر آپ ﷺ نے اس کے نام سے نیک شگون لیتے ہوئے فرمایا: 'اب تمہارا معاملہ آسان ہو گیا۔' معاہدہ تحریر کرتے وقت—جس کے کاتب حضرت علیؓ تھے—سہیل نے 'بسم اللہ الرحمن الرحیم' کے بجائے 'باسمک اللہم' اور 'محمد رسول اللہ' کے بجائے 'محمد بن عبداللہ' لکھنے پر اصرار کیا۔ جب حضرت علیؓ کا ہاتھ لفظِ 'رسول اللہ' مٹانے سے رک گیا تو عظیم تر امن کی خاطر نبی اکرم ﷺ نے خود اپنے دستِ مبارک سے اسے مٹا دیا۔",
+          "معاہدے کی اہم شرائط یہ تھیں: (۱) دس سال تک جنگ بندی؛ (۲) اس سال مسلمان عمرہ کیے بغیر واپس جائیں گے اور اگلے سال تین دن کے لیے پرامن عمرہ کریں گے؛ (۳) عرب کا ہر قبیلہ جس فریق سے چاہے حلیف بن سکے (خزاعہ نے فوراً نبی اکرم ﷺ کا اور بنو بکر نے قریش کا حلیف بننے کا اعلان کیا)؛ اور (۴) مکہ سے جو شخص ولی کی اجازت کے بغیر مدینہ جائے گا اسے واپس کیا جائے گا، جبکہ مدینہ سے مکہ جانے والے کو واپس نہیں کیا جائے گا۔ عین اسی وقت سہیل کے اپنے مسلمان بیٹے حضرت ابو جندلؓ بیڑیوں میں جکڑے ہوئے پناہ مانگتے آ پہنچے، مگر نبی اکرم ﷺ نے عہد کی پاسداری کرتے ہوئے انہیں صبر اور جلد کشادگی کی بشارت دے کر واپس کر دیا۔",
+          "ان بظاہر سخت شرائط پر حضرت عمر بن خطابؓ شدید رنجیدہ ہوئے اور نبی اکرم ﷺ و حضرت ابوبکرؓ سے سوال کیا، جنہوں نے سکون سے اطمینان دلایا کہ آپ ﷺ اللہ کے سچے رسول ہیں اور اس کے حکم کی خلاف ورزی نہیں کر سکتے۔ جب آپ ﷺ نے صحابہؓ کو قربانی کرنے اور حلق کرانے کا حکم دیا تو غم کے باعث کوئی نہ اٹھا۔ آپ ﷺ خیمے میں تشریف لے گئے اور ام المومنین حضرت ام سلمہؓ سے مشورہ کیا؛ انہوں نے دانشمندانہ رائے دی کہ آپ کسی سے کچھ کہے بغیر باہر نکل کر اپنی قربانی ذبح فرمائیں اور حلق کروائیں۔ صحابہؓ نے آپ ﷺ کو ایسا کرتے دیکھا تو ندامت اور اطاعت کے جذبے سے فوراً ٹوٹ پڑے۔ مدینہ واپسی کے راستے میں سورۃ الفتح کی پہلی آیت نازل ہوئی: 'بے شک ہم نے آپ کو کھلی فتح عطا فرمائی'—جس سے تمام صحابہؓ کے دل مسرت اور یقین سے بھر گئے۔"
+        ],
+        "ar": [
+          "عندما هبط الركب إلى الحديبية بركت ناقة النبي ﷺ القصواء وأبت أن تنهض، فقال الناس خلأت القصواء، فصحح النبي ﷺ بلطف قائلاً: 'ما خلأت القصواء وما ذاك لها بخلق، ولكن حبسها حابس الفيل. والذي نفسي بيده لا يسألوني خطة يعظمون فيها حرمات الله إلا أعطيتهم إياها' (صحيح البخاري ٢٧٣١). ثم زجرها فقامت حتى نزلت عند أقصى الحديبية على ثمد قليل الماء، فأخرج النبي ﷺ سهماً من كنانته وأمر بغرزه فيه، ففارت البئر بالماء حتى ارتوى جميع الصحابة وصدّروا.",
+          "وبدأت سلسلة مفاوضات تاريخية: فجاء بديل بن ورقاء الخزاعي فطمأنه النبي ﷺ أنهم لم يأتوا للقتال بل للعمرة. ثم أرسلت قريش عروة بن مسعود الثقفي، الذي ذهل من تعظيم الصحابة للنبي ﷺ فعاد إلى قريش يقول: 'أي قوم، والله لقد وفدت على الملوك، على قيصر وكسرى والنجاشي، والله إن رأيت ملكاً قط يعظمه أصحابه ما يعظم أصحاب محمد محمداً!'. ثم جاء الحليس بن علقمة سيد الأحابيش فرأى الهدي فعاد غاضباً على قريش، وتبعه مكرز بن حفص.",
+          "وأرسل النبي ﷺ عثمان بن عفان رضي الله عنه سفيراً إلى أشراف قريش لمنعته فيهم، فاحتبسته قريش وأشيع أنه قُتل. فدعا النبي ﷺ أصحابه فوراً تحت شجرة السمرة لأخذ بيعة الرضوان على الثبات وعدم الفرار، وضرب إحدى يديه على الأخرى قائلاً: 'هذه لعثمان'.",
+          "وما لبث عثمان أن عاد سالماً، وأرعب خبر بيعة الرضوان قريشاً فأرسلت سهيل بن عمرو لإبرام الصلح، فتفاءل النبي ﷺ باسمه وقال: 'لقد سهل لكم من أمركم'. وأثناء كتابة الصلح بيد علي بن أبي طالب رضي الله عنه، اعترض سهيل على البسملة وعلى صفة 'رسول الله'، فلما تردد علي في محو الاسم الشريف، محاه النبي ﷺ بيده الشريفة تغليباً للمصلحة الكبرى والسلام.",
+          "وشملت البنود: هدنة لعشر سنوات، وعودة المسلمين هذا العام وأداء العمرة العام القابل لثلاثة أيام، وحرية القبائل في التحالف (فدخلت خزاعة في عقد النبي ﷺ وبنو بكر في عقد قريش)، ورد من أتى المدينة من قريش بغير إذن وليه. وفي مشهد مؤثر، وصل أبو جندل بن سهيل يرسف في قيوده مستجيراً، فأوفى النبي ﷺ بالعهد وبشّره بأن الله سيجعل له وللمستضعفين فرجاً ومخرجاً.",
+          "وشقّت ظاهر الشروط على عمر بن الخطاب رضي الله عنه، فطمأنه النبي ﷺ وأبو بكر رضي الله عنه. ولما أمر النبي ﷺ أصحابه بالنحر والحلق تباطؤوا من شدة الحزن، فاستشار أم سلمة رضي الله عنها فأشارت عليه أن يخرج ولا يكلم أحداً حتى ينحر بدنه ويحلق رأسه؛ فما إن فعل حتى قام الصحابة مسارعين يقتدون به. وفي طريق العودة إلى المدينة نزلت سورة الفتح {إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا}، فاستبشر المسلمون ببصيرة النبي ﷺ."
+        ],
+        "hi": [
+          "जैसे ही क़ाफ़िला हुदैबिया के मैदान में उतरा, नबी ﷺ की ऊँटनी 'क़सवा' अचानक बैठ गई और उठने से इनकार कर दिया। सहाबा ने कहा कि वह अड़ गई है, किंतु नबी ﷺ ने कहा, 'क़सवा अड़ी नहीं है; बल्कि उसे उसी ने रोका है जिसने अबरहा के हाथी को रोका था! उस ज़ात की क़सम जिसके हाथ में मेरी जान है, आज क़ुरैश मुझसे कोई भी ऐसी शर्त माँगें जिससे अल्लाह की मर्यादाओं का सम्मान हो, तो मैं उसे स्वीकार करूँगा।' (सहीह अल-बुखारी 2731)। फिर कम पानी वाले कुएँ में नबी ﷺ ने अपने तरकश से एक तीर गड़वाया, जिससे इतना जल फूट पड़ा कि सभी 1,400 यात्री तृप्त हो गए।",
+          "इसके बाद कूटनीतिक वार्ताओं का क्रम चला। पहले ख़ुज़ाआ के बुदैल इब्न वरक़ा आए। फिर क़ुरैश ने ताइफ़ के चतुर नेता उरवा इब्न मसऊद को भेजा, जो नबी ﷺ के प्रति सहाबा के असीम प्रेम और सम्मान से अभिभूत हो गए और मक्का लौटकर बोले, 'मैंने क़ैसर, किसरा और नजाशी जैसे सम्राटों के दरबार देखे हैं, पर किसी राजा का उसके अनुयायियों द्वारा ऐसा सम्मान नहीं देखा जैसा मुहम्मद के साथी उनका करते हैं!' इसके बाद हुलैस इब्न अलक़मा और मिकरज़ आए।",
+          "सीधी वार्ता के लिए नबी ﷺ ने हज़रत उस्मान इब्न अफ़्फ़ान (रज़ि.) को दूत बनाकर मक्का भेजा। क़ुरैश ने उन्हें तीन दिन रोके रखा और अफ़वाह फैल गई कि वे शहीद कर दिए गए हैं। तुरंत नबी ﷺ ने बबूल के वृक्ष (समुरह) के नीचे बैठकर सहाबा से अडिग रहने की प्रतिज्ञा ली, जिसे 'बैअत-ए-रिज़वान' कहा जाता है। नबी ﷺ ने अपना बायाँ हाथ दाएँ हाथ पर रखकर कहा, 'यह उस्मान की ओर से है।'",
+          "शीघ्र ही उस्मान (रज़ि.) सुरक्षित लौट आए और बैअत-ए-रिज़वान के दृढ़ संकल्प से घबराकर क़ुरैश ने अपने वरिष्ठ प्रतिनिधि सुहैल इब्न अम्र को शांति संधि हेतु भेजा। संधि लिखते समय—जिसे हज़रत अली (रज़ि.) लिख रहे थे—सुहैल ने 'बिस्मिल्लाहिर्रहमानिर्रहीम' और 'मुहम्मद रसूलुल्लाह' लिखने पर आपत्ति की। जब हज़रत अली (रज़ि.) पवित्र उपाधि मिटाने में हिचकिचाए, तो नबी ﷺ ने व्यापक शांति के लिए स्वयं अपने हाथ से उसे मिटा दिया।",
+          "संधि की प्रमुख शर्तें थीं: (1) दस वर्षों का युद्धविराम; (2) मुसलमान इस वर्ष लौट जाएँगे और अगले वर्ष तीन दिन का शांतिपूर्ण उमराह करेंगे; (3) कोई भी क़बीला किसी भी पक्ष का मित्र बन सकता है (ख़ुज़ाआ नबी ﷺ के साथ और बनू बक्र क़ुरैश के साथ जुड़े); और (4) मक्का से अभिभावक की अनुमति के बिना आने वाले को लौटाया जाएगा। ठीक उसी समय सुहैल के अपने मुस्लिम पुत्र अबू जंदल (रज़ि.) ज़ंजीरों में जकड़े हुए आ पहुँचे, पर नबी ﷺ ने वचन का पालन करते हुए उन्हें अल्लाह की ओर से शीघ्र राहत का आश्वासन देकर लौटा दिया।",
+          "ऊपरी तौर पर कठिन प्रतीत होने वाली शर्तों से हज़रत उमर (रज़ि.) व्यथित हुए, जिन्हें नबी ﷺ और अबू बक्र (रज़ि.) ने धैर्य से शांत किया। जब नबी ﷺ ने क़ुर्बानी करने और सिर मुँडवाने को कहा तो शोक के कारण सहाबा स्तब्ध रह गए। तब नबी ﷺ ने अपनी बुद्धिमती पत्नी हज़रत उम्मे सलमा (रज़ि.) से सलाह ली, जिन्होंने सुझाव दिया कि आप बिना किसी से कुछ कहे बाहर जाकर स्वयं क़ुर्बानी करें और सिर मुँडवाएँ। नबी ﷺ को ऐसा करते देख सहाबा तुरंत अनुसरण करने लगे। मदीना लौटते समय सूरह अल-फ़तह (48:1) अवतरित हुई: 'निश्चय ही हमने तुम्हें स्पष्ट विजय प्रदान की है'—जिसने सबके हृदय आनंद और विश्वास से भर दिए।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab ash-Shurut (Hadiths 2731–2732): Complete account of al-Qaswa, Urwah ibn Mas'ud, Suhayl ibn Amr, Abu Jandal, and Umm Salamah's counsel",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of Jihad and Expeditions (Hadith 1783–1785): Treaty of Hudaybiyyah and Surah al-Fath",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1784"
+        }
+      ]
+    },
+    {
+      "id": "people_involved",
+      "number": 4,
+      "heading": {
+        "en": "Key Personalities Involved",
+        "ur": "اہم شخصیات اور ان کا کردار",
+        "ar": "أبرز الشخصيات المشاركة وأدوارها",
+        "hi": "प्रमुख व्यक्ति और उनकी भूमिकाएँ"
+      },
+      "paragraphs": {
+        "en": [
+          "Prophet Muhammad ﷺ displayed breathtaking diplomatic mastery, emotional composure, and humility—willing to waive ceremonial titles on parchment to secure ten years of peace that would open all of Arabia to Islam.",
+          "Umm Salamah (Hind bint Abi Umayyah, RA), Mother of the Believers, stands out as one of the greatest examples of female political and psychological wisdom in Islamic history: her quiet, perceptive counsel resolved a moment of collective paralysis among 1,400 Companions without a single word of rebuke. Uthman ibn Affan (RA) showed calm courage as the lone Muslim ambassador inside hostile Makkah and earned the singular honor of the Prophet's ﷺ own hand pledging on his behalf in Bay'at ar-Ridwan.",
+          "Abu Bakr as-Siddiq (RA) demonstrated unshakeable insight when he gently reassured Umar ibn al-Khattab (RA) with the exact words the Prophet ﷺ had spoken—showing complete spiritual alignment. Umar ibn al-Khattab (RA) modeled transparent sincerity, later fasting, giving charity, and freeing slaves out of remorse for having questioned the Prophet's ﷺ terms. Ali ibn Abi Talib (RA) served as the treaty's scribe, Abu Jandal ibn Suhayl (RA) embodied patient endurance under persecution, and on the Makkan side Urwah ibn Mas'ud and Suhayl ibn Amr—both of whom later embraced Islam—played central diplomatic roles."
+        ],
+        "ur": [
+          "نبی اکرم ﷺ نے اس موقع پر غیر معمولی سفارتی بصیرت، کمالِ ضبط اور تواضع کا مظاہرہ فرمایا—آپ ﷺ نے کاغذی القاب کے بجائے دس سالہ امن کو ترجیح دی جس نے پورے عرب کے لیے دعوتِ اسلام کے دروازے کھول دیے۔",
+          "ام المومنین حضرت ام سلمہؓ اسلامی تاریخ میں خواتین کی سیاسی و نفسیاتی بصیرت کی عظیم ترین مثال بن کر ابھریں؛ ان کے ایک خاموش اور حکیمانہ مشورے نے کسی سرزنش کے بغیر چودہ سو غمزدہ صحابہؓ کے جمود کو توڑ دیا۔ حضرت عثمان بن عفانؓ نے مخالف شہر مکہ میں تنہا سفیر بن کر بے مثال جرات دکھائی اور بیعتِ رضوان میں رسول اللہ ﷺ کے دستِ مبارک کو اپنا قائم مقام پانے کا منفرد شرف حاصل کیا۔",
+          "حضرت ابوبکر صدیقؓ نے حضرت عمرؓ کو عین انہی الفاظ میں تسلی دے کر اپنی غیر متزلزل بصیرت کا ثبوت دیا جو نبی اکرم ﷺ نے فرمائے تھے۔ حضرت عمر بن خطابؓ نے سچائی اور بعد ازاں ندامت میں روزے، صدقے اور غلام آزاد کر کے بے مثال خلوص دکھایا۔ حضرت علیؓ کاتبِ معاہدہ، حضرت ابو جندلؓ صبرِ جمیل کا پیکر، اور قریش کی طرف سے عروہ بن مسعود اور سہیل بن عمرو (جو دونوں بعد میں مسلمان ہو گئے) مرکزی سفارت کار تھے۔"
+        ],
+        "ar": [
+          "أظهر النبي محمد ﷺ براعة دبلوماسية فائقة، ورباطة جأش وتواضعاً نادراً، فتنازل عن الصياغة الشكلية في الكتاب ليحقق عشر سنوات من السلام تفتح جزيرة العرب كلها للدعوة.",
+          "وبرزت أم المؤمنين أم سلمة رضي الله عنها كأحد أعظم نماذج الحكمة السياسية والنفسية للمرأة في التاريخ الإسلامي؛ فقد حلّت بمشورتها الهادئة أزمة صمت وذهول أصابت ألفاً وأربعمائة صحابي دون كلمة عتاب واحدة. وأبدى عثمان بن عفان رضي الله عنه شجاعة راسخة كسفير وحيد في مكة، ونال شرفاً فريداً حين بايع النبي ﷺ عنه بيده الشريفة.",
+          "وأظهر أبو بكر الصديق رضي الله عنه فراسة إيمانية عالية حين طمأن عمر بن الخطاب رضي الله عنه بذات الكلمات التي أجاب بها النبي ﷺ. وضرب عمر مثلاً في الصدق والرجوع إلى الحق حين ظل يتصدق ويصوم ويعتق الرقاب تكفيراً لمراجعته. وكتب علي بن أبي طالب رضي الله عنه وثيقة الصلح، وصبر أبو جندل صبراً جميلاً، ولعب عروة بن مسعود وسهيل بن عمرو—وكلاهما أسلم لاحقاً—دوراً محورياً في المفاوضات."
+        ],
+        "hi": [
+          "पैग़ंबर मुहम्मद ﷺ ने अद्भुत कूटनीतिक कौशल, धैर्य और विनम्रता का परिचय दिया—उन्होंने काग़ज़ी उपाधियों के बजाय दस वर्ष की शांति को चुना जिसने पूरे अरब में इस्लाम के शांतिपूर्ण प्रसार का द्वार खोल दिया।",
+          "उम्मुल मोमिनीन हज़रत उम्मे सलमा (रज़ि.) इस्लामी इतिहास में स्त्री की राजनीतिक और मनोवैज्ञानिक सूझबूझ के सर्वोच्च उदाहरण के रूप में उभरीं; उनके शांत सुझाव ने बिना किसी डांट के 1,400 दुःखी सहाबा की जड़ता को तोड़ दिया। हज़रत उस्मान इब्न अफ़्फ़ान (रज़ि.) ने मक्का में अकेले दूत के रूप में अदम्य साहस दिखाया और बैअत-ए-रिज़वान में नबी ﷺ के हाथ को अपना प्रतिनिधि पाने का अद्वितीय सम्मान अर्जित किया।",
+          "हज़रत अबू बक्र (रज़ि.) ने उमर (रज़ि.) को ठीक उन्हीं शब्दों में सांत्वना देकर अपनी गहन अंतर्दृष्टि सिद्ध की। हज़रत उमर (रज़ि.) ने सच्ची ईमानदारी और बाद में प्रायश्चित का उदाहरण रखा। हज़रत अली (रज़ि.) संधि के लेखक थे, अबू जंदल (रज़ि.) धैर्य की प्रतिमूर्ति थे, और क़ुरैश की ओर से उरवा इब्न मसऊद व सुहैल इब्न अम्र (दोनों बाद में मुसलमान हुए) मुख्य वार्ताकार थे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab ash-Shurut (Hadith 2731–2732): Role of Umm Salamah, Abu Bakr, Umar, Ali, Uthman, and Suhayl ibn Amr",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2732"
+        }
+      ]
+    },
+    {
+      "id": "places_context",
+      "number": 5,
+      "heading": {
+        "en": "Places and Geographic Context of al-Hudaybiyyah",
+        "ur": "مقامات اور حدیبیہ کا جغرافیائی پس منظر",
+        "ar": "الأماكن والسياق الجغرافي للحديبية",
+        "hi": "स्थान और हुदैबिया की भौगोलिक पृष्ठभूमि"
+      },
+      "paragraphs": {
+        "en": [
+          "Al-Hudaybiyyah—known in modern Saudi geography as ash-Shumaysi—lies approximately 22 kilometers northwest of the Sacred Mosque (al-Masjid al-Haram) on the ancient road connecting Makkah and Jeddah. Named after a well or a prominent tree at the site, Hudaybiyyah straddles the exact sacred boundary (al-Hill and al-Haram): part of the plain falls outside the sanctuary boundary and part lies within it. Classical scholars note that the Prophet ﷺ camped on the outer edge (al-Hill) while stepping into the sanctuary boundary (al-Haram) to offer prayers.",
+          "Other landmarks along the journey carry deep historical resonance: Dhul-Hulayfah (Abyar Ali), the Madinan Miqat where the pilgrims entered Ihram; Usfan, the oasis north of Makkah where the Prophet ﷺ received intelligence of Khalid's cavalry; Kura' al-Ghamim, where Khalid ibn al-Walid's horsemen stood guard and where the Prayer of Fear (Salat al-Khawf) was observed in an associated report; and Thaniyyat al-Murar, the steep rocky pass through which the pilgrims bypassed bloodshed to enter the plain of Hudaybiyyah peacefully."
+        ],
+        "ur": [
+          "حدیبیہ—جسے آج کل الشمیسی کہا جاتا ہے—مسجد الحرام سے شمال مغرب کی جانب تقریباً بائیس کلومیٹر کے فاصلے پر مکہ اور جدہ کے قدیم راستے پر واقع ہے۔ یہ نام وہاں کے ایک کنویں یا درخت کی نسبت سے مشہور ہوا۔ حدیبیہ عین حدودِ حرم کے کنارے واقع ہے؛ اس کا کچھ حصہ حل (حرم سے باہر) میں اور کچھ حصہ حرم کے اندر ہے۔ سیرت نگاروں کے مطابق نبی اکرم ﷺ کا خیمہ حل میں تھا اور آپ ﷺ نماز حدودِ حرم کے اندر ادا فرماتے تھے۔",
+          "اس سفر کے دیگر مقامات بھی تاریخی اہمیت کے حامل ہیں: ذوالحلیفہ (ابیارِ علی) جہاں سے میقات کا احرام باندھا گیا؛ عسفان جہاں خالد بن ولید کے لشکر کی اطلاع ملی؛ کراع الغمیم جہاں قریش کا گھڑسوار دستہ تعینات تھا؛ اور ثنیۃ المرار کی پتھریلی گھاٹی جہاں سے گزر کر آپ ﷺ نے تصادم سے بچتے ہوئے پرامن طور پر میدانِ حدیبیہ میں پڑاؤ ڈالا۔"
+        ],
+        "ar": [
+          "تقع الحديبية—المعروفة اليوم باسم الشميسي—على بعد نحو اثنين وعشرين كيلومتراً شمال غربي المسجد الحرام على الطريق القديم بين مكة وجدة، وقد سُميت باسم بئر أو شجرة هناك. وتقع الحديبية على تخوم الحرم مباشرة؛ فجزء منها في الحِل وجزء في الحرم، ويذكر أهل السير أن معسكر النبي ﷺ كان في الحِل وكان يصلي في الحرم.",
+          "وترتبط بالرحلة معالم تاريخية مهمة أخرى: ذو الحليفة ميقات أهل المدينة، وعسفان حيث وصل خبر طليعة خالد بن الوليد، وكراع الغميم حيث وقف فرسان قريش، وثنية المرار الوعرة التي سلكها المسلمون لتجنب إراقة الدماء والوصول السلمي إلى سهل الحديبية."
+        ],
+        "hi": [
+          "हुदैबिया—जिसे आधुनिक भूगोल में अश-शुमैसी कहा जाता है—मस्जिद अल-हराम से लगभग 22 किलोमीटर उत्तर-पश्चिम में मक्का और जेद्दा के प्राचीन मार्ग पर स्थित है। यह स्थान ठीक हरम की सीमा पर पड़ता है; इसका एक भाग हरम के बाहर (हिल) और एक भाग भीतर (हरम) है। इतिहासकारों के अनुसार नबी ﷺ का शिविर हरम के बाहरी किनारे पर था जबकि वे हरम की सीमा के भीतर नमाज़ अदा करते थे।",
+          "यात्रा के अन्य महत्वपूर्ण स्थल हैं: ज़ुल-हुलैफ़ा (मदीना का मीक़ात जहाँ एहराम बाँधा गया); उसफ़ान (जहाँ ख़ालिद की घुड़सवार टुकड़ी की सूचना मिली); कुरा अल-ग़मीम (जहाँ क़ुरैश के घुड़सवार तैनात थे); और सनिय्यत अल-मुरार का पथरीला दर्रा जिससे होकर मुसलमान शांतिपूर्वक हुदैबिया पहुँचे।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Geographical and juristic notes on al-Hudaybiyyah straddling al-Hill and al-Haram",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "quranic_evidence",
+      "number": 6,
+      "heading": {
+        "en": "Quranic Evidence: Surah al-Fath (48:1–29)",
+        "ur": "قرآنی شواہد: سورۃ الفتح (۴۸: ۱–۲۹)",
+        "ar": "الأدلة القرآنية: سورة الفتح (٤٨: ١-٢٩)",
+        "hi": "क़ुरआनी प्रमाण: सूरह अल-फ़तह (48:1–29)"
+      },
+      "paragraphs": {
+        "en": [
+          "The entire forty-eighth chapter of the Quran—Surah al-Fath (The Victory)—was revealed during the return from al-Hudaybiyyah, and the Prophet ﷺ declared in Sahih al-Bukhari (4177): 'Tonight a Surah has been revealed to me that is dearer to me than everything upon which the sun shines.' Opening with the astonishing verdict 'Indeed, We have granted you a manifest victory' (48:1), the Surah reframes an event many initially perceived as a setback into the greatest diplomatic breakthrough of the Seerah.",
+          "Verse 10 honors the Companions who pledged beneath the tree: 'Indeed, those who pledge allegiance to you actually pledge allegiance to Allah; the Hand of Allah is over their hands.' Verse 18 crowns them with eternal divine approval: 'Certainly was Allah pleased with the believers when they pledged allegiance to you under the tree, and He knew what was in their hearts, so He sent down tranquility (Sakinah) upon them and rewarded them with an imminent conquest [Khaybar].'",
+          "Further, verses 24–26 explain the hidden mercy behind preventing armed combat inside Makkah at that time: there were believing men and women secretly living inside Makkah whom the Muslims might unwittingly have harmed had fighting erupted. And verse 27 confirms that the Prophet's ﷺ vision of entering the Sacred Mosque would indeed be fulfilled in complete safety the following year."
+        ],
+        "ur": [
+          "قرآن مجید کی اڑتالیسویں سورت—سورۃ الفتح—مکمل طور پر حدیبیہ سے واپسی کے سفر میں نازل ہوئی۔ صحیح بخاری (۴۱۷۷) کے مطابق نبی اکرم ﷺ نے فرمایا: 'آج رات مجھ پر ایک ایسی سورت نازل ہوئی ہے جو مجھے ان تمام چیزوں سے زیادہ محبوب ہے جن پر سورج طلوع ہوتا ہے۔' اس سورت نے آغاز ہی میں اس بظاہر پسپائی کو 'فتحِ مبین' (کھلی فتح، ۴۸: ۱) قرار دے کر تاریخ کے رخ کو واضح کر دیا۔",
+          "آیت ۱۰ میں بیعتِ رضوان کرنے والوں کو عظیم شرف بخشا گیا: 'جو لوگ آپ سے بیعت کرتے ہیں وہ دراصل اللہ سے بیعت کرتے ہیں، اللہ کا ہاتھ ان کے ہاتھوں پر ہے۔' اور آیت ۱۸ میں ابدی رضامندی کا پروانہ عطا ہوا: 'یقیناً اللہ مومنوں سے راضی ہو گیا جب وہ درخت کے نیچے آپ سے بیعت کر رہے تھے، پس اس نے ان کے دلوں کا حال جانا، ان پر سکینت نازل فرمائی اور انہیں عنقریب حاصل ہونے والی فتح (خیبر) عطا کی۔'",
+          "مزید برآں، آیات ۲۴ تا ۲۶ نے مکہ میں جنگ نہ ہونے کی ایک مخفی حکمت واضح فرمائی کہ وہاں بہت سے کمزور مومن مرد اور عورتیں خفیہ طور پر موجود تھے جنہیں لڑائی کی صورت میں انجانے میں نقصان پہنچ سکتا تھا۔ اور آیت ۲۷ نے تصدیق فرمائی کہ نبی اکرم ﷺ کا خوابِ امن اگلے سال ضرور پورا ہو گا۔"
+        ],
+        "ar": [
+          "نزلت سورة الفتح كاملة في طريق العودة من الحديبية، وقال النبي ﷺ في صحيح البخاري (٤١٧٧): 'لقد أنزلت عليّ الليلة سورة لهي أحب إليّ مما طلعت عليه الشمس'. واستهلت السورة بالإعلان الحاسم {إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا} (٤٨: ١)، لتعيد قراءة الحدث بوصفه أعظم إنجاز استراتيجي ودبلوماسي في السيرة.",
+          "وتشيد الآية ١٠ بأصحاب البيعة {إِنَّ الَّذِينَ يُبَايِعُونَكَ إِنَّمَا يُبَايِعُونَ اللَّهَ يَدُ اللَّهِ فَوْقَ أَيْدِيهِمْ}، وتتوجهم الآية ١٨ بالرضا الأبدي {لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ فَأَنزَلَ السَّكِينَةَ عَلَيْهِمْ وَأَثَابَهُمْ فَتْحًا قَرِيبًا} أي فتح خيبر.",
+          "كما تكشف الآيات ٢٤-٢٦ حكمة إلهية رحيمة في كف القتال يومئذ، إذ كان في مكة مؤمنون ومؤمنات مستضعفون لا يعرفهم المسلمون فكان يُخشى أن يُصابوا في الحرب، وتؤكد الآية ٢٧ صدق رؤيا النبي ﷺ في دخول المسجد الحرام آمنين."
+        ],
+        "hi": [
+          "क़ुरआन का अड़तालीसवाँ अध्याय—सूरह अल-फ़तह (विजय)—हुदैबिया से लौटते समय अवतरित हुआ। सहीह अल-बुखारी (4177) के अनुसार नबी ﷺ ने कहा, 'आज रात मुझ पर एक ऐसी सूरह उतारी गई है जो मुझे उन सब चीज़ों से अधिक प्रिय है जिन पर सूर्य चमकता है।' आयत 1 में इसे 'स्पष्ट विजय' (फ़तहन मुबीना) घोषित कर उस दृष्टिकोण को बदल दिया गया जिसे पहले कई लोग पीछे हटना समझ रहे थे।",
+          "आयत 10 में वृक्ष के नीचे प्रतिज्ञा करने वालों को सम्मानित किया गया: 'जो लोग तुमसे बैअत करते हैं वे वास्तव में अल्लाह से बैअत करते हैं; अल्लाह का हाथ उनके हाथों पर है।' और आयत 18 में उन्हें शाश्वत ईश्वरीय प्रसन्नता मिली: 'निश्चय ही अल्लाह ईमान वालों से प्रसन्न हो गया जब वे वृक्ष के नीचे तुमसे प्रतिज्ञा कर रहे थे, उसने उनके दिलों की सच्चाई जानी, उन पर शांति उतारी और उन्हें निकटवर्ती विजय (ख़ैबर) का पुरस्कार दिया।'",
+          "आयत 24–26 उस छिपी हुई दया को बताती हैं कि मक्का में कई गुप्त विश्वासी पुरुष व स्त्रियाँ रह रहे थे जिन्हें युद्ध होने पर अनजाने में क्षति पहुँच सकती थी। और आयत 27 ने पुष्टि की कि नबी ﷺ का पवित्र मस्जिद में सुरक्षित प्रवेश का स्वप्न अवश्य पूर्ण होगा।"
+        ]
+      },
+      "arabicQuote": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا ۝ ... لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ فَأَنزَلَ السَّكِينَةَ عَلَيْهِمْ وَأَثَابَهُمْ فَتْحًا قَرِيبًا",
+      "quoteTranslation": {
+        "en": "Indeed, We have given you a clear conquest... Certainly was Allah pleased with the believers when they pledged allegiance to you under the tree, and He knew what was in their hearts, so He sent down tranquility upon them and rewarded them with an imminent conquest. (Surah al-Fath 48:1, 18)",
+        "ur": "بے شک ہم نے آپ کو کھلی فتح عطا فرمائی... یقیناً اللہ مومنوں سے راضی ہو گیا جب وہ درخت کے نیچے آپ سے بیعت کر رہے تھے، پس اس نے ان کے دلوں کا حال جانا، ان پر سکینت نازل فرمائی اور انہیں عنقریب ملنے والی فتح عطا کی۔ (سورۃ الفتح ۴۸: ۱، ۱۸)",
+        "ar": "بشارة الفتح المبين ورضوان الله الأبدي على أصحاب بيعة الشجرة بالحديبية. (سورة الفتح ٤٨: ١، ١٨)",
+        "hi": "निश्चय ही हमने तुम्हें स्पष्ट विजय प्रदान की... निश्चय ही अल्लाह ईमान वालों से प्रसन्न हो गया जब वे वृक्ष के नीचे तुमसे प्रतिज्ञा कर रहे थे, उसने उनके दिलों को जाना, उन पर शांति उतारी और उन्हें निकटवर्ती विजय का पुरस्कार दिया। (सूरह अल-फ़तह 48:1, 18)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fath (48:1–29), complete chapter revealed after al-Hudaybiyyah",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/1-29"
+        }
+      ]
+    },
+    {
+      "id": "hadith_evidence",
+      "number": 7,
+      "heading": {
+        "en": "Authentic Hadith Evidence on Bay'at ar-Ridwan and al-Hudaybiyyah",
+        "ur": "بیعتِ رضوان اور حدیبیہ پر مستند احادیث",
+        "ar": "الأدلة الحديثية الصحيحة حول بيعة الرضوان والحديبية",
+        "hi": "बैअत-ए-रिज़वान और हुदैबिया पर प्रामाणिक हदीसें"
+      },
+      "paragraphs": {
+        "en": [
+          "The extraordinary spiritual station of the Companions who pledged beneath the tree is preserved in Sahih Muslim (2496), where Jabir ibn Abdillah (RA) reported that the Prophet ﷺ said: 'No one who pledged allegiance under the tree shall enter the Fire, if Allah wills.' In Sahih al-Bukhari (4154), Jabir (RA) further recalled the joyful companionship of that day: 'We were fourteen hundred on the day of al-Hudaybiyyah, and the Prophet ﷺ said to us: Today you are the best people on the face of the earth!'",
+          "Al-Bara' ibn Azib (RA) beautifully captured the historical contrast in Sahih al-Bukhari (4150): 'You consider the Conquest [of Makkah] to be the victory—and indeed the Conquest of Makkah was a victory—but we considered the Victory to be Bay'at ar-Ridwan on the day of al-Hudaybiyyah!'",
+          "Another celebrated narration in Sahih al-Bukhari (4152) records the miracle of water springing directly from between the Prophet's ﷺ fingers at Hudaybiyyah when the Companions grew desperately thirsty before the well was replenished, allowing all 1,400 men to drink and perform ablution—a sign Jabir (RA) declared would have sufficed even if they had numbered a hundred thousand."
+        ],
+        "ur": [
+          "درخت کے نیچے بیعت کرنے والے صحابہ کرامؓ کے بلند روحانی مقام کا بیان صحیح مسلم (۲۴۹۶) میں حضرت جابر بن عبداللہؓ سے مروی ہے کہ نبی اکرم ﷺ نے فرمایا: 'ان شاء اللہ درخت کے نیچے بیعت کرنے والوں میں سے کوئی شخص بھی جہنم کی آگ میں داخل نہ ہو گا۔' صحیح بخاری (۴۱۵۴) میں حضرت جابرؓ بیان کرتے ہیں: 'ہم حدیبیہ کے دن چودہ سو تھے اور نبی اکرم ﷺ نے ہم سے فرمایا: آج تم روئے زمین کے بہترین لوگ ہو!'",
+          "حضرت براء بن عازبؓ نے صحیح بخاری (۴۱۵۰) میں صحابہ کے فہم کا نچوڑ بیان کیا: 'تم لوگ فتحِ مکہ کو فتح شمار کرتے ہو—اور بے شک فتحِ مکہ بھی فتح تھی—مگر ہم لوگ تو یومِ حدیبیہ کی بیعتِ رضوان کو اصل فتح شمار کرتے تھے!'",
+          "صحیح بخاری (۴۱۵۲) میں حضرت جابرؓ کی ایک اور مشہور روایت حدیبیہ کے دن نبی اکرم ﷺ کی انگلیوں کے درمیان سے پانی کے چشمے پھوٹنے کے معجزے کو بیان کرتی ہے، جس سے تمام چودہ سو صحابہؓ نے پانی پیا اور وضو کیا؛ حضرت جابرؓ نے فرمایا کہ اگر ہم ایک لاکھ بھی ہوتے تو وہ پانی کافی ہو جاتا۔"
+        ],
+        "ar": [
+          "وثّق صحيح مسلم (٢٤٩٦) المنزلة الرفيعة لأصحاب الشجرة عن جابر بن عبد الله رضي الله عنهما أن النبي ﷺ قال: 'لا يدخل النار إن شاء الله من أصحاب الشجرة أحد الذين بايعوا تحتها'. وروى جابر أيضاً في صحيح البخاري (٤١٥٤): 'كنا يوم الحديبية أربع عشرة مائة، فقال لنا النبي ﷺ: أنتم اليوم خير أهل الأرض'.",
+          "ولخّص البراء بن عازب رضي الله عنه فهم الصحابة العميق في صحيح البخاري (٤١٥٠): 'تعدّون أنتم الفتح فتح مكة، وقد كان فتح مكة فتحاً، ونحن نعدّ الفتح بيعة الرضوان يوم الحديبية'.",
+          "كما يروي صحيح البخاري (٤١٥٢) معجزة نبع الماء من بين أصابع النبي ﷺ يوم الحديبية حين اشتد العطش، فشرب وتوضأ منه ألف وأربعمائة صحابي، وقال جابر: لو كنا مائة ألف لكفانا."
+        ],
+        "hi": [
+          "वृक्ष के नीचे प्रतिज्ञा करने वाले सहाबा के उच्च आध्यात्मिक स्थान का उल्लेख सहीह मुस्लिम (2496) में जाबिर इब्न अब्दुल्लाह (रज़ि.) से है कि नबी ﷺ ने कहा, 'इंशा-अल्लाह वृक्ष के नीचे बैअत करने वालों में से कोई भी नरक की आग में प्रवेश नहीं करेगा।' सहीह अल-बुखारी (4154) में जाबिर (रज़ि.) बताते हैं, 'हम हुदैबिया के दिन चौदह सौ थे और नबी ﷺ ने हमसे कहा: आज तुम धरती के सबसे श्रेष्ठ लोग हो!'",
+          "हज़रत बरा इब्न आज़िब (रज़ि.) ने सहीह अल-बुखारी (4150) में ऐतिहासिक दृष्टिकोण स्पष्ट किया: 'तुम लोग मक्का की विजय को फ़तह मानते हो—और निश्चय ही वह विजय थी—किंतु हम तो हुदैबिया के दिन हुई बैअत-ए-रिज़वान को वास्तविक विजय मानते थे!'",
+          "सहीह अल-बुखारी (4152) में उस चमत्कार का भी वर्णन है जब प्यास की तीव्रता के समय नबी ﷺ की उँगलियों के बीच से पानी का सोता फूट पड़ा और सभी 1,400 सहाबा ने पानी पिया व वुज़ू किया।"
+        ]
+      },
+      "arabicQuote": "تَعُدُّونَ أَنْتُمُ الفَتْحَ فَتْحَ مَكَّةَ، وَقَدْ كَانَ فَتْحُ مَكَّةَ فَتْحًا، وَنَحْنُ نَعُدُّ الفَتْحَ بَيْعَةَ الرِّضْوَانِ يَوْمَ الحُدَيْبِيَةِ",
+      "quoteTranslation": {
+        "en": "You consider the Victory to be the Conquest of Makkah—and indeed the Conquest of Makkah was a victory—whereas we considered the Victory to be the Pledge of Ridwan on the day of al-Hudaybiyyah. (Al-Bara' ibn Azib RA, Sahih al-Bukhari 4150)",
+        "ur": "تم لوگ فتحِ مکہ کو فتح شمار کرتے ہو، اور بے شک فتحِ مکہ بھی فتح تھی، لیکن ہم تو یومِ حدیبیہ کی بیعتِ رضوان کو اصل فتح سمجھتے تھے۔ (حضرت براء بن عازبؓ، صحیح بخاری ۴۱۵۰)",
+        "ar": "قول البراء بن عازب رضي الله عنه في صحيح البخاري (٤١٥٠) مبيناً مكانة يوم الحديبية.",
+        "hi": "तुम लोग मक्का की विजय को फ़तह मानते हो—और निश्चय ही वह विजय थी—किंतु हम तो हुदैबिया के दिन हुई बैअत-ए-रिज़वान को वास्तविक विजय मानते थे। (सहीह अल-बुखारी 4150)"
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab al-Maghazi, Chapter on Ghazwat al-Hudaybiyyah (Hadiths 4150, 4152, 4154, 4177)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4150"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Book of the Virtues of the Companions (Hadith 2496: Virtue of the People of the Tree)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:2496"
+        }
+      ]
+    },
+    {
+      "id": "scholarly_explanations",
+      "number": 8,
+      "heading": {
+        "en": "Scholarly Explanations: Jurisprudence of Peace, Ihram, and Consultative Wisdom",
+        "ur": "علما کی تشریحات: صلح کی فقہ، احصارِ احرام اور مشاورت کی حکمت",
+        "ar": "الشروح العلمية: فقه الصلح والإحصار وحكمة المشورة",
+        "hi": "विद्वानों की व्याख्या: शांति का विधिशास्त्र, एहसार और परामर्श की बुद्धिमत्ता"
+      },
+      "paragraphs": {
+        "en": [
+          "Imam Ibn al-Qayyim devotes an extraordinary section of Zad al-Ma'ad to the juristic and political principles established at al-Hudaybiyyah. First, in Islamic international law (Siyar), the treaty proves that an Islamic authority may conclude formal, time-bound peace treaties with non-Muslim states—and even accept asymmetric procedural clauses when they serve a higher strategic interest of human safety, religious freedom, and peaceful Da'wah.",
+          "Second, in the jurisprudence of pilgrimage (Fiqh al-Hajj), the Prophet's ﷺ slaughtering of his sacrificial camels and shaving of his head at al-Hudaybiyyah established the exact legal ruling of al-Ihsar (being prevented from completing Hajj or Umrah after entering Ihram), directly explaining Surah al-Baqarah 2:196. Furthermore, when Muslim women such as Umm Kulthum bint Uqbah (RA) later migrated to Madinah after the treaty, Allah revealed Surah al-Mumtahanah (60:10), prohibiting the return of believing female refugees to hostile guardians while ensuring fair financial restitution of dowries—establishing an ethical principle of refugee protection.",
+          "Third, classical scholars highlight Umar ibn al-Khattab's (RA) later decision as Caliph to have the tree of Bay'at ar-Ridwan cut down (reported by Ibn Sa'd and noted in Fath al-Bari) when he noticed some people beginning to gather around it for superstitious veneration—illustrating the Sahabah's vigilance in safeguarding pure monotheism (Tawhid)."
+        ],
+        "ur": [
+          "امام ابن القیم نے زاد المعاد میں حدیبیہ سے مستنبط ہونے والے فقہی اور سیاسی اصولوں پر ایک شاندار باب قائم کیا ہے۔ اولاً، اسلامی بین الاقوامی قانون (سیر) میں یہ معاہدہ ثابت کرتا ہے کہ اسلامی حکومت غیر مسلم ریاستوں کے ساتھ باقاعدہ اور مدتِ معینہ کے امن معاہدے کر سکتی ہے، اور انسانی تحفظ، مذہبی آزادی اور پرامن دعوت کے عظیم تر مفاد میں بظاہر غیر متوازن ضابطہ جاتی شرائط بھی قبول کر سکتی ہے۔",
+          "ثانیاً، فقہِ حج و عمرہ میں حدیبیہ کے مقام پر قربانی اور حلق کرنے سے 'احصار' (احرام کے بعد عمرہ یا حج سے روک دیے جانے) کا عملی شرعی حکم متعین ہوا جو سورۃ البقرہ ۲: ۱۹۶ کی عملی تفسیر ہے۔ مزید برآں، جب معاہدے کے بعد مومن خواتین—جیسے حضرت ام کلثوم بنت عقبہؓ—ہجرت کر کے مدینہ آئیں تو سورۃ الممتحنہ (۶۰: ۱۰) نازل ہوئی جس نے مومن مہاجر خواتین کو دشمن کے حوالے کرنے سے منع فرمایا اور مہر کی منصفانہ واپسی کا ضابطہ دیا—جو مہاجرین کے تحفظ کا ایک عظیم اخلاقی اصول ہے۔",
+          "ثالثاً، علما حضرت عمرؓ کے اس اقدام کی حکمت بیان کرتے ہیں کہ اپنے دورِ خلافت میں جب انہوں نے دیکھا کہ بعض لوگ بیعتِ رضوان والے درخت کے پاس تبرک و غلو کی غرض سے جمع ہونے لگے ہیں تو خالص توحید کی حفاظت کے لیے انہوں نے وہ درخت کٹوا دیا۔"
+        ],
+        "ar": [
+          "أفرد الإمام ابن القيم في زاد المعاد فصلاً حافلاً بالفوائد الفقهية والسياسية لصلح الحديبية. أولاً، في القانون الدولي الإسلامي (السير)، يثبت الصلح مشروعية عقد معاهدات سلام مؤقتة مع غير المسلمين، وقبول شروط شكلية تبدو غير متكافئة إذا حققت مصلحة كبرى للأمن وحرية الدعوة السلمية.",
+          "ثانياً، في فقه المناسك، أسّس نحر النبي ﷺ وحلقه في الحديبية أحكام الإحصار العملية المبينة في سورة البقرة (٢: ١٩٦). كما أنه لما هاجرت المؤمنات بعد الصلح—مثل أم كلثوم بنت عقبة رضي الله عنها—نزلت سورة الممتحنة (٦٠: ١٠) فاستثنت النساء المؤمنات من شرط الرد وأقرت العدالة المالية برد المهور، مما أرسى مبدأ أخلاقياً راسخاً لحماية اللاجئات.",
+          "ثالثاً، يشير العلماء إلى قرار عمر بن الخطاب رضي الله عنه في خلافته بقطع شجرة البيعة حين بلغه أن أناساً يأتونها للتبرك، صيانةً لجناب التوحيد الخالص من البدع."
+        ],
+        "hi": [
+          "इमाम इब्न अल-क़य्यिम ने ज़ाद अल-मआद में हुदैबिया से निकलने वाले वैधानिक और राजनीतिक सिद्धांतों का विस्तार से विश्लेषण किया है। पहला, इस्लामी अंतर्राष्ट्रीय विधि (सियर) में यह संधि सिद्ध करती है कि इस्लामी शासन ग़ैर-मुस्लिम शक्तियों के साथ समयबद्ध शांति संधियाँ कर सकता है और मानव सुरक्षा व शांतिपूर्ण प्रचार के व्यापक हित में कठिन शर्तें भी स्वीकार कर सकता है।",
+          "दूसरा, हज और उमराह के विधिशास्त्र में हुदैबिया में क़ुर्बानी करने और सिर मुँडवाने से 'एहसार' (एहराम के बाद तीर्थयात्रा में बाधा आने) के व्यावहारिक नियम स्पष्ट हुए (सूरह अल-बक़रह 2:196)। इसके अतिरिक्त, जब संधि के बाद उम्मे कुलसूम बिन्त उक़बा (रज़ि.) जैसी मुस्लिम महिलाएँ हिजरत कर मदीना आईं, तो सूरह अल-मुम्तहिना (60:10) ने आस्थावान महिला शरणार्थियों को लौटाने से मना कर दिया और न्यायपूर्ण आर्थिक क्षतिपूर्ति का नियम दिया।",
+          "तीसरा, विद्वान ख़लीफ़ा उमर (रज़ि.) के उस निर्णय का उल्लेख करते हैं जब उन्होंने कुछ लोगों को बैअत वाले वृक्ष के प्रति अंधविश्वासपूर्ण श्रद्धा दिखाते देख शुद्ध एकेश्वरवाद (तौहीद) की रक्षा के लिए उस वृक्ष को कटवा दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Detailed juristic chapter on the rulings of al-Hudaybiyyah (peace treaties, Ihsar, women migrants)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "The Noble Quran — Surah al-Mumtahanah",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Mumtahanah (60:10): Protection of believing female migrants following the Hudaybiyyah accord",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/60/10"
+        }
+      ]
+    },
+    {
+      "id": "historical_sources",
+      "number": 9,
+      "heading": {
+        "en": "Relevant Primary and Classical Historical Sources",
+        "ur": "بنیادی اور کلاسیکی تاریخی مآخذ",
+        "ar": "المصادر التاريخية الأولية والكلاسيكية المعتمدة",
+        "hi": "प्रमुख प्राथमिक और शास्त्रीय ऐतिहासिक स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Few events in early Islamic history enjoy documentation as rich and rigorously authenticated as al-Hudaybiyyah. Tier 1 comprises the entire text of Surah al-Fath (48:1–29), Surah al-Mumtahanah (60:10), and the sweeping, continuous narration of al-Miswar ibn Makhramah and Marwan ibn al-Hakam preserved in Sahih al-Bukhari (Kitab ash-Shurut 2731–2732) alongside dozens of supporting eyewitness reports by Jabir, al-Bara', Salamah ibn al-Akwa', and Ibn Umar (RA) across Sahih al-Bukhari (Kitab al-Maghazi) and Sahih Muslim (Kitab al-Jihad wa's-Siyar).",
+          "Tier 2 and Tier 3 classical authorities—Sirat Ibn Hisham, Ibn Sa'd's at-Tabaqat, Ibn Kathir's Al-Bidaya wa al-Nihaya, Ibn al-Qayyim's Zad al-Ma'ad, Ibn Hajar's Fath al-Bari, and Safiur Rahman Mubarakpuri's Ar-Raheeq Al-Makhtum—provide chronological synthesis, tribe-by-tribe diplomatic context, and detailed legal harmonization."
+        ],
+        "ur": [
+          "اسلامی تاریخ کے بہت کم واقعات ایسے ہیں جن کی توثیق حدیبیہ جیسی جامع اور مستند ہے۔ درجہ اول میں پوری سورۃ الفتح (۴۸: ۱–۲۹)، سورۃ الممتحنہ (۶۰: ۱۰)، اور صحیح بخاری (کتاب الشروط ۲۷۳۱–۲۷۳۲) میں حضرت مسور بن مخرمہ اور مروان بن الحکم کی طویل مسلسل روایت کے ساتھ حضرت جابرؓ، براء بن عازبؓ، سلمہ بن اکوعؓ اور ابن عمرؓ کی درجنوں روایات صحیح بخاری و صحیح مسلم میں محفوظ ہیں۔",
+          "درجہ دوم و سوم میں سیرت ابن ہشام، طبقاتِ ابن سعد، البدایہ والنہایہ (ابن کثیر)، زاد المعاد (ابن القیم)، فتح الباری (ابن حجر) اور الرحیق المختوم (مبارکپوری) اس واقعے کی مکمل زمانی ترتیب، قبائلی سفارت کاری اور فقہی تحلیل فراہم کرتے ہیں۔"
+        ],
+        "ar": [
+          "قليلة هي الأحداث التاريخية التي حظيت بتوثيق مفصل وصحيح كعمرة الحديبية؛ فالطبقة الأولى تشمل سورة الفتح كاملة (٤٨: ١-٢٩)، وسورة الممتحنة (٦٠: ١٠)، والحديث المطول للمسور بن مخرمة ومروان بن الحكم في صحيح البخاري (كتاب الشروط ٢٧٣١-٢٧٣٢)، مع عشرات الروايات الصحيحة لجابر والبراء وسلمة بن الأكوع وابن عمر في الصحيحين.",
+          "وتستكمل الطبقتان الثانية والثالثة السياق التاريخي والفقهي عبر سيرة ابن هشام، والبداية والنهاية لابن كثير، وزاد المعاد لابن القيم، وفتح الباري لابن حجر، والرحيق المختوم للمباركفوري."
+        ],
+        "hi": [
+          "प्रारंभिक इस्लामी इतिहास में बहुत कम घटनाएँ हुदैबिया जितनी प्रामाणिक रूप से दर्ज हैं। प्रथम स्तर में संपूर्ण सूरह अल-फ़तह (48:1–29), सूरह अल-मुम्तहिना (60:10), और सहीह अल-बुखारी (किताब अश-शुरूत 2731–2732) का विस्तृत विवरण तथा सहीह अल-बुखारी व सहीह मुस्लिम में जाबिर, बरा, सलमा इब्न अल-अकवा और इब्न उमर (रज़ि.) की दर्जनों हदीसें शामिल हैं।",
+          "द्वितीय और तृतीय स्तर पर सीरत इब्न हिशाम, अल-बिदाया वल-निहाया, ज़ाद अल-मआद, फ़तह अल-बारी और अर-रहीक़ अल-मख़तूम संपूर्ण ऐतिहासिक और वैधानिक विश्लेषण प्रस्तुत करते हैं।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Chapter on Amr al-Hudaybiyyah (Treaty text, envoys, and Bay'at ar-Ridwan)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Events of the Sixth Year of Hijrah: Complete synthesis of Hudaybiyyah",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        }
+      ]
+    },
+    {
+      "id": "historical_differences",
+      "number": 10,
+      "heading": {
+        "en": "Differences Between Historical Accounts",
+        "ur": "تاریخی روایات کے درمیان علمی اختلافات",
+        "ar": "اختلافات المؤرخين والروايات التاريخية",
+        "hi": "ऐतिहासिक विवरणों के बीच विद्वानों के मतभेद"
+      },
+      "paragraphs": {
+        "en": [
+          "Classical Hadith commentators carefully examine three minor variations preserved even across authentic narrations. First is the exact count of the Companions at al-Hudaybiyyah: al-Bara' ibn Azib (RA) and Jabir ibn Abdillah (RA) state 1,400 in Sahih al-Bukhari (4154), whereas another narration from Jabir (RA) in Sahih al-Bukhari (4153) states 1,500, and al-Miswar's report mentions 'more than a thousand.' Imam Ibn Hajar explains that 1,400 was the primary core (with estimates of roughly 1,400-plus men, plus dependents, servants, or late joiners rounding up toward 1,500 in natural oral rounding).",
+          "Second, regarding the exact wording of the pledge under the tree (Bay'at ar-Ridwan): Salamah ibn al-Akwa' (RA) states they pledged 'upon death' (ala al-mawt), while Jabir (RA) states they pledged 'not to flee' (ala alla nafirr) and specifically clarified 'we did not pledge upon death' (Sahih Muslim 1856). Scholars harmonize both effortlessly: pledging never to flee even if standing firm meant facing death amounts to the exact same practical commitment, expressed from two complementary angles.",
+          "Third, historians note slight variations in the length of the Prophet's ﷺ stay at al-Hudaybiyyah (ranging from roughly fifteen to twenty nights) and whether the Prophet ﷺ personally erased the words 'Messenger of Allah' with his own finger (as explicitly narrated in Sahih al-Bukhari 4251) or instructed it after Ali declined—with the majority of Muhaddithun accepting the explicit Sahih al-Bukhari text that the Prophet ﷺ himself erased the line after asking Ali to point to its position."
+        ],
+        "ur": [
+          "محدثین نے حدیبیہ سے متعلق تین معمولی اختلافات کی بڑی خوبصورتی سے تطبیق کی ہے۔ پہلا اختلاف صحابہؓ کی تعداد پر ہے: صحیح بخاری (۴۱۵۴) میں حضرت جابرؓ اور براءؓ چودہ سو کی تعداد بیان کرتے ہیں، جبکہ صحیح بخاری (۴۱۵۳) کی ایک دوسری روایت میں پندرہ سو مذکور ہے اور مسور کی روایت میں 'ہزار سے کچھ اوپر' آیا ہے۔ حافظ ابن حجرؒ کے مطابق اصل بنیادی تعداد چودہ سو سے کچھ زائد تھی، جسے کسر حذف کر کے چودہ سو اور کسر بڑھا کر یا خدام و توابع کو شامل کر کے پندرہ سو بیان کیا گیا۔",
+          "دوسرا اختلاف بیعتِ رضوان کے الفاظ کے بارے میں ہے: حضرت سلمہ بن اکوعؓ نے 'موت پر بیعت' (علی الموت) بیان کی جبکہ حضرت جابرؓ نے صحیح مسلم (۱۸۵۶) میں 'نہ بھاگنے پر بیعت' (علی ان لا نفر) فرمایا۔ علما نے دونوں کی سہل تطبیق یوں کی کہ میدان سے نہ بھاگنے کا لازمی نتیجہ جان دینے تک ثابت قدمی ہے، سو دونوں ایک ہی عزم کے دو تعبیری پہلو ہیں۔",
+          "تیسرا اختلاف حدیبیہ میں قیام کی مدت (تقریباً پندرہ تا بیس دن) اور 'رسول اللہ' کے الفاظ مٹانے کی کیفیت پر ہے؛ جمہور محدثین صحیح بخاری (۴۲۵۱) کے صریح متن کو ترجیح دیتے ہیں کہ جب حضرت علیؓ کا ہاتھ رک گیا تو نبی اکرم ﷺ نے ان سے وہ جگہ پوچھ کر خود اپنے دستِ مبارک سے اسے مٹا دیا۔"
+        ],
+        "ar": [
+          "عالج شرّاح الحديث ثلاثة اختلافات طفيفة في روايات الحديبية بدقة علمية. الأول حول عدد الصحابة: ففي صحيح البخاري (٤١٥٤) عن جابر والبراء أنهم كانوا ألفاً وأربعمائة، وفي رواية أخرى عن جابر (٤١٥٣) أنهم ألف وخمسمائة، وفي رواية المسور بضع عشرة مائة. وجمع ابن حجر بأن العدد الأصلي كان فوق الألف والأربعمائة بقليل، فمن أسقط الكسر قال أربعمائة ومن جبره أو أضاف التبع والخدم قال خمسمائة.",
+          "والثاني في لفظ بيعة الرضوان: فقد قال سلمة بن الأكوع بايعناه على الموت، بينما قال جابر في صحيح مسلم (١٨٥٦) بايعناه على ألا نفرّ ولم نبايعه على الموت. ويجمع العلماء بأن الثبات وعدم الفرار يستلزم الصبر ولو أدى إلى الموت، فالمعنى العملي واحد.",
+          "والثالث في مدة الإقامة بالحديبية (بين خمس عشرة وعشرين ليلة) ومحو عبارة 'رسول الله'، والراجح بصريح صحيح البخاري (٤٢٥١) أن النبي ﷺ سأل علياً عن موضعها ثم محاها بيده الشريفة."
+        ],
+        "hi": [
+          "हदीस के व्याख्याकारों ने हुदैबिया से जुड़े तीन छोटे मतभेदों का सुंदर समन्वय किया है। पहला सहाबा की सटीक संख्या को लेकर है: सहीह अल-बुखारी (4154) में 1,400 और (4153) में 1,500 का उल्लेख है। इमाम इब्न हजर स्पष्ट करते हैं कि मूल संख्या 1,400 से कुछ अधिक थी, जिसे पूर्णांकित करने के तरीक़े या सेवकों को जोड़ने-घटाने से यह अंतर आया।",
+          "दूसरा बैअत-ए-रिज़वान के शब्दों पर है: सलमा इब्न अल-अकवा ने 'मृत्यु तक डटे रहने' की बात कही जबकि जाबिर (सहीह मुस्लिम 1856) ने 'न भागने की प्रतिज्ञा' का उल्लेख किया। विद्वान बताते हैं कि युद्धभूमि से न भागने का व्यावहारिक अर्थ मृत्यु आने तक अडिग रहना ही है, अतः दोनों कथन एक ही संकल्प के दो पहलू हैं।",
+          "तीसरा हुदैबिया में ठहरने की अवधि (लगभग 15 से 20 दिन) और 'रसूलुल्लाह' शब्द मिटाने के विवरण पर है; सहीह अल-बुखारी (4251) के स्पष्ट पाठ के अनुसार नबी ﷺ ने स्वयं उस स्थान को पूछकर अपने हाथ से मिटाया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Hadiths 4153–4154 (1,400 vs. 1,500 count) and 4251 (Prophet ﷺ erasing the title himself)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:4251"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Hadith 1856 (Jabir's clarification on the pledge not to flee)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim:1856"
+        }
+      ]
+    },
+    {
+      "id": "consequences_impact",
+      "number": 11,
+      "heading": {
+        "en": "Immediate Consequences and Transformation of Arabia",
+        "ur": "فوری نتائج اور جزیرۃ العرب میں عظیم انقلاب",
+        "ar": "النتائج المباشرة والتحول التاريخي في جزيرة العرب",
+        "hi": "तात्कालिक परिणाम और अरब में ऐतिहासिक परिवर्तन"
+      },
+      "paragraphs": {
+        "en": [
+          "Almost overnight, the apparent compromise of al-Hudaybiyyah transformed into the most sweeping political and spiritual breakthrough in the Seerah. First, by signing a bilateral state treaty, Quraysh formally recognized the Islamic community of Madinah as an independent, equal sovereign polity—ending six years of treating the Muslims as rebellious outlaws.",
+          "Second, peace unlocked unhindered human dialogue. Previously, constant hostility prevented ordinary Makkans and Arabian tribes from hearing the Quran calmly. Within the two years following Hudaybiyyah, more people entered Islam voluntarily than in the entire preceding nineteen years combined—including Quraysh's finest military strategists, Khalid ibn al-Walid and Amr ibn al-As (RA), alongside Uthman ibn Talhah (RA). When the Prophet ﷺ marched to Hudaybiyyah, he had 1,400 Companions; barely twenty-two months later, when Quraysh's allies broke the truce, he marched to the Conquest of Makkah with 10,000 Muslims.",
+          "Third, with the southern front neutralized by a ten-year truce, the Prophet ﷺ immediately neutralized the hostile northern stronghold of Khaybar (7 AH), dispatched diplomatic letters inviting the emperors of Byzantium, Persia, Egypt, and Abyssinia to Islam, and returned the very next year (Dhul-Qa'dah 7 AH) for Umrat al-Qada'—entering Makkah in peace exactly as his vision had foretold."
+        ],
+        "ur": [
+          "تقریباً راتوں رات صلح حدیبیہ کا بظاہر مشکل سمجھوتا سیرتِ طیبہ کی سب سے بڑی سیاسی اور روحانی کامیابی میں بدل گیا۔ اولاً، باقاعدہ دوطرفہ معاہدے پر دستخط کر کے قریش نے پہلی مرتبہ مدینہ کی اسلامی ریاست کو ایک آزاد اور مساوی طاقت تسلیم کر لیا اور چھ سالہ بائیکاٹ و عداوت کا خاتمہ ہوا۔",
+          "ثانیاً، امن نے کھلی دعوت اور مکالمے کے دروازے کھول دیے۔ صلح کے بعد محض دو سالوں میں اتنے لوگ بخوشی اسلام میں داخل ہوئے جتنے پچھلے انیس سالوں میں مجموعی طور پر نہیں ہوئے تھے—ان میں قریش کے نامور سپہ سالار حضرت خالد بن ولیدؓ، حضرت عمرو بن العاصؓ اور حضرت عثمان بن طلحہؓ بھی شامل تھے۔ حدیبیہ کے وقت مسلمانوں کی تعداد چودہ سو تھی، اور محض بائیس ماہ بعد فتحِ مکہ کے موقع پر دس ہزار جاں نثار ساتھ تھے۔",
+          "ثالثاً، جنوبی محاذ سے مطمئن ہو کر نبی اکرم ﷺ نے شمال میں خیبر کی سازشی قوت کا خاتمہ کیا (۷ ہجری)، قیصر و کسریٰ اور مقوقس جیسے عالمی بادشاہوں کو دعوتی خطوط روانہ کیے، اور اگلے ہی سال (ذوالقعدہ ۷ ہجری) عمرۃ القضاء کے ذریعے کامل امن کے ساتھ مکہ میں داخل ہو کر اپنے سچے خواب کی تعبیر دیکھی۔"
+        ],
+        "ar": [
+          "سرعان ما تحول الصلح الذي بدا شاقاً إلى أعظم نقلة سياسية ودعوية في السيرة النبوية. أولاً، اعترفت قريش بتوقيعها المعاهدة بدولة المدينة نداً سياسياً مستقلاً للمرة الأولى، منهيةً ست سنوات من إنكار شرعيتها.",
+          "ثانياً، أتاح السلم حرية التواصل والحوار؛ فدخل في الإسلام خلال السنتين التاليتين أضعاف من دخلوا في السنوات التسع عشرة السابقة مجتمعة، ومنهم دهاة قريش وقادتها: خالد بن الوليد وعمرو بن العاص وعثمان بن طلحة رضي الله عنهم. فقد خرج النبي ﷺ إلى الحديبية في ألف وأربعمائة، ولم يمضِ عامان حتى عاد إلى فتح مكة في عشرة آلاف مقاتل.",
+          "ثالثاً، مع تأمين الجبهة الجنوبية تفرغ النبي ﷺ لحسم تهديد خيبر شمالاً (٧ هـ)، ووجه رسائل الدعوة العالمية إلى ملوك الروم وفارس ومصر والحبشة، ثم أدى في العام التالي عمرة القضاء في أمان تام تصديقاً لرؤياه الصادقة."
+        ],
+        "hi": [
+          "शीघ्र ही हुदैबिया का कठिन प्रतीत होने वाला समझौता सीरत की सबसे बड़ी राजनीतिक और आध्यात्मिक सफलता में बदल गया। पहला, द्विपक्षीय संधि पर हस्ताक्षर कर क़ुरैश ने पहली बार मदीना के मुस्लिम राज्य को एक समान और स्वतंत्र शक्ति के रूप में आधिकारिक मान्यता दी।",
+          "दूसरा, शांति ने मुक्त संवाद और विचार-विमर्श के द्वार खोल दिए। हुदैबिया के बाद के केवल दो वर्षों में इतने लोग स्वेच्छा से इस्लाम में आए जितने पिछले उन्नीस वर्षों में कुल मिलाकर नहीं आए थे—इनमें क़ुरैश के प्रमुख सेनानायक ख़ालिद इब्न अल-वलीद, अम्र इब्न अल-आस और उस्मान इब्न तल्हा (रज़ि.) भी शामिल थे। हुदैबिया में 1,400 साथी थे और मात्र बाईस माह बाद मक्का विजय पर 10,000 मुसलमान साथ थे।",
+          "तीसरा, दक्षिणी सीमा सुरक्षित होने पर नबी ﷺ ने उत्तरी ख़ैबर की चुनौती समाप्त की (7 हिजरी), विश्व के सम्राटों को शांतिपूर्ण पत्र भेजे, और अगले ही वर्ष उमराह अल-क़ज़ा के लिए शांतिपूर्वक मक्का में प्रवेश कर अपने स्वप्न को साकार किया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Post-Hudaybiyyah surge in conversions, Khaybar, royal letters, and Umrat al-Qada'",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    },
+    {
+      "id": "lessons_from_event",
+      "number": 12,
+      "heading": {
+        "en": "Enduring Lessons from the Expedition of al-Hudaybiyyah",
+        "ur": "سفرِ حدیبیہ اور بیعتِ رضوان سے دائمی اسباق",
+        "ar": "الدروس والعبر الخالدة من عمرة الحديبية",
+        "hi": "हुदैबिया की यात्रा से मिलने वाले शाश्वत सबक़"
+      },
+      "paragraphs": {
+        "en": [
+          "1. Strategic Patience Outperforms Impulsive Confrontation: Short-term emotional reactions often mistake prudent restraint for weakness. The Prophet ﷺ proved that accepting temporary, non-fundamental concessions to secure lasting peace is the highest mark of courageous statesmanship.",
+          "2. Honoring Women's Wisdom in Public Crisis: The Prophet's ﷺ immediate consultation and adoption of Umm Salamah's (RA) counsel during a severe leadership crisis shatters any misconception that women's intellect is marginal in Islamic leadership.",
+          "3. Unbreakable Fidelity to Covenants: Returning Abu Jandal (RA) to uphold a freshly negotiated agreement—even while weeping internally for his suffering—taught the world that a Muslim's signed word is sacred and cannot be bent for convenience.",
+          "4. Leadership by Example Moves Hearts Faster Than Commands: When words could not stir grief-stricken Companions, the Prophet's ﷺ silent action of slaughtering and shaving immediately unlocked willing obedience."
+        ],
+        "ur": [
+          "۱۔ اسٹریٹجک صبر جذباتی تصادم سے برتر ہے: وقتی جذبات اکثر حکیمانہ ضبط کو کمزوری سمجھ بیٹھتے ہیں، لیکن نبی اکرم ﷺ نے ثابت کیا کہ پائیدار امن کے لیے غیر بنیادی شرائط میں لچک دکھانا اعلیٰ ترین مدبرانہ شجاعت ہے۔",
+          "۲۔ قومی بحران میں خواتین کی بصیرت کا احترام: شدید قیادتی بحران میں حضرت ام سلمہؓ سے مشورہ کرنا اور اس پر فوراً عمل کرنا ثابت کرتا ہے کہ اسلام میں خواتین کی دانائی اور رائے کو غیر معمولی مقام حاصل ہے۔",
+          "۳۔ معاہدوں کی غیر متزلزل پاسداری: شدید قلبی تکلیف کے باوجود حضرت ابو جندلؓ کو عہد کی خاطر واپس کر کے آپ ﷺ نے دنیا کو سکھایا کہ مومن کا عہد و پیمان مقدس ہوتا ہے اور وقتی فائدے کے لیے نہیں توڑا جا سکتا۔",
+          "۴۔ عملی مثال زبانی احکام سے زیادہ مؤثر ہوتی ہے: جب غم کے عالم میں زبانی حکم پر فوری حرکت نہ ہو سکی تو نبی اکرم ﷺ کے خاموش عملی اقدام نے فوراً دلوں کو حرکت میں لا دیا۔"
+        ],
+        "ar": [
+          "١. الصبر الاستراتيجي أجدى من الاندفاع العاطفي: أثبت النبي ﷺ أن المرونة في الشكليات لتحقيق سلام دائم هي ذروة الشجاعة السياسية وبُعد النظر.",
+          "٢. تقدير حكمة المرأة في الأزمات الكبرى: استشارة النبي ﷺ لأم سلمة رضي الله عنها وأخذه برأيها في لحظة عصيبة يبدد كل شبهة حول مكانة عقل المرأة ومشورتها في الإسلام.",
+          "٣. الوفاء الصارم بالعهود: ردّ أبي جندل التزاماً بالميثاق رغم الألم النفسي الشديد يرسخ أن كلمة المسلم وعهده أمانة لا تُنقض.",
+          "٤. القيادة بالقدوة العملية أبلغ من الأوامر المجردة: حين أثقل الحزن خطوات الصحابة، حركهم فعل النبي ﷺ الصامت فوراً."
+        ],
+        "hi": [
+          "1. रणनीतिक धैर्य आवेगी टकराव से श्रेष्ठ है: नबी ﷺ ने सिद्ध किया कि स्थायी शांति के लिए ऊपरी शर्तों में लचीलापन दिखाना कमज़ोरी नहीं, बल्कि सर्वोच्च दूरदर्शिता है।",
+          "2. संकट में महिला की बुद्धिमत्ता का सम्मान: कठिन समय में हज़रत उम्मे सलमा (रज़ि.) से परामर्श लेना और उनके सुझाव को तुरंत अपनाना इस्लाम में स्त्री की प्रज्ञा के सम्मान का जीवंत प्रमाण है।",
+          "3. संधियों के प्रति अटूट निष्ठा: अबू जंदल (रज़ि.) को लौटाकर नबी ﷺ ने सिखाया कि किया गया वचन पवित्र है और सुविधा के लिए तोड़ा नहीं जा सकता।",
+          "4. उदाहरण द्वारा नेतृत्व: जब शब्दों से शोकग्रस्त साथी न हिले, तो नबी ﷺ के शांत आचरण ने तुरंत सबको प्रेरित कर दिया।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Ethical and strategic lessons of Hudaybiyyah and leadership by example",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        }
+      ]
+    },
+    {
+      "id": "modern_application",
+      "number": 13,
+      "heading": {
+        "en": "Application in Modern Muslim Life",
+        "ur": "عصرِ حاضر کی مسلم زندگی میں عملی تطبیق",
+        "ar": "التطبيق العملي في حياة المسلم المعاصر",
+        "hi": "आधुनिक मुस्लिम जीवन में व्यावहारिक उपयोग"
+      },
+      "paragraphs": {
+        "en": [
+          "Modern Muslims live in a world of instant outrage, social-media polarization, and short-term ego battles—whether in family disputes, workplace negotiations, or community representation. The spirit of al-Hudaybiyyah teaches us to distinguish fiercely between core faith principles (which are never compromised) and ego-driven wording or symbolic pride (which wise people willingly yield to secure lasting peace and constructive space).",
+          "At home, husbands and parents can imitate the Prophet's ﷺ humility in actively seeking and valuing a spouse's calm perspective during moments of stress, just as he valued Umm Salamah (RA). In civic and professional life, honoring every signed contract, refusing retaliation when peace achieves more, and leading teams through personal action rather than angry lectures turn apparent setbacks into 'manifest victories' over time."
+        ],
+        "ur": [
+          "آج کے مسلمان فوری اشتعال، سوشل میڈیا کی محاذ آرائی اور وقتی انا کی جنگوں کے دور میں جی رہے ہیں—خواہ وہ خاندانی اختلافات ہوں، کاروباری مذاکرات ہوں یا سماجی نمائندگی۔ حدیبیہ کی روح ہمیں یہ فرق سکھاتی ہے کہ بنیادی ایمانی اصولوں پر کبھی سمجھوتا نہ کیا جائے، لیکن محض رسمی الفاظ یا وقتی انا کی خاطر پائیدار امن اور تعمیری راستوں کو قربان نہ کیا جائے۔",
+          "گھریلو زندگی میں شوہر اور والدین مشکل لمحات میں شریکِ حیات کے حکیمانہ مشورے کو قدر کی نگاہ سے دیکھ کر حضرت ام سلمہؓ والے نبوی اسوے کو زندہ کر سکتے ہیں۔ پیشہ ورانہ اور سماجی میدان میں ہر تحریری معاہدے کی پاسداری، اشتعال کے بجائے حکمت، اور تنقید کے بجائے عملی مثال قائم کرنا وقتی ناکامیوں کو بھی بالآخر 'فتحِ مبین' میں بدل دیتا ہے۔"
+        ],
+        "ar": [
+          "يعيش المسلم اليوم في بيئة سريعة الاستفزاز مليئة بالاستقطاب الإعلامي ومعارك الأنا القصيرة النظر، في الأسرة أو العمل أو الشأن العام. وتعلمنا مدرسة الحديبية التمييز الدقيق بين الثوابت الإيمانية التي لا يُساوم عليها وبين الشكليات والمكابرات التي يتنازل عنها العقلاء لتحقيق سلام دائم ومساحة أوسع للبناء والدعوة.",
+          "وفي الحياة الأسرية، يقتدي الأزواج بتقدير النبي ﷺ لمشورة أم سلمة رضي الله عنها في أشد اللحظات توتراً؛ وفي الحياة المهنية والمجتمعية، يؤدي الوفاء بالعقود والقيادة بالقدوة العملية إلى تحويل التحديات الظاهرية إلى فتوحات حقيقية مستدامة."
+        ],
+        "hi": [
+          "आधुनिक मुस्लिम समाज त्वरित आक्रोश और अहंकार के टकराव वाले दौर में जी रहा है—चाहे परिवार में हो, कार्यस्थल पर या सामाजिक विमर्श में। हुदैबिया की भावना हमें मूल सिद्धांतों (जिन पर समझौता नहीं होता) और बाहरी अहंकार या औपचारिक शब्दों (जिन्हें शांति के लिए छोड़ा जा सकता है) के बीच स्पष्ट अंतर करना सिखाती है।",
+          "परिवार में तनाव के क्षणों में जीवनसाथी की शांत सलाह का सम्मान करना, कार्यक्षेत्र में हर अनुबंध का निष्ठापूर्वक पालन करना और क्रोधित उपदेशों के बजाय स्वयं के उदाहरण से नेतृत्व करना तात्कालिक बाधाओं को दीर्घकालिक विजय में बदल देता है।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath",
+          "author": "Divine Revelation",
+          "referenceDetail": "Surah al-Fath (48:1–4): Tranquility (Sakinah) descending upon faithful hearts",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/1-4"
+        }
+      ]
+    },
+    {
+      "id": "references_further_reading",
+      "number": 14,
+      "heading": {
+        "en": "References and Verified Further Reading",
+        "ur": "مستند حوالہ جات اور مزید مطالعہ",
+        "ar": "المراجع الموثقة ومصادر الاستزادة",
+        "hi": "प्रामाणिक संदर्भ और आगे के अध्ययन हेतु स्रोत"
+      },
+      "paragraphs": {
+        "en": [
+          "Readers are invited to pair this narrative chapter with Lesson 18 (Treaty of Hudaybiyyah: Diplomatic & Strategic Analysis) and to consult Surah al-Fath (48:1–29) alongside Sahih al-Bukhari (Kitab ash-Shurut 2731–2732 and Kitab al-Maghazi 4150–4189) directly using the verified references below."
+        ],
+        "ur": [
+          "قارئین کو مشورہ دیا جاتا ہے کہ اس تاریخی باب کے ساتھ سبق ۱۸ (صلح حدیبیہ کا سفارتی و اسٹریٹجک تجزیہ) کا بھی مطالعہ کریں اور ذیل کے مستند حوالہ جات سے سورۃ الفتح اور صحیح بخاری و صحیح مسلم کے اصل متون ملاحظہ فرمائیں۔"
+        ],
+        "ar": [
+          "يُستحسن قراءة هذا الفصل التاريخي مقترناً بالدرس الثامن عشر (التحليل الدبلوماسي والاستراتيجي لصلح الحديبية)، والرجوع المباشر إلى سورة الفتح وصحيح البخاري وصحيح مسلم عبر الروابط الموثقة أدناه."
+        ],
+        "hi": [
+          "पाठकों से अनुरोध है कि इस ऐतिहासिक अध्याय को पाठ 18 (हुदैबिया संधि का कूटनीतिक व रणनीतिक विश्लेषण) के साथ पढ़ें और नीचे दिए गए प्रामाणिक स्रोतों से सूरह अल-फ़तह तथा सहीह अल-बुखारी व सहीह मुस्लिम का प्रत्यक्ष अध्ययन करें।"
+        ]
+      },
+      "inlineReferences": [
+        {
+          "bookTitle": "The Noble Quran — Surah al-Fath (48:1–29)",
+          "author": "Divine Revelation",
+          "referenceDetail": "Complete Surah revealed upon returning from al-Hudaybiyyah",
+          "linkType": "full_text_online",
+          "url": "https://quran.com/48/1-29"
+        },
+        {
+          "bookTitle": "Sahih al-Bukhari",
+          "author": "Imam Muhammad ibn Ismail al-Bukhari",
+          "referenceDetail": "Kitab ash-Shurut (2731–2732) & Kitab al-Maghazi (4150–4189)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/bukhari:2731"
+        },
+        {
+          "bookTitle": "Sahih Muslim",
+          "author": "Imam Muslim ibn al-Hajjaj",
+          "referenceDetail": "Kitab al-Jihad wa's-Siyar (1783–1785) & Virtues of the Tree (2496)",
+          "linkType": "full_text_online",
+          "url": "https://sunnah.com/muslim"
+        },
+        {
+          "bookTitle": "Sirat Ibn Hisham",
+          "author": "Ibn Hisham",
+          "referenceDetail": "Digital library record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/aub_aco002965/1"
+        },
+        {
+          "bookTitle": "Zad al-Ma'ad",
+          "author": "Imam Ibn al-Qayyim",
+          "referenceDetail": "Digital library record (NYU Arabic Collections Online)",
+          "linkType": "digital_library_record",
+          "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+        },
+        {
+          "bookTitle": "Al-Bidaya wa al-Nihaya",
+          "author": "Imam Ibn Kathir",
+          "referenceDetail": "Catalog entry on Islam Museum",
+          "linkType": "catalogue_info",
+          "url": "https://www.islam.museum/en/source/al-bidaya-wal-nihaya/"
+        },
+        {
+          "bookTitle": "Ar-Raheeq Al-Makhtum",
+          "author": "Safiur Rahman Mubarakpuri",
+          "referenceDetail": "Publisher catalog page (Darussalam Urdu edition)",
+          "linkType": "publisher_purchase_page",
+          "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "bookTitle": "The Noble Quran — Surah al-Fath (48:1–29)",
+      "author": "Divine Revelation",
+      "referenceDetail": "Primary Quranic commentary on Hudaybiyyah and Bay'at ar-Ridwan",
+      "linkType": "full_text_online",
+      "url": "https://quran.com/48/1-29"
+    },
+    {
+      "bookTitle": "Sahih al-Bukhari — Kitab ash-Shurut & Kitab al-Maghazi",
+      "author": "Imam al-Bukhari",
+      "referenceDetail": "Hadiths 2731–2732, 4150–4189",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/bukhari:2731"
+    },
+    {
+      "bookTitle": "Sahih Muslim",
+      "author": "Imam Muslim",
+      "referenceDetail": "Treaty of Hudaybiyyah and virtues of Bay'at ar-Ridwan",
+      "linkType": "full_text_online",
+      "url": "https://sunnah.com/muslim"
+    },
+    {
+      "bookTitle": "Zad al-Ma'ad",
+      "author": "Imam Ibn al-Qayyim",
+      "referenceDetail": "Juristic and diplomatic study of al-Hudaybiyyah",
+      "linkType": "digital_library_record",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco000825/1"
+    },
+    {
+      "bookTitle": "Ar-Raheeq Al-Makhtum",
+      "author": "Safiur Rahman Mubarakpuri",
+      "referenceDetail": "Verified narrative synthesis of al-Hudaybiyyah",
+      "linkType": "publisher_purchase_page",
+      "url": "https://darussalam.pk/products/ar-raheeq-al-makhtum-urdu"
+    }
+  ]
+}
