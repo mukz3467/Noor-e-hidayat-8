@@ -767,7 +767,7 @@ fun SettingsScreen(
 }
 
 internal const val APP_DOWNLOAD_PAGE_URL =
-    "https://github.com/mukz3467/Noor-e-hidayat-7/releases/latest"
+    "https://mukz3467.github.io/Noor-e-hidayat-8/"
 
 private fun prepareShareableApkFile(context: Context): File? {
     val sourcePath = context.applicationInfo?.sourceDir ?: return null
